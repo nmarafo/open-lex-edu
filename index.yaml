@@ -1,5 +1,5 @@
 version: '1.0'
-total_normas: 896
+total_normas: 904
 normas:
   norm-and-d154-2022:
     id: norm-and-d154-2022
@@ -10921,6 +10921,47 @@ normas:
     - horari lectiu
     - centres no universitaris
     path: autonómica/cataluña/04_organizacion_escolar_y_funcionamiento/O113_2022_calendari_escolar_horari_jornada_centres_educatius.md
+  norm-cat-r-2025-09-18-pla-general-inspeccio:
+    id: norm-cat-r-2025-09-18-pla-general-inspeccio
+    codigo_sintetizado: R18_09_2025 Pla General Actuacio Inspeccio Educacio Catalunya
+    titulo: Resolució de 18 de setembre de 2025, de la Secretaria General d'Educació,
+      per la qual s'aprova el Pla General d'Actuació de la Inspecció d'Educació per
+      al curs escolar 2025-2026 a Catalunya.
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-09-24'
+    estado: Vigente
+    redaccion: oficial
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Inspección educativa
+    tags:
+    - inspeccio-educacio
+    - pga-inspeccio
+    - supervision
+    - catalunya
+    path: autonómica/cataluña/04_organizacion_escolar_y_funcionamiento/R18_9_2025_pla_general_actuacio_inspeccio_educacio_catalunya.md
+  norm-cat-r-2025-06-30-instruccions-organitzacio-centres:
+    id: norm-cat-r-2025-06-30-instruccions-organitzacio-centres
+    codigo_sintetizado: R30_06_2025 Instruccions Organitzacio Funcionament Centres
+    titulo: Resolució de 30 de juny de 2025, per la qual s'aproven les instruccions
+      per a l'organització i el funcionament dels centres educatius públics d'Educació
+      Infantil, Primària, Secundària Obligatòria i Batxillerat per al curs 2025-2026
+      a Catalunya.
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-07-04'
+    estado: Vigente
+    redaccion: oficial
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Organización y funcionamiento
+    tags:
+    - organizacion-escolar
+    - funcionament-centres
+    - inici-de-curs
+    - catalunya
+    path: autonómica/cataluña/04_organizacion_escolar_y_funcionamiento/R30_6_2025_instruccions_organitzacio_funcionament_centres_catalunya.md
   norm-cat-d11-2021:
     id: norm-cat-d11-2021
     codigo_sintetizado: D 11/2021
@@ -11002,6 +11043,51 @@ normas:
     - drets i deures
     - resolucio de conflictes
     path: autonómica/cataluña/07_convivencia_bienestar_y_protocolos/O8_2023_carta_compromis_educatiu_convivencia_escolar.md
+  norm-cat-r-2025-09-01-coordinacio-benestar-lopivi:
+    id: norm-cat-r-2025-09-01-coordinacio-benestar-lopivi
+    codigo_sintetizado: R1_09_2025 Instruccions Coordinacio Benestar Proteccio Alumnat
+      Catalunya
+    titulo: Resolució d'1 de setembre de 2025, de la Direcció General d'Atenció a
+      la Família i Comunitat Educativa, per la qual es dicten instruccions relatives
+      a la figura de la coordinació de coeducació, convivència i benestar de l'alumnat
+      als centres educatius de Catalunya (LOPIVI).
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-09-08'
+    estado: Vigente
+    redaccion: oficial
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: Bienestar y protección del menor
+    tags:
+    - lopivi
+    - coeducacio
+    - benestar-escolar
+    - convivencia
+    - catalunya
+    path: autonómica/cataluña/07_convivencia_bienestar_y_protocolos/R1_9_2025_instruccions_coordinacio_benestar_proteccio_alumnat_catalunya.md
+  norm-cat-r-2026-09-04-fase-practiques-docents:
+    id: norm-cat-r-2026-09-04-fase-practiques-docents
+    codigo_sintetizado: R4_09_2026 Regulacio Fase Practiques Cossos Docents Catalunya
+    titulo: Resolució de 4 de setembre de 2026, de la Direcció General de Professorat
+      i Personal de Centres Públics, per la qual es regula la fase de pràctiques de
+      les persones aspirants seleccionades en el concurs oposició d'ingrés als cossos
+      docents a Catalunya.
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-09'
+    estado: Vigente
+    redaccion: oficial
+    categoria_canonica: 08_personal_docente
+    subcategoria: Selección e ingreso
+    tags:
+    - fase-de-practiques
+    - oposicions
+    - professorat
+    - avaluacio-docent
+    - catalunya
+    path: autonómica/cataluña/08_personal_docente/R4_9_2026_regulacio_fase_practiques_cossos_docents_catalunya.md
   norm-ext-d-237-2023:
     id: norm-ext-d-237-2023
     codigo_sintetizado: D237_2023 Estructura Organica Consejeria Educacion
@@ -15966,6 +16052,50 @@ normas:
     - dias lectivos
     - centros no universitarios
     path: autonómica/país_vasco/04_organizacion_escolar_y_funcionamiento/O31_5_2024_aprobacion_calendario_escolar_centros_no_universitarios.md
+  norm-pva-r-2025-09-22-pga-inspeccion:
+    id: norm-pva-r-2025-09-22-pga-inspeccion
+    codigo_sintetizado: R22_09_2025 Plan General Actuacion Inspeccion Educacion Pais
+      Vasco
+    titulo: Resolución de 22 de septiembre de 2025, de la Viceconsejera de Educación,
+      por la que se aprueba el Plan General de Actuación de la Inspección de Educación
+      para el curso escolar 2025-2026 en el País Vasco.
+    jurisdiccion: País Vasco
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-09-29'
+    estado: Vigente
+    redaccion: oficial
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Inspección educativa
+    tags:
+    - inspeccion-educativa
+    - pga-inspeccion
+    - evaluacion-docente
+    - pais-vasco
+    path: autonómica/país_vasco/04_organizacion_escolar_y_funcionamiento/R22_9_2025_plan_general_actuacion_inspeccion_educacion_pais_vasco.md
+  norm-pva-r-2025-06-26-instrucciones-organizacion-centros:
+    id: norm-pva-r-2025-06-26-instrucciones-organizacion-centros
+    codigo_sintetizado: R26_06_2025 Instrucciones Organizacion Funcionamiento Centros
+      Pais Vasco
+    titulo: Resolución de 26 de junio de 2025, de la Viceconsejera de Educación, por
+      la que se dictan instrucciones sobre la organización y el funcionamiento de
+      los centros docentes públicos de Educación Infantil, Primaria, Secundaria Obligatoria
+      y Bachillerato de la Comunidad Autónoma del País Vasco para el curso escolar
+      2025-2026.
+    jurisdiccion: País Vasco
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-07-03'
+    estado: Vigente
+    redaccion: oficial
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Organización y funcionamiento
+    tags:
+    - organizacion-escolar
+    - funcionamiento-centros
+    - inicio-de-curso
+    - pais-vasco
+    path: autonómica/país_vasco/04_organizacion_escolar_y_funcionamiento/R26_6_2025_instrucciones_organizacion_funcionamiento_centros_pais_vasco.md
   norm-pva-d1-2018:
     id: norm-pva-d1-2018
     codigo_sintetizado: D 1/2018
@@ -16053,6 +16183,29 @@ normas:
     - disciplina escolar
     - país vasco
     path: autonómica/país_vasco/07_convivencia_bienestar_y_protocolos/D201_2008_derechos_deberes_alumnado_convivencia_centros.md
+  norm-pva-r-2025-09-01-bienestar-lopivi:
+    id: norm-pva-r-2025-09-01-bienestar-lopivi
+    codigo_sintetizado: R1_09_2025 Instrucciones Coordinacion Bienestar Proteccion
+      Alumnado Pais Vasco
+    titulo: Resolución de 1 de septiembre de 2025, de la Directora de Aprendizaje
+      e Innovación Educativa, por la que se dictan instrucciones sobre la figura del
+      coordinador o coordinadora de bienestar y protección del alumnado en los centros
+      escolares del País Vasco (LOPIVI).
+    jurisdiccion: País Vasco
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-09-08'
+    estado: Vigente
+    redaccion: oficial
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: Bienestar y protección del menor
+    tags:
+    - lopivi
+    - bienestar-del-menor
+    - convivencia
+    - derechos-de-la-infancia
+    - pais-vasco
+    path: autonómica/país_vasco/07_convivencia_bienestar_y_protocolos/R1_9_2025_instrucciones_coordinacion_bienestar_proteccion_alumnado_pais_vasco.md
   norm-pva-o-4-7-2018:
     id: norm-pva-o-4-7-2018
     codigo_sintetizado: O04_07_2018 Gestion Listas Sustituciones Docentes
@@ -16075,6 +16228,29 @@ normas:
     - listas de sustitucion
     - personal docente
     path: autonómica/país_vasco/08_personal_docente/O4_7_2018_gestion_listas_candidatos_sustituciones_docentes.md
+  norm-pva-r-2026-08-28-fase-practicas:
+    id: norm-pva-r-2026-08-28-fase-practicas
+    codigo_sintetizado: R28_08_2026 Regulacion Fase Practicas Cuerpos Docentes Pais
+      Vasco
+    titulo: Resolución de 28 de agosto de 2026, del Director de Gestión de Personal,
+      por la que se regula la fase de prácticas de las personas aspirantes seleccionadas
+      en los procedimientos selectivos de ingreso y acceso a los cuerpos docentes
+      en la Comunidad Autónoma del País Vasco.
+    jurisdiccion: País Vasco
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-04'
+    estado: Vigente
+    redaccion: oficial
+    categoria_canonica: 08_personal_docente
+    subcategoria: Selección e ingreso
+    tags:
+    - fase-de-practicas
+    - oposiciones
+    - profesorado
+    - evaluacion-docente
+    - pais-vasco
+    path: autonómica/país_vasco/08_personal_docente/R28_8_2026_regulacion_fase_practicas_cuerpos_docentes_pais_vasco.md
   norm-val-l-1-2024:
     id: norm-val-l-1-2024
     codigo_sintetizado: L1_2024 Libertad Educativa
@@ -49746,12 +49922,48 @@ relaciones_grafo:
 - origen: norm-cat-o-113-2022
   tipo: desarrolla
   destino: norm-cat-d-102-2010
+- origen: norm-cat-r-2025-09-18-pla-general-inspeccio
+  tipo: desarrolla
+  destino: norm-cat-l12-2009
+- origen: norm-cat-r-2025-09-18-pla-general-inspeccio
+  tipo: fundamentado_en
+  destino: norm-es-lo-2-2006
+- origen: norm-cat-r-2025-06-30-instruccions-organitzacio-centres
+  tipo: desarrolla
+  destino: norm-cat-d102-2010
+- origen: norm-cat-r-2025-06-30-instruccions-organitzacio-centres
+  tipo: desarrolla
+  destino: norm-cat-o113-2022
+- origen: norm-cat-r-2025-06-30-instruccions-organitzacio-centres
+  tipo: fundamentado_en
+  destino: norm-cat-l12-2009
+- origen: norm-cat-r-2025-06-30-instruccions-organitzacio-centres
+  tipo: fundamentado_en
+  destino: norm-es-lo-2-2006
 - origen: norm-cat-o-274-2012
   tipo: desarrolla
   destino: norm-cat-d-150-2017
 - origen: norm-cat-o-8-2023
   tipo: fundamentado_en
   destino: norm-cat-l-12-2009
+- origen: norm-cat-r-2025-09-01-coordinacio-benestar-lopivi
+  tipo: desarrolla
+  destino: norm-es-lo-8-2021
+- origen: norm-cat-r-2025-09-01-coordinacio-benestar-lopivi
+  tipo: fundamentado_en
+  destino: norm-cat-l12-2009
+- origen: norm-cat-r-2025-09-01-coordinacio-benestar-lopivi
+  tipo: fundamentado_en
+  destino: norm-cat-o8-2023
+- origen: norm-cat-r-2026-09-04-fase-practiques-docents
+  tipo: desarrolla
+  destino: norm-es-rd-276-2007
+- origen: norm-cat-r-2026-09-04-fase-practiques-docents
+  tipo: fundamentado_en
+  destino: norm-cat-l12-2009
+- origen: norm-cat-r-2026-09-04-fase-practiques-docents
+  tipo: fundamentado_en
+  destino: norm-es-lo-2-2006
 - origen: norm-ext-d-237-2023
   tipo: fundamentado_en
   destino: norm-ext-l-4-2011
@@ -54896,10 +55108,40 @@ relaciones_grafo:
 - origen: norm-pva-o-31-5-2024
   tipo: fundamentado_en
   destino: norm-pva-l-17-2023
+- origen: norm-pva-r-2025-09-22-pga-inspeccion
+  tipo: desarrolla
+  destino: norm-pva-l-17-2023
+- origen: norm-pva-r-2025-09-22-pga-inspeccion
+  tipo: fundamentado_en
+  destino: norm-pva-d381-2024
+- origen: norm-pva-r-2025-09-22-pga-inspeccion
+  tipo: fundamentado_en
+  destino: norm-es-lo-2-2006
+- origen: norm-pva-r-2025-06-26-instrucciones-organizacion-centros
+  tipo: desarrolla
+  destino: norm-pva-o-2024-05-31-calendario-escolar
+- origen: norm-pva-r-2025-06-26-instrucciones-organizacion-centros
+  tipo: desarrolla
+  destino: norm-pva-o-2008-07-23-jornada-horario-infantil-primaria
+- origen: norm-pva-r-2025-06-26-instrucciones-organizacion-centros
+  tipo: fundamentado_en
+  destino: norm-pva-l-17-2023
+- origen: norm-pva-r-2025-06-26-instrucciones-organizacion-centros
+  tipo: fundamentado_en
+  destino: norm-es-lo-2-2006
 - origen: norm-pva-o-17-1-2023
   tipo: desarrolla
   destino: norm-pva-d-1-2018
 - origen: norm-pva-o-24-7-1998
+  tipo: fundamentado_en
+  destino: norm-pva-l-17-2023
+- origen: norm-pva-r-2025-09-01-bienestar-lopivi
+  tipo: desarrolla
+  destino: norm-es-lo-8-2021
+- origen: norm-pva-r-2025-09-01-bienestar-lopivi
+  tipo: fundamentado_en
+  destino: norm-pva-d-201-2008
+- origen: norm-pva-r-2025-09-01-bienestar-lopivi
   tipo: fundamentado_en
   destino: norm-pva-l-17-2023
 - origen: norm-pva-o-4-7-2018
@@ -54908,6 +55150,15 @@ relaciones_grafo:
 - origen: norm-pva-o-4-7-2018
   tipo: fundamentado_en
   destino: norm-pva-l-17-2023
+- origen: norm-pva-r-2026-08-28-fase-practicas
+  tipo: desarrolla
+  destino: norm-es-rd-276-2007
+- origen: norm-pva-r-2026-08-28-fase-practicas
+  tipo: fundamentado_en
+  destino: norm-pva-l-17-2023
+- origen: norm-pva-r-2026-08-28-fase-practicas
+  tipo: fundamentado_en
+  destino: norm-es-lo-2-2006
 - origen: norm-val-l-1-2024
   tipo: fundamentado_en
   destino: norm-es-constitucion-1978
