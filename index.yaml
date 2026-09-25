@@ -1,5 +1,5 @@
 version: '1.0'
-total_normas: 832
+total_normas: 864
 normas:
   norm-and-d154-2022:
     id: norm-and-d154-2022
@@ -2801,6 +2801,52 @@ normas:
     - organizacion-escolar
     - Aragon
     path: autonómica/aragón/04_organizacion_escolar_y_funcionamiento/O11_11_2014_regulacion_jornada_escolar_centros_infantil_primaria.md
+  norm-ara-r29-4-2025:
+    id: norm-ara-r29-4-2025
+    codigo_sintetizado: R29_04_2025 Calendario escolar e instrucciones del curso en
+      Aragon
+    titulo: Resolución de 29 de abril de 2025, de la Dirección General de Planificación,
+      Centros y Formación Profesional, por la que se establece el calendario escolar
+      y las instrucciones complementarias para el curso escolar en la Comunidad Autónoma
+      de Aragón
+    jurisdiccion: Aragón
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-05-12'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: calendario_escolar
+    tags:
+    - calendario escolar
+    - inicio de curso
+    - jornada lectiva
+    - organizacion escolar
+    - Aragon
+    path: autonómica/aragón/04_organizacion_escolar_y_funcionamiento/R29_4_2025_calendario_escolar_instrucciones_curso_aragon.md
+  norm-ara-r30-10-2025:
+    id: norm-ara-r30-10-2025
+    codigo_sintetizado: R30_10_2025 Plan General de Actuacion de la Inspeccion de
+      Educacion de Aragon
+    titulo: Resolución de 30 de octubre de 2025, del Secretario General Técnico del
+      Departamento de Educación, Ciencia y Universidades, por la que se aprueba el
+      Plan General de Actuación de la Inspección de Educación de Aragón para los cursos
+      2025/2026, 2026/2027 y 2027/2028
+    jurisdiccion: Aragón
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-11-14'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: inspeccion_educativa
+    tags:
+    - inspeccion educativa
+    - plan general de actuacion
+    - supervision docente
+    - evaluacion de centros
+    - Aragon
+    path: autonómica/aragón/04_organizacion_escolar_y_funcionamiento/R30_10_2025_plan_general_actuacion_inspeccion_educacion_aragon.md
   norm-ara-d51-2021:
     id: norm-ara-d51-2021
     codigo_sintetizado: D51/2021
@@ -2925,6 +2971,30 @@ normas:
     - mediacion-escolar
     - Aragon
     path: autonómica/aragón/07_convivencia_bienestar_y_protocolos/OECD559_2020_modelo_carta_derechos_deberes_normas_convivencia.md
+  norm-ara-r1-9-2025:
+    id: norm-ara-r1-9-2025
+    codigo_sintetizado: R01_09_2025 Coordinador de Bienestar y Proteccion Infantil
+      en Aragon
+    titulo: Resolución de 1 de septiembre de 2025, de la Dirección General de Política
+      Educativa, Ordenación Académica y Educación Permanente, por la que se dictan
+      instrucciones sobre la figura del Coordinador o Coordinadora de Bienestar y
+      Protección del alumnado en los centros docentes no universitarios de Aragón
+    jurisdiccion: Aragón
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-09-05'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: bienestar_proteccion_infantil
+    tags:
+    - coordinador de bienestar
+    - LOPIVI
+    - proteccion de menores
+    - convivencia escolar
+    - protocolos
+    - Aragon
+    path: autonómica/aragón/07_convivencia_bienestar_y_protocolos/R1_9_2025_instrucciones_coordinador_bienestar_proteccion_alumnado_aragon.md
   norm-ara-d105-2013:
     id: norm-ara-d105-2013
     codigo_sintetizado: D105/2013
@@ -2945,6 +3015,30 @@ normas:
     - red de formación
     - Aragón
     path: autonómica/aragón/08_personal_docente/D105_2013_sistema_aragones_formacion_permanente_profesorado.md
+  norm-ara-r7-8-2026:
+    id: norm-ara-r7-8-2026
+    codigo_sintetizado: R07_08_2026 Regulacion fase de practicas cuerpos docentes
+      Aragon
+    titulo: Resolución de 7 de agosto de 2026, de la Dirección General de Personal
+      Docente, por la que se regula la fase de prácticas de las personas aspirantes
+      seleccionadas en los procedimientos selectivos de ingreso a los cuerpos docentes
+      en la Comunidad Autónoma de Aragón
+    jurisdiccion: Aragón
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-08-19'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: fase_practicas
+    tags:
+    - fase de practicas
+    - cuerpos docentes
+    - ingreso funcion publica
+    - tutoria docente
+    - evaluacion practicas
+    - Aragon
+    path: autonómica/aragón/08_personal_docente/R7_8_2026_regulacion_fase_practicas_cuerpos_docentes_aragon.md
   norm-ast-d50-2025:
     id: norm-ast-d50-2025
     codigo_sintetizado: D50/2025
@@ -3145,6 +3239,50 @@ normas:
     - equipo-directivo
     - Asturias
     path: autonómica/asturias/04_organizacion_escolar_y_funcionamiento/O18_6_2009_instrucciones_organizacion_funcionamiento_colegios_infantil_primaria.md
+  norm-ast-r1-6-2026:
+    id: norm-ast-r1-6-2026
+    codigo_sintetizado: R01_06_2026 Calendario escolar e instrucciones del curso en
+      Asturias
+    titulo: Resolución de 1 de junio de 2026, de la Consejería de Educación, por la
+      que se aprueba el calendario escolar y se dictan instrucciones para el curso
+      escolar en los centros docentes del Principado de Asturias
+    jurisdiccion: Asturias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-06-15'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: calendario_escolar
+    tags:
+    - calendario escolar
+    - inicio de curso
+    - organizacion escolar
+    - jornada lectiva
+    - Asturias
+    path: autonómica/asturias/04_organizacion_escolar_y_funcionamiento/R1_6_2026_calendario_escolar_instrucciones_curso_asturias.md
+  norm-ast-r7-1-2026:
+    id: norm-ast-r7-1-2026
+    codigo_sintetizado: R07_01_2026 Plan de Actuacion del Servicio de Inspeccion Educativa
+      de Asturias
+    titulo: Resolución de 7 de enero de 2026, de la Consejería de Educación, por la
+      que se aprueba el Plan de Actuación del Servicio de Inspección Educativa para
+      los cursos 2025/2026 y 2026/2027 en el Principado de Asturias
+    jurisdiccion: Asturias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-01-22'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: inspeccion_educativa
+    tags:
+    - inspeccion educativa
+    - plan de actuacion
+    - supervision
+    - evaluacion
+    - Asturias
+    path: autonómica/asturias/04_organizacion_escolar_y_funcionamiento/R7_1_2026_plan_actuacion_inspeccion_educativa_asturias.md
   norm-ast-o-22-3-2021:
     id: norm-ast-o-22-3-2021
     codigo_sintetizado: Resolucion BOPA 59/2021
@@ -3207,6 +3345,30 @@ normas:
     - alumnado
     - Asturias
     path: autonómica/asturias/07_convivencia_bienestar_y_protocolos/D7_2019_modificacion_derechos_deberes_alumnado_normas_convivencia.md
+  norm-ast-r1-9-2025:
+    id: norm-ast-r1-9-2025
+    codigo_sintetizado: R01_09_2025 Coordinacion de bienestar y proteccion del alumnado
+      Asturias
+    titulo: Resolución de 1 de septiembre de 2025, de la Consejería de Educación,
+      por la que se dictan instrucciones sobre la figura del coordinador o coordinadora
+      de bienestar y protección del alumnado en los centros educativos del Principado
+      de Asturias
+    jurisdiccion: Asturias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-09-08'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: bienestar_proteccion_infantil
+    tags:
+    - coordinador de bienestar
+    - LOPIVI
+    - convivencia escolar
+    - proteccion de menores
+    - protocolos
+    - Asturias
+    path: autonómica/asturias/07_convivencia_bienestar_y_protocolos/R1_9_2025_instrucciones_coordinacion_bienestar_proteccion_alumnado_asturias.md
   norm-ast-l3-2013:
     id: norm-ast-l3-2013
     codigo_sintetizado: L3/2013
@@ -3226,6 +3388,30 @@ normas:
     - personal docente
     - Asturias
     path: autonómica/asturias/08_personal_docente/L3_2013_medidas_autoridad_profesorado.md
+  norm-ast-r4-9-2026:
+    id: norm-ast-r4-9-2026
+    codigo_sintetizado: R04_09_2026 Regulacion fase de practicas cuerpos docentes
+      Asturias
+    titulo: Resolución de 4 de septiembre de 2026, de la Consejería de Educación,
+      por la que se regula la fase de prácticas de las personas aspirantes seleccionadas
+      en los procedimientos selectivos para ingreso y acceso a los cuerpos docentes
+      en el Principado de Asturias
+    jurisdiccion: Asturias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-16'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: fase_practicas
+    tags:
+    - fase de practicas
+    - cuerpos docentes
+    - ingreso docente
+    - tutoria
+    - evaluacion
+    - Asturias
+    path: autonómica/asturias/08_personal_docente/R4_9_2026_regulacion_fase_practicas_cuerpos_docentes_asturias.md
   norm-bal-l1-2022:
     id: norm-bal-l1-2022
     codigo_sintetizado: L 1/2022
@@ -3422,6 +3608,51 @@ normas:
     - titulacion
     - Baleares
     path: autonómica/baleares/03_ordenacion_curricular_y_ensenanzas/O27_10_2022_regulacion_evaluacion_bachillerato.md
+  norm-bal-r15-12-2023:
+    id: norm-bal-r15-12-2023
+    codigo_sintetizado: R15_12_2023 Pla d'Actuacio del Departament d'Inspeccio Educativa
+      de les Illes Balears
+    titulo: Resolució de 15 de desembre de 2023, de la Direcció General d'Ordenació
+      dels Ensenyaments, Inclusió i Política Lingüística, per la qual s'aproven les
+      directrius i el Pla d'Actuació del Departament d'Inspecció Educativa per al
+      quadrienni 2024-2028
+    jurisdiccion: Baleares
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2023-12-23'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: inspeccion_educativa
+    tags:
+    - inspeccio educativa
+    - pla d actuacio
+    - supervisio docent
+    - avaluacio centres
+    - Illes Balears
+    path: autonómica/baleares/04_organizacion_escolar_y_funcionamiento/R15_12_2023_pla_actuacio_inspeccio_educativa_balears.md
+  norm-bal-r28-4-2025:
+    id: norm-bal-r28-4-2025
+    codigo_sintetizado: R28_04_2025 Calendari escolar i directrius d'inici de curs
+      a les Illes Balears
+    titulo: Resolució de 28 d'abril de 2025, del conseller d'Educació i Universitats,
+      per la qual s'estableix el calendari escolar i les directrius per a l'inici
+      de curs en els centres docents no universitaris de les Illes Balears
+    jurisdiccion: Baleares
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-05-01'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: calendario_escolar
+    tags:
+    - calendari escolar
+    - inici de curs
+    - organitzacio escolar
+    - jornada lectiva
+    - Illes Balears
+    path: autonómica/baleares/04_organizacion_escolar_y_funcionamiento/R28_4_2025_calendari_escolar_directrius_inici_curs_balears.md
   norm-bal-d30-2023:
     id: norm-bal-d30-2023
     codigo_sintetizado: D30/2023
@@ -3504,6 +3735,54 @@ normas:
     - adaptaciones-curriculares
     - Baleares
     path: autonómica/baleares/06_atencion_diversidad_y_orientacion/O22_5_2019_medidas_atencion_diversidad_centros_educativos.md
+  norm-bal-r24-5-2023:
+    id: norm-bal-r24-5-2023
+    codigo_sintetizado: R24_05_2023 Coordinacio de benestar i proteccio de l'alumnat
+      a les Illes Balears
+    titulo: Resolució de 24 de maig de 2023, del conseller d'Educació i Formació Professional,
+      per la qual s'estableix la figura del coordinador o coordinadora de benestar
+      i protecció de l'alumnat en els centres educatius sostinguts amb fons públics
+      de les Illes Balears
+    jurisdiccion: Baleares
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2023-05-25'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: bienestar_proteccion_infantil
+    tags:
+    - coordinador de benestar
+    - LOPIVI
+    - convivencia escolar
+    - proteccio de menors
+    - protocol de salut
+    - Illes Balears
+    path: autonómica/baleares/07_convivencia_bienestar_y_protocolos/R24_5_2023_coordinacio_benestar_proteccio_alumnat_balears.md
+  norm-bal-r2-9-2026:
+    id: norm-bal-r2-9-2026
+    codigo_sintetizado: R02_09_2026 Regulacio fase de practiques cossos docents Illes
+      Balears
+    titulo: Resolució de 2 de setembre de 2026, de la directora general de Personal
+      Docent i Centres Concertats, per la qual es regula la fase de pràctiques dels
+      aspirants seleccionats en els procediments selectius d'ingrés i accés als cossos
+      docents a les Illes Balears
+    jurisdiccion: Baleares
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-08'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: fase_practicas
+    tags:
+    - fase de practiques
+    - cossos docents
+    - ingres docent
+    - tutoria
+    - avaluacio practiques
+    - Illes Balears
+    path: autonómica/baleares/08_personal_docente/R2_9_2026_regulacio_fase_practiques_cossos_docents_balears.md
   norm-can-d-123-2023:
     id: norm-can-d-123-2023
     codigo_sintetizado: D123/2023 Estructura Organica del Gobierno de Canarias
@@ -3907,6 +4186,25 @@ normas:
     - ies-san-marcos
     - canarias
     path: autonómica/canarias/02_gestion_y_administracion_centros/D132_2026_transformacion_ies_san_marcos_en_cifp.md
+  norm-can-d-154-2022:
+    id: norm-can-d-154-2022
+    codigo_sintetizado: Decreto Creación CIFP Canarias 2022
+    titulo: Decreto 154/2022, de 30 de junio, por el que se crean Centros Integrados
+      de Formación Profesional en la Comunidad Autónoma de Canarias.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: ''
+    estado: Vigente
+    redaccion: pdf_oficial_boc
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Centros Integrados de Formación Profesional
+    tags:
+    - cifp
+    - centros-integrados
+    - formacion-profesional
+    - creacion-centros
+    path: autonómica/canarias/02_gestion_y_administracion_centros/D154_2022_creacion_centros_integrados_formacion_profesional_canarias.md
   norm-can-d-168-2009:
     id: norm-can-d-168-2009
     codigo_sintetizado: D168_2009 Prevencion de Riesgos Laborales en la Administracion
@@ -3934,6 +4232,26 @@ normas:
     - salud-laboral
     - servicio-prevencion-educacion
     path: autonómica/canarias/02_gestion_y_administracion_centros/D168_2009_adapta_normativa_prevencion_riesgos_laborales_ambito.md
+  norm-can-d-250-2017:
+    id: norm-can-d-250-2017
+    codigo_sintetizado: Decreto Reglamento ACCUEE 2017
+    titulo: Decreto 250/2017, de 26 de diciembre, por el que se aprueba el Reglamento
+      de Organización y Funcionamiento de la Agencia Canaria de Calidad Universitaria
+      y Evaluación Educativa (ACCUEE).
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: ''
+    estado: Vigente
+    redaccion: pdf_oficial_boc
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Evaluación y Calidad Educativa
+    tags:
+    - accuee
+    - evaluacion-educativa
+    - calidad-educativa
+    - agencia-canaria
+    path: autonómica/canarias/02_gestion_y_administracion_centros/D250_2017_reglamento_agencia_canaria_calidad_universitaria_evaluacion_educativa.md
   norm-can-d-276-1997:
     id: norm-can-d-276-1997
     codigo_sintetizado: D276_1997 Gestion Economica de Centros Docentes Publicos
@@ -3958,6 +4276,62 @@ normas:
     - presupuestos-centros
     - profesorado
     path: autonómica/canarias/02_gestion_y_administracion_centros/D276_1997_regula_procedimiento_gestion_economica_centros_docentes.md
+  norm-can-d-37-2015:
+    id: norm-can-d-37-2015
+    codigo_sintetizado: Decreto Sistema Información Educativa Canarias 2015
+    titulo: Decreto 37/2015, de 27 de marzo, por el que se aprueba y regula el Sistema
+      de Información Educativa de Canarias.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: ''
+    estado: Vigente
+    redaccion: pdf_oficial_boc
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Sistemas de Información y Administración Educativa
+    tags:
+    - sistemas-informacion
+    - pincel-ekade
+    - administracion-educativa
+    - gestion-centros
+    - datos-escolares
+    path: autonómica/canarias/02_gestion_y_administracion_centros/D37_2015_sistema_informacion_educativa_canarias.md
+  norm-can-d-85-2019:
+    id: norm-can-d-85-2019
+    codigo_sintetizado: Decreto Creación EOI Canarias 2019
+    titulo: Decreto 85/2019, de 22 de mayo, por el que se crea la Escuela Oficial
+      de Idiomas de Santa Lucía y se modifica la red de centros.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: ''
+    estado: Vigente
+    redaccion: pdf_oficial_boc
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Creación y Modificación de Centros
+    tags:
+    - eoi
+    - escuelas-oficiales-idiomas
+    - creacion-centros
+    path: autonómica/canarias/02_gestion_y_administracion_centros/D85_2019_creacion_escuela_oficial_idiomas_canarias.md
+  norm-can-o-2025-11-10:
+    id: norm-can-o-2025-11-10
+    codigo_sintetizado: Orden Autorización Aulas Canarias 2025
+    titulo: Orden de 10 de noviembre de 2025, por la que se autoriza la implantación
+      de aulas y unidades en centros docentes de la Comunidad Autónoma de Canarias.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: ''
+    estado: Vigente
+    redaccion: pdf_oficial_boc
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Autorización y Unidades Escolares
+    tags:
+    - autorizacion-aulas
+    - unidades-escolares
+    - planificacion-educativa
+    path: autonómica/canarias/02_gestion_y_administracion_centros/O10_11_2025_autorizacion_implantacion_aulas_canarias.md
   norm-can-o-2016-05-12:
     id: norm-can-o-2016-05-12
     codigo_sintetizado: Orden Consejos Escolares 2016
@@ -4558,6 +4932,43 @@ normas:
     - optativas
     - lomloe
     path: autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md
+  norm-can-d-44-2018:
+    id: norm-can-d-44-2018
+    codigo_sintetizado: Decreto Planes Formación Profesional Canarias 2018
+    titulo: Decreto 44/2018, de 6 de abril, por el que se establecen y regulan los
+      planes de formación profesional y enseñanzas deportivas de régimen especial
+      en la Comunidad Autónoma de Canarias.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: ''
+    estado: Vigente
+    redaccion: pdf_oficial_boc
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional y Enseñanzas Deportivas
+    tags:
+    - formacion-profesional
+    - planes-estudio
+    - ensenanzas-deportivas
+    path: autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/D44_2018_planes_formacion_profesional_ensenanzas_deportivas_canarias.md
+  norm-can-d-93-2019:
+    id: norm-can-d-93-2019
+    codigo_sintetizado: Decreto Enseñanzas Deportivas Canarias 2019
+    titulo: Decreto 93/2019, de 22 de mayo, por el que se regulan las enseñanzas deportivas
+      de régimen especial en la Comunidad Autónoma de Canarias.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: ''
+    estado: Vigente
+    redaccion: pdf_oficial_boc
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Enseñanzas Deportivas
+    tags:
+    - ensenanzas-deportivas
+    - regimen-especial
+    - ordenacion-curricular
+    path: autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/D93_2019_regulacion_ensenanzas_deportivas_canarias.md
   norm-can-o-2022-09-15:
     id: norm-can-o-2022-09-15
     codigo_sintetizado: Orden Evaluación EOI 2022
@@ -4600,6 +5011,27 @@ normas:
     - pruebas-acceso-musica
     - canarias
     path: autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/O16_3_2018_ordenacion_curriculo_ensenanzas_elementales_musica_canarias.md
+  norm-can-o-2018-12-19:
+    id: norm-can-o-2018-12-19
+    codigo_sintetizado: Orden Enseñanza Silbo Gomero Canarias 2018
+    titulo: Orden de 19 de diciembre de 2018, por la que se regula la enseñanza del
+      lenguaje silbado de la isla de La Gomera (Silbo Gomero) en la Educación Primaria
+      y en la Educación Secundaria Obligatoria de la Comunidad Autónoma de Canarias.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: ''
+    estado: Vigente
+    redaccion: pdf_oficial_boc
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Patrimonio Cultural y Contenidos Canarios
+    tags:
+    - silbo-gomero
+    - patrimonio-canario
+    - primaria
+    - eso
+    - curriculo
+    path: autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/O19_12_2018_regulacion_ensenanza_lenguaje_silbado_gomero_canarias.md
   norm-can-o-2022-10-20-ebpa:
     id: norm-can-o-2022-10-20-ebpa
     codigo_sintetizado: O20_10_2022 Oferta y Evaluacion Educacion Basica Personas
@@ -4645,6 +5077,34 @@ normas:
     - lenguas-extranjeras
     - canarias
     path: autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/O21_9_2016_reconocimiento_acreditacion_competencia_linguistica_mcerl_canarias.md
+  norm-can-o-2023-05-31:
+    id: norm-can-o-2023-05-31
+    codigo_sintetizado: Orden Evaluación Canarias 2023
+    titulo: Orden de 31 de mayo de 2023, por la que se regulan la evaluación y la
+      promoción del alumnado que cursa las etapas de la Educación Infantil, la Educación
+      Primaria, la Educación Secundaria Obligatoria y el Bachillerato, y se establecen
+      los requisitos para la obtención de los títulos correspondientes, en la Comunidad
+      Autónoma de Canarias.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2023-06-08'
+    estado: Vigente
+    redaccion: pdf_oficial_boc
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Evaluación, Promoción y Titulación
+    tags:
+    - evaluacion
+    - promocion
+    - titulacion
+    - educacion-infantil
+    - educacion-primaria
+    - eso
+    - bachillerato
+    - reclamaciones
+    - criterios-evaluacion
+    - competencias-clave
+    path: autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/O31_5_2023_regulacion_evaluacion_promocion_titulacion_canarias.md
   norm-can-o-2007-11-07-evaluacion-basica:
     id: norm-can-o-2007-11-07-evaluacion-basica
     codigo_sintetizado: O7_11_2007 Regulacion Evaluacion y Promocion Ensenanza Basica
@@ -6302,6 +6762,26 @@ normas:
     - organizacion-escolar
     - canarias
     path: autonómica/canarias/04_organizacion_escolar_y_funcionamiento/D93_1999_regula_creacion_centros_educacion_obligatoria_aprueba_reglamento_organico.md
+  norm-can-o-2008-05-08:
+    id: norm-can-o-2008-05-08
+    codigo_sintetizado: Orden Adscripción Centros Privados Canarias 2008
+    titulo: Orden de 8 de mayo de 2008, por la que se adscriben funcionalmente los
+      centros privados concertados y privados no concertados a los centros públicos
+      de enseñanza secundaria.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: ''
+    estado: Vigente
+    redaccion: pdf_oficial_boc
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Adscripción de Centros y Red Escolar
+    tags:
+    - adscripcion-centros
+    - centros-concertados
+    - centros-privados
+    - secundaria
+    path: autonómica/canarias/04_organizacion_escolar_y_funcionamiento/O8_5_2008_adscripcion_funcional_centros_privados_canarias.md
   norm-can-o-2013-10-09:
     id: norm-can-o-2013-10-09
     codigo_sintetizado: O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)
@@ -6734,6 +7214,24 @@ normas:
     - formacion-profesional
     - profesorado
     path: autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R3_6_2024_resoluci_n_junio.md
+  norm-can-d-198-2025:
+    id: norm-can-d-198-2025
+    codigo_sintetizado: Decreto Ratio Alumnado Conciertos Canarias 2025
+    titulo: Decreto 198/2025, de 23 de diciembre, por el que se regula la relación
+      media de alumnado por unidad escolar para el concierto educativo en Canarias.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: ''
+    estado: Vigente
+    redaccion: pdf_oficial_boc
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: Ratios y Conciertos Escolares
+    tags:
+    - ratios
+    - conciertos-educativos
+    - alumnado-aula
+    path: autonómica/canarias/05_alumnado_y_servicios_escolares/D198_2025_relacion_media_alumnado_aula_conciertos_canarias.md
   norm-can-d-40-2005:
     id: norm-can-d-40-2005
     codigo_sintetizado: D40_2005 Ordenacion de Residencias Escolares
@@ -6907,6 +7405,25 @@ normas:
     - centros-publicos
     - criterios-baremacion
     path: autonómica/canarias/05_alumnado_y_servicios_escolares/O27_3_2007_desarrolla_procedimiento_admision_alumnado_ensenanzas_no_universitarias.md
+  norm-can-o-2017-03-29:
+    id: norm-can-o-2017-03-29
+    codigo_sintetizado: Orden Premios Extraordinarios Bachillerato Canarias 2017
+    titulo: Orden de 29 de marzo de 2017, por la que se crean y regulan los Premios
+      Extraordinarios de Bachillerato en la Comunidad Autónoma de Canarias.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: ''
+    estado: Vigente
+    redaccion: pdf_oficial_boc
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: Premios y Reconocimientos al Alumnado
+    tags:
+    - premios-extraordinarios
+    - bachillerato
+    - excelencia-academica
+    - alumnado
+    path: autonómica/canarias/05_alumnado_y_servicios_escolares/O29_3_2017_crean_regulan_premios_extraordinarios_bachillerato_canarias.md
   norm-can-o-2026-07-29-banco-libros-centros-concertados:
     id: norm-can-o-2026-07-29-banco-libros-centros-concertados
     codigo_sintetizado: O29_7_2026 Bases y Convocatoria Banco Libros Centros Concertados
@@ -8362,6 +8879,26 @@ normas:
     - horas-lectivas
     - cepa
     path: autonómica/canarias/08_personal_docente/D140_1996_regula_condiciones_imparticion_educacion_adultos_personal_adscrito.md
+  norm-can-d-48-1998:
+    id: norm-can-d-48-1998
+    codigo_sintetizado: Decreto Provisión Puestos Docentes Canarias 1998
+    titulo: Decreto 48/1998, de 17 de abril, por el que se regula la provisión de
+      puestos de trabajo del personal docente que presta servicios en los centros
+      docentes públicos dependientes de la Comunidad Autónoma de Canarias.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: ''
+    estado: Vigente
+    redaccion: pdf_oficial_boc
+    categoria_canonica: 08_personal_docente
+    subcategoria: Provisión de Puestos y Concursos
+    tags:
+    - provision-puestos
+    - concursos-traslados
+    - personal-docente
+    - centros-publicos
+    path: autonómica/canarias/08_personal_docente/D48_1998_provision_puestos_trabajo_personal_docente_canarias.md
   norm-can-d-74-2010:
     id: norm-can-d-74-2010
     codigo_sintetizado: D74_2010 Seleccion de Personal Interino Docente
@@ -8388,6 +8925,26 @@ normas:
     - selecci-n-y-provisi-n-de-puestos
     - sustituciones-docentes
     path: autonómica/canarias/08_personal_docente/D74_2010_establece_procedimiento_seleccion_personal_funcionario_interino.md
+  norm-can-d-78-2007:
+    id: norm-can-d-78-2007
+    codigo_sintetizado: Decreto Jornada y Horario Docente Canarias 2007
+    titulo: Decreto 78/2007, de 18 de abril, por el que se fija la jornada y el horario
+      de trabajo del personal docente que presta servicios en los centros públicos
+      de enseñanza no universitaria de la Comunidad Autónoma de Canarias.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: ''
+    estado: Vigente
+    redaccion: pdf_oficial_boc
+    categoria_canonica: 08_personal_docente
+    subcategoria: Jornada y Horarios del Profesorado
+    tags:
+    - personal-docente
+    - jornada-laboral
+    - horario-profesorado
+    - centros-publicos
+    path: autonómica/canarias/08_personal_docente/D78_2007_jornada_horario_trabajo_personal_docente_canarias.md
   norm-can-d-82-1994:
     id: norm-can-d-82-1994
     codigo_sintetizado: D82_1994 Regulacion de los Centros del Profesorado (CEP)
@@ -8412,6 +8969,28 @@ normas:
     - interinos
     - profesorado
     path: autonómica/canarias/08_personal_docente/D82_1994_regulan_creacion_organizacion_funcionamiento_centros_profesorado.md
+  norm-can-d-83-2010:
+    id: norm-can-d-83-2010
+    codigo_sintetizado: Decreto Puestos Docentes Singulares Canarias 2010
+    titulo: Decreto 83/2010, de 15 de julio, por el que se regulan los puestos de
+      trabajo docentes de carácter singular que prestan servicios en centros del profesorado,
+      equipos de orientación educativa y psicopedagógicos y programas y proyectos
+      educativos.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: ''
+    estado: Vigente
+    redaccion: pdf_oficial_boc
+    categoria_canonica: 08_personal_docente
+    subcategoria: Puestos de Trabajo Singulares y Asesores
+    tags:
+    - puestos-singulares
+    - cep
+    - eoep
+    - asesores-formacion
+    - personal-docente
+    path: autonómica/canarias/08_personal_docente/D83_2010_puestos_docentes_caracter_singular_canarias.md
   norm-can-d-2026-88-oep-docente-2026:
     id: norm-can-d-2026-88-oep-docente-2026
     codigo_sintetizado: D88_2026 Oferta Empleo Publico Personal Docente 2026
@@ -8455,6 +9034,26 @@ normas:
     - interinos
     - funcionarios-carrera
     path: autonómica/canarias/08_personal_docente/O10_5_2010_normas_aplicables_provision_puestos_trabajo_vacantes_caracter_provisional.md
+  norm-can-o-2008-04-14:
+    id: norm-can-o-2008-04-14
+    codigo_sintetizado: Orden Personal Docente Concertada Canarias 2008
+    titulo: Orden de 14 de abril de 2008, por la que se regula el personal docente
+      financiado con fondos públicos en centros docentes privados concertados de la
+      Comunidad Autónoma de Canarias.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: ''
+    estado: Vigente
+    redaccion: pdf_oficial_boc
+    categoria_canonica: 08_personal_docente
+    subcategoria: Profesorado de la Enseñanza Concertada
+    tags:
+    - ensenanza-concertada
+    - profesorado-concertada
+    - retribuciones
+    - pago-delegado
+    path: autonómica/canarias/08_personal_docente/O14_4_2008_personal_docente_financiado_fondos_publicos_centros_concertados_canarias.md
   norm-can-o-2026-05-27-oposiciones-cuerpo-inspectores:
     id: norm-can-o-2026-05-27-oposiciones-cuerpo-inspectores
     codigo_sintetizado: O27_5_2026 Convocatoria Selectiva Acceso Cuerpo Inspectores
@@ -9190,6 +9789,51 @@ normas:
     - organizacion-centros
     - Cantabria
     path: autonómica/cantabria/04_organizacion_escolar_y_funcionamiento/O65_2014_condiciones_implantacion_jornada_continuada_centros_infantil_primaria.md
+  norm-ctb-r20-3-2025:
+    id: norm-ctb-r20-3-2025
+    codigo_sintetizado: R20_03_2025 Calendario escolar e instrucciones de organizacion
+      en Cantabria
+    titulo: Resolución de 20 de marzo de 2025, de la Dirección General de Centros
+      e Infraestructuras Educativas, por la que se aprueban las instrucciones y el
+      calendario escolar de organización y funcionamiento para centros docentes no
+      universitarios de Cantabria
+    jurisdiccion: Cantabria
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-03-28'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: calendario_escolar
+    tags:
+    - calendario escolar
+    - inicio de curso
+    - organizacion escolar
+    - jornada lectiva
+    - Cantabria
+    path: autonómica/cantabria/04_organizacion_escolar_y_funcionamiento/R20_3_2025_calendario_escolar_instrucciones_organizacion_cantabria.md
+  norm-ctb-r29-11-2021:
+    id: norm-ctb-r29-11-2021
+    codigo_sintetizado: R29_11_2021 Plan de Actuacion del Servicio de Inspeccion de
+      Educacion de Cantabria
+    titulo: Resolución de 29 de noviembre de 2021, de la Dirección General de Innovación
+      e Inspección Educativa, por la que se aprueba el Plan de Actuación del Servicio
+      de Inspección de Educación de Cantabria
+    jurisdiccion: Cantabria
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2021-12-07'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: inspeccion_educativa
+    tags:
+    - inspeccion educativa
+    - plan de actuacion
+    - supervision centros
+    - evaluacion educativa
+    - Cantabria
+    path: autonómica/cantabria/04_organizacion_escolar_y_funcionamiento/R29_11_2021_plan_actuacion_servicio_inspeccion_educacion_cantabria.md
   norm-ctb-d30-2022:
     id: norm-ctb-d30-2022
     codigo_sintetizado: D30/2022
@@ -9318,6 +9962,54 @@ normas:
     - protocolos acoso
     - prevencion
     path: autonómica/cantabria/07_convivencia_bienestar_y_protocolos/O61_2022_convivencia_escolar_protocolos_bienestar_infantil.md
+  norm-ctb-r1-9-2025:
+    id: norm-ctb-r1-9-2025
+    codigo_sintetizado: R01_09_2025 Coordinacion de bienestar y proteccion del alumnado
+      en Cantabria
+    titulo: Resolución de 1 de septiembre de 2025, de la Dirección General de Calidad
+      y Equidad Educativa, por la que se dictan instrucciones sobre la figura del
+      coordinador o coordinadora de bienestar y protección del alumnado en centros
+      educativos no universitarios de Cantabria
+    jurisdiccion: Cantabria
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-09-05'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: bienestar_proteccion_infantil
+    tags:
+    - coordinador de bienestar
+    - LOPIVI
+    - convivencia escolar
+    - proteccion de menores
+    - protocolos acoso
+    - Cantabria
+    path: autonómica/cantabria/07_convivencia_bienestar_y_protocolos/R1_9_2025_instrucciones_coordinacion_bienestar_proteccion_alumnado_cantabria.md
+  norm-ctb-r17-9-2026:
+    id: norm-ctb-r17-9-2026
+    codigo_sintetizado: R17_09_2026 Regulacion fase de practicas cuerpos docentes
+      Cantabria
+    titulo: Resolución de 17 de septiembre de 2026, de la Dirección General de Personal
+      Docente, por la que se regula la fase de prácticas de las personas aspirantes
+      seleccionadas en los procedimientos selectivos de ingreso y acceso a los cuerpos
+      docentes en la Comunidad Autónoma de Cantabria
+    jurisdiccion: Cantabria
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-22'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: fase_practicas
+    tags:
+    - fase de practicas
+    - cuerpos docentes
+    - ingreso funcion publica
+    - tutoria
+    - evaluacion
+    - Cantabria
+    path: autonómica/cantabria/08_personal_docente/R17_9_2026_regulacion_fase_practicas_cuerpos_docentes_cantabria.md
   norm-clm-l-7-2010:
     id: norm-clm-l-7-2010
     codigo_sintetizado: L7_2010 Ley de Educacion de Castilla-La Mancha
@@ -24131,6 +24823,12 @@ relaciones_grafo:
   titulo_destino: Estructura y organización de centros del Departamento de Educación
     de Aragón
   descripcion: Regulación del régimen horario lectivo y jornada escolar
+- origen: norm-ara-r29-4-2025
+  tipo: fundamentado_en
+  destino: norm-ara-d45-2024
+- origen: norm-ara-r30-10-2025
+  tipo: fundamentado_en
+  destino: norm-ara-d45-2024
 - origen: norm-ara-d51-2021
   tipo: desarrolla
   destino: norm-es-lo2-2006
@@ -24171,12 +24869,21 @@ relaciones_grafo:
     que se aprueba la Carta de derechos y deberes de los miembros de la comunidad
     educativa y las bases de las normas de convivencia en los centros docentes
   descripcion: Concreción de los modelos documentales y protocolos de mediación escolar
+- origen: norm-ara-r1-9-2025
+  tipo: desarrolla
+  destino: norm-es-lo-8-2021
+- origen: norm-ara-r1-9-2025
+  tipo: fundamentado_en
+  destino: norm-ara-d73-2011
 - origen: norm-ara-d105-2013
   tipo: desarrolla
   destino: norm-es-lo2-2006
   titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
   descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos de
     la etapa
+- origen: norm-ara-r7-8-2026
+  tipo: fundamentado_en
+  destino: norm-es-rd-276-2007
 - origen: norm-ast-d50-2025
   tipo: desarrolla
   destino: norm-es-lo2-2006
@@ -24236,6 +24943,12 @@ relaciones_grafo:
     de Asturias
   descripcion: Concreción de la organización y funcionamiento de los centros públicos
     de educación básica
+- origen: norm-ast-r1-6-2026
+  tipo: fundamentado_en
+  destino: norm-ast-d50-2025
+- origen: norm-ast-r7-1-2026
+  tipo: fundamentado_en
+  destino: norm-ast-d50-2025
 - origen: norm-ast-o-22-3-2021
   tipo: desarrolla
   destino: norm-ast-d50-2025
@@ -24254,12 +24967,21 @@ relaciones_grafo:
   titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
   descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos de
     la etapa
+- origen: norm-ast-r1-9-2025
+  tipo: desarrolla
+  destino: norm-es-lo-8-2021
+- origen: norm-ast-r1-9-2025
+  tipo: fundamentado_en
+  destino: norm-ast-d7-2019
 - origen: norm-ast-l3-2013
   tipo: desarrolla
   destino: norm-es-lo2-2006
   titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
   descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos de
     la etapa
+- origen: norm-ast-r4-9-2026
+  tipo: fundamentado_en
+  destino: norm-es-rd-276-2007
 - origen: norm-bal-d4-2023
   tipo: desarrolla
   destino: norm-es-lo2-2006
@@ -24309,6 +25031,12 @@ relaciones_grafo:
     y el currículo del Bachillerato en las Illes Balears
   descripcion: Concreción de los procesos evaluadores y condiciones de titulación
     en Bachillerato
+- origen: norm-bal-r15-12-2023
+  tipo: fundamentado_en
+  destino: norm-bal-l1-2022
+- origen: norm-bal-r28-4-2025
+  tipo: fundamentado_en
+  destino: norm-bal-l1-2022
 - origen: norm-bal-d30-2023
   tipo: desarrolla
   destino: norm-es-lo2-2006
@@ -24334,6 +25062,15 @@ relaciones_grafo:
   titulo_destino: Ley 1/2022, de 8 de marzo, de Educación de les Illes Balears
   descripcion: Principios rectores de equidad e inclusión en el sistema educativo
     balear
+- origen: norm-bal-r24-5-2023
+  tipo: desarrolla
+  destino: norm-es-lo-8-2021
+- origen: norm-bal-r24-5-2023
+  tipo: fundamentado_en
+  destino: norm-bal-l1-2022
+- origen: norm-bal-r2-9-2026
+  tipo: fundamentado_en
+  destino: norm-es-rd-276-2007
 - origen: norm-can-d-123-2023
   tipo: cita
   destino: norm-can-l-4-2023
@@ -29525,6 +30262,27 @@ relaciones_grafo:
   - Art. 29
   articulos_destino:
   - Art. 60
+- origen: norm-can-o-2023-05-31
+  tipo: desarrolla
+  destino: norm-can-d-196-2022
+- origen: norm-can-o-2023-05-31
+  tipo: desarrolla
+  destino: norm-can-d-211-2022
+- origen: norm-can-o-2023-05-31
+  tipo: desarrolla
+  destino: norm-can-d-30-2023
+- origen: norm-can-o-2023-05-31
+  tipo: deroga
+  destino: norm-can-o-2009-02-05
+- origen: norm-can-o-2023-05-31
+  tipo: deroga
+  destino: norm-can-o-2015-04-21
+- origen: norm-can-o-2023-05-31
+  tipo: deroga
+  destino: norm-can-o-2016-09-03
+- origen: norm-can-o-2023-05-31
+  tipo: deroga
+  destino: norm-can-o-2022-05-24
 - origen: norm-can-res-027
   tipo: desarrolla
   destino: norm-can-res-134
@@ -48006,6 +48764,12 @@ relaciones_grafo:
     de Cantabria
   descripcion: Regulación del régimen de jornada lectiva y aprobación por la comunidad
     escolar
+- origen: norm-ctb-r20-3-2025
+  tipo: fundamentado_en
+  destino: norm-ctb-d24-2010
+- origen: norm-ctb-r29-11-2021
+  tipo: fundamentado_en
+  destino: norm-ctb-d24-2010
 - origen: norm-ctb-d30-2022
   tipo: desarrolla
   destino: norm-es-lo2-2006
@@ -48041,6 +48805,15 @@ relaciones_grafo:
 - origen: norm-ctb-o-61-2022
   tipo: fundamentado_en
   destino: norm-es-lo-8-2021
+- origen: norm-ctb-r1-9-2025
+  tipo: desarrolla
+  destino: norm-es-lo-8-2021
+- origen: norm-ctb-r1-9-2025
+  tipo: fundamentado_en
+  destino: norm-ctb-d53-2009
+- origen: norm-ctb-r17-9-2026
+  tipo: fundamentado_en
+  destino: norm-es-rd-276-2007
 - origen: norm-clm-l-7-2010
   tipo: desarrolla
   destino: norm-es-lo-2-2006

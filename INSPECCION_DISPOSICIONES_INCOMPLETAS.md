@@ -1,22 +1,22 @@
 # 📋 Informe de Inspección e Índice de Disposiciones Incompletas
 
-**Fecha de Auditoría**: `2026-09-15 21:37:42`  
-**Total de Normas Auditadas**: `832`  
-**Normas Íntegras y Conformes**: `832`  
+**Fecha de Auditoría**: `2026-09-25 18:52:25`  
+**Total de Normas Auditadas**: `864`  
+**Normas Íntegras y Conformes**: `864`  
 **Normas Incompletas o Defectuosas**: `0`  
 
 ## 📊 Resumen por Comunidad Autónoma y Ámbito
 
 | Ámbito / CCAA | Total Normas | Normas Conformes | Normas Incompletas | % Integridad |
 | :--- | :---: | :---: | :---: | :---: |
-| **Canarias** | 223 | 223 | 0 | **100.0%** |
+| **Canarias** | 239 | 239 | 0 | **100.0%** |
 | **Madrid** | 139 | 139 | 0 | **100.0%** |
 | **Andalucía** | 136 | 136 | 0 | **100.0%** |
 | **Estatal** | 146 | 146 | 0 | **100.0%** |
-| **Aragón** | 13 | 13 | 0 | **100.0%** |
-| **Asturias** | 14 | 14 | 0 | **100.0%** |
-| **Baleares** | 14 | 14 | 0 | **100.0%** |
-| **Cantabria** | 15 | 15 | 0 | **100.0%** |
+| **Aragón** | 17 | 17 | 0 | **100.0%** |
+| **Asturias** | 18 | 18 | 0 | **100.0%** |
+| **Baleares** | 18 | 18 | 0 | **100.0%** |
+| **Cantabria** | 19 | 19 | 0 | **100.0%** |
 | **Castilla La Mancha** | 13 | 13 | 0 | **100.0%** |
 | **Castilla Y León** | 13 | 13 | 0 | **100.0%** |
 | **Cataluña** | 14 | 14 | 0 | **100.0%** |
