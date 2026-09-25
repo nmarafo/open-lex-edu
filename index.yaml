@@ -1,5 +1,5 @@
 version: '1.0'
-total_normas: 880
+total_normas: 896
 normas:
   norm-and-d154-2022:
     id: norm-and-d154-2022
@@ -11869,6 +11869,50 @@ normas:
     - educacion primaria
     - organizacion
     path: autonómica/la_rioja/04_organizacion_escolar_y_funcionamiento/O18_2_2011_procedimiento_modificacion_jornada_escolar.md
+  norm-rio-r-2025-09-29-plan-actuacion-inspeccion:
+    id: norm-rio-r-2025-09-29-plan-actuacion-inspeccion
+    codigo_sintetizado: R29_09_2025 Plan Actuacion Inspeccion Tecnica Educativa La
+      Rioja
+    titulo: Resolución de 29 de septiembre de 2025, de la Consejería de Educación
+      y Empleo, por la que se aprueba el Plan de Actuación de la Inspección Técnica
+      Educativa de La Rioja para el curso escolar 2025-2026.
+    jurisdiccion: La Rioja
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-10-06'
+    estado: Vigente
+    redaccion: oficial
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Inspección educativa
+    tags:
+    - inspeccion-educativa
+    - pga-inspeccion
+    - supervision-escolar
+    - la-rioja
+    path: autonómica/la_rioja/04_organizacion_escolar_y_funcionamiento/R29_9_2025_plan_actuacion_inspeccion_tecnica_educativa_la_rioja.md
+  norm-rio-r-2025-06-04-calendario-instrucciones-curso:
+    id: norm-rio-r-2025-06-04-calendario-instrucciones-curso
+    codigo_sintetizado: R4_06_2025 Calendario Escolar Instrucciones Organizacion La
+      Rioja
+    titulo: Resolución de 4 de junio de 2025, de la Dirección General de Innovación
+      y Ordenación Educativa, por la que se establece el calendario escolar y se dictan
+      instrucciones complementarias para la organización del curso escolar 2025-2026
+      en los centros docentes sostenidos con fondos públicos de la Comunidad Autónoma
+      de La Rioja.
+    jurisdiccion: La Rioja
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-06-11'
+    estado: Vigente
+    redaccion: oficial
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Calendario y organización
+    tags:
+    - calendario-escolar
+    - instrucciones-curso
+    - funcionamiento-centros
+    - la-rioja
+    path: autonómica/la_rioja/04_organizacion_escolar_y_funcionamiento/R4_6_2025_calendario_escolar_instrucciones_organizacion_la_rioja.md
   norm-rio-d-24-2021:
     id: norm-rio-d-24-2021
     codigo_sintetizado: D24_2021 Procedimiento Admision Alumnado Centros Docentes
@@ -11978,6 +12022,28 @@ normas:
     - comunidad educativa
     - la rioja
     path: autonómica/la_rioja/07_convivencia_bienestar_y_protocolos/D4_2009_convivencia_escolar_derechos_deberes_comunidad_educativa.md
+  norm-rio-r-2025-09-01-bienestar-lopivi:
+    id: norm-rio-r-2025-09-01-bienestar-lopivi
+    codigo_sintetizado: R1_09_2025 Instrucciones Coordinacion Bienestar Proteccion
+      Menor La Rioja
+    titulo: Resolución de 1 de septiembre de 2025, de la Dirección General de Atención
+      a la Diversidad, por la que se dictan instrucciones sobre la figura del coordinador
+      o coordinadora de bienestar y protección del menor en los centros educativos
+      de La Rioja.
+    jurisdiccion: La Rioja
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-09-08'
+    estado: Vigente
+    redaccion: oficial
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: Bienestar y protección del menor
+    tags:
+    - lopivi
+    - bienestar-del-menor
+    - convivencia-escolar
+    - la-rioja
+    path: autonómica/la_rioja/07_convivencia_bienestar_y_protocolos/R1_9_2025_instrucciones_coordinacion_bienestar_proteccion_menor_la_rioja.md
   norm-rio-l-2-2011:
     id: norm-rio-l-2-2011
     codigo_sintetizado: L2_2011 Autoridad Profesor Convivencia Centros Docentes
@@ -11997,6 +12063,28 @@ normas:
     - profesorado
     - la rioja
     path: autonómica/la_rioja/08_personal_docente/L2_2011_autoridad_profesor_convivencia_centros_docentes.md
+  norm-rio-r-2026-09-01-fase-practicas:
+    id: norm-rio-r-2026-09-01-fase-practicas
+    codigo_sintetizado: R1_09_2026 Regulacion Fase Practicas Cuerpos Docentes La Rioja
+    titulo: Resolución de 1 de septiembre de 2026, de la Dirección General de Gestión
+      Educativa, por la que se regula la fase de prácticas de los aspirantes seleccionados
+      en los procedimientos selectivos de ingreso y acceso a los cuerpos docentes
+      convocados en la Comunidad Autónoma de La Rioja.
+    jurisdiccion: La Rioja
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-07'
+    estado: Vigente
+    redaccion: oficial
+    categoria_canonica: 08_personal_docente
+    subcategoria: Selección e ingreso
+    tags:
+    - fase-de-practicas
+    - oposiciones
+    - profesorado
+    - evaluacion-docente
+    - la-rioja
+    path: autonómica/la_rioja/08_personal_docente/R1_9_2026_regulacion_fase_practicas_cuerpos_docentes_la_rioja.md
   norm-mad-d248-2023:
     id: norm-mad-d248-2023
     codigo_sintetizado: D248_2023 Estructura Organica Consejeria Educacion Ciencia
@@ -15151,6 +15239,51 @@ normas:
     - horario escolar
     - organizacion
     path: autonómica/murcia/04_organizacion_escolar_y_funcionamiento/O15_2_2023_regulacion_calendario_horario_jornada_escolar.md
+  norm-mur-r-2025-09-24-plan-actuacion-inspeccion:
+    id: norm-mur-r-2025-09-24-plan-actuacion-inspeccion
+    codigo_sintetizado: R24_09_2025 Plan Actuacion Servicio Inspeccion Educacion Murcia
+    titulo: Resolución de 24 de septiembre de 2025, de la Dirección General de Recursos
+      Humanos, Planificación Educativa y Evaluación, por la que se aprueba el Plan
+      de Actuación del Servicio de Inspección de Educación para el curso escolar 2025-2026
+      en la Región de Murcia.
+    jurisdiccion: Región de Murcia
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-09-29'
+    estado: Vigente
+    redaccion: oficial
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Inspección educativa
+    tags:
+    - inspeccion-educativa
+    - pga-inspeccion
+    - evaluacion-docente
+    - supervision
+    - region-de-murcia
+    path: autonómica/murcia/04_organizacion_escolar_y_funcionamiento/R24_9_2025_plan_actuacion_servicio_inspeccion_educacion_murcia.md
+  norm-mur-r-2025-05-30-calendario-instrucciones-curso:
+    id: norm-mur-r-2025-05-30-calendario-instrucciones-curso
+    codigo_sintetizado: R30_05_2025 Calendario Escolar Instrucciones Organizacion
+      Murcia
+    titulo: Resolución de 30 de mayo de 2025, de la Dirección General de Centros Educativos
+      e Infraestructuras, por la que se establece el período lectivo del curso escolar
+      2025-2026 y las instrucciones complementarias de funcionamiento en la Comunidad
+      Autónoma de la Región de Murcia.
+    jurisdiccion: Región de Murcia
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-06-06'
+    estado: Vigente
+    redaccion: oficial
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Calendario y organización
+    tags:
+    - calendario-escolar
+    - instrucciones-curso
+    - centros-educativos
+    - organizacion-escolar
+    - region-de-murcia
+    path: autonómica/murcia/04_organizacion_escolar_y_funcionamiento/R30_5_2025_calendario_escolar_instrucciones_organizacion_murcia.md
   norm-mur-d-359-2009:
     id: norm-mur-d-359-2009
     codigo_sintetizado: D359_2009 Respuesta Educativa Diversidad Alumnado
@@ -15234,6 +15367,29 @@ normas:
     - prevencion
     - murcia
     path: autonómica/murcia/07_convivencia_bienestar_y_protocolos/L7_2007_igualdad_mujeres_hombres_proteccion_violencia_genero.md
+  norm-mur-r-2025-09-01-bienestar-lopivi:
+    id: norm-mur-r-2025-09-01-bienestar-lopivi
+    codigo_sintetizado: R1_09_2025 Instrucciones Coordinacion Bienestar Proteccion
+      Alumnado
+    titulo: Resolución de 1 de septiembre de 2025, de la Dirección General de Atención
+      a la Diversidad, por la que se dictan instrucciones sobre la figura del coordinador
+      o coordinadora de bienestar y protección del alumnado en centros docentes de
+      la Región de Murcia.
+    jurisdiccion: Región de Murcia
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-09-05'
+    estado: Vigente
+    redaccion: oficial
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: Bienestar y protección del menor
+    tags:
+    - lopivi
+    - bienestar-escolar
+    - proteccion-del-menor
+    - convivencia
+    - region-de-murcia
+    path: autonómica/murcia/07_convivencia_bienestar_y_protocolos/R1_9_2025_instrucciones_coordinacion_bienestar_proteccion_alumnado_murcia.md
   norm-mur-l-1-2013:
     id: norm-mur-l-1-2013
     codigo_sintetizado: L1_2013 Autoridad Docente Region de Murcia
@@ -15253,6 +15409,28 @@ normas:
     - profesorado
     - murcia
     path: autonómica/murcia/08_personal_docente/L1_2013_autoridad_docente_region_murcia.md
+  norm-mur-r-2026-09-10-fase-practicas:
+    id: norm-mur-r-2026-09-10-fase-practicas
+    codigo_sintetizado: R10_09_2026 Regulacion Fase Practicas Cuerpos Docentes Murcia
+    titulo: Resolución de 10 de septiembre de 2026, de la Dirección General de Recursos
+      Humanos, Planificación Educativa y Evaluación, por la que se regula la fase
+      de prácticas de los aspirantes seleccionados en los procedimientos selectivos
+      de ingreso y accesos a los cuerpos docentes en la Región de Murcia.
+    jurisdiccion: Región de Murcia
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-15'
+    estado: Vigente
+    redaccion: oficial
+    categoria_canonica: 08_personal_docente
+    subcategoria: Selección e ingreso
+    tags:
+    - fase-de-practicas
+    - oposiciones
+    - profesorado
+    - evaluacion-docente
+    - region-de-murcia
+    path: autonómica/murcia/08_personal_docente/R10_9_2026_regulacion_fase_practicas_cuerpos_docentes_murcia.md
   norm-nav-df-245-2023:
     id: norm-nav-df-245-2023
     codigo_sintetizado: DF245_2023 Estructura Organica Departamento Educacion
@@ -15454,6 +15632,50 @@ normas:
     - titulacion
     - lomloe
     path: autonómica/navarra/03_ordenacion_curricular_y_ensenanzas/OF53_2023_regulacion_evaluacion_promocion_titulacion_secundaria_obligatoria.md
+  norm-nav-r-2025-05-16-instrucciones-organizacion-centros:
+    id: norm-nav-r-2025-05-16-instrucciones-organizacion-centros
+    codigo_sintetizado: R16_05_2025 Instrucciones Organizacion Funcionamiento Centros
+      Navarra
+    titulo: Resolución 214/2025, de 16 de mayo, del Director General de Educación,
+      por la que se aprueban las instrucciones que van a regular la organización y
+      el funcionamiento de los centros docentes públicos que imparten segundo ciclo
+      de Educación Infantil, Educación Primaria, ESO y Bachillerato para el curso
+      escolar 2025-2026 en la Comunidad Foral de Navarra.
+    jurisdiccion: Comunidad Foral de Navarra
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-05-28'
+    estado: Vigente
+    redaccion: oficial
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Organización y funcionamiento
+    tags:
+    - organizacion-centros
+    - funcionamiento
+    - calendario-escolar
+    - inicio-de-curso
+    - comunidad-foral-de-navarra
+    path: autonómica/navarra/04_organizacion_escolar_y_funcionamiento/R16_5_2025_instrucciones_organizacion_funcionamiento_centros_navarra.md
+  norm-nav-r-2025-09-25-plan-actuacion-inspeccion:
+    id: norm-nav-r-2025-09-25-plan-actuacion-inspeccion
+    codigo_sintetizado: R25_09_2025 Plan Actuacion Servicio Inspeccion Educativa Navarra
+    titulo: Resolución 380/2025, de 25 de septiembre, del Director General de Educación,
+      por la que se aprueba el Plan de Actuación del Servicio de Inspección Educativa
+      para el curso 2025-2026 en la Comunidad Foral de Navarra.
+    jurisdiccion: Comunidad Foral de Navarra
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-10-02'
+    estado: Vigente
+    redaccion: oficial
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Inspección educativa
+    tags:
+    - inspeccion-educativa
+    - pga-inspeccion
+    - supervision
+    - comunidad-foral-de-navarra
+    path: autonómica/navarra/04_organizacion_escolar_y_funcionamiento/R25_9_2025_plan_actuacion_servicio_inspeccion_educativa_navarra.md
   norm-nav-df-33-2021:
     id: norm-nav-df-33-2021
     codigo_sintetizado: DF33_2021 Admision Alumnado Centros Docentes
@@ -15517,6 +15739,52 @@ normas:
     - resolucion pacifica de conflictos
     - navarra
     path: autonómica/navarra/07_convivencia_bienestar_y_protocolos/DF47_2010_derechos_deberes_alumnado_convivencia_centros.md
+  norm-nav-r-2025-09-01-bienestar-lopivi:
+    id: norm-nav-r-2025-09-01-bienestar-lopivi
+    codigo_sintetizado: R1_09_2025 Instrucciones Coordinacion Bienestar Proteccion
+      Alumnado Navarra
+    titulo: Resolución 412/2025, de 1 de septiembre, de la Directora General de Inclusión
+      e Igualdad, por la que se dictan instrucciones sobre la figura del coordinador
+      o coordinadora de bienestar y protección del alumnado en los centros escolares
+      de la Comunidad Foral de Navarra.
+    jurisdiccion: Comunidad Foral de Navarra
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-09-08'
+    estado: Vigente
+    redaccion: oficial
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: Bienestar y protección del menor
+    tags:
+    - lopivi
+    - bienestar-escolar
+    - convivencia
+    - derechos-de-la-infancia
+    - comunidad-foral-de-navarra
+    path: autonómica/navarra/07_convivencia_bienestar_y_protocolos/R1_9_2025_instrucciones_coordinacion_bienestar_proteccion_alumnado_navarra.md
+  norm-nav-r-2026-08-26-fase-practicas:
+    id: norm-nav-r-2026-08-26-fase-practicas
+    codigo_sintetizado: R26_08_2026 Regulacion Fase Practicas Cuerpos Docentes Navarra
+    titulo: Resolución 450/2026, de 26 de agosto, de la Directora del Servicio de
+      Selección y Provisión de Personal Docente, por la que se regula la fase de prácticas
+      de las personas aspirantes seleccionadas en los procedimientos selectivos de
+      ingreso al cuerpo de maestros y cuerpos de secundaria en la Comunidad Foral
+      de Navarra.
+    jurisdiccion: Comunidad Foral de Navarra
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-02'
+    estado: Vigente
+    redaccion: oficial
+    categoria_canonica: 08_personal_docente
+    subcategoria: Selección e ingreso
+    tags:
+    - fase-de-practicas
+    - oposiciones
+    - profesorado
+    - evaluacion-docente
+    - comunidad-foral-de-navarra
+    path: autonómica/navarra/08_personal_docente/R26_8_2026_regulacion_fase_practicas_cuerpos_docentes_navarra.md
   norm-pva-d381-2024:
     id: norm-pva-d381-2024
     codigo_sintetizado: D 381/2024
@@ -15967,6 +16235,50 @@ normas:
     - educacion primaria
     - organizacion escolar
     path: autonómica/valencia/04_organizacion_escolar_y_funcionamiento/O9_2022_regulacion_procedimiento_modificacion_jornada_escolar.md
+  norm-val-r-2025-09-17-pla-general-inspeccio:
+    id: norm-val-r-2025-09-17-pla-general-inspeccio
+    codigo_sintetizado: R17_09_2025 Pla General Actuacio Inspeccio Educacio
+    titulo: Resolució de 17 de setembre de 2025, de la Direcció General de Centres
+      Docents, per la qual s'aprova el Pla General d'Actuació de la Inspecció d'Educació
+      per al curs 2025-2026 a la Comunitat Valenciana.
+    jurisdiccion: Comunitat Valenciana
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-09-23'
+    estado: Vigente
+    redaccion: oficial
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Inspección educativa
+    tags:
+    - inspeccion-educativa
+    - pga-inspeccion
+    - supervision
+    - avaluacio-docent
+    - comunitat-valenciana
+    path: autonómica/valencia/04_organizacion_escolar_y_funcionamiento/R17_9_2025_pla_general_actuacio_inspeccio_educacio_comunitat_valenciana.md
+  norm-val-r-2025-06-27-instruccions-organitzacio-centres:
+    id: norm-val-r-2025-06-27-instruccions-organitzacio-centres
+    codigo_sintetizado: R27_06_2025 Instruccions Organitzacio Funcionament Centres
+    titulo: Resolució de 27 de juny de 2025, de la Secretaria Autonòmica d'Educació,
+      per la qual es dicten instruccions per a l'organització i el funcionament dels
+      centres docents que imparteixen ensenyaments d'Educació Infantil, Primària,
+      Secundària Obligatòria i Batxillerat per al curs escolar 2025-2026 a la Comunitat
+      Valenciana.
+    jurisdiccion: Comunitat Valenciana
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-07-02'
+    estado: Vigente
+    redaccion: oficial
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Organización y funcionamiento
+    tags:
+    - organizacion-escolar
+    - funcionamiento-centros
+    - inicio-de-curso
+    - horarios-y-calendario
+    - comunitat-valenciana
+    path: autonómica/valencia/04_organizacion_escolar_y_funcionamiento/R27_6_2025_instruccions_organitzacio_funcionament_centres_comunitat_valenciana.md
   norm-val-o-8-2024:
     id: norm-val-o-8-2024
     codigo_sintetizado: O8_2024 Admision Alumnado
@@ -16075,6 +16387,49 @@ normas:
     - plan de actuacion personalizado
     - evaluacion sociopsicopedagogica
     path: autonómica/valencia/06_atencion_diversidad_y_orientacion/O20_2019_organizacion_respuesta_educativa_inclusion_alumnado.md
+  norm-val-r-2025-09-01-coordinacio-benestar-lopivi:
+    id: norm-val-r-2025-09-01-coordinacio-benestar-lopivi
+    codigo_sintetizado: R1_09_2025 Instruccions Coordinacio Benestar Proteccio Alumnat
+    titulo: Resolució d'1 de setembre de 2025, de la Direcció General d'Inclusió Educativa,
+      per la qual es dicten instruccions per a la designació i funcions de la persona
+      coordinadora de benestar i protecció de l'alumnat en compliment de la Llei Orgànica
+      8/2021 (LOPIVI) a la Comunitat Valenciana.
+    jurisdiccion: Comunitat Valenciana
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-09-05'
+    estado: Vigente
+    redaccion: oficial
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: Bienestar y protección del menor
+    tags:
+    - lopivi
+    - benestar-escolar
+    - proteccio-alumnat
+    - protocols-convivencia
+    - comunitat-valenciana
+    path: autonómica/valencia/07_convivencia_bienestar_y_protocolos/R1_9_2025_instruccions_coordinacio_benestar_proteccio_alumnat_comunitat_valenciana.md
+  norm-val-r-2026-09-05-fase-practiques-docents:
+    id: norm-val-r-2026-09-05-fase-practiques-docents
+    codigo_sintetizado: R5_09_2026 Regulacio Fase Practiques Cossos Docents
+    titulo: Resolució de 5 de setembre de 2026, de la Direcció General de Personal
+      Docent, per la qual es regula la fase de pràctiques dels aspirants seleccionats
+      en els procediments selectius d'ingrés als cossos docents a la Comunitat Valenciana.
+    jurisdiccion: Comunitat Valenciana
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-10'
+    estado: Vigente
+    redaccion: oficial
+    categoria_canonica: 08_personal_docente
+    subcategoria: Selección e ingreso
+    tags:
+    - fase-de-practicas
+    - oposiciones
+    - profesorado
+    - evaluacion-docente
+    - comunitat-valenciana
+    path: autonómica/valencia/08_personal_docente/R5_9_2026_regulacio_fase_practiques_cossos_docents_comunitat_valenciana.md
   norm-es-ce-1978:
     id: norm-es-ce-1978
     codigo_sintetizado: CE_1978 Constitucion Espanola
@@ -49604,6 +49959,21 @@ relaciones_grafo:
 - origen: norm-rio-o-18-2-2011
   tipo: desarrolla
   destino: norm-es-lo-2-2006
+- origen: norm-rio-r-2025-09-29-plan-actuacion-inspeccion
+  tipo: desarrolla
+  destino: norm-es-lo-2-2006
+- origen: norm-rio-r-2025-09-29-plan-actuacion-inspeccion
+  tipo: fundamentado_en
+  destino: norm-rio-d-53-2023
+- origen: norm-rio-r-2025-09-29-plan-actuacion-inspeccion
+  tipo: fundamentado_en
+  destino: norm-rio-l-2-2011
+- origen: norm-rio-r-2025-06-04-calendario-instrucciones-curso
+  tipo: desarrolla
+  destino: norm-rio-o-2011-02-18-modificacion-jornada-escolar
+- origen: norm-rio-r-2025-06-04-calendario-instrucciones-curso
+  tipo: fundamentado_en
+  destino: norm-es-lo-2-2006
 - origen: norm-rio-d-24-2021
   tipo: desarrolla
   destino: norm-es-lo-2-2006
@@ -49628,12 +49998,24 @@ relaciones_grafo:
 - origen: norm-rio-d-4-2009
   tipo: fundamentado_en
   destino: norm-rio-l-2-2011
+- origen: norm-rio-r-2025-09-01-bienestar-lopivi
+  tipo: desarrolla
+  destino: norm-es-lo-8-2021
+- origen: norm-rio-r-2025-09-01-bienestar-lopivi
+  tipo: fundamentado_en
+  destino: norm-rio-d-4-2009
 - origen: norm-rio-l-2-2011
   tipo: desarrolla
   destino: norm-es-lo-2-2006
 - origen: norm-rio-l-2-2011
   tipo: fundamentado_en
   destino: norm-es-constitucion-1978
+- origen: norm-rio-r-2026-09-01-fase-practicas
+  tipo: desarrolla
+  destino: norm-es-rd-276-2007
+- origen: norm-rio-r-2026-09-01-fase-practicas
+  tipo: fundamentado_en
+  destino: norm-es-lo-2-2006
 - origen: norm-mad-d248-2023
   tipo: desarrolla
   destino: norm-es-l-39-2015
@@ -54340,6 +54722,18 @@ relaciones_grafo:
 - origen: norm-mur-o-15-2-2023
   tipo: desarrolla
   destino: norm-es-lo-2-2006
+- origen: norm-mur-r-2025-09-24-plan-actuacion-inspeccion
+  tipo: desarrolla
+  destino: norm-es-lo-2-2006
+- origen: norm-mur-r-2025-09-24-plan-actuacion-inspeccion
+  tipo: fundamentado_en
+  destino: norm-mur-l-1-2013
+- origen: norm-mur-r-2025-05-30-calendario-instrucciones-curso
+  tipo: desarrolla
+  destino: norm-mur-o-2023-02-15-calendario-horario-jornada
+- origen: norm-mur-r-2025-05-30-calendario-instrucciones-curso
+  tipo: fundamentado_en
+  destino: norm-es-lo-2-2006
 - origen: norm-mur-d-359-2009
   tipo: desarrolla
   destino: norm-es-lo-2-2006
@@ -54355,12 +54749,27 @@ relaciones_grafo:
 - origen: norm-mur-l-7-2007
   tipo: fundamentado_en
   destino: norm-es-constitucion-1978
+- origen: norm-mur-r-2025-09-01-bienestar-lopivi
+  tipo: desarrolla
+  destino: norm-es-lo-8-2021
+- origen: norm-mur-r-2025-09-01-bienestar-lopivi
+  tipo: fundamentado_en
+  destino: norm-mur-d-16-2016
+- origen: norm-mur-r-2025-09-01-bienestar-lopivi
+  tipo: fundamentado_en
+  destino: norm-mur-d-359-2009
 - origen: norm-mur-l-1-2013
   tipo: desarrolla
   destino: norm-es-lo-2-2006
 - origen: norm-mur-l-1-2013
   tipo: fundamentado_en
   destino: norm-es-constitucion-1978
+- origen: norm-mur-r-2026-09-10-fase-practicas
+  tipo: desarrolla
+  destino: norm-es-rd-276-2007
+- origen: norm-mur-r-2026-09-10-fase-practicas
+  tipo: fundamentado_en
+  destino: norm-es-lo-2-2006
 - origen: norm-nav-df-245-2023
   tipo: fundamentado_en
   destino: norm-es-constitucion-1978
@@ -54415,6 +54824,18 @@ relaciones_grafo:
 - origen: norm-nav-of-53-2023
   tipo: desarrolla
   destino: norm-es-rd-217-2022
+- origen: norm-nav-r-2025-05-16-instrucciones-organizacion-centros
+  tipo: desarrolla
+  destino: norm-nav-df-24-1997
+- origen: norm-nav-r-2025-05-16-instrucciones-organizacion-centros
+  tipo: fundamentado_en
+  destino: norm-es-lo-2-2006
+- origen: norm-nav-r-2025-09-25-plan-actuacion-inspeccion
+  tipo: desarrolla
+  destino: norm-es-lo-2-2006
+- origen: norm-nav-r-2025-09-25-plan-actuacion-inspeccion
+  tipo: fundamentado_en
+  destino: norm-nav-df-245-2023
 - origen: norm-nav-df-33-2021
   tipo: desarrolla
   destino: norm-es-lo-2-2006
@@ -54430,6 +54851,18 @@ relaciones_grafo:
 - origen: norm-nav-df-47-2010
   tipo: fundamentado_en
   destino: norm-es-constitucion-1978
+- origen: norm-nav-r-2025-09-01-bienestar-lopivi
+  tipo: desarrolla
+  destino: norm-es-lo-8-2021
+- origen: norm-nav-r-2025-09-01-bienestar-lopivi
+  tipo: fundamentado_en
+  destino: norm-nav-df-47-2010
+- origen: norm-nav-r-2026-08-26-fase-practicas
+  tipo: desarrolla
+  destino: norm-es-rd-276-2007
+- origen: norm-nav-r-2026-08-26-fase-practicas
+  tipo: fundamentado_en
+  destino: norm-es-lo-2-2006
 - origen: norm-pva-d75-2023
   tipo: desarrolla
   destino: norm-es-lo2-2006
@@ -54514,6 +54947,27 @@ relaciones_grafo:
   titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
   descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos de
     la etapa
+- origen: norm-val-r-2025-09-17-pla-general-inspeccio
+  tipo: desarrolla
+  destino: norm-es-lo-2-2006
+- origen: norm-val-r-2025-09-17-pla-general-inspeccio
+  tipo: fundamentado_en
+  destino: norm-val-d-252-2019
+- origen: norm-val-r-2025-09-17-pla-general-inspeccio
+  tipo: fundamentado_en
+  destino: norm-val-d-253-2019
+- origen: norm-val-r-2025-06-27-instruccions-organitzacio-centres
+  tipo: desarrolla
+  destino: norm-val-d-252-2019
+- origen: norm-val-r-2025-06-27-instruccions-organitzacio-centres
+  tipo: desarrolla
+  destino: norm-val-d-253-2019
+- origen: norm-val-r-2025-06-27-instruccions-organitzacio-centres
+  tipo: fundamentado_en
+  destino: norm-es-lo-2-2006
+- origen: norm-val-r-2025-06-27-instruccions-organitzacio-centres
+  tipo: fundamentado_en
+  destino: norm-val-l-1-2024
 - origen: norm-val-o-8-2024
   tipo: desarrolla
   destino: norm-es-lo-2-2006
@@ -54527,6 +54981,21 @@ relaciones_grafo:
   tipo: desarrolla
   destino: norm-val-d-104-2018
 - origen: norm-val-d-72-2021
+  tipo: fundamentado_en
+  destino: norm-es-lo-2-2006
+- origen: norm-val-r-2025-09-01-coordinacio-benestar-lopivi
+  tipo: desarrolla
+  destino: norm-es-lo-8-2021
+- origen: norm-val-r-2025-09-01-coordinacio-benestar-lopivi
+  tipo: fundamentado_en
+  destino: norm-val-d-104-2018
+- origen: norm-val-r-2025-09-01-coordinacio-benestar-lopivi
+  tipo: fundamentado_en
+  destino: norm-val-d-72-2021
+- origen: norm-val-r-2026-09-05-fase-practiques-docents
+  tipo: desarrolla
+  destino: norm-es-rd-276-2007
+- origen: norm-val-r-2026-09-05-fase-practiques-docents
   tipo: fundamentado_en
   destino: norm-es-lo-2-2006
 - origen: norm-es-ce-1978
