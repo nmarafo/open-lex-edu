@@ -1,5 +1,5 @@
 version: '1.0'
-total_normas: 864
+total_normas: 880
 normas:
   norm-and-d154-2022:
     id: norm-and-d154-2022
@@ -10192,6 +10192,53 @@ normas:
     - titulacion
     - lomloe
     path: autonómica/castilla_la_mancha/03_ordenacion_curricular_y_ensenanzas/O187_2022_regulacion_evaluacion_bachillerato.md
+  norm-clm-r16-7-2024:
+    id: norm-clm-r16-7-2024
+    codigo_sintetizado: R16_07_2024 Plan General de Actuacion y Formacion de la Inspeccion
+      de Educacion Castilla-La Mancha
+    titulo: Resolución de 16 de julio de 2024, de la Viceconsejería de Educación,
+      Universidades e Investigación, por la que se aprueba el Plan General de Actuación
+      y Formación de la Inspección de Educación de Castilla-La Mancha para los cursos
+      2024/2025, 2025/2026 y 2026/2027
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2024-07-24'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: inspeccion_educativa
+    tags:
+    - inspeccion educativa
+    - plan general de actuacion
+    - supervision centros
+    - formacion inspectora
+    - Castilla-La Mancha
+    path: autonómica/castilla_la_mancha/04_organizacion_escolar_y_funcionamiento/R16_7_2024_plan_general_actuacion_formacion_inspeccion_castilla_la_mancha.md
+  norm-clm-r1-9-2025:
+    id: norm-clm-r1-9-2025
+    codigo_sintetizado: R01_09_2025 Instrucciones organizacion y funcionamiento centros
+      Castilla-La Mancha
+    titulo: Resolución de 1 de septiembre de 2025, de la Dirección General de Innovación
+      Educativa y Centros, por la que se dictan instrucciones de organización y funcionamiento
+      para el desarrollo del curso escolar en los centros docentes públicos de Castilla-La
+      Mancha
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-09-08'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: organizacion_centros
+    tags:
+    - inicio de curso
+    - organizacion escolar
+    - PGA
+    - jornada escolar
+    - horarios
+    - Castilla-La Mancha
+    path: autonómica/castilla_la_mancha/04_organizacion_escolar_y_funcionamiento/R1_9_2025_instrucciones_organizacion_funcionamiento_centros_castilla_la_mancha.md
   norm-clm-o-12-2022:
     id: norm-clm-o-12-2022
     codigo_sintetizado: O12_2022 Admision Alumnado
@@ -10255,6 +10302,30 @@ normas:
     - equipos de orientacion
     - castilla-la mancha
     path: autonómica/castilla_la_mancha/06_atencion_diversidad_y_orientacion/D92_2022_organizacion_orientacion_academica_educativa_profesional.md
+  norm-clm-r1-9-2025-bienestar:
+    id: norm-clm-r1-9-2025-bienestar
+    codigo_sintetizado: R01_09_2025 Coordinacion de bienestar y proteccion del menor
+      Castilla-La Mancha
+    titulo: Resolución de 1 de septiembre de 2025, de la Dirección General de Inclusión
+      Educativa y Programas, por la que se dictan instrucciones sobre la figura del
+      coordinador o coordinadora de bienestar y protección del alumnado en los centros
+      educativos de Castilla-La Mancha
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-09-08'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: bienestar_proteccion_infantil
+    tags:
+    - coordinador de bienestar
+    - LOPIVI
+    - convivencia escolar
+    - proteccion de menores
+    - protocolos
+    - Castilla-La Mancha
+    path: autonómica/castilla_la_mancha/07_convivencia_bienestar_y_protocolos/R1_9_2025_instrucciones_coordinacion_bienestar_proteccion_menor_castilla_la_mancha.md
   norm-clm-l-3-2012:
     id: norm-clm-l-3-2012
     codigo_sintetizado: L3_2012 Autoridad del Profesorado
@@ -10273,6 +10344,30 @@ normas:
     - derechos y deberes
     - castilla-la mancha
     path: autonómica/castilla_la_mancha/08_personal_docente/L3_2012_autoridad_profesorado.md
+  norm-clm-r27-8-2026:
+    id: norm-clm-r27-8-2026
+    codigo_sintetizado: R27_08_2026 Regulacion fase de practicas cuerpos docentes
+      Castilla-La Mancha
+    titulo: Resolución de 27 de agosto de 2026, de la Dirección General de Recursos
+      Humanos, por la que se regula la fase de prácticas de las personas aspirantes
+      seleccionadas en los procedimientos selectivos para ingreso en los cuerpos docentes
+      de Castilla-La Mancha
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-08-31'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: fase_practicas
+    tags:
+    - fase de practicas
+    - cuerpos docentes
+    - ingreso funcion publica
+    - tutoria
+    - evaluacion
+    - Castilla-La Mancha
+    path: autonómica/castilla_la_mancha/08_personal_docente/R27_8_2026_regulacion_fase_practicas_cuerpos_docentes_castilla_la_mancha.md
   norm-cyl-d-14-2022:
     id: norm-cyl-d-14-2022
     codigo_sintetizado: D14_2022 Estructura Organica Consejeria Educacion
@@ -10469,6 +10564,53 @@ normas:
     - titulacion
     - lomloe
     path: autonómica/castilla_y_león/03_ordenacion_curricular_y_ensenanzas/O425_2024_desarrollo_evaluacion_promocion_titulacion_bachillerato.md
+  norm-cyl-r18-9-2025:
+    id: norm-cyl-r18-9-2025
+    codigo_sintetizado: R18_09_2025 Directrices planes actividades Inspeccion Educativa
+      Castilla y Leon
+    titulo: Resolución de 18 de septiembre de 2025, de la Secretaría General de la
+      Consejería de Educación, por la que se establecen las directrices para la elaboración
+      de los planes anuales de actividades de las Áreas de Inspección Educativa y
+      el plan de formación específica de la Inspección Educativa en Castilla y León
+    jurisdiccion: Castilla y León
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-09-29'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: inspeccion_educativa
+    tags:
+    - inspeccion educativa
+    - directrices anuales
+    - supervision centros
+    - formacion inspectora
+    - Castilla y Leon
+    path: autonómica/castilla_y_león/04_organizacion_escolar_y_funcionamiento/R18_9_2025_directrices_planes_actividades_inspeccion_castilla_leon.md
+  norm-cyl-r28-5-2025:
+    id: norm-cyl-r28-5-2025
+    codigo_sintetizado: R28_05_2025 Instrucciones organizacion y funcionamiento centros
+      Castilla y Leon
+    titulo: Resolución de 28 de mayo de 2025, de la Dirección General de Centros e
+      Infraestructuras, por la que se dictan instrucciones para el inicio de curso
+      y funcionamiento de los centros docentes sostenidos con fondos públicos de Castilla
+      y León
+    jurisdiccion: Castilla y León
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-06-05'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: organizacion_centros
+    tags:
+    - inicio de curso
+    - organizacion escolar
+    - calendario lectivo
+    - PGA
+    - jornada escolar
+    - Castilla y Leon
+    path: autonómica/castilla_y_león/04_organizacion_escolar_y_funcionamiento/R28_5_2025_instrucciones_organizacion_funcionamiento_centros_castilla_leon.md
   norm-cyl-o-70-2019:
     id: norm-cyl-o-70-2019
     codigo_sintetizado: O70_2019 Admision Alumnado
@@ -10514,6 +10656,30 @@ normas:
     - disciplina escolar
     - castilla y leon
     path: autonómica/castilla_y_león/07_convivencia_bienestar_y_protocolos/D51_2007_derechos_deberes_alumnos_normas_convivencia_disciplina.md
+  norm-cyl-r1-9-2025:
+    id: norm-cyl-r1-9-2025
+    codigo_sintetizado: R01_09_2025 Coordinacion de bienestar y proteccion del alumnado
+      en Castilla y Leon
+    titulo: Resolución de 1 de septiembre de 2025, de la Dirección General de Innovación
+      y Formación del Profesorado, por la que se dictan instrucciones sobre la figura
+      del coordinador o coordinadora de bienestar y protección del alumnado en centros
+      docentes de Castilla y León
+    jurisdiccion: Castilla y León
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-09-05'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: bienestar_proteccion_infantil
+    tags:
+    - coordinador de bienestar
+    - LOPIVI
+    - convivencia escolar
+    - proteccion de menores
+    - protocolos
+    - Castilla y Leon
+    path: autonómica/castilla_y_león/07_convivencia_bienestar_y_protocolos/R1_9_2025_instrucciones_coordinacion_bienestar_proteccion_alumnado_castilla_leon.md
   norm-cyl-l-3-2014:
     id: norm-cyl-l-3-2014
     codigo_sintetizado: L3_2014 Autoridad del Profesorado
@@ -10531,6 +10697,30 @@ normas:
     - personal docente
     - castilla y leon
     path: autonómica/castilla_y_león/08_personal_docente/L3_2014_autoridad_profesorado.md
+  norm-cyl-r28-7-2026:
+    id: norm-cyl-r28-7-2026
+    codigo_sintetizado: R28_07_2026 Regulacion fase de practicas cuerpos docentes
+      Castilla y Leon
+    titulo: Resolución de 28 de julio de 2026, de la Dirección General de Recursos
+      Humanos, por la que se regula la fase de prácticas de las personas aspirantes
+      seleccionadas en los procedimientos selectivos para ingreso a los cuerpos docentes
+      en Castilla y León
+    jurisdiccion: Castilla y León
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-08-05'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: fase_practicas
+    tags:
+    - fase de practicas
+    - cuerpos docentes
+    - ingreso funcion publica
+    - tutoria
+    - evaluacion
+    - Castilla y Leon
+    path: autonómica/castilla_y_león/08_personal_docente/R28_7_2026_regulacion_fase_practicas_cuerpos_docentes_castilla_leon.md
   norm-cat-d59-2022:
     id: norm-cat-d59-2022
     codigo_sintetizado: D 59/2022
@@ -10971,6 +11161,51 @@ normas:
     - educacion primaria
     - organizacion
     path: autonómica/extremadura/04_organizacion_escolar_y_funcionamiento/O17_6_2011_regulacion_horarios_centros_jornada_escolar.md
+  norm-ext-r10-6-2025:
+    id: norm-ext-r10-6-2025
+    codigo_sintetizado: R10_06_2025 Calendario escolar e instrucciones de organizacion
+      en Extremadura
+    titulo: Resolución de 10 de junio de 2025, de la Secretaría General de Educación
+      y Formación Profesional, por la que se aprueba el calendario escolar y se dictan
+      instrucciones de organización para el curso escolar en la Comunidad Autónoma
+      de Extremadura
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-06-12'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: calendario_escolar
+    tags:
+    - calendario escolar
+    - inicio de curso
+    - organizacion escolar
+    - jornada lectiva
+    - Extremadura
+    path: autonómica/extremadura/04_organizacion_escolar_y_funcionamiento/R10_6_2025_calendario_escolar_instrucciones_organizacion_extremadura.md
+  norm-ext-r18-10-2024:
+    id: norm-ext-r18-10-2024
+    codigo_sintetizado: R18_10_2024 Plan General de Actuacion de la Inspeccion de
+      Educacion de Extremadura
+    titulo: Resolución de 18 de octubre de 2024, de la Secretaría General de Educación
+      y Formación Profesional, por la que se aprueba el Plan General de Actuación
+      de la Inspección de Educación de Extremadura
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2024-10-29'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: inspeccion_educativa
+    tags:
+    - inspeccion educativa
+    - plan general de actuacion
+    - supervision centros
+    - evaluacion educativa
+    - Extremadura
+    path: autonómica/extremadura/04_organizacion_escolar_y_funcionamiento/R18_10_2024_plan_general_actuacion_inspeccion_educacion_extremadura.md
   norm-ext-d-128-2021:
     id: norm-ext-d-128-2021
     codigo_sintetizado: D128_2021 Admision del Alumnado
@@ -11077,6 +11312,54 @@ normas:
     - disciplina
     - extremadura
     path: autonómica/extremadura/07_convivencia_bienestar_y_protocolos/D50_2007_derechos_deberes_alumnado_normas_convivencia.md
+  norm-ext-r1-9-2025:
+    id: norm-ext-r1-9-2025
+    codigo_sintetizado: R01_09_2025 Coordinacion de bienestar y proteccion del alumnado
+      Extremadura
+    titulo: Resolución de 1 de septiembre de 2025, de la Secretaría General de Educación
+      y Formación Profesional, por la que se dictan instrucciones sobre la figura
+      del coordinador o coordinadora de bienestar y protección del alumnado en los
+      centros educativos de Extremadura
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-09-05'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: bienestar_proteccion_infantil
+    tags:
+    - coordinador de bienestar
+    - LOPIVI
+    - convivencia escolar
+    - proteccion de menores
+    - protocolos
+    - Extremadura
+    path: autonómica/extremadura/07_convivencia_bienestar_y_protocolos/R1_9_2025_instrucciones_coordinacion_bienestar_proteccion_alumnado_extremadura.md
+  norm-ext-r29-8-2025:
+    id: norm-ext-r29-8-2025
+    codigo_sintetizado: R29_08_2025 Regulacion fase de practicas cuerpos docentes
+      Extremadura
+    titulo: Resolución de 29 de agosto de 2025, de la Dirección General de Personal
+      Docente, por la que se regula la fase de prácticas de las personas aspirantes
+      seleccionadas en los procedimientos selectivos para ingreso en los cuerpos docentes
+      en Extremadura
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-09-04'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: fase_practicas
+    tags:
+    - fase de practicas
+    - cuerpos docentes
+    - ingreso funcion publica
+    - tutoria
+    - evaluacion
+    - Extremadura
+    path: autonómica/extremadura/08_personal_docente/R29_8_2025_regulacion_fase_practicas_cuerpos_docentes_extremadura.md
   norm-gal-d-138-2024:
     id: norm-gal-d-138-2024
     codigo_sintetizado: D138_2024 Estrutura Organica Conselleria Educacion
@@ -11245,6 +11528,51 @@ normas:
     - titulacion
     - lomloe
     path: autonómica/galicia/03_ordenacion_curricular_y_ensenanzas/O26_5_2023_desenvolvemento_curriculo_regulacion_avaliacion_secundaria_obrigatoria.md
+  norm-gal-r16-1-2026:
+    id: norm-gal-r16-1-2026
+    codigo_sintetizado: R16_01_2026 Plan xeral da Inspeccion Educativa de Galicia
+    titulo: Resolución do 16 de xaneiro de 2026, da Dirección Xeral de Ordenación
+      e Innovación Educativa, pola que se establece o Plan xeral da Inspección Educativa
+      para o curso 2025/2026 e 2026/2027 en Galicia
+    jurisdiccion: Galicia
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-01-26'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: inspeccion_educativa
+    tags:
+    - inspeccion educativa
+    - plan xeral
+    - supervision centros
+    - avaliacion educativa
+    - Galicia
+    path: autonómica/galicia/04_organizacion_escolar_y_funcionamiento/R16_1_2026_plan_xeral_inspeccion_educativa_galicia.md
+  norm-gal-r1-9-2025:
+    id: norm-gal-r1-9-2025
+    codigo_sintetizado: R01_09_2025 Instrucciones organizacion y funcionamiento centros
+      Galicia
+    titulo: Resolución do 1 de setembro de 2025, da Dirección Xeral de Ordenación
+      e Innovación Educativa, pola que se ditan instrucións para o desenvolvemento
+      do curso escolar e organización dos centros docentes sostidos con fondos públicos
+      na Comunidade Autónoma de Galicia
+    jurisdiccion: Galicia
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-09-08'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: organizacion_centros
+    tags:
+    - inicio de curso
+    - organizacion escolar
+    - PGA
+    - xornada escolar
+    - horarios
+    - Galicia
+    path: autonómica/galicia/04_organizacion_escolar_y_funcionamiento/R1_9_2025_instrucciones_organizacion_funcionamiento_centros_galicia.md
   norm-gal-d-13-2022:
     id: norm-gal-d-13-2022
     codigo_sintetizado: D13_2022 Admision de Alumnado
@@ -11353,6 +11681,51 @@ normas:
     - comunidad educativa
     - galicia
     path: autonómica/galicia/07_convivencia_bienestar_y_protocolos/L4_2011_convivencia_participacion_comunidad_educativa.md
+  norm-gal-r1-9-2025-bienestar:
+    id: norm-gal-r1-9-2025-bienestar
+    codigo_sintetizado: R01_09_2025 Coordinacion de benestar e proteccion do alumnado
+      en Galicia
+    titulo: Resolución do 1 de setembro de 2025, da Dirección Xeral de Centros e Recursos
+      Humanos, pola que se ditan instrucións sobre a figura do coordinador ou coordinadora
+      de benestar e protección do alumnado nos centros educativos de Galicia
+    jurisdiccion: Galicia
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-09-08'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: bienestar_proteccion_infantil
+    tags:
+    - coordinador de benestar
+    - LOPIVI
+    - convivencia escolar
+    - proteccion de menores
+    - protocolos
+    - Galicia
+    path: autonómica/galicia/07_convivencia_bienestar_y_protocolos/R1_9_2025_instrucciones_coordinacion_bienestar_proteccion_alumnado_galicia.md
+  norm-gal-r31-7-2026:
+    id: norm-gal-r31-7-2026
+    codigo_sintetizado: R31_07_2026 Regulacion fase de practicas corpos docentes Galicia
+    titulo: Resolución do 31 de xullo de 2026, da Dirección Xeral de Centros e Recursos
+      Humanos, pola que se regula a fase de prácticas das persoas aspirantes seleccionadas
+      nos procedementos selectivos de ingreso aos corpos docentes en Galicia
+    jurisdiccion: Galicia
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-08-10'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: fase_practicas
+    tags:
+    - fase de practicas
+    - corpos docentes
+    - ingreso funcion publica
+    - tutoria
+    - avaliacion
+    - Galicia
+    path: autonómica/galicia/08_personal_docente/R31_7_2026_regulacion_fase_practicas_cuerpos_docentes_galicia.md
   norm-rio-d-53-2023:
     id: norm-rio-d-53-2023
     codigo_sintetizado: D53_2023 Estructura Organica Consejeria Educacion Empleo
@@ -48865,6 +49238,12 @@ relaciones_grafo:
 - origen: norm-clm-o-187-2022
   tipo: desarrolla
   destino: norm-es-rd-243-2022
+- origen: norm-clm-r16-7-2024
+  tipo: fundamentado_en
+  destino: norm-clm-l-7-2010
+- origen: norm-clm-r1-9-2025
+  tipo: fundamentado_en
+  destino: norm-clm-l-7-2010
 - origen: norm-clm-o-12-2022
   tipo: desarrolla
   destino: norm-clm-l-7-2010
@@ -48883,9 +49262,18 @@ relaciones_grafo:
 - origen: norm-clm-d-92-2022
   tipo: fundamentado_en
   destino: norm-clm-l-7-2010
+- origen: norm-clm-r1-9-2025-bienestar
+  tipo: desarrolla
+  destino: norm-es-lo-8-2021
+- origen: norm-clm-r1-9-2025-bienestar
+  tipo: fundamentado_en
+  destino: norm-clm-l-7-2010
 - origen: norm-clm-l-3-2012
   tipo: fundamentado_en
   destino: norm-clm-l-7-2010
+- origen: norm-clm-r27-8-2026
+  tipo: fundamentado_en
+  destino: norm-es-rd-276-2007
 - origen: norm-cyl-d-14-2022
   tipo: fundamentado_en
   destino: norm-es-constitucion-1978
@@ -48937,15 +49325,30 @@ relaciones_grafo:
 - origen: norm-cyl-o-425-2024
   tipo: desarrolla
   destino: norm-es-rd-243-2022
+- origen: norm-cyl-r18-9-2025
+  tipo: fundamentado_en
+  destino: norm-cyl-d-14-2022
+- origen: norm-cyl-r28-5-2025
+  tipo: fundamentado_en
+  destino: norm-cyl-d-14-2022
 - origen: norm-cyl-o-70-2019
   tipo: desarrolla
   destino: norm-es-lo-2-2006
 - origen: norm-cyl-d-51-2007
   tipo: desarrolla
   destino: norm-es-lo-2-2006
+- origen: norm-cyl-r1-9-2025
+  tipo: desarrolla
+  destino: norm-es-lo-8-2021
+- origen: norm-cyl-r1-9-2025
+  tipo: fundamentado_en
+  destino: norm-cyl-d-51-2007
 - origen: norm-cyl-l-3-2014
   tipo: desarrolla
   destino: norm-es-lo-2-2006
+- origen: norm-cyl-r28-7-2026
+  tipo: fundamentado_en
+  destino: norm-es-rd-276-2007
 - origen: norm-cat-d171-2022
   tipo: desarrolla
   destino: norm-es-lo2-2006
@@ -49042,6 +49445,12 @@ relaciones_grafo:
 - origen: norm-ext-o-17-6-2011
   tipo: desarrolla
   destino: norm-ext-l-4-2011
+- origen: norm-ext-r10-6-2025
+  tipo: fundamentado_en
+  destino: norm-ext-d-237-2023
+- origen: norm-ext-r18-10-2024
+  tipo: fundamentado_en
+  destino: norm-ext-d-237-2023
 - origen: norm-ext-d-128-2021
   tipo: desarrolla
   destino: norm-es-lo-2-2006
@@ -49069,6 +49478,15 @@ relaciones_grafo:
 - origen: norm-ext-d-50-2007
   tipo: desarrolla
   destino: norm-es-lo-2-2006
+- origen: norm-ext-r1-9-2025
+  tipo: desarrolla
+  destino: norm-es-lo-8-2021
+- origen: norm-ext-r1-9-2025
+  tipo: fundamentado_en
+  destino: norm-ext-d-50-2007
+- origen: norm-ext-r29-8-2025
+  tipo: fundamentado_en
+  destino: norm-es-rd-276-2007
 - origen: norm-gal-d-138-2024
   tipo: fundamentado_en
   destino: norm-es-constitucion-1978
@@ -49114,6 +49532,12 @@ relaciones_grafo:
 - origen: norm-gal-o-26-5-2023-eso
   tipo: desarrolla
   destino: norm-es-rd-217-2022
+- origen: norm-gal-r16-1-2026
+  tipo: fundamentado_en
+  destino: norm-gal-d-138-2024
+- origen: norm-gal-r1-9-2025
+  tipo: fundamentado_en
+  destino: norm-gal-d-138-2024
 - origen: norm-gal-d-13-2022
   tipo: desarrolla
   destino: norm-es-lo-2-2006
@@ -49135,6 +49559,15 @@ relaciones_grafo:
 - origen: norm-gal-l-4-2011
   tipo: fundamentado_en
   destino: norm-es-constitucion-1978
+- origen: norm-gal-r1-9-2025-bienestar
+  tipo: desarrolla
+  destino: norm-es-lo-8-2021
+- origen: norm-gal-r1-9-2025-bienestar
+  tipo: fundamentado_en
+  destino: norm-gal-l-4-2011
+- origen: norm-gal-r31-7-2026
+  tipo: fundamentado_en
+  destino: norm-es-rd-276-2007
 - origen: norm-rio-d-53-2023
   tipo: fundamentado_en
   destino: norm-es-constitucion-1978
