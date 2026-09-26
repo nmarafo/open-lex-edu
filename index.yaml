@@ -1,5 +1,5 @@
 version: '1.0'
-total_normas: 912
+total_normas: 922
 normas:
   norm-and-d154-2022:
     id: norm-and-d154-2022
@@ -10361,6 +10361,27 @@ normas:
     - titulacion
     - lomloe
     path: autonómica/castilla_la_mancha/03_ordenacion_curricular_y_ensenanzas/O187_2022_regulacion_evaluacion_bachillerato.md
+  norm-clm-d45-2026:
+    id: norm-clm-d45-2026
+    codigo_sintetizado: D45/2026
+    titulo: Decreto 45/2026, de 1 de septiembre, por el que se regula la organización
+      y el funcionamiento de la Inspección de Educación en la Comunidad Autónoma de
+      Castilla-La Mancha
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2026-09-07'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: inspeccion_educativa
+    tags:
+    - inspeccion-educativa
+    - organizacion-escolar
+    - supervision-docente
+    - plan-actuacion
+    - Castilla-La Mancha
+    path: autonómica/castilla_la_mancha/04_organizacion_escolar_y_funcionamiento/D45_2026_organizacion_funcionamiento_inspeccion_educacion.md
   norm-clm-r16-7-2024:
     id: norm-clm-r16-7-2024
     codigo_sintetizado: R16_07_2024 Plan General de Actuacion y Formacion de la Inspeccion
@@ -10408,6 +10429,27 @@ normas:
     - horarios
     - Castilla-La Mancha
     path: autonómica/castilla_la_mancha/04_organizacion_escolar_y_funcionamiento/R1_9_2025_instrucciones_organizacion_funcionamiento_centros_castilla_la_mancha.md
+  norm-clm-d126-2021:
+    id: norm-clm-d126-2021
+    codigo_sintetizado: D126/2021
+    titulo: Decreto 126/2021, de 28 de diciembre, por el que se regula la admisión
+      del alumnado en centros docentes no universitarios sostenidos con fondos públicos
+      de la Comunidad Autónoma de Castilla-La Mancha
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2022-01-10'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: admision_alumnado
+    tags:
+    - admision-alumnado
+    - escolarizacion
+    - centros-sostenidos-fondos-publicos
+    - baremacion
+    - Castilla-La Mancha
+    path: autonómica/castilla_la_mancha/05_alumnado_y_servicios_escolares/D126_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md
   norm-clm-o-12-2022:
     id: norm-clm-o-12-2022
     codigo_sintetizado: O12_2022 Admision Alumnado
@@ -10471,6 +10513,26 @@ normas:
     - equipos de orientacion
     - castilla-la mancha
     path: autonómica/castilla_la_mancha/06_atencion_diversidad_y_orientacion/D92_2022_organizacion_orientacion_academica_educativa_profesional.md
+  norm-clm-d3-2008:
+    id: norm-clm-d3-2008
+    codigo_sintetizado: D3/2008
+    titulo: Decreto 3/2008, de 8 de enero, de la convivencia escolar en Castilla-La
+      Mancha
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2008-01-11'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: convivencia_escolar
+    tags:
+    - convivencia-escolar
+    - mediacion-escolar
+    - medidas-correctoras
+    - derechos-deberes
+    - Castilla-La Mancha
+    path: autonómica/castilla_la_mancha/07_convivencia_bienestar_y_protocolos/D3_2008_convivencia_escolar.md
   norm-clm-r1-9-2025-bienestar:
     id: norm-clm-r1-9-2025-bienestar
     codigo_sintetizado: R01_09_2025 Coordinacion de bienestar y proteccion del menor
@@ -10733,6 +10795,26 @@ normas:
     - titulacion
     - lomloe
     path: autonómica/castilla_y_león/03_ordenacion_curricular_y_ensenanzas/O425_2024_desarrollo_evaluacion_promocion_titulacion_bachillerato.md
+  norm-cyl-d92-2004:
+    id: norm-cyl-d92-2004
+    codigo_sintetizado: D92/2004
+    titulo: Decreto 92/2004, de 29 de julio, por el que se regula la Inspección Educativa
+      en Castilla y León
+    jurisdiccion: Castilla y León
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2004-08-03'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: inspeccion_educativa
+    tags:
+    - inspeccion-educativa
+    - organizacion-escolar
+    - supervision-docente
+    - evaluacion
+    - Castilla y Leon
+    path: autonómica/castilla_y_león/04_organizacion_escolar_y_funcionamiento/D92_2004_regulacion_inspeccion_educativa.md
   norm-cyl-r18-9-2025:
     id: norm-cyl-r18-9-2025
     codigo_sintetizado: R18_09_2025 Directrices planes actividades Inspeccion Educativa
@@ -10780,6 +10862,27 @@ normas:
     - jornada escolar
     - Castilla y Leon
     path: autonómica/castilla_y_león/04_organizacion_escolar_y_funcionamiento/R28_5_2025_instrucciones_organizacion_funcionamiento_centros_castilla_leon.md
+  norm-cyl-d52-2018:
+    id: norm-cyl-d52-2018
+    codigo_sintetizado: D52/2018
+    titulo: Decreto 52/2018, de 27 de diciembre, por el que se regula la admisión
+      del alumnado en centros docentes sostenidos con fondos públicos de la Comunidad
+      de Castilla y León
+    jurisdiccion: Castilla y León
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2018-12-28'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: admision_alumnado
+    tags:
+    - admision-alumnado
+    - escolarizacion
+    - centros-sostenidos-fondos-publicos
+    - baremacion
+    - Castilla y Leon
+    path: autonómica/castilla_y_león/05_alumnado_y_servicios_escolares/D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md
   norm-cyl-o-70-2019:
     id: norm-cyl-o-70-2019
     codigo_sintetizado: O70_2019 Admision Alumnado
@@ -10948,6 +11051,26 @@ normas:
     - cataluña
     - dirección escolar
     path: autonómica/cataluña/02_gestion_y_administracion_centros/D102_2010_autonomia_centros_educativos.md
+  norm-cat-d155-2010:
+    id: norm-cat-d155-2010
+    codigo_sintetizado: D155/2010
+    titulo: Decret 155/2010, de 2 de novembre, de la direcció dels centres educatius
+      públics i del personal directiu professional docent
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Decret
+    fecha_publicacion: '2010-11-11'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: direccio_centres
+    tags:
+    - direccio-centres
+    - personal-directiu
+    - funcio-directiva
+    - autonomia-centres
+    - Catalunya
+    path: autonómica/cataluña/02_gestion_y_administracion_centros/D155_2010_direccio_centres_educatius_publics_personal_directiu.md
   norm-cat-d171-2022:
     id: norm-cat-d171-2022
     codigo_sintetizado: D171_2022
@@ -11069,6 +11192,25 @@ normas:
     - titulacio
     - lomloe
     path: autonómica/cataluña/03_ordenacion_curricular_y_ensenanzas/O217_2017_procediment_documents_avaluacio_batxillerat.md
+  norm-cat-d12-2021:
+    id: norm-cat-d12-2021
+    codigo_sintetizado: D12/2021
+    titulo: Decret 12/2021, de 2 de març, de la Inspecció d'Educació
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Decret
+    fecha_publicacion: '2021-03-04'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: inspeccio_educativa
+    tags:
+    - inspeccio-educativa
+    - organizacio-escolar
+    - supervisio
+    - acompanyament
+    - Catalunya
+    path: autonómica/cataluña/04_organizacion_escolar_y_funcionamiento/D12_2021_inspeccio_educacio.md
   norm-cat-o-113-2022:
     id: norm-cat-o-113-2022
     codigo_sintetizado: O113_2022 Calendari i Jornada Escolar
@@ -11192,6 +11334,26 @@ normas:
     - escola inclusiva
     - suports
     path: autonómica/cataluña/06_atencion_diversidad_y_orientacion/O274_2012_atencio_educativa_alumnat_necessitats_especifiques_suport.md
+  norm-cat-d279-2006:
+    id: norm-cat-d279-2006
+    codigo_sintetizado: D279/2006
+    titulo: Decret 279/2006, de 4 de juliol, sobre drets i deures de l'alumnat i regulació
+      de la convivència en els centres educatius no universitaris de Catalunya
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Decret
+    fecha_publicacion: '2006-07-06'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: drets_deures_convivencia
+    tags:
+    - drets-deures-alumnat
+    - convivencia-escolar
+    - mediacio-escolar
+    - regim-disciplinari
+    - Catalunya
+    path: autonómica/cataluña/07_convivencia_bienestar_y_protocolos/D279_2006_drets_deures_alumnat_regulacio_convivencia.md
   norm-cat-o-8-2023:
     id: norm-cat-o-8-2023
     codigo_sintetizado: O8_2023 Carta Compromis Convivencia Escolar
@@ -11293,6 +11455,26 @@ normas:
     - marco general
     - extremadura
     path: autonómica/extremadura/01_marco_normativo_general_y_organico/L4_2011_educacion_extremadura.md
+  norm-ext-l8-2001:
+    id: norm-ext-l8-2001
+    codigo_sintetizado: L8/2001
+    titulo: Ley 8/2001, de 14 de junio, por la que se regulan los Consejos Escolares
+      de Extremadura
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Ley
+    fecha_publicacion: '2001-07-03'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: consejos_escolares
+    tags:
+    - consejos-escolares
+    - participacion-democratica
+    - organos-colegiados
+    - administracion-centros
+    - Extremadura
+    path: autonómica/extremadura/02_gestion_y_administracion_centros/L8_2001_regulacion_consejos_escolares.md
   norm-ext-d107-2022:
     id: norm-ext-d107-2022
     codigo_sintetizado: D107_2022
@@ -11393,6 +11575,26 @@ normas:
     - bachillerato
     - lomloe
     path: autonómica/extremadura/03_ordenacion_curricular_y_ensenanzas/O9_12_2022_regulacion_evaluacion_infantil_primaria_eso_bachillerato.md
+  norm-ext-d61-2023:
+    id: norm-ext-d61-2023
+    codigo_sintetizado: D61/2023
+    titulo: Decreto 61/2023, de 24 de mayo, por el que se regula la Inspección de
+      Educación en la Comunidad Autónoma de Extremadura
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2023-05-30'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: inspeccion_educativa
+    tags:
+    - inspeccion-educativa
+    - organizacion-escolar
+    - estructura-organizativa
+    - supervision-docente
+    - Extremadura
+    path: autonómica/extremadura/04_organizacion_escolar_y_funcionamiento/D61_2023_regulacion_inspeccion_educacion.md
   norm-ext-o-17-6-2011:
     id: norm-ext-o-17-6-2011
     codigo_sintetizado: O17_06_2011 Horarios Centros y Jornada Escolar
@@ -49974,12 +50176,18 @@ relaciones_grafo:
 - origen: norm-clm-o-187-2022
   tipo: desarrolla
   destino: norm-es-rd-243-2022
+- origen: norm-clm-d45-2026
+  tipo: fundamentado_en
+  destino: norm-est-lo-2-2006
 - origen: norm-clm-r16-7-2024
   tipo: fundamentado_en
   destino: norm-clm-l-7-2010
 - origen: norm-clm-r1-9-2025
   tipo: fundamentado_en
   destino: norm-clm-l-7-2010
+- origen: norm-clm-d126-2021
+  tipo: fundamentado_en
+  destino: norm-est-lo-2-2006
 - origen: norm-clm-o-12-2022
   tipo: desarrolla
   destino: norm-clm-l-7-2010
@@ -49998,6 +50206,9 @@ relaciones_grafo:
 - origen: norm-clm-d-92-2022
   tipo: fundamentado_en
   destino: norm-clm-l-7-2010
+- origen: norm-clm-d3-2008
+  tipo: fundamentado_en
+  destino: norm-est-lo-2-2006
 - origen: norm-clm-r1-9-2025-bienestar
   tipo: desarrolla
   destino: norm-es-lo-8-2021
@@ -50061,12 +50272,18 @@ relaciones_grafo:
 - origen: norm-cyl-o-425-2024
   tipo: desarrolla
   destino: norm-es-rd-243-2022
+- origen: norm-cyl-d92-2004
+  tipo: fundamentado_en
+  destino: norm-est-lo-2-2006
 - origen: norm-cyl-r18-9-2025
   tipo: fundamentado_en
   destino: norm-cyl-d-14-2022
 - origen: norm-cyl-r28-5-2025
   tipo: fundamentado_en
   destino: norm-cyl-d-14-2022
+- origen: norm-cyl-d52-2018
+  tipo: fundamentado_en
+  destino: norm-est-lo-2-2006
 - origen: norm-cyl-o-70-2019
   tipo: desarrolla
   destino: norm-es-lo-2-2006
@@ -50085,6 +50302,9 @@ relaciones_grafo:
 - origen: norm-cyl-r28-7-2026
   tipo: fundamentado_en
   destino: norm-es-rd-276-2007
+- origen: norm-cat-d155-2010
+  tipo: fundamentado_en
+  destino: norm-est-lo-2-2006
 - origen: norm-cat-d171-2022
   tipo: desarrolla
   destino: norm-es-lo2-2006
@@ -50121,6 +50341,9 @@ relaciones_grafo:
 - origen: norm-cat-o-217-2017
   tipo: desarrolla
   destino: norm-es-rd-243-2022
+- origen: norm-cat-d12-2021
+  tipo: fundamentado_en
+  destino: norm-est-lo-2-2006
 - origen: norm-cat-o-113-2022
   tipo: fundamentado_en
   destino: norm-cat-l-12-2009
@@ -50148,6 +50371,9 @@ relaciones_grafo:
 - origen: norm-cat-o-274-2012
   tipo: desarrolla
   destino: norm-cat-d-150-2017
+- origen: norm-cat-d279-2006
+  tipo: fundamentado_en
+  destino: norm-est-lo-2-2006
 - origen: norm-cat-o-8-2023
   tipo: fundamentado_en
   destino: norm-cat-l-12-2009
@@ -50178,6 +50404,9 @@ relaciones_grafo:
 - origen: norm-ext-l-4-2011
   tipo: fundamentado_en
   destino: norm-es-constitucion-1978
+- origen: norm-ext-l8-2001
+  tipo: fundamentado_en
+  destino: norm-est-lo-2-2006
 - origen: norm-ext-d107-2022
   tipo: desarrolla
   destino: norm-es-lo2-2006
@@ -50214,6 +50443,9 @@ relaciones_grafo:
 - origen: norm-ext-o-9-12-2022
   tipo: desarrolla
   destino: norm-ext-d-109-2022
+- origen: norm-ext-d61-2023
+  tipo: fundamentado_en
+  destino: norm-est-lo-2-2006
 - origen: norm-ext-o-17-6-2011
   tipo: desarrolla
   destino: norm-ext-l-4-2011
