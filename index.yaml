@@ -1,5 +1,5 @@
 version: '1.0'
-total_normas: 922
+total_normas: 930
 normas:
   norm-and-d154-2022:
     id: norm-and-d154-2022
@@ -11837,6 +11837,25 @@ normas:
     - organizacion
     - galicia
     path: autonómica/galicia/01_marco_normativo_general_y_organico/D138_2024_estrutura_organica_conselleria_educacion_ciencia_universidades_fp.md
+  norm-gal-l3-1986:
+    id: norm-gal-l3-1986
+    codigo_sintetizado: L3/1986
+    titulo: Ley 3/1986, de 18 de diciembre, de consejos escolares de Galicia
+    jurisdiccion: Galicia
+    ambito: Autonómico
+    tipo_disposicion: Ley
+    fecha_publicacion: '1986-12-26'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: organos_colegiados_participacion
+    tags:
+    - consejo_escolar
+    - galicia
+    - participacion_educativa
+    - organos_colegiados
+    - comunidad_educativa
+    path: autonómica/galicia/02_gestion_y_administracion_centros/L3_1986_consejos_escolares_galicia.md
   norm-gal-d150-2022:
     id: norm-gal-d150-2022
     codigo_sintetizado: D150_2022
@@ -11985,6 +12004,26 @@ normas:
     - titulacion
     - lomloe
     path: autonómica/galicia/03_ordenacion_curricular_y_ensenanzas/O26_5_2023_desenvolvemento_curriculo_regulacion_avaliacion_secundaria_obrigatoria.md
+  norm-gal-d99-2004:
+    id: norm-gal-d99-2004
+    codigo_sintetizado: D99/2004
+    titulo: Decreto 99/2004, de 21 de mayo, por el que se regula la Inspección Educativa
+      de Galicia
+    jurisdiccion: Galicia
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2004-05-25'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: inspeccion_educativa
+    tags:
+    - inspeccion_educativa
+    - galicia
+    - organizacion_inspeccion
+    - supervision_docente
+    - evaluacion_centros
+    path: autonómica/galicia/04_organizacion_escolar_y_funcionamiento/D99_2004_regulacion_inspeccion_educativa_galicia.md
   norm-gal-r16-1-2026:
     id: norm-gal-r16-1-2026
     codigo_sintetizado: R16_01_2026 Plan xeral da Inspeccion Educativa de Galicia
@@ -12303,6 +12342,27 @@ normas:
     - LOMLOE
     - Bachillerato
     path: autonómica/la_rioja/03_ordenacion_curricular_y_ensenanzas/D43_2022_curriculo_organizacion_evaluacion_bachillerato.md
+  norm-rio-d3-2010:
+    id: norm-rio-d3-2010
+    codigo_sintetizado: D3/2010
+    titulo: Decreto 3/2010, de 22 de enero, por el que se regula la organización y
+      funcionamiento de la Inspección Técnica Educativa de la Comunidad Autónoma de
+      La Rioja
+    jurisdiccion: La Rioja
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2010-01-27'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: inspeccion_educativa
+    tags:
+    - inspeccion_educativa
+    - la_rioja
+    - supervision_docente
+    - evaluacion_centros
+    - organizacion_inspeccion
+    path: autonómica/la_rioja/04_organizacion_escolar_y_funcionamiento/D3_2010_reglamento_inspeccion_tecnica_educativa_la_rioja.md
   norm-rio-o-18-2-2011:
     id: norm-rio-o-18-2-2011
     codigo_sintetizado: O18_02_2011 Modificacion Jornada Escolar
@@ -15535,6 +15595,26 @@ normas:
     - universidades
     - comunidad_de_madrid
     path: autonómica/madrid/09_personal_laboral_y_no_docente/D43_2022_precios_publicos_estudios_universitarios_madrid.md
+  norm-mur-d433-2023:
+    id: norm-mur-d433-2023
+    codigo_sintetizado: D433/2023
+    titulo: Decreto n.º 433/2023, de 14 de diciembre, por el que se establecen los
+      Órganos Directivos de la Consejería de Educación, Formación Profesional y Empleo
+    jurisdiccion: Murcia
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2023-12-18'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 01_marco_normativo_general_y_organico
+    subcategoria: estructura_organica
+    tags:
+    - estructura_organica
+    - murcia
+    - consejeria_educacion
+    - organos_directivos
+    - administracion_educativa
+    path: autonómica/murcia/01_marco_normativo_general_y_organico/D433_2023_organos_directivos_consejeria_educacion_fp_empleo.md
   norm-mur-l-6-1998:
     id: norm-mur-l-6-1998
     codigo_sintetizado: L6_1998 Consejos Escolares Region de Murcia
@@ -15675,6 +15755,26 @@ normas:
     - promocion
     - titulacion
     path: autonómica/murcia/03_ordenacion_curricular_y_ensenanzas/O5_5_2016_regulacion_procesos_evaluacion_secundaria_bachillerato.md
+  norm-mur-d316-2015:
+    id: norm-mur-d316-2015
+    codigo_sintetizado: D316/2015
+    titulo: Decreto n.º 316/2015, de 29 de diciembre, por el que se ordena y regula
+      la Inspección de Educación en la Comunidad Autónoma de la Región de Murcia
+    jurisdiccion: Murcia
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2015-12-31'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: inspeccion_educativa
+    tags:
+    - inspeccion_educativa
+    - murcia
+    - supervision_docente
+    - evaluacion_centros
+    - organizacion_inspeccion
+    path: autonómica/murcia/04_organizacion_escolar_y_funcionamiento/D316_2015_ordenacion_regulacion_inspeccion_educacion.md
   norm-mur-o-15-2-2023:
     id: norm-mur-o-15-2-2023
     codigo_sintetizado: O15_02_2023 Calendario Horario y Jornada Escolar
@@ -15741,6 +15841,29 @@ normas:
     - organizacion-escolar
     - region-de-murcia
     path: autonómica/murcia/04_organizacion_escolar_y_funcionamiento/R30_5_2025_calendario_escolar_instrucciones_organizacion_murcia.md
+  norm-mur-d23-2017:
+    id: norm-mur-d23-2017
+    codigo_sintetizado: D23/2017
+    titulo: Decreto n.º 23/2017, de 15 de marzo, por el que se regulan los criterios
+      y el procedimiento para la admisión y escolarización del alumnado de Educación
+      Infantil, Educación Primaria, Educación Secundaria Obligatoria y Bachillerato
+      en centros docentes sostenidos con fondos públicos en la Comunidad Autónoma
+      de la Región de Murcia
+    jurisdiccion: Murcia
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2017-03-17'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: admision_alumnado
+    tags:
+    - admision_alumnado
+    - escolarizacion
+    - murcia
+    - centros_sostenidos_fondos_publicos
+    - criterios_baremo
+    path: autonómica/murcia/05_alumnado_y_servicios_escolares/D23_2017_criterios_procedimiento_admision_escolarizacion_alumnado.md
   norm-mur-d-359-2009:
     id: norm-mur-d-359-2009
     codigo_sintetizado: D359_2009 Respuesta Educativa Diversidad Alumnado
@@ -15907,6 +16030,28 @@ normas:
     - organigrama
     - navarra
     path: autonómica/navarra/01_marco_normativo_general_y_organico/DF245_2023_estructura_organica_departamento_educacion.md
+  norm-nav-df14-2026:
+    id: norm-nav-df14-2026
+    codigo_sintetizado: DF14/2026
+    titulo: Decreto Foral 14/2026, de 25 de febrero, por el que se aprueba el Reglamento
+      de Organización y Funcionamiento de los centros públicos de la Comunidad Foral
+      de Navarra que imparten enseñanzas no universitarias
+    jurisdiccion: Navarra
+    ambito: Autonómico
+    tipo_disposicion: Decreto Foral
+    fecha_publicacion: '2026-04-17'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: reglamento_organico_centros
+    tags:
+    - reglamento_organico
+    - navarra
+    - centros_publicos
+    - organizacion_centros
+    - autonomia_gestion
+    - organos_gobierno
+    path: autonómica/navarra/02_gestion_y_administracion_centros/DF14_2026_reglamento_organizacion_funcionamiento_centros_publicos.md
   norm-nav-df-24-1997:
     id: norm-nav-df-24-1997
     codigo_sintetizado: DF24_1997 Reglamento Organico IES
@@ -16089,6 +16234,26 @@ normas:
     - titulacion
     - lomloe
     path: autonómica/navarra/03_ordenacion_curricular_y_ensenanzas/OF53_2023_regulacion_evaluacion_promocion_titulacion_secundaria_obligatoria.md
+  norm-nav-df80-2008:
+    id: norm-nav-df80-2008
+    codigo_sintetizado: DF80/2008
+    titulo: Decreto Foral 80/2008, de 30 de junio, por el que se regula la organización
+      y el funcionamiento de la Inspección Educativa del Departamento de Educación
+    jurisdiccion: Navarra
+    ambito: Autonómico
+    tipo_disposicion: Decreto Foral
+    fecha_publicacion: '2008-08-04'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: inspeccion_educativa
+    tags:
+    - inspeccion_educativa
+    - navarra
+    - supervision_docente
+    - evaluacion_centros
+    - organizacion_inspeccion
+    path: autonómica/navarra/04_organizacion_escolar_y_funcionamiento/DF80_2008_ordenacion_inspeccion_educativa_navarra.md
   norm-nav-r-2025-05-16-instrucciones-organizacion-centros:
     id: norm-nav-r-2025-05-16-instrucciones-organizacion-centros
     codigo_sintetizado: R16_05_2025 Instrucciones Organizacion Funcionamiento Centros
@@ -50494,6 +50659,12 @@ relaciones_grafo:
 - origen: norm-gal-d-138-2024
   tipo: fundamentado_en
   destino: norm-es-constitucion-1978
+- origen: norm-gal-l3-1986
+  tipo: fundamentado_en
+  destino: norm-est-lo-8-1985
+- origen: norm-gal-l3-1986
+  tipo: fundamentado_en
+  destino: norm-est-cpe-1978
 - origen: norm-gal-d150-2022
   tipo: desarrolla
   destino: norm-es-lo2-2006
@@ -50536,6 +50707,15 @@ relaciones_grafo:
 - origen: norm-gal-o-26-5-2023-eso
   tipo: desarrolla
   destino: norm-es-rd-217-2022
+- origen: norm-gal-d99-2004
+  tipo: fundamentado_en
+  destino: norm-est-lo-2-2006
+- origen: norm-gal-d99-2004
+  tipo: fundamentado_en
+  destino: norm-est-l-1-1990
+- origen: norm-gal-d99-2004
+  tipo: fundamentado_en
+  destino: norm-gal-l-1-1983
 - origen: norm-gal-r16-1-2026
   tipo: fundamentado_en
   destino: norm-gal-d-138-2024
@@ -50605,6 +50785,12 @@ relaciones_grafo:
   titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
   descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos de
     la etapa
+- origen: norm-rio-d3-2010
+  tipo: fundamentado_en
+  destino: norm-est-lo-2-2006
+- origen: norm-rio-d3-2010
+  tipo: fundamentado_en
+  destino: norm-rio-lo-3-1982
 - origen: norm-rio-o-18-2-2011
   tipo: desarrolla
   destino: norm-es-lo-2-2006
@@ -55329,6 +55515,12 @@ relaciones_grafo:
 - origen: norm-mad-d43-2022
   tipo: desarrolla
   destino: norm-es-rdl-5-2015
+- origen: norm-mur-d433-2023
+  tipo: fundamentado_en
+  destino: norm-mur-lo-4-1982
+- origen: norm-mur-d433-2023
+  tipo: fundamentado_en
+  destino: norm-mur-l-6-2004
 - origen: norm-mur-l-6-1998
   tipo: desarrolla
   destino: norm-es-lo-2-2006
@@ -55368,6 +55560,12 @@ relaciones_grafo:
 - origen: norm-mur-o-5-5-2016
   tipo: desarrolla
   destino: norm-mur-d-251-2022
+- origen: norm-mur-d316-2015
+  tipo: fundamentado_en
+  destino: norm-est-lo-2-2006
+- origen: norm-mur-d316-2015
+  tipo: fundamentado_en
+  destino: norm-mur-lo-4-1982
 - origen: norm-mur-o-15-2-2023
   tipo: desarrolla
   destino: norm-es-lo-2-2006
@@ -55383,6 +55581,12 @@ relaciones_grafo:
 - origen: norm-mur-r-2025-05-30-calendario-instrucciones-curso
   tipo: fundamentado_en
   destino: norm-es-lo-2-2006
+- origen: norm-mur-d23-2017
+  tipo: fundamentado_en
+  destino: norm-est-lo-2-2006
+- origen: norm-mur-d23-2017
+  tipo: fundamentado_en
+  destino: norm-est-lo-8-1985
 - origen: norm-mur-d-359-2009
   tipo: desarrolla
   destino: norm-es-lo-2-2006
@@ -55422,6 +55626,12 @@ relaciones_grafo:
 - origen: norm-nav-df-245-2023
   tipo: fundamentado_en
   destino: norm-es-constitucion-1978
+- origen: norm-nav-df14-2026
+  tipo: fundamentado_en
+  destino: norm-est-lo-2-2006
+- origen: norm-nav-df14-2026
+  tipo: fundamentado_en
+  destino: norm-nav-lo-13-1982
 - origen: norm-nav-df-24-1997
   tipo: desarrolla
   destino: norm-es-lo-2-2006
@@ -55473,6 +55683,12 @@ relaciones_grafo:
 - origen: norm-nav-of-53-2023
   tipo: desarrolla
   destino: norm-es-rd-217-2022
+- origen: norm-nav-df80-2008
+  tipo: fundamentado_en
+  destino: norm-est-lo-2-2006
+- origen: norm-nav-df80-2008
+  tipo: fundamentado_en
+  destino: norm-nav-lo-13-1982
 - origen: norm-nav-r-2025-05-16-instrucciones-organizacion-centros
   tipo: desarrolla
   destino: norm-nav-df-24-1997
