@@ -1,5 +1,5 @@
 version: '1.0'
-total_normas: 930
+total_normas: 936
 normas:
   norm-and-d154-2022:
     id: norm-and-d154-2022
@@ -11128,6 +11128,25 @@ normas:
     - LOMLOE
     - Educación Infantil
     path: autonómica/cataluña/03_ordenacion_curricular_y_ensenanzas/D21_2023_ordenacion_ensenanzas_educacion_infantil.md
+  norm-cat-l8-2022:
+    id: norm-cat-l8-2022
+    codigo_sintetizado: L 8/2022
+    titulo: Ley 8/2022, de 9 de junio, sobre el uso y el aprendizaje de las lenguas
+      oficiales en la enseñanza no universitaria.
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Ley
+    fecha_publicacion: '2022-06-10'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: regimen_linguistico
+    tags:
+    - régimen lingüístico
+    - lenguas oficiales
+    - catalán
+    - cataluña
+    path: autonómica/cataluña/03_ordenacion_curricular_y_ensenanzas/L8_2022_us_aprenentatge_llengues_oficials_ensenyament.md
   norm-cat-o-108-2018:
     id: norm-cat-o-108-2018
     codigo_sintetizado: O108_2018 Avaluacio Secundaria Obligatoria
@@ -11397,6 +11416,26 @@ normas:
     - convivencia
     - catalunya
     path: autonómica/cataluña/07_convivencia_bienestar_y_protocolos/R1_9_2025_instruccions_coordinacio_benestar_proteccio_alumnat_catalunya.md
+  norm-cat-d39-2014:
+    id: norm-cat-d39-2014
+    codigo_sintetizado: D 39/2014
+    titulo: Decret 39/2014, de 25 de març, pel qual es regulen els procediments per
+      definir el perfil i la provisió dels llocs de treball docents.
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2014-03-27'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 08_personal_docente
+    subcategoria: plantillas_y_puestos_docentes
+    tags:
+    - plantillas docentes
+    - provisión de puestos
+    - perfiles profesionales
+    - profesorado
+    - cataluña
+    path: autonómica/cataluña/08_personal_docente/D39_2014_perfil_provisio_llocs_treball_docents.md
   norm-cat-r-2026-09-04-fase-practiques-docents:
     id: norm-cat-r-2026-09-04-fase-practiques-docents
     codigo_sintetizado: R4_09_2026 Regulacio Fase Practiques Cossos Docents Catalunya
@@ -16445,6 +16484,27 @@ normas:
     - sistema educativo vasco
     - euskadi
     path: autonómica/país_vasco/01_marco_normativo_general_y_organico/L17_2023_educacion_pais_vasco.md
+  norm-pva-d29-2023:
+    id: norm-pva-d29-2023
+    codigo_sintetizado: D 29/2023
+    titulo: Decreto 29/2023, de 28 de febrero, sobre el acceso a la función directiva,
+      la formación, la evaluación y el reconocimiento de su ejercicio, y el cese de
+      los cargos que la integran, en los centros públicos de enseñanza no universitaria
+      titularidad del departamento competente en materia de educación.
+    jurisdiccion: País Vasco
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2023-03-14'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: direccion_escolar
+    tags:
+    - función directiva
+    - dirección escolar
+    - equipos directivos
+    - país vasco
+    path: autonómica/país_vasco/02_gestion_y_administracion_centros/D29_2023_acceso_ejercicio_reconocimiento_funcion_directiva.md
   norm-pva-l13-1988:
     id: norm-pva-l13-1988
     codigo_sintetizado: L 13/1988
@@ -16519,6 +16579,24 @@ normas:
     - LOMLOE
     - Educación Básica
     path: autonómica/país_vasco/03_ordenacion_curricular_y_ensenanzas/D77_2023_establecimiento_curriculo_educacion_basica.md
+  norm-pva-l10-1982:
+    id: norm-pva-l10-1982
+    codigo_sintetizado: L 10/1982
+    titulo: Ley 10/1982, de 24 de noviembre, básica de normalización del uso del Euskera.
+    jurisdiccion: País Vasco
+    ambito: Autonómico
+    tipo_disposicion: Ley
+    fecha_publicacion: '1982-12-02'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: ensenanza_lenguas_oficiales
+    tags:
+    - euskera
+    - normalización lingüística
+    - ordenación de enseñanzas
+    - país vasco
+    path: autonómica/país_vasco/03_ordenacion_curricular_y_ensenanzas/L10_1982_normalizacion_uso_euskera_ensenanza.md
   norm-pva-o-22-1-2024:
     id: norm-pva-o-22-1-2024
     codigo_sintetizado: O22_01_2024 Evaluacion Infantil Basica Bachillerato
@@ -16544,6 +16622,25 @@ normas:
     - titulacion
     - lomloe
     path: autonómica/país_vasco/03_ordenacion_curricular_y_ensenanzas/O22_1_2024_regulacion_evaluacion_infantil_basica_bachillerato.md
+  norm-pva-d98-2016:
+    id: norm-pva-d98-2016
+    codigo_sintetizado: D 98/2016
+    titulo: Decreto 98/2016, de 28 de junio, de la Inspección de Educación en la Comunidad
+      Autónoma del País Vasco.
+    jurisdiccion: País Vasco
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2016-07-04'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: inspeccion_educativa
+    tags:
+    - inspección educativa
+    - supervisión escolar
+    - organización escolar
+    - país vasco
+    path: autonómica/país_vasco/04_organizacion_escolar_y_funcionamiento/D98_2016_inspeccion_educacion_pais_vasco.md
   norm-pva-o-23-7-2008:
     id: norm-pva-o-23-7-2008
     codigo_sintetizado: O23_07_2008 Jornada y Horario Infantil y Primaria
@@ -16676,6 +16773,26 @@ normas:
     - centros concertados
     - lomloe
     path: autonómica/país_vasco/05_alumnado_y_servicios_escolares/O17_1_2023_procedimiento_admision_alumnado_centros_docentes.md
+  norm-pva-d78-2024:
+    id: norm-pva-d78-2024
+    codigo_sintetizado: D 78/2024
+    titulo: Decreto 78/2024, de 18 de junio, de respuesta a la diversidad en el marco
+      de un sistema educativo inclusivo, para las alumnas y alumnos de los centros
+      docentes no universitarios de la Comunidad Autónoma del País Vasco.
+    jurisdiccion: País Vasco
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2024-06-28'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 06_atencion_diversidad_y_orientacion
+    subcategoria: atencion_a_la_diversidad
+    tags:
+    - inclusión educativa
+    - atención a la diversidad
+    - necesidades educativas especiales
+    - país vasco
+    path: autonómica/país_vasco/06_atencion_diversidad_y_orientacion/D78_2024_respuesta_diversidad_sistema_educativo_inclusivo.md
   norm-pva-o-24-7-1998:
     id: norm-pva-o-24-7-1998
     codigo_sintetizado: O24_07_1998 Planes Atencion Diversidad

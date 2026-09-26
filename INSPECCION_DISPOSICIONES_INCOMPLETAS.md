@@ -1,8 +1,8 @@
 # 📋 Informe de Inspección e Índice de Disposiciones Incompletas
 
-**Fecha de Auditoría**: `2026-09-26 11:14:52`  
-**Total de Normas Auditadas**: `930`  
-**Normas Íntegras y Conformes**: `930`  
+**Fecha de Auditoría**: `2026-09-26 11:50:30`  
+**Total de Normas Auditadas**: `936`  
+**Normas Íntegras y Conformes**: `936`  
 **Normas Incompletas o Defectuosas**: `0`  
 
 ## 📊 Resumen por Comunidad Autónoma y Ámbito
@@ -19,13 +19,13 @@
 | **Cantabria** | 21 | 21 | 0 | **100.0%** |
 | **Castilla La Mancha** | 20 | 20 | 0 | **100.0%** |
 | **Castilla Y León** | 19 | 19 | 0 | **100.0%** |
-| **Cataluña** | 21 | 21 | 0 | **100.0%** |
+| **Cataluña** | 23 | 23 | 0 | **100.0%** |
 | **Extremadura** | 19 | 19 | 0 | **100.0%** |
 | **Galicia** | 19 | 19 | 0 | **100.0%** |
 | **La Rioja** | 18 | 18 | 0 | **100.0%** |
 | **Murcia** | 20 | 20 | 0 | **100.0%** |
 | **Navarra** | 19 | 19 | 0 | **100.0%** |
-| **País Vasco** | 18 | 18 | 0 | **100.0%** |
+| **País Vasco** | 22 | 22 | 0 | **100.0%** |
 | **Valencia** | 17 | 17 | 0 | **100.0%** |
 
 ---
