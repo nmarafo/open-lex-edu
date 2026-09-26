@@ -1,5 +1,5 @@
 version: '1.0'
-total_normas: 904
+total_normas: 912
 normas:
   norm-and-d154-2022:
     id: norm-and-d154-2022
@@ -2779,6 +2779,27 @@ normas:
     - LOMLOE
     - Educación Infantil
     path: autonómica/aragón/03_ordenacion_curricular_y_ensenanzas/OECD853_2022_curriculo_evaluacion_educacion_infantil.md
+  norm-ara-d32-2018:
+    id: norm-ara-d32-2018
+    codigo_sintetizado: D32/2018
+    titulo: Decreto 32/2018, de 20 de febrero, del Gobierno de Aragón, por el que
+      se regula la Inspección de Educación de la Comunidad Autónoma de Aragón
+    jurisdiccion: Aragón
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2018-03-01'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: inspeccion_educativa
+    tags:
+    - inspeccion-educativa
+    - organizacion-escolar
+    - ordenacion-educativa
+    - plan-actuacion
+    - supervision-docente
+    - Aragon
+    path: autonómica/aragón/04_organizacion_escolar_y_funcionamiento/D32_2018_organizacion_funcionamiento_inspeccion_educacion_aragon.md
   norm-ara-o-11-11-2014:
     id: norm-ara-o-11-11-2014
     codigo_sintetizado: Orden 11 de noviembre de 2014
@@ -2950,6 +2971,28 @@ normas:
     - comunidad educativa
     - Aragón
     path: autonómica/aragón/07_convivencia_bienestar_y_protocolos/D73_2011_carta_derechos_deberes_normas_convivencia.md
+  norm-ara-oecd1003-2018:
+    id: norm-ara-oecd1003-2018
+    codigo_sintetizado: Orden ECD/1003/2018
+    titulo: Orden ECD/1003/2018, de 7 de junio, por la que se determinan las actuaciones
+      que contribuyen a promocionar la convivencia, igualdad y la lucha contra el
+      acoso escolar en las comunidades educativas aragonesas
+    jurisdiccion: Aragón
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2018-06-18'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: acoso_escolar
+    tags:
+    - convivencia-escolar
+    - acoso-escolar
+    - igualdad
+    - bienestar-emocional
+    - protocolos
+    - Aragon
+    path: autonómica/aragón/07_convivencia_bienestar_y_protocolos/OECD1003_2018_convivencia_igualdad_acoso_escolar_aragon.md
   norm-ara-o-559-2020:
     id: norm-ara-o-559-2020
     codigo_sintetizado: Orden ECD/559/2020
@@ -3153,6 +3196,26 @@ normas:
     - LOMLOE
     - Bachillerato
     path: autonómica/asturias/03_ordenacion_curricular_y_ensenanzas/D60_2022_ordenacion_curriculo_bachillerato.md
+  norm-ast-l1-1998:
+    id: norm-ast-l1-1998
+    codigo_sintetizado: Ley 1/1998
+    titulo: Ley 1/1998, de 23 de marzo, de uso y promoción del bable/asturiano
+    jurisdiccion: Principado de Asturias
+    ambito: Autonómico
+    tipo_disposicion: Ley
+    fecha_publicacion: '1998-03-27'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: lengua_propia
+    tags:
+    - bable-asturiano
+    - lengua-propia
+    - ordenacion-curricular
+    - profesorado
+    - normalizacion-linguistica
+    - Asturias
+    path: autonómica/asturias/03_ordenacion_curricular_y_ensenanzas/L1_1998_uso_promocion_bable_asturiano.md
   norm-ast-o-12-7-2022:
     id: norm-ast-o-12-7-2022
     codigo_sintetizado: Resolucion BOPA 142/2022
@@ -3261,6 +3324,27 @@ normas:
     - jornada lectiva
     - Asturias
     path: autonómica/asturias/04_organizacion_escolar_y_funcionamiento/R1_6_2026_calendario_escolar_instrucciones_curso_asturias.md
+  norm-ast-r-2012-08-01-inspeccion-educativa:
+    id: norm-ast-r-2012-08-01-inspeccion-educativa
+    codigo_sintetizado: Resolución de 1 de agosto de 2012
+    titulo: Resolución de 1 de agosto de 2012, de la Consejería de Educación, Cultura
+      y Deporte, por la que se aprueban las instrucciones de organización y funcionamiento
+      del servicio de inspección educativa
+    jurisdiccion: Principado de Asturias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2012-08-14'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: inspeccion_educativa
+    tags:
+    - inspeccion-educativa
+    - organizacion-escolar
+    - plan-actuacion
+    - supervision-docente
+    - Asturias
+    path: autonómica/asturias/04_organizacion_escolar_y_funcionamiento/R1_8_2012_organizacion_funcionamiento_inspeccion_educacion_asturias.md
   norm-ast-r7-1-2026:
     id: norm-ast-r7-1-2026
     codigo_sintetizado: R07_01_2026 Plan de Actuacion del Servicio de Inspeccion Educativa
@@ -3324,6 +3408,28 @@ normas:
     - inclusión
     - Asturias
     path: autonómica/asturias/06_atencion_diversidad_y_orientacion/D147_2014_orientacion_educativa_profesional.md
+  norm-ast-d249-2007:
+    id: norm-ast-d249-2007
+    codigo_sintetizado: D249/2007
+    titulo: Decreto 249/2007, de 26 de septiembre, por el que se regulan los derechos
+      y deberes del alumnado y normas de convivencia en los centros docentes no universitarios
+      sostenidos con fondos públicos del Principado de Asturias
+    jurisdiccion: Principado de Asturias
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2007-10-22'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: derechos_y_deberes
+    tags:
+    - derechos-y-deberes
+    - convivencia-escolar
+    - disciplina-escolar
+    - mediacion-escolar
+    - comision-convivencia
+    - Asturias
+    path: autonómica/asturias/07_convivencia_bienestar_y_protocolos/D249_2007_derechos_deberes_alumnado_normas_convivencia_asturias.md
   norm-ast-d7-2019:
     id: norm-ast-d7-2019
     codigo_sintetizado: D7/2019
@@ -3608,6 +3714,25 @@ normas:
     - titulacion
     - Baleares
     path: autonómica/baleares/03_ordenacion_curricular_y_ensenanzas/O27_10_2022_regulacion_evaluacion_bachillerato.md
+  norm-bal-d28-2023:
+    id: norm-bal-d28-2023
+    codigo_sintetizado: Decret 28/2023
+    titulo: Decret 28/2023, de 15 de maig, pel qual es regula la Inspecció Educativa
+      a les Illes Balears
+    jurisdiccion: Illes Balears
+    ambito: Autonómico
+    tipo_disposicion: Decret
+    fecha_publicacion: '2023-05-18'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: inspeccion_educativa
+    tags:
+    - inspeccio-educativa
+    - organitzacio-escolar
+    - supervisio-docent
+    - illes-balears
+    path: autonómica/baleares/04_organizacion_escolar_y_funcionamiento/D28_2023_organitzacio_funcionament_inspeccio_educativa_balears.md
   norm-bal-r15-12-2023:
     id: norm-bal-r15-12-2023
     codigo_sintetizado: R15_12_2023 Pla d'Actuacio del Departament d'Inspeccio Educativa
@@ -9680,6 +9805,28 @@ normas:
     - LOMLOE
     - Educación Secundaria Obligatoria y Bachillerato
     path: autonómica/cantabria/03_ordenacion_curricular_y_ensenanzas/D73_2022_curriculo_educacion_secundaria_obligatoria_bachillerato.md
+  norm-ctb-o-40-2022:
+    id: norm-ctb-o-40-2022
+    codigo_sintetizado: Orden EDU/40/2022
+    titulo: Orden EDU/40/2022, de 8 de agosto, por la que se dictan instrucciones
+      para la implantación de la Educación Secundaria Obligatoria en la Comunidad
+      Autónoma de Cantabria
+    jurisdiccion: Cantabria
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2022-08-12'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: educacion_secundaria_obligatoria
+    tags:
+    - educacion-secundaria-obligatoria
+    - eso
+    - implantacion-curricular
+    - ordenacion-ensenanzas
+    - horario-lectivo
+    - Cantabria
+    path: autonómica/cantabria/03_ordenacion_curricular_y_ensenanzas/O40_2022_instrucciones_implantacion_educacion_secundaria_obligatoria_cantabria.md
   norm-ctb-o-60-2022:
     id: norm-ctb-o-60-2022
     codigo_sintetizado: Orden EDU/60/2022
@@ -9834,6 +9981,28 @@ normas:
     - evaluacion educativa
     - Cantabria
     path: autonómica/cantabria/04_organizacion_escolar_y_funcionamiento/R29_11_2021_plan_actuacion_servicio_inspeccion_educacion_cantabria.md
+  norm-ctb-d16-2009:
+    id: norm-ctb-d16-2009
+    codigo_sintetizado: D16/2009
+    titulo: Decreto 16/2009, de 12 de marzo, por el que se regula el procedimiento
+      de admisión de alumnos en los centros públicos y centros privados concertados
+      que imparten Educación Infantil, Educación Primaria, Educación Secundaria Obligatoria,
+      Bachillerato y Formación Profesional
+    jurisdiccion: Cantabria
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2009-03-20'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: admision_alumnado
+    tags:
+    - admision-alumnado
+    - escolarizacion
+    - criterios-baremacion
+    - centros-publicos-concertados
+    - Cantabria
+    path: autonómica/cantabria/05_alumnado_y_servicios_escolares/D16_2009_procedimiento_admision_alumnos_centros_docentes_cantabria.md
   norm-ctb-d30-2022:
     id: norm-ctb-d30-2022
     codigo_sintetizado: D30/2022
@@ -25721,6 +25890,9 @@ relaciones_grafo:
   titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
   descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos de
     la etapa
+- origen: norm-ara-d32-2018
+  tipo: fundamentado_en
+  destino: norm-est-lo-2-2006
 - origen: norm-ara-o-11-11-2014
   tipo: desarrolla
   destino: norm-ara-d45-2024
@@ -25766,6 +25938,15 @@ relaciones_grafo:
   titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
   descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos de
     la etapa
+- origen: norm-ara-oecd1003-2018
+  tipo: fundamentado_en
+  destino: norm-ara-d188-2017
+- origen: norm-ara-oecd1003-2018
+  tipo: fundamentado_en
+  destino: norm-est-lo-2-2006
+- origen: norm-ara-oecd1003-2018
+  tipo: desarrolla
+  destino: norm-ara-d188-2017
 - origen: norm-ara-o-559-2020
   tipo: desarrolla
   destino: norm-ara-d73-2011
@@ -25818,6 +25999,9 @@ relaciones_grafo:
   titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
   descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos de
     la etapa
+- origen: norm-ast-l1-1998
+  tipo: fundamentado_en
+  destino: norm-est-ce-1978
 - origen: norm-ast-o-12-7-2022
   tipo: desarrolla
   destino: norm-ast-d57-2022
@@ -25850,6 +26034,9 @@ relaciones_grafo:
 - origen: norm-ast-r1-6-2026
   tipo: fundamentado_en
   destino: norm-ast-d50-2025
+- origen: norm-ast-r-2012-08-01-inspeccion-educativa
+  tipo: fundamentado_en
+  destino: norm-est-lo-2-2006
 - origen: norm-ast-r7-1-2026
   tipo: fundamentado_en
   destino: norm-ast-d50-2025
@@ -25865,6 +26052,9 @@ relaciones_grafo:
   titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
   descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos de
     la etapa
+- origen: norm-ast-d249-2007
+  tipo: fundamentado_en
+  destino: norm-est-lo-2-2006
 - origen: norm-ast-d7-2019
   tipo: desarrolla
   destino: norm-es-lo2-2006
@@ -25935,6 +26125,9 @@ relaciones_grafo:
     y el currículo del Bachillerato en las Illes Balears
   descripcion: Concreción de los procesos evaluadores y condiciones de titulación
     en Bachillerato
+- origen: norm-bal-d28-2023
+  tipo: fundamentado_en
+  destino: norm-est-lo-2-2006
 - origen: norm-bal-r15-12-2023
   tipo: fundamentado_en
   destino: norm-bal-l1-2022
@@ -49632,6 +49825,15 @@ relaciones_grafo:
   titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
   descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos de
     la etapa
+- origen: norm-ctb-o-40-2022
+  tipo: fundamentado_en
+  destino: norm-ctb-d73-2022
+- origen: norm-ctb-o-40-2022
+  tipo: fundamentado_en
+  destino: norm-est-rd-217-2022
+- origen: norm-ctb-o-40-2022
+  tipo: desarrolla
+  destino: norm-ctb-d73-2022
 - origen: norm-ctb-o-60-2022
   tipo: desarrolla
   destino: norm-ctb-d66-2022
@@ -49674,6 +49876,9 @@ relaciones_grafo:
 - origen: norm-ctb-r29-11-2021
   tipo: fundamentado_en
   destino: norm-ctb-d24-2010
+- origen: norm-ctb-d16-2009
+  tipo: fundamentado_en
+  destino: norm-est-lo-2-2006
 - origen: norm-ctb-d30-2022
   tipo: desarrolla
   destino: norm-es-lo2-2006
