@@ -1,7 +1,8 @@
 ---
 id: norm-mur-d316-2015
 codigo_sintetizado: D316/2015
-titulo: Decreto n.º 316/2015, de 29 de diciembre, por el que se ordena y regula la Inspección de Educación en la Comunidad Autónoma de la Región de Murcia
+titulo: Decreto n.º 316/2015, de 29 de diciembre, por el que se ordena y regula la
+  Inspección de Educación en la Comunidad Autónoma de la Región de Murcia
 jurisdiccion: Murcia
 ambito: Autonómico
 organo_emisor: Consejería de Educación y Universidades
@@ -23,19 +24,11 @@ tags:
 - supervision_docente
 - evaluacion_centros
 - organizacion_inspeccion
-relaciones:
-  fundamentado_en:
-  - norma_id: norm-est-lo-2-2006
-    tipo: Ley Orgánica
-    numero: 2/2006
-    titulo: Ley Orgánica 2/2006, de 3 de mayo, de Educación
-  - norma_id: norm-mur-lo-4-1982
-    tipo: Ley Orgánica
-    numero: 4/1982
-    titulo: Ley Orgánica 4/1982, de 9 de junio, de Estatuto de Autonomía para la Región de Murcia
-  desarrolla: []
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-rdl-5-2015
 ---
-
 # Decreto n.º 316/2015, de 29 de diciembre, por el que se ordena y regula la Inspección de Educación en la Comunidad Autónoma de la Región de Murcia
 
 ## Preámbulo
@@ -53,7 +46,7 @@ El presente decreto tiene por objeto regular la estructura organizativa y el fun
 
 ## Artículo 2. Ámbito y fines
 
-1. De acuerdo con lo establecido en el artículo 148 y siguientes de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, en adelante LOE, la Administración pública de la Comunidad Autónoma de la Región de Murcia ha de ejercer la inspección educativa sobre todos los elementos y aspectos del sistema educativo regional, sus centros, tanto públicos como privados, así como sobre los servicios y programas educativos, con la finalidad de asegurar el cumplimiento de las leyes y demás disposiciones, garantizar los derechos y la observancia de los deberes de los participantes en los procesos de enseñanza y aprendizaje, contribuir a la mejora del sistema educativo y coadyuvar en la consecución de una enseñanza en equidad y de calidad. 2. Conforme a lo previsto en el artículo 154.1 de la LOE, la Inspección de Educación es el órgano de la consejería competente en materia de educación encargado de la inspección, a que se refiere el párrafo anterior.
+1. De acuerdo con lo establecido en el artículo 148 y siguientes de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en adelante LOE, la Administración pública de la Comunidad Autónoma de la Región de Murcia ha de ejercer la inspección educativa sobre todos los elementos y aspectos del sistema educativo regional, sus centros, tanto públicos como privados, así como sobre los servicios y programas educativos, con la finalidad de asegurar el cumplimiento de las leyes y demás disposiciones, garantizar los derechos y la observancia de los deberes de los participantes en los procesos de enseñanza y aprendizaje, contribuir a la mejora del sistema educativo y coadyuvar en la consecución de una enseñanza en equidad y de calidad. 2. Conforme a lo previsto en el artículo 154.1 de la LOE, la Inspección de Educación es el órgano de la consejería competente en materia de educación encargado de la inspección, a que se refiere el párrafo anterior.
 
 
 ### Capítulo II
@@ -103,7 +96,7 @@ La Inspección de Educación dependerá del titular de la Secretaría General de
 
 ## Artículo 9. Principios de actuación
 
-1. Los Inspectores de educación actuarán, en el ejercicio de sus competencias, de acuerdo con los deberes y principios establecidos en los artículos 52, 53 y 54 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, así como por los de planificación, especialización, profesionalidad, trabajo en equipo y evaluación de resultados. 2. Su actuación se llevará a cabo indistintamente en las diferentes enseñanzas y niveles que conforman la enseñanza no universitaria.
+1. Los Inspectores de educación actuarán, en el ejercicio de sus competencias, de acuerdo con los deberes y principios establecidos en los artículos 52, 53 y 54 del [Real Decreto Legislativo 5/2015](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md), de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, así como por los de planificación, especialización, profesionalidad, trabajo en equipo y evaluación de resultados. 2. Su actuación se llevará a cabo indistintamente en las diferentes enseñanzas y niveles que conforman la enseñanza no universitaria.
 
 
 ### Capítulo III
@@ -206,7 +199,7 @@ puestos de especial responsabilidad en la Inspección de Educación El desempeñ
 
 ## Disposición adicional cuarta. Uso no sexista del lenguaje
 
-De conformidad con lo establecido en la Ley Orgánica 2/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, así como lo dispuesto por el Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público y lo regulado sobre protección contra la violencia de género en la Región de Murcia en cuanto al uso del género en el lenguaje, todas las menciones que se hacen al Inspector Jefe, a los Inspectores Jefes Adjuntos, a los Inspectores Coordinadores de distrito e Inspectores Coordinadores de equipos de área en los capítulos III, IV y V de este decreto, han de entenderse referidas indistintamente a mujeres y hombres.
+De conformidad con lo establecido en la Ley Orgánica 2/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, así como lo dispuesto por el [Real Decreto Legislativo 5/2015](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md), de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público y lo regulado sobre protección contra la violencia de género en la Región de Murcia en cuanto al uso del género en el lenguaje, todas las menciones que se hacen al Inspector Jefe, a los Inspectores Jefes Adjuntos, a los Inspectores Coordinadores de distrito e Inspectores Coordinadores de equipos de área en los capítulos III, IV y V de este decreto, han de entenderse referidas indistintamente a mujeres y hombres.
 
 
 ## Disposición transitoria primera. Adscripciones
@@ -227,3 +220,12 @@ Quedan derogadas cuantas normas, de igual o inferior rango, se opongan a lo esta
 ## Disposición final única. Entrada en vigor
 
 El presente decreto entrará en vigor a los veinte días de su publicación en el “Boletín Oficial de la Región de Murcia”. Dado en Murcia, a 29 de diciembre de 2015.—El Presidente, Pedro Antonio Sánchez López.—La Consejera de Educación y Universidades, María Isabel Sánchez-Mora Molina.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+

@@ -1,7 +1,11 @@
 ---
 id: norm-cyl-r1-9-2025
-codigo_sintetizado: R01_09_2025 Coordinacion de bienestar y proteccion del alumnado en Castilla y Leon
-titulo: Resolución de 1 de septiembre de 2025, de la Dirección General de Innovación y Formación del Profesorado, por la que se dictan instrucciones sobre la figura del coordinador o coordinadora de bienestar y protección del alumnado en centros docentes de Castilla y León
+codigo_sintetizado: R01_09_2025 Coordinacion de bienestar y proteccion del alumnado
+  en Castilla y Leon
+titulo: Resolución de 1 de septiembre de 2025, de la Dirección General de Innovación
+  y Formación del Profesorado, por la que se dictan instrucciones sobre la figura
+  del coordinador o coordinadora de bienestar y protección del alumnado en centros
+  docentes de Castilla y León
 jurisdiccion: Castilla y León
 ambito: Autonómico
 organo_emisor: Dirección General de Innovación y Formación del Profesorado
@@ -29,15 +33,18 @@ relaciones:
   - norma_id: norm-es-lo-8-2021
   fundamentado_en:
   - norma_id: norm-cyl-d-51-2007
+fundamentos_derecho:
+- norma_id: norm-es-lo-8-2021
+- norma_id: norm-cyl-d-51-2007
+- norma_id: norm-cyl-l-3-2014
 ---
-
 # Resolución de 1 de septiembre de 2025, de la Dirección General de Innovación y Formación del Profesorado, por la que se dictan instrucciones sobre la figura del coordinador o coordinadora de bienestar y protección del alumnado en centros docentes de Castilla y León
 
 ## Preámbulo
 
-La Ley Orgánica 8/2021, de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia (LOPIVI), establece en su artículo 35 que todos los centros educativos donde cursen estudios personas menores de edad deberán contar con un Coordinador o Coordinadora de Bienestar y Protección del alumnado.
+La [Ley Orgánica 8/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md), de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia (LOPIVI), establece en su artículo 35 que todos los centros educativos donde cursen estudios personas menores de edad deberán contar con un Coordinador o Coordinadora de Bienestar y Protección del alumnado.
 
-En Castilla y León, el Decreto 51/2007, de 17 de mayo, por el que se regulan los derechos y deberes de los alumnos y las normas de convivencia y disciplina en los centros escolares, y la Ley 3/2014, de 16 de abril, de autoridad del profesorado, configuran un marco de promoción de la convivencia pacífica y el buen trato en el ámbito educativo.
+En Castilla y León, el [Decreto 51/2007](./D51_2007_derechos_deberes_alumnos_normas_convivencia_disciplina.md), de 17 de mayo, por el que se regulan los derechos y deberes de los alumnos y las normas de convivencia y disciplina en los centros escolares, y la [Ley 3/2014](../08_personal_docente/L3_2014_autoridad_profesorado.md), de 16 de abril, de autoridad del profesorado, configuran un marco de promoción de la convivencia pacífica y el buen trato en el ámbito educativo.
 
 Para garantizar la aplicación homogénea y eficaz de esta figura en los colegios e institutos de la Comunidad Autónoma, procede dictar instrucciones claras sobre su designación, funciones, formación y coordinación con los departamentos de orientación y las instituciones de protección social.
 
@@ -80,3 +87,17 @@ Todas las actuaciones y datos vinculados a la intervención en situaciones de vi
 ## Disposición final única. Aplicación
 
 Las presentes instrucciones surtirán efectos a partir del inicio del curso escolar de su publicación.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- **Fundamentado en**: [**D51_2007 Derechos Deberes Convivencia Escolar**](./D51_2007_derechos_deberes_alumnos_normas_convivencia_disciplina.md)
+
+### Fundamentos de Derecho
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- [**D51_2007 Derechos Deberes Convivencia Escolar**](./D51_2007_derechos_deberes_alumnos_normas_convivencia_disciplina.md)
+- [**L3_2014 Autoridad del Profesorado**](../08_personal_docente/L3_2014_autoridad_profesorado.md)
+

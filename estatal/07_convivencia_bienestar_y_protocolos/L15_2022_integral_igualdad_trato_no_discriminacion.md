@@ -21,16 +21,6 @@ tags:
 - neae
 relaciones:
   fundamentado_en:
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 14
-    - Art. 9
-    - Art. 10
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - Art. 26
-    articulos_destino:
-    - Art. 10
   - norma_id: norm-es-l-39-2015
     titulo_origen: Título II
     capitulo_origen: Capítulo I. Garantías del derecho a la igualdad de trato y no
@@ -40,13 +30,6 @@ relaciones:
     articulos_destino:
     - Art. 4
     - Art. 29
-  - norma_id: norm-es-l-39-2015
-    titulo_origen: Título III
-    articulos_origen:
-    - Art. 44
-    articulos_destino:
-    - Art. 40
-    - Art. 18
   - norma_id: norm-es-2000-544
   - norma_id: norm-es-2007-6115
   - norma_id: norm-es-2013-12632
@@ -58,17 +41,6 @@ relaciones:
   - norma_id: norm-es-2007-6115
     articulos_origen:
     - Art. 26
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - Art. 26
-    articulos_destino:
-    - Art. 14
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título Preliminar
-    articulos_origen:
-    - Art. 1
-    articulos_destino:
-    - Art. 9
   cita:
   - norma_id: norm-es-lo-1-2004
     articulos_origen:
@@ -76,12 +48,6 @@ relaciones:
   - norma_id: norm-es-2007-6115
     articulos_origen:
     - Art. 26
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - Art. 26
-    titulo_destino: Título PRELIMINAR
-    articulos_destino:
-    - Art. 14
   - norma_id: norm-es-l-39-2015
     titulo_origen: Título Preliminar
     articulos_origen:
@@ -94,139 +60,16 @@ relaciones:
     - Art. 41
     articulos_destino:
     - Art. 109
-  - norma_id: norm-es-l-39-2015
-    titulo_origen: Título III
-    articulos_origen:
-    - Art. 41
-  - norma_id: norm-es-l-40-2015
-    titulo_origen: Título III
-    articulos_origen:
-    - Art. 41
   - norma_id: norm-es-l-9-2017
     titulo_origen: Título III
     articulos_origen:
     - Art. 41
-  - norma_id: norm-es-l-39-2015
-    titulo_origen: Título IV
-    articulos_origen:
-    - Art. 46
-  - norma_id: norm-es-l-40-2015
-    titulo_origen: Título IV
-    articulos_origen:
-    - Art. 46
-  - norma_id: norm-es-l-39-2015
-    titulo_origen: Título IV
-    articulos_origen:
-    - Art. 52
-  - norma_id: norm-es-l-40-2015
-    titulo_origen: Título IV
-    articulos_origen:
-    - Art. 52
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título V
-    articulos_origen:
-    - D. Adicional primera. Constitución de la Autoridad Independiente para la Igualdad
-      de Trato y la No Discriminación.
-    disposiciones_destino:
-    - D. Adicional primera
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título V
-    articulos_origen:
-    - D. Adicional primera. Constitución de la Autoridad Independiente para la Igualdad
-      de Trato y la No Discriminación.
   - norma_id: norm-es-2000-544
     titulo_origen: Título V
     articulos_origen:
     - D. Adicional cuarta. No afectación de la legislación en materia de extranjería.
-  - norma_id: norm-es-l-39-2015
-    titulo_origen: Título V
-    articulos_origen:
-    - D. Final cuarta. Modificación de la Ley 39/2015, de 1 de octubre, del Procedimiento
-      Administrativo Común de las Administraciones Públicas.
-    articulos_destino:
-    - Art. 77
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título V
-    articulos_origen:
-    - D. Final octava. Título competencial.
-    titulo_destino: Título PRELIMINAR
-    articulos_destino:
-    - Art. 9
-    - Art. 10
-    - Art. 11
-    - Art. 25
-    - Art. 33
-    - Art. 149
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título V
-    articulos_origen:
-    - D. Final octava. Título competencial.
-    articulos_destino:
-    - Art. 9
-    - Art. 10
-    - Art. 11
-    - Art. 149
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título V
-    articulos_origen:
-    - D. Final octava. Título competencial.
-    articulos_destino:
-    - Art. 149
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título V
-    articulos_origen:
-    - D. Final octava. Título competencial.
-    articulos_destino:
-    - Art. 17
-    - Art. 149
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título V
-    articulos_origen:
-    - D. Final octava. Título competencial.
-    articulos_destino:
-    - Art. 20
-    - Art. 149
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título V
-    articulos_origen:
-    - D. Final octava. Título competencial.
-    articulos_destino:
-    - Art. 28
-    - Art. 29
-    - Art. 30
-    - Art. 149
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título V
-    articulos_origen:
-    - D. Final octava. Título competencial.
-    articulos_destino:
-    - Art. 31
-    - Art. 37
-    - Art. 38
-    - Art. 149
-    disposiciones_destino:
-    - D. Final cuarta
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título V
-    articulos_origen:
-    - D. Final octava. Título competencial.
-    articulos_destino:
-    - Art. 149
-    disposiciones_destino:
-    - D. Adicional cuarta
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título V
-    articulos_origen:
-    - D. Final octava. Título competencial.
-    articulos_destino:
-    - Art. 149
-    disposiciones_destino:
-    - D. Final primera
   modifica:
   - norma_id: norm-es-2013-12632
-    articulos_origen:
-    - Art. 26
-  - norma_id: norm-es-c-1978
     articulos_origen:
     - Art. 26
   - norma_id: norm-es-l-39-2015
@@ -250,7 +93,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-ce-1978
   articulos:
-  - norma_id: '27'
   - norma_id: norm-es-2000-544
   - norma_id: norm-es-l-39-2015
   - norma_id: norm-es-l-40-2015
@@ -321,7 +163,7 @@ La ley que se presenta tiene la vocación de convertirse en el mínimo común no
 
 En efecto, la evolución de nuestra sociedad exige una respuesta más amplia y eficaz para abordar los retos que tiene por delante en materia de inclusión, ciudadanía y disfrute de derechos humanos y libertades fundamentales, sin discriminación. En España hemos vivido con éxito un proceso de apertura y respeto de la diversidad y pluralidad, que ha conllevado un reconocimiento legal de derechos de la ciudadanía y es necesario, consiguientemente, disponer de una herramienta que permita de manera efectiva que puedan disfrutar de estos todas las personas, con independencia de cualquier circunstancia personal o social. Asimismo, este proceso de apertura, de la mano del desarrollo económico y social, ha dado lugar a una diversificación mayor de la ciudadanía, cuya convivencia y cohesión tiene que garantizarse a través del reconocimiento de la dignidad de la persona, los derechos fundamentales y el libre desarrollo de la personalidad, que, tal y como reconoce el artículo 10 de la Constitución, son fundamentos del orden público y la paz social.
 
-Por todo ello, resulta oportuno consolidar legislativamente la igualdad y establecer nuevas garantías para su disfrute, siguiendo la pauta normativa de la [Ley Orgánica 3/2007](LO3_2007_igualdad_efectiva_mujeres_hombres.md), de 22 de marzo, para la igualdad efectiva de mujeres y hombres, culminando así un proceso de iniciativas legislativas a favor de la igualdad de trato y la no discriminación que se han venido desarrollando y que han situado a España en la vanguardia de los países más avanzados en políticas de igualdad. En este sentido, con esta ley se pretende dar respuesta a una necesidad normativa concreta: crear un instrumento eficaz contra toda discriminación que pueda sufrir cualquier persona y que aborde todos los ámbitos desde los que esta se pueda producir, acogiendo la concepción más moderna de los derechos humanos.
+Por todo ello, resulta oportuno consolidar legislativamente la igualdad y establecer nuevas garantías para su disfrute, siguiendo la pauta normativa de la [Ley Orgánica 3/2007](./LO3_2007_igualdad_efectiva_mujeres_hombres.md), de 22 de marzo, para la igualdad efectiva de mujeres y hombres, culminando así un proceso de iniciativas legislativas a favor de la igualdad de trato y la no discriminación que se han venido desarrollando y que han situado a España en la vanguardia de los países más avanzados en políticas de igualdad. En este sentido, con esta ley se pretende dar respuesta a una necesidad normativa concreta: crear un instrumento eficaz contra toda discriminación que pueda sufrir cualquier persona y que aborde todos los ámbitos desde los que esta se pueda producir, acogiendo la concepción más moderna de los derechos humanos.
 
 Entre los propósitos de esta ley está el de trasponer de manera más adecuada los objetivos y fines de las Directivas 2000/43/CE y 2000/78/CE, lo que solo se hizo parcialmente en la Ley 62/2003, de 30 de diciembre, de medidas fiscales, administrativas y del orden social, sin un adecuado debate público en un ámbito que requiere sensibilización y visibilización pública, una repercusión social y política de sus deliberaciones y una tramitación parlamentaria significativa. Asimismo, esta trasposición fue objeto de un análisis crítico por parte de la Comisión Europea, las organizaciones sociales, y especialmente las de derechos humanos, proceso que generó una serie de propuestas de mejora. La trasposición se ha demostrado además insuficiente e ineficiente a la hora de acometer los problemas relativos a la igualdad y la no discriminación en la sociedad española, sobre todo en el actual contexto de crisis sanitaria, social y económica.
 
@@ -339,9 +181,9 @@ La ley persigue un doble objetivo: prevenir y erradicar cualquier forma de discr
 
 Es una ley de garantías que no pretende tanto reconocer nuevos derechos como garantizar los que ya existen. En este sentido, desarrolla el artículo 14 de la Constitución incorporando la amplia jurisprudencia constitucional al respecto. Tal y como han acreditado los informes de diversos organismos competentes, el gran problema en esta materia en España no es la regulación de la igualdad y no discriminación, sino la garantía del cumplimiento de las normas que la regulan.
 
-En segundo lugar, se trata de una ley general, frente a las leyes sectoriales, que opera a modo de legislación general de protección ante cualquier discriminación. España ha hecho grandes avances en esta materia durante los últimos años, especialmente en género a través de la [Ley Orgánica 1/2004](LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género, y la [Ley Orgánica 3/2007](./LO3_2007_igualdad_efectiva_mujeres_hombres.md), de 22 de marzo, para la igualdad efectiva de mujeres y hombres. Asimismo, cabe destacar la firma del Pacto de Estado contra la Violencia de Género en diciembre de 2017. Esta ley está inspirada en la accesibilidad universal, entendida, asumida y aplicada en todas sus vertientes: física, cognitiva, actitudinal y de comunicación, dado que esta ley tiene sentido si los derechos que recoge pueden ser disfrutados por todas las personas sin excepción, en todos los ámbitos que le son de aplicación.
+En segundo lugar, se trata de una ley general, frente a las leyes sectoriales, que opera a modo de legislación general de protección ante cualquier discriminación. España ha hecho grandes avances en esta materia durante los últimos años, especialmente en género a través de la [Ley Orgánica 1/2004](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género, y la [Ley Orgánica 3/2007](./LO3_2007_igualdad_efectiva_mujeres_hombres.md), de 22 de marzo, para la igualdad efectiva de mujeres y hombres. Asimismo, cabe destacar la firma del Pacto de Estado contra la Violencia de Género en diciembre de 2017. Esta ley está inspirada en la accesibilidad universal, entendida, asumida y aplicada en todas sus vertientes: física, cognitiva, actitudinal y de comunicación, dado que esta ley tiene sentido si los derechos que recoge pueden ser disfrutados por todas las personas sin excepción, en todos los ámbitos que le son de aplicación.
 
-También en relación con la discapacidad, se ha promulgado un cuerpo amplio de medidas legislativas, administrativas y de otra índole dirigidas a asegurar el pleno ejercicio de todos los derechos humanos y las libertades fundamentales de las personas con discapacidad sin discriminación alguna en atención a esta causa, destacando especialmente el [Real Decreto Legislativo 1/2013](RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md), de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, la Ley 27/2007, de 23 de octubre, por la que se reconocen las lenguas de signos españolas y se regulan los medios de apoyo a la comunicación oral de las personas sordas, con discapacidad auditiva y sordociegas, y la Ley 26/2011, de 1 de agosto, de adaptación normativa a la Convención Internacional sobre los Derechos de las Personas con Discapacidad, ratificada por España, junto con su Protocolo Facultativo, en noviembre de 2007 y en vigor en el Estado español desde el 3 de mayo de 2008. Igualmente, la Ley 13/2005, de 1 de julio, que modifica el Código Civil en materia de derecho a contraer matrimonio, y la Ley 3/2007, de 15 de marzo, reguladora de la rectificación registral de la mención relativa al sexo de las personas, supusieron grandes avances normativos en la consecución de la igualdad legal y la eliminación de ciertas parcelas de discriminación por razón de la orientación o identidad sexual. Pero existen déficits y desequilibrios, ya que no se protege de la misma manera ni en todos los casos, según el tipo de discriminación. Lo que hace la ley es extender la protección frente a la discriminación por cualquier motivo y en todos los ámbitos previstos en la ley.
+También en relación con la discapacidad, se ha promulgado un cuerpo amplio de medidas legislativas, administrativas y de otra índole dirigidas a asegurar el pleno ejercicio de todos los derechos humanos y las libertades fundamentales de las personas con discapacidad sin discriminación alguna en atención a esta causa, destacando especialmente el [Real Decreto Legislativo 1/2013](./RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md), de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, la Ley 27/2007, de 23 de octubre, por la que se reconocen las lenguas de signos españolas y se regulan los medios de apoyo a la comunicación oral de las personas sordas, con discapacidad auditiva y sordociegas, y la Ley 26/2011, de 1 de agosto, de adaptación normativa a la Convención Internacional sobre los Derechos de las Personas con Discapacidad, ratificada por España, junto con su Protocolo Facultativo, en noviembre de 2007 y en vigor en el Estado español desde el 3 de mayo de 2008. Igualmente, la Ley 13/2005, de 1 de julio, que modifica el Código Civil en materia de derecho a contraer matrimonio, y la Ley 3/2007, de 15 de marzo, reguladora de la rectificación registral de la mención relativa al sexo de las personas, supusieron grandes avances normativos en la consecución de la igualdad legal y la eliminación de ciertas parcelas de discriminación por razón de la orientación o identidad sexual. Pero existen déficits y desequilibrios, ya que no se protege de la misma manera ni en todos los casos, según el tipo de discriminación. Lo que hace la ley es extender la protección frente a la discriminación por cualquier motivo y en todos los ámbitos previstos en la ley.
 
 Por último, la ley se caracteriza por ser integral respecto de los motivos de discriminación, tal y como se refleja en su Título Preliminar, que establece los ámbitos objetivo y subjetivo de aplicación. Por lo que respecta al ámbito subjetivo, toma como referencia el artículo 14 de la Constitución y, junto a los seis motivos de discriminación recogidos en la normativa comunitaria (sexo, origen racial o étnico, discapacidad, edad, religión o creencias y orientación sexual), incorpora expresamente los de enfermedad o condición de salud, estado serológico y/o predisposición genética a sufrir patologías y trastornos, identidad sexual, expresión de género, lengua y situación socioeconómica, por su especial relevancia social y mantiene la cláusula abierta que cierra el mencionado artículo. Este carácter integral se manifiesta también en los ámbitos de la vida política, económica, cultural y social a los que se aplica la ley; a saber, el empleo, el trabajo, la educación, la sanidad, servicios sociales, el acceso a bienes y servicios, incluida la vivienda, la participación social o política y la publicidad y medios de comunicación, estableciendo un conjunto de obligaciones que vinculan incondicionadamente a todas las administraciones públicas y en la forma que la propia Ley establece en el caso de las relaciones entre particulares. Por otro lado, parte del supuesto de que no cualquier trato diferenciado constituye un acto de discriminación, y es de destacar que aborda expresamente la cuestión de los límites del trato igual, de manera que en este no se puedan amparar conductas que en realidad atenten contra la igualdad de trato sea directa o indirectamente. Resulta relevante tener en cuenta que los actos discriminatorios se cometen en un contexto de discriminación estructural que explica las desigualdades históricas como resultado de una situación de exclusión social y sometimiento sistemático a través de prácticas sociales, creencias, prejuicios y estereotipos.
 
@@ -1161,7 +1003,7 @@ Dos. Se modifica el apartado 7 del artículo 60, que pasa a tener la siguiente
 
 A los efectos de lo dispuesto en el párrafo anterior, el órgano judicial, de oficio o a instancia de parte, podrá recabar informe de los organismos públicos competentes en materia de igualdad.»
 
-#### Disposición final cuarta. Modificación de la [Ley 39/2015](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
+#### Disposición final cuarta. Modificación de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
 
 Se añade un nuevo apartado 3 bis en el artículo 77 de la [Ley 39/2015](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, con la siguiente redacción:
 
@@ -1273,42 +1115,33 @@ PEDRO SÁNCHEZ PÉREZ-CASTEJÓN
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-2000-544**](../01_marco_normativo_general_y_organico/LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
-- **Fundamentado en**: [**BOE-A-2007-6115**](./LO3_2007_igualdad_efectiva_mujeres_hombres.md)
-- **Fundamentado en**: [**BOE-A-2013-12632**](./RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
-- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- **Fundamentado en**: [**L9_2017 Contratos del Sector Publico (LCSP)**](../02_gestion_y_administracion_centros/L9_2017_contratos_sector_publico_transponen_ordenamiento_juridico.md)
-- **Fundamentado en**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
-- **Fundamento de**: [**Resolucion BOC 125**](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/R19_2_2025_establece_protocolo_actuacion_ante_situaciones_acoso.md)
+- **Fundamentado en**: **BOE-A-2000-544**
+- **Fundamentado en**: **BOE-A-2007-6115**
+- **Fundamentado en**: **BOE-A-2013-12632**
+- **Fundamentado en**: **CE_1978 Constitucion Espanola**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamentado en**: **L40_2015 Regimen Juridico del Sector Publico**
+- **Fundamentado en**: **L9_2017 Contratos del Sector Publico (LCSP)**
+- **Fundamentado en**: **LO1_2004 Proteccion Integral contra la Violencia de Genero**
+- **Fundamento de**: **Resolucion BOC 125**
 
 ### Fundamentos de Derecho
 
-- [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- [**BOE-A-2000-544**](../01_marco_normativo_general_y_organico/LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
-- [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- [**L9_2017 Contratos del Sector Publico (LCSP)**](../02_gestion_y_administracion_centros/L9_2017_contratos_sector_publico_transponen_ordenamiento_juridico.md)
-- [**BOE-A-2007-6115**](./LO3_2007_igualdad_efectiva_mujeres_hombres.md)
-- [**BOE-A-2013-12632**](./RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
-- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- **CE_1978 Constitucion Espanola**
+- **BOE-A-2000-544**
+- **L39_2015 Procedimiento Administrativo Comun**
+- **L40_2015 Regimen Juridico del Sector Publico**
+- **L9_2017 Contratos del Sector Publico (LCSP)**
+- **BOE-A-2007-6115**
+- **BOE-A-2013-12632**
+- **LO1_2004 Proteccion Integral contra la Violencia de Genero**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**BOE-A-2007-6115**](./LO3_2007_igualdad_efectiva_mujeres_hombres.md) desde *(Art. 26)*
-- **Desarrolla**: `norm-es-c-1978` (Art. 14) desde *(Art. 26)*
-- **Desarrolla**: `norm-es-c-1978` (Art. 9) desde *(Título Preliminar, Art. 1)*
-- **Modifica**: [**BOE-A-2013-12632**](./RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md) desde *(Art. 26)*
-- **Modifica**: `norm-es-c-1978` desde *(Art. 26)*
-- **Modifica**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (D. Final cuarta) desde *(Título V, D. Final cuarta. Modificación de la [Ley 39/2015](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 14, Art. 9, Art. 10)
-- **Fundamentado en**: `norm-es-c-1978` (Art. 10) desde *(Art. 26)*
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 4, Art. 29) desde *(Título II, Capítulo I. Garantías del derecho a la igualdad de trato y no discriminación., Art. 31)*
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 40, Art. 18) desde *(Título III, Art. 44)*
+### Relaciones Directas
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - **Fundamentado en**: [**BOE-A-2000-544**](../01_marco_normativo_general_y_organico/LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
 - **Fundamentado en**: [**BOE-A-2007-6115**](./LO3_2007_igualdad_efectiva_mujeres_hombres.md)
 - **Fundamentado en**: [**BOE-A-2013-12632**](./RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
@@ -1316,30 +1149,32 @@ PEDRO SÁNCHEZ PÉREZ-CASTEJÓN
 - **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
 - **Fundamentado en**: [**L9_2017 Contratos del Sector Publico (LCSP)**](../02_gestion_y_administracion_centros/L9_2017_contratos_sector_publico_transponen_ordenamiento_juridico.md)
 - **Fundamentado en**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
-- **En concordancia con**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 112) desde *(Título III, Art. 40)*
-- **En concordancia con**: [**BOE-A-2013-12632**](./RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md) desde *(Título IV, Art. 46)*
-- **Cita a**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md) desde *(Art. 26)*
-- **Cita a**: [**BOE-A-2007-6115**](./LO3_2007_igualdad_efectiva_mujeres_hombres.md) desde *(Art. 26)*
-- **Cita a**: `norm-es-c-1978` (Título PRELIMINAR, Art. 14) desde *(Art. 26)*
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 2) desde *(Título Preliminar, Art. 2)*
-- **Cita a**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Art. 109) desde *(Título III, Art. 41)*
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) desde *(Título III, Art. 41)*
-- **Cita a**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) desde *(Título III, Art. 41)*
-- **Cita a**: [**L9_2017 Contratos del Sector Publico (LCSP)**](../02_gestion_y_administracion_centros/L9_2017_contratos_sector_publico_transponen_ordenamiento_juridico.md) desde *(Título III, Art. 41)*
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) desde *(Título IV, Art. 46)*
-- **Cita a**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) desde *(Título IV, Art. 46)*
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) desde *(Título IV, Art. 52)*
-- **Cita a**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) desde *(Título IV, Art. 52)*
-- **Cita a**: `norm-es-c-1978` (D. Adicional primera) desde *(Título V, D. Adicional primera. Constitución de la Autoridad Independiente para la Igualdad de Trato y la No Discriminación.)*
-- **Cita a**: `norm-es-c-1978` desde *(Título V, D. Adicional primera. Constitución de la Autoridad Independiente para la Igualdad de Trato y la No Discriminación.)*
-- **Cita a**: [**BOE-A-2000-544**](../01_marco_normativo_general_y_organico/LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md) desde *(Título V, D. Adicional cuarta. No afectación de la legislación en materia de extranjería.)*
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 77) desde *(Título V, D. Final cuarta. Modificación de la [Ley 39/2015](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.)*
-- **Cita a**: `norm-es-c-1978` (Título PRELIMINAR, Art. 9, Art. 10, Art. 11, Art. 25, Art. 33, Art. 149) desde *(Título V, D. Final octava. Título competencial.)*
-- **Cita a**: `norm-es-c-1978` (Art. 9, Art. 10, Art. 11, Art. 149) desde *(Título V, D. Final octava. Título competencial.)*
-- **Cita a**: `norm-es-c-1978` (Art. 149) desde *(Título V, D. Final octava. Título competencial.)*
-- **Cita a**: `norm-es-c-1978` (Art. 17, Art. 149) desde *(Título V, D. Final octava. Título competencial.)*
-- **Cita a**: `norm-es-c-1978` (Art. 20, Art. 149) desde *(Título V, D. Final octava. Título competencial.)*
-- **Cita a**: `norm-es-c-1978` (Art. 28, Art. 29, Art. 30, Art. 149) desde *(Título V, D. Final octava. Título competencial.)*
-- **Cita a**: `norm-es-c-1978` (Art. 31, Art. 37, Art. 38, Art. 149, D. Final cuarta) desde *(Título V, D. Final octava. Título competencial.)*
-- **Cita a**: `norm-es-c-1978` (Art. 149, D. Adicional cuarta) desde *(Título V, D. Final octava. Título competencial.)*
-- **Cita a**: `norm-es-c-1978` (Art. 149, D. Final primera) desde *(Título V, D. Final octava. Título competencial.)*
+- **Desarrolla**: [**BOE-A-2007-6115**](./LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+- **Cita**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- **Cita**: [**BOE-A-2007-6115**](./LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+- **Cita**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Cita**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Cita**: [**L9_2017 Contratos del Sector Publico (LCSP)**](../02_gestion_y_administracion_centros/L9_2017_contratos_sector_publico_transponen_ordenamiento_juridico.md)
+- **Cita**: [**BOE-A-2000-544**](../01_marco_normativo_general_y_organico/LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
+- **Modifica**: [**BOE-A-2013-12632**](./RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
+- **Modifica**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Concordancia**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Concordancia**: [**BOE-A-2013-12632**](./RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
+- **Fundamentos derecho**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Articulos**: [**BOE-A-2000-544**](../01_marco_normativo_general_y_organico/LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
+- **Articulos**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Articulos**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Articulos**: [**L9_2017 Contratos del Sector Publico (LCSP)**](../02_gestion_y_administracion_centros/L9_2017_contratos_sector_publico_transponen_ordenamiento_juridico.md)
+- **Articulos**: [**BOE-A-2007-6115**](./LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+- **Articulos**: [**BOE-A-2013-12632**](./RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
+- **Articulos**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+
+### Fundamentos de Derecho
+- [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**BOE-A-2000-544**](../01_marco_normativo_general_y_organico/LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
+- [**L9_2017 Contratos del Sector Publico (LCSP)**](../02_gestion_y_administracion_centros/L9_2017_contratos_sector_publico_transponen_ordenamiento_juridico.md)
+- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- [**BOE-A-2007-6115**](./LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+- [**BOE-A-2013-12632**](./RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
+

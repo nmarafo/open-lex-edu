@@ -32,13 +32,6 @@ relaciones:
   - norma_id: norm-es-2016-3229
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
-  - norma_id: norm-can-l-6-2014
-    articulos_destino:
-    - Art. 121
-    - Art. 123
-    - Art. 124
-    - Art. 125
-    - Art. 3
   - norma_id: norm-can-d-81-2010
     articulos_destino:
     - Art. 121
@@ -60,33 +53,7 @@ relaciones:
     - Art. 124
     - Art. 125
     - Art. 3
-  - norma_id: norm-es-2016-3229
-    articulos_destino:
-    - Art. 121
-    - Art. 123
-    - Art. 124
-    - Art. 125
-    - Art. 3
-  - norma_id: norm-es-lo-2-2006
-    articulos_destino:
-    - Art. 121
-    - Art. 123
-    - Art. 124
-    - Art. 125
-    - Art. 3
   - norma_id: norm-can-d-106-2009
-    articulos_destino:
-    - Art. 38
-    - Art. 3
-    - Art. 5
-    - Art. 21
-  - norma_id: norm-can-d-81-2010
-    articulos_destino:
-    - Art. 38
-    - Art. 3
-    - Art. 5
-    - Art. 21
-  - norma_id: norm-can-o-2013-10-09
     articulos_destino:
     - Art. 38
     - Art. 3
@@ -104,22 +71,6 @@ relaciones:
     - Art. 3
     - Art. 5
     - Art. 21
-  - norma_id: norm-can-d-81-2010
-    articulos_destino:
-    - Art. 56
-  - norma_id: norm-can-o-2013-10-09
-    articulos_destino:
-    - Art. 56
-  - norma_id: norm-can-d-81-2010
-    articulos_destino:
-    - Art. 52
-    - Art. 20
-    - Art. 38
-  - norma_id: norm-can-o-2013-10-09
-    articulos_destino:
-    - Art. 52
-    - Art. 20
-    - Art. 38
   - norma_id: norm-es-lo-8-2021
   modifica:
   - norma_id: norm-can-d-212-1991
@@ -139,12 +90,7 @@ relaciones:
   - norma_id: norm-es-2010-12201
     articulos_destino:
     - Art. 91
-  concordancia:
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 22
   cita:
-  - norma_id: norm-es-c-1978
   - norma_id: norm-can-d-106-2009
     articulos_destino:
     - Art. 3
@@ -168,7 +114,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-can-d-106-2009
   - norma_id: norm-can-d-81-2010
@@ -191,27 +136,27 @@ fundamentos_derecho:
 - norma_id: norm-can-d-224-2017-roc-cifp
 - norma_id: norm-can-d-81-2010
 - norma_id: norm-can-o-2013-10-09
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-can-d-25-2018
 - norma_id: norm-can-o-1-9-2010
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2016-3229
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 - norma_id: norm-es-2010-4518
 - norma_id: norm-es-2007-6115
+- norma_id: norm-can-o-15-1-2001
 ---
 # Resolución de 21 de junio de 2018, de la Viceconsejería de Educación y Universidades, por la que se dictan instrucciones de organización y funcionamiento dirigidas a los centros docentes públicos no universitarios de la Comunidad Autónoma de Canarias para el curso 2018/19 (BOC n.º 124, de 28 de junio).
 
 ## Preámbulo
 
-Primero.- La [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la mejora de la calidad educativa (en adelante LOMCE), en tanto en cuanto modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (en adelante LOE), en las etapas educativas de Educación Secundaria Obligatoria, Bachillerato y Educación de Personas Adultas, conlleva la generalización del nuevo marco curricular y evaluativo de estas enseñanzas; asimismo, la [Ley 6/2014](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md), de 25 de julio, Canaria de Educación no Universitaria (BOC nº 152, de 7 de agosto) determina que el sistema educativo en Canarias se vaya configurando, progresivamente, dentro de los límites establecidos por los planes y líneas estratégicas que desarrollan dicha Ley, los cuales se han ido elaborando e implementando, y que en el curso 2018/19 se concretarán con medidas reguladoras y de ejecución de los planes.
+Primero.- La Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa (en adelante LOMCE), en tanto en cuanto modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (en adelante LOE), en las etapas educativas de Educación Secundaria Obligatoria, Bachillerato y Educación de Personas Adultas, conlleva la generalización del nuevo marco curricular y evaluativo de estas enseñanzas; asimismo, la [Ley 6/2014](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md), de 25 de julio, Canaria de Educación no Universitaria (BOC nº 152, de 7 de agosto) determina que el sistema educativo en Canarias se vaya configurando, progresivamente, dentro de los límites establecidos por los planes y líneas estratégicas que desarrollan dicha Ley, los cuales se han ido elaborando e implementando, y que en el curso 2018/19 se concretarán con medidas reguladoras y de ejecución de los planes.
 Segundo.- Los flujos de información existentes entre los centros educativos y esta Administración favorecen un ejercicio de planificación educativa que intenta ser eficaz y eficiente, desde el reconocimiento de la ineludible autonomía de los centros para adecuar sus actuaciones a las circunstancias concretas y a las características del alumnado, con el fin de que el mismo pueda alcanzar cotas superiores de éxito escolar.
 Tercero.- El ejercicio eficaz de esa autonomía pedagógica de la que disponen los centros educativos, por un lado, y el hecho de que estos se encuentren inmersos en procesos de evaluación o de calidad, por otro, permite que cada centro pueda contribuir mediante su propio valor añadido, expresado como la diferencia entre los resultados esperados dado su contexto socioeducativo y los resultados obtenidos, a la mejora del éxito en todo el sistema educativo. La participación en este proceso de mejora continua del éxito escolar (mejores tasas de titulación y de idoneidad; menores tasas de absentismo y de abandono escolar) pasa por un acertado diseño, implementación y actualización de los instrumentos de planificación general: proyecto educativo, proyecto de gestión, programación general anual (en adelante PGA), normas de organización y funcionamiento, así como de los planes, programas y proyectos que conforman la identidad educativa y organizativa de cada centro. FUNDAMENTOS DE DERECHO
 Primero.- La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (en adelante LOE) reconoce la autonomía pedagógica y de gestión de los centros docentes y define el ejercicio Página
 
-efectivo de esa autonomía a través de la elaboración de distintos planes, proyectos y programaciones. El reconocimiento de esa autonomía, y su ejercicio efectivo, evidencian una de las características esenciales del sistema educativo no universitario: su descentralización, o lo que es lo mismo, la corresponsabilidad de distintos agentes en la consecución de los fines que persigue el sistema educativo. La elaboración del proyecto educativo del centro (artículo 121 de la LOE, en su redacción dada por el artículo único, apartados setenta y cuatro y setenta y cinco de la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la mejora de la calidad educativa -en adelante, LOMCE-), así como la elaboración del proyecto de gestión (artículo 123 de la LOE) y las normas de organización, funcionamiento y convivencia (artículo 124, en su redacción dada por el
+efectivo de esa autonomía a través de la elaboración de distintos planes, proyectos y programaciones. El reconocimiento de esa autonomía, y su ejercicio efectivo, evidencian una de las características esenciales del sistema educativo no universitario: su descentralización, o lo que es lo mismo, la corresponsabilidad de distintos agentes en la consecución de los fines que persigue el sistema educativo. La elaboración del proyecto educativo del centro (artículo 121 de la LOE, en su redacción dada por el artículo único, apartados setenta y cuatro y setenta y cinco de la Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa -en adelante, LOMCE-), así como la elaboración del proyecto de gestión (artículo 123 de la LOE) y las normas de organización, funcionamiento y convivencia (artículo 124, en su redacción dada por el
 artículo único, apartado setenta y ocho de la LOMCE), junto a la Programación General Anual (artículo 125 de la LOE), en adelante, PGA y el resto de planes y programas que los desarrollan, constituyen la expresión de la mejor respuesta educativa que cada centro puede ofrecer a su alumnado. De ahí la importancia y la necesidad de lograr que cada uno de esos documentos sea la expresión de un firme compromiso de toda la comunidad educativa, así como la fuente de decisión de cada una de las acciones que se desarrollen en los centros.
 Segundo.- La [Ley 6/2014](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md), de 25 de julio, Canaria de Educación no Universitaria recoge en su exposición de motivos la necesidad para Canarias de contar con un sistema educativo que siga de cerca los resultados obtenidos en todos y cada uno de los centros educativos e impulse continuamente procesos de mejora encaminados a lograr que todo el alumnado alcance los más altos niveles de aprendizaje. Así mismo, dicha Ley contempla, en su artículo 3.c) como uno de los principios rectores que regirán el sistema educativo canario, la mejora continua de los centros y servicios educativos para que en cada momento puedan ofrecer la respuesta más adecuada dadas las características del alumnado y las condiciones disponibles, aportando su propio valor añadido a las condiciones definidas para el conjunto del sistema educativo.
 Tercero.- El Decreto 89/2014, de 1 de agosto, por el que se establece la ordenación y el currículo de la Educación Primaria en la Comunidad Autónoma de Canarias (BOC nº 156, de 13 de agosto).
@@ -434,9 +379,9 @@ sistema y la disminución del abandono escolar temprano. Los centros que forman 
 
 **4.2.** Jefatura de estudios de turno y adjunta.
 
-**4.2.1.** En aquellos centros educativos en los que la docencia se organice en más de un turno podrán existir tantas jefaturas de estudios como turnos. Dicha jefatura de estudios tendrá, para su turno respectivo, la totalidad de las atribuciones establecidas en el artículo 7 l [Decreto.
+**4.2.1.** En aquellos centros educativos en los que la docencia se organice en más de un turno podrán existir tantas jefaturas de estudios como turnos. Dicha jefatura de estudios tendrá, para su turno respectivo, la totalidad de las atribuciones establecidas en el artículo 7 l Decreto.
 
-106/2009](../04_organizacion_escolar_y_funcionamiento/D106_2009_regula_funcion_directiva_centros_docentes_publicos.md), de 28 de julio, por el que se regula la función directiva en los centros docentes públicos no universitarios dependientes de la Comunidad Autónoma de Canarias (BOC nº 195, de 11 de agosto), modificado por el Decreto 121/2015, de 22 de mayo (BOC nº 101, de 28 de mayo). Las jefaturas de estudios de turno actuarán de forma coordinada con el resto del equipo directivo.
+106/2009, de 28 de julio, por el que se regula la función directiva en los centros docentes públicos no universitarios dependientes de la Comunidad Autónoma de Canarias (BOC nº 195, de 11 de agosto), modificado por el Decreto 121/2015, de 22 de mayo (BOC nº 101, de 28 de mayo). Las jefaturas de estudios de turno actuarán de forma coordinada con el resto del equipo directivo.
 
 **4.2.2.** El artículo 3 del antedicho [Decreto 106/2009](../04_organizacion_escolar_y_funcionamiento/D106_2009_regula_funcion_directiva_centros_docentes_publicos.md), contempla la posibilidad de autorizar jefaturas de estudios adjuntas cuando el número de unidades y la complejidad organizativa del centro docente, de la oferta de enseñanzas y de los proyectos singulares que en el mismo se desarrolle así lo requieran, y según lo dispuesto en la normativa de organización y funcionamiento de los centros docentes públicos. La jefatura de estudios adjunta, cuando se autorice, formará parte del equipo directivo y dependerá directamente de la persona que ejerza la jefatura de estudios, que le encomendará las funciones que ha de desempeñar, de entre aquellas que le son propias, y que se relacionan en el artículo 7 de dicho [Decreto 106/2009](../04_organizacion_escolar_y_funcionamiento/D106_2009_regula_funcion_directiva_centros_docentes_publicos.md). Además, tendrá las competencias que le asigne el director o directora del centro y las que le sean encomendadas por la Administración educativa o las disposiciones vigentes.
 
@@ -630,7 +575,7 @@ b) Las ausencias por desempeño laboral que impliquen salida del centro motivada
 
 4. Número de alumnos y alumnas que se desplazan 2 .
 
-5. Contenido del programa que dicha actividad generará dentro y fuera del centro escolar 3 . Si la movilidad es fruto de un proyecto europeo Era smus+, los centros, además de informar a la Dirección T erritorial correspondiente, deberán remitir a la cuenta de correo electrónico de la Oficina de Programas Europeos de Educación. Asimismo, los centros deberán disponer de una relación de personas que se desplazan con los teléfonos de contacto -familiar- para poder establecer comunicación con rapidez en caso de necesidad. Esta relación debe ser accesible al equipo directivo incluso en días y horas en que el centro esté cerrado. Una vez finalizada la movilidad, el profesorado participante acreditará ante la dirección del centro, en su caso, la asistencia a dicha actividad. 2 ORDEN de 15 de enero de 2001, por la que se regulan las actividades extraescolares y complementarias en los centros públicos no universitarios de la Comunidad Autónoma de Canarias, resuelvo quinto, apartado 5.3.(BOC n.º 11, de 24 de enero) . 3 ORDEN de 19 de enero de 2001, por la que se dictan instrucciones sobre las medidas de seguridad a aplicar por el profesorado o acompañantes en las actividades extraescolares, escolares y/o complementarias, que realicen los centros docentes públicos no uni versitarios de la Comunidad Autónoma de Canarias, resuelvo segundo, apartado 2.5 (BOC n.º 11, de 24 de enero) .
+5. Contenido del programa que dicha actividad generará dentro y fuera del centro escolar 3 . Si la movilidad es fruto de un proyecto europeo Era smus+, los centros, además de informar a la Dirección T erritorial correspondiente, deberán remitir a la cuenta de correo electrónico de la Oficina de Programas Europeos de Educación. Asimismo, los centros deberán disponer de una relación de personas que se desplazan con los teléfonos de contacto -familiar- para poder establecer comunicación con rapidez en caso de necesidad. Esta relación debe ser accesible al equipo directivo incluso en días y horas en que el centro esté cerrado. Una vez finalizada la movilidad, el profesorado participante acreditará ante la dirección del centro, en su caso, la asistencia a dicha actividad. 2 [ORDEN de 15 de enero de 2001](../04_organizacion_escolar_y_funcionamiento/O15_1_2001_regulan_actividades_extraescolares_complementarias_centros_publicos_canarias.md), por la que se regulan las actividades extraescolares y complementarias en los centros públicos no universitarios de la Comunidad Autónoma de Canarias, resuelvo quinto, apartado 5.3.(BOC n.º 11, de 24 de enero) . 3 ORDEN de 19 de enero de 2001, por la que se dictan instrucciones sobre las medidas de seguridad a aplicar por el profesorado o acompañantes en las actividades extraescolares, escolares y/o complementarias, que realicen los centros docentes públicos no uni versitarios de la Comunidad Autónoma de Canarias, resuelvo segundo, apartado 2.5 (BOC n.º 11, de 24 de enero) .
 
 c) Las solicitudes que supongan modificación en la situación administrativa o laboral (excedencias, jubilaciones, comisiones de servicios, cargos electos, liberaciones sindicales, etc.) deberán tramitarse ante el órgano competente con la antelación establecida.
 d) La dirección del centro educativo procederá, por la vía de urgencia, a la comunicación al órgano competente del fallecimiento de un docente o de una docente, en cuanto se tenga conocimiento del hecho.
@@ -672,71 +617,63 @@ La empresa contratista está obligada a poner a disposición del personal que re
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](../04_organizacion_escolar_y_funcionamiento/D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
-- **Fundamentado en**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
-- **Fundamentado en**: [**D25_2018 Regulacion de la Atencion a la Diversidad en Canarias**](../06_atencion_diversidad_y_orientacion/D25_2018_regula_atencion_diversidad_ambito_ensenanzas_no.md)
-- **Fundamentado en**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
-- **Fundamentado en**: [**BOE-A-2007-6115**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2010-4518**](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
-- **Fundamentado en**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
-- **Fundamentado en**: [**LO1_1996 Proteccion Juridica del Menor**](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Desarrolla**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- **Fundamentado en**: **D106_2009 Funcion Directiva en Centros Docentes Publicos**
+- **Fundamentado en**: **Decreto BOC 212/1991**
+- **Fundamentado en**: **D25_2018 Regulacion de la Atencion a la Diversidad en Canarias**
+- **Fundamentado en**: **D81_2010 Reglamento Organico de Centros (ROC)**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**
+- **Fundamentado en**: **BOE-A-2007-6115**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2010-4518**
+- **Fundamentado en**: **BOE-A-2016-3229**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **L40_2015 Regimen Juridico del Sector Publico**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**
+- **Fundamentado en**: **LO1_1996 Proteccion Juridica del Menor**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
+- **Desarrolla**: **LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](../04_organizacion_escolar_y_funcionamiento/D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
-- [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
-- [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
-- [**D25_2018 Regulacion de la Atencion a la Diversidad en Canarias**](../06_atencion_diversidad_y_orientacion/D25_2018_regula_atencion_diversidad_ambito_ensenanzas_no.md)
-- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
-- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- [**BOE-A-2007-6115**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
-- [**BOE-A-2010-4518**](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
-- [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **LO2_2006 Ley Organica de Educacion**
+- **D106_2009 Funcion Directiva en Centros Docentes Publicos**
+- **D81_2010 Reglamento Organico de Centros (ROC)**
+- **O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**
+- **D25_2018 Regulacion de la Atencion a la Diversidad en Canarias**
+- **L40_2015 Regimen Juridico del Sector Publico**
+- **BOE-A-2016-3229**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
+- **BOE-A-2007-6115**
+- **BOE-A-2010-4518**
+- **Decreto BOC 212/1991**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
+### Relaciones Directas
 - **Desarrolla**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Desarrolla**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
 - **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Desarrolla**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md) (Art. 121, Art. 123, Art. 124, Art. 125, Art. 3)
-- **Desarrolla**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) (Art. 121, Art. 123, Art. 124, Art. 125, Art. 3)
-- **Desarrolla**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md) (Art. 121, Art. 123, Art. 124, Art. 125, Art. 3)
-- **Desarrolla**: [**D25_2018 Regulacion de la Atencion a la Diversidad en Canarias**](../06_atencion_diversidad_y_orientacion/D25_2018_regula_atencion_diversidad_ambito_ensenanzas_no.md) (Art. 121, Art. 123, Art. 124, Art. 125, Art. 3)
-- **Desarrolla**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md) (Art. 121, Art. 123, Art. 124, Art. 125, Art. 3)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 121, Art. 123, Art. 124, Art. 125, Art. 3)
-- **Desarrolla**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](../04_organizacion_escolar_y_funcionamiento/D106_2009_regula_funcion_directiva_centros_docentes_publicos.md) (Art. 38, Art. 3, Art. 5, Art. 21)
-- **Desarrolla**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) (Art. 38, Art. 3, Art. 5, Art. 21)
-- **Desarrolla**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md) (Art. 38, Art. 3, Art. 5, Art. 21)
-- **Desarrolla**: [**BOE-A-2010-4518**](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md) (Art. 38, Art. 3, Art. 5, Art. 21)
-- **Desarrolla**: [**BOE-A-2007-6115**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md) (Art. 38, Art. 3, Art. 5, Art. 21)
-- **Desarrolla**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) (Art. 56)
-- **Desarrolla**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md) (Art. 56)
-- **Desarrolla**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) (Art. 52, Art. 20, Art. 38)
-- **Desarrolla**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md) (Art. 52, Art. 20, Art. 38)
+- **Desarrolla**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- **Desarrolla**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- **Desarrolla**: [**D25_2018 Regulacion de la Atencion a la Diversidad en Canarias**](../06_atencion_diversidad_y_orientacion/D25_2018_regula_atencion_diversidad_ambito_ensenanzas_no.md)
+- **Desarrolla**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](../04_organizacion_escolar_y_funcionamiento/D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
+- **Desarrolla**: [**BOE-A-2010-4518**](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
+- **Desarrolla**: [**BOE-A-2007-6115**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
 - **Desarrolla**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
-- **Modifica**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) (Art. 6, Art. 4)
-- **Modifica**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Art. 6, Art. 4)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 91)
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 91)
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 91)
+- **Modifica**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- **Modifica**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](../04_organizacion_escolar_y_funcionamiento/D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
 - **Fundamentado en**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](../04_organizacion_escolar_y_funcionamiento/D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
 - **Fundamentado en**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
 - **Fundamentado en**: [**D25_2018 Regulacion de la Atencion a la Diversidad en Canarias**](../06_atencion_diversidad_y_orientacion/D25_2018_regula_atencion_diversidad_ambito_ensenanzas_no.md)
@@ -752,6 +689,37 @@ La empresa contratista está obligada a poner a disposición del personal que re
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
 - **Fundamentado en**: [**LO1_1996 Proteccion Juridica del Menor**](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
-- **En concordancia con**: `norm-es-c-1978` (Art. 22)
-- **Cita a**: `norm-es-c-1978`
-- **Cita a**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](../04_organizacion_escolar_y_funcionamiento/D106_2009_regula_funcion_directiva_centros_docentes_publicos.md) (Art. 3, Art. 7)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](../04_organizacion_escolar_y_funcionamiento/D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
+- **Articulos**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- **Articulos**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- **Articulos**: [**D25_2018 Regulacion de la Atencion a la Diversidad en Canarias**](../06_atencion_diversidad_y_orientacion/D25_2018_regula_atencion_diversidad_ambito_ensenanzas_no.md)
+- **Articulos**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Articulos**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- **Articulos**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**BOE-A-2007-6115**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+- **Articulos**: [**BOE-A-2010-4518**](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
+- **Articulos**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+
+### Fundamentos de Derecho
+- [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**D112_2011 Centros Integrados de Formacion Profesional CIFP**](../02_gestion_y_administracion_centros/D112_2011_regulan_centros_integrados_formacion_profesional_canarias.md)
+- [**Orden Consejos Escolares 2016**](../02_gestion_y_administracion_centros/O12_5_2016_regulan_composicion_procedimiento_constitucion_renovacion_consejos_escolares.md)
+- [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](../04_organizacion_escolar_y_funcionamiento/D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
+- [**D224_2017 ROC Centros Integrados de Formacion Profesional CIFP Canarias**](../04_organizacion_escolar_y_funcionamiento/D224_2017_reglamento_organizacion_funcionamiento_centros_integrados_fp_canarias.md)
+- [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D25_2018 Regulacion de la Atencion a la Diversidad en Canarias**](../06_atencion_diversidad_y_orientacion/D25_2018_regula_atencion_diversidad_ambito_ensenanzas_no.md)
+- [**O1_9_2010 Organizacion y Funcionamiento de los EOEP en Canarias**](../06_atencion_diversidad_y_orientacion/O1_9_2010_desarrolla_organizacion_funcionamiento_equipos_orientacion_educativa.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**BOE-A-2010-4518**](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
+- [**BOE-A-2007-6115**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+- [**O15/01/2001**](../04_organizacion_escolar_y_funcionamiento/O15_1_2001_regulan_actividades_extraescolares_complementarias_centros_publicos_canarias.md)
+

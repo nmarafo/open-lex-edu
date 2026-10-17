@@ -1,7 +1,10 @@
 ---
 id: norm-ctb-d16-2009
 codigo_sintetizado: D16/2009
-titulo: Decreto 16/2009, de 12 de marzo, por el que se regula el procedimiento de admisión de alumnos en los centros públicos y centros privados concertados que imparten Educación Infantil, Educación Primaria, Educación Secundaria Obligatoria, Bachillerato y Formación Profesional
+titulo: Decreto 16/2009, de 12 de marzo, por el que se regula el procedimiento de
+  admisión de alumnos en los centros públicos y centros privados concertados que imparten
+  Educación Infantil, Educación Primaria, Educación Secundaria Obligatoria, Bachillerato
+  y Formación Profesional
 jurisdiccion: Cantabria
 ambito: Autonómico
 organo_emisor: Consejería de Educación
@@ -23,15 +26,12 @@ tags:
 - criterios-baremacion
 - centros-publicos-concertados
 - Cantabria
-relaciones:
-  fundamentado_en:
-  - norma_id: norm-est-lo-2-2006
-    tipo: Ley Orgánica
-    numero: 2/2006
-    titulo: Ley Orgánica 2/2006, de 3 de mayo, de Educación
-  desarrolla: []
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-ctb-d98-2005
 ---
-
 # Decreto 16/2009, de 12 de marzo, por el que se regula el procedimiento de admisión de alumnos en los centros públicos y centros privados concertados que imparten Educación Infantil, Educación Primaria, Educación Secundaria Obligatoria, Bachillerato y Formación Profesional
 
 ## Preámbulo
@@ -41,16 +41,16 @@ poderes públicos la obligación de garantizar el derecho de
 todos a la educación, mediante una programación general
 de la enseñanza con participación efectiva de todos los
 sectores afectados y la creación de centros docentes. 
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 asigna a las Administraciones educativas la responsabilidad de regular la admisión de alumnos en centros públicos y privados concertados de tal forma que garantice el
 derecho a la educación, el acceso en condiciones de
 igualdad y la libertad de elección de centro por padres o
 tutores.
-El artículo 84 de la citada Ley Orgánica 2/2006 establece las condiciones básicas de los procedimientos de
+El artículo 84 de la citada [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) establece las condiciones básicas de los procedimientos de
 admisión del alumnado, fijando los criterios de admisión
 en el supuesto de que no existan en los centros plazas
 suficientes para atender todas las solicitudes de ingreso.
-El Decreto 98/2005, de 18 de agosto, de ordenación de
+El [Decreto 98/2005](../06_atencion_diversidad_y_orientacion/D98_2005_ordenacion_atencion_diversidad_educacion_especial.md), de 18 de agosto, de ordenación de
 la atención a la diversidad en las enseñanzas escolares y
 la educación preescolar en Cantabria, regula los aspectos
 relativos a la ordenación, la planificación de recursos y la
@@ -295,7 +295,7 @@ obtenido reserva de plaza.
 ### Artículo 8. Criterios de admisión.
 
 1. De conformidad con lo establecido en el artículo 84.2
-de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, y
+de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y
 sin perjuicio de lo dispuesto en el artículo 5 del presente
 Decreto, la admisión en los centros públicos y en los centros privados concertados, cuando no existan plazas suficientes, se regirá de acuerdo con los siguientes criterios
 prioritarios:
@@ -532,7 +532,7 @@ admisión de alumnos en los centros docentes públicos, se
 exigirán en la forma y de acuerdo con los procedimientos
 que, en cada caso, sean de aplicación.
 2. La infracción de tales normas en los centros docentes privados concertados podrá dar lugar a las sanciones
-previstas en el artículo 62 de la Ley Orgánica 8/1985, de
+previstas en el artículo 62 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de
 3 de julio, reguladora del Derecho a la Educación.
 BOC - Número 55 Viernes, 20 de marzo de 2009 Página 4039
 DISPOSICIONES ADICIONALES
@@ -678,3 +678,13 @@ c) Mayor puntuación obtenida en el apartado de rentas anuales de la unidad fami
 d) Expediente académico. 
 e) Asignación por sorteo público, que establezca un orden alfabético de apellidos, realizado por la 
 Consejería de Educación en los términos que se establezcan mediante Orden.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**D98/2005**](../06_atencion_diversidad_y_orientacion/D98_2005_ordenacion_atencion_diversidad_educacion_especial.md)
+

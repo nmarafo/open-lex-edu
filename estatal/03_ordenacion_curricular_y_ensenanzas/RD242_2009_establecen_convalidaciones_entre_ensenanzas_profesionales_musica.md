@@ -38,58 +38,7 @@ relaciones:
   - norma_id: norm-es-2010-12201
     titulo_destino: Título I
     capitulo_destino: Capítulo VI
-  - norma_id: norm-es-lo-2-2006
-    articulos_destino:
-    - Art. 47
-    - Art. 20
-    - Art. 9
-    disposiciones_destino:
-    - D. Adicional cuarta
-  - norma_id: norm-es-2021-20113
-    articulos_destino:
-    - Art. 47
-    - Art. 20
-    - Art. 9
-    disposiciones_destino:
-    - D. Adicional cuarta
-  - norma_id: norm-es-2010-12201
-    articulos_destino:
-    - Art. 47
-    - Art. 20
-    - Art. 9
-    disposiciones_destino:
-    - D. Adicional cuarta
-  - norma_id: norm-es-lo-2-2006
-    articulos_destino:
-    - Art. 85
-  - norma_id: norm-es-2021-20113
-    articulos_destino:
-    - Art. 85
-  - norma_id: norm-es-2010-12201
-    articulos_destino:
-    - Art. 85
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - D. Adicional segunda. Otras convalidaciones.
-    articulos_destino:
-    - Art. 20
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - D. Adicional segunda. Otras convalidaciones.
-    articulos_destino:
-    - Art. 20
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - D. Adicional segunda. Otras convalidaciones.
-    articulos_destino:
-    - Art. 20
   fundamentado_en:
-  - norma_id: norm-es-c-1978
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final primera. Título competencial.
-    articulos_destino:
-    - Art. 149
   - norma_id: norm-es-2010-12201
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-ce-1978
@@ -97,12 +46,9 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-ce-1978
   articulos:
-  - norma_id: '1'
-  - norma_id: '2'
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
@@ -417,38 +363,36 @@ Literatura universal.
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **CE_1978 Constitucion Espanola**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **CE_1978 Constitucion Espanola**
+- **LO2_2006 Ley Organica de Educacion**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título I, Capítulo VI)
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título I, Capítulo VI)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título I, Capítulo VI)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 47, Art. 20, Art. 9, D. Adicional cuarta)
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 47, Art. 20, Art. 9, D. Adicional cuarta)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 47, Art. 20, Art. 9, D. Adicional cuarta)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 85)
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 85)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 85)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 20) desde *(D. Adicional segunda. Otras convalidaciones.)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 20) desde *(D. Adicional segunda. Otras convalidaciones.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 20) desde *(D. Adicional segunda. Otras convalidaciones.)*
-- **Fundamentado en**: `norm-es-c-1978`
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149) desde *(D. Final primera. Título competencial.)*
+### Relaciones Directas
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentos derecho**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Articulos**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

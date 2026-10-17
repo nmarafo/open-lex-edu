@@ -38,45 +38,12 @@ relaciones:
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
-  - norma_id: norm-es-lo-3-2020
-  - norma_id: norm-es-lo-2-2006
-    articulos_destino:
-    - Art. 6
-  - norma_id: norm-es-2021-20113
-    articulos_destino:
-    - Art. 6
-  - norma_id: norm-es-2010-12201
-    articulos_destino:
-    - Art. 6
   - norma_id: norm-es-2021-18812
-    disposiciones_destino:
-    - D. Final quinta
-  - norma_id: norm-es-lo-3-2020
     disposiciones_destino:
     - D. Final quinta
   - norma_id: norm-es-l-39-2015
     articulos_destino:
     - Art. 129
-  - norma_id: norm-es-lo-2-2006
-    articulos_destino:
-    - Art. 129
-  - norma_id: norm-es-2021-20113
-    articulos_destino:
-    - Art. 129
-  - norma_id: norm-es-2010-12201
-    articulos_destino:
-    - Art. 129
-  - norma_id: norm-es-lo-3-2020
-    articulos_destino:
-    - Art. 129
-  - norma_id: norm-es-2021-18812
-    articulos_origen:
-    - D. Transitoria segunda. Aplicabilidad del Real Decreto 984/2021, de 16 de noviembre,
-      por el que se regulan la evaluación y la promoción en la Educación Primaria,
-      así como la evaluación, la promoción y la titulación en la Educación Secundaria
-      Obligatoria, el Bachillerato y la Formación Profesional.
-    disposiciones_destino:
-    - D. Final tercera
   cita:
   - norma_id: norm-es-lo-2-2006
     titulo_destino: Título PRELIMINAR
@@ -84,36 +51,6 @@ relaciones:
     titulo_destino: Título PRELIMINAR
   - norma_id: norm-es-2010-12201
     titulo_destino: Título PRELIMINAR
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - Art. 13
-    articulos_destino:
-    - Art. 6
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - Art. 13
-    articulos_destino:
-    - Art. 6
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - Art. 13
-    articulos_destino:
-    - Art. 6
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - Art. 19
-    articulos_destino:
-    - Art. 71
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - Art. 19
-    articulos_destino:
-    - Art. 71
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - Art. 19
-    articulos_destino:
-    - Art. 71
   - norma_id: norm-es-2002-12018
     articulos_origen:
     - Art. 25
@@ -122,54 +59,6 @@ relaciones:
   - norma_id: norm-es-lo-3-2018
     articulos_origen:
     - Art. 29
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - Art. 35
-    disposiciones_destino:
-    - D. Adicional vigesimotercera
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - Art. 35
-    disposiciones_destino:
-    - D. Adicional vigesimotercera
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - Art. 35
-    disposiciones_destino:
-    - D. Adicional vigesimotercera
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - D. Adicional primera. Enseñanzas de religión.
-    disposiciones_destino:
-    - D. Adicional segunda
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - D. Adicional primera. Enseñanzas de religión.
-    disposiciones_destino:
-    - D. Adicional segunda
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - D. Adicional primera. Enseñanzas de religión.
-    disposiciones_destino:
-    - D. Adicional segunda
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - D. Adicional segunda. Enseñanzas del sistema educativo español impartidas en
-      lenguas extranjeras.
-    articulos_destino:
-    - Art. 84
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - D. Adicional segunda. Enseñanzas del sistema educativo español impartidas en
-      lenguas extranjeras.
-    articulos_destino:
-    - Art. 84
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - D. Adicional segunda. Enseñanzas del sistema educativo español impartidas en
-      lenguas extranjeras.
-    articulos_destino:
-    - Art. 84
   - norma_id: norm-es-2021-18812
     articulos_origen:
     - D. Transitoria segunda. Aplicabilidad del Real Decreto 984/2021, de 16 de noviembre,
@@ -178,12 +67,6 @@ relaciones:
       Obligatoria, el Bachillerato y la Formación Profesional.
     disposiciones_destino:
     - D. Transitoria segunda
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - D. Final tercera. Calendario de implantación.
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final tercera. Calendario de implantación.
   fundamentado_en:
   - norma_id: norm-es-lo-2-2006
     articulos_destino:
@@ -200,56 +83,6 @@ relaciones:
     - Art. 149
     - Art. 27
     - Art. 6
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 149
-    - Art. 27
-    - Art. 6
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - Art. 27
-    articulos_destino:
-    - Art. 144
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - Art. 27
-    articulos_destino:
-    - Art. 144
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - Art. 27
-    articulos_destino:
-    - Art. 144
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - Art. 35
-    articulos_destino:
-    - Art. 111
-    disposiciones_destino:
-    - D. Adicional vigesimotercera
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - Art. 35
-    articulos_destino:
-    - Art. 111
-    disposiciones_destino:
-    - D. Adicional vigesimotercera
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - Art. 35
-    articulos_destino:
-    - Art. 111
-    disposiciones_destino:
-    - D. Adicional vigesimotercera
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final primera. Título competencial.
-    articulos_destino:
-    - Art. 149
-    - Art. 27
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final tercera. Calendario de implantación.
   - norma_id: norm-es-2002-12018
   - norma_id: norm-es-2021-18812
   - norma_id: norm-es-l-39-2015
@@ -269,32 +102,9 @@ relaciones:
     - Art. 30
     articulos_destino:
     - Art. 15
-  - norma_id: norm-es-l-39-2015
-    articulos_origen:
-    - Art. 35
   - norma_id: norm-es-lo-3-2018
     articulos_origen:
     - Art. 35
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - D. Adicional tercera. Educación de Personas Adultas.
-    articulos_destino:
-    - Art. 68
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - D. Adicional tercera. Educación de Personas Adultas.
-    articulos_destino:
-    - Art. 68
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - D. Adicional tercera. Educación de Personas Adultas.
-    articulos_destino:
-    - Art. 68
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - D. Final tercera. Calendario de implantación.
-    articulos_destino:
-    - Art. 4
   deroga:
   - norma_id: norm-es-2021-18812
     articulos_origen:
@@ -311,16 +121,14 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-lo-2-2006
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-lo-3-2018
   - norma_id: norm-es-2002-12018
   - norma_id: norm-es-2021-18812
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-2002-12018
 - norma_id: norm-es-2021-20113
@@ -333,7 +141,7 @@ fundamentos_derecho:
 
 La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, introduce importantes cambios, muchos de ellos derivados, tal y como indica la propia ley en su exposición de motivos, de la conveniencia de revisar las medidas previstas en el texto original con objeto de adaptar el sistema educativo a los retos y desafíos del siglo XXI, de acuerdo con los objetivos fijados por la Unión Europea y la UNESCO para la década 2020-2030.
 
-De acuerdo con este enfoque, el título preliminar del nuevo texto de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, incorpora entre los principios y fines de la educación el cumplimiento efectivo de los derechos de la infancia según lo establecido en la Convención sobre los Derechos del Niño de Naciones Unidas, la inclusión educativa y la aplicación de los principios del Diseño Universal para el Aprendizaje.
+De acuerdo con este enfoque, el título preliminar del nuevo texto de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, incorpora entre los principios y fines de la educación el cumplimiento efectivo de los derechos de la infancia según lo establecido en la Convención sobre los Derechos del Niño de Naciones Unidas, la inclusión educativa y la aplicación de los principios del Diseño Universal para el Aprendizaje.
 
 Al mismo tiempo, la ley reformula, en primer lugar, la definición de currículo, enumerando los elementos que lo integran y señalando a continuación que su configuración deberá estar orientada a facilitar el desarrollo educativo de los alumnos y alumnas, garantizando su formación integral, contribuyendo al pleno desarrollo de su personalidad y preparándolos para el ejercicio pleno de los derechos humanos, de una ciudadanía activa y democrática en la sociedad actual, sin que en ningún caso pueda suponer una barrera que genere abandono escolar o impida el acceso y disfrute del derecho a la educación. En consonancia con esta visión, la ley, manteniendo el enfoque competencial que aparecía ya en el texto original, hace hincapié en el hecho de que esta formación integral necesariamente debe centrarse en el desarrollo de las competencias.
 
@@ -355,13 +163,13 @@ La concreción en términos competenciales de estos fines y principios se recoge
 
 Además, con el fin de facilitar al profesorado su propia práctica, se propone una definición de situación de aprendizaje y se enuncian orientaciones para su diseño.
 
-Finalmente, se establece para las diferentes materias el horario escolar que corresponde a las enseñanzas mínimas, de acuerdo con la proporción establecida en el artículo 6.4 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, tras su modificación.
+Finalmente, se establece para las diferentes materias el horario escolar que corresponde a las enseñanzas mínimas, de acuerdo con la proporción establecida en el artículo 6.4 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, tras su modificación.
 
-Conforme a lo establecido en el apartado 4 de la disposición final quinta, de la Ley Orgánica 3/2020, de 29 de diciembre, las modificaciones introducidas por este real decreto en el currículo, la organización, objetivos y programas de Educación Secundaria Obligatoria se implantarán para los cursos primero y tercero en el curso escolar 2022-2023, y para los cursos segundo y cuarto en el curso 2023-2024. En esta norma se recogen, además, otras disposiciones referidas a aspectos esenciales de la ordenación de la etapa, como la tutoría o la orientación, así como lo concerniente a la evaluación y los criterios para la promoción y la titulación, que, de acuerdo con la disposición final quinta de la Ley Orgánica 3/2020, de 29 de diciembre, resultan ya de aplicación para el curso 2021-2022 y han sido recogidos en el [Real Decreto 984/2021](RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md), de 16 de noviembre, por el que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional. Se determinan también las condiciones en las que se puede realizar una modificación y adaptación del currículo para el alumnado que lo requiera, y se regulan otras vías de acceso al título de Graduado en Educación Secundaria Obligatoria.
+Conforme a lo establecido en el apartado 4 de la disposición final quinta, de la Ley Orgánica 3/2020, de 29 de diciembre, las modificaciones introducidas por este real decreto en el currículo, la organización, objetivos y programas de Educación Secundaria Obligatoria se implantarán para los cursos primero y tercero en el curso escolar 2022-2023, y para los cursos segundo y cuarto en el curso 2023-2024. En esta norma se recogen, además, otras disposiciones referidas a aspectos esenciales de la ordenación de la etapa, como la tutoría o la orientación, así como lo concerniente a la evaluación y los criterios para la promoción y la titulación, que, de acuerdo con la disposición final quinta de la Ley Orgánica 3/2020, de 29 de diciembre, resultan ya de aplicación para el curso 2021-2022 y han sido recogidos en el [Real Decreto 984/2021](./RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md), de 16 de noviembre, por el que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional. Se determinan también las condiciones en las que se puede realizar una modificación y adaptación del currículo para el alumnado que lo requiera, y se regulan otras vías de acceso al título de Graduado en Educación Secundaria Obligatoria.
 
-El presente real decreto se adecúa a los principios de buena regulación previstos en el artículo 129 de la [Ley 39/2015](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas. En lo que se refiere a los principios de necesidad y eficacia, se trata de una norma necesaria para la regulación de las enseñanzas de Educación Secundaria Obligatoria conforme a la nueva redacción de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, tras las modificaciones introducidas por la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación. De acuerdo con el principio de proporcionalidad, contiene la regulación imprescindible de la estructura de estas enseñanzas al no existir ninguna alternativa regulatoria menos restrictiva de derechos. Conforme a los principios de seguridad jurídica y eficiencia, resulta coherente con el ordenamiento jurídico y permite una gestión más eficiente de los recursos públicos. Cumple también con el principio de transparencia, ya que identifica claramente su propósito y, durante el procedimiento de elaboración de la norma, se ha permitido la participación activa de los potenciales destinatarios a través del trámite de audiencia e información pública.
+El presente real decreto se adecúa a los principios de buena regulación previstos en el artículo 129 de la [Ley 39/2015](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas. En lo que se refiere a los principios de necesidad y eficacia, se trata de una norma necesaria para la regulación de las enseñanzas de Educación Secundaria Obligatoria conforme a la nueva redacción de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, tras las modificaciones introducidas por la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. De acuerdo con el principio de proporcionalidad, contiene la regulación imprescindible de la estructura de estas enseñanzas al no existir ninguna alternativa regulatoria menos restrictiva de derechos. Conforme a los principios de seguridad jurídica y eficiencia, resulta coherente con el ordenamiento jurídico y permite una gestión más eficiente de los recursos públicos. Cumple también con el principio de transparencia, ya que identifica claramente su propósito y, durante el procedimiento de elaboración de la norma, se ha permitido la participación activa de los potenciales destinatarios a través del trámite de audiencia e información pública.
 
-El presente real decreto tiene carácter de norma básica y se dicta, al amparo de las competencias que atribuye al Estado el artículo 149.1.30.ª de la Constitución Española, para la regulación de las condiciones de obtención, expedición y homologación de los títulos académicos y profesionales y normas básicas para el desarrollo del artículo 27 de la Constitución, a fin de garantizar el cumplimiento de las obligaciones de los poderes públicos en esta materia. Se recoge al mismo tiempo el mandato del artículo 6.3 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, que encomienda al Gobierno, previa consulta a las comunidades autónomas, la determinación de los aspectos básicos del currículo, que constituyen las enseñanzas mínimas.
+El presente real decreto tiene carácter de norma básica y se dicta, al amparo de las competencias que atribuye al Estado el artículo 149.1.30.ª de la Constitución Española, para la regulación de las condiciones de obtención, expedición y homologación de los títulos académicos y profesionales y normas básicas para el desarrollo del artículo 27 de la Constitución, a fin de garantizar el cumplimiento de las obligaciones de los poderes públicos en esta materia. Se recoge al mismo tiempo el mandato del artículo 6.3 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, que encomienda al Gobierno, previa consulta a las comunidades autónomas, la determinación de los aspectos básicos del currículo, que constituyen las enseñanzas mínimas.
 
 De acuerdo con la jurisprudencia del Tribunal Constitucional, procede en este caso establecer la extensión del carácter básico a una norma reglamentaria, ya que, conforme a la excepcionalidad admitida por el dicho tribunal, entre otras, en las SSTC 25/1983, 32/1983 y 48/1988, «resulta complemento indispensable en determinados supuestos para asegurar el mínimo común denominador establecido en las normas legales básicas».
 
@@ -603,7 +411,7 @@ h) Competencia en conciencia y expresión culturales.
 
 1. El conjunto de objetivos, competencias, contenidos enunciados en forma de saberes básicos, métodos pedagógicos y criterios de evaluación de la Educación Secundaria Obligatoria constituyen el currículo de esta etapa.
 
-2. El presente real decreto fija los aspectos básicos del currículo que constituyen las enseñanzas mínimas de la Educación Secundaria Obligatoria a los que se refiere el artículo 6.3 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+2. El presente real decreto fija los aspectos básicos del currículo que constituyen las enseñanzas mínimas de la Educación Secundaria Obligatoria a los que se refiere el artículo 6.3 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 3. Las administraciones educativas establecerán, conforme a lo dispuesto en este real decreto, el currículo de la Educación Secundaria Obligatoria, del que formarán parte en todo caso las enseñanzas mínimas fijadas en el mismo, que requerirán el 60 por ciento de los horarios escolares para aquellas comunidades autónomas que no tengan lengua cooficial, y el 50 por ciento para las que la tengan.
 
@@ -691,7 +499,7 @@ Este alumnado deberá superar las evaluaciones correspondientes a dichos planes,
 
 2. Dichas medidas, que formarán parte del proyecto educativo de los centros, estarán orientadas a permitir a todo el alumnado el desarrollo de las competencias previsto en el Perfil de salida y la consecución de los objetivos de la Educación Secundaria Obligatoria, por lo que en ningún caso podrán suponer una discriminación que impida a quienes se beneficien de ellas obtener la titulación correspondiente.
 
-3. Para lograr este objetivo, se podrán realizar adaptaciones curriculares y organizativas con el fin de que el alumnado con necesidad específica de apoyo educativo al que se refiere el artículo 71 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, pueda alcanzar el máximo desarrollo de sus capacidades personales. En particular, se establecerán medidas de flexibilización y alternativas metodológicas en la enseñanza y la evaluación de la lengua extranjera para el alumnado con necesidad específica de apoyo educativo que presenta dificultades en su comprensión y expresión. Estas adaptaciones en ningún caso se tendrán en cuenta para minorar las calificaciones obtenidas.
+3. Para lograr este objetivo, se podrán realizar adaptaciones curriculares y organizativas con el fin de que el alumnado con necesidad específica de apoyo educativo al que se refiere el artículo 71 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, pueda alcanzar el máximo desarrollo de sus capacidades personales. En particular, se establecerán medidas de flexibilización y alternativas metodológicas en la enseñanza y la evaluación de la lengua extranjera para el alumnado con necesidad específica de apoyo educativo que presenta dificultades en su comprensión y expresión. Estas adaptaciones en ningún caso se tendrán en cuenta para minorar las calificaciones obtenidas.
 
 #### Artículo 20. Alumnado con necesidades educativas especiales.
 
@@ -763,7 +571,7 @@ a) Ámbito de Comunicación y Ciencias Sociales, que incluirá las siguientes ma
 
 b) **Ámbito de Ciencias Aplicadas, que incluirá las siguientes materias.** 1.º Matemáticas Aplicadas. 2.º Ciencias Aplicadas.
 
-c) Ámbito Profesional, que incluirá al menos la formación necesaria para obtener una cualificación de nivel 1 del Catálogo Nacional de las Cualificaciones Profesionales a que se refiere el artículo 7 de la [Ley Orgánica 5/2002](LO5_2002_cualificaciones_formacion_profesional.md), de 19 de junio, de las Cualificaciones y de la Formación Profesional.
+c) Ámbito Profesional, que incluirá al menos la formación necesaria para obtener una cualificación de nivel 1 del Catálogo Nacional de las Cualificaciones Profesionales a que se refiere el artículo 7 de la [Ley Orgánica 5/2002](./LO5_2002_cualificaciones_formacion_profesional.md), de 19 de junio, de las Cualificaciones y de la Formación Profesional.
 
 Asimismo, se podrán incluir otras materias o módulos que contribuyan al desarrollo de dichas competencias.
 
@@ -783,7 +591,7 @@ Se establecerán las medidas más adecuadas para que las condiciones de realizac
 
 #### Artículo 26. Autonomía de los centros.
 
-1. Al establecer el currículo de la Educación Secundaria Obligatoria, las administraciones educativas facilitarán a los centros el ejercicio de su autonomía pedagógica, de organización y de gestión, en los términos recogidos en la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, y en las normas que la desarrollan, y favorecerán el trabajo en equipo del profesorado.
+1. Al establecer el currículo de la Educación Secundaria Obligatoria, las administraciones educativas facilitarán a los centros el ejercicio de su autonomía pedagógica, de organización y de gestión, en los términos recogidos en la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, y en las normas que la desarrollan, y favorecerán el trabajo en equipo del profesorado.
 
 2. Corresponde a las administraciones educativas contribuir al desarrollo del currículo, favoreciendo la elaboración de modelos abiertos de programación docente y de materiales didácticos que atiendan a las distintas necesidades de los alumnos y alumnas y del profesorado, bajo los principios del Diseño Universal para el Aprendizaje.
 
@@ -799,7 +607,7 @@ Se establecerán las medidas más adecuadas para que las condiciones de realizac
 
 #### Artículo 27. Evaluación de diagnóstico.
 
-En el segundo curso de la Educación Secundaria Obligatoria todos los centros realizarán una evaluación de diagnóstico de las competencias adquiridas por su alumnado. Esta evaluación, que será responsabilidad de las administraciones educativas, tendrá carácter informativo, formativo y orientador para los centros, para el profesorado, para el alumnado y sus familias o tutores legales y para el conjunto de la comunidad educativa. Esta evaluación, de carácter censal, tendrá como marco de referencia el establecido en el artículo 144.1 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+En el segundo curso de la Educación Secundaria Obligatoria todos los centros realizarán una evaluación de diagnóstico de las competencias adquiridas por su alumnado. Esta evaluación, que será responsabilidad de las administraciones educativas, tendrá carácter informativo, formativo y orientador para los centros, para el profesorado, para el alumnado y sus familias o tutores legales y para el conjunto de la comunidad educativa. Esta evaluación, de carácter censal, tendrá como marco de referencia el establecido en el artículo 144.1 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 
 #### Artículo 28. Derecho del alumnado a una evaluación objetiva.
 
@@ -851,17 +659,17 @@ Cuando el alumnado sea menor de edad, los padres, madres, tutores o tutoras o le
 
 1. Las administraciones educativas establecerán los procedimientos oportunos para garantizar la autenticidad de los documentos oficiales de evaluación, la integridad de los datos recogidos en los mismos y su supervisión y custodia, así como su conservación y traslado en caso de supresión o extinción del centro.
 
-2. En lo referente a la obtención de los datos personales del alumnado, a la cesión de los mismos de unos centros a otros y a la seguridad y confidencialidad de estos, se estará a lo dispuesto en la legislación vigente en materia de protección de datos de carácter personal y, en todo caso, a lo establecido en la disposición adicional vigesimotercera de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+2. En lo referente a la obtención de los datos personales del alumnado, a la cesión de los mismos de unos centros a otros y a la seguridad y confidencialidad de estos, se estará a lo dispuesto en la legislación vigente en materia de protección de datos de carácter personal y, en todo caso, a lo establecido en la disposición adicional vigesimotercera de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 
 3. Los documentos oficiales de evaluación y sus procedimientos de validación descritos en los apartados anteriores podrán ser sustituidos por sus equivalentes realizados por medios electrónicos, informáticos o telemáticos, siempre que quede garantizada su autenticidad, integridad y conservación, y se cumplan las garantías y los requisitos establecidos por la [Ley Orgánica 3/2018](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, por la [Ley 39/2015](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, y por la normativa que las desarrolla.
 
 4. El expediente electrónico estará constituido, al menos, por los datos contenidos en los documentos oficiales de evaluación, y cumplirá con lo establecido en el Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica.
 
-5. El Ministerio de Educación y Formación Profesional, previa consulta a las comunidades autónomas en el marco de la Conferencia Sectorial de Educación, establecerá la estructura y formato de, al menos, los datos contenidos en los documentos oficiales de evaluación del expediente electrónico descritos en la presente disposición, de acuerdo con lo previsto en el artículo 111.bis y en el apartado 4 de la disposición adicional vigesimotercera de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, que junto con otros garanticen la interoperabilidad entre los distintos sistemas de información utilizados en el sistema educativo español.
+5. El Ministerio de Educación y Formación Profesional, previa consulta a las comunidades autónomas en el marco de la Conferencia Sectorial de Educación, establecerá la estructura y formato de, al menos, los datos contenidos en los documentos oficiales de evaluación del expediente electrónico descritos en la presente disposición, de acuerdo con lo previsto en el artículo 111.bis y en el apartado 4 de la disposición adicional vigesimotercera de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, que junto con otros garanticen la interoperabilidad entre los distintos sistemas de información utilizados en el sistema educativo español.
 
 #### Disposición adicional primera. Enseñanzas de religión.
 
-1. Las enseñanzas de religión se incluirán en la Educación Secundaria Obligatoria, de acuerdo con lo establecido en la disposición adicional segunda de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+1. Las enseñanzas de religión se incluirán en la Educación Secundaria Obligatoria, de acuerdo con lo establecido en la disposición adicional segunda de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 2. Las administraciones educativas garantizarán que, al inicio del curso, los alumnos y alumnas mayores de edad y los padres, madres, tutores o tutoras del alumnado menor de edad puedan manifestar su voluntad de recibir o no enseñanzas de religión.
 
@@ -879,11 +687,11 @@ Las actividades a las que se refiere este apartado en ningún caso comportarán 
 
 1. Las administraciones educativas podrán autorizar que una parte de las materias del currículo se impartan en lenguas extranjeras sin que ello suponga modificación de los aspectos básicos del currículo regulados en el presente real decreto. En este caso, procurarán que a lo largo de la etapa los alumnos y alumnas adquieran la terminología propia de las materias en la lengua extranjera y en la lengua o lenguas oficiales de la comunidad autónoma.
 
-2. Los centros públicos y privados concertados que impartan una parte de las materias del currículo en lenguas extranjeras aplicarán, en todo caso, los criterios generales para la admisión del alumnado establecidos en el artículo 84 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo. Entre tales criterios no se incluirán requisitos lingüísticos.
+2. Los centros públicos y privados concertados que impartan una parte de las materias del currículo en lenguas extranjeras aplicarán, en todo caso, los criterios generales para la admisión del alumnado establecidos en el artículo 84 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo. Entre tales criterios no se incluirán requisitos lingüísticos.
 
 #### Disposición adicional tercera. Educación de Personas Adultas.
 
-1. De acuerdo con lo dispuesto en el artículo 68.1 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, las personas adultas que quieran adquirir las competencias y los conocimientos correspondientes a la Educación Secundaria Obligatoria contarán con una oferta adaptada a sus condiciones y necesidades, que se regirá por los principios de igualdad de oportunidades, no discriminación, accesibilidad universal, movilidad y transparencia, y podrá desarrollarse a través de la enseñanza presencial, semipresencial y también mediante la educación a distancia.
+1. De acuerdo con lo dispuesto en el artículo 68.1 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, las personas adultas que quieran adquirir las competencias y los conocimientos correspondientes a la Educación Secundaria Obligatoria contarán con una oferta adaptada a sus condiciones y necesidades, que se regirá por los principios de igualdad de oportunidades, no discriminación, accesibilidad universal, movilidad y transparencia, y podrá desarrollarse a través de la enseñanza presencial, semipresencial y también mediante la educación a distancia.
 
 2. Con objeto de que el alumnado adquiera una visión integrada del saber que le permita desarrollar las competencias y afrontar con éxito los principales retos y desafíos globales del siglo XXI, las enseñanzas de esta etapa se organizarán de forma modular en tres ámbitos y dos niveles en cada uno de ellos:
 
@@ -915,7 +723,7 @@ El calendario escolar, que fijarán anualmente las administraciones educativas, 
 
 2. Asimismo, las pruebas que hasta el final del curso 2023-2024 realicen las administraciones educativas para la obtención directa del título de Graduado en Educación Secundaria Obligatoria se organizarán basándose en la configuración curricular desarrollada a partir del citado real decreto.
 
-#### Disposición transitoria segunda. Aplicabilidad del [Real Decreto 984/2021](./RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md), de 16 de noviembre, por el que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional.
+#### Disposición transitoria segunda. Aplicabilidad del Real Decreto 984/2021, de 16 de noviembre, por el que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional.
 
 En el curso escolar 2022-2023, en aquellos cursos o niveles en los que no haya tenido aún lugar la implantación de las modificaciones indicadas en la disposición final tercera, seguirá siendo de aplicación lo dispuesto en el [Real Decreto 984/2021](./RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md), de 16 de noviembre, por el que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional.
 
@@ -5731,99 +5539,75 @@ C. Comunicación en lengua extranjera.
 
 ### Relaciones Directas
 
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Desarrollado por**: [**BOE-A-2023-9553**](../08_personal_docente/RD286_2023_regula_asignacion_materias_educacion_secundaria_obligatoria.md)
-- **Desarrollado por**: [**D102_2023 Ordenacion y Curriculo de la ESO en Canarias**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/D102_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria.md)
-- **Fundamentado en**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-18812**](./RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamentado en**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
-- **Fundamento de**: [**BOE-A-2024-10683**](./RD498_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
-- **Fundamento de**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](./RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- **Fundamento de**: [**Resolucion BOC 44**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R30_10_2024_dictan_instrucciones_orientaciones_implantacion_desarrollo_grados.md)
-- **Fundamento de**: [**Resolucion BOC 81**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R28_11_2022_adaptan_documentos_oficiales_evaluacion_educacion_basica.md)
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
+- **Desarrollado por**: **BOE-A-2023-9553**
+- **Desarrollado por**: **D102_2023 Ordenacion y Curriculo de la ESO en Canarias**
+- **Fundamentado en**: **BOE-A-2002-12018**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-18812**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamentado en**: **LO3_2018 Proteccion de Datos Personales (LOPDGDD)**
+- **Fundamento de**: **BOE-A-2024-10683**
+- **Fundamento de**: **RD659_2023 Ordenacion General de la Formacion Profesional**
+- **Fundamento de**: **Resolucion BOC 44**
+- **Fundamento de**: **Resolucion BOC 81**
 
 ### Fundamentos de Derecho
 
-- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
-- [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
-- [**BOE-A-2021-18812**](./RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md)
-- [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **LO2_2006 Ley Organica de Educacion**
+- **L39_2015 Procedimiento Administrativo Comun**
+- **LO3_2018 Proteccion de Datos Personales (LOPDGDD)**
+- **BOE-A-2002-12018**
+- **BOE-A-2021-18812**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Art. 26)*
-- **Desarrolla**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Art. 26)*
-- **Desarrolla**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Art. 26)*
-- **Desarrolla**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 15) desde *(Art. 30)*
-- **Desarrolla**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) desde *(Art. 35)*
-- **Desarrolla**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md) desde *(Art. 35)*
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 68) desde *(D. Adicional tercera. Educación de Personas Adultas.)*
-- **Desarrolla**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 68) desde *(D. Adicional tercera. Educación de Personas Adultas.)*
-- **Desarrolla**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 68) desde *(D. Adicional tercera. Educación de Personas Adultas.)*
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 4) desde *(D. Final tercera. Calendario de implantación.)*
+### Relaciones Directas
 - **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Modifica**: `norm-es-lo-3-2020`
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 6)
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 6)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 6)
-- **Modifica**: [**BOE-A-2021-18812**](./RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md) (D. Final quinta)
-- **Modifica**: `norm-es-lo-3-2020` (D. Final quinta)
-- **Modifica**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 129)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 129)
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 129)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 129)
-- **Modifica**: `norm-es-lo-3-2020` (Art. 129)
-- **Modifica**: [**BOE-A-2021-18812**](./RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md) (D. Final tercera) desde *(D. Transitoria segunda. Aplicabilidad del [Real Decreto 984/2021](./RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md), de 16 de noviembre, por el que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional.)*
-- **Deroga**: [**BOE-A-2021-18812**](./RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md) (Capítulo III, Art. 24, Art. 26) desde *(D. Derogatoria única. Derogación normativa.)*
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 149, Art. 27, Art. 6)
-- **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 149, Art. 27, Art. 6)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 149, Art. 27, Art. 6)
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, Art. 27, Art. 6)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 144) desde *(Art. 27)*
-- **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 144) desde *(Art. 27)*
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 144) desde *(Art. 27)*
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 111, D. Adicional vigesimotercera) desde *(Art. 35)*
-- **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 111, D. Adicional vigesimotercera) desde *(Art. 35)*
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 111, D. Adicional vigesimotercera) desde *(Art. 35)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, Art. 27) desde *(D. Final primera. Título competencial.)*
-- **Fundamentado en**: `norm-es-c-1978` desde *(D. Final tercera. Calendario de implantación.)*
+- **Modifica**: [**BOE-A-2021-18812**](./RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md)
+- **Modifica**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
+- **Cita**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- **Cita**: [**BOE-A-2021-18812**](./RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
 - **Fundamentado en**: [**BOE-A-2021-18812**](./RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - **Fundamentado en**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Desarrolla**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Desarrolla**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- **Deroga**: [**BOE-A-2021-18812**](./RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md)
+- **Desarrollado por**: [**BOE-A-2023-9553**](../08_personal_docente/RD286_2023_regula_asignacion_materias_educacion_secundaria_obligatoria.md)
 - **Fundamento de**: [**BOE-A-2024-10683**](./RD498_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
 - **Fundamento de**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](./RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título PRELIMINAR)
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título PRELIMINAR)
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título PRELIMINAR)
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 6) desde *(Art. 13)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 6) desde *(Art. 13)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 6) desde *(Art. 13)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 71) desde *(Art. 19)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 71) desde *(Art. 19)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 71) desde *(Art. 19)*
-- **Cita a**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md) (Art. 7) desde *(Art. 25)*
-- **Cita a**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md) desde *(Art. 29)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Adicional vigesimotercera) desde *(Art. 35)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Adicional vigesimotercera) desde *(Art. 35)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Adicional vigesimotercera) desde *(Art. 35)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Adicional segunda) desde *(D. Adicional primera. Enseñanzas de religión.)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Adicional segunda) desde *(D. Adicional primera. Enseñanzas de religión.)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Adicional segunda) desde *(D. Adicional primera. Enseñanzas de religión.)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 84) desde *(D. Adicional segunda. Enseñanzas del sistema educativo español impartidas en lenguas extranjeras.)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 84) desde *(D. Adicional segunda. Enseñanzas del sistema educativo español impartidas en lenguas extranjeras.)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 84) desde *(D. Adicional segunda. Enseñanzas del sistema educativo español impartidas en lenguas extranjeras.)*
-- **Cita a**: [**BOE-A-2021-18812**](./RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md) (D. Transitoria segunda) desde *(D. Transitoria segunda. Aplicabilidad del [Real Decreto 984/2021](./RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md), de 16 de noviembre, por el que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional.)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(D. Final tercera. Calendario de implantación.)*
-- **Cita a**: `norm-es-c-1978` desde *(D. Final tercera. Calendario de implantación.)*
+- **Fundamentos derecho**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- **Articulos**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
+- **Articulos**: [**BOE-A-2021-18812**](./RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md)
+- **Articulos**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
+- [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2021-18812**](./RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md)
+- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

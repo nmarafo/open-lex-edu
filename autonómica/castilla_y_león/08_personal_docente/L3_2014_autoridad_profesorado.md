@@ -24,8 +24,10 @@ tags:
 relaciones:
   desarrolla:
   - norma_id: norm-es-lo-2-2006
+fundamentos_derecho:
+- norma_id: norm-es-1999-23750
+- norma_id: norm-es-lo-2-2006
 ---
-
 ## Preámbulo
 
 [Bloque 1: #pr]
@@ -36,9 +38,9 @@ Sea notorio a todos los ciudadanos que las Cortes de Castilla y León han aproba
 
 La Constitución Española en su artículo 27 establece el derecho fundamental a la educación. Una de las garantías de este derecho, tanto en el ámbito académico como en el disciplinario, asegurando con ello los derechos de toda la comunidad educativa, es la autoridad del profesorado. La autoridad del profesorado es inherente al ejercicio de su función docente y a su responsabilidad a la hora de desempeñar dicha función y como tal ha de ser reconocida.
 
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación, señala en su artículo 104.1 que las Administraciones educativas velarán para que el profesorado reciba el trato, la consideración y el respeto acordes con la importancia social de su tarea, estableciendo en su apartado 2 que las mismas prestarán una atención prioritaria a la mejora de las condiciones en que el profesorado realiza su trabajo y al estímulo de una creciente consideración y reconocimiento social de la función docente.
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, señala en su artículo 104.1 que las Administraciones educativas velarán para que el profesorado reciba el trato, la consideración y el respeto acordes con la importancia social de su tarea, estableciendo en su apartado 2 que las mismas prestarán una atención prioritaria a la mejora de las condiciones en que el profesorado realiza su trabajo y al estímulo de una creciente consideración y reconocimiento social de la función docente.
 
-La Ley Orgánica 8/2013, de 9 de diciembre, para la Mejora de la Calidad Educativa, dando una nueva redacción al artículo 124.3 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, establece que «los miembros del equipo directivo y los profesores y profesoras serán consideradas autoridad pública» determinando la presunción de veracidad y el valor probatorio de los hechos constatados por el profesorado en los procedimientos de adopción de medidas correctoras.
+La Ley Orgánica 8/2013, de 9 de diciembre, para la Mejora de la Calidad Educativa, dando una nueva redacción al artículo 124.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece que «los miembros del equipo directivo y los profesores y profesoras serán consideradas autoridad pública» determinando la presunción de veracidad y el valor probatorio de los hechos constatados por el profesorado en los procedimientos de adopción de medidas correctoras.
 
 Por su parte, el artículo 73 del Estatuto de Autonomía de Castilla y León establece que corresponde a la Comunidad Autónoma la competencia de desarrollo legislativo y ejecución de la enseñanza en toda su extensión, niveles y grados, modalidades y especialidades, de acuerdo con lo dispuesto en la normativa estatal.
 
@@ -72,7 +74,7 @@ Subir
 
 ### Artículo 2. Ámbito de aplicación.
 
-1. La presente ley será de aplicación a los centros docentes sostenidos con fondos públicos de la Comunidad de Castilla y León que, de acuerdo con lo establecido en el artículo 108.4 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, imparten alguna de las enseñanzas previstas en dicha Ley.
+1. La presente ley será de aplicación a los centros docentes sostenidos con fondos públicos de la Comunidad de Castilla y León que, de acuerdo con lo establecido en el artículo 108.4 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, imparten alguna de las enseñanzas previstas en dicha Ley.
 
 2. Lo establecido en esta ley se aplicará a las tareas desarrolladas por el profesorado en el interior del centro docente y a las que, realizadas fuera del recinto del centro, estén directamente relacionadas con las actividades lectivas, complementarias, extraescolares o vinculadas al desempeño de su función docente y afecten a algún miembro de la comunidad educativa, así como a las que se lleven a cabo durante la realización de otros servicios educativos como el transporte escolar y el comedor escolar. Igualmente será de aplicación a las tareas desarrolladas por el profesorado en los espacios educativos ubicados en centros hospitalarios, centros de reforma de menores y centros penitenciarios en los que se impartan las enseñanzas relacionadas con el apartado anterior.
 
@@ -146,7 +148,7 @@ Subir
 
 ### Artículo 7. Deber de colaboración.
 
-De acuerdo con la disposición adicional vigesimotercera de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, los centros podrán recabar de las familias o representantes legales del alumnado, o en su caso de las instituciones públicas competentes, la colaboración necesaria para la obtención de la información necesaria para el ejercicio de la función educativa así como para la aplicación de las normas que garanticen la convivencia en los centros docentes. En relación con la información sobre las circunstancias personales, familiares o sociales que concurran en el alumnado, quedará garantizado en todo momento el derecho a la intimidad y a la protección de datos personales, de acuerdo con lo establecido en la Ley Orgánica 15/1999, de 13 de diciembre de protección de datos de carácter personal.
+De acuerdo con la disposición adicional vigesimotercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, los centros podrán recabar de las familias o representantes legales del alumnado, o en su caso de las instituciones públicas competentes, la colaboración necesaria para la obtención de la información necesaria para el ejercicio de la función educativa así como para la aplicación de las normas que garanticen la convivencia en los centros docentes. En relación con la información sobre las circunstancias personales, familiares o sociales que concurran en el alumnado, quedará garantizado en todo momento el derecho a la intimidad y a la protección de datos personales, de acuerdo con lo establecido en la [Ley Orgánica 15/1999](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md), de 13 de diciembre de protección de datos de carácter personal.
 
 Subir
 
@@ -170,7 +172,7 @@ Subir
 
 1. Corresponde a la Junta de Castilla y León establecer el marco regulador de la convivencia de los centros docentes de la Comunidad.
 
-2. De acuerdo con lo establecido en el artículo 124 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, los centros docentes elaborarán sus normas de organización y funcionamiento, que deberán incluir las que garanticen el cumplimiento del plan de convivencia. Dichas normas se ajustarán a lo establecido en la presente ley y a lo previsto en las disposiciones reglamentarias que se establezcan en el marco regulador de la convivencia en los centros docentes de la Comunidad.
+2. De acuerdo con lo establecido en el artículo 124 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, los centros docentes elaborarán sus normas de organización y funcionamiento, que deberán incluir las que garanticen el cumplimiento del plan de convivencia. Dichas normas se ajustarán a lo establecido en la presente ley y a lo previsto en las disposiciones reglamentarias que se establezcan en el marco regulador de la convivencia en los centros docentes de la Comunidad.
 
 Subir
 
@@ -192,7 +194,7 @@ Subir
 
 [Bloque 16: #da]
 
-De acuerdo con lo establecido en el artículo 108.4 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, en los centros docentes privados concertados la condición de autoridad de su personal docente se reconocerá exclusivamente a efectos de garantizar la prestación del servicio público educativo, teniendo en cuenta tanto la cualidad de la relación laboral de dicho personal como la autonomía de que disponen los centros para establecer sus normas de organización y funcionamiento en el marco de la normativa vigente.
+De acuerdo con lo establecido en el artículo 108.4 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en los centros docentes privados concertados la condición de autoridad de su personal docente se reconocerá exclusivamente a efectos de garantizar la prestación del servicio público educativo, teniendo en cuenta tanto la cualidad de la relación laboral de dicho personal como la autonomía de que disponen los centros para establecer sus normas de organización y funcionamiento en el marco de la normativa vigente.
 
 Subir
 
@@ -229,3 +231,15 @@ El Presidente de la Junta de Castilla y León,
 Juan Vicente Herrera Campo.
 
 Subir
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+

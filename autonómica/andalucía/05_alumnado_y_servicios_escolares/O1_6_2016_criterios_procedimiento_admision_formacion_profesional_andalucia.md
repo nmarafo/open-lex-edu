@@ -28,7 +28,6 @@ fundamentos_derecho:
 - norma_id: norm-and-d285-2010-regulacion-sistema-informacion-seneca-andalucia
 - norma_id: norm-and-d359-2011-regulacion-modalidades-semipresencial-distancia-andalucia
 - norma_id: norm-and-d-40-2011
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-1999-23750
 - norma_id: norm-es-2001-7022
@@ -37,7 +36,12 @@ fundamentos_derecho:
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 - norma_id: norm-es-1998-10720
+relaciones: {}
+categoria: 05_alumnado_y_servicios_escolares
+fecha_promulgacion: '2016-06-08'
+comunidad_autonoma: Andalucía
 ---
+
 # Orden de 1 de junio de 2016, por la que se regulan los criterios y el procedimiento de admisión del alumnado en los centros docentes para cursar ciclos formativos de grado medio y de grado superior, sostenidos con fondos públicos, de formación profesional inicial del sistema educativo.
 
 ## Preámbulo
@@ -45,7 +49,7 @@ fundamentos_derecho:
 Orden de 1 de junio de 2016, por la que se regulan los criterios y el procedimiento de admisión 
 del alumnado en los centros docentes para cursar ciclos formativos de grado medio y de grado superior, 
 sostenidos con fondos públicos, de formación profesional inicial del sistema educativo. 
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, establece en los apartados 2 y 3.b) del artículo 
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece en los apartados 2 y 3.b) del artículo 
 41 las condiciones genéricas de admisión del alumnado en los ciclos formativos de grados medio o superior de 
 formación profesional inicial del sistema educativo. Estas condiciones se concretan en el artículo 47.2 del Real 
 Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del 
@@ -79,7 +83,7 @@ Por otra parte, el Real Decreto 127/2014, de 28 de febrero, por el que se regula
 de la Formación Profesional Básica de las enseñanzas de formación profesional del sistema educativo, por el que 
 se aprueban catorce títulos profesionales básicos, se fijan sus currículos básicos y se modifica el Real Decreto 
 1850/2009, de 4 de diciembre, sobre expedición de títulos académicos y profesionales correspondientes a 
-las enseñanzas establecidas en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, ha creado las nuevas 
+las enseñanzas establecidas en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, ha creado las nuevas 
 enseñanzas de Formación Profesional Básica regulando sus condiciones de acceso y su integración con el resto 
 de enseñanzas del Sistema Educativo.
 Por todo lo anterior, es necesario actualizar la normativa autonómica que regule el procedimiento de 
@@ -135,7 +139,7 @@ c) En oferta parcial diferenciada: incluye un único módulo profesional de un c
 1. La escolarización del alumnado en las enseñanzas a las que se refiere esta Orden garantizará el 
 ejercicio del derecho a la educación, el acceso en condiciones de igualdad y la libertad de elección de centro 
 educativo por solicitantes mayores de edad y por los padres, madres o tutores legales, en el caso de solicitantes 
-menores de edad, en los términos establecidos en los artículos 84 y 85.2 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de 
+menores de edad, en los términos establecidos en los artículos 84 y 85.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de 
 mayo, de Educación, y en la presente Orden.
 2. En ningún caso habrá discriminación en la admisión del alumnado por razón de nacimiento, raza, 
 sexo, religión, opinión o cualquier otra condición o circunstancia personal o social. Asimismo, no podrá exigirse 
@@ -197,7 +201,7 @@ correspondiente procedimiento de modificación de la autorización. El tamaño d
 de equipamiento existente en el centro docente, serán factores a tener en cuenta.
 3. La Consejería competente en materia de educación podrá autorizar, de manera excepcional, un 
 incremento de hasta un diez por ciento del número máximo de alumnos y alumnas por módulo profesional para 
-atender las necesidades inmediatas de escolarización recogidas en el artículo 87.2 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), 
+atender las necesidades inmediatas de escolarización recogidas en el artículo 87.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), 
 de 3 de mayo, de Educación.
 4. En el procedimiento de admisión del alumnado en oferta completa, la dirección de los centros docentes 
 públicos o las personas físicas y jurídicas titulares de los centros docentes privados concertados determinarán 
@@ -214,7 +218,7 @@ deportistas de alto nivel y alto rendimiento, del total de plazas escolares auto
 un 5% para los deportistas que acrediten la condición de deportista de alto nivel o de alto rendimiento. En caso 
 de que el resultado del cálculo de este porcentaje no sea un número entero, se tomará el inmediatamente 
 superior.
-6. De conformidad con lo dispuesto en el artículo 75.2 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de 
+6. De conformidad con lo dispuesto en el artículo 75.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de 
 Educación, del total de plazas escolares autorizadas que se ofrecen se reservará un 5% para alumnado cuya 
 discapacidad reconocida sea igual o superior al 33%. En caso de que el resultado del cálculo de este porcentaje 
 no sea un número entero, se tomará el inmediatamente superior. Las personas que accedan por esta reserva 
@@ -393,7 +397,7 @@ acreditando experiencia laboral.
 ### Artículo 10. Acceso a las enseñanzas de formación profesional inicial del sistema educativo para personas
 
 adultas.
-1. De conformidad con lo establecido en el artículo 67.1 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, 
+1. De conformidad con lo establecido en el artículo 67.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, 
 para acceder a los ciclos formativos de formación profesional en el régimen de personas adultas será necesario, 
 además de reunir alguno de los requisitos de acceso establecidos en la presente Orden, tener cumplidos 18 
 años a 31 de diciembre del año natural en el que se formaliza la matrícula.
@@ -524,7 +528,7 @@ obtenido en el curso académico anterior.
 Cualificación Profesional Inicial.
 d) Para el acceso al cupo establecido en el artículo 5, apartados 8.a).3.º y 8.b).3.º, tendrán prioridad:
 1.º Solicitantes que presenten la prueba de acceso a ciclos formativos de grado medio o el curso 
-de acceso a ciclos formativos de grado medio establecido en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de 
+de acceso a ciclos formativos de grado medio establecido en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de 
 Educación.
 2.º Solicitantes que presenten una titulación equivalente al título de Graduado en Educación Secundaria 
 Obligatoria, por la opción de enseñanzas aplicadas.
@@ -711,7 +715,7 @@ procedan.
 
 1. La acreditación de la renta de la unidad familiar se realizará de conformidad con lo establecido en el 
 
-### artículo 20 del [Decreto 359/2011](../03_ordenacion_curricular_y_ensenanzas/D359_2011_regulacion_modalidades_semipresencial_distancia_andalucia.md), de 7 de diciembre.
+### artículo 20 del Decreto 359/2011, de 7 de diciembre.
 
 2. La unidad familiar a tener en cuenta será aquella a la que pertenecía la persona solicitante a fecha de 
 31 de diciembre del ejercicio fiscal del Impuesto de la Renta de las Personas Físicas inmediatamente anterior, 
@@ -1291,9 +1295,9 @@ formularán en impresos normalizados, utilizando para ello el Anexo VI.
 3. Los centros docentes deberán matricular antes del 31 de octubre de cada curso académico a los 
 siguientes colectivos:
 a) Alumnado con los módulos profesionales de Formación en Centros de Trabajo y/o Proyecto integrado 
-de los títulos derivados de la [Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema 
+de los títulos derivados de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema 
 Educativo y con el módulo profesional de Formación en Centros de Trabajo y, si procede, de Proyecto, de los 
-títulos derivados de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, cuando estos sean los únicos que le quede a la 
+títulos derivados de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, cuando estos sean los únicos que le quede a la 
 persona por cursar.
 b) Alumnado con resolución favorable de convocatoria extraordinaria en determinados módulos 
 profesionales en atención a lo dispuesto en el artículo 6 de la Orden de 29 de septiembre de 2010.
@@ -1336,7 +1340,7 @@ y las personas víctimas de terrorismo, así como sus hijos e hijas.
 3. Para el cálculo de las reducciones sobre el precio público, según tramos de ingresos de la unidad 
 familiar, la acreditación de la renta de la unidad familiar se realizará de conformidad con lo establecido en el 
 
-### artículo 20 del [Decreto 359/2011](../03_ordenacion_curricular_y_ensenanzas/D359_2011_regulacion_modalidades_semipresencial_distancia_andalucia.md), de 7 de diciembre.
+### artículo 20 del Decreto 359/2011, de 7 de diciembre.
 
 
 ### Artículo 52. Matriculación una vez finalizado el procedimiento de listas de espera.
@@ -1552,7 +1556,7 @@ en la misma.
 
 De conformidad con lo establecido en el artículo 13 de la Ley 30/1992, de 26 de noviembre, y del 
 
-### artículo 102 de la [Ley 9/2007](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md), de 22 de octubre, se delega, en las personas titulares de las Delegaciones
+### artículo 102 de la Ley 9/2007, de 22 de octubre, se delega, en las personas titulares de las Delegaciones
 
 Territoriales de la Consejería competente en materia de educación la competencia para la resolución de los 
 recursos de alzada y reclamaciones que se interpongan en materia de admisión del alumnado en los centros 
@@ -1845,24 +1849,24 @@ el curso de acceso a ciclos formativos de grado medio, la dirección del centro 
 plazas siguiendo el orden establecido en las listas de espera. Estas matriculas podrán realizarse hasta el 31 de 
 octubre de cada año.
 
-### Disposición transitoria primera. Adecuación de los requisitos de acceso a la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de
+### Disposición transitoria primera. Adecuación de los requisitos de acceso a la Ley Orgánica 2/2006, de
 
-3 de mayo, modificada por la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la mejora de la calidad educativa 
+3 de mayo, modificada por la Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa 
 (LOMCE).
 En relación a las plazas escolares que se ofrecen al alumnado que tenga el título de Graduado en 
 Educación Secundaria Obligatoria por la opción de enseñanzas aplicadas, será de aplicación el título de Educación 
-Secundaria Obligatoria establecido en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, no modificada, en tanto que no se 
+Secundaria Obligatoria establecido en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, no modificada, en tanto que no se 
 regulen las modificaciones introducidas en las condiciones de acceso y admisión a las enseñanzas de Formación 
-Profesional derivadas de la modificación de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, por la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), 
+Profesional derivadas de la modificación de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, por la Ley Orgánica 8/2013, 
 de 9 de diciembre, para la mejora de la calidad educativa (LOMCE).
 
-### Disposición transitoria segunda. Títulos de Formación Profesional derivados de la [Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md),
+### Disposición transitoria segunda. Títulos de Formación Profesional derivados de la Ley Orgánica 1/1990,
 
 de 3 de octubre, de ordenación general del sistema educativo (LOGSE).
 1. Mientras mantengan su vigencia los Títulos derivados de la LOGSE, les será de aplicación el 
 procedimiento de admisión regulado en esta Orden. En caso de concurrencia competitiva seguirá en vigor el 
 
-## Anexo I del [Real Decreto 777/1998](../../../estatal/08_personal_docente/RD777_1998_desarrollan_determinados_aspectos_ordenacion_formacion_profesional.md), por el que se desarrollan determinados aspectos de la ordenación de
+## Anexo I del Real Decreto 777/1998, por el que se desarrollan determinados aspectos de la ordenación de
 
 la formación profesional en el ámbito del sistema educativo, en el que se determinan las modalidades de 
 bachillerato para cada ciclo formativo de grado superior, hasta tanto no se actualice o sustituya en la norma 
@@ -3351,3 +3355,23 @@ residencia, y similares.
 Las calificaciones obtenidas por el alumno o la alumna en otro país se tendrán en cuenta con independencia de que se hayan o no certificado o
 aprobado en España.
 00092708
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md)
+- [Decreto 285/2010, de 11 de mayo, por el que se regula el Sistema de Información Séneca ...](../02_gestion_y_administracion_centros/D285_2010_regulacion_sistema_informacion_seneca_andalucia.md)
+- [Decreto 359/2011, de 7 de diciembre, por el que se regulan las modalidades semipresenci...](../03_ordenacion_curricular_y_ensenanzas/D359_2011_regulacion_modalidades_semipresencial_distancia_andalucia.md)
+- [**D40_2011 Criterios Procedimiento Admision Alumnado Centros Docentes Andalucia**](./D40_2011_criterios_procedimiento_admision_alumnado_centros_docentes_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**BOE-A-1998-10720**](../../../estatal/08_personal_docente/RD777_1998_desarrollan_determinados_aspectos_ordenacion_formacion_profesional.md)

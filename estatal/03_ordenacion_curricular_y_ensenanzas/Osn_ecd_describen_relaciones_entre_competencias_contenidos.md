@@ -31,45 +31,9 @@ relaciones:
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - Art. 6 bis
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - Art. 6 bis
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - Art. 6 bis
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - Art. 1
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - Art. 1
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - Art. 1
   cita:
   - norma_id: norm-es-2016-3229
-  - norma_id: norm-es-2016-3229
-    articulos_origen:
-    - Art. 7
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final tercera. Entrada en vigor.
   fundamentado_en:
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - Art. 6 bis
-    articulos_destino:
-    - Art. 149
-    - Art. 27
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final primera. Título competencial.
-    articulos_destino:
-    - Art. 149
-    - Art. 27
   - norma_id: norm-es-2010-12201
   - norma_id: norm-es-2016-3229
   - norma_id: norm-es-2021-20113
@@ -77,13 +41,10 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-lo-2-2006
   articulos:
-  - norma_id: '1'
-  - norma_id: '2'
   - norma_id: norm-es-2016-3229
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2016-3229
 - norma_id: norm-es-2021-20113
@@ -119,7 +80,7 @@ La Comisión, en la Estrategia Europea 2020 para un crecimiento inteligente, sos
 
 Siguiendo estas recomendaciones, en España se incorporaron al sistema educativo no universitario las competencias clave con el nombre de competencias básicas. La [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE), hace ya referencia en su exposición de motivos, entre otros asuntos, a la necesidad de cohesión social, al aprendizaje permanente a lo largo de la vida y a la sociedad del conocimiento, e introduce el término competencias básicas por primera vez en la normativa educativa.
 
-La [Ley Orgánica 8/2013](LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de Calidad Educativa (LOMCE), va más allá al poner el énfasis en un modelo de currículo basado en competencias: introduce un nuevo
+La Ley Orgánica 8/2013, de 9 de diciembre, para la Mejora de Calidad Educativa (LOMCE), va más allá al poner el énfasis en un modelo de currículo basado en competencias: introduce un nuevo
 
 #### Artículo 6 bis. en.
 
@@ -215,7 +176,7 @@ Asimismo, es necesario incorporar estrategias que permitan la participación del
 
 En todo caso, los distintos procedimientos de evaluación utilizables, como la observación sistemática del trabajo de los alumnos, las pruebas orales y escritas, el portfolio, los protocolos de registro, o los trabajos de clase, permitirán la integración de todas las competencias en un marco de evaluación coherente.
 
-7. Las evaluaciones externas de fin de etapa previstas en la [Ley Orgánica 8/2013](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de Calidad Educativa (LOMCE), tendrán en cuenta, tanto en su diseño como en su evaluación los estándares de aprendizaje evaluable del currículo.
+7. Las evaluaciones externas de fin de etapa previstas en la Ley Orgánica 8/2013, de 9 de diciembre, para la Mejora de Calidad Educativa (LOMCE), tendrán en cuenta, tanto en su diseño como en su evaluación los estándares de aprendizaje evaluable del currículo.
 
 #### Disposición final primera. Título competencial.
 
@@ -489,38 +450,39 @@ Finalmente, es necesaria una adecuada coordinación entre los docentes sobre las
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2016-3229**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
-- [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **LO2_2006 Ley Organica de Educacion**
+- **BOE-A-2016-3229**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
+### Relaciones Directas
 - **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Art. 6 bis)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Art. 6 bis)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Art. 6 bis)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Art. 1)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Art. 1)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Art. 1)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, Art. 27) desde *(Art. 6 bis)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, Art. 27) desde *(D. Final primera. Título competencial.)*
+- **Cita**: [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
 - **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
 - **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Cita a**: [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
-- **Cita a**: [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md) desde *(Art. 7)*
-- **Cita a**: `norm-es-c-1978` desde *(D. Final tercera. Entrada en vigor.)*
+- **Fundamentos derecho**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- **Articulos**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

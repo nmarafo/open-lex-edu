@@ -29,12 +29,6 @@ relaciones:
     - Art. 4
     - Art. 27
     - Art. 41
-  - norma_id: norm-es-l-39-2015
-    articulos_destino:
-    - Art. 123
-    - Art. 124
-    - Art. 8
-    - Art. 14
   - norma_id: norm-can-l-6-2014
   - norma_id: norm-es-lo-2-2006
   desarrolla:
@@ -44,12 +38,12 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-l-39-2015
   - norma_id: norm-es-l-40-2015
 fuente_pdf_oficial: https://sede.gobiernodecanarias.org/boc/boc-a-2022-138-2350.pdf
 fundamentos_derecho:
 - norma_id: norm-es-l-39-2015
+- norma_id: norm-can-d-250-2017
 ---
 # Agencia Canaria de Calidad Universitaria y Evaluación Educativa (ACCUEE).- Resolución de 30 de junio de 2022, del Director, por la que se crea el sello electrónico cualificado de la Agencia Canaria de Calidad Universitaria y Evaluación Educativa.
 
@@ -57,7 +51,7 @@ fundamentos_derecho:
 
 disposición o del rechazo del acto objeto de notificación será firmada con el sello electrónico del órgano competente de la actuación administrativa objeto de notificación, así como que el acceso a su contenido se acreditará con la emisión del acuse de recibo. En cumplimiento de la disposición adicional cuarta del Decreto 19/2011, de 10 de febrero, se aprueba la Orden de 30 de abril de 2015, que regula la política de identificación y autentificación en el ámbito de la administración electrónica de la Administración Pública de la Comunidad Autónoma de Canarias, disponiendo, en su artículo 11, bajo la rúbrica "Certificados de sello electrónico", la creación de los certificados de sellos electrónicos y su contenido mínimo. Por Resolución de 23 de marzo de 2017, de la Agencia Canaria de Calidad Universitaria y Evaluación Educativa ( ACCUEE), se crea el sello electrónico de este organismo (BOC nº 66, de 4.4.2017). Debido a la nueva regulación del Gobierno de Canarias establecida en los artículos 1 y 7 del Decreto 119/2019, de 16 de julio, del Presidente, por el que se determinan el número, denominación y competencias de las Consejerías, la Consejería de Educación,
 
-Universidades, Cultura y Deportes asume las competencias en materia de educación y universidades que tenía atribuidas la Consejería de Educación y Universidades, así como las competencias en materia de cultura y deportes que tenía asignadas la Consejería de Turismo, Cultura y Deportes. Mediante el Convenio suscrito de fecha 4 de marzo de 2016, entre la ACCUEE y la Consejería de Educación y Universidades, este organismo se incorporó en la sede electrónica de dicha Consejería. Con posterioridad, con fecha 31 de mayo de 2020 se suscribe un nuevo Convenio entre la ACCUEE y la Consejería de Educación, Universidades, Cultura y Deportes, publicado en el Boletín Oficial de Canarias nº 116, de 11 de junio de 2020, por el cual la ACCUEE se incorpora a la sede electrónica de la citada Consejería y para la utilización de su registro electrónico. Ante los cambios normativos y tecnológicos producidos a lo largo de estos años, procede dejar sin efecto la Resolución de 23 de marzo de 2017, por la que se crea el sello electrónico de la ACCUEE. De conformidad con lo dispuesto en el artículo 24.2 del citado Decreto 19/2011, de 10 de febrero, la competencia para crear el sello electrónico de la ACCUEE corresponde a la Dirección del organismo, en concordancia con lo establecido en el Decreto 250/2017, de 26 de diciembre, por el que se aprueba el Reglamento de organización y funcionamiento de la ACCUEE. En su virtud,
+Universidades, Cultura y Deportes asume las competencias en materia de educación y universidades que tenía atribuidas la Consejería de Educación y Universidades, así como las competencias en materia de cultura y deportes que tenía asignadas la Consejería de Turismo, Cultura y Deportes. Mediante el Convenio suscrito de fecha 4 de marzo de 2016, entre la ACCUEE y la Consejería de Educación y Universidades, este organismo se incorporó en la sede electrónica de dicha Consejería. Con posterioridad, con fecha 31 de mayo de 2020 se suscribe un nuevo Convenio entre la ACCUEE y la Consejería de Educación, Universidades, Cultura y Deportes, publicado en el Boletín Oficial de Canarias nº 116, de 11 de junio de 2020, por el cual la ACCUEE se incorpora a la sede electrónica de la citada Consejería y para la utilización de su registro electrónico. Ante los cambios normativos y tecnológicos producidos a lo largo de estos años, procede dejar sin efecto la Resolución de 23 de marzo de 2017, por la que se crea el sello electrónico de la ACCUEE. De conformidad con lo dispuesto en el artículo 24.2 del citado Decreto 19/2011, de 10 de febrero, la competencia para crear el sello electrónico de la ACCUEE corresponde a la Dirección del organismo, en concordancia con lo establecido en el [Decreto 250/2017](./D250_2017_reglamento_agencia_canaria_calidad_universitaria_evaluacion_educativa.md), de 26 de diciembre, por el que se aprueba el Reglamento de organización y funcionamiento de la ACCUEE. En su virtud,
 RESUELVO:
 
 #### Primero. Creación de sello electrónico cualificado.
@@ -98,28 +92,35 @@ La presente Resolución se publicará en la sede electrónica del Gobierno de Ca
 
 ### Relaciones Directas
 
-- **Desarrolla**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Desarrolla**: [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: **L40_2015 Regimen Juridico del Sector Publico**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
+- **Desarrolla**: **RD132_2010 Requisitos Minimos de Centros Docentes**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **L39_2015 Procedimiento Administrativo Comun**
+- **L40_2015 Regimen Juridico del Sector Publico**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
+### Relaciones Directas
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Desarrolla**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
 - **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Desarrolla**: [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 4, Art. 27, Art. 41)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 123, Art. 124, Art. 8, Art. 14)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Articulos**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+
+### Fundamentos de Derecho
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**Decreto Reglamento ACCUEE 2017**](./D250_2017_reglamento_agencia_canaria_calidad_universitaria_evaluacion_educativa.md)
+

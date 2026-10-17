@@ -27,17 +27,21 @@ fundamentos_derecho:
 - norma_id: norm-and-r-19-1-2026-calendario-admision-alumnado-centros-docentes-andalucia-2026-2027
 - norma_id: norm-and-d302-2010-ordenacion-funcion-publica-docente-seleccion-provision-andalucia
 - norma_id: norm-and-o-10-6-2020
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
 - norma_id: norm-es-1995-25444
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-rd-1834-2008
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 - norma_id: norm-es-lo-8-2021
+relaciones: {}
+categoria: 08_personal_docente
+fecha_promulgacion: '2026-01-27'
+comunidad_autonoma: Andalucía
 ---
-# [Resolución de 19 de enero de 2026](../05_alumnado_y_servicios_escolares/R19_1_2026_calendario_admision_alumnado_centros_docentes_andalucia_2026_2027.md), de la Dirección General del Profesorado y Gestión de Recursos Humanos, por la que se realiza convocatoria para el acceso extraordinario a las bolsas de trabajo de determinadas especialidades de los cuerpos docentes, así como a determinadas bolsas con perfil bilingüe.
+
+# Resolución de 19 de enero de 2026, de la Dirección General del Profesorado y Gestión de Recursos Humanos, por la que se realiza convocatoria para el acceso extraordinario a las bolsas de trabajo de determinadas especialidades de los cuerpos docentes, así como a determinadas bolsas con perfil bilingüe.
 
 ## Preámbulo
 
@@ -196,7 +200,7 @@ trabajo. En estos documentos debe constar la actividad desarrollada.
 b) Para el acceso a bolsas de especialidades de los Cuerpos de Profesores 
 de Enseñanza Secundaria y de Profesores de Escuelas Oficiales de Idiomas, será 
 necesario estar en posesión de la formación pedagógica y didáctica a la que se refiere 
-el artículo 100.2 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación. Con carácter 
+el artículo 100.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. Con carácter 
 general, cumplirá este requisito quien se encuentre en posesión del título oficial de 
 Máster universitario que habilita para el ejercicio de las profesiones reguladas de profesor 
 de enseñanza secundaria obligatoria y bachillerato, formación profesional y escuelas 
@@ -224,7 +228,7 @@ título. En este certificado tendrá que constar:
 • Que la fecha en la cual se obtuvo el título es anterior al 1 de octubre de 2009.
 • Que la persona interesada ha superado un mínimo de 60 créditos relacionados con 
 la formación pedagógica y didáctica que le aportan las competencias y conocimientos 
-requeridos por la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+requeridos por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 - Se entenderán también dispensados de la posesión del citado título a quienes 
 acrediten que en esa fecha estaban cursando enseñanzas conducentes a la obtención 
 de los títulos de Licenciados en Pedagogía o Psicopedagogía, y tuvieran cursados 180 
@@ -237,7 +241,7 @@ autorizados, en los niveles y enseñanzas cuyas especialidades docentes se regul
 c) Para el acceso a las bolsas de especialidades del Cuerpo de Profesores 
 Especialistas en Sectores Singulares de la Formación Profesional, será necesario estar 
 en posesión de la formación pedagógica y didáctica a la que se refiere el artículo 100.2 
-de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación. Con carácter general, cumplirá 
+de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. Con carácter general, cumplirá 
 este requisito quien se encuentre en posesión del título oficial de Máster universitario 
 que habilita para el ejercicio de las profesiones reguladas de profesor de enseñanza 
 secundaria obligatoria y bachillerato, formación profesional y escuelas oficiales de 
@@ -256,7 +260,7 @@ título. En este certificado tendrá que constar:
 • Que la fecha en la cual se obtuvo el título es anterior al 1 de octubre de 2009.
 • Que la persona interesada ha superado un mínimo de 60 créditos relacionados con 
 la formación pedagógica y didáctica que le aportan las competencias y conocimientos 
-requeridos por la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+requeridos por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 - Se entenderán también dispensados de la posesión del citado título a quienes 
 acrediten que en esa fecha estaban cursando enseñanzas conducentes a la obtención 
 de los títulos de Licenciados en Pedagogía o Psicopedagogía, y tuvieran cursados 180 
@@ -1317,3 +1321,23 @@ Doña Eva María Márquez Guil
         
          
 Doña Rocío Vivas de los Santos
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**D164_2024 Estructura Organica Consejeria Desarrollo Educativo Andalucia**](../01_marco_normativo_general_y_organico/D164_2024_estructura_organica_consejeria_desarrollo_educativo_andalucia.md)
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md)
+- [Orden de 28 de junio de 2011, por la que se regula la enseñanza bilingüe en los centros...](../03_ordenacion_curricular_y_ensenanzas/O28_6_2011_regulacion_ensenanza_bilingue_andalucia.md)
+- [**R19_1_2026 Calendario Admision Alumnado Centros Docentes Andalucia 2026 2027**](../05_alumnado_y_servicios_escolares/R19_1_2026_calendario_admision_alumnado_centros_docentes_andalucia_2026_2027.md)
+- [Decreto 302/2010, de 1 de junio, por el que se ordena la función pública docente y se r...](./D302_2010_ordenacion_funcion_publica_docente_seleccion_provision_andalucia.md)
+- [**O10_6_2020 Provisión Puestos y Bolsas Trabajo Docentes Andalucía**](./O10_6_2020_bolsas_trabajo_profesorado_interino_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**BOE-A-1995-25444**](../../../estatal/01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md)
+- [**RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**](../../../estatal/02_gestion_y_administracion_centros/RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)

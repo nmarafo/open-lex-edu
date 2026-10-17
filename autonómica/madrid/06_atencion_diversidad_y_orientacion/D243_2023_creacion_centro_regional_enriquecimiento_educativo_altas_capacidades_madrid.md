@@ -28,7 +28,7 @@ tags:
 - atencion_a_la_diversidad
 - comunidad_de_madrid
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-d-52-2021
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-mad-l1-2022
@@ -37,15 +37,15 @@ fundamentos_derecho:
 - norma_id: norm-mad-o2642-2020
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+relaciones: {}
 ---
 # Decreto 243/2023, de 4 de octubre, del Consejo de Gobierno, por el que se crea el Centro Regional de Enriquecimiento Educativo para el alumnado con Altas Capacidades Intelectuales de la Comunidad de Madrid y se establece su régimen jurídico y estructura
 
 ## Preámbulo
 
-El artículo 4.3 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, dispone que,
+El artículo 4.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, dispone que,
 sin perjuicio de que a lo largo de la enseñanza básica se garantice una educación común
 para todo el alumnado, se adoptará la educación inclusiva como principio fundamental, con
 el fin de atender a la diversidad de las necesidades de todo el alumnado, tanto del que tiene
@@ -235,7 +235,7 @@ Recursos personales del CREACIM
 1.
 Al CREACIM se adscribirá personal docente de la Comunidad de Madrid que reú-
 na la condición de ser funcionarios de carrera de alguno de los cuerpos docentes no univer-
-sitarios a que se refiere la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, pertenecientes al grupo A.
+sitarios a que se refiere la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, pertenecientes al grupo A.
 La adscripción del personal se llevará a cabo de acuerdo con los sistemas de provisión re-
 glamentarios dispuestos en el artículo 36 del Real Decreto 364/1995, de 10 de marzo, por
 el que se aprueba el Reglamento General de Ingreso del Personal al servicio de la Adminis-
@@ -404,3 +404,21 @@ EMILIO VICIANA DURO
 La Presidenta,
 ISABEL DÍAZ AYUSO
 (03/16.844/23)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D52_2021 Procedimiento Elaboracion Disposiciones Normativas en Madrid**](../01_marco_normativo_general_y_organico/D52_2021_procedimiento_elaboracion_disposiciones_normativas_madrid.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [Ley 1/2022, de 10 de febrero, Maestra de Libertad de Elección Educativa de la Comunidad...](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md)
+- [Decreto 149/2000, de 22 de junio, por el que se regula el régimen jurídico de la autono...](../02_gestion_y_administracion_centros/D149_2000_regimen_juridico_autonomia_gestion_centros_docentes_madrid.md)
+- [Decreto 23/2023, de 22 de marzo, por el que se regula la atención a las diferencias ind...](./D23_2023_atencion_diferencias_individuales_alumnos_madrid.md)
+- [**O2642_2020 Creacion Equipos Orientacion Educativa Madrid**](./O2642_2020_creacion_equipos_orientacion_educativa_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

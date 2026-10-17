@@ -1,7 +1,9 @@
 ---
 id: norm-can-d-78-2007
 codigo_sintetizado: Decreto Jornada y Horario Docente Canarias 2007
-titulo: Decreto 78/2007, de 18 de abril, por el que se fija la jornada y el horario de trabajo del personal docente que presta servicios en los centros públicos de enseñanza no universitaria de la Comunidad Autónoma de Canarias.
+titulo: Decreto 78/2007, de 18 de abril, por el que se fija la jornada y el horario
+  de trabajo del personal docente que presta servicios en los centros públicos de
+  enseñanza no universitaria de la Comunidad Autónoma de Canarias.
 jurisdiccion: Canarias
 ambito: Autonómico
 organo_emisor: Consejería de Educación del Gobierno de Canarias
@@ -21,8 +23,9 @@ tags:
 - centros-publicos
 anexos_extraidos_pdf: true
 ocr_procesado: true
+relaciones: {}
+fundamentos_derecho: []
 ---
-
 # Decreto 78/2007, de 18 de abril, por el que se fija la jornada y el horario de trabajo del personal docente que presta servicios en los centros públicos de enseñanza no universitaria de la Comunidad Autónoma de Canarias.
 
 ## Preámbulo

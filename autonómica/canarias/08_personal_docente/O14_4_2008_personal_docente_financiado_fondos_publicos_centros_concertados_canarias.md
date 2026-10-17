@@ -1,7 +1,9 @@
 ---
 id: norm-can-o-2008-04-14
 codigo_sintetizado: Orden Personal Docente Concertada Canarias 2008
-titulo: Orden de 14 de abril de 2008, por la que se regula el personal docente financiado con fondos públicos en centros docentes privados concertados de la Comunidad Autónoma de Canarias.
+titulo: Orden de 14 de abril de 2008, por la que se regula el personal docente financiado
+  con fondos públicos en centros docentes privados concertados de la Comunidad Autónoma
+  de Canarias.
 jurisdiccion: Canarias
 ambito: Autonómico
 organo_emisor: Consejería de Educación del Gobierno de Canarias
@@ -21,8 +23,11 @@ tags:
 - pago-delegado
 anexos_extraidos_pdf: true
 ocr_procesado: true
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-1999-23750
+- norma_id: norm-can-l-14-1990
 ---
-
 # Orden de 14 de abril de 2008, por la que se regula el personal docente financiado con fondos públicos en centros docentes privados concertados de la Comunidad Autónoma de Canarias.
 
 ## Preámbulo
@@ -245,7 +250,7 @@ artículo 32 de la Ley 1/1983, de 14 de abril, del Go-
 bierno y la Administración Pública de la Comunidad
 Autónoma de Canarias (B.O.C. n
 º11, de 30.4.83),
-el artículo 29 de la Ley 14/1990, de 26 de julio, de
+el artículo 29 de la [Ley 14/1990](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md), de 26 de julio, de
 Régimen Jurídico de las Administraciones Públicas
 de Canarias (B.O.C. n
 º 96, de 1.8.90), y en los
@@ -358,7 +363,7 @@ Octavo.- Solicitud de los datos para conceder la
 autorización de la financiación.
 Los centros proporcionarán los datos que precise
 la Administración educativa, que serán tratados y
-protegidos según establece la Ley Orgánica 15/1999,
+protegidos según establece la [Ley Orgánica 15/1999](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md),
 de Protección de Datos de Carácter Personal (B.O.E.
 n
 º298, de 14.12.99), para conceder la autorización
@@ -489,3 +494,12 @@ D I S P O N G O:
 1. Declarar el cese de D. Fernando Fraile Gonzá-
 lez y D. Antonio Coello Cruz como vocales del Con-
 8604 de mayo de 2008
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+

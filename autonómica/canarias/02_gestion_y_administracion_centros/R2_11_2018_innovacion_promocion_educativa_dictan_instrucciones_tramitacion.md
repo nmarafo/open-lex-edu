@@ -45,7 +45,6 @@ relaciones:
     articulos_destino:
     - Art. 121
     - Art. 122
-  - norma_id: norm-es-l-39-2015
   fundamento_de:
   - norma_id: norm-can-res-boc-2018-220-19
   desarrolla:
@@ -54,7 +53,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-l-39-2015
   - norma_id: norm-can-res-boc-2018-220-19
   - norma_id: norm-can-d-135-2016
@@ -63,7 +61,7 @@ fundamentos_derecho:
 - norma_id: norm-can-res-boc-2018-220-19
 - norma_id: norm-es-l-39-2015
 ---
-# [Resolución de 2 de noviembre de 2018](./R2_11_2018_innovacion_promocion_educativa_dictan_instrucciones_tramitacion_2.md), de la Dirección General de Ordenación, Innovación y Promoción Educativa, por la que se dictan instrucciones para la tramitación electrónica del procedimiento por el que se regula la justificación correspondiente a la financiación de gastos de personal complementario, en los centros privados concertados de Canarias (BOC n.º 220, de 14 de noviembre).
+# Resolución de 2 de noviembre de 2018, de la Dirección General de Ordenación, Innovación y Promoción Educativa, por la que se dictan instrucciones para la tramitación electrónica del procedimiento por el que se regula la justificación correspondiente a la financiación de gastos de personal complementario, en los centros privados concertados de Canarias (BOC n.º 220, de 14 de noviembre).
 
 ## Preámbulo
 
@@ -71,9 +69,9 @@ Primero.- La Orden de 27 de junio de 2008, de la Consejería de Educación, Univ
 Segundo.- La [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, establece en su artículo 14 que las personas jurídicas estarán obligadas a relacionarse a través de medios electrónicos con las Administraciones Públicas para la realización de cualquier trámite de un procedimiento administrativo.
 Tercero.- La presente Resolución responde a la necesidad de dictar instrucciones sobre la presentación de solicitudes y tramitación, vía telemática, del procedimiento de justificación de gastos de personal complementario del concierto educativo, para su adecuación a la citada [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre. FUNDAMENTOS DE DERECHO
 Primero.- La Orden de 27 de junio de 2008, por la que se regula el personal complementario de los centros privados concertados con unidades de Educación Especial concertadas, financiado por esta Consejería a través de los conciertos educativos (BOC nº 142, de 16.7.08).
-Segundo.- La [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE nº 236, de 2.10.15). Esta Dirección General de acuerdo con todo lo anterior, y en uso de las atribuciones que le son propias con arreglo a lo previsto en el artículo 13 l [Decreto.
+Segundo.- La [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE nº 236, de 2.10.15). Esta Dirección General de acuerdo con todo lo anterior, y en uso de las atribuciones que le son propias con arreglo a lo previsto en el artículo 13 l Decreto.
 
-135/2016](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md), de 10 Página
+135/2016, de 10 Página
 
 de octubre, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación y Universidades (BOC nº 203, de 19.10.16); el artículo 9 l.
 
@@ -103,36 +101,44 @@ b) **Por canal presencial.** Una vez cumplimentado el formulario, indicado en el
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**Resolucion BOC 19**](R2_11_2018_innovacion_promocion_educativa_dictan_instrucciones_tramitacion.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamento de**: [**Resolucion BOC 19**](R2_11_2018_innovacion_promocion_educativa_dictan_instrucciones_tramitacion.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Desarrolla**: [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
+- **Fundamentado en**: **Decreto BOC 135/2016**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **Resolucion BOC 19**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamento de**: **Resolucion BOC 19**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
+- **Desarrolla**: **RD132_2010 Requisitos Minimos de Centros Docentes**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- [**Resolucion BOC 19**](R2_11_2018_innovacion_promocion_educativa_dictan_instrucciones_tramitacion.md)
-- [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **L39_2015 Procedimiento Administrativo Comun**
+- **Resolucion BOC 19**
+- **Decreto BOC 135/2016**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Desarrolla**: [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 14, Art. 13)
+### Relaciones Directas
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - **Fundamentado en**: [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - **Fundamentado en**: [**Resolucion BOC 19**](./R2_11_2018_innovacion_promocion_educativa_dictan_instrucciones_tramitacion_2.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Cita**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Concordancia**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - **Fundamento de**: [**Resolucion BOC 19**](./R2_11_2018_innovacion_promocion_educativa_dictan_instrucciones_tramitacion_2.md)
-- **En concordancia con**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 121, Art. 122)
-- **En concordancia con**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Cita a**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 9)
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 16)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Articulos**: [**Resolucion BOC 19**](./R2_11_2018_innovacion_promocion_educativa_dictan_instrucciones_tramitacion_2.md)
+- **Articulos**: [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
+
+### Fundamentos de Derecho
+- [**Resolucion BOC 19**](./R2_11_2018_innovacion_promocion_educativa_dictan_instrucciones_tramitacion_2.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+

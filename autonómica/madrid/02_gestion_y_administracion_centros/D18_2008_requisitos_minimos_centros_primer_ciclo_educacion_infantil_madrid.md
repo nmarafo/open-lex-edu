@@ -27,12 +27,12 @@ tags:
 - ratios
 - madrid
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 - norma_id: norm-es-2012-9282
+relaciones: {}
 ---
 # Decreto 18/2008, de 6 de marzo, del Consejo de Gobierno, por el que se establecen los requisitos mínimos de los centros que imparten primer ciclo de Educación Infantil en el ámbito de la Comunidad de Madrid
 
@@ -46,7 +46,7 @@ requisitos mínimos de los centros que imparten primer ciclo de Educación Infan
  
  
  
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, establece la Educación Infantil 
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece la Educación Infantil 
 como la primera etapa del sistema educativo, distinguiendo dos ciclos, el primero hasta los tres 
 años de edad y el segundo desde los tres a los seis años de edad. 
  
@@ -65,7 +65,7 @@ edad. En virtud de lo establecido en el referido artículo 14.7 procede que la C
 Madrid, en su ámbito territorial, regule las titulaciones que deben poseer dichos profesionales. 
  
 El Real Decreto 806/2006, de 30 de junio, por el que se establece el calendario de 
-aplicación de la nueva ordenación del sistema educativo, establecido en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), 
+aplicación de la nueva ordenación del sistema educativo, establecido en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), 
 de 3 de mayo, de Educación, regula en su artículo 4 que antes de la fecha de implantación del 
 primer ciclo de la Educación Infantil y, en todo caso, antes del 31 de diciembre del año 2007, se 
 establecerán los requisitos que deben cumplir los centros que imparten el primer ciclo de 
@@ -383,7 +383,7 @@ del Real Decreto 806/2006, de 30 de junio, por el que se establece el calendario
  Decreto 18/2008, de 6 de marzo 
  
 6 
-la nueva ordenación del sistema educativo, establecido por la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de 
+la nueva ordenación del sistema educativo, establecido por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de 
 mayo, de Educación. 
  
 
@@ -442,3 +442,15 @@ Oficial de la Comunidad de Madrid.
  
  
 Este documento no tiene valor jurídico, solo informativo. Los textos con valor jurídico son los de la publicación oficial.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**BOE-A-2012-9282**](../../../estatal/08_personal_docente/L4_2012_medidas_administrativas_fiscales.md)
+

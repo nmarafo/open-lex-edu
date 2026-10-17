@@ -23,8 +23,15 @@ tags:
 - illes balears
 - sistema educativo balear
 - leib
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-1-2004
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-5-2000
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-es-rdl-5-2015
 ---
-
 ## Preámbulo
 
 Ley 1/2022, de 8 de marzo, de educación de las Illes Balears.
@@ -117,7 +124,7 @@ Dicho documento se elaboró a partir del trabajo hecho por la plataforma Illes p
 
 El objetivo último de esta ley es la mejora de la calidad de la educación en las Illes Balears. Se trata, cuando menos, de incorporar las nuevas sensibilidades y demandas sociales hacia la educación para ser capaces de reafirmar la confianza en el sistema educativo y promover un nuevo impulso a las vías del éxito educativo. Sin embargo, la mejora de la calidad requiere del diálogo permanente con la comunidad educativa y con todos los agentes implicados, desde un compromiso colectivo para la búsqueda de las respuestas más adecuadas a las necesidades que plantea el sistema.
 
-Este objetivo es coherente con la Ley orgánica 3/2020, de 29 de diciembre , por la que se modifica la Ley orgánica 2/2006, de 3 de mayo , de educación, que según indica su preámbulo, tiene por finalidad la de establecer un ordenamiento legal renovado que aumente las oportunidades educativas y formativas de toda la población para contribuir a la mejora de los resultados educativos del alumnado y satisfacer la demanda generalizada en la sociedad española de una educación de calidad para todo el mundo.
+Este objetivo es coherente con la Ley orgánica 3/2020, de 29 de diciembre , por la que se modifica la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , de educación, que según indica su preámbulo, tiene por finalidad la de establecer un ordenamiento legal renovado que aumente las oportunidades educativas y formativas de toda la población para contribuir a la mejora de los resultados educativos del alumnado y satisfacer la demanda generalizada en la sociedad española de una educación de calidad para todo el mundo.
 
 III
 
@@ -153,7 +160,7 @@ La autonomía de centros permite mejorar su funcionamiento, pero requiere tambi�
 
 Se necesitan, por lo tanto, centros con capacidad de ejercer responsablemente un alto grado de autonomía pedagógica, organizativa y de gestión, tanto en el ámbito curricular como en la gestión de los recursos económicos y en la gestión del personal que tienen asignado, para hacer posible una adecuada comunidad de aprendizaje abierta a las demandas y a las necesidades del alumnado.
 
-El título VI se dedica a los elementos específicos propios del sistema educativo de las Illes Balears. Así, se incluye el modelo lingüístico escolar que, de acuerdo con lo que determinan el Estatuto de Autonomía y la Ley 3/1986, de 29 de abril , de normalización lingüística en las Illes Balears, sigue el modelo denominado de conjunción lingüística o bilingüismo integral. Se basa en el aprendizaje de las lenguas oficiales y la adquisición de competencias lingüísticas en lenguas extranjeras, y consolida el uso de la lengua propia de las Illes Balears como lengua vertebradora de la enseñanza. De este modo, se da continuidad a un modelo implementado progresivamente y que se enmarca coherentemente en el marco normativo definido por el Estado y, en concreto, por la Ley orgánica 2/2006, de 3 de mayo , de educación.
+El título VI se dedica a los elementos específicos propios del sistema educativo de las Illes Balears. Así, se incluye el modelo lingüístico escolar que, de acuerdo con lo que determinan el Estatuto de Autonomía y la Ley 3/1986, de 29 de abril , de normalización lingüística en las Illes Balears, sigue el modelo denominado de conjunción lingüística o bilingüismo integral. Se basa en el aprendizaje de las lenguas oficiales y la adquisición de competencias lingüísticas en lenguas extranjeras, y consolida el uso de la lengua propia de las Illes Balears como lengua vertebradora de la enseñanza. De este modo, se da continuidad a un modelo implementado progresivamente y que se enmarca coherentemente en el marco normativo definido por el Estado y, en concreto, por la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , de educación.
 
 El objetivo del modelo lingüístico es garantizar que los alumnos, sea cual sea su lengua habitual al iniciar la enseñanza, puedan utilizar normalmente y correctamente el catalán y el castellano y asegurar los conocimientos de al menos una lengua extranjera al final del periodo de escolaridad obligatoria y, a la vez, dar cumplimiento a los objetivos propios del proceso de normalización lingüística establecidos por mandato estatutario. Así, de acuerdo con el Estatuto de Autonomía, se garantiza que al finalizar la educación básica todo el alumnado deberá alcanzar el dominio pleno y equivalente de las dos lenguas oficiales y la adquisición de competencias lingüísticas en una lengua extranjera. Se trata de un modelo reiteradamente avalado por la jurisprudencia constitucional ya desde la Sentencia 337/1994, de 23 de diciembre , del Tribunal Constitucional que, sin perjuicio de la utilización de la lengua castellana como lengua de enseñanza y de aprendizaje, permite a la vez compensar situaciones históricas y presentes de desequilibrio que colocan el catalán en una posición de desventaja, y se encuentra justificado por los resultados conseguidos hasta el momento.
 
@@ -185,15 +192,15 @@ Las disposiciones finales hacen referencia al mantenimiento de los actuales ente
 
 IV
 
-Esta ley cumple con los principios de buena regulación establecidos en el artículo 129 de la Ley 39/2015, de 1 de octubre , del procedimiento administrativo común de las administraciones públicas, que son los de necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia, y con los principios de buena regulación de la Ley 1/2019, de 31 de enero , del Gobierno de las Illes Balears, que son los de necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia, eficiencia, calidad y simplificación, establecidos en la normativa estatal básica.
+Esta ley cumple con los principios de buena regulación establecidos en el artículo 129 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre , del procedimiento administrativo común de las administraciones públicas, que son los de necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia, y con los principios de buena regulación de la Ley 1/2019, de 31 de enero , del Gobierno de las Illes Balears, que son los de necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia, eficiencia, calidad y simplificación, establecidos en la normativa estatal básica.
 
 De acuerdo con los principios de necesidad y eficacia, la iniciativa legislativa pretende regular el sistema educativo de las Illes Balears. Resulta imprescindible la presente ley para poder generar el desarrollo normativo que permita una eficaz adaptación y anticipación del sistema educativo a los contextos sociales cambiantes. La mejora del rendimiento escolar, la disminución de la tasa de abandono escolar, la integración y la inclusión de todo el alumnado y la universalización y gratuidad progresiva del primer ciclo de educación infantil, entre otras finalidades, necesitan una mayor estabilidad del sistema educativo y una ley de referencia de ámbito autonómico que permita el despliegue de normativas y medidas adaptadas al contexto.
 
 Respecto al principio de proporcionalidad, esta norma contiene la regulación imprescindible para atender a la necesidad que se tiene que cubrir y a la que responde, después de constatar que no hay otras medidas menos restrictivas de derechos o que impongan menos obligaciones al alumnado, a las familias, al profesorado, al personal de atención a las necesidades educativas de los alumnos y al personal no docente de los centros educativos.
 
-La seguridad jurídica también preside esta ley, puesto que se ejerce de manera coherente con el artículo 27 de la Constitución Española , con el Estatuto de Autonomía de las Illes Balears , con la Ley orgánica 2/2006, de 3 de mayo , de educación, y con el resto del ordenamiento jurídico, nacional y autonómico, así como con el Marco estratégico para la cooperación europea en el ámbito de la educación y la formación (ET 2020) de la Unión Europea. Genera un marco normativo estable, claro y de certeza, que facilita el desarrollo normativo de aspectos como la participación de la comunidad educativa en los centros educativos, la autonomía de gestión de los centros, la integración e inclusión del alumnado y la aplicación general de criterios y procedimientos de evaluación del sistema educativo en todos los niveles.
+La seguridad jurídica también preside esta ley, puesto que se ejerce de manera coherente con el artículo 27 de la Constitución Española , con el Estatuto de Autonomía de las Illes Balears , con la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , de educación, y con el resto del ordenamiento jurídico, nacional y autonómico, así como con el Marco estratégico para la cooperación europea en el ámbito de la educación y la formación (ET 2020) de la Unión Europea. Genera un marco normativo estable, claro y de certeza, que facilita el desarrollo normativo de aspectos como la participación de la comunidad educativa en los centros educativos, la autonomía de gestión de los centros, la integración e inclusión del alumnado y la aplicación general de criterios y procedimientos de evaluación del sistema educativo en todos los niveles.
 
-En virtud del principio de transparencia, se ha sometido al trámite de consulta pública en los términos que indica el artículo 133 de la Ley 39/2015 , ya mencionada. Asimismo, el principio de transparencia también se ha garantizado con la exposición pública en el lugar web de la administración autonómica para la consulta de la iniciativa legislativa y del estado de tramitación, así como las consultas previas a la elaboración del borrador, con objeto de garantizar el acceso permanente de los ciudadanos a la información y la presentación de sugerencias por medios telemáticos, tal como se establece en el artículo 51 de la Ley 1/2019, de 31 de enero , del Gobierno de las Illes Balears.
+En virtud del principio de transparencia, se ha sometido al trámite de consulta pública en los términos que indica el artículo 133 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) , ya mencionada. Asimismo, el principio de transparencia también se ha garantizado con la exposición pública en el lugar web de la administración autonómica para la consulta de la iniciativa legislativa y del estado de tramitación, así como las consultas previas a la elaboración del borrador, con objeto de garantizar el acceso permanente de los ciudadanos a la información y la presentación de sugerencias por medios telemáticos, tal como se establece en el artículo 51 de la Ley 1/2019, de 31 de enero , del Gobierno de las Illes Balears.
 
 Conforme al principio de eficiencia, para racionalizar la gestión de los recursos públicos a la hora de aplicarla, esta ley no prevé cargas administrativas innecesarias o accesorias para la consecución de los objetivos.
 
@@ -425,7 +432,7 @@ l) Promover, aplicar y desarrollar normas sociales para adquirir pautas dirigida
 
 6. La administración educativa, oídas las organizaciones representativas del sector educativo privado concertado, debe regular las condiciones y los requisitos de los centros privados que quieran suscribir un concierto educativo con la finalidad de ampliar la oferta educativa del primer ciclo de educación infantil.
 
-7. Adicionalmente se podrán formalizar convenios de colaboración en los términos que dispone el apartado 1 del artículo 15 de la Ley Orgánica 2/2006, de 3 de mayo , de educación.
+7. Adicionalmente se podrán formalizar convenios de colaboración en los términos que dispone el apartado 1 del artículo 15 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , de educación.
 
 8. Los centros públicos y los privados de primer ciclo de educación infantil que cumplan las condiciones legales, estén autorizados previamente por la administración educativa y formen parte de la red pública o hayan suscrito un concierto educativo, pueden recibir las ayudas económicas que se convoquen. Los tipos de ayudas que convoque la consejería deben tener como objetivo paliar la falta de plazas, contribuir a reducir las desigualdades y favorecer a los sectores más vulnerables socialmente. Los alumnos de estos centros y los de los centros de educación infantil autorizados en situación de vulnerabilidad que reúnan los requisitos que se establezcan, pueden recibir las ayudas de escolarización y comedor que sean pertinentes.
 
@@ -785,7 +792,7 @@ a) Disponer de un contrato laboral con un horario de trabajo que no les permita 
 
 b) Ser deportistas de alto rendimiento o de alto nivel.
 
-c) Cumplir medidas de justicia juvenil impuestas por los juzgados de menores en el marco de la Ley orgánica 5/2000, de 12 de enero , reguladora de la responsabilidad penal de los menores.
+c) Cumplir medidas de justicia juvenil impuestas por los juzgados de menores en el marco de la [Ley orgánica 5/2000](../../../estatal/01_marco_normativo_general_y_organico/LO5_2000_reguladora_responsabilidad_penal_menores.md), de 12 de enero , reguladora de la responsabilidad penal de los menores.
 
 d) Encontrarse en una situación personal extraordinaria por enfermedad o diversidad funcional o en cualquier otra situación de carácter excepcional que les impida cursar las enseñanzas en régimen ordinario.
 
@@ -1545,7 +1552,7 @@ d) La normativa reguladora de la función pública de la Administración de la C
 
 1. La consejería, de forma motivada, podrá establecer requisitos o perfiles específicos para determinados puestos de trabajo docentes.
 
-2. La administración educativa puede adscribir maestros especializados a la educación secundaria obligatoria para la atención del alumnado con necesidades educativas especiales, en los supuestos que se establezcan y en el marco que recoge la disposición adicional séptima de la Ley orgánica 2/2006, de 3 de mayo , de educación, o la norma que la sustituya.
+2. La administración educativa puede adscribir maestros especializados a la educación secundaria obligatoria para la atención del alumnado con necesidades educativas especiales, en los supuestos que se establezcan y en el marco que recoge la disposición adicional séptima de la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , de educación, o la norma que la sustituya.
 
 3. Excepcionalmente, la consejería podrá encargar al personal funcionario docente el ejercicio de funciones en una etapa o enseñanzas diferentes de las asignadas a todos los efectos al cuerpo docente a que pertenece, de acuerdo con lo que, a tal efecto, se determine por reglamento y en el marco de la normativa básica del Estado.
 
@@ -1555,7 +1562,7 @@ d) La normativa reguladora de la función pública de la Administración de la C
 
 6. También se podrán contratar, excepcionalmente, profesionales de otros países para las enseñanzas artísticas y para las enseñanzas de idiomas como profesorado especialista, en los términos que se prevén en la normativa básica del Estado, sin que necesariamente cumplan el requisito de titulación establecido con carácter general.
 
-7. La administración educativa podrá contratar profesores asociados y visitantes para las enseñanzas artísticas superiores y también incorporar eméritos, en los términos establecidos en la Ley orgánica 6/2001, de 21 de diciembre , de universidades, o, en su caso, en cuanto a los eméritos, en los términos que se establezcan en el desarrollo del artículo 96.4 de la Ley orgánica 2/2006, de 3 de mayo , de educación.
+7. La administración educativa podrá contratar profesores asociados y visitantes para las enseñanzas artísticas superiores y también incorporar eméritos, en los términos establecidos en la Ley orgánica 6/2001, de 21 de diciembre , de universidades, o, en su caso, en cuanto a los eméritos, en los términos que se establezcan en el desarrollo del artículo 96.4 de la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , de educación.
 
 ## CAPÍTULO II
 
@@ -1625,7 +1632,7 @@ Texto original, publicado el 17/03/2022, en vigor a partir del 18/03/2022.
 
 2. La jornada de trabajo ordinaria podrá ser a tiempo completo o a tiempo parcial. Las retribuciones básicas y complementarias de los funcionarios docentes que tienen asignada una jornada de trabajo a tiempo parcial serán proporcionales a la jornada realizada, en las condiciones que se determinen reglamentariamente.
 
-3. Al personal docente no universitario le serán de aplicación los permisos regulados en el texto refundido de la Ley del Estatuto básico del empleado público, aprobado por el Real decreto legislativo 5/2015, de 30 de octubre .
+3. Al personal docente no universitario le serán de aplicación los permisos regulados en el texto refundido de la Ley del Estatuto básico del empleado público, aprobado por el [Real decreto legislativo 5/2015](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md), de 30 de octubre .
 
 4. El personal docente no universitario tiene derecho a un mes de vacaciones dentro del año natural, que se disfrutará normalmente el mes de agosto. Los días o periodos no lectivos del resto de meses no tendrán la consideración de vacaciones y el personal docente está a disposición de la administración educativa.
 
@@ -1765,7 +1772,7 @@ t) Cualquier otra competencia que, en materia de función pública docente no un
 
 1. La administración educativa asegurará que todos los centros docentes reúnen las condiciones y los requisitos mínimos establecidos en la legislación vigente.
 
-2. Los centros privados de las Illes Balears, incluidos los centros extranjeros, que imparten enseñanzas de régimen general o de régimen especial se someterán al principio de autorización administrativa establecido en esta ley y en el artículo 23 de la Ley orgánica 8/1985, de 3 de julio , reguladora del derecho a la educación.
+2. Los centros privados de las Illes Balears, incluidos los centros extranjeros, que imparten enseñanzas de régimen general o de régimen especial se someterán al principio de autorización administrativa establecido en esta ley y en el artículo 23 de la [Ley orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio , reguladora del derecho a la educación.
 
 3. Los centros privados que imparten enseñanzas que no conducen a la obtención de un título con validez académica estarán sometidos a las normas del derecho común. Estos centros no podrán utilizar ninguna de las denominaciones establecidas para los centros docentes, ni cualquier otra que pueda conducir a error o confusión con estas.
 
@@ -2853,7 +2860,7 @@ Teniendo en cuenta la doble insularidad que soporta el alumnado de Menorca e Ibi
 
 ### Disposición adicional octava. Materiales didácticos curriculares.
 
-1. Los órganos de coordinación didáctica de los centros educativos seleccionarán los libros de texto y otros materiales didácticos curriculares que se utilizarán en las enseñanzas que correspondan, conforme a su proyecto educativo. La edición y adopción de dichos materiales no requerirá autorización previa de la administración educativa. En cualquier caso, se adaptarán al rigor científico y al currículum correspondiente a la edad del alumnado aprobado por la administración educativa y fomentarán los principios, valores, libertades, derechos y deberes establecidos en la Constitución Española , en el Estatuto de Autonomía de las Illes Balears y en esta ley. Asimismo, fomentarán la igualdad entre hombres y mujeres, garantizarán un uso no sexista del lenguaje y el respeto a la orientación e identidad sexual, no contendrán estereotipos sexistas o discriminatorios y se adaptarán a los principios y valores establecidos en la Ley Orgánica 1/2004, de 28 de diciembre , de Medidas de Protección Integral contra la Violencia de Género, y en la Ley 11/2016, de 28 de julio , de igualdad de mujeres y hombres.
+1. Los órganos de coordinación didáctica de los centros educativos seleccionarán los libros de texto y otros materiales didácticos curriculares que se utilizarán en las enseñanzas que correspondan, conforme a su proyecto educativo. La edición y adopción de dichos materiales no requerirá autorización previa de la administración educativa. En cualquier caso, se adaptarán al rigor científico y al currículum correspondiente a la edad del alumnado aprobado por la administración educativa y fomentarán los principios, valores, libertades, derechos y deberes establecidos en la Constitución Española , en el Estatuto de Autonomía de las Illes Balears y en esta ley. Asimismo, fomentarán la igualdad entre hombres y mujeres, garantizarán un uso no sexista del lenguaje y el respeto a la orientación e identidad sexual, no contendrán estereotipos sexistas o discriminatorios y se adaptarán a los principios y valores establecidos en la [Ley Orgánica 1/2004](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre , de Medidas de Protección Integral contra la Violencia de Género, y en la Ley 11/2016, de 28 de julio , de igualdad de mujeres y hombres.
 
 2. Los materiales didácticos, cuando sea necesario, se adaptarán al alumnado con capacidades diversas por medio de un formato de diseño universal para el aprendizaje o bien por medio de diseños alternativos que sean accesibles.
 
@@ -2929,7 +2936,7 @@ f) Proyectar la historia de la educación de las Illes Balears hacia el resto de
 
 ### Disposición adicional decimocuarta. Gasto público educativo.
 
-El Gobierno de las Illes Balears, para lograr los objetivos de esta ley y en la medida que mejore el sistema de financiación, incrementará progresivamente los recursos destinados al sistema educativo tomando como referencia los países más desarrollados de la Unión Europea en el ámbito educativo, de acuerdo con lo que se establece en el artículo 155.2 y en la disposición adicional octava de la Ley orgánica 2/2006, de 3 de mayo , de educación, en la redacción dada por la Ley orgánica 3/2020, de 29 de diciembre , por la cual se modifica la Ley orgánica 2/2006, de 3 de mayo , de educación, contribuyendo así al objetivo de elevar gradualmente el gasto público educativo total, que se situará en el plazo de ocho años en, al menos, el 5% del producto interior bruto.
+El Gobierno de las Illes Balears, para lograr los objetivos de esta ley y en la medida que mejore el sistema de financiación, incrementará progresivamente los recursos destinados al sistema educativo tomando como referencia los países más desarrollados de la Unión Europea en el ámbito educativo, de acuerdo con lo que se establece en el artículo 155.2 y en la disposición adicional octava de la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , de educación, en la redacción dada por la Ley orgánica 3/2020, de 29 de diciembre , por la cual se modifica la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , de educación, contribuyendo así al objetivo de elevar gradualmente el gasto público educativo total, que se situará en el plazo de ocho años en, al menos, el 5% del producto interior bruto.
 
 ### Disposición adicional decimoquinta. Colaboración con otros servicios públicos relacionados con los servicios educativos.
 
@@ -3005,9 +3012,9 @@ j) Complemento compensatorio para los profesores técnicos de formación profesi
 
 8. Mediante un acuerdo del Consejo de Gobierno se deben determinar, para cada curso escolar y para cada una de las islas de Menorca, Ibiza y Formentera, los puestos de difícil cobertura y de muy difícil cobertura en función de la ubicación geográfica, de la especialidad docente o de otros criterios que el Consejo de Gobierno pueda determinar.
 
-Asimismo, el Consejo de Gobierno, de conformidad con los artículos 37 y 38 del Estatuto básico del empleado público , aprobado por el Real Decreto Legislativo 5/2015, de 30 de octubre , y con el artículo 71 de esta ley, debe concretar o modificar los importes del complemento de puesto de difícil cobertura.»
+Asimismo, el Consejo de Gobierno, de conformidad con los artículos 37 y 38 del Estatuto básico del empleado público , aprobado por el [Real Decreto Legislativo 5/2015](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md), de 30 de octubre , y con el artículo 71 de esta ley, debe concretar o modificar los importes del complemento de puesto de difícil cobertura.»
 
-9. A efectos de lo que prevé el punto 2.º de la letra b) del apartado 4 de esta disposición transitoria, se consideran puestos de carácter singular los que, por su peligrosidad, penosidad o toxicidad, se determinen por acuerdo del Consejo de Gobierno, el cual fijará, además, de conformidad con los artículos 37 y 38 del Estatuto básico del empleado público , aprobado por el Real Decreto Legislativo 5/2015, de 30 de octubre , y con el artículo 71 de esta ley, el importe del correspondiente componente singular del complemento específico anual.
+9. A efectos de lo que prevé el punto 2.º de la letra b) del apartado 4 de esta disposición transitoria, se consideran puestos de carácter singular los que, por su peligrosidad, penosidad o toxicidad, se determinen por acuerdo del Consejo de Gobierno, el cual fijará, además, de conformidad con los artículos 37 y 38 del Estatuto básico del empleado público , aprobado por el [Real Decreto Legislativo 5/2015](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md), de 30 de octubre , y con el artículo 71 de esta ley, el importe del correspondiente componente singular del complemento específico anual.
 
 Se modifican los apartados 4, 8 y 9 por el art. 21.18 a 20 y 24 de la Ley 7/2024, de 11 de diciembre. Ref. BOE-A-2025-720
 
@@ -3180,3 +3187,16 @@ Esta ley entra en vigor al día siguiente de haberse publicado en el «Butlletí
 Por tanto, ordeno que todos los ciudadanos guarden esta Ley y que los Tribunales y las Autoridades a los que corresponda la hagan guardar.
 
 Palma, 8 de marzo de 2022.–La Presidenta, Francesca Lluch Armengol i Socias.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO5_2000 Responsabilidad Penal de los Menores**](../../../estatal/01_marco_normativo_general_y_organico/LO5_2000_reguladora_responsabilidad_penal_menores.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+

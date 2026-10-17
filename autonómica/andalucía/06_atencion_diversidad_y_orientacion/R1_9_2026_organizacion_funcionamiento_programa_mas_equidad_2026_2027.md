@@ -31,9 +31,8 @@ tags:
 - andalucia
 relaciones:
   fundamentado_en:
-  - norm-es-lo-2-2006
-  - norm-and-l17-2007
-  - norm-and-o-15-1-2021
+  - norma_id: norm-es-lo-2-2006
+  - norma_id: norm-and-l17-2007
 fundamentos_derecho:
 - norma_id: norm-and-d-194-2026
 - norma_id: norm-and-l17-2007
@@ -41,10 +40,9 @@ fundamentos_derecho:
 - norma_id: norm-and-o15-1-2021-atencion-diversidad-orientacion-educativa-andalucia
 - norma_id: norm-and-res-2026-09-01-violencia-genero
 - norma_id: norm-and-res-2026-09-01-bienestar-emocional
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2015-8470
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-l-31-1995
 - norma_id: norm-es-l-9-2017
 - norma_id: norm-es-lo-8-1985
@@ -52,12 +50,18 @@ fundamentos_derecho:
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 - norma_id: norm-es-lo-8-2021
+categoria: 06_atencion_diversidad_y_orientacion
+fecha_promulgacion: '2026-09-01'
+comunidad_autonoma: Andalucía
 ---
-# [Resolución de 1 de septiembre de 2026](../07_convivencia_bienestar_y_protocolos/R1_9_2026_medidas_actuaciones_prevencion_violencia_genero_ambito_educativo_2026_2027.md) de la Dirección General de Inclusión, Convivencia y Participación, por la que se establece la convocatoria, la organización y el funcionamiento del Programa Más Equidad en los centros docentes públicos dependientes de la Consejería de Educación de la Junta de Andalucía para el curso 2026/2027.
+
+# Resolución de 1 de septiembre de 2026 de la Dirección General de Inclusión, Convivencia y Participación, por la que se establece la convocatoria, la organización y el funcionamiento del Programa Más Equidad en los centros docentes públicos dependientes de la Consejería de Educación de la Junta de Andalucía para el curso 2026/2027.
+
+## Preámbulo
 
 ## Protocolo y Directrices
 
-[RESOLUCIÓN DE 1 DE SEPTIEMBRE DE 2026](../07_convivencia_bienestar_y_protocolos/R1_9_2026_medidas_actuaciones_prevencion_violencia_genero_ambito_educativo_2026_2027.md) DE LA DIRECCIÓN GENERAL DE INCLUSIÓN, CONVIVENCIA Y 
+[RESOLUCIÓN DE 1 DE SEPTIEMBRE DE 2026](../07_convivencia_bienestar_y_protocolos/R1_9_2026_organizacion_funcionamiento_programa_bienestar_emocional_2026_2027.md) DE LA DIRECCIÓN GENERAL DE INCLUSIÓN, CONVIVENCIA Y 
 PARTICIPACIÓN, POR LA QUE SE ESTABLECE LA CONVOCATORIA, LA ORGANIZACIÓN Y EL 
 FUNCIONAMIENTO DEL PROGRAMA MÁS EQUIDAD EN LOS CENTROS DOCENTES PÚBLICOS 
 DEPENDIENTES DE LA CONSEJERÍA DE EDUCACIÓN DE LA JUNTA DE ANDALUCÍA PARA EL CURSO 
@@ -69,7 +73,7 @@ para compensar las carencias y desventajas de tipo personal, familiar, económic
 especialmente en el caso de presentar necesidades educativas especiales, que impidan o dificulten el acceso y 
 la permanencia en el sistema educativo.
 El desarrollo normativo posterior, tanto a nivel nacional como autonómico, incide en estos principios. Así, la 
-[Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, establece en su artículo 1 los principios en los que se 
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece en su artículo 1 los principios en los que se 
 inspira el Sistema Educativo español. Entre ellos se encuentra la equidad, que garantice la igualdad de 
 oportunidades para el pleno desarrollo de la personalidad a través de la educación, la inclusión educativa, la 
 igualdad de derechos y oportunidades, también entre mujeres y hombres, que ayuden a superar cualquier 
@@ -1263,7 +1267,24 @@ PÁG. 24/24
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**LO2_2006 Ley Orgánica de Educación**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)**](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
-- **Fundamentado en**: [**Orden de 15 de enero de 2021 Atención a la Diversidad Andalucía**](O15_1_2021_atencion_diversidad_orientacion_educativa_andalucia.md)
+### Relaciones Directas
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+
+### Fundamentos de Derecho
+- [**D194_2026 Estructura Organica Consejeria Educacion Andalucia**](../01_marco_normativo_general_y_organico/D194_2026_estructura_organica_consejeria_educacion_andalucia.md)
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Decreto 327/2010, de 13 de julio, por el que se aprueba el Reglamento Orgánico de los I...](../04_organizacion_escolar_y_funcionamiento/D327_2010_reglamento_organico_institutos_educacion_secundaria_andalucia.md)
+- [Orden de 15 de enero de 2021, por la que se desarrolla el currículo correspondiente a l...](./O15_1_2021_atencion_diversidad_orientacion_educativa_andalucia.md)
+- [**R1_9_2026 Prevencion Violencia de Genero Ambito Educativo Andalucia 2026-2027**](../07_convivencia_bienestar_y_protocolos/R1_9_2026_medidas_actuaciones_prevencion_violencia_genero_ambito_educativo_2026_2027.md)
+- [**R1_9_2026 Organizacion Funcionamiento Programa Bienestar Emocional Andalucia 2026-2027**](../07_convivencia_bienestar_y_protocolos/R1_9_2026_organizacion_funcionamiento_programa_bienestar_emocional_2026_2027.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2015-8470**](../../../estatal/01_marco_normativo_general_y_organico/L26_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](../../../estatal/02_gestion_y_administracion_centros/L31_1995_prevencion_riesgos_laborales.md)
+- [**L9_2017 Contratos del Sector Publico (LCSP)**](../../../estatal/02_gestion_y_administracion_centros/L9_2017_contratos_sector_publico_transponen_ordenamiento_juridico.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**RD39_1997 Reglamento de los Servicios de Prevencion**](../../../estatal/02_gestion_y_administracion_centros/RD39_1997_aprueba_reglamento_servicios_prevencion.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)

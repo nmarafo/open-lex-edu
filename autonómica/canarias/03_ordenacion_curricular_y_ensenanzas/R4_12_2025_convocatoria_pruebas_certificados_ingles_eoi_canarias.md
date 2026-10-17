@@ -94,7 +94,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-can-d-84-2024
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-2019-317
@@ -106,7 +105,6 @@ fundamentos_derecho:
 - norma_id: norm-can-d-84-2024
 - norma_id: norm-can-d-142-2018
 - norma_id: norm-can-o-2022-09-15
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-rd-1041-2017
@@ -130,9 +128,9 @@ Tercero.- El [Real Decreto 1/2019](../../../estatal/03_ordenacion_curricular_y_e
 Cuarto.- El [Decreto 142/2018](./D142_2018_ordenacion_curriculo_ensenanzas_certificacion_idiomas_regimen_especial.md), de 8 de octubre, por el que se establece la ordenación y el currículo de las enseñanzas y la certificación de Idiomas de Régimen Especial para la Comunidad Autónoma de Canarias, fija en su Capítulo V todo lo concerniente a la certificación de idiomas. Dentro del citado capítulo, el artículo 27, dedicado al procedimiento para la obtención de la certificación de Enseñanzas de Idiomas de Régimen Especial, establece que las convocatorias de pruebas de certificación podrán estar dirigidas a un colectivo específico definido por unos requisitos complementarios establecidos en la convocatoria. Asimismo, el artículo 28, referido a las pruebas para la obtención de los certificados de la Enseñanzas de Idiomas de Régimen Especial, determina en su apartado 2 que estas pruebas tendrán como referente los objetivos, contenidos y criterios de evaluación establecidos en los currículos de cada nivel, y en el apartado 3, que las características y la evaluación de las pruebas de certificación de Enseñanzas de Idiomas de Régimen Especial se regirán por lo establecido en la normativa básica estatal, así como en las disposiciones normativas e instrucciones dictadas en esta materia en el ámbito autonómico para las Enseñanzas de Idiomas de Régimen Especial.
 
 Quinto.- La [Orden de 15 de septiembre de 2022](./O15_9_2022_regula_evaluacion_alumnado_ensenanzas_idiomas_pruebas_certificacion.md), de la Consejería de Educación, Universidades, Cultura y Deportes, regula la evaluación del alumnado de enseñanzas de idiomas y de las pruebas de certificación de idiomas de régimen especial en la Comunidad Autónoma de Canarias.
-Sexto.- La Resolución de 5 de julio de 2023, de la Dirección General de Formación Profesional y Educación de Adultos, por la que se dictan instrucciones sobre la estructura, características y elaboración de las pruebas de certificación de Enseñanzas de Idiomas de Régimen Especial en la Comunidad Autónoma de Canarias, establece directrices sobre las características generales y la estructura de las pruebas de certificación junto con los tipos de tareas y las características de los textos por actividad de lengua. En atención a lo anteriormente indicado, y de conformidad con lo dispuesto en el artículo 19 l [Decreto.
+Sexto.- La Resolución de 5 de julio de 2023, de la Dirección General de Formación Profesional y Educación de Adultos, por la que se dictan instrucciones sobre la estructura, características y elaboración de las pruebas de certificación de Enseñanzas de Idiomas de Régimen Especial en la Comunidad Autónoma de Canarias, establece directrices sobre las características generales y la estructura de las pruebas de certificación junto con los tipos de tareas y las características de los textos por actividad de lengua. En atención a lo anteriormente indicado, y de conformidad con lo dispuesto en el artículo 19 l Decreto.
 
-212/1991](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md), de 11 de septiembre, de organización de los Departamentos de la Administración Autonómica de Canarias, y el artículo 20 del [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md), de 10 de junio, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, que asigna competencias generales y específicas a la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial,
+212/1991, de 11 de septiembre, de organización de los Departamentos de la Administración Autonómica de Canarias, y el artículo 20 del [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md), de 10 de junio, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, que asigna competencias generales y específicas a la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial,
 RESUELVO:
 Primero.- Convocar pruebas de certificación de competencia general para la obtención del Certificado de Nivel Intermedio B2 y del Certificado de Nivel Avanzado C1 de inglés de las Enseñanzas de Idiomas de Régimen Especial dirigidas al profesorado con nombramiento durante el curso 2025-2026 en un centro docente público dependiente de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes de la Comunidad Autónoma de Canarias o integrante de las listas de empleo público de centros docentes públicos dependientes de la mencionada Consejería en situación de disponibilidad. Asimismo, estas pruebas se dirigen al alumnado matriculado en cursos de especialización de preparación para pruebas de certificación de nivel intermedio B2 y de nivel avanzado C1 impartidos en las Escuelas Oficiales de Idiomas de la Comunidad Autónoma de Canarias entre septiembre de 2025 y enero de 2026. Segundo.- Dictar instrucciones para su organización y aplicación en las Escuelas Oficiales de Idiomas, en los términos recogidos en el anexo de la presente Resolución y sus Apéndices del I al VIII.
 Tercero.- Ordenar su publicación en el Boletín Oficial de Canarias para general conocimiento y encomendar a los equipos directivos de las Escuelas Oficiales de Idiomas que desarrollen el procedimiento más adecuado para que la presente Resolución sea conocida y difundida entre los distintos sectores de la comunidad educativa. Esta Resolución también estará a disposición de las personas interesadas en la página web de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes. Contra la presente Resolución, que no pone fin a la vía administrativa, cabe interponer en el plazo de un (1) mes, a contar desde el día siguiente al de su publicación, recurso de alzada ante la Viceconsejería de Formación Profesional y Cualificaciones Profesionales, sin perjuicio de cualesquiera otros que se estime procedente interponer. Las Palmas de Gran Canaria, a 4 de diciembre de 2025.- La Directora General de Formación Profesional y Enseñanzas de Régimen Especial, Carolina León Martínez.
@@ -606,38 +604,40 @@ RÚBRICA DE EV ALUACIÓN: TAREA DE MEDIACIÓN ORAL – NIVEL C1 Capacidad mediad
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
-- **Fundamentado en**: [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2019-317**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1_2019_establecen_principios_basicos_comunes_evaluacion_aplicables.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **Decreto BOC 212/1991**
+- **Fundamentado en**: **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2019-317**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**BOE-A-2019-317**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1_2019_establecen_principios_basicos_comunes_evaluacion_aplicables.md)
-- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **LO2_2006 Ley Organica de Educacion**
+- **BOE-A-2019-317**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
+- **Decreto BOC 212/1991**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Capítulo V, Art. 59, Art. 60, Art. 61, Art. 62, Art. 7, Art. 27, Art. 28)
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Capítulo V, Art. 59, Art. 60, Art. 61, Art. 62, Art. 7, Art. 27, Art. 28)
-- **Desarrolla**: [**BOE-A-2019-317**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1_2019_establecen_principios_basicos_comunes_evaluacion_aplicables.md) (Capítulo V, Art. 59, Art. 60, Art. 61, Art. 62, Art. 7, Art. 27, Art. 28)
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Capítulo V, Art. 59, Art. 60, Art. 61, Art. 62, Art. 7, Art. 27, Art. 28)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Adicional vigesimotercera)
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Adicional vigesimotercera)
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Adicional vigesimotercera)
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2019-317**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1_2019_establecen_principios_basicos_comunes_evaluacion_aplicables.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Cita**: [**BOE-A-2019-317**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1_2019_establecen_principios_basicos_comunes_evaluacion_aplicables.md)
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
 - **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
@@ -646,5 +646,21 @@ RÚBRICA DE EV ALUACIÓN: TAREA DE MEDIACIÓN ORAL – NIVEL C1 Capacidad mediad
 - **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Cita a**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 20)
-- **Cita a**: [**BOE-A-2019-317**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1_2019_establecen_principios_basicos_comunes_evaluacion_aplicables.md)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**BOE-A-2019-317**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1_2019_establecen_principios_basicos_comunes_evaluacion_aplicables.md)
+- **Articulos**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+
+### Fundamentos de Derecho
+- [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- [**D142_2018 Ordenacion y Curriculo de Idiomas de Regimen Especial**](./D142_2018_ordenacion_curriculo_ensenanzas_certificacion_idiomas_regimen_especial.md)
+- [**Orden Evaluación EOI 2022**](./O15_9_2022_regula_evaluacion_alumnado_ensenanzas_idiomas_pruebas_certificacion.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**RD1041_2017 Curriculo Basico de Idiomas de Regimen Especial**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1041_2017_exigencias_minimas_curriculo_basico_idiomas_regimen_especial.md)
+- [**BOE-A-2019-317**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1_2019_establecen_principios_basicos_comunes_evaluacion_aplicables.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

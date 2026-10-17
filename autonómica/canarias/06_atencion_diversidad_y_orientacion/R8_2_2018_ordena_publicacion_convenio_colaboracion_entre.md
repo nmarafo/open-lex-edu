@@ -35,10 +35,6 @@ relaciones:
   - norma_id: norm-es-2010-12201
     articulos_destino:
     - Art. 29
-  - norma_id: norm-es-lo-2-2006
-  - norma_id: norm-es-2016-3229
-  - norma_id: norm-es-2021-20113
-  - norma_id: norm-es-2010-12201
   desarrolla:
   - norma_id: norm-es-l-39-2015
     articulos_destino:
@@ -77,7 +73,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-2015-8222
   - norma_id: norm-es-l-39-2015
   - norma_id: norm-es-l-40-2015
@@ -90,12 +85,11 @@ relaciones:
   - norma_id: norm-es-2010-12201
 fuente_pdf_oficial: https://sede.gobiernodecanarias.org/boc/boc-a-2018-086-2126.pdf
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-can-d-104-2010
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
 - norma_id: norm-es-lo-1-1996
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2015-8222
 - norma_id: norm-es-1999-23750
 - norma_id: norm-es-2008-979
@@ -111,7 +105,7 @@ Ordenar la publicación en el Boletín Oficial de Canarias del Convenio de Colab
 ## Anexo
 
 CONVENIO DE COLABORACIÓN ENTRE LA CONSEJERÍA DE EDUCACIÓN Y UNIVERSIDADES DEL GOBIERNO DE CANARIAS Y LA ASOCIACIÓN DE PADRES DE PERSONAS CON AUTISMO DE TENERIFE (APANATE) PARA LA ATENCIÓN EDUCATIV A DEL ALUMNADO NO UNIVERSITARIO CON NECESIDADES ESPECÍFICAS DE APOYO EDUCATIVO DERIV ADAS DE TRASTORNOS DEL ESPECTRO AUTISTA (TEA). En Canarias, a 30 de enero de 2018. REUNIDOS De una parte, Dña. Soledad Monzón Cabrera, Consejera de Educación y Universidades del Gobierno de Canarias, nombrada en virtud del Decreto 105/2015, de 9 de julio, del Presidente (BOC nº 133, de 10.7.15), actuando en representación de la Comunidad Autónoma de Canarias, con la facultad de suscribir Convenios de Colaboración, conforme a lo dispuesto en el artículo 29.1.k) de la Ley Territorial 14/1990, de 26 de julio, de Régimen Jurídico de la Administración Pública de Canarias (BOC nº 96, de 1.8.90), en su redacción actual. De la otra, D. Carmen Delia Rosa Díaz Bonilla, con DNI 429349804, actuando en calidad de Presidente de la Asociación de Padres de Personas con Autismo de Tenerife (APANATE) según acuerdo adoptado por la Asamblea General de la asociación celebrada el 12 de diciembre de 2014, en virtud de lo dispuesto en los vigentes estatutos de la Asociación APANATE, constituida el 31 de julio de 1995 y modificado sus estatutos en el Registro de Asociaciones de la Consejería de la Presidencia y Justicia del Gobierno de Canarias, con fecha 4 de diciembre de 2002. Declarada de Utilidad Pública por Orden de la Subsecretaría del Ministerio del Interior, de 26 de marzo de 2004. Ambas partes se reconocen mutua y recíprocamente capacidad legal para obligarse en la formalización del presente Convenio de Colaboración y, en su virtud, EXPONEN
-Primero.- La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la mejora de la calidad educativa, entre los principios que la inspiran se encuentra el de "la equidad, que garantice la igualdad de oportunidades, la inclusión educativa y la no discriminación y actúe como elemento compensador de las desigualdades personales, culturales, económicas y sociales, con especial atención a las que se deriven de discapacidad". Entre sus fines cabe señalar el que hace referencia a la necesidad del "pleno desarrollo de la personalidad y de las capacidades de los alumnos y alumnas" y el que se refiere a la "educación en el respeto de los derechos y libertades fundamentales, en la igualdad de derechos y oportunidades entre hombres y mujeres y en la igualdad de trato y no discriminación de las personas con discapacidad".
+Primero.- La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por la Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa, entre los principios que la inspiran se encuentra el de "la equidad, que garantice la igualdad de oportunidades, la inclusión educativa y la no discriminación y actúe como elemento compensador de las desigualdades personales, culturales, económicas y sociales, con especial atención a las que se deriven de discapacidad". Entre sus fines cabe señalar el que hace referencia a la necesidad del "pleno desarrollo de la personalidad y de las capacidades de los alumnos y alumnas" y el que se refiere a la "educación en el respeto de los derechos y libertades fundamentales, en la igualdad de derechos y oportunidades entre hombres y mujeres y en la igualdad de trato y no discriminación de las personas con discapacidad".
 Segundo.- El Gobierno de Canarias a través del [Decreto 104/2010](./D104_2010_regula_atencion_diversidad_alumnado_ensenanza_no_universitaria.md), de 29 de julio, regula en el ámbito de la Comunidad Autónoma de Canarias la atención a la diversidad
 
 y, especialmente, la atención educativa al alumnado que presente necesidades específicas de apoyo educativo, propiciando la colaboración y alentando el compromiso de todos los sectores educativos y de las instituciones y de la sociedad para lograr una atención adecuada y eficiente al alumnado que lo requiera, instando a la flexibilidad para adecuar la educación a la diversidad de aptitudes, intereses, expectativas, ritmos de aprendizaje y necesidades del alumnado. Es, precisamente, el artículo 9 l.
@@ -158,7 +152,7 @@ docentes sostenidos con fondos públicos ubicados en la isla de Tenerife. El alu
 
 5. El marco normativo del presente Convenio es el siguiente:
 
-1. La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (BOE nº 106, de 4.5.06), modificada por la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la mejora de la calidad educativa (BOE nº 295, de 10.12.13).
+1. La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (BOE nº 106, de 4.5.06), modificada por la Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa (BOE nº 295, de 10.12.13).
 
 2. La Ley 4/1998, de 15 de mayo, de V oluntariado de Canarias (BOC nº 63, de 25.5.98).
 
@@ -170,7 +164,7 @@ docentes sostenidos con fondos públicos ubicados en la isla de Tenerife. El alu
 
 6. La Resolución de la Dirección General de Ordenación, Innovación y Promoción Educativa de 9 de febrero de 2011, por la que se dictan instrucciones sobre los procedimientos y los plazos para la atención educativa del alumnado con necesidades específicas de apoyo educativo en los centros escolares de la Comunidad Autónoma de Canarias (BOC nº 40, de 24.2.11).
 
-#### Tercera. Colaboración de voluntarios de APANATE en las actividades de los centros educativos. Para colaborar en las acciones con el alumnado con Trastorno del Espectro Autista, APANATE podrá proporcionar a los centros educativos personal voluntario de la asociación que podrán ser padres, madres o tutores y tutoras legales de escolares u otras personas con formación, competencia o titulación adecuada para la actividad que va a desempeñar con los alumnos y alumnas, así como estudiantes de máster o del último curso de los grados de psicología, pedagogía o psicopedagogía, y en las condiciones y requisitos señalados en la normativa reguladora del voluntariado de Canarias, y nunca por un periodo superior en el curso escolar a un trimestre para la misma acción. Su actuación será siempre en la condición de colaborador y en presencia del docente del aula, profesorado de apoyo a las NEAE o de audición y lenguaje o del orientador u orientadora. Las personas voluntarias no podrán realizar tareas de sustitución ni total ni parcial del personal del centro, docente o no docente, dependiente de la Consejería de Educación o de empresas, entidades u otras administraciones que se encuentren realizando servicios derivados del ámbito de la contratación administrativa u otros convenios de colaboración y figuras afines previstas en la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, todo ello sin perjuicio de que se cumpla con la normativa vigente en materia de prevención de riesgos laborales. En ninguno de los casos, la acreditación como voluntario o voluntaria para desarrollar las actividades que deriven de este Convenio significan vinculación laboral o de cualquier otro tipo de estas personas con la Administración Educativa, de conformidad con lo establecido en el artículo 1.3.d) del Estatuto de los Trabajadores y el artículo 15 de la Ley 4/1998 de V oluntariado de Canarias. Los voluntarios no podrán realizar su función bajo las instrucciones, horarios, régimen de permisos, vacaciones, turnos, licencias y cualesquiera otras circunstancias exigibles al personal funcionario, laboral o docente dependiente de la Consejería de Educación o de empresas, entidades u otras administraciones que se encuentren realizando servicios derivados del ámbito de la contratación administrativa u otros convenios de colaboración y figuras afines previstas en la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, todo ello sin perjuicio de que cumplan con la normativa vigente en materia de prevención de riesgos laborales que afecten al centro donde debe realizar la tarea de voluntariado. Los empleados públicos de la Consejería no tendrán bajo sus órdenes a las personas voluntarias de la Asociación, ni estas bajo las suyas a algún empleado de la Consejería. La dirección del centro educativo y la Inspección de Educación de zona velarán por el cumplimiento de las condiciones anteriores. La dirección evaluará la actuación del voluntario o voluntaria y enviará trimestralmente a la Dirección General de Ordenación, Innovación y Promoción Educativa de la Consejería un informe sobre el contenido y horario de las actividades concretas realizadas por cada voluntario o voluntaria. La asociación deberá tener autorizado el plan de actuación en el aula por el Consejo Escolar. Los centros determinarán, dentro de su plan de atención a la diversidad, las
+#### Tercera. Colaboración de voluntarios de APANATE en las actividades de los centros educativos. Para colaborar en las acciones con el alumnado con Trastorno del Espectro Autista, APANATE podrá proporcionar a los centros educativos personal voluntario de la asociación que podrán ser padres, madres o tutores y tutoras legales de escolares u otras personas con formación, competencia o titulación adecuada para la actividad que va a desempeñar con los alumnos y alumnas, así como estudiantes de máster o del último curso de los grados de psicología, pedagogía o psicopedagogía, y en las condiciones y requisitos señalados en la normativa reguladora del voluntariado de Canarias, y nunca por un periodo superior en el curso escolar a un trimestre para la misma acción. Su actuación será siempre en la condición de colaborador y en presencia del docente del aula, profesorado de apoyo a las NEAE o de audición y lenguaje o del orientador u orientadora. Las personas voluntarias no podrán realizar tareas de sustitución ni total ni parcial del personal del centro, docente o no docente, dependiente de la Consejería de Educación o de empresas, entidades u otras administraciones que se encuentren realizando servicios derivados del ámbito de la contratación administrativa u otros convenios de colaboración y figuras afines previstas en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, todo ello sin perjuicio de que se cumpla con la normativa vigente en materia de prevención de riesgos laborales. En ninguno de los casos, la acreditación como voluntario o voluntaria para desarrollar las actividades que deriven de este Convenio significan vinculación laboral o de cualquier otro tipo de estas personas con la Administración Educativa, de conformidad con lo establecido en el artículo 1.3.d) del Estatuto de los Trabajadores y el artículo 15 de la Ley 4/1998 de V oluntariado de Canarias. Los voluntarios no podrán realizar su función bajo las instrucciones, horarios, régimen de permisos, vacaciones, turnos, licencias y cualesquiera otras circunstancias exigibles al personal funcionario, laboral o docente dependiente de la Consejería de Educación o de empresas, entidades u otras administraciones que se encuentren realizando servicios derivados del ámbito de la contratación administrativa u otros convenios de colaboración y figuras afines previstas en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, todo ello sin perjuicio de que cumplan con la normativa vigente en materia de prevención de riesgos laborales que afecten al centro donde debe realizar la tarea de voluntariado. Los empleados públicos de la Consejería no tendrán bajo sus órdenes a las personas voluntarias de la Asociación, ni estas bajo las suyas a algún empleado de la Consejería. La dirección del centro educativo y la Inspección de Educación de zona velarán por el cumplimiento de las condiciones anteriores. La dirección evaluará la actuación del voluntario o voluntaria y enviará trimestralmente a la Dirección General de Ordenación, Innovación y Promoción Educativa de la Consejería un informe sobre el contenido y horario de las actividades concretas realizadas por cada voluntario o voluntaria. La asociación deberá tener autorizado el plan de actuación en el aula por el Consejo Escolar. Los centros determinarán, dentro de su plan de atención a la diversidad, las
 
 funciones que se les puede asignar a las personas voluntarias, las limitaciones a su actuación que estimen pertinentes, las relaciones con los demás miembros de la comunidad educativa y los mecanismos de resolución de los conflictos. El centro, a través del Plan de atención a la diversidad, deberá establecer los mecanismos de resolución de los conflictos que pudieran surgir, en su caso, entre el personal docente del centro educativo y las personas voluntarias, teniendo en cuenta, además los informes de la Dirección respecto al voluntario o voluntaria y la decisión evaluadora de APANATE respecto a los mismos.
 
@@ -222,6 +216,47 @@ Los firmantes de este documento colaborarán en todo momento, de acuerdo con los
 
 ### Relaciones Directas
 
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **BOE-A-1999-23750**
+- **Fundamentado en**: **BOE-A-2008-979**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2015-8222**
+- **Fundamentado en**: **BOE-A-2016-3229**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamentado en**: **L40_2015 Regimen Juridico del Sector Publico**
+- **Fundamentado en**: **LO1_1996 Proteccion Juridica del Menor**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
+
+### Fundamentos de Derecho
+
+- **L6_2014 Ley Canaria de Educacion**
+- **BOE-A-2015-8222**
+- **L39_2015 Procedimiento Administrativo Comun**
+- **L40_2015 Regimen Juridico del Sector Publico**
+- **LO1_1996 Proteccion Juridica del Menor**
+- **LO2_2006 Ley Organica de Educacion**
+- **BOE-A-1999-23750**
+- **BOE-A-2008-979**
+- **BOE-A-2016-3229**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Desarrolla**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Desarrolla**: [**LO1_1996 Proteccion Juridica del Menor**](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+- **Desarrolla**: [**BOE-A-2015-8222**](../../../estatal/01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - **Fundamentado en**: [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
 - **Fundamentado en**: [**BOE-A-2008-979**](../../../estatal/02_gestion_y_administracion_centros/LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md)
@@ -230,52 +265,32 @@ Los firmantes de este documento colaborarán en todo momento, de acuerdo con los
 - **Fundamentado en**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
 - **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
 - **Fundamentado en**: [**LO1_1996 Proteccion Juridica del Menor**](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Concordancia**: [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- **Concordancia**: [**BOE-A-2008-979**](../../../estatal/02_gestion_y_administracion_centros/LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**BOE-A-2015-8222**](../../../estatal/01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
+- **Articulos**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Articulos**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Articulos**: [**LO1_1996 Proteccion Juridica del Menor**](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- **Articulos**: [**BOE-A-2008-979**](../../../estatal/02_gestion_y_administracion_centros/LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md)
+- **Articulos**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- **Articulos**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 
 ### Fundamentos de Derecho
-
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**BOE-A-2015-8222**](../../../estatal/01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D104_2010 Atencion a la Diversidad en Ensenanza No Universitaria**](./D104_2010_regula_atencion_diversidad_alumnado_ensenanza_no_universitaria.md)
 - [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
 - [**LO1_1996 Proteccion Juridica del Menor**](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
-- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2015-8222**](../../../estatal/01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
 - [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
 - [**BOE-A-2008-979**](../../../estatal/02_gestion_y_administracion_centros/LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md)
 - [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
 - [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 
----
-
-## Relaciones Normativas y Fundamentos de Derecho
-
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 1, Art. 15)
-- **Desarrolla**: [**LO1_1996 Proteccion Juridica del Menor**](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md) (Art. 13)
-- **Desarrolla**: [**BOE-A-2015-8222**](../../../estatal/01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md) (Art. 13)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 29)
-- **Modifica**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md) (Art. 29)
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 29)
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 29)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Modifica**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Art. 47, Art. 48, Art. 49, Art. 50, Art. 51, Art. 52, Art. 53)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
-- **Fundamentado en**: [**BOE-A-2008-979**](../../../estatal/02_gestion_y_administracion_centros/LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2015-8222**](../../../estatal/01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
-- **Fundamentado en**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamentado en**: [**LO1_1996 Proteccion Juridica del Menor**](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **En concordancia con**: [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
-- **En concordancia con**: [**BOE-A-2008-979**](../../../estatal/02_gestion_y_administracion_centros/LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md)

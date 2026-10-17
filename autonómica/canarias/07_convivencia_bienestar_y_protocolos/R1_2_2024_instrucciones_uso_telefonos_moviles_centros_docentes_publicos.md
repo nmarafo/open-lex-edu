@@ -23,19 +23,18 @@ tags:
 - normas-de-organizacion-y-funcionamiento
 relaciones:
   fundamentado_en:
-  - norm-es-lo-2-2006
-  - norm-can-d-114-2011
-  - norm-es-lo-8-2021
+  - norma_id: norm-es-lo-2-2006
+  - norma_id: norm-can-d-114-2011
+  - norma_id: norm-es-lo-8-2021
 fuente_pdf_oficial: https://www.gobiernodecanarias.org/cmsweb/export/sites/educacion/web/_galerias/descargas/normativa-internas/20240201-resolucion-instrucciones-telefonos-moviles.pdf
 fundamentos_derecho:
 - norma_id: norm-can-d-123-2023
 - norma_id: norm-can-l-6-2014
 - norma_id: norm-can-d-81-2010
 - norma_id: norm-can-o-2013-10-09
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-can-d-114-2011
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 ---
@@ -111,7 +110,7 @@ necesario  establecer  determinados  límites  de  forma  que  los  centros  edu
 capaces  de  beneficiarse  de  las  tecnologías,  convirtiéndolas  en  herramientas  para  el
 aprendizaje  y,  con  ello,  fortalecer  la  participación  responsable  y  efectiva  de  toda  la
 comunidad educativa.
-La [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, establece en su artículo 120.2 que
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece en su artículo 120.2 que
 los centros docentes dispondrán de autonomía para elaborar, aprobar y ejecutar un proyecto
 educativo y un proyecto de gestión, así como las normas de organización y funcionamiento
 del centro.
@@ -253,7 +252,7 @@ Cuarta.- Educación secundaria postobligatoria, educación superior y enseñanza
 régimen especial
 En los centros docentes públicos de la Comunidad Autónoma de Canarias, que impartan
 enseñanzas de carácter postobligatorio, educación superior no universitaria o enseñanzas
-de régimen especial, contenidas en el ámbito de aplicación de la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3
+de régimen especial, contenidas en el ámbito de aplicación de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3
 de mayo, de Educación y de la [Ley 6/2014](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md), de 25 de julio, Canaria de Educación no
 JOSE MANUEL CABRERA DELGADO - VICECONSEJERO/A Fecha: 01/02/2024 - 11:32:28
 En la dirección https://sede.gobiernodecanarias.org/sede/verifica_doc?codigo_nde=
@@ -306,3 +305,24 @@ JOSE MANUEL CABRERA DELGADO - VICECONSEJERO/A Fecha: 01/02/2024 - 11:32:28
 En la dirección https://sede.gobiernodecanarias.org/sede/verifica_doc?codigo_nde=
 puede ser comprobada la autenticidad de esta copia, mediante el número de
 documento electrónico siguiente:
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**D114_2011 Decreto de Convivencia Escolar**](./D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
+- **Fundamentado en**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+
+### Fundamentos de Derecho
+- [**D123/2023 Estructura Organica del Gobierno de Canarias**](../01_marco_normativo_general_y_organico/D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md)
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D114_2011 Decreto de Convivencia Escolar**](./D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

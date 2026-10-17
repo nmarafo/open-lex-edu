@@ -30,8 +30,13 @@ relaciones:
   - norma_id: norm-es-lo-2-2006
   fundamentado_en:
   - norma_id: norm-ext-l-4-2011
+fundamentos_derecho:
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-ext-l-4-2011
 ---
-
 ## Preámbulo
 
 NÚMERO 222
@@ -158,7 +163,7 @@ nes y servicios de la Administración del Estado a la Comunidad Autónoma de Ext
 
 materia de enseñanza no universitaria.
 
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación, establece en su artículo 84.1 que las
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece en su artículo 84.1 que las
 
 Administraciones educativas regularán la admisión de alumnos y alumnas en centros docen­
 
@@ -168,7 +173,7 @@ el acceso en condiciones de igualdad y la libertad de elección de centro por pa
 
 dres, madres, tutores legales o quienes ejerzan la guarda y/o acogimiento del menor.
 
-La Ley 4/2011, de 7 de marzo, de Educación de Extremadura, respecto del acceso del alum­
+La [Ley 4/2011](../01_marco_normativo_general_y_organico/L4_2011_educacion_extremadura.md), de 7 de marzo, de Educación de Extremadura, respecto del acceso del alum­
 
 nado al sistema educativo establece en su artículo 4 que todos tienen derecho a acceder en
 
@@ -204,7 +209,7 @@ La normativa básica que regula los procedimientos de admisión del alumnado en 
 
 docentes públicos y privados concertados ha sido modificada por la Ley Orgánica 3/2020, de
 
-29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación,
+29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación,
 
 introduciendo cambios, entre otros, en relación con los principios y criterios reguladores de
 
@@ -402,7 +407,7 @@ próximo proceso de escolarización del curso escolar 2022/2023.
 
 Esta norma se ajusta a los principios de buena regulación en el ejercicio de la potestad regla­
 
-mentaria recogidos en el artículo 129 de la Ley 39/2015, de 1 de octubre, del Procedimiento
+mentaria recogidos en el artículo 129 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento
 
 Administrativo Común de las Administraciones Públicas. El principio de necesidad trae su
 
@@ -550,13 +555,13 @@ movilidad forzosa de cualquiera de los padres, madres, tutores legales o quienes
 
 guarda y/o acogimiento del menor.
 
-8. De acuerdo con el artículo 84.5 de la Ley Orgánica 2/2006, de 3 de mayo, en los centros
+8. De acuerdo con el artículo 84.5 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, en los centros
 
 públicos que ofrezcan varias etapas educativas el procedimiento inicial de admisión se rea­
 
 lizará al comienzo de la que corresponda a la de menor edad.
 
-De acuerdo con el artículo 84.8 de la Ley Orgánica 2/2006, de 3 de mayo, en los centros
+De acuerdo con el artículo 84.8 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, en los centros
 
 privados concertados que impartan varias etapas educativas, el procedimiento inicial de
 
@@ -974,7 +979,7 @@ dimiento que se desarrolle por la Consejería competente en materia de educació
 
 rentemente en el centro docente en el que el alumno o alumna pretende ser admitido en
 
-primera opción, sin perjuicio de lo establecido en el artículo 16 de la Ley 39/2015, de 1 de
+primera opción, sin perjuicio de lo establecido en el artículo 16 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de
 
 NÚMERO 222
 
@@ -1058,7 +1063,7 @@ preceptivos, el centro docente requerirá a la persona interesada, para que, en 
 
 diez días hábiles, subsane la falta o acompañe los documentos preceptivos, de conformidad
 
-con el artículo 68 de la Ley 39/2015, de 1 de octubre, con indicación de que, si así no lo
+con el artículo 68 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, con indicación de que, si así no lo
 
 hiciera, se le tendrá por desistido de su petición, previa resolución que deberá ser dictada
 
@@ -1572,7 +1577,7 @@ con fondos públicos de su ámbito de actuación.
 
 h) Tramitar las solicitudes de admisión que sean presentadas por las familias de conformi­
 
-dad con lo establecido en el artículo 86.3 de la Ley Orgánica 2/2006, de 3 de mayo.
+dad con lo establecido en el artículo 86.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 
 i) Cualesquiera otras que determine la Consejería competente en materia de educación.
 
@@ -1604,11 +1609,11 @@ domicilio del alumno o de la alumna solicitante.
 
 1. En los centros docentes públicos, el Consejo Escolar decidirá sobre la admisión del alum­
 
-nado de conformidad con lo establecido en el artículo 127 e) de la Ley Orgánica 2/2006,
+nado de conformidad con lo establecido en el artículo 127 e) de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
 
 de 3 de mayo.
 
-2. De conformidad con lo dispuesto en el artículo 132 i) de la Ley Orgánica 2/2006, de 3 de
+2. De conformidad con lo dispuesto en el artículo 132 i) de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de
 
 mayo, corresponde a la persona que ejerza la dirección del centro docente público, en re­
 
@@ -1624,7 +1629,7 @@ titular de los mismos la admisión del alumnado, debiendo garantizar el Consejo 
 
 cumplimiento de las normas generales sobre dicha admisión, de acuerdo con lo dispuesto
 
-en el artículo 57.c) de la Ley Orgánica 8/1985, de 3 de julio. Con este fin, el referido Conse­
+en el artículo 57.c) de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio. Con este fin, el referido Conse­
 
 jo Escolar asesorará a la persona física o jurídica titular del centro, que será la responsable
 
@@ -1834,7 +1839,7 @@ recurso de alzada ante la Delegación Provincial de Educación correspondiente.
 
 siones de escolarización, podrá interponerse recurso de alzada, conforme a los artículos
 
-121 y 122 de la Ley 39/2015, de 1 de octubre, ante la persona titular de la correspondiente
+121 y 122 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, ante la persona titular de la correspondiente
 
 Delegación Provincial de Educación, cuya resolución pondrá fin a la vía administrativa. En
 
@@ -1852,7 +1857,7 @@ acuerdo con los procedimientos que en cada caso sean de aplicación.
 
 incumplimiento grave del concierto educativo, de acuerdo con lo establecido en el artículo
 
-62 de la Ley Orgánica 8/1985, de 3 de julio, sin perjuicio de las responsabilidades estable­
+62 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, sin perjuicio de las responsabilidades estable­
 
 cidas en la legislación que sea de aplicación.
 
@@ -1860,17 +1865,17 @@ cidas en la legislación que sea de aplicación.
 
 1. Los datos de carácter personal que consten en las solicitudes y documentación presentada
 
-serán tratados con arreglo a la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de
+serán tratados con arreglo a la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de
 
 Datos Personales y garantía de los derechos digitales, y a la disposición adicional vigesimo­
 
-tercera de la Ley Orgánica 2/2006, de 3 de mayo.
+tercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 
 2. La finalidad de dicho tratamiento de datos personales será la gestión y resolución de este
 
 procedimiento de admisión. Asimismo, de conformidad con lo dispuesto en el artículo 5.1
 
-de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y ga­
+de la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos Personales y ga­
 
 rantía de los derechos digitales y el Reglamento (UE) 2016/679 del Parlamento Europeo y
 
@@ -1958,7 +1963,7 @@ enseñanzas de idiomas y deportivas.
 
 En tanto el Gobierno no desarrolle la Ley Orgánica 3/2020, de 29 de diciembre, por la que
 
-se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación, referida a la admisión y el
+se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, referida a la admisión y el
 
 acceso a la formación profesional del sistema educativo, de personas adultas, las enseñanzas
 
@@ -2157,3 +2162,19 @@ b) Igual o superior al 65 %: 2 puntos.
 11.4. Nota media de 8 a 8,99: 3 puntos.
 
 11.5. Nota media de 9 en adelante: 4 puntos.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L4_2011 Ley de Educacion de Extremadura**](../01_marco_normativo_general_y_organico/L4_2011_educacion_extremadura.md)
+
+### Fundamentos de Derecho
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**L4_2011 Ley de Educacion de Extremadura**](../01_marco_normativo_general_y_organico/L4_2011_educacion_extremadura.md)
+

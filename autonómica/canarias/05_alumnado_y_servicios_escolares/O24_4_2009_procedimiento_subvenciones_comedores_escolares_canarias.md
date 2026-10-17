@@ -35,9 +35,8 @@ relaciones:
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-can-l-6-2014
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-can-o-25-2-2003
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-can-o-25-2-2003
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 - norma_id: norm-es-2007-6115
@@ -58,7 +57,7 @@ La Ley 11/2007, de 22 de junio, de acceso electrónico de los ciudadanos a los S
 
 El carácter indefinido que desea impregnarse a esta Orden ha llevado a contemplar la publicación, mediante Resolución del órgano competente, de una Instrucción anual que concrete para cada curso académico el valor que adquirirán todos los parámetros regulados en la misma, como plazos, valores económicos, documentos, etc.
 
-La [Ley Orgánica 2/2006](./O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, establece en su artículo 83 el derecho a la obtención de becas y ayudas al estudio a aquellos estudiantes que se encuentren en condiciones socioeconómicas desfavorables, con la finalidad de garantizar la igualdad de todas las personas en el ejercicio del derecho a la educación.
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece en su artículo 83 el derecho a la obtención de becas y ayudas al estudio a aquellos estudiantes que se encuentren en condiciones socioeconómicas desfavorables, con la finalidad de garantizar la igualdad de todas las personas en el ejercicio del derecho a la educación.
 
 Asimismo, la citada Ley Orgánica, en su Título II, Capítulo II, impone a las Administraciones Públicas la obligación de desarrollar acciones de carácter compensatorio en relación con las personas, grupos y ámbitos territoriales que se encuentren en situaciones desfavorables, así como de proveer los recursos económicos y los apoyos precisos para ello.
 
@@ -459,4 +458,20 @@ Al procedimiento de reintegro se aplicará lo previsto en los artículos 40 y 41
 Vigesimotercera.- Infracciones y sanciones administrativas.
 
 En materia de infracciones y sanciones se estará a lo dispuesto en el Título IX de la Ley 11/2006, de 11 de diciembre, así como en el Título IV, Capítulos I y II, de la Ley 38/2003, de 17 de noviembre.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**O25_2_2003 Organizacion y Funcionamiento de Comedores Escolares en Canarias**](./O25_2_2003_regula_organizacion_funcionamiento_comedores_escolares_centros.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**O25_2_2003 Organizacion y Funcionamiento de Comedores Escolares en Canarias**](./O25_2_2003_regula_organizacion_funcionamiento_comedores_escolares_centros.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**BOE-A-2007-6115**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
 

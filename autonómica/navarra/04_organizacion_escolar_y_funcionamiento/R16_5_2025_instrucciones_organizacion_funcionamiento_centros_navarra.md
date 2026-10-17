@@ -1,36 +1,42 @@
 ---
 id: norm-nav-r-2025-05-16-instrucciones-organizacion-centros
-codigo_sintetizado: "R16_05_2025 Instrucciones Organizacion Funcionamiento Centros Navarra"
-titulo: "Resolución 214/2025, de 16 de mayo, del Director General de Educación, por la que se aprueban las instrucciones que van a regular la organización y el funcionamiento de los centros docentes públicos que imparten segundo ciclo de Educación Infantil, Educación Primaria, ESO y Bachillerato para el curso escolar 2025-2026 en la Comunidad Foral de Navarra."
-jurisdiccion: "Comunidad Foral de Navarra"
-ambito: "Autonómico"
-organo_emisor: "Departamento de Educación"
-tipo_disposicion: "Resolución"
-numero_disposicion: "214/2025"
-fecha_disposicion: "2025-05-16"
-fecha_publicacion: "2025-05-28"
-boletin: "BON"
-numero_boletin: "105"
-estado: "Vigente"
-redaccion: "oficial"
-fuente_oficial: "https://bon.navarra.es/es/anuncio/-/texto/2025/105/12"
-
+codigo_sintetizado: R16_05_2025 Instrucciones Organizacion Funcionamiento Centros
+  Navarra
+titulo: Resolución 214/2025, de 16 de mayo, del Director General de Educación, por
+  la que se aprueban las instrucciones que van a regular la organización y el funcionamiento
+  de los centros docentes públicos que imparten segundo ciclo de Educación Infantil,
+  Educación Primaria, ESO y Bachillerato para el curso escolar 2025-2026 en la Comunidad
+  Foral de Navarra.
+jurisdiccion: Comunidad Foral de Navarra
+ambito: Autonómico
+organo_emisor: Departamento de Educación
+tipo_disposicion: Resolución
+numero_disposicion: 214/2025
+fecha_disposicion: '2025-05-16'
+fecha_publicacion: '2025-05-28'
+boletin: BON
+numero_boletin: '105'
+estado: Derogada
+redaccion: oficial
+fuente_oficial: https://bon.navarra.es/es/anuncio/-/texto/2025/105/12
 clasificacion:
-  categoria_canonica: "04_organizacion_escolar_y_funcionamiento"
-  subcategoria: "Organización y funcionamiento"
-
+  categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+  subcategoria: Organización y funcionamiento
 tags:
-  - organizacion-centros
-  - funcionamiento
-  - calendario-escolar
-  - inicio-de-curso
-  - comunidad-foral-de-navarra
-
+- organizacion-centros
+- funcionamiento
+- calendario-escolar
+- inicio-de-curso
+- comunidad-foral-de-navarra
 relaciones:
   desarrolla:
-    - norma_id: "norm-nav-df-24-1997"
+  - norma_id: norm-nav-df-24-1997
   fundamentado_en:
-    - norma_id: "norm-es-lo-2-2006"
+  - norma_id: norm-es-lo-2-2006
+  derogada_por:
+  - norm-nav-r143-2026
+fundamentos_derecho:
+- norma_id: norm-nav-df-24-1997
 ---
 
 # Resolución 214/2025, de 16 de mayo, del Director General de Educación, por la que se aprueban las instrucciones que van a regular la organización y el funcionamiento de los centros docentes públicos que imparten segundo ciclo de Educación Infantil, Educación Primaria, ESO y Bachillerato para el curso escolar 2025-2026 en la Comunidad Foral de Navarra.
@@ -39,7 +45,7 @@ relaciones:
 
 El Departamento de Educación del Gobierno de Navarra dicta anualmente las instrucciones reguladoras del inicio y desarrollo del curso escolar con el objeto de dotar a los equipos directivos, docentes y comunidad escolar de un marco certero para la planificación pedagógica, la asignación horaria y la gestión administrativa de los centros docentes públicos.
 
-El Decreto Foral 24/1997, de 10 de febrero, por el que se aprueba el Reglamento Orgánico de los Institutos de Educación Secundaria de Navarra, junto con las normas reguladoras de los centros de Infantil y Primaria, establecen los principios organizativos que estas instrucciones desarrollan para el curso 2025-2026.
+El [Decreto Foral 24/1997](../02_gestion_y_administracion_centros/DF24_1997_reglamento_organico_institutos_educacion_secundaria.md), de 10 de febrero, por el que se aprueba el Reglamento Orgánico de los Institutos de Educación Secundaria de Navarra, junto con las normas reguladoras de los centros de Infantil y Primaria, establecen los principios organizativos que estas instrucciones desarrollan para el curso 2025-2026.
 
 Por todo ello, en uso de las competencias que me corresponden, resuelvo:
 
@@ -65,3 +71,14 @@ La asignación de cursos, materias y grupos de alumnos al profesorado se llevar�
 ## Disposición final única. Entrada en vigor
 
 Esta resolución surtirá efectos a partir del 1 de septiembre de 2025.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**DF24_1997 Reglamento Organico IES**](../02_gestion_y_administracion_centros/DF24_1997_reglamento_organico_institutos_educacion_secundaria.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**DF24_1997 Reglamento Organico IES**](../02_gestion_y_administracion_centros/DF24_1997_reglamento_organico_institutos_educacion_secundaria.md)

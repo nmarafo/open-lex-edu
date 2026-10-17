@@ -44,7 +44,11 @@ fundamentos_derecho:
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
 - norma_id: norm-es-lo-3-2018
+categoria: 05_alumnado_y_servicios_escolares
+fecha_promulgacion: '2020-02-29'
+comunidad_autonoma: Andalucía
 ---
+
 # Orden de 20 de febrero de 2020, por la que se desarrolla el procedimiento de admisión del alumnado en los centros docentes públicos y privados concertados para cursar las enseñanzas de segundo ciclo de educación infantil, educación primaria, educación especial, educación secundaria obligatoria y bachillerato.
 
 ## Preámbulo
@@ -942,7 +946,17 @@ Consejero de Educación y Deporte
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)**](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
-- **Desarrolla**: [**LO2_2006 Ley Orgánica de Educación**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 
+### Fundamentos de Derecho
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md)
+- [**D21_2020 Criterios Admision Alumnado Centros Andalucia**](./D21_2020_criterios_admision_alumnado_centros_docentes_andalucia.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)

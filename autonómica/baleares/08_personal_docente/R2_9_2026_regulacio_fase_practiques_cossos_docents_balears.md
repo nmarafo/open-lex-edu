@@ -1,7 +1,11 @@
 ---
 id: norm-bal-r2-9-2026
-codigo_sintetizado: R02_09_2026 Regulacio fase de practiques cossos docents Illes Balears
-titulo: Resolució de 2 de setembre de 2026, de la directora general de Personal Docent i Centres Concertats, per la qual es regula la fase de pràctiques dels aspirants seleccionats en els procediments selectius d'ingrés i accés als cossos docents a les Illes Balears
+codigo_sintetizado: R02_09_2026 Regulacio fase de practiques cossos docents Illes
+  Balears
+titulo: Resolució de 2 de setembre de 2026, de la directora general de Personal Docent
+  i Centres Concertats, per la qual es regula la fase de pràctiques dels aspirants
+  seleccionats en els procediments selectius d'ingrés i accés als cossos docents a
+  les Illes Balears
 jurisdiccion: Baleares
 ambito: Autonómico
 organo_emisor: Direcció General de Personal Docent i Centres Concertats
@@ -27,8 +31,8 @@ tags:
 relaciones:
   fundamentado_en:
   - norma_id: norm-es-rd-276-2007
+fundamentos_derecho: []
 ---
-
 # Resolució de 2 de setembre de 2026, de la directora general de Personal Docent i Centres Concertats, per la qual es regula la fase de pràctiques dels aspirants seleccionats en els procediments selectius d'ingrés i accés als cossos docents a les Illes Balears
 
 ## Preàmbul
@@ -82,3 +86,11 @@ Les actes de qualificació seran trameses a la Direcció General de Personal Doc
 ## Disposició final única. Efectes
 
 Aquesta resolució produirà efectes a partir de l'endemà de la seva publicació en el Butlletí Oficial de les Illes Balears.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+

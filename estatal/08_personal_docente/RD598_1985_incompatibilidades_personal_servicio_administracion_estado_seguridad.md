@@ -22,172 +22,17 @@ tags:
 relaciones:
   cita:
   - norma_id: norm-es-l-53-1984
-  - norma_id: norm-es-l-53-1984
-    articulos_origen:
-    - Art. 1
-    disposiciones_destino:
-    - D. Adicional quinta
-  - norma_id: norm-es-l-53-1984
-    articulos_origen:
-    - Art. 2
-  - norma_id: norm-es-l-53-1984
-    articulos_origen:
-    - Art. 3
-    articulos_destino:
-    - Art. 3
-  - norma_id: norm-es-l-53-1984
-    articulos_origen:
-    - Art. 3
-  - norma_id: norm-es-l-53-1984
-    articulos_origen:
-    - Art. 4
-    articulos_destino:
-    - Art. 4
-  - norma_id: norm-es-l-53-1984
-    articulos_origen:
-    - Art. 7
-    capitulo_destino: Capítulo IV
-    articulos_destino:
-    - Art. 8
-  - norma_id: norm-es-l-53-1984
-    articulos_origen:
-    - Art. 9
-    articulos_destino:
-    - Art. 9
-  - norma_id: norm-es-l-53-1984
-    articulos_origen:
-    - Art. 13
-    articulos_destino:
-    - Art. 13
-  - norma_id: norm-es-l-53-1984
-    articulos_origen:
-    - Art. 13
-    disposiciones_destino:
-    - D. Transitoria novena
-  - norma_id: norm-es-l-53-1984
-    articulos_origen:
-    - Art. 13
-  - norma_id: norm-es-l-53-1984
-    articulos_origen:
-    - Art. 14
-    articulos_destino:
-    - Art. 14
-  - norma_id: norm-es-l-53-1984
-    articulos_origen:
-    - Art. 15
-    articulos_destino:
-    - Art. 15
-  - norma_id: norm-es-l-53-1984
-    articulos_origen:
-    - Art. 15
-  - norma_id: norm-es-l-53-1984
-    articulos_origen:
-    - Art. 17
-    articulos_destino:
-    - Art. 17
-  - norma_id: norm-es-l-53-1984
-    articulos_origen:
-    - Art. 17
-  - norma_id: norm-es-l-53-1984
-    articulos_origen:
-    - Art. 18
-    articulos_destino:
-    - Art. 18
-    disposiciones_destino:
-    - D. Transitoria tercera
-  - norma_id: norm-es-l-53-1984
-    articulos_origen:
-    - Art. 19
-    articulos_destino:
-    - Art. 19
-    disposiciones_destino:
-    - D. Final tercera
-  - norma_id: norm-es-l-53-1984
-    articulos_origen:
-    - Art. 20
-    disposiciones_destino:
-    - D. Transitoria primera
   - norma_id: norm-es-1984-17387
     articulos_origen:
     - Art. 20
     articulos_destino:
     - Art. 2
-  - norma_id: norm-es-l-53-1984
-    articulos_origen:
-    - Art. 20
-    articulos_destino:
-    - Art. 2
-  - norma_id: norm-es-l-53-1984
-    articulos_origen:
-    - Art. 20
-    articulos_destino:
-    - Art. 19
-    disposiciones_destino:
-    - D. Transitoria primera
-  - norma_id: norm-es-1984-17387
-    articulos_origen:
-    - Art. 20
-    articulos_destino:
-    - Art. 29
-  - norma_id: norm-es-l-53-1984
-    articulos_origen:
-    - Art. 22
-    articulos_destino:
-    - Art. 22
-  - norma_id: norm-es-l-53-1984
-    articulos_origen:
-    - Art. 22
-  - norma_id: norm-es-l-53-1984
-    articulos_origen:
-    - Art. 23
-    disposiciones_destino:
-    - D. Transitoria tercera
-  - norma_id: norm-es-l-53-1984
-    articulos_origen:
-    - Art. 24
-    articulos_destino:
-    - Art. 24
-    disposiciones_destino:
-    - D. Transitoria tercera
-  - norma_id: norm-es-l-53-1984
-    articulos_origen:
-    - Art. 24
-    articulos_destino:
-    - Art. 11
-    - Art. 12
-  - norma_id: norm-es-l-53-1984
-    articulos_origen:
-    - Art. 25
-    articulos_destino:
-    - Art. 25
-    disposiciones_destino:
-    - D. Transitoria cuarta
-  - norma_id: norm-es-l-53-1984
-    articulos_origen:
-    - Art. 28
-    articulos_destino:
-    - Art. 28
-    disposiciones_destino:
-    - D. Transitoria quinta
   fundamentado_en:
   - norma_id: norm-es-l-53-1984
     articulos_origen:
     - Art. 11
     articulos_destino:
     - Art. 11
-  - norma_id: norm-es-l-53-1984
-    articulos_origen:
-    - Art. 11
-  - norma_id: norm-es-l-53-1984
-    articulos_origen:
-    - Art. 26
-    articulos_destino:
-    - Art. 12
-  - norma_id: norm-es-l-53-1984
-    articulos_origen:
-    - Art. 28
-    disposiciones_destino:
-    - D. Adicional cuarta
   - norma_id: norm-es-1984-17387
   - norma_id: norm-es-rd-276-2007
   - norma_id: norm-es-rdl-5-2015
@@ -196,7 +41,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-rd-276-2007
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-1984-17387
   - norma_id: norm-es-l-53-1984
 fundamentos_derecho:
@@ -227,13 +71,13 @@ En su virtud, a propuesta del Ministro de la Presidencia, previo informe de la C
 
 efectos exclusivos del régimen de incompatibilidades, se entenderán entidades colaboradoras y concertadas de la Seguridad Social en la prestación sanitaria, incluidas en el sector público que delimita el artículo primero de la [Ley 53/1984](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md), aquellas entidades de carácter hospitalario o que realicen actividades propias de estos centros, que mantengan concierto o colaboración con alguna de las Entidades gestoras de la Seguridad Social, siendo su objeto precisamente la asistencia sanitaria que éstas están obligadas a prestar a los beneficiarios de cualquiera de los regímenes de la Seguridad Social.
 
-#### Artículo 3. 1. Al personal sujeto al ámbito de aplicación de este Real Decreto podrá autorizársele la compatibilidad para el desempeño de un puesto de Profesor universitario asociado en los casos y con los requisitos establecidos en el artículo cuarto, 1, de la [Ley 53/1984](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md).
+#### Artículo 3. 1. Al personal sujeto al ámbito de aplicación de este Real Decreto podrá autorizársele la compatibilidad para el desempeño de un puesto de Profesor universitario asociado en los casos y con los requisitos establecidos en el artículo cuarto, 1, de la Ley 53/1984.
 
 2. A los Profesores indicados o en el artículo cuarto, 2, de dicha Ley, sujetos al ámbito de este Real Decreto, podrán autorizárseles la compatibilidad para un puesto de trabajo en el sector público sanitario o de carácter investigador en centros públicos de investigación, en los casos y con los requisitos establecidos en el precepto aludido.
 
 3. Al personal sujeto al ámbito de aplicación de este Real Decreto podrá autorizársele la compatibilidad para actividades de investigación de carácter no permanente o de asesoramiento en supuestos concretos, en los términos establecidos en el artículo sexto de la [Ley 53/1984](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md).
 
-#### Artículo 4. En los supuestos en que sea posible la autorización de compatibilidad de actividades públicas, esta se entenderá condicionada a la aplicación de las limitaciones retributivas previstas en el artículo séptimo de la [Ley 53/1984](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md).
+#### Artículo 4. En los supuestos en que sea posible la autorización de compatibilidad de actividades públicas, esta se entenderá condicionada a la aplicación de las limitaciones retributivas previstas en el artículo séptimo de la Ley 53/1984.
 
 #### Artículo 5. Las solicitudes de autorización de compatibilidad de un segundo puesto en el sector público, que formule el personal sometido al ámbito de aplicación de este Real Decreto, serán resueltas por el Ministerio de la Presidencia en el plazo de tres meses a contar desde la fecha de presentación de la solicitud. El expresado plazo podrá prorrogarse, mediante resolución motivada, por un periodo de tiempo no superior a un mes.
 
@@ -249,11 +93,11 @@ Los Interventores delegados del Interventor general de la Administración del Es
 
 [encabezado]III. Compatibilidad con actividades privadas artículo 8 La obtención del reconocimiento de compatibilidad será requisito previo imprescindible para que el personal sometido al ámbito de aplicación de este Real Decreto pueda comenzar la realización de las actividades privadas a que se refiere el capítulo IV de la [Ley 53/1984](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md).
 
-#### Artículo 9. De acuerdo con lo dispuesto en los artículos primero, 3, y once, 1, de la [Ley 53/1984](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md), no será posible el reconocimiento de compatibilidad con actividades privadas, incluidas las de carácter profesional, cuyo contenido se relacione directamente con los asuntos sometidos a informe, decisión, ayuda financiera o control en el Departamento, Organismo, Ente o Empresa públicos a los que el interesado esté adscrito o preste sus servicios.
+#### Artículo 9. De acuerdo con lo dispuesto en los artículos primero, 3, y once, 1, de la Ley 53/1984, no será posible el reconocimiento de compatibilidad con actividades privadas, incluidas las de carácter profesional, cuyo contenido se relacione directamente con los asuntos sometidos a informe, decisión, ayuda financiera o control en el Departamento, Organismo, Ente o Empresa públicos a los que el interesado esté adscrito o preste sus servicios.
 
 #### Artículo 10. No podrá reconocerse compatibilidad para la realización de actividades privadas a quien desempeñe dos actividades en el sector público, salvo en el caso de que la jornada semanal de ambas actividades en su conjunto sea inferior a cuarenta horas.
 
-#### Artículo 11. En aplicación de lo previsto en el artículo once, 2, de la [Ley 53/1984](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md), no podrá reconocerse compatibilidad para el desempeño de las actividades privadas que en cada caso se expresan al personal que se enumera en los apartados siguientes:
+#### Artículo 11. En aplicación de lo previsto en el artículo once, 2, de la Ley 53/1984, no podrá reconocerse compatibilidad para el desempeño de las actividades privadas que en cada caso se expresan al personal que se enumera en los apartados siguientes:
 
 1. El personal que realice cualquier clase de funciones en la Administración, con el desempeño de servicios de gestoría administrativa, ya sea como titular, ya como empleado en tales oficinas.
 
@@ -277,7 +121,7 @@ Tendrán la misma incompatibilidad los Letrados de la Banca Oficial, Institucion
 
 [encabezado]IV. Disposiciones comunes
 
-#### Artículo 13. 1. En la diligencia de toma de posesión o en el acto de la firma del contrato personal sujeto al ámbito de aplicación de este Real Decreto, deberá hacerse constar la manifestación del interesado de no venir desempeñando ningún puesto o actividad en el sector público delimitado por el artículo primero de la [Ley 53/1984](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md), indicando asimismo que no realiza actividad privada incompatible o sujeta a reconocimiento de compatibilidad.
+#### Artículo 13. 1. En la diligencia de toma de posesión o en el acto de la firma del contrato personal sujeto al ámbito de aplicación de este Real Decreto, deberá hacerse constar la manifestación del interesado de no venir desempeñando ningún puesto o actividad en el sector público delimitado por el artículo primero de la Ley 53/1984, indicando asimismo que no realiza actividad privada incompatible o sujeta a reconocimiento de compatibilidad.
 
 La citada manifestación hará referencia también a la circunstancia de si el interesado se encuentra o no percibiendo pensión de jubilación, retiro u orfandad, por derechos pasivos o por cualquier régimen de Seguridad Social público y obligatorio a los efectos previstos en el artículo tercero, 2, y en la disposición transitoria novena de la [Ley 53/1984](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md).
 
@@ -287,15 +131,15 @@ La citada manifestación hará referencia también a la circunstancia de si el i
 
 4. Si sólo se trata de cambio de puesto de trabajo y existiere un anterior reconocimiento de compatibilidad con actividad privada, bastará que se solicite nuevo reconocimiento con carácter previo a la toma de posesión en el nuevo puesto.
 
-#### Artículo 14. En todos los puestos en que la [Ley 53/1984](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md), de 26 de diciembre, o este Real Decreto se refieren a puestos de trabajo con jornada de tiempo parcial, se ha de entender por tal aquella que no supere las treinta horas semanales.
+#### Artículo 14. En todos los puestos en que la Ley 53/1984, de 26 de diciembre, o este Real Decreto se refieren a puestos de trabajo con jornada de tiempo parcial, se ha de entender por tal aquella que no supere las treinta horas semanales.
 
-#### Artículo 15. 1. El personal docente universitario con dedicación a tiempo completo no podrá ser autorizado para la realización de otras actividades en el sector público o privado, sin perjuicio de lo dispuesto en los artículos once de la Ley de Reforma Universitaria y diecinueve de la [Ley 53/1984](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md).
+#### Artículo 15. 1. El personal docente universitario con dedicación a tiempo completo no podrá ser autorizado para la realización de otras actividades en el sector público o privado, sin perjuicio de lo dispuesto en los artículos once de la Ley de Reforma Universitaria y diecinueve de la Ley 53/1984.
 
 2. El resto del personal incluido en el ámbito de este Real Decreto, si desempeña un puesto de trabajo que comporte la percepción de complemento específico o concepto equiparable, o se trata de personal retribuido por arancel, sólo podrá será autorizado para ejercer como Profesor universitario asociado en los términos del apartado 1 del artículo cuarto de la [Ley 53/1984](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md), y para realizar las actividades de investigación y asesoramiento previstas en el artículo sexto de la misma.
 
 #### Artículo 16. La autoridad que imponga sanciones disciplinarias por faltas de asistencias de trabajo, negligencia o descuido en el desempeño de sus funciones al personal al que haya sido autorizada o reconocida la compatibilidad de actividades públicas o privadas, cuando tales faltas hayan sido calificadas como graves o muy graves deberá comunicar dicha sanción al órgano que concedió la autorización o reconocimiento, para que proceda a la revocación de aquélla.
 
-#### Artículo 17. 1. Las actividades enumeras en el artículo diecinueve de la [Ley 53/1984](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) podrán realizarse sin necesidad de autorización o reconocimiento de compatibilidad únicamente cuando concurran los requisitos establecidos para cada caso concreto, tanto en dicha norma como en las disposiciones que determinan los deberes generales o especiales del personal al servicio de la Administración.
+#### Artículo 17. 1. Las actividades enumeras en el artículo diecinueve de la Ley 53/1984 podrán realizarse sin necesidad de autorización o reconocimiento de compatibilidad únicamente cuando concurran los requisitos establecidos para cada caso concreto, tanto en dicha norma como en las disposiciones que determinan los deberes generales o especiales del personal al servicio de la Administración.
 
 2. La preparación para el acceso a la función pública, que implicará en todo caso incompatibilidad para formar parte de órganos de selección del personal en los terminos que prevé el artículo 12.3 del Real Decreto 2223/1984, de 19 de diciembre, sólo se considerará actividad exceptuada del régimen de incompatibilidades cuando no suponga una dedicación superior a setenta y cinco horas anuales y no pueda implicar incumplimiento del horario de trabajo.
 
@@ -303,9 +147,9 @@ La citada manifestación hará referencia también a la circunstancia de si el i
 
 [encabezado]V. Normas aplicables a los regímenes de transitoriedad contemplados en la [Ley 53/1984](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md)
 
-#### Artículo 18. Las limitaciones retributivas previstas en el apartado 1 del artículo séptimo de la [Ley 53/1984](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) no serán de aplicación a los regímenes contemplados en las disposiciones transitorias de la misma, con excepción de las compatibilidades que puedan mantenerse con posterioridad al 1 de enero de 1986, como consecuencia de lo establecido en la disposición transitoria tercera de la citada Ley, a las que se les aplicará a partir de dicha fecha.
+#### Artículo 18. Las limitaciones retributivas previstas en el apartado 1 del artículo séptimo de la Ley 53/1984 no serán de aplicación a los regímenes contemplados en las disposiciones transitorias de la misma, con excepción de las compatibilidades que puedan mantenerse con posterioridad al 1 de enero de 1986, como consecuencia de lo establecido en la disposición transitoria tercera de la citada Ley, a las que se les aplicará a partir de dicha fecha.
 
-#### Artículo 19. 1. Las autorizaciones de compatibilidad para el desempeño de puestos, cargos o actividades públicos que hubieren sido concedidas con arreglo a la legislación anterior han quedado sin efecto a partir del 25 de abril de 1985, por aplicación de la disposición final tercera, 1, de la [Ley 53/1984](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md), si bien con las salvedades que se establecen en el apartado 2 del presente artículo y en las disposiciones adicionales y transitorias de la propia Ley.
+#### Artículo 19. 1. Las autorizaciones de compatibilidad para el desempeño de puestos, cargos o actividades públicos que hubieren sido concedidas con arreglo a la legislación anterior han quedado sin efecto a partir del 25 de abril de 1985, por aplicación de la disposición final tercera, 1, de la Ley 53/1984, si bien con las salvedades que se establecen en el apartado 2 del presente artículo y en las disposiciones adicionales y transitorias de la propia Ley.
 
 2. Ello no obstante, las autorizaciones de compatibilidad concedidas a los funcionarios de la Administración Civil del Estado y sus Organismos autónomos afectados por el nuevo régimen de retribuciones previsto en el artículo 11 y concordantes.
 
@@ -339,7 +183,7 @@ Concluido el periodo de tiempo durante el cual se aplaza la eficacia de la incom
 
 #### Artículo 21. Sin perjuicio de lo establecido en el artículo 19.2 del presente Real Decreto, el personal docente podrá continuar desempeñando su actividad como tal hasta la finalización del curso académico correspondiente.
 
-#### Artículo 22. 1. Quienes vengan desempeñando alguna actividad privada que, con arreglo a las normas de la [Ley 53/1984](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md), y de este Real Decreto, resulte incompatible con la que realicen al servicio de la Administración, deberán optar por una y otra antes del 1 de enero de 1986. En caso de que no opten expresamente en dicho plazo se entenderá que optan por la actividad pública.
+#### Artículo 22. 1. Quienes vengan desempeñando alguna actividad privada que, con arreglo a las normas de la Ley 53/1984, y de este Real Decreto, resulte incompatible con la que realicen al servicio de la Administración, deberán optar por una y otra antes del 1 de enero de 1986. En caso de que no opten expresamente en dicho plazo se entenderá que optan por la actividad pública.
 
 2. Quienes vinieran ejerciendo una actividad privada que pueda resultar compatible con arreglo a la [Ley 53/1984](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md), deberán solicitar, antes del 1 de enero 1986, el correspondiente reconocimiento de compatibilidad ante el Ministerio de la Presidencia.
 
@@ -349,7 +193,7 @@ Concluido el periodo de tiempo durante el cual se aplaza la eficacia de la incom
 
 2. Cuando se trate de personal sanitario incluido en el ámbito de aplicación de la disposición transitoria tercera de la [Ley 53/1984](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md), habrá de tenerse en cuenta, por lo que al reconocimiento de compatibilidad de actividades privadas se refiere, lo que se determina en la regla quinta del artículo siguiente.
 
-#### Artículo 24. En los supuestos previstos en la disposición transitoria tercera de la [Ley 53/1984](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md), se aplicarán las siguientes reglas:
+#### Artículo 24. En los supuestos previstos en la disposición transitoria tercera de la Ley 53/1984, se aplicarán las siguientes reglas:
 
 #### Primera. El personal sanitario que viniera desempeñando dos puestos de trabajo en el sector público con anterioridad al 1 de enero de 1983, o hubiera obtenido autorización expresa entre dicha fecha y el 24 de enero de 1985, podrá seguir compatibilizando los dos puestos de trabajo en el sector público hasta el 30 de septiembre de 1985, sin necesidad de solicitar autorización para ello, siempre que no fueran incompatibles al 1 de enero de 1983, ni existiera coincidencias de horarios.
 
@@ -357,9 +201,9 @@ Concluido el periodo de tiempo durante el cual se aplaza la eficacia de la incom
 
 #### Tercera. A partir del día 1 de octubre de 1985 sólo podrán compatibilizarse dos puestos en el sector público sanitario si ambos se vinieran desempeñando a tiempo parcial, debiendo solicitarse en tales supuestos la correspondiente autorización de compatibilidad antes del día 1 de enero de 1986 si se deseara continuar en su desempeño hasta que tenga lugar la reordenación de alguno de los puestos, momento en el cual quedará automáticamente anulada la autorización de compatibilidad obtenida, debiendo optarse en el plazo de tres meses por uno de ellos.
 
-#### Cuarta. Si, por el contrario, las actividades que se vinieran desempeñando, resultaran incompatibles como consecuencia de lo dispuesto en la [Ley 53/1984](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md), o en el presente Real Decreto, el interesado deberá cesar en una de ellas tras ejercer opción por la otra, de acuerdo con el procedimiento establecido al efecto. Dicha opción deberá formularse antes del día 1 de enero de 1986. #### Quinta. Sin perjuicio de lo dispuesto en los artículos 11 y 12 de la [Ley 53/1984](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md), el personal sanitario que viniere realizando actividad sanitaria privada podrá continuar desempeñándola, si no existe colisión de horarios o incompatibilidad manifiesta, hasta que surja la obligación de ejercitar la opción por uno de los puestos del sector público, o de solicitar la declaración de compatibilidad en los casos que sea posible de acuerdo con lo que se establece en las reglas anteriores, en cuyo momento deberá solicitarse conjuntamente el reconocimiento de compatibilidad de la actividad privada.
+#### Cuarta. Si, por el contrario, las actividades que se vinieran desempeñando, resultaran incompatibles como consecuencia de lo dispuesto en la Ley 53/1984, o en el presente Real Decreto, el interesado deberá cesar en una de ellas tras ejercer opción por la otra, de acuerdo con el procedimiento establecido al efecto. Dicha opción deberá formularse antes del día 1 de enero de 1986. #### Quinta. Sin perjuicio de lo dispuesto en los artículos 11 y 12 de la Ley 53/1984, el personal sanitario que viniere realizando actividad sanitaria privada podrá continuar desempeñándola, si no existe colisión de horarios o incompatibilidad manifiesta, hasta que surja la obligación de ejercitar la opción por uno de los puestos del sector público, o de solicitar la declaración de compatibilidad en los casos que sea posible de acuerdo con lo que se establece en las reglas anteriores, en cuyo momento deberá solicitarse conjuntamente el reconocimiento de compatibilidad de la actividad privada.
 
-#### Artículo 25. 1. En los supuestos a que se refiere la disposición transitoria cuarta de la [Ley 53/1984](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md), si la jornada que resulta del conjunto de actividad colectiva y docente asistencial es inferior a cuarenta horas semanales, no podrá autorizarse la compatibilidad para otro puesto en el sector público, pero sí será posible el reconocimiento de compatibilidad con actividades privadas.
+#### Artículo 25. 1. En los supuestos a que se refiere la disposición transitoria cuarta de la Ley 53/1984, si la jornada que resulta del conjunto de actividad colectiva y docente asistencial es inferior a cuarenta horas semanales, no podrá autorizarse la compatibilidad para otro puesto en el sector público, pero sí será posible el reconocimiento de compatibilidad con actividades privadas.
 
 2. Si el conjunto de actividades que se desarrollan en el sector público implica una jornada de trabajo igual o superior a las cuarenta horas semanales, se estimará que existe una dedicación a tiempo completo y, consiguientemente, no será posible la compatibilidad con cualquier otra actividad pública o privada.
 
@@ -377,7 +221,7 @@ Lo dispuesto en los párrafos anteriores será de aplicación únicamente en tan
 
 2. Tendrá también la consideración de actividad a tiempo parcial, a los solos efectos del régimen transitorio del presente Real Decreto, la desarrollada por los Médicos Forenses, en tanto se procede a la reestructuración de los servicios correspondientes.
 
-#### Artículo 28. 1. La situación, contemplada en la disposición transitoria quinta de la [Ley 53/1984](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md), de los funcionarios de los Cuerpos Especiales al servicio de la Sanidad Local que deben prestar asistencia sanitaria a los beneficiarios de la Seguridad Social o tengan encomendadas actividades de salud pública, se mantendrá, sin necesidad de solicitud ni autorización de compatibilidad, hasta que tenga lugar la reestructuración de las funciones o Cuerpos aludidos.
+#### Artículo 28. 1. La situación, contemplada en la disposición transitoria quinta de la Ley 53/1984, de los funcionarios de los Cuerpos Especiales al servicio de la Sanidad Local que deben prestar asistencia sanitaria a los beneficiarios de la Seguridad Social o tengan encomendadas actividades de salud pública, se mantendrá, sin necesidad de solicitud ni autorización de compatibilidad, hasta que tenga lugar la reestructuración de las funciones o Cuerpos aludidos.
 
 2. El personal a que se refiere el apartado anterior podrá compatibilizar sus funciones con el ejercicio privado de la actividad sanitaria, siempre que se trate de personas que no esté incluidas en su cupo.
 
@@ -405,59 +249,36 @@ JAVIER MOSCOSO DEL PRADO Y MUÑOZ
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
-- **Fundamentado en**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md)
-- **Fundamentado en**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](./RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
-- **Fundamentado en**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
-- **Fundamento de**: [**BOE-A-2012-9364**](./RD20_2012_real_decreto_ley_medidas_garantizar_estabilidad.md)
+- **Fundamentado en**: **BOE-A-1984-17387**
+- **Fundamentado en**: **L53_1984 Incompatibilidades del Personal Publico**
+- **Fundamentado en**: **RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**
+- **Fundamentado en**: **RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**
+- **Fundamento de**: **BOE-A-2012-9364**
 
 ### Fundamentos de Derecho
 
-- [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](./RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
-- [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
-- [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
-- [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md)
+- **RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**
+- **RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**
+- **BOE-A-1984-17387**
+- **L53_1984 Incompatibilidades del Personal Publico**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) (Art. 11) desde *(Art. 11)*
-- **Fundamentado en**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) desde *(Art. 11)*
-- **Fundamentado en**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) (Art. 12) desde *(Art. 26)*
-- **Fundamentado en**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) (D. Adicional cuarta) desde *(Art. 28)*
+### Relaciones Directas
+- **Cita**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md)
+- **Cita**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
+- **Fundamentado en**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md)
 - **Fundamentado en**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
 - **Fundamentado en**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](./RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
 - **Fundamentado en**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
 - **Fundamento de**: [**BOE-A-2012-9364**](./RD20_2012_real_decreto_ley_medidas_garantizar_estabilidad.md)
-- **Cita a**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md)
-- **Cita a**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) (D. Adicional quinta) desde *(Art. 1)*
-- **Cita a**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) desde *(Art. 2)*
-- **Cita a**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) (Art. 3) desde *(Art. 3)*
-- **Cita a**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) desde *(Art. 3)*
-- **Cita a**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) (Art. 4) desde *(Art. 4)*
-- **Cita a**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) (Capítulo IV, Art. 8) desde *(Art. 7)*
-- **Cita a**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) (Art. 9) desde *(Art. 9)*
-- **Cita a**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) (Art. 13) desde *(Art. 13)*
-- **Cita a**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) (D. Transitoria novena) desde *(Art. 13)*
-- **Cita a**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) desde *(Art. 13)*
-- **Cita a**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) (Art. 14) desde *(Art. 14)*
-- **Cita a**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) (Art. 15) desde *(Art. 15)*
-- **Cita a**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) desde *(Art. 15)*
-- **Cita a**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) (Art. 17) desde *(Art. 17)*
-- **Cita a**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) desde *(Art. 17)*
-- **Cita a**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) (Art. 18, D. Transitoria tercera) desde *(Art. 18)*
-- **Cita a**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) (Art. 19, D. Final tercera) desde *(Art. 19)*
-- **Cita a**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) (D. Transitoria primera) desde *(Art. 20)*
-- **Cita a**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md) (Art. 2) desde *(Art. 20)*
-- **Cita a**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) (Art. 2) desde *(Art. 20)*
-- **Cita a**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) (Art. 19, D. Transitoria primera) desde *(Art. 20)*
-- **Cita a**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md) (Art. 29) desde *(Art. 20)*
-- **Cita a**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) (Art. 22) desde *(Art. 22)*
-- **Cita a**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) desde *(Art. 22)*
-- **Cita a**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) (D. Transitoria tercera) desde *(Art. 23)*
-- **Cita a**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) (Art. 24, D. Transitoria tercera) desde *(Art. 24)*
-- **Cita a**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) (Art. 11, Art. 12) desde *(Art. 24)*
-- **Cita a**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) (Art. 25, D. Transitoria cuarta) desde *(Art. 25)*
-- **Cita a**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) (Art. 28, D. Transitoria quinta) desde *(Art. 28)*
+- **Fundamentos derecho**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](./RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- **Articulos**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
+- **Articulos**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md)
+
+### Fundamentos de Derecho
+- [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
+- [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md)
+

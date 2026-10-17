@@ -25,12 +25,10 @@ tags:
 - requisitos-acceso
 relaciones:
   fundamentado_en:
-  - norm-es-lo-2-2006
-  - norm-es-lo-3-2022
+  - norma_id: norm-es-lo-2-2006
+  - norma_id: norm-es-lo-3-2022
 fuente_pdf_oficial: https://www.comunidad.madrid/transparencia/sites/default/files/regulation/documents/2026-07-17_instrucciones_fpb_cepa_admision_2026-2027_vfinal.pdf
 fundamentos_derecho:
-- norma_id: norm-can-res-boc-2024-230-25
-- norma_id: norm-mad-d-27-2025
 - norma_id: norm-mad-d-9-2025
 - norma_id: norm-es-rd-659-2023
 ---
@@ -44,14 +42,14 @@ Instrucciones de la Dirección General de Educación Secundaria, Formación
 Profesional y Régimen Especial relativas al acceso y admisión de alumnos para 
 cursar Ciclos Formativos de Grado Básico  en Centros Públicos de Educación de 
 Personas Adultas en el curso escolar 2026-2027. 
-El artículo  89 del [Real Decreto 659/2023](../../canarias/03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se desarrolla la 
+El artículo  89 del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se desarrolla la 
 ordenación del Sistema de Formación Profesional , recoge que se podrán  ofertar ciclos 
 formativos de grado básico dirigidos a quienes hayan cumplido al menos diecisiete años, 
 cuando su historia escolar así lo aconseje. 
 El [Decreto 9/2025](../03_ordenacion_curricular_y_ensenanzas/D9_2025_planes_estudio_titulos_formacion_profesional_grado_basico_madrid.md), de 26 de marzo, del Consejo de Gobierno, establece para la 
 Comunidad de Madrid los planes de estudios de veinticinco títulos de formación 
 profesional de grado básico. 
-Los artículos 9.2 y 10.3 del [Decreto 27/2025](../03_ordenacion_curricular_y_ensenanzas/D27_2025_ordenacion_organizacion_sistema_formacion_profesional_madrid.md) de 21 de mayo, del Consejo de Gobierno, 
+Los artículos 9.2 y 10.3 del Decreto 27/2025 de 21 de mayo, del Consejo de Gobierno, 
 por el que se regula la ordenación y organización del Sistema de Formación Profesional 
 de la Comunidad de Madrid,  prevé la posibilidad de ofertar ciclos de formación 
 profesional básica a las personas adultas. 
@@ -153,7 +151,7 @@ Cualificación Profesional Inicial o la Educación Secundaria Obligatoria, sin
 haberlos superado. 
 • Certificado de haber superado un Programa Profesional de Modalidad General o 
 Especial de los establecidos por la Co munidad de Madrid en aplicación  del 
-[Decreto 27/2025](../03_ordenacion_curricular_y_ensenanzas/D27_2025_ordenacion_organizacion_sistema_formacion_profesional_madrid.md), de 21 de mayo. 
+Decreto 27/2025, de 21 de mayo. 
 • Certificado de ser perceptor de renta mínima de inserción o pertenencia a 
 unidad familiar perceptora de renta mínima de inserción. 
 • Título acreditativo de familia numerosa de categoría general o especial. 
@@ -625,3 +623,16 @@ ANEXO 6
 RESULTADO DEL PROCESO DE ADMISIÓN DE ALUMNOS. CURSO 20__/20__ 
  
 CICLOS FORMATIVOS DE GRADO BÁSICO PARA PERSONAS ADULTAS
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+
+### Fundamentos de Derecho
+- [**D9_2025 Planes de Estudio FP Grado Basico Madrid**](../03_ordenacion_curricular_y_ensenanzas/D9_2025_planes_estudio_titulos_formacion_profesional_grado_basico_madrid.md)
+- [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+

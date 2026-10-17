@@ -24,8 +24,8 @@ fecha_disposicion: '2005-03-28'
 relaciones:
   modifica:
   - norma_id: norm-can-d-84-2024
+fundamentos_derecho: []
 ---
-
 # Resolución de 28 de marzo de 2005, de la Dirección General de Trabajo, relativa a registro, depósito y publicación del Convenio Colectivo del Personal Laboral de la Comunidad Autónoma de Canarias.
 
 ## Preámbulo
@@ -78,5 +78,6 @@ La Administración.- Ilma. Sra. Viceconsejera de Administración Pública.- Ilmo
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
+### Relaciones Directas
 - **Modifica**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+

@@ -29,9 +29,6 @@ relaciones:
   - norma_id: norm-es-lo-2-2006
     articulos_destino:
     - Art. 42
-  - norma_id: norm-es-2002-12018
-    articulos_destino:
-    - Art. 42
   - norma_id: norm-es-2021-20113
     articulos_destino:
     - Art. 42
@@ -40,26 +37,11 @@ relaciones:
     - Art. 42
   - norma_id: norm-es-l-39-2015
   - norma_id: norm-es-l-40-2015
-  - norma_id: norm-es-2002-12018
-    articulos_origen:
-    - Art. 1
-  - norma_id: norm-es-2002-12018
-    articulos_origen:
-    - Art. 4
-    disposiciones_destino:
-    - D. Adicional primera
   modifica:
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
-  - norma_id: norm-es-lo-3-2020
   fundamentado_en:
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final primera. Título competencial.
-    articulos_destino:
-    - Art. 149
-    - Art. 5
   - norma_id: norm-es-2002-12018
   - norma_id: norm-es-2010-12201
   - norma_id: norm-es-2021-20113
@@ -71,17 +53,15 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-l-39-2015
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-l-40-2015
   - norma_id: norm-es-2002-12018
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2002-12018
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
@@ -90,11 +70,11 @@ fundamentos_derecho:
 
 ## Preámbulo
 
-La [Ley Orgánica 5/2002](LO5_2002_cualificaciones_formacion_profesional.md), de 19 de junio, de las Cualificaciones y de la Formación Profesional establece que los títulos de formación profesional y los certificados de profesionalidad constituirán las ofertas de formación profesional referidas al Catálogo de Cualificaciones Profesionales, que tienen carácter oficial y validez en todo el territorio nacional y serán expedidos por las administraciones competentes, acreditando las correspondientes cualificaciones profesionales a quienes los hayan obtenido, y en su caso, surten los correspondientes efectos académicos y profesionales según la legislación aplicable. La coordinación de las referidas ofertas formativas de formación profesional debe garantizarse por las administraciones públicas con la clara finalidad de dar respuesta a las necesidades de cualificación, optimizando el uso de los recursos públicos.
+La [Ley Orgánica 5/2002](./LO5_2002_cualificaciones_formacion_profesional.md), de 19 de junio, de las Cualificaciones y de la Formación Profesional establece que los títulos de formación profesional y los certificados de profesionalidad constituirán las ofertas de formación profesional referidas al Catálogo de Cualificaciones Profesionales, que tienen carácter oficial y validez en todo el territorio nacional y serán expedidos por las administraciones competentes, acreditando las correspondientes cualificaciones profesionales a quienes los hayan obtenido, y en su caso, surten los correspondientes efectos académicos y profesionales según la legislación aplicable. La coordinación de las referidas ofertas formativas de formación profesional debe garantizarse por las administraciones públicas con la clara finalidad de dar respuesta a las necesidades de cualificación, optimizando el uso de los recursos públicos.
 
 La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, contempla entre sus objetivos la flexibilización de las enseñanzas de formación profesional. Así, en el marco de lo establecido en los aspectos básicos del currículo de cada título y de la organización modular de los ciclos formativos y cursos de especialización de formación profesional, las administraciones educativas promoverán la flexibilidad y la especialización de su oferta formativa con el objetivo de promover la innovación y la empleabilidad.
 
-Por su parte, la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, en su artículo 42, apartado primero, determina que el Gobierno promoverá que los centros autorizados para impartir formación profesional del sistema educativo, que reúnan los requisitos necesarios, puedan impartir formación profesional para el empleo, de acuerdo con lo recogido en la [Ley Orgánica 5/2002](./LO5_2002_cualificaciones_formacion_profesional.md), de 19 de junio, de las Cualificaciones y de la Formación Profesional.
+Por su parte, la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en su artículo 42, apartado primero, determina que el Gobierno promoverá que los centros autorizados para impartir formación profesional del sistema educativo, que reúnan los requisitos necesarios, puedan impartir formación profesional para el empleo, de acuerdo con lo recogido en la [Ley Orgánica 5/2002](./LO5_2002_cualificaciones_formacion_profesional.md), de 19 de junio, de las Cualificaciones y de la Formación Profesional.
 
 Asimismo, la citada ley determina que las administraciones públicas, en el ámbito de sus competencias, consolidarán una red estable de centros de formación profesional que permita armonizar la oferta y avanzar en la calidad de la misma. Para ello se establece, entre otros asuntos, que las administraciones competentes establecerán el procedimiento para que los centros autorizados para impartir formación profesional del sistema educativo, que reúnan los requisitos necesarios, puedan impartir también formación profesional para el empleo.
 
@@ -194,33 +174,37 @@ MARÍA DEL PILAR ALEGRÍA CONTINENTE
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamento de**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](./RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- **Fundamentado en**: **BOE-A-2002-12018**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamentado en**: **L40_2015 Regimen Juridico del Sector Publico**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamento de**: **RD659_2023 Ordenacion General de la Formacion Profesional**
 
 ### Fundamentos de Derecho
 
-- [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
-- [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **L39_2015 Procedimiento Administrativo Comun**
+- **LO2_2006 Ley Organica de Educacion**
+- **L40_2015 Regimen Juridico del Sector Publico**
+- **BOE-A-2002-12018**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
+### Relaciones Directas
+- **Cita**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Cita**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
 - **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Modifica**: `norm-es-lo-3-2020`
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, Art. 5) desde *(D. Final primera. Título competencial.)*
 - **Fundamentado en**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
 - **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
@@ -228,12 +212,18 @@ MARÍA DEL PILAR ALEGRÍA CONTINENTE
 - **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamento de**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](./RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- **Cita a**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 42)
-- **Cita a**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md) (Art. 42)
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 42)
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 42)
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Cita a**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- **Cita a**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md) desde *(Art. 1)*
-- **Cita a**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md) (D. Adicional primera) desde *(Art. 4)*
+- **Fundamentos derecho**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Articulos**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
+- **Articulos**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
+- [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

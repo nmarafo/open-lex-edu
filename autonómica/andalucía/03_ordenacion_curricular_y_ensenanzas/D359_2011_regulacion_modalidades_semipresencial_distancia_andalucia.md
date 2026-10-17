@@ -29,12 +29,16 @@ fundamentos_derecho:
 - norma_id: norm-and-d301-2009
 - norma_id: norm-and-d327-2010
 - norma_id: norm-and-d-40-2011
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2007-19326
 - norma_id: norm-es-2010-12201
+relaciones: {}
+categoria: 03_ordenacion_curricular_y_ensenanzas
+fecha_promulgacion: '2011-12-27'
+comunidad_autonoma: Andalucía
 ---
+
 # Decreto 359/2011, de 7 de diciembre, por el que se regulan las modalidades semipresencial y a distancia de las enseñanzas de Formación Profesional Inicial, de Educación Permanente de Personas Adultas, especializadas de idiomas y deportivas, se crea el Instituto de Enseñanzas a Distancia de Andalucía y se establece su estructura orgánica y funcional.
 
 ## Preámbulo
@@ -56,7 +60,7 @@ ponde al Estado dictar las normas básicas para el desarrollo
 del artículo 27 del texto constitucional, a fin de garantizar el 
 cumplimiento de las obligaciones de los poderes públicos en 
 esta materia.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, 
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, 
 contempla en el artículo 3.9 que, para garantizar el derecho 
 a la educación de quienes no puedan asistir de modo regular 
 a los centros docentes, se desarrollará una oferta adecuada 
@@ -2021,7 +2025,7 @@ Artículo 52. La dirección.
 la persona titular de la Consejería competente en materia de 
 educación, de entre el profesorado funcionario de carrera per-
 teneciente a los cuerpos docentes recogidos en la disposición 
-adicional séptima de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, 
+adicional séptima de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, 
 con, al menos, cinco años de antigüedad en uno de ellos o, de 
 forma acumulada, en varios.
 2. El nombramiento se realizará por el procedimiento de 
@@ -3095,7 +3099,7 @@ la Constitución, a tenor del cual corresponde al Estado dictar
 las normas básicas para el desarrollo del artículo 27 del texto 
 constitucional, a fin de garantizar el cumplimiento de las obli-
 gaciones de los poderes públicos en esta materia.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, ha 
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, ha 
 introducido importantes novedades en la organización, funcio-
 namiento y gobierno de los centros educativos, profundizando 
 en los conceptos de participación de la comunidad educativa y 
@@ -3142,3 +3146,20 @@ El Reglamento posibilita el ejercicio de la autonomía de
 las escuelas de arte, autonomía estrechamente ligada a res-
 ponsabilidad, junto con una mayor flexibilización de las es-
 tructuras de organización y funcionamiento. De esta manera,
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md)
+- [**D151_1997 Registro de Centros Docentes Andalucia**](../02_gestion_y_administracion_centros/D151_1997_crea_regula_registro_centros_docentes_andalucia.md)
+- [Decreto 285/2010, de 11 de mayo, por el que se regula el Sistema de Información Séneca ...](../02_gestion_y_administracion_centros/D285_2010_regulacion_sistema_informacion_seneca_andalucia.md)
+- [Decreto 301/2009, de 14 de julio, por el que se regula el calendario y la jornada escol...](../04_organizacion_escolar_y_funcionamiento/D301_2009_regulacion_calendario_jornada_escolar_andalucia.md)
+- [Decreto 327/2010, de 13 de julio, por el que se aprueba el Reglamento Orgánico de los I...](../04_organizacion_escolar_y_funcionamiento/D327_2010_reglamento_organico_institutos_educacion_secundaria_andalucia.md)
+- [**D40_2011 Criterios Procedimiento Admision Alumnado Centros Docentes Andalucia**](../05_alumnado_y_servicios_escolares/D40_2011_criterios_procedimiento_admision_alumnado_centros_docentes_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2007-19326**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

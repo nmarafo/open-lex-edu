@@ -29,12 +29,16 @@ fundamentos_derecho:
 - norma_id: norm-and-d328-2010
 - norma_id: norm-and-d137-2002-apoyo-familias-andaluzas-servicios-educativos
 - norma_id: norm-and-d302-2010-ordenacion-funcion-publica-docente-seleccion-provision-andalucia
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-1999-23750
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+relaciones: {}
+categoria: 08_personal_docente
+fecha_promulgacion: '2013-08-30'
+comunidad_autonoma: Andalucía
 ---
+
 # Decreto 93/2013, de 27 de agosto, por el que se regula la formación inicial y permanente del profesorado en la Comunidad Autónoma de Andalucía, así como el Sistema Andaluz de Formación Permanente del Profesorado.
 
 ## Preámbulo
@@ -54,7 +58,7 @@ El artículo 52.1 del Estatuto de Autonomía para Andalucía atribuye a la Comun
 competencia exclusiva en materia de enseñanza no universitaria, la formación del personal docente, de los 
 demás profesionales de la educación y la aprobación de las directrices de actuación en materia de recursos 
 humanos.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, se refiere en el capítulo III de su título III a la 
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, se refiere en el capítulo III de su título III a la 
 formación del profesorado, tanto inicial como permanente. Respecto de la primera dispone que se ajustará a 
 las necesidades de titulación y de cualificación requeridas por la ordenación general del sistema educativo. 
 Asimismo, destaca la relevancia de la experiencia profesional a la hora de facilitar y tutorizar la incorporación a 
@@ -144,7 +148,7 @@ de abril, que regularon el Sistema Andaluz de Formación Permanente del Profesor
 Planes Andaluces del Formación Permanente del Profesorado. No obstante, para continuar avanzando hacia 
 la consecución de los objetivos estratégicos presentes en la Estrategia Europea de Educación y Formación 
 ET2020, así como para adaptar la formación del profesorado a los nuevos requerimientos educativos derivados 
-de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, y de la [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de diciembre, que dispone como 
+de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, y de la [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de diciembre, que dispone como 
 prioridad del sistema educativo andaluz la de establecer las condiciones que permitan al alumnado alcanzar las 
 competencias básicas, la coordinación en el ámbito de la educación y la formación deberá aplicarse con una 
 perspectiva integrada basada fundamentalmente en el aprendizaje entre iguales y el intercambio de buenas 
@@ -221,7 +225,7 @@ Formación inicial del profesorado
 Artículo 3. Regulación y contenido. 
 La formación inicial del profesorado se ajustará a las necesidades de titulación y de cualificación 
 requeridas por la ordenación general del sistema educativo y se regulará según lo recogido en el artículo 100 de 
-la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, y en la correspondiente normativa de desarrollo. 
+la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, y en la correspondiente normativa de desarrollo. 
 Su contenido garantizará las competencias profesionales adecuadas para afrontar los retos del sistema 
 educativo y adaptar las enseñanzas a las nuevas necesidades formativas del alumnado.
 Artículo 4. Objetivos.
@@ -3991,3 +3995,22 @@ Villanueva del Río
    y Minas
 Villaverde del Río
 00032656
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía.](../01_marco_normativo_general_y_organico/L12_2007_promocion_igualdad_genero_andalucia.md)
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md)
+- [Decreto 149/2009, de 12 de mayo, por el que se regulan los centros que imparten el prim...](../02_gestion_y_administracion_centros/D149_2009_regulacion_centros_primer_ciclo_educacion_infantil_andalucia.md)
+- [Decreto 327/2010, de 13 de julio, por el que se aprueba el Reglamento Orgánico de los I...](../04_organizacion_escolar_y_funcionamiento/D327_2010_reglamento_organico_institutos_educacion_secundaria_andalucia.md)
+- [Decreto 328/2010, de 13 de julio, por el que se aprueba el Reglamento Orgánico de las e...](../04_organizacion_escolar_y_funcionamiento/D328_2010_reglamento_organico_escuelas_infantiles_colegios_primaria_andalucia.md)
+- [DECRETO 137/2002, de 30 de abril, de apoyo a las familias andaluzas.](../05_alumnado_y_servicios_escolares/D137_2002_apoyo_familias_andaluzas_servicios_educativos.md)
+- [Decreto 302/2010, de 1 de junio, por el que se ordena la función pública docente y se r...](./D302_2010_ordenacion_funcion_publica_docente_seleccion_provision_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

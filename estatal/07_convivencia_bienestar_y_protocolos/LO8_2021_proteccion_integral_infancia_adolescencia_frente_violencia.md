@@ -28,20 +28,12 @@ tags:
 - protocolos-de-actuaci-n-y-protecci-n
 relaciones:
   cita:
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 39
   - norma_id: norm-es-l-40-2015
     titulo_origen: Título Preliminar
     articulos_origen:
     - Art. 6
     articulos_destino:
     - Art. 141
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título III
-    capitulo_origen: Capítulo VI. Del ámbito sanitario.
-    articulos_origen:
-    - Art. 39
   - norma_id: norm-es-lo-3-2018
     titulo_origen: Título III
     capitulo_origen: Capítulo VIII. De las nuevas tecnologías.
@@ -95,15 +87,6 @@ relaciones:
   - norma_id: norm-es-lo-1-1996
     disposiciones_destino:
     - D. Final octava
-  - norma_id: norm-es-lo-1-1996
-    articulos_origen:
-    - Art. 14 bis
-    articulos_destino:
-    - Art. 20 ter
-    - Art. 779
-    - Art. 780
-    disposiciones_destino:
-    - D. Final novena
   - norma_id: norm-es-lo-1-2004
     articulos_origen:
     - Art. 14 bis
@@ -115,12 +98,6 @@ relaciones:
     articulos_destino:
     - Art. 4
     - Art. 7
-  - norma_id: norm-es-lo-1-1996
-    titulo_origen: Título Preliminar
-    articulos_origen:
-    - Art. 4
-    articulos_destino:
-    - Art. 2
   - norma_id: norm-es-lo-2-2006
     titulo_origen: Título III
     capitulo_origen: Capítulo IV. Del ámbito educativo artículo 30 Principios. El
@@ -157,94 +134,7 @@ relaciones:
       negociación y resolución de conflictos.
     articulos_destino:
     - Art. 124
-  - norma_id: norm-es-lo-1-1996
-    titulo_origen: Título III
-    capitulo_origen: Capítulo VII. Del ámbito de los servicios sociales.
-    articulos_origen:
-    - Art. 44
-    articulos_destino:
-    - Art. 22 ter
-  - norma_id: norm-es-lo-1-1996
-    titulo_origen: Título IV
-    articulos_origen:
-    - Art. 53
-    titulo_destino: Título II
-    capitulo_destino: Capítulo IV
-    articulos_destino:
-    - Art. 778 bis
-  - norma_id: norm-es-lo-1-1996
-    titulo_origen: Título V
-    capitulo_origen: Capítulo II. De la certificación negativa del Registro Central
-      de Delincuentes Sexuales y de Trata de Seres Humanos.
-    articulos_origen:
-    - D. Adicional novena. Seguridad Social de las personas acogedoras especializadas
-      de dedicación exclusiva.
-    articulos_destino:
-    - Art. 20
-  - norma_id: norm-es-1995-25444
-    titulo_origen: Título V
-    capitulo_origen: Capítulo II. De la certificación negativa del Registro Central
-      de Delincuentes Sexuales y de Trata de Seres Humanos.
-    articulos_origen:
-    - D. Final sexta. Modificación de la [Ley Orgánica 10/1995](../01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md),
-      de 23 de noviembre, del Código Penal.
-    disposiciones_destino:
-    - D. Final sexta
-  - norma_id: norm-es-1995-25444
-    titulo_origen: Título V
-    capitulo_origen: Capítulo II. De la certificación negativa del Registro Central
-      de Delincuentes Sexuales y de Trata de Seres Humanos.
-    articulos_origen:
-    - D. Final sexta. Modificación de la [Ley Orgánica 10/1995](../01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md),
-      de 23 de noviembre, del Código Penal.
-  - norma_id: norm-es-lo-1-1996
-    titulo_origen: Título V
-    capitulo_origen: Capítulo II. De la certificación negativa del Registro Central
-      de Delincuentes Sexuales y de Trata de Seres Humanos.
-    articulos_origen:
-    - D. Final octava. Modificación de la [Ley Orgánica 1/1996](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md),
-      de 15 de enero, de Protección Jurídica del Menor, de modificación parcial del
-      Código Civil y de la Ley de Enjuiciamiento Civil.
-    disposiciones_destino:
-    - D. Final octava
-  - norma_id: norm-es-lo-1-1996
-    titulo_origen: Título V
-    capitulo_origen: Capítulo II. De la certificación negativa del Registro Central
-      de Delincuentes Sexuales y de Trata de Seres Humanos.
-    articulos_origen:
-    - D. Final octava. Modificación de la [Ley Orgánica 1/1996](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md),
-      de 15 de enero, de Protección Jurídica del Menor, de modificación parcial del
-      Código Civil y de la Ley de Enjuiciamiento Civil.
-  - norma_id: norm-es-lo-1-2004
-    titulo_origen: Título V
-    capitulo_origen: Capítulo II. De la certificación negativa del Registro Central
-      de Delincuentes Sexuales y de Trata de Seres Humanos.
-    articulos_origen:
-    - D. Final décima. Modificación de la [Ley Orgánica 1/2004](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md),
-      de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de
-      Género.
-  - norma_id: norm-es-lo-5-2000
-    titulo_origen: Título V
-    capitulo_origen: Capítulo II. De la certificación negativa del Registro Central
-      de Delincuentes Sexuales y de Trata de Seres Humanos.
-    articulos_origen:
-    - D. Final undécima. Modificación de la [Ley Orgánica 5/2000](../01_marco_normativo_general_y_organico/LO5_2000_reguladora_responsabilidad_penal_menores.md),
-      de 12 de enero, reguladora de la responsabilidad penal de los menores.
-  - norma_id: norm-es-lo-1-1996
-    titulo_origen: Título V
-    capitulo_origen: Capítulo II. De la certificación negativa del Registro Central
-      de Delincuentes Sexuales y de Trata de Seres Humanos.
-    articulos_origen:
-    - D. Final decimoquinta. Modificación de la Ley 15/2015, de 2 de julio, de la
-      Jurisdicción Voluntaria.
   fundamentado_en:
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - Art. 14 bis
-    articulos_destino:
-    - Art. 149
-    disposiciones_destino:
-    - D. Final decimoctava
   - norma_id: norm-es-l-39-2015
     articulos_origen:
     - Art. 14 bis
@@ -272,12 +162,6 @@ relaciones:
     - Art. 33
     articulos_destino:
     - Art. 83
-  - norma_id: norm-es-lo-3-2018
-    titulo_origen: Título III
-    capitulo_origen: Capítulo XII. De la Agencia Española de Protección de Datos artículo
-      52 de la Agencia Española de Protección de Datos.
-    articulos_destino:
-    - Art. 47
   - norma_id: norm-es-lo-1-2004
     titulo_origen: Título V
     capitulo_origen: Capítulo II. De la certificación negativa del Registro Central
@@ -289,27 +173,6 @@ relaciones:
     - Art. 14
     - Art. 18
     - Art. 20
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título V
-    capitulo_origen: Capítulo II. De la certificación negativa del Registro Central
-      de Delincuentes Sexuales y de Trata de Seres Humanos.
-    articulos_origen:
-    - D. Final quinta. Modificación de la Ley 34/1988, de 11 de noviembre, General
-      de Publicidad.
-    articulos_destino:
-    - Art. 14
-    - Art. 18
-    - Art. 20
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título V
-    capitulo_origen: Capítulo II. De la certificación negativa del Registro Central
-      de Delincuentes Sexuales y de Trata de Seres Humanos.
-    articulos_origen:
-    - D. Final decimoquinta. Modificación de la Ley 15/2015, de 2 de julio, de la
-      Jurisdicción Voluntaria.
-    titulo_destino: Título III
-    articulos_destino:
-    - Art. 149
   - norma_id: norm-es-1995-25444
   - norma_id: norm-es-2010-12201
   - norma_id: norm-es-2015-8222
@@ -322,14 +185,9 @@ relaciones:
   fundamento_de:
   - norma_id: norm-es-2026-2622
   - norma_id: norm-es-lo-10-2022
-  - norma_id: norm-mad-d-32-2019
-  desarrollado_por:
-  - norma_id: norm-mad-d-32-2019
   fundamentos_derecho:
   - norma_id: norm-es-ce-1978
   articulos:
-  - norma_id: '15'
-  - norma_id: '39'
   - norma_id: norm-es-1995-25444
   - norma_id: norm-es-2015-8222
   - norma_id: norm-es-2015-8470
@@ -343,14 +201,12 @@ relaciones:
   - norma_id: norm-es-2010-12201
   - norma_id: norm-es-lo-1-2004
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-can-l-16-2003
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2015-8470
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
 - norma_id: norm-es-1995-25444
 - norma_id: norm-es-lo-1-1996
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-5-2000
 - norma_id: norm-es-2015-8222
 - norma_id: norm-es-lo-3-2018
@@ -536,7 +392,7 @@ facilitar la labor de los servicios sociales en casos de urgencia. Por último, 
 
 La reforma operada en la citada [Ley Orgánica 1/1996](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md), de 15 de enero, se completa con la introducción de los artículos 20 ter a 20 quinquies a fin de regular las condiciones y el procedimiento aplicable a las solicitudes de acogimiento transfronterizo de menores procedentes de un Estado miembro de la Unión Europea o de un Estado parte del Convenio de La Haya de 1996. La Autoridad Central Española debe garantizar el cumplimiento en estos casos de los derechos del niño y asegurarse que la medida de protección que se pretende ejecutar en España proteja su interés superior. También se regula el procedimiento para la transmisión de las solicitudes de acogimiento transfronterizo desde España a otro Estado miembro de la Unión Europea, conforme a los Reglamentos (CE) n.º 2201/2003 del Consejo, de 27 de noviembre de 2003, relativo a la competencia, el reconocimiento y la ejecución de resoluciones judiciales en materia matrimonial y de responsabilidad parental, por el que se deroga el Reglamento (CE) n.º 1347/2000 y (UE) 2019/1111 del Consejo, de 25 de junio de 2019, relativo a la competencia, el reconocimiento y la ejecución de resoluciones en materia matrimonial y de responsabilidad parental, y sobre la sustracción internacional de menores, o a un Estado parte del citado Convenio de La Haya de 1996. De este modo, se da cumplimiento no solo a las obligaciones derivadas de Convenios internacionales, sino que se adecúa la nueva redacción a los últimos criterios jurisprudenciales tanto del Tribunal Constitucional en la sentencia del Pleno 64/2019, de 9 de mayo de 2019, como del Tribunal Europeo de Derechos Humanos en la sentencia de 11 de octubre de 2016. La disposición final novena modifica los artículos 779 y 780 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, para fijar un plazo máximo de tres meses, desde su iniciación, en los procedimientos en los que se sustancie la oposición a las resoluciones administrativas en materia de protección de menores. Además, se prevé que las personas menores de edad podrán elegir, ellos mismos, a sus defensores, se reducen los plazos del procedimiento, y se contempla la posibilidad de que se adopten medidas cautelares.
 
-La disposición final décima modifica el artículo 1 de la [Ley Orgánica 1/2004](LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género, para hacer constar que la violencia de género a que se refiere dicha ley también comprende la violencia que con el objetivo de causar perjuicio o daño a las mujeres se ejerza sobre sus familiares o allegados menores de edad.
+La disposición final décima modifica el artículo 1 de la [Ley Orgánica 1/2004](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género, para hacer constar que la violencia de género a que se refiere dicha ley también comprende la violencia que con el objetivo de causar perjuicio o daño a las mujeres se ejerza sobre sus familiares o allegados menores de edad.
 
 La disposición final undécima modifica el artículo 4 de la [Ley Orgánica 5/2000](../01_marco_normativo_general_y_organico/LO5_2000_reguladora_responsabilidad_penal_menores.md), de 12 de enero, reguladora de la responsabilidad penal de los menores, referido a los derechos de las víctimas de los delitos cometidos por personas menores de edad, a fin de configurar nuevos derechos de las víctimas de delitos de violencia de género cuando el autor de los hechos sea una persona menor de dieciocho años, adaptando lo previsto en el artículo al artículo 7.3 de la Ley 4/2015, de 27 de abril, del Estatuto de la víctima del delito.
 
@@ -1090,7 +946,7 @@ Entre las actividades y publicaciones anuales del Consejo de Universidades se pr
 
 #### Artículo 39. Comisión frente a la violencia en los niños, niñas y adolescentes.
 
-1. De acuerdo con lo previsto en el artículo 74 de la [Ley 16/2003](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/L16_2003_prevencion_proteccion_integral_mujeres_contra_violencia.md), de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud, el Consejo Interterritorial del Sistema Nacional de Salud acordará en el plazo de un año a contar desde la entrada en vigor de esta ley, la creación de una Comisión frente a la violencia en los niños, niñas y adolescentes. Dicha Comisión contará con expertos de los Institutos de Medicina Legal y Ciencias Forenses designados por el Ministerio de Justicia, junto con expertos de las profesiones sanitarias implicadas en la prevención, valoración y tratamiento de las víctimas de violencia contra los niños, niñas y adolescentes.
+1. De acuerdo con lo previsto en el artículo 74 de la Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud, el Consejo Interterritorial del Sistema Nacional de Salud acordará en el plazo de un año a contar desde la entrada en vigor de esta ley, la creación de una Comisión frente a la violencia en los niños, niñas y adolescentes. Dicha Comisión contará con expertos de los Institutos de Medicina Legal y Ciencias Forenses designados por el Ministerio de Justicia, junto con expertos de las profesiones sanitarias implicadas en la prevención, valoración y tratamiento de las víctimas de violencia contra los niños, niñas y adolescentes.
 
 2. La Comisión frente a la violencia en los niños, niñas y adolescentes apoyará y orientará la planificación de las medidas con incidencia sanitaria contempladas en la ley, y elaborará en el plazo de seis meses desde su constitución un protocolo común de actuación sanitaria, que evalúe y proponga las medidas necesarias para la correcta aplicación de la ley y cualesquiera otras medidas que se estimen precisas para que el sector sanitario contribuya a la erradicación de la violencia sobre la infancia y la adolescencia. Dicho protocolo establecerá los procedimientos de comunicación de las sospechas o evidencias de casos de violencia sobre la infancia y la adolescencia a los servicios sociales correspondientes, así como la colaboración con el Juzgado de Guardia, las Fuerzas y Cuerpos de Seguridad, la entidad pública de protección a la infancia y el Ministerio Fiscal. Para la redacción del mencionado protocolo se procurará contar con la participación de otras administraciones públicas, instituciones y profesionales de los diferentes sectores implicados en la prevención, detección precoz, protección y reparación de la violencia sobre la infancia y la adolescencia.
 
@@ -1686,7 +1542,7 @@ Se modifica el párrafo a) del artículo 3 de la Ley 34/1988, de 11 de noviembre
 
 Asimismo, se entenderá incluida en la previsión anterior cualquier forma de publicidad que coadyuve a generar violencia o discriminación en cualquiera de sus manifestaciones sobre las personas menores de edad, o fomente estereotipos de carácter sexista, racista, estético o de carácter homofóbico o transfóbico o por razones de discapacidad.»
 
-#### Disposición final sexta. Modificación de la [Ley Orgánica 10/1995](../01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md), de 23 de noviembre, del Código Penal.
+#### Disposición final sexta. Modificación de la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal.
 
 Se modifica la [Ley Orgánica 10/1995](../01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md), de 23 de noviembre, del Código Penal, que queda redactada en los siguientes términos:
 
@@ -1960,7 +1816,7 @@ A los efectos de la concesión del beneficio de justicia gratuita, la condición
 
 En los distintos procesos que puedan iniciarse como consecuencia de la condición de víctima de los delitos a que se refiere esta letra y, en especial, en los de violencia de género, deberá ser el mismo abogado el que asista a aquella, siempre que con ello se garantice debidamente su derecho de defensa.»
 
-#### Disposición final octava. Modificación de la [Ley Orgánica 1/1996](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md), de 15 de enero, de Protección Jurídica del Menor, de modificación parcial del Código Civil y de la Ley de Enjuiciamiento Civil.
+#### Disposición final octava. Modificación de la Ley Orgánica 1/1996, de 15 de enero, de Protección Jurídica del Menor, de modificación parcial del Código Civil y de la Ley de Enjuiciamiento Civil.
 
 La [Ley Orgánica 1/1996](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md), de 15 de enero, de Protección Jurídica del Menor, de modificación parcial del Código Civil y de la Ley de Enjuiciamiento Civil, queda modificada en los siguientes términos:
 
@@ -2232,7 +2088,7 @@ Acordada la acumulación, se procederá según dispone el artículo 84, con la e
 
 Contra el auto que deniegue la acumulación podrán interponerse los recursos de reposición y apelación sin efectos suspensivos. Contra el auto que acuerde la acumulación no se dará recurso alguno.»
 
-#### Disposición final décima. Modificación de la [Ley Orgánica 1/2004](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
+#### Disposición final décima. Modificación de la Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
 
 La [Ley Orgánica 1/2004](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género queda modificada en los siguientes términos:
 
@@ -2240,7 +2096,7 @@ Se añade un apartado nuevo 4 al artículo 1, con la siguiente redacción:
 
 «4. La violencia de género a que se refiere esta Ley también comprende la violencia que con el objetivo de causar perjuicio o daño a las mujeres se ejerza sobre sus familiares o allegados menores de edad por parte de las personas indicadas en el apartado primero.»
 
-#### Disposición final undécima. Modificación de la [Ley Orgánica 5/2000](../01_marco_normativo_general_y_organico/LO5_2000_reguladora_responsabilidad_penal_menores.md), de 12 de enero, reguladora de la responsabilidad penal de los menores.
+#### Disposición final undécima. Modificación de la Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores.
 
 Se modifica la [Ley Orgánica 5/2000](../01_marco_normativo_general_y_organico/LO5_2000_reguladora_responsabilidad_penal_menores.md), de 12 de enero, reguladora de la responsabilidad penal de los menores, que queda redactado en los siguientes términos:
 
@@ -2430,88 +2286,77 @@ PEDRO SÁNCHEZ PÉREZ-CASTEJÓN
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-1995-25444**](../01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2015-8222**](../01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
-- **Fundamentado en**: [**BOE-A-2015-8470**](../01_marco_normativo_general_y_organico/L26_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- **Fundamentado en**: [**LO1_1996 Proteccion Juridica del Menor**](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
-- **Fundamentado en**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
-- **Fundamentado en**: [**LO5_2000 Responsabilidad Penal de los Menores**](../01_marco_normativo_general_y_organico/LO5_2000_reguladora_responsabilidad_penal_menores.md)
-- **Fundamento de**: [**BOE-A-2026-2622**](../04_organizacion_escolar_y_funcionamiento/RD68_2026_regula_inspeccion_educativa.md)
-- **Fundamento de**: [**LO10_2022 Garantia Integral de la Libertad Sexual**](./LO10_2022_garantia_integral_libertad_sexual.md)
-- **Fundamento de**: [**Resolucion BOC 26**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R16_6_2026_ordena_publicacion_protocolo_general_actuacion_entre.md)
-- **Fundamento de**: [**Resolucion BOC 135**](../../autonómica/canarias/08_personal_docente/R15_2_2024_determina_procedimiento_acceso_listas_empleo_abiertas.md)
-- **Fundamento de**: [**Resolucion BOC 125**](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/R19_2_2025_establece_protocolo_actuacion_ante_situaciones_acoso.md)
-- **Fundamento de**: [**L16_2003 Prevencion y Proteccion de Mujeres contra la Violencia de Genero**](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/L16_2003_prevencion_proteccion_integral_mujeres_contra_violencia.md)
-- **Fundamento de**: [**Resolucion BOC 126**](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/R21_6_2018_dictan_instrucciones_organizacion_funcionamiento_dirigidas_centros.md)
-- **Fundamento de**: [**D114_2011 Decreto de Convivencia Escolar**](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
-- **Desarrollado por**: [**Resolucion BOC 125**](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/R19_2_2025_establece_protocolo_actuacion_ante_situaciones_acoso.md)
-- **Desarrollado por**: [**Resolucion BOC 96**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/Rsn_de2026_convoca_sistema_libre_designacion_provision.md)
-- **Desarrollado por**: [**L16_2003 Prevencion y Proteccion de Mujeres contra la Violencia de Genero**](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/L16_2003_prevencion_proteccion_integral_mujeres_contra_violencia.md)
-- **Desarrollado por**: [**Resolucion BOC 126**](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/R21_6_2018_dictan_instrucciones_organizacion_funcionamiento_dirigidas_centros.md)
-- **Desarrollado por**: [**D114_2011 Decreto de Convivencia Escolar**](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
+- **Fundamentado en**: **BOE-A-1995-25444**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2015-8222**
+- **Fundamentado en**: **BOE-A-2015-8470**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **CE_1978 Constitucion Espanola**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamentado en**: **L40_2015 Regimen Juridico del Sector Publico**
+- **Fundamentado en**: **LO1_1996 Proteccion Juridica del Menor**
+- **Fundamentado en**: **LO1_2004 Proteccion Integral contra la Violencia de Genero**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **LO3_2018 Proteccion de Datos Personales (LOPDGDD)**
+- **Fundamentado en**: **LO5_2000 Responsabilidad Penal de los Menores**
+- **Fundamento de**: **BOE-A-2026-2622**
+- **Fundamento de**: **LO10_2022 Garantia Integral de la Libertad Sexual**
+- **Fundamento de**: **Resolucion BOC 26**
+- **Fundamento de**: **Resolucion BOC 135**
+- **Fundamento de**: **Resolucion BOC 125**
+- **Fundamento de**: **L16_2003 Prevencion y Proteccion de Mujeres contra la Violencia de Genero**
+- **Fundamento de**: **Resolucion BOC 126**
+- **Fundamento de**: **D114_2011 Decreto de Convivencia Escolar**
+- **Desarrollado por**: **Resolucion BOC 125**
+- **Desarrollado por**: **Resolucion BOC 96**
+- **Desarrollado por**: **L16_2003 Prevencion y Proteccion de Mujeres contra la Violencia de Genero**
+- **Desarrollado por**: **Resolucion BOC 126**
+- **Desarrollado por**: **D114_2011 Decreto de Convivencia Escolar**
 
 ### Fundamentos de Derecho
 
-- [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- [**L16_2003 Prevencion y Proteccion de Mujeres contra la Violencia de Genero**](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/L16_2003_prevencion_proteccion_integral_mujeres_contra_violencia.md)
-- [**BOE-A-1995-25444**](../01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md)
-- [**BOE-A-2015-8222**](../01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
-- [**BOE-A-2015-8470**](../01_marco_normativo_general_y_organico/L26_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
-- [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- [**LO1_1996 Proteccion Juridica del Menor**](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
-- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**LO5_2000 Responsabilidad Penal de los Menores**](../01_marco_normativo_general_y_organico/LO5_2000_reguladora_responsabilidad_penal_menores.md)
-- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
-- [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- **CE_1978 Constitucion Espanola**
+- **L16_2003 Prevencion y Proteccion de Mujeres contra la Violencia de Genero**
+- **BOE-A-1995-25444**
+- **BOE-A-2015-8222**
+- **BOE-A-2015-8470**
+- **L39_2015 Procedimiento Administrativo Comun**
+- **L40_2015 Regimen Juridico del Sector Publico**
+- **LO1_1996 Proteccion Juridica del Menor**
+- **LO2_2006 Ley Organica de Educacion**
+- **LO5_2000 Responsabilidad Penal de los Menores**
+- **LO3_2018 Proteccion de Datos Personales (LOPDGDD)**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
+- **LO1_2004 Proteccion Integral contra la Violencia de Genero**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
+### Relaciones Directas
+- **Cita**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Cita**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- **Cita**: [**BOE-A-1995-25444**](../01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md)
+- **Cita**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- **Cita**: [**LO5_2000 Responsabilidad Penal de los Menores**](../01_marco_normativo_general_y_organico/LO5_2000_reguladora_responsabilidad_penal_menores.md)
 - **Desarrolla**: [**BOE-A-2015-8470**](../01_marco_normativo_general_y_organico/L26_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
 - **Desarrolla**: [**LO1_1996 Proteccion Juridica del Menor**](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
 - **Desarrolla**: [**BOE-A-2015-8222**](../01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Capítulo IV, Art. 124)
-- **Desarrolla**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Capítulo IV, Art. 124)
-- **Desarrolla**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Capítulo IV, Art. 124)
-- **Modifica**: [**BOE-A-1995-25444**](../01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md) (D. Final sexta)
-- **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md) (D. Final octava)
-- **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md) (Art. 20 ter, Art. 779, Art. 780, D. Final novena) desde *(Art. 14 bis)*
-- **Modifica**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md) (Art. 1) desde *(Art. 14 bis)*
-- **Modifica**: [**LO5_2000 Responsabilidad Penal de los Menores**](../01_marco_normativo_general_y_organico/LO5_2000_reguladora_responsabilidad_penal_menores.md) (Art. 4, Art. 7) desde *(Art. 14 bis)*
-- **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md) (Art. 2) desde *(Título Preliminar, Art. 4)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 124) desde *(Título III, Capítulo IV. Del ámbito educativo artículo 30 Principios. El sistema educativo debe regirse por el respeto mutuo de todos los miembros de la comunidad educativa y debe fomentar una educación accesible, igualitaria, inclusiva y de calidad que permita el desarrollo pleno de los niños, niñas y adolescentes y su participación en una escuela segura y libre de violencia, en la que se garantice el respeto, la igualdad y la promoción de todos sus derechos fundamentales y libertades públicas, empleando métodos pacíficos de comunicación, negociación y resolución de conflictos.)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 124) desde *(Título III, Capítulo IV. Del ámbito educativo artículo 30 Principios. El sistema educativo debe regirse por el respeto mutuo de todos los miembros de la comunidad educativa y debe fomentar una educación accesible, igualitaria, inclusiva y de calidad que permita el desarrollo pleno de los niños, niñas y adolescentes y su participación en una escuela segura y libre de violencia, en la que se garantice el respeto, la igualdad y la promoción de todos sus derechos fundamentales y libertades públicas, empleando métodos pacíficos de comunicación, negociación y resolución de conflictos.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 124) desde *(Título III, Capítulo IV. Del ámbito educativo artículo 30 Principios. El sistema educativo debe regirse por el respeto mutuo de todos los miembros de la comunidad educativa y debe fomentar una educación accesible, igualitaria, inclusiva y de calidad que permita el desarrollo pleno de los niños, niñas y adolescentes y su participación en una escuela segura y libre de violencia, en la que se garantice el respeto, la igualdad y la promoción de todos sus derechos fundamentales y libertades públicas, empleando métodos pacíficos de comunicación, negociación y resolución de conflictos.)*
-- **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md) (Art. 22 ter) desde *(Título III, Capítulo VII. Del ámbito de los servicios sociales., Art. 44)*
-- **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md) (Título II, Capítulo IV, Art. 778 bis) desde *(Título IV, Art. 53)*
-- **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md) (Art. 20) desde *(Título V, Capítulo II. De la certificación negativa del Registro Central de Delincuentes Sexuales y de Trata de Seres Humanos., D. Adicional novena. Seguridad Social de las personas acogedoras especializadas de dedicación exclusiva.)*
-- **Modifica**: [**BOE-A-1995-25444**](../01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md) (D. Final sexta) desde *(Título V, Capítulo II. De la certificación negativa del Registro Central de Delincuentes Sexuales y de Trata de Seres Humanos., D. Final sexta. Modificación de la [Ley Orgánica 10/1995](../01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md), de 23 de noviembre, del Código Penal.)*
-- **Modifica**: [**BOE-A-1995-25444**](../01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md) desde *(Título V, Capítulo II. De la certificación negativa del Registro Central de Delincuentes Sexuales y de Trata de Seres Humanos., D. Final sexta. Modificación de la [Ley Orgánica 10/1995](../01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md), de 23 de noviembre, del Código Penal.)*
-- **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md) (D. Final octava) desde *(Título V, Capítulo II. De la certificación negativa del Registro Central de Delincuentes Sexuales y de Trata de Seres Humanos., D. Final octava. Modificación de la [Ley Orgánica 1/1996](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md), de 15 de enero, de Protección Jurídica del Menor, de modificación parcial del Código Civil y de la Ley de Enjuiciamiento Civil.)*
-- **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md) desde *(Título V, Capítulo II. De la certificación negativa del Registro Central de Delincuentes Sexuales y de Trata de Seres Humanos., D. Final octava. Modificación de la [Ley Orgánica 1/1996](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md), de 15 de enero, de Protección Jurídica del Menor, de modificación parcial del Código Civil y de la Ley de Enjuiciamiento Civil.)*
-- **Modifica**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md) desde *(Título V, Capítulo II. De la certificación negativa del Registro Central de Delincuentes Sexuales y de Trata de Seres Humanos., D. Final décima. Modificación de la [Ley Orgánica 1/2004](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.)*
-- **Modifica**: [**LO5_2000 Responsabilidad Penal de los Menores**](../01_marco_normativo_general_y_organico/LO5_2000_reguladora_responsabilidad_penal_menores.md) desde *(Título V, Capítulo II. De la certificación negativa del Registro Central de Delincuentes Sexuales y de Trata de Seres Humanos., D. Final undécima. Modificación de la [Ley Orgánica 5/2000](../01_marco_normativo_general_y_organico/LO5_2000_reguladora_responsabilidad_penal_menores.md), de 12 de enero, reguladora de la responsabilidad penal de los menores.)*
-- **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md) desde *(Título V, Capítulo II. De la certificación negativa del Registro Central de Delincuentes Sexuales y de Trata de Seres Humanos., D. Final decimoquinta. Modificación de la Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, D. Final decimoctava) desde *(Art. 14 bis)*
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 129, Art. 19, Art. 26) desde *(Art. 14 bis)*
-- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Art. 147) desde *(Título Preliminar, Art. 7)*
-- **Fundamentado en**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md) (Art. 83) desde *(Título III, Capítulo IV. Del ámbito educativo artículo 30 Principios. El sistema educativo debe regirse por el respeto mutuo de todos los miembros de la comunidad educativa y debe fomentar una educación accesible, igualitaria, inclusiva y de calidad que permita el desarrollo pleno de los niños, niñas y adolescentes y su participación en una escuela segura y libre de violencia, en la que se garantice el respeto, la igualdad y la promoción de todos sus derechos fundamentales y libertades públicas, empleando métodos pacíficos de comunicación, negociación y resolución de conflictos., Art. 33)*
-- **Fundamentado en**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md) (Art. 47) desde *(Título III, Capítulo XII. De la Agencia Española de Protección de Datos artículo 52 de la Agencia Española de Protección de Datos.)*
-- **Fundamentado en**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md) (Art. 14, Art. 18, Art. 20) desde *(Título V, Capítulo II. De la certificación negativa del Registro Central de Delincuentes Sexuales y de Trata de Seres Humanos., D. Final quinta. Modificación de la Ley 34/1988, de 11 de noviembre, General de Publicidad.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 14, Art. 18, Art. 20) desde *(Título V, Capítulo II. De la certificación negativa del Registro Central de Delincuentes Sexuales y de Trata de Seres Humanos., D. Final quinta. Modificación de la Ley 34/1988, de 11 de noviembre, General de Publicidad.)*
-- **Fundamentado en**: `norm-es-c-1978` (Título III, Art. 149) desde *(Título V, Capítulo II. De la certificación negativa del Registro Central de Delincuentes Sexuales y de Trata de Seres Humanos., D. Final decimoquinta. Modificación de la Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.)*
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Modifica**: [**BOE-A-1995-25444**](../01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md)
+- **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+- **Modifica**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- **Modifica**: [**LO5_2000 Responsabilidad Penal de los Menores**](../01_marco_normativo_general_y_organico/LO5_2000_reguladora_responsabilidad_penal_menores.md)
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Fundamentado en**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- **Fundamentado en**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
 - **Fundamentado en**: [**BOE-A-1995-25444**](../01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md)
 - **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**BOE-A-2015-8222**](../01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
@@ -2523,11 +2368,31 @@ PEDRO SÁNCHEZ PÉREZ-CASTEJÓN
 - **Fundamentado en**: [**LO5_2000 Responsabilidad Penal de los Menores**](../01_marco_normativo_general_y_organico/LO5_2000_reguladora_responsabilidad_penal_menores.md)
 - **Fundamento de**: [**BOE-A-2026-2622**](../04_organizacion_escolar_y_funcionamiento/RD68_2026_regula_inspeccion_educativa.md)
 - **Fundamento de**: [**LO10_2022 Garantia Integral de la Libertad Sexual**](./LO10_2022_garantia_integral_libertad_sexual.md)
-- **Fundamento de**: `norm-mad-d-32-2019`
-- **Cita a**: `norm-es-c-1978` (Art. 39)
-- **Cita a**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Art. 141) desde *(Título Preliminar, Art. 6)*
-- **Cita a**: `norm-es-c-1978` desde *(Título III, Capítulo VI. Del ámbito sanitario., Art. 39)*
-- **Cita a**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md) (Art. 84) desde *(Título III, Capítulo VIII. De las nuevas tecnologías., Art. 45)*
-- **Cita a**: [**BOE-A-1995-25444**](../01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md) (Título VIII) desde *(Título V, Capítulo II. De la certificación negativa del Registro Central de Delincuentes Sexuales y de Trata de Seres Humanos., Art. 57)*
-- **Cita a**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md) (Art. 1) desde *(Título V, Capítulo II. De la certificación negativa del Registro Central de Delincuentes Sexuales y de Trata de Seres Humanos., Art. 14 bis)*
-- **Cita a**: [**LO5_2000 Responsabilidad Penal de los Menores**](../01_marco_normativo_general_y_organico/LO5_2000_reguladora_responsabilidad_penal_menores.md) (Art. 3) desde *(Título V, Capítulo II. De la certificación negativa del Registro Central de Delincuentes Sexuales y de Trata de Seres Humanos., Art. 17 bis)*
+- **Fundamentos derecho**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Articulos**: [**BOE-A-1995-25444**](../01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md)
+- **Articulos**: [**BOE-A-2015-8222**](../01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
+- **Articulos**: [**BOE-A-2015-8470**](../01_marco_normativo_general_y_organico/L26_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
+- **Articulos**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Articulos**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Articulos**: [**LO1_1996 Proteccion Juridica del Menor**](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**LO5_2000 Responsabilidad Penal de los Menores**](../01_marco_normativo_general_y_organico/LO5_2000_reguladora_responsabilidad_penal_menores.md)
+- **Articulos**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- **Articulos**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2015-8470**](../01_marco_normativo_general_y_organico/L26_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**BOE-A-1995-25444**](../01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md)
+- [**LO1_1996 Proteccion Juridica del Menor**](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+- [**LO5_2000 Responsabilidad Penal de los Menores**](../01_marco_normativo_general_y_organico/LO5_2000_reguladora_responsabilidad_penal_menores.md)
+- [**BOE-A-2015-8222**](../01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+

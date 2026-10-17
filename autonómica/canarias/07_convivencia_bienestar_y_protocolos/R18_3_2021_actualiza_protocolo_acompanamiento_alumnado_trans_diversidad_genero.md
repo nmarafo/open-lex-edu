@@ -24,9 +24,9 @@ tags:
 - protocolos-educativos
 relaciones:
   fundamentado_en:
-  - norm-can-l-2-2021
-  - norm-es-lo-2-2006
-  - norm-can-l-6-2014
+  - norma_id: norm-can-l-2-2021
+  - norma_id: norm-es-lo-2-2006
+  - norma_id: norm-can-l-6-2014
 fuente_pdf_oficial: https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/_galerias/descargas/normativa-internas/resolucion-575-actualizacion-protocolo-trans-18-marzo.pdf
 fundamentos_derecho:
 - norma_id: norm-can-l-1-1997
@@ -918,3 +918,20 @@ GREGORIO JOSE CABRERA DENIZ - DIRECTOR/A GENERAL Fecha: 18/03/2021 - 13:28:44
 En la dirección https://sede.gobcan.es/sede/verifica_doc?codigo_nde= puede ser
 comprobada la autenticidad de esta copia, mediante el número de documento
 electrónico siguiente: 0LbyYrvzw9uTZVFQ4Szae64fZNstM5FCd
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**L2/2021**](./L2_2021_igualdad_social_no_discriminacion_identidad_expresion_genero_canarias.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+
+### Fundamentos de Derecho
+- [**L1_1997 Ley de Atencion Integral a los Menores de Canarias**](../01_marco_normativo_general_y_organico/L1_1997_atencion_integral_menores.md)
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**Orden Admisión 2007**](../05_alumnado_y_servicios_escolares/O27_3_2007_desarrolla_procedimiento_admision_alumnado_ensenanzas_no_universitarias.md)
+- [**D114_2011 Decreto de Convivencia Escolar**](./D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
+- [**LO1_1996 Proteccion Juridica del Menor**](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+

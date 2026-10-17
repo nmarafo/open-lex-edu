@@ -35,15 +35,13 @@ tags:
 - curso 2026-2027
 relaciones:
   fundamenta_en:
-  - norm-can-lo-2-2006
-  - norm-can-l-6-2014
+  - norma_id: norm-can-l-6-2014
 fundamentos_derecho:
 - norma_id: norm-can-l-6-2014
 - norma_id: norm-can-d-112-2011
 - norma_id: norm-can-res-boc-2024-230-25
 - norma_id: norm-can-d-81-2010
 - norma_id: norm-can-o-2013-10-09
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-rd-659-2023
@@ -105,7 +103,7 @@ Orientación Profesional y Red de Calidad— en centros educativos no universita
 Formación Profesional sostenidos con fondos públicos de la Comunidad Autónoma de Canarias durante el 
 curso 2025-2026. 
  FUNDAMENTOS DE DERECHO
-Primero.- La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md),  
+Primero.- La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),  
 de 3 de mayo, de Educación, expresa en el preámbulo que los tres principios fundamentales que presiden  
 la Ley son la educación de calidad, el esfuerzo compartido y el compromiso con los objetivos educativos  
 planteados por la Unión Europea, además establece entre los principios de la educación el fomento y la  
@@ -143,7 +141,7 @@ Formación Profesional. Finalmente.  La Evaluación y calidad del sistema de For
 Título X al plantear en su  artículo 110.1 que una evaluación de la calidad del Sistema de Formación  
 Profesional debe llevarse a cabo con arreglo a los indicadores establecidos en el Marco Europeo de  
 Garantía de la Calidad de la Formación Profesional (EQAVET).
-Quinto.- El [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de  
+Quinto.- El [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de  
 Formación  Profesional  en  su  artículo  166,  apartado  1,  que  regula  las  funciones,  perfiles  o  equipos 
 docentes  en  los  centros  del  sistema  de  Formación  Profesional  indica  que  ”Las  administraciones  
 promoverán,  de  acuerdo  con  su  planificación  y  en  los  términos  que  ellas  establezcan,  la  presencia 
@@ -246,7 +244,7 @@ Segundo. Ámbito de aplicación.
 Las Redes de las Enseñanzas Profesionales se despliegan en los centros educativos no universitarios  
 sostenidos con fondos públicos de la Comunidad Autónoma de Canarias que imparten enseñanzas de   
 formación profesional y enseñanzas de régimen especial. 
-De conformidad con lo establecido en el artículo 166 del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), las redes de innovación,  
+De conformidad con lo establecido en el artículo 166 del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), las redes de innovación,  
 emprendimiento, y de información y orientación profesional constituyen un elemento obligatorio para  
 todos los centros de formación profesional, en virtud de las funciones y perfiles docentes definidos en la  
 citada norma. 
@@ -667,3 +665,22 @@ Fecha: 31/07/2026 - 10:21:21
 Fecha: 30/07/2026 - 15:30:28
 Este documento ha sido registrado electrónicamente:
 RESOLUCION - Nº: 5020 / 2026 - Tomo: 1 - Libro: 289 - Fecha: 31/07/2026 11:01:19 Fecha: 31/07/2026 - 11:01:19
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamenta en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+
+### Fundamentos de Derecho
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**D112_2011 Centros Integrados de Formacion Profesional CIFP**](../02_gestion_y_administracion_centros/D112_2011_regulan_centros_integrados_formacion_profesional_canarias.md)
+- [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

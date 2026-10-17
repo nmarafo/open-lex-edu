@@ -34,107 +34,11 @@ relaciones:
     capitulo_origen: Capítulo V. de la Ley 31/1995, de 8 de noviembre, de Prevención
       de Riesgos Laborales.
     capitulo_destino: Capítulo V
-  - norma_id: norm-es-l-31-1995
-    capitulo_origen: Capítulo V. de la Ley 31/1995, de 8 de noviembre, de Prevención
-      de Riesgos Laborales.
-    articulos_destino:
-    - Art. 33
-    - Art. 36
-  - norma_id: norm-es-l-31-1995
-    capitulo_origen: Capítulo II. Evaluación de los riesgos y planificación de la
-      actividad preventiva.
-    seccion_origen: Sección 1. ª Evaluación de los riesgos
-    articulos_origen:
-    - Art. 4
-    articulos_destino:
-    - Art. 4
-    - Art. 26
-  - norma_id: norm-es-l-31-1995
-    capitulo_origen: Capítulo III. Organización de recursos para las actividades preventivas.
-    articulos_origen:
-    - Art. 10
-    capitulo_destino: Capítulo IV
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo III. Organización de recursos para las actividades preventivas.
-    articulos_origen:
-    - Art. 16
-    articulos_destino:
-    - Art. 11
-  - norma_id: norm-es-l-31-1995
-    capitulo_origen: Capítulo III. Organización de recursos para las actividades preventivas.
-    articulos_origen:
-    - Art. 17
-    articulos_destino:
-    - Art. 22
-    - Art. 31
-  - norma_id: norm-es-l-31-1995
-    capitulo_origen: Capítulo III. Organización de recursos para las actividades preventivas.
-    articulos_origen:
-    - Art. 19
-    articulos_destino:
-    - Art. 31
-    - Art. 18
-    - Art. 20
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo III. Organización de recursos para las actividades preventivas.
-    articulos_origen:
-    - Art. 21
-    articulos_destino:
-    - Art. 15
-    - Art. 83
-  - norma_id: norm-es-l-31-1995
-    capitulo_origen: Capítulo III. Organización de recursos para las actividades preventivas.
-    articulos_origen:
-    - Art. 22 bis
-    articulos_destino:
-    - Art. 32 bis
-  - norma_id: norm-es-l-31-1995
-    capitulo_origen: Capítulo III. Organización de recursos para las actividades preventivas.
-    articulos_origen:
-    - Art. 22 bis
-    articulos_destino:
-    - Art. 14
-  - norma_id: norm-es-l-31-1995
-    capitulo_origen: Capítulo IV. Acreditación de entidades especializadas como servicios
-      de prevención ajenos a las empresas.
-    articulos_origen:
-    - Art. 25
-    articulos_destino:
-    - Art. 23
-    - Art. 31
   - norma_id: norm-es-1999-23750
     capitulo_origen: Capítulo IV. Acreditación de entidades especializadas como servicios
       de prevención ajenos a las empresas.
     articulos_origen:
     - Art. 28
-  - norma_id: norm-es-l-31-1995
-    capitulo_origen: Capítulo V. Auditorías.
-    articulos_origen:
-    - Art. 33 bis
-    articulos_destino:
-    - Art. 30
-    - Art. 5
-  - norma_id: norm-es-l-31-1995
-    capitulo_origen: Capítulo V. y al artículo 36, en cuanto al Comité de Seguridad
-      y Salud, de la Ley 31/1995, de
-    capitulo_destino: Capítulo V
-    articulos_destino:
-    - Art. 36
-  - norma_id: norm-es-l-31-1995
-    capitulo_origen: Capítulo V. y al artículo 36, en cuanto al Comité de Seguridad
-      y Salud, de la Ley 31/1995, de
-    articulos_origen:
-    - D. Adicional décima. Presencia de recursos preventivos en las obras de.
-    disposiciones_destino:
-    - D. Adicional decimocuarta
-    - D. Adicional única
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo V. y al artículo 36, en cuanto al Comité de Seguridad
-      y Salud, de la Ley 31/1995, de
-    articulos_origen:
-    - D. Transitoria primera. Constitución de servicio de prevención propio.
-    disposiciones_destino:
-    - D. Transitoria primera
   concordancia:
   - norma_id: norm-es-l-31-1995
     capitulo_origen: Capítulo V. de la Ley 31/1995, de 8 de noviembre, de Prevención
@@ -143,12 +47,6 @@ relaciones:
     - Art. 2
     articulos_destino:
     - Art. 16
-  - norma_id: norm-es-l-31-1995
-    capitulo_origen: Capítulo VI. Funciones y niveles de cualificación.
-    articulos_origen:
-    - Art. 37
-    articulos_destino:
-    - Art. 22
   fundamentado_en:
   - norma_id: norm-es-l-31-1995
     capitulo_origen: Capítulo II. Evaluación de los riesgos y planificación de la
@@ -162,34 +60,6 @@ relaciones:
     - Art. 3
     - Art. 5
     - Art. 8
-  - norma_id: norm-es-l-31-1995
-    capitulo_origen: Capítulo III. Organización de recursos para las actividades preventivas.
-    articulos_origen:
-    - Art. 16
-    articulos_destino:
-    - Art. 33
-    - Art. 39
-  - norma_id: norm-es-l-31-1995
-    capitulo_origen: Capítulo IV. Acreditación de entidades especializadas como servicios
-      de prevención ajenos a las empresas.
-    articulos_origen:
-    - Art. 25
-    articulos_destino:
-    - Art. 31
-  - norma_id: norm-es-l-31-1995
-    capitulo_origen: Capítulo V. Auditorías.
-    articulos_origen:
-    - Art. 29
-    capitulo_destino: Capítulo V
-    articulos_destino:
-    - Art. 18
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo VII. Colaboración de los servicios de prevención con
-      el Sistema Nacional de Salud.
-    articulos_origen:
-    - D. Adicional primera. Carácter básico.
-    articulos_destino:
-    - Art. 149
   desarrolla:
   - norma_id: norm-es-l-31-1995
     capitulo_origen: Capítulo III. Organización de recursos para las actividades preventivas.
@@ -197,50 +67,12 @@ relaciones:
     - Art. 19
     articulos_destino:
     - Art. 31
-  - norma_id: norm-es-l-31-1995
-    capitulo_origen: Capítulo III. Organización de recursos para las actividades preventivas.
-    articulos_origen:
-    - Art. 21
-    articulos_destino:
-    - Art. 33
-    - Art. 39
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo III. Organización de recursos para las actividades preventivas.
-    articulos_origen:
-    - Art. 21
-    articulos_destino:
-    - Art. 33
-    - Art. 39
-  - norma_id: norm-es-l-31-1995
-    capitulo_origen: Capítulo III. Organización de recursos para las actividades preventivas.
-    articulos_origen:
-    - Art. 22 bis
-    articulos_destino:
-    - Art. 32 bis
-  - norma_id: norm-es-l-31-1995
-    capitulo_origen: Capítulo VII. Colaboración de los servicios de prevención con
-      el Sistema Nacional de Salud.
-    articulos_origen:
-    - Art. 38
-    articulos_destino:
-    - Art. 10
-    - Art. 21
-  - norma_id: norm-es-l-31-1995
-    capitulo_origen: Capítulo V. y al artículo 36, en cuanto al Comité de Seguridad
-      y Salud, de la Ley 31/1995, de
-    articulos_origen:
-    - D. Adicional décima. Presencia de recursos preventivos en las obras de.
-    articulos_destino:
-    - Art. 13
-    - Art. 24
   fundamento_de:
   - norma_id: norm-es-2010-10424
   - norma_id: norm-es-2014-5591
   - norma_id: norm-es-2020-17274
   fundamentos_derecho:
   - norma_id: norm-es-l-31-1995
-  articulos:
-  - norma_id: '6'
 fundamentos_derecho:
 - norma_id: norm-es-l-31-1995
 - norma_id: norm-es-1999-23750
@@ -308,7 +140,7 @@ disposición se regula: de una parte, la acreditación por la autoridad laboral 
 
 2. Los trabajadores y sus representantes deberán contribuir a la integración de la prevención de riesgos laborales en la empresa y colaborar en la adopción y el cumplimiento de las medidas preventivas a través de la participación que se reconoce a los mismos en el
 
-### Capítulo V. de la [Ley 31/1995](./L31_1995_prevencion_riesgos_laborales.md), de 8 de noviembre, de Prevención de Riesgos Laborales.
+### Capítulo V. de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
 
 La participación a que se refiere el párrafo anterior incluye la consulta acerca de la implantación y aplicación del Plan de prevención de riesgos laborales de la empresa, la evaluación de los riesgos y la consiguiente planificación y organización preventiva en su caso, así como el acceso a la documentación correspondiente, en los términos señalados en los artículos 33 y 36 de la [Ley 31/1995](./L31_1995_prevencion_riesgos_laborales.md), de 8 de noviembre, de Prevención de Riesgos Laborales.
 
@@ -828,7 +660,7 @@ h) El personal sanitario del servicio de prevención que, en su caso, exista en 
 2. Respecto del personal civil con relación de carácter administrativo o estatutario al servicio de las Administraciones públicas, el presente Reglamento será de aplicación en los siguientes términos:
 a) Los artículos que a continuación se relacionan constituyen normas básicas en el sentido previsto en el artículo 149.1.18.ª de la Constitución: 1, excepto las referencias al
 
-### Capítulo V. y al artículo 36, en cuanto al Comité de Seguridad y Salud, de la [Ley 31/1995](./L31_1995_prevencion_riesgos_laborales.md), de
+### Capítulo V. y al artículo 36, en cuanto al Comité de Seguridad y Salud, de la Ley 31/1995, de
 
 8 de noviembre, de Prevención de Riesgos Laborales, y al capítulo III de este real decreto; 2; 3; 4, apartados 1, 2 y 3, excepto la referencia al capítulo VI; 5; 6; 7; 8; 9; 10; 12, apartados 1 y 2, excepto el párrafo a); 13, apartados 1, excepto la referencia al capítulo VI, y 2; 15, apartados 1, 2 y párrafo primero, 3 y 4; 16, apartado 2, excepto el segundo párrafo; 20, artículo 22 bis. , disposición adicional décima, disposición adicional undécima, disposición. adicional duodécima.
 b) En el ámbito de las Comunidades Autónomas y las entidades locales, las funciones que el Reglamento atribuye a las autoridades laborales y a la Inspección de Trabajo y Seguridad Social podrán ser atribuidas a órganos diferentes.
@@ -1182,36 +1014,18 @@ Las sustancias etiquetadas como H362 por el Reglamento (CE) n.º 1272/2008 del P
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md) (Art. 31) desde *(Capítulo III. Organización de recursos para las actividades preventivas., Art. 19)*
-- **Desarrolla**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md) (Art. 33, Art. 39) desde *(Capítulo III. Organización de recursos para las actividades preventivas., Art. 21)*
-- **Desarrolla**: `norm-es-c-1978` (Art. 33, Art. 39) desde *(Capítulo III. Organización de recursos para las actividades preventivas., Art. 21)*
-- **Desarrolla**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md) (Art. 32 bis) desde *(Capítulo III. Organización de recursos para las actividades preventivas., Art. 22 bis)*
-- **Desarrolla**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md) (Art. 10, Art. 21) desde *(Capítulo VII. Colaboración de los servicios de prevención con el Sistema Nacional de Salud., Art. 38)*
-- **Desarrolla**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md) (Art. 13, Art. 24) desde *(Capítulo V. y al artículo 36, en cuanto al Comité de Seguridad y Salud, de la [Ley 31/1995](./L31_1995_prevencion_riesgos_laborales.md), de, D. Adicional décima. Presencia de recursos preventivos en las obras de.)*
-- **Fundamentado en**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md) (Sección 2, Art. 23, Art. 3, Art. 5, Art. 8) desde *(Capítulo II. Evaluación de los riesgos y planificación de la actividad preventiva., Art. 7)*
-- **Fundamentado en**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md) (Art. 33, Art. 39) desde *(Capítulo III. Organización de recursos para las actividades preventivas., Art. 16)*
-- **Fundamentado en**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md) (Art. 31) desde *(Capítulo IV. Acreditación de entidades especializadas como servicios de prevención ajenos a las empresas., Art. 25)*
-- **Fundamentado en**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md) (Capítulo V, Art. 18) desde *(Capítulo V. Auditorías., Art. 29)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149) desde *(Capítulo VII. Colaboración de los servicios de prevención con el Sistema Nacional de Salud., D. Adicional primera. Carácter básico.)*
+### Relaciones Directas
+- **Cita**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md)
+- **Cita**: [**BOE-A-1999-23750**](./LO15_1999_proteccion_datos_caracter_personal.md)
+- **Concordancia**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md)
+- **Fundamentado en**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md)
+- **Desarrolla**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md)
 - **Fundamento de**: [**BOE-A-2010-10424**](../08_personal_docente/Osn_pre_regula_procedimiento_reconocimiento_control_seguimiento.md)
 - **Fundamento de**: [**BOE-A-2014-5591**](../03_ordenacion_curricular_y_ensenanzas/RD356_2014_establecen_siete_titulos_formacion_profesional_basica.md)
 - **Fundamento de**: [**BOE-A-2020-17274**](../03_ordenacion_curricular_y_ensenanzas/RD1085_2020_establecen_convalidaciones_modulos_profesionales_titulos_formacion.md)
-- **En concordancia con**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md) (Art. 16) desde *(Capítulo V. de la [Ley 31/1995](./L31_1995_prevencion_riesgos_laborales.md), de 8 de noviembre, de Prevención de Riesgos Laborales., Art. 2)*
-- **En concordancia con**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md) (Art. 22) desde *(Capítulo VI. Funciones y niveles de cualificación., Art. 37)*
-- **Cita a**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md) (Capítulo V) desde *(Capítulo V. de la [Ley 31/1995](./L31_1995_prevencion_riesgos_laborales.md), de 8 de noviembre, de Prevención de Riesgos Laborales.)*
-- **Cita a**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md) (Art. 33, Art. 36) desde *(Capítulo V. de la [Ley 31/1995](./L31_1995_prevencion_riesgos_laborales.md), de 8 de noviembre, de Prevención de Riesgos Laborales.)*
-- **Cita a**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md) (Art. 4, Art. 26) desde *(Capítulo II. Evaluación de los riesgos y planificación de la actividad preventiva., Art. 4)*
-- **Cita a**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md) (Capítulo IV) desde *(Capítulo III. Organización de recursos para las actividades preventivas., Art. 10)*
-- **Cita a**: `norm-es-c-1978` (Art. 11) desde *(Capítulo III. Organización de recursos para las actividades preventivas., Art. 16)*
-- **Cita a**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md) (Art. 22, Art. 31) desde *(Capítulo III. Organización de recursos para las actividades preventivas., Art. 17)*
-- **Cita a**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md) (Art. 31, Art. 18, Art. 20) desde *(Capítulo III. Organización de recursos para las actividades preventivas., Art. 19)*
-- **Cita a**: `norm-es-c-1978` (Art. 15, Art. 83) desde *(Capítulo III. Organización de recursos para las actividades preventivas., Art. 21)*
-- **Cita a**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md) (Art. 32 bis) desde *(Capítulo III. Organización de recursos para las actividades preventivas., Art. 22 bis)*
-- **Cita a**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md) (Art. 14) desde *(Capítulo III. Organización de recursos para las actividades preventivas., Art. 22 bis)*
-- **Cita a**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md) (Art. 23, Art. 31) desde *(Capítulo IV. Acreditación de entidades especializadas como servicios de prevención ajenos a las empresas., Art. 25)*
-- **Cita a**: [**BOE-A-1999-23750**](./LO15_1999_proteccion_datos_caracter_personal.md) desde *(Capítulo IV. Acreditación de entidades especializadas como servicios de prevención ajenos a las empresas., Art. 28)*
-- **Cita a**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md) (Art. 30, Art. 5) desde *(Capítulo V. Auditorías., Art. 33 bis)*
-- **Cita a**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md) (Capítulo V, Art. 36) desde *(Capítulo V. y al artículo 36, en cuanto al Comité de Seguridad y Salud, de la [Ley 31/1995](./L31_1995_prevencion_riesgos_laborales.md), de)*
-- **Cita a**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md) (D. Adicional decimocuarta, D. Adicional única) desde *(Capítulo V. y al artículo 36, en cuanto al Comité de Seguridad y Salud, de la [Ley 31/1995](./L31_1995_prevencion_riesgos_laborales.md), de, D. Adicional décima. Presencia de recursos preventivos en las obras de.)*
-- **Cita a**: `norm-es-c-1978` (D. Transitoria primera) desde *(Capítulo V. y al artículo 36, en cuanto al Comité de Seguridad y Salud, de la [Ley 31/1995](./L31_1995_prevencion_riesgos_laborales.md), de, D. Transitoria primera. Constitución de servicio de prevención propio.)*
+- **Fundamentos derecho**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md)
+
+### Fundamentos de Derecho
+- [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md)
+- [**BOE-A-1999-23750**](./LO15_1999_proteccion_datos_caracter_personal.md)
+

@@ -25,12 +25,12 @@ tags:
 - psicopedagogicos
 - madrid
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+relaciones: {}
 ---
 # Orden 2642/2020, de 16 de octubre, de la Consejería de Educación y Juventud, por la que se crean y regulan equipos de orientación educativa y psicopedagógica en la Comunidad de Madrid
 
@@ -42,7 +42,7 @@ Consejería de Educación y Juventud
 ORDEN 2642/2020, de 16 de octubre, de la Consejería de Educación y Juventud,
 por la que se crea el Equipo de Orientación Educativa y Psicopedagógica Espe-
 cífico de Altas Capacidades.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, en su artículo 76 establece que
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en su artículo 76 establece que
 corresponde a las Administraciones Educativas adoptar las medidas necesarias para identi-
 ficar al alumnado con altas capacidades intelectuales y valorar de forma temprana sus ne-
 cesidades. Igualmente, les corresponde adoptar planes de actuación, así como programas de
@@ -228,3 +228,15 @@ Madrid, a 16 de octubre de 2020.
 El Consejero de Educación y Juventud,
 ENRIQUE OSSORIO CRESPO
 (03/27.042/20)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

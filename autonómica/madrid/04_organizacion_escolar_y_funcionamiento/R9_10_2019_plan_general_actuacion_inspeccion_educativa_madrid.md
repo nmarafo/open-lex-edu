@@ -13,7 +13,7 @@ fecha_disposicion: '2019-10-18'
 fecha_publicacion: '2019-10-18'
 boletin: BOCM
 numero_boletin: '248'
-estado: Vigente
+estado: Derogada
 redaccion: original
 fuente_oficial: https://www.bocm.es/boletin/CM_Orden_BOCM/2019/10/18/BOCM-20191018-20.PDF
 clasificacion:
@@ -25,12 +25,15 @@ tags:
 - supervision_docente
 - madrid
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-o2414-2019-organizacion-funcionamiento-evaluacion-ensenanzas-idiomas-eoi-madrid
 - norma_id: norm-mad-d61-2019-organizacion-estructura-funcionamiento-inspeccion-educativa-madrid
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+- norma_id: norm-mad-d120-2017
+relaciones:
+  derogada_por:
+  - norma_id: norm-mad-r30-7-2026-plan-anual-actuacion-inspeccion-educativa-madrid-2026-2027
 ---
 # Resolución de 9 de octubre de 2019, de la Viceconsejería de Organización Educativa, por la que se aprueba el Plan General de Actuación de la Inspección Educativa para el curso 2019-2020
 
@@ -150,7 +153,7 @@ territoriales.
 1.
 Legislación aplicable
 1.1.
-[Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, modificada por la Ley Orgá-
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por la Ley Orgá-
 nica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa.
 1.2.
 [Decreto 61/2019](./D61_2019_organizacion_estructura_funcionamiento_inspeccion_educativa_madrid.md), de 9 de julio, del Consejo de Gobierno, por el que se regula la
@@ -1408,7 +1411,7 @@ cho y un deber de los Inspectores de Educación. La formación permanente estar�
 a la consecución de los conocimientos y técnicas relativos a sus funciones, capacidades y
 actuaciones y al desarrollo de procesos de innovación y mejora, preferentemente en hora-
 rio laboral.
-El Decreto 120/2017, de 3 de octubre, del Consejo de Gobierno, por el que se regula
+El [Decreto 120/2017](../08_personal_docente/D120_2017_formacion_permanente_dedicacion_innovacion_personal_docente_madrid.md), de 3 de octubre, del Consejo de Gobierno, por el que se regula
 la formación permanente, la dedicación y la innovación del personal docente no universi-
 tario de la Comunidad de Madrid recoge en su disposición adicional primera, que las acti-
 vidades integradas en los planes de formación y de actualización profesional de los inspec-
@@ -1500,3 +1503,19 @@ El Inspector Jefe de cada servicio territorial se reunirá, al menos, una vez al
 tre con los Inspectores componentes de su servicio para la coordinación general de las activi-
 dades, con el fin de informar del desarrollo del PGA y para evaluar el cumplimiento del PTA.
 (03/34.393/19)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Derogada por**: [Resolución de 30 de julio de 2026, de la Viceconsejería de Política y Organización Educ...](./R30_7_2026_plan_anual_actuacion_inspeccion_educativa_madrid_2026_2027.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**O2414 2019 Organizacion Funcionamiento Evaluacion Ensenanzas Idiomas Eoi Madrid**](../03_ordenacion_curricular_y_ensenanzas/O2414_2019_organizacion_funcionamiento_evaluacion_ensenanzas_idiomas_eoi_madrid.md)
+- [**Reglamento Organico De La Inspeccion Educativa De La Comunidad De Madrid**](./D61_2019_organizacion_estructura_funcionamiento_inspeccion_educativa_madrid.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**D120_2017 Formacion Permanente Dedicacion e Innovacion del Personal Docente Madrid**](../08_personal_docente/D120_2017_formacion_permanente_dedicacion_innovacion_personal_docente_madrid.md)
+

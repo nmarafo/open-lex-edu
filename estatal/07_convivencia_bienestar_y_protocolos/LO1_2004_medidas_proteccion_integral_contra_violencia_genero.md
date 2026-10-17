@@ -29,29 +29,6 @@ tags:
 - violencia-genero
 relaciones:
   cita:
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 15
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 9
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título V
-    capitulo_origen: Capítulo I. De los Juzgados de Violencia sobre la Mujer.
-    articulos_origen:
-    - Art. 52
-    articulos_destino:
-    - Art. 52
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título V
-    capitulo_origen: Capítulo I. De los Juzgados de Violencia sobre la Mujer.
-    articulos_origen:
-    - Art. 46 ter
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título V
-    capitulo_origen: Capítulo III. Normas procesales penales.
-    articulos_origen:
-    - Art. 58
   - norma_id: norm-es-lo-8-1985
     titulo_origen: Título V
     capitulo_origen: Capítulo V. Del Fiscal contra la Violencia sobre la Mujer.
@@ -60,46 +37,6 @@ relaciones:
       a la Educación.
     articulos_destino:
     - Art. 2
-  - norma_id: norm-es-lo-8-1985
-    titulo_origen: Título V
-    capitulo_origen: Capítulo V. Del Fiscal contra la Violencia sobre la Mujer.
-    articulos_origen:
-    - D. Adicional tercera. Modificación de la Ley Orgánica reguladora del Derecho
-      a la Educación.
-    articulos_destino:
-    - Art. 31
-  - norma_id: norm-es-lo-8-1985
-    titulo_origen: Título V
-    capitulo_origen: Capítulo V. Del Fiscal contra la Violencia sobre la Mujer.
-    articulos_origen:
-    - D. Adicional tercera. Modificación de la Ley Orgánica reguladora del Derecho
-      a la Educación.
-    articulos_destino:
-    - Art. 32
-  - norma_id: norm-es-lo-8-1985
-    titulo_origen: Título V
-    capitulo_origen: Capítulo V. Del Fiscal contra la Violencia sobre la Mujer.
-    articulos_origen:
-    - D. Adicional tercera. Modificación de la Ley Orgánica reguladora del Derecho
-      a la Educación.
-    articulos_destino:
-    - Art. 33
-  - norma_id: norm-es-lo-8-1985
-    titulo_origen: Título V
-    capitulo_origen: Capítulo V. Del Fiscal contra la Violencia sobre la Mujer.
-    articulos_origen:
-    - D. Adicional tercera. Modificación de la Ley Orgánica reguladora del Derecho
-      a la Educación.
-    articulos_destino:
-    - Art. 56
-  - norma_id: norm-es-lo-8-1985
-    titulo_origen: Título V
-    capitulo_origen: Capítulo V. Del Fiscal contra la Violencia sobre la Mujer.
-    articulos_origen:
-    - D. Adicional tercera. Modificación de la Ley Orgánica reguladora del Derecho
-      a la Educación.
-    articulos_destino:
-    - Art. 57
   - norma_id: norm-es-1984-17387
     titulo_origen: Título V
     capitulo_origen: Capítulo V. Del Fiscal contra la Violencia sobre la Mujer.
@@ -108,38 +45,6 @@ relaciones:
       Función Pública.
     articulos_destino:
     - Art. 1
-  - norma_id: norm-es-1984-17387
-    titulo_origen: Título V
-    capitulo_origen: Capítulo V. Del Fiscal contra la Violencia sobre la Mujer.
-    articulos_origen:
-    - D. Adicional novena. Modificación de la Ley de Medidas para la Reforma de la
-      Función Pública.
-    articulos_destino:
-    - Art. 17
-  - norma_id: norm-es-1984-17387
-    titulo_origen: Título V
-    capitulo_origen: Capítulo V. Del Fiscal contra la Violencia sobre la Mujer.
-    articulos_origen:
-    - D. Adicional novena. Modificación de la Ley de Medidas para la Reforma de la
-      Función Pública.
-    articulos_destino:
-    - Art. 20
-  - norma_id: norm-es-1984-17387
-    titulo_origen: Título V
-    capitulo_origen: Capítulo V. Del Fiscal contra la Violencia sobre la Mujer.
-    articulos_origen:
-    - D. Adicional novena. Modificación de la Ley de Medidas para la Reforma de la
-      Función Pública.
-    articulos_destino:
-    - Art. 29
-  - norma_id: norm-es-1984-17387
-    titulo_origen: Título V
-    capitulo_origen: Capítulo V. Del Fiscal contra la Violencia sobre la Mujer.
-    articulos_origen:
-    - D. Adicional novena. Modificación de la Ley de Medidas para la Reforma de la
-      Función Pública.
-    articulos_destino:
-    - Art. 30
   modifica:
   - norma_id: norm-es-1995-25444
   - norma_id: norm-es-1984-17387
@@ -149,46 +54,7 @@ relaciones:
     articulos_origen:
     - D. Adicional cuarta. Modificación de la Ley Orgánica de Ordenación General del
       Sistema Educativo.
-  - norma_id: norm-es-2001-7022
-    titulo_origen: Título V
-    capitulo_origen: Capítulo V. Del Fiscal contra la Violencia sobre la Mujer.
-    articulos_origen:
-    - D. Adicional cuarta. Modificación de la Ley Orgánica de Ordenación General del
-      Sistema Educativo.
-    articulos_destino:
-    - Art. 2
-  - norma_id: norm-es-2001-7022
-    titulo_origen: Título V
-    capitulo_origen: Capítulo V. Del Fiscal contra la Violencia sobre la Mujer.
-    articulos_origen:
-    - D. Adicional cuarta. Modificación de la Ley Orgánica de Ordenación General del
-      Sistema Educativo.
-    articulos_destino:
-    - Art. 34
   fundamentado_en:
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título V
-    capitulo_origen: Capítulo V. Del Fiscal contra la Violencia sobre la Mujer.
-    articulos_origen:
-    - D. Adicional sexta. Modificación de la Ley General de Publicidad.
-    articulos_destino:
-    - Art. 18
-    - Art. 20
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título V
-    capitulo_origen: Capítulo V. Del Fiscal contra la Violencia sobre la Mujer.
-    articulos_origen:
-    - D. Adicional novena. Modificación de la Ley de Medidas para la Reforma de la
-      Función Pública.
-    articulos_destino:
-    - Art. 149
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título V
-    capitulo_origen: Capítulo V. Del Fiscal contra la Violencia sobre la Mujer.
-    articulos_origen:
-    - D. Final segunda. Habilitación competencial.
-    articulos_destino:
-    - Art. 149
   - norma_id: norm-es-1984-17387
   - norma_id: norm-es-1995-25444
   - norma_id: norm-es-2001-7022
@@ -213,7 +79,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-ce-1978
   articulos:
-  - norma_id: '14'
   - norma_id: norm-es-1984-17387
   - norma_id: norm-es-1995-25444
   - norma_id: norm-es-2001-7022
@@ -1146,17 +1011,17 @@ Seis. Se adiciona una nueva letra m) en el artículo 57 de la [Ley Orgánica 8/1
 
 #### Disposición adicional cuarta. Modificación de la Ley Orgánica de Ordenación General del Sistema Educativo.
 
-Uno. Se modifica la letra b) del apartado 1 del artícu-lo 1 de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, que quedará redactado de la siguiente forma:
+Uno. Se modifica la letra b) del apartado 1 del artícu-lo 1 de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, que quedará redactado de la siguiente forma:
 
 «b) La formación en el respeto de los derechos y libertades fundamentales, de la igualdad entre hombres y mujeres y en el ejercicio de la tolerancia y de la libertad dentro de los principios democráticos de convivencia.»
 
-Dos. Se modifica la letra e) y se añade la letra l) en el apartado 3 del artículo 2 de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, que quedarán redactadas de la siguiente forma:
+Dos. Se modifica la letra e) y se añade la letra l) en el apartado 3 del artículo 2 de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, que quedarán redactadas de la siguiente forma:
 
 «e) El fomento de los hábitos de comportamiento democrático y las habilidades y técnica en la prevención de conflictos y en la resolución pacífica de los mismos.
 
 l) La formación para la prevención de conflictos y para la resolución pacífica de los mismos en todos los ámbitos de la vida personal, familiar y social.»
 
-Tres. Se modifica el apartado 3 del artículo 34 de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, que quedará redactada de la siguiente forma:
+Tres. Se modifica el apartado 3 del artículo 34 de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, que quedará redactada de la siguiente forma:
 
 «3. La metodología didáctica de la formación profesional específica promoverá la integración de contenidos científicos, tecnológicos y organizativos. Asimismo, favorecerá en el alumno la capacidad para aprender por sí mismo y para trabajar en equipo, así como la formación en la prevención de conflictos y para la resolución pacífica de los mismos en todos los ámbitos de la vida personal, familiar y social.»
 
@@ -4418,50 +4283,47 @@ Total nacional
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
-- **Fundamentado en**: [**BOE-A-1995-25444**](../01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md)
-- **Fundamentado en**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
-- **Fundamento de**: [**BOE-A-2010-4518**](./L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
-- **Fundamento de**: [**BOE-A-2012-9364**](../08_personal_docente/RD20_2012_real_decreto_ley_medidas_garantizar_estabilidad.md)
-- **Fundamento de**: [**BOE-A-2015-8222**](../01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
-- **Fundamento de**: [**BOE-A-2015-8470**](../01_marco_normativo_general_y_organico/L26_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
-- **Fundamento de**: [**BOE-A-2022-11589**](./L15_2022_integral_igualdad_trato_no_discriminacion.md)
-- **Fundamento de**: [**BOE-A-2024-11613**](../03_ordenacion_curricular_y_ensenanzas/L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md)
-- **Fundamento de**: [**LO10_2022 Garantia Integral de la Libertad Sexual**](./LO10_2022_garantia_integral_libertad_sexual.md)
-- **Fundamento de**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamento de**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](./LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
-- **Fundamento de**: [**O28_9_2023 Instrucciones de Organizacion y Funcionamiento de Centros**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/O28_9_2023_aprueban_instrucciones_organizacion_funcionamiento_centros_docentes.md)
-- **Desarrollado por**: [**L16_2003 Prevencion y Proteccion de Mujeres contra la Violencia de Genero**](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/L16_2003_prevencion_proteccion_integral_mujeres_contra_violencia.md)
+- **Fundamentado en**: **BOE-A-1984-17387**
+- **Fundamentado en**: **BOE-A-1995-25444**
+- **Fundamentado en**: **BOE-A-2001-7022**
+- **Fundamentado en**: **CE_1978 Constitucion Espanola**
+- **Fundamentado en**: **LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**
+- **Fundamento de**: **BOE-A-2010-4518**
+- **Fundamento de**: **BOE-A-2012-9364**
+- **Fundamento de**: **BOE-A-2015-8222**
+- **Fundamento de**: **BOE-A-2015-8470**
+- **Fundamento de**: **BOE-A-2022-11589**
+- **Fundamento de**: **BOE-A-2024-11613**
+- **Fundamento de**: **LO10_2022 Garantia Integral de la Libertad Sexual**
+- **Fundamento de**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamento de**: **LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**
+- **Fundamento de**: **O28_9_2023 Instrucciones de Organizacion y Funcionamiento de Centros**
+- **Desarrollado por**: **L16_2003 Prevencion y Proteccion de Mujeres contra la Violencia de Genero**
 
 ### Fundamentos de Derecho
 
-- [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
-- [**BOE-A-1995-25444**](../01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md)
-- [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **CE_1978 Constitucion Espanola**
+- **BOE-A-1984-17387**
+- **BOE-A-1995-25444**
+- **BOE-A-2001-7022**
+- **LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](./LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md) desde *(Título V, Capítulo V. Del Fiscal contra la Violencia sobre la Mujer., D. Final séptima. Entrada en vigor.)*
+### Relaciones Directas
+- **Cita**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Cita**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
 - **Modifica**: [**BOE-A-1995-25444**](../01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md)
 - **Modifica**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
-- **Modifica**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) desde *(Título V, Capítulo V. Del Fiscal contra la Violencia sobre la Mujer., D. Adicional cuarta. Modificación de la Ley Orgánica de Ordenación General del Sistema Educativo.)*
-- **Modifica**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) (Art. 2) desde *(Título V, Capítulo V. Del Fiscal contra la Violencia sobre la Mujer., D. Adicional cuarta. Modificación de la Ley Orgánica de Ordenación General del Sistema Educativo.)*
-- **Modifica**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) (Art. 34) desde *(Título V, Capítulo V. Del Fiscal contra la Violencia sobre la Mujer., D. Adicional cuarta. Modificación de la Ley Orgánica de Ordenación General del Sistema Educativo.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 18, Art. 20) desde *(Título V, Capítulo V. Del Fiscal contra la Violencia sobre la Mujer., D. Adicional sexta. Modificación de la Ley General de Publicidad.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149) desde *(Título V, Capítulo V. Del Fiscal contra la Violencia sobre la Mujer., D. Adicional novena. Modificación de la Ley de Medidas para la Reforma de la Función Pública.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149) desde *(Título V, Capítulo V. Del Fiscal contra la Violencia sobre la Mujer., D. Final segunda. Habilitación competencial.)*
+- **Modifica**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
 - **Fundamentado en**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
 - **Fundamentado en**: [**BOE-A-1995-25444**](../01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md)
 - **Fundamentado en**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
 - **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
 - **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Desarrolla**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](./LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
 - **Fundamento de**: [**BOE-A-2010-4518**](./L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
 - **Fundamento de**: [**BOE-A-2012-9364**](../08_personal_docente/RD20_2012_real_decreto_ley_medidas_garantizar_estabilidad.md)
 - **Fundamento de**: [**BOE-A-2015-8222**](../01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
@@ -4471,19 +4333,15 @@ Total nacional
 - **Fundamento de**: [**LO10_2022 Garantia Integral de la Libertad Sexual**](./LO10_2022_garantia_integral_libertad_sexual.md)
 - **Fundamento de**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamento de**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](./LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
-- **Cita a**: `norm-es-c-1978` (Art. 15)
-- **Cita a**: `norm-es-c-1978` (Art. 9)
-- **Cita a**: `norm-es-c-1978` (Art. 52) desde *(Título V, Capítulo I. De los Juzgados de Violencia sobre la Mujer., Art. 52)*
-- **Cita a**: `norm-es-c-1978` desde *(Título V, Capítulo I. De los Juzgados de Violencia sobre la Mujer., Art. 46 ter)*
-- **Cita a**: `norm-es-c-1978` desde *(Título V, Capítulo III. Normas procesales penales., Art. 58)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 2) desde *(Título V, Capítulo V. Del Fiscal contra la Violencia sobre la Mujer., D. Adicional tercera. Modificación de la Ley Orgánica reguladora del Derecho a la Educación.)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 31) desde *(Título V, Capítulo V. Del Fiscal contra la Violencia sobre la Mujer., D. Adicional tercera. Modificación de la Ley Orgánica reguladora del Derecho a la Educación.)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 32) desde *(Título V, Capítulo V. Del Fiscal contra la Violencia sobre la Mujer., D. Adicional tercera. Modificación de la Ley Orgánica reguladora del Derecho a la Educación.)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 33) desde *(Título V, Capítulo V. Del Fiscal contra la Violencia sobre la Mujer., D. Adicional tercera. Modificación de la Ley Orgánica reguladora del Derecho a la Educación.)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 56) desde *(Título V, Capítulo V. Del Fiscal contra la Violencia sobre la Mujer., D. Adicional tercera. Modificación de la Ley Orgánica reguladora del Derecho a la Educación.)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 57) desde *(Título V, Capítulo V. Del Fiscal contra la Violencia sobre la Mujer., D. Adicional tercera. Modificación de la Ley Orgánica reguladora del Derecho a la Educación.)*
-- **Cita a**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md) (Art. 1) desde *(Título V, Capítulo V. Del Fiscal contra la Violencia sobre la Mujer., D. Adicional novena. Modificación de la Ley de Medidas para la Reforma de la Función Pública.)*
-- **Cita a**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md) (Art. 17) desde *(Título V, Capítulo V. Del Fiscal contra la Violencia sobre la Mujer., D. Adicional novena. Modificación de la Ley de Medidas para la Reforma de la Función Pública.)*
-- **Cita a**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md) (Art. 20) desde *(Título V, Capítulo V. Del Fiscal contra la Violencia sobre la Mujer., D. Adicional novena. Modificación de la Ley de Medidas para la Reforma de la Función Pública.)*
-- **Cita a**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md) (Art. 29) desde *(Título V, Capítulo V. Del Fiscal contra la Violencia sobre la Mujer., D. Adicional novena. Modificación de la Ley de Medidas para la Reforma de la Función Pública.)*
-- **Cita a**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md) (Art. 30) desde *(Título V, Capítulo V. Del Fiscal contra la Violencia sobre la Mujer., D. Adicional novena. Modificación de la Ley de Medidas para la Reforma de la Función Pública.)*
+- **Fundamentos derecho**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Articulos**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
+- **Articulos**: [**BOE-A-1995-25444**](../01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md)
+- **Articulos**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Articulos**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+
+### Fundamentos de Derecho
+- [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
+- [**BOE-A-1995-25444**](../01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md)
+- [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+

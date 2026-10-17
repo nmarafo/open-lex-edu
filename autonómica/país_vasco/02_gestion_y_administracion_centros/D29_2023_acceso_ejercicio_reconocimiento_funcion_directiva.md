@@ -1,7 +1,10 @@
 ---
 id: norm-pva-d29-2023
 codigo_sintetizado: D 29/2023
-titulo: Decreto 29/2023, de 28 de febrero, sobre el acceso a la función directiva, la formación, la evaluación y el reconocimiento de su ejercicio, y el cese de los cargos que la integran, en los centros públicos de enseñanza no universitaria titularidad del departamento competente en materia de educación.
+titulo: Decreto 29/2023, de 28 de febrero, sobre el acceso a la función directiva,
+  la formación, la evaluación y el reconocimiento de su ejercicio, y el cese de los
+  cargos que la integran, en los centros públicos de enseñanza no universitaria titularidad
+  del departamento competente en materia de educación.
 jurisdiccion: País Vasco
 ambito: Autonómico
 tipo_disposicion: Decreto
@@ -22,8 +25,12 @@ tags:
 - dirección escolar
 - equipos directivos
 - país vasco
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-l-40-2015
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-pva-l10-1982
 ---
-
 ## Preámbulo
 
 Decreto 29/2023, de 28 de febrero, sobre el acceso a la función directiva, la formación, la evaluación y el reconocimiento de su ejercicio, y el cese de los cargos que la integran, en los centros públicos de enseñanza no universitaria titularidad del departamento competente en materia de educación.
@@ -32,7 +39,7 @@ El Decreto 22/2009, de 3 de febrero, sobre el procedimiento de selección del Di
 
 Desde la publicación del decreto 22/2009 hasta la fecha, por orden de la consejera o consejero titular del departamento competente en materia de educación, se han convocado seis concursos de méritos para la selección de las directoras o directores de los centros docentes no universitarios. Esas órdenes han concretado de manera más precisa los requisitos que han de cumplir las personas aspirantes, así como el proceso de selección (calendario y procedimiento) y los centros educativos participantes.
 
-Así mismo, la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOMLOE), ha introducido ciertos cambios en la normativa básica reguladora del proceso de selección de las directoras y directores de los centros públicos docentes (recogidos en el Capítulo VI del Título V, dentro del marco para la dirección de los centros públicos).
+Así mismo, la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOMLOE), ha introducido ciertos cambios en la normativa básica reguladora del proceso de selección de las directoras y directores de los centros públicos docentes (recogidos en el Capítulo VI del Título V, dentro del marco para la dirección de los centros públicos).
 
 Tanto la investigación como la práctica educativa han venido reconociendo de forma cada vez más evidente el relevante cometido que las directoras y directores de los centros escolares y, por extensión, el resto del equipo directivo, desempeñan en la buena marcha de estos, tanto en los aspectos organizativos y de gestión, como en aquellos que promueven la innovación y la mejora continua de la calidad de la respuesta educativa. En la actualidad, la importancia de la dirección escolar es una de las cuestiones que parece situarse fuera del debate. No existe investigación, evaluación o práctica que sea capaz de negar esta evidencia.
 
@@ -159,9 +166,9 @@ FORMACIÓN DE LOS EQUIPOS DIRECTIVOS
 
 1.– Las directoras o directores seleccionados para el ejercicio de la dirección de un centro tendrán que superar el programa específico de formación sobre competencias para el desempeño de la función directiva, de manera previa a su nombramiento. También lo tendrán que superar las directoras y directores nombrados con carácter extraordinario.
 
-2.– En cumplimiento de la Disposición Adicional única del Real Decreto 894/2014, de 17 de octubre, por el que se desarrollan las características del curso de formación sobre el desarrollo de la función directiva establecido en el artículo 134.1.c) de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, quienes hayan obtenido un Máster o título de postgrado, ambos de carácter oficial, sobre dirección y gestión de centros docentes, están exentos de la realización del curso de formación sobre el desarrollo de la función directiva, salvo el módulo correspondiente al proyecto de dirección.
+2.– En cumplimiento de la Disposición Adicional única del Real Decreto 894/2014, de 17 de octubre, por el que se desarrollan las características del curso de formación sobre el desarrollo de la función directiva establecido en el artículo 134.1.c) de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, quienes hayan obtenido un Máster o título de postgrado, ambos de carácter oficial, sobre dirección y gestión de centros docentes, están exentos de la realización del curso de formación sobre el desarrollo de la función directiva, salvo el módulo correspondiente al proyecto de dirección.
 
-3.– Las personas aspirantes que estén en posesión de acreditaciones o habilitaciones para la dirección de centros públicos, expedidas con anterioridad a la entrada en vigor de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación, en el caso de que hubiera transcurrido el plazo de ocho años desde la expedición de la certificación correspondiente, deberán superar el curso de actualización de contenidos correspondientes al ejercicio de la función directiva, tal como establece el artículo 2.6. del Real Decreto 894/2014, de 17 de octubre.
+3.– Las personas aspirantes que estén en posesión de acreditaciones o habilitaciones para la dirección de centros públicos, expedidas con anterioridad a la entrada en vigor de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en el caso de que hubiera transcurrido el plazo de ocho años desde la expedición de la certificación correspondiente, deberán superar el curso de actualización de contenidos correspondientes al ejercicio de la función directiva, tal como establece el artículo 2.6. del Real Decreto 894/2014, de 17 de octubre.
 
 4.– El departamento competente en materia de educación ofertará programas específicos de formación para los órganos de gobierno unipersonales, distintos al de directora o director, que se incorporen al ejercicio de la función directiva.
 
@@ -234,9 +241,9 @@ b) Dos miembros serán elegidos por y entre los miembros del órgano de máxima 
 
 c) Dos miembros representantes del departamento competente en materia de educación; uno de ellos pertenecerá al servicio de inspección de educación y el otro será una directora o director en activo en centros que impartan las mismas enseñanzas, o en su caso, de centros que reúnan características similares, que aquel en que se desarrolla el procedimiento de selección, con uno o más periodos de ejercicio con evaluación positiva del trabajo desarrollado. En el caso en que no se pueda asegurar esta condición, se procederá a seleccionar como miembro de la comisión de selección a una directora o director en activo con nombramiento extraordinario con un mínimo de tres años en el ejercicio de sus funciones.
 
-2.– Dicha comisión de selección, que será presidida por una inspectora o inspector, como órgano colegiado, se regirá por lo dispuesto en los artículos 16 a 18 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público; siéndole aplicable a sus miembros las causas de abstención y recusación establecidas en los artículos 23 y 24 de la Ley 40/2015, de 1 de octubre.
+2.– Dicha comisión de selección, que será presidida por una inspectora o inspector, como órgano colegiado, se regirá por lo dispuesto en los artículos 16 a 18 de la [Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md), de 1 de octubre, de Régimen Jurídico del Sector Público; siéndole aplicable a sus miembros las causas de abstención y recusación establecidas en los artículos 23 y 24 de la [Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md), de 1 de octubre.
 
-3.– Para respetar los derechos lingüísticos de las personas candidatas y cumplir lo establecido en la Ley 10/1982, de 24 de noviembre, básica de normalización del uso del Euskera, se garantizará que entre los miembros de la comisión de selección existan personas con conocimiento suficiente de los idiomas oficiales de la Comunidad Autónoma del País Vasco.
+3.– Para respetar los derechos lingüísticos de las personas candidatas y cumplir lo establecido en la [Ley 10/1982](../03_ordenacion_curricular_y_ensenanzas/L10_1982_normalizacion_uso_euskera_ensenanza.md), de 24 de noviembre, básica de normalización del uso del Euskera, se garantizará que entre los miembros de la comisión de selección existan personas con conocimiento suficiente de los idiomas oficiales de la Comunidad Autónoma del País Vasco.
 
 4.– La composición de estas comisiones tendrá, siempre que sea posible, una representación equilibrada de mujeres y hombres conforme regula el artículo 31 de la Ley 6/1989, de 6 de junio, de la Función Pública Vasca, modificado por la Ley 4/2005, de 18 de febrero, para la igualdad de mujeres y hombres y vidas libres de violencia machista contra las mujeres.
 
@@ -570,3 +577,13 @@ El Consejero de Educación,
 JOKIN BILDARRATZ SORRON.
 
 Análisis documental
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L 10/1982**](../03_ordenacion_curricular_y_ensenanzas/L10_1982_normalizacion_uso_euskera_ensenanza.md)
+

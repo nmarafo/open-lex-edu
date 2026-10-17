@@ -1,7 +1,8 @@
 ---
 id: norm-can-o-2017-03-29
 codigo_sintetizado: Orden Premios Extraordinarios Bachillerato Canarias 2017
-titulo: Orden de 29 de marzo de 2017, por la que se crean y regulan los Premios Extraordinarios de Bachillerato en la Comunidad Autónoma de Canarias.
+titulo: Orden de 29 de marzo de 2017, por la que se crean y regulan los Premios Extraordinarios
+  de Bachillerato en la Comunidad Autónoma de Canarias.
 jurisdiccion: Canarias
 ambito: Autonómico
 organo_emisor: Consejería de Educación del Gobierno de Canarias
@@ -21,8 +22,13 @@ tags:
 - alumnado
 anexos_extraidos_pdf: true
 ocr_procesado: true
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-2010-4518
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-can-l-6-2014
 ---
-
 # Orden de 29 de marzo de 2017, por la que se crean y regulan los Premios Extraordinarios de Bachillerato en la Comunidad Autónoma de Canarias.
 
 ## Preámbulo
@@ -73,7 +79,7 @@ cursadas.
 https://sede.gobcan.es/cpji/boc
 Viernes 7 de abril de 2017
 9504
-Además, la Ley 6/2014, de 25 de julio, Canaria de Educación no Universitaria (BOC nº 
+Además, la [Ley 6/2014](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md), de 25 de julio, Canaria de Educación no Universitaria (BOC nº 
 152, de 7 de agosto), fija en el artículo 3, entre los principios rectores que regirán el sistema 
 educativo canario, el siguiente: a) Un sistema educativo de calidad, entendido como un 
 sistema que garantice la equidad y la excelencia, con capacidad de ofrecer a cada persona el 
@@ -104,7 +110,7 @@ DISPONGO :
 
 El objeto de la presente Orden es la creación y la regulación, en el ámbito de la 
 Comunidad Autónoma de Canarias, de los Premios Extraordinarios de Educación Secundaria 
-Obligatoria, reconocidos por la Ley Orgánica 2/2006, de 3 de mayo, de Educación, en 
+Obligatoria, reconocidos por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en 
 su redacción actual, como reconocimiento al alumnado que haya cursado esta etapa con 
 especial aprovechamiento.
 
@@ -112,7 +118,7 @@ especial aprovechamiento.
 
 1. Podrá optar a los Premios Extraordinarios de Educación Secundaria Obligatoria el 
 alumnado que haya cursado toda esta etapa educativa en un centro docente español, bien en 
-régimen presencial o bien en régimen a distancia, en el marco de la Ley Orgánica 2/2006, de 
+régimen presencial o bien en régimen a distancia, en el marco de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 
 3 de mayo; y que haya finalizado sus estudios en el año correspondiente a cada convocatoria 
 en un centro docente de la Comunidad Autónoma de Canarias.
 https://sede.gobcan.es/cpji/boc
@@ -161,7 +167,7 @@ Extraordinarios de Educación Secundaria Obligatoria de Canarias, podrá inscrib
 realización de las pruebas, bien en la secretaría del centro educativo en el que esté cursando 
 4º de Educación Secundaria Obligatoria, o bien en la sede electrónica de la Consejería 
 de Educación y Universidades, en virtud de los artículos 14, apartado 1, y 16, apartado 
-4, de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las 
+4, de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las 
 Administraciones Públicas.
 https://sede.gobcan.es/cpji/boc
 Viernes 7 de abril de 2017
@@ -172,13 +178,13 @@ anual del Premio.
 4. El plazo de inscripción será hasta dos días después de la entrega de calificaciones de la 
 evaluación final ordinaria de Educación Secundaria Obligatoria, según el calendario escolar 
 anual que apruebe la Dirección General de Centros e Infraestructura Educativa.
-5. De acuerdo con lo establecido en el artículo 68 de la citada Ley 39/2015, de 1 de 
+5. De acuerdo con lo establecido en el artículo 68 de la citada [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de 
 octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, si 
 la solicitud de inscripción no reuniese los requisitos previstos, se requerirá a la persona 
 interesada para que, en el plazo de diez días, subsane la falta o acompañe los documentos 
 preceptivos, con la indicación de que, si así no lo hiciera, se le tendrá por desistido de su 
 petición, archivándose la misma previa resolución que deberá ser dictada en los términos 
-previstos en el artículo 21 de la referida Ley 39/2015, de 1 de octubre, del Procedimiento 
+previstos en el artículo 21 de la referida [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento 
 Administrativo Común de las Administraciones Públicas.
 6. Hasta el día 26 de junio de cada año, las secretarías de los centros educativos remitirán 
 a la correspondiente Inspección Educativa las inscripciones presentadas.
@@ -244,7 +250,7 @@ vocales actuarán Profesores o Profesoras de Secundaria que pertenecerán a los 
 Catedráticos o Profesores de Enseñanza Secundaria e Inspectores de Educación, especialistas 
 en las distintas materias objeto de la prueba, designados también por la Inspección General 
 de Educación que tendrá en cuenta, de una manera especial, la representación equilibrada 
-entre géneros, según lo establecido en la Ley 1/2010, de 26 de febrero, Canaria de Igualdad 
+entre géneros, según lo establecido en la [Ley 1/2010](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md), de 26 de febrero, Canaria de Igualdad 
 entre Mujeres y Hombres (BOC nº 45, de 5 de marzo).
 2. Los distintos tribunales publicarán en la página web de la Consejería de Educación y 
 Universidades las calificaciones y la propuesta provisional de adjudicación de los premios 
@@ -262,7 +268,7 @@ web escolar.
 de edad, podrá reclamar por escrito contra la calificación obtenida, mediante escrito dirigido 
 a la Presidencia del correspondiente tribunal, en el plazo de diez días hábiles a partir del 
 siguiente a aquel en que sean hechas públicas las calificaciones, conforme a lo establecido 
-en el artículo 82, apartado 2, de la predicha Ley 39/2015, de 1 de octubre, del Procedimiento 
+en el artículo 82, apartado 2, de la predicha [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento 
 Administrativo Común de las Administraciones Públicas.
 5. La propuesta de adjudicación definitiva, una vez revisadas las posibles reclamaciones, 
 deberá remitirse antes del 30 de septiembre de cada año a la Dirección General Centros e 
@@ -331,3 +337,14 @@ Santa Cruz de Tenerife, a 29 de marzo de 2017.
 LA CONSEJERA DE EDUCACIÓN 
 Y UNIVERSIDADES, 
 Soledad Monzón Cabrera.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-2010-4518**](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+

@@ -1,7 +1,11 @@
 ---
 id: norm-can-o-2008-05-08
 codigo_sintetizado: Orden Adscripción Centros Privados Canarias 2008
-titulo: Orden de 8 de mayo de 2008, por la que se adscriben funcionalmente los centros privados concertados y privados no concertados a los centros públicos de enseñanza secundaria.
+titulo: Orden de 8 de mayo de 2008, por la que se adscriben funcionalmente los centros
+  privados concertados de Canarias a los Equipos de Orientación Educativa y Psicopedagógicos,
+  a los efectos de las valoraciones psicopedagógicas, y se dictan instrucciones para
+  su realización al alumnado con necesidades específicas de apoyo educativo (BOC n.º
+  128, de 27 de junio)
 jurisdiccion: Canarias
 ambito: Autonómico
 organo_emisor: Consejería de Educación del Gobierno de Canarias
@@ -9,7 +13,7 @@ tipo_disposicion: Orden
 fecha_disposicion: '2008-05-08'
 estado: Vigente
 redaccion: pdf_oficial_boc
-fuente_oficial: https://sede.gobiernodecanarias.org/boc/boc-a-2008-101-714.pdf
+fuente_oficial: https://www.gobiernodecanarias.org/boc/2008/128/002.html
 fuente_pdf_oficial: https://sede.gobiernodecanarias.org/boc/boc-a-2008-101-714.pdf
 clasificacion:
   categoria_canonica: 04_organizacion_escolar_y_funcionamiento
@@ -21,81 +25,16 @@ tags:
 - secundaria
 anexos_extraidos_pdf: true
 ocr_procesado: true
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-can-d-23-1995
 ---
-
-# Orden de 8 de mayo de 2008, por la que se adscriben funcionalmente los centros privados concertados y privados no concertados a los centros públicos de enseñanza secundaria.
+# Orden de 8 de mayo de 2008, por la que se adscriben funcionalmente los centros privados concertados de Canarias a los Equipos de Orientación Educativa y Psicopedagógicos, a los efectos de las valoraciones psicopedagógicas, y se dictan instrucciones para su realización al alumnado con necesidades específicas de apoyo educativo (BOC n.º 128, de 27 de junio)
 
 ## Preámbulo
 
-1019 Dirección General de la Función Pública.-
-Resolución de 17 de junio de 2008, por la
-que se aprueba la lista definitiva de con-
-cursantes admitidos y excluidos en el con-
-curso de méritos para la provisión de pues-
-tos de trabajo adscritos al Grupo D, Cuerpo
-Auxiliar, convocado por Orden de la Con-
-sejería de Presidencia, Justicia y Seguridad
-de 29 de noviembre de 2007 (B.O.C. n
-º240,
-de 30 de noviembre).
-Mediante Resolución de esta Dirección Gene-
-ral de 13 de marzo de 2008 (B.O.C. n º60, de 25
-de marzo), se aprobó la lista provisional de con-
-cursantes admitidos y excluidos en el concurso de
-méritos para la provisión de puestos de trabajo ads-
-critos al Grupo D, Cuerpo Auxiliar de los Depar-
-tamentos y Organismos Autónomos de la Admi-
-nistración Pública de la Comunidad Autónoma de
-Canarias, convocado por Orden de la Consejería
-de Presidencia, Justicia y Seguridad de 29 de no-
-viembre de 2007.
-Concluido el plazo concedido para la subsana-
-ción de defectos, vistos los desistimientos a de -
-terminados puestos de trabajo y resueltas las re-
-clamaciones presentadas, esta Dirección General,
-de conformidad con lo previsto en la base deci-
-motercera apartado 2 de la citada Orden,
-R E S U E L V E:
-Primero.- Aprobar la lista definitiva de con-
-cursantes admitidos y excluidos en el concurso de
-méritos para la provisión de puestos de trabajo ads-
-critos al Grupo D, Cuerpo Auxiliar de los Depar-
-tamentos y Or ganismos Autónomos de la Admi-
-nistración Pública de la Comunidad Autónoma de
-Canarias convocado por Orden de la Consejería
-de Presidencia, Justicia y Seguridad de 29 de no-
-viembre de 2007.
-Segundo.- Exponer al público dicha lista en
-los tablones de anuncios de esta Dirección Gene -
-ral y en las Oficinas Canarias de Información y
-Atención Ciudadana, durante los diez días si-
-guientes a su publicación en el Boletín Oficial de
-Canarias.
-Los funcionarios que hayan participado en el
-concurso a través de medios telemáticos de acuer-
-do con las instrucciones dictadas por esta Direc-
-ción General mediante Resolución de 26 de no -
-viembre de 2007, podrán consultar dicha lista a través
-de la WEB del Gobierno de Canarias (https://www.go-
-biernodecanarias.net/empleado).
-Contra la presente Resolución cabe interponer
-recurso contencioso-administrativo ante el Juzgado
-de lo Contencioso-Administrativo del Tribunal
-Superior de Justicia de Canarias en Santa Cruz de
-Tenerife, en el plazo de dos meses contados a par-
-tir del día siguiente al de su publicación, o bien
-interponer el recurso potestativo de reposición en
-los términos previstos en los artículos 116 y 117
-de la Ley 30/1992, de 26 de noviembre, de Régi-
-men Jurídico de las Administraciones Públicas y
-del Procedimiento Administrativo Común.
-Santa Cruz de Tenerife, a 17 de junio de 2008.-
-El Director General de la Función Pública, Juan
-Manuel Santana Pérez.
-III. Otras Resoluciones
-Consejería de Educación, Universidades, 
-Cultura y Deportes
-1020 ORDEN de 8 de mayo de 2008, por la que
+ORDEN de 8 de mayo de 2008, por la que
 se adscriben funcionalmente los centros
 privados concertados de Canarias a los
 Equipos de Orientación Educativa y Psi-
@@ -104,13 +43,13 @@ ciones psicopedagógicas, y se dictan ins -
 trucciones para su r ealización al alumnado
 con necesidades específicas de apoyo edu-
 cativo.
-La Ley Orgánica 2/2006, de 3 de mayo (B.O.E.
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo (B.O.E.
 nº 106, de 4.5.06), de Educación, regula como fac-
 tor que favorece la calidad de la enseñanza la
 orientación educativa, como se recoge en el artículo
 2 de ese cuerpo legal, a la que los poderes públi-
 cos prestarán especial atención.
-Según el artículo 5 del Decreto 23/1995, de 24
+Según el artículo 5 del [Decreto 23/1995](../06_atencion_diversidad_y_orientacion/D23_1995_regula_orientacion_educativa_comunidad_autonoma_canarias.md), de 24
 de febrero, por el que se regula la orientación
 educativa en la Comunidad Autónoma Canaria
 (B.O.C. n
@@ -129,7 +68,7 @@ uno de los recursos ordinarios de que disponen los
 centros, para apoyar la atención a las necesidades
 educativas especiales, son, aparte del profesora -
 do especialista en educación especial o pedago -
-12364 de junio de 2008
+12364 Boletín Oficial de Canarias núm. 128, viernes 27 de junio de 2008
 
 gía terapéutica, en audición y lenguaje o logope-
 dia, los equipos de orientación educativa y psi-
@@ -242,29 +181,32 @@ Santa Cruz de Tenerife, a 8 de mayo de 2008.
 LA CONSEJERA DE EDUCACIÓN, 
 UNIVERSIDADES, CULTURA Y DEPORTES,
 Milagros Luis Brito.
-de junio de 2008 12365
+Boletín Oficial de Canarias núm. 128, viernes 27 de junio de 2008 12365
 
-12366 de junio de 2008
+12366 Boletín Oficial de Canarias núm. 128, viernes 27 de junio de 2008
 A N E X O  I
 
+Boletín Oficial de Canarias núm. 128, viernes 27 de junio de 2008 12367
 
-de junio de 2008 12367
+12368 Boletín Oficial de Canarias núm. 128, viernes 27 de junio de 2008
 
+Boletín Oficial de Canarias núm. 128, viernes 27 de junio de 2008 12369
 
-12368 de junio de 2008
+12370 Boletín Oficial de Canarias núm. 128, viernes 27 de junio de 2008
 
+Boletín Oficial de Canarias núm. 128, viernes 27 de junio de 2008 12371
 
-de junio de 2008 12369
-
-
-12370 de junio de 2008
-
-
-de junio de 2008 12371
-
-
-12372 de junio de 2008
+12372 Boletín Oficial de Canarias núm. 128, viernes 27 de junio de 2008
 A N E X O  I I
  
 
-de junio de 2008 12373
+Boletín Oficial de Canarias núm. 128, viernes 27 de junio de 2008 12373
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D23_1995 Regulacion de la Orientacion Educativa en Canarias**](../06_atencion_diversidad_y_orientacion/D23_1995_regula_orientacion_educativa_comunidad_autonoma_canarias.md)
+

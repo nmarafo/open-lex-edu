@@ -31,9 +31,6 @@ tags:
 - transparencia
 relaciones:
   desarrolla:
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 18
   - norma_id: norm-es-lo-8-2021
     titulo_origen: Título X
     articulos_origen:
@@ -41,48 +38,17 @@ relaciones:
   concordancia:
   - norma_id: norm-es-1999-23750
   cita:
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 18
   - norma_id: norm-es-1999-23750
     disposiciones_destino:
     - D. Transitoria cuarta
   - norma_id: norm-es-l-40-2015
     titulo_destino: Título VII
-  - norma_id: norm-es-1999-23750
-    articulos_destino:
-    - Art. 83
-    - Art. 45
-  - norma_id: norm-es-c-1978
-    titulo_destino: Título X
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título I
-    articulos_origen:
-    - Art. 1
-    articulos_destino:
-    - Art. 18
-  - norma_id: norm-es-l-40-2015
-    titulo_origen: Título VI
-    capitulo_origen: Capítulo I. La Agencia Española de Protección de Datos.
-    seccion_origen: Sección 1. ª Disposiciones generales
-    articulos_origen:
-    - Art. 44
   - norma_id: norm-es-rdl-5-2015
     titulo_origen: Título VI
     capitulo_origen: Capítulo I. La Agencia Española de Protección de Datos.
     seccion_origen: Sección 1. ª Disposiciones generales
     articulos_origen:
     - Art. 46
-  - norma_id: norm-es-rdleg-5-2015
-    titulo_origen: Título VI
-    capitulo_origen: Capítulo I. La Agencia Española de Protección de Datos.
-    seccion_origen: Sección 1. ª Disposiciones generales
-    articulos_origen:
-    - Art. 46
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título X
-    articulos_origen:
-    - Art. 79
   - norma_id: norm-es-l-19-2013
     titulo_origen: Título X
     articulos_origen:
@@ -108,35 +74,6 @@ relaciones:
     articulos_origen:
     - D. Adicional decimoquinta. Requerimiento de información por parte de la Comisión
       Nacional del Mercado de Valores.
-  - norma_id: norm-es-l-40-2015
-    titulo_origen: Título X
-    articulos_origen:
-    - D. Adicional decimoquinta. Requerimiento de información por parte de la Comisión
-      Nacional del Mercado de Valores.
-    articulos_destino:
-    - Art. 50
-  - norma_id: norm-es-l-40-2015
-    titulo_origen: Título X
-    articulos_origen:
-    - D. Adicional decimoquinta. Requerimiento de información por parte de la Comisión
-      Nacional del Mercado de Valores.
-    articulos_destino:
-    - Art. 85
-  - norma_id: norm-es-1999-23750
-    titulo_origen: Título X
-    articulos_origen:
-    - D. Transitoria segunda. Códigos tipo inscritos en las autoridades de protección
-      de datos conforme a la [Ley Orgánica 15/1999](./LO15_1999_proteccion_datos_caracter_personal.md),
-      de 13 de diciembre, de Protección de Datos de Carácter Personal.
-    disposiciones_destino:
-    - D. Transitoria segunda
-  - norma_id: norm-es-1999-23750
-    titulo_origen: Título X
-    articulos_origen:
-    - D. Transitoria tercera. Régimen transitorio de los procedimientos.
-    titulo_destino: Título IX
-    capitulo_destino: Capítulo III
-    seccion_destino: Sección 2.ª
   - norma_id: norm-es-2008-979
     titulo_origen: Título X
     articulos_origen:
@@ -148,27 +85,7 @@ relaciones:
     titulo_origen: Título X
     articulos_origen:
     - Art. 20 bis
-  - norma_id: norm-es-rdl-5-2015
-    titulo_origen: Título X
-    articulos_origen:
-    - D. Final decimocuarta. Modificación del texto refundido de la Ley del Estatuto
-      Básico del Empleado Público.
-  - norma_id: norm-es-rdleg-5-2015
-    titulo_origen: Título X
-    articulos_origen:
-    - D. Final decimocuarta. Modificación del texto refundido de la Ley del Estatuto
-      Básico del Empleado Público.
   fundamentado_en:
-  - norma_id: norm-es-c-1978
-    titulo_destino: Título I
-    articulos_destino:
-    - Art. 18
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título I
-    articulos_origen:
-    - Art. 1
-    articulos_destino:
-    - Art. 18
   - norma_id: norm-es-l-40-2015
     titulo_origen: Título VI
     capitulo_origen: Capítulo I. La Agencia Española de Protección de Datos.
@@ -177,47 +94,6 @@ relaciones:
     - Art. 44
     articulos_destino:
     - Art. 109
-  - norma_id: norm-es-l-40-2015
-    titulo_origen: Título VI
-    capitulo_origen: Capítulo I. La Agencia Española de Protección de Datos.
-    seccion_origen: Sección 1. ª Disposiciones generales
-    articulos_origen:
-    - Art. 45
-    articulos_destino:
-    - Art. 63
-    - Art. 110
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título X
-    articulos_origen:
-    - D. Final segunda. Título competencial.
-    articulos_destino:
-    - Art. 149
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título X
-    articulos_origen:
-    - D. Final segunda. Título competencial.
-    articulos_destino:
-    - Art. 87
-    - Art. 88
-    - Art. 89
-    - Art. 90
-    - Art. 149
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título X
-    articulos_origen:
-    - D. Final segunda. Título competencial.
-    articulos_destino:
-    - Art. 149
-    disposiciones_destino:
-    - D. Adicional quinta
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título X
-    articulos_origen:
-    - D. Final segunda. Título competencial.
-    articulos_destino:
-    - Art. 149
-    disposiciones_destino:
-    - D. Adicional tercera
   - norma_id: norm-es-1999-23750
   - norma_id: norm-es-2008-979
   - norma_id: norm-es-2010-12201
@@ -256,78 +132,6 @@ relaciones:
     titulo_origen: Título X
     articulos_origen:
     - Art. 84
-  - norma_id: norm-es-1999-23750
-    titulo_origen: Título X
-    articulos_origen:
-    - D. Adicional decimocuarta. Normas dictadas en desarrollo del artículo 13 de
-      la Directiva 95/46/CE.
-    articulos_destino:
-    - Art. 13
-    - Art. 23
-    - Art. 24
-  - norma_id: norm-es-1999-23750
-    titulo_origen: Título X
-    articulos_origen:
-    - D. Transitoria quinta. Contratos de encargado del tratamiento.
-    articulos_destino:
-    - Art. 12
-    - Art. 28
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título X
-    articulos_origen:
-    - D. Final décima. Modificación de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, de Educación.
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título X
-    articulos_origen:
-    - D. Final décima. Modificación de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, de Educación.
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título X
-    articulos_origen:
-    - D. Final décima. Modificación de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, de Educación.
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título X
-    articulos_origen:
-    - D. Final décima. Modificación de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, de Educación.
-    articulos_destino:
-    - Art. 2
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título X
-    articulos_origen:
-    - D. Final décima. Modificación de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, de Educación.
-    articulos_destino:
-    - Art. 2
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título X
-    articulos_origen:
-    - D. Final décima. Modificación de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, de Educación.
-    articulos_destino:
-    - Art. 2
-  - norma_id: norm-es-l-19-2013
-    titulo_origen: Título X
-    articulos_origen:
-    - D. Final undécima. Modificación de la [Ley 19/2013](../01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md),
-      de 9 de diciembre, de transparencia, acceso a la información pública y buen
-      gobierno.
-  - norma_id: norm-es-l-39-2015
-    titulo_origen: Título X
-    articulos_origen:
-    - D. Final duodécima. Modificación de la [Ley 39/2015](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md),
-      de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones
-      Públicas.
-  - norma_id: norm-es-l-39-2015
-    titulo_origen: Título X
-    articulos_origen:
-    - D. Final duodécima. Modificación de la [Ley 39/2015](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md),
-      de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones
-      Públicas.
-    articulos_destino:
-    - Art. 28
   deroga:
   - norma_id: norm-es-1999-23750
     titulo_origen: Título X
@@ -335,13 +139,6 @@ relaciones:
     - D. Transitoria cuarta. Tratamientos sometidos a la Directiva (UE) 2016/680.
     articulos_destino:
     - Art. 22
-  - norma_id: norm-es-1999-23750
-    titulo_origen: Título X
-    articulos_origen:
-    - D. Derogatoria única. Derogación normativa.
-    disposiciones_destino:
-    - D. Adicional decimocuarta
-    - D. Transitoria cuarta
   fundamento_de:
   - norma_id: norm-es-2007-19814
   - norma_id: norm-es-2008-979
@@ -358,7 +155,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-ce-1978
   articulos:
-  - norma_id: '18.4'
   - norma_id: norm-es-l-19-2013
   - norma_id: norm-es-l-39-2015
   - norma_id: norm-es-l-40-2015
@@ -373,14 +169,11 @@ relaciones:
   - norma_id: norm-es-2013-12632
   - norma_id: norm-es-rdl-2-2015
 fundamentos_derecho:
-- norma_id: norm-and-l2-2014-no-discriminacion-identidad-genero-transexuales-andalucia
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-can-l-16-2003
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-l-19-2013
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
 - norma_id: norm-es-lo-1-1996
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-rdl-5-2015
 - norma_id: norm-es-l-31-1995
 - norma_id: norm-es-1999-23750
@@ -1240,7 +1033,7 @@ Circulares de la Agencia Española de Protección de Datos.
 
 1. Corresponde a la Agencia Española de Protección de Datos la titularidad y el ejercicio de las funciones relacionadas con la acción exterior del Estado en materia de protección de datos.
 
-Asimismo a las comunidades autónomas, a través de las autoridades autonómicas de protección de datos, les compete ejercitar las funciones como sujetos de la acción exterior en el marco de sus competencias de conformidad con lo dispuesto en la [Ley 2/2014](../../autonómica/andalucía/07_convivencia_bienestar_y_protocolos/L2_2014_no_discriminacion_identidad_genero_transexuales_andalucia.md), de 25 de marzo, de la Acción y del Servicio Exterior del Estado, así como celebrar acuerdos internacionales administrativos en ejecución y concreción de un tratado internacional y acuerdos no normativos con los órganos análogos de otros sujetos de derecho internacional, no vinculantes jurídicamente para quienes los suscriben, sobre materias de su competencia en el marco de la Ley 25/2014, de 27 de noviembre, de Tratados y otros Acuerdos Internacionales.
+Asimismo a las comunidades autónomas, a través de las autoridades autonómicas de protección de datos, les compete ejercitar las funciones como sujetos de la acción exterior en el marco de sus competencias de conformidad con lo dispuesto en la Ley 2/2014, de 25 de marzo, de la Acción y del Servicio Exterior del Estado, así como celebrar acuerdos internacionales administrativos en ejecución y concreción de un tratado internacional y acuerdos no normativos con los órganos análogos de otros sujetos de derecho internacional, no vinculantes jurídicamente para quienes los suscriben, sobre materias de su competencia en el marco de la Ley 25/2014, de 27 de noviembre, de Tratados y otros Acuerdos Internacionales.
 
 2. La Agencia Española de Protección de Datos es el organismo competente para la protección de las personas físicas en lo relativo al tratamiento de datos personales derivado de la aplicación de cualquier Convenio Internacional en el que sea parte el Reino de España que atribuya a una autoridad nacional de control esa competencia y la representante común de las autoridades de Protección de Datos en el Comité Europeo de Protección de Datos, conforme a lo dispuesto en el artículo 68.4 del Reglamento (UE) 2016/679. La Agencia Española de Protección de Datos informará a las autoridades autonómicas de protección de datos acerca de las decisiones adoptadas en el Comité Europeo de Protección de Datos y recabará su parecer cuando se trate de materias de su competencia.
 
@@ -1926,11 +1719,11 @@ Disposición adicional decimoséptima.... Tratamientos de datos de salud.
 
 a) La Ley 14/1986, de 25 de abril, General de Sanidad.
 
-b) La [Ley 31/1995](L31_1995_prevencion_riesgos_laborales.md), de 8 de noviembre, de Prevención de Riesgos Laborales.
+b) La [Ley 31/1995](./L31_1995_prevencion_riesgos_laborales.md), de 8 de noviembre, de Prevención de Riesgos Laborales.
 
 c) La Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica.
 
-d) La [Ley 16/2003](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/L16_2003_prevencion_proteccion_integral_mujeres_contra_violencia.md), de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud.
+d) La Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud.
 
 e) La Ley 44/2003, de 21 de noviembre, de ordenación de las profesiones sanitarias.
 
@@ -2032,7 +1825,7 @@ Las autoridades públicas competentes facilitarán el acceso a los archivos púb
 
 el artículo 49 de esta ley orgánica se aplicará una vez expire el mandato de quien ostente la condición de Director de la Agencia Española de Protección de Datos a la entrada en vigor de la misma.
 
-#### Disposición transitoria segunda. Códigos tipo inscritos en las autoridades de protección de datos conforme a la [Ley Orgánica 15/1999](./LO15_1999_proteccion_datos_caracter_personal.md), de 13 de diciembre, de Protección de Datos de Carácter Personal.
+#### Disposición transitoria segunda. Códigos tipo inscritos en las autoridades de protección de datos conforme a la Ley Orgánica 15/1999, de 13 de diciembre, de Protección de Datos de Carácter Personal.
 
 Los promotores de los códigos tipo inscritos en el registro de la Agencia Española de Protección de Datos o en las autoridades autonómicas de protección de datos deberán adaptar su contenido a lo dispuesto en el artículo 40 l.
 
@@ -2044,7 +1837,7 @@ Si, transcurrido dicho plazo, no se hubiera solicitado la aprobación prevista e
 
 1. Los procedimientos ya iniciados a la entrada en vigor de esta ley orgánica se regirán por la normativa anterior, salvo que esta ley orgánica contenga disposiciones más favorables para el interesado.
 
-2. Lo dispuesto en el apartado anterior será asimismo de aplicación a los procedimientos respecto de los cuales ya se hubieren iniciado las actuaciones previas a las que se refiere la Sección 2.ª del Capítulo III del Título IX del Reglamento de desarrollo de la [Ley Orgánica 15/1999](./LO15_1999_proteccion_datos_caracter_personal.md), de 13 de diciembre, de Protección de Datos de Carácter Personal, aprobado por [Real Decreto 1720/2007](LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md), de 21 de diciembre.
+2. Lo dispuesto en el apartado anterior será asimismo de aplicación a los procedimientos respecto de los cuales ya se hubieren iniciado las actuaciones previas a las que se refiere la Sección 2.ª del Capítulo III del Título IX del Reglamento de desarrollo de la [Ley Orgánica 15/1999](./LO15_1999_proteccion_datos_caracter_personal.md), de 13 de diciembre, de Protección de Datos de Carácter Personal, aprobado por [Real Decreto 1720/2007](./LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md), de 21 de diciembre.
 
 #### Disposición transitoria cuarta. Tratamientos sometidos a la Directiva (UE) 2016/680.
 
@@ -2256,13 +2049,13 @@ Asimismo se exceptúan los supuestos de investigación de la autoridad judicial 
 
 Cuando ello sea necesario para la prevención de un riesgo o peligro grave para la salud de la población, las Administraciones sanitarias a las que se refiere la Ley 33/2011, de 4 de octubre, General de Salud Pública, podrán acceder a los datos identificativos de los pacientes por razones epidemiológicas o de protección de la salud pública. El acceso habrá de realizarse, en todo caso, por un profesional sanitario sujeto al secreto profesional o por otra persona sujeta, asimismo, a una obligación equivalente de secreto, previa motivación por parte de la Administración que solicitase el acceso a los datos.»
 
-#### Disposición final décima. Modificación de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
+#### Disposición final décima. Modificación de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
 
 Se incluye una nueva letra l) en el apartado 1 del artículo 2 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, que queda redactado como sigue:
 
 «l) La capacitación para garantizar la plena inserción del alumnado en la sociedad digital y el aprendizaje de un uso seguro de los medios digitales y respetuoso con la dignidad humana, los valores constitucionales, los derechos fundamentales y, particularmente, con el respeto y la garantía de la intimidad individual y colectiva.»
 
-#### Disposición final undécima. Modificación de la [Ley 19/2013](../01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md), de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno.
+#### Disposición final undécima. Modificación de la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno.
 
 Se modifica la [Ley 19/2013](../01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md), de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, en los siguientes términos:
 
@@ -2284,7 +2077,7 @@ redactado como sigue:
 
 Si la información incluyese datos personales que hagan referencia al origen racial, a la salud o a la vida sexual, incluyese datos genéticos o biométricos o contuviera datos relativos a la comisión de infracciones penales o administrativas que no conllevasen la amonestación pública al infractor, el acceso solo se podrá autorizar en caso de que se cuente con el consentimiento expreso del afectado o si aquel estuviera amparado por una norma con rango de ley.»
 
-#### Disposición final duodécima. Modificación de la [Ley 39/2015](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
+#### Disposición final duodécima. Modificación de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
 
 Se modifican los apartados 2 y 3 del artículo 28 de la [Ley 39/2015](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, que pasan a tener la siguiente redacción:
 
@@ -2340,94 +2133,76 @@ PEDRO SÁNCHEZ PÉREZ-CASTEJÓN
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-1999-23750**](./LO15_1999_proteccion_datos_caracter_personal.md)
-- **Fundamentado en**: [**BOE-A-2008-979**](./LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2013-12632**](../07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **Fundamentado en**: [**L19_2013 Transparencia y Buen Gobierno**](../01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md)
-- **Fundamentado en**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- **Fundamentado en**: [**LO1_1996 Proteccion Juridica del Menor**](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**RDL2_2015 Texto Refundido del Estatuto de los Trabajadores (ET)**](../09_personal_laboral_y_no_docente/RDL2_2015_aprueba_texto_refundido_ley_estatuto_trabajadores.md)
-- **Fundamentado en**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
-- **Fundamento de**: [**BOE-A-2007-19814**](../01_marco_normativo_general_y_organico/L37_2007_reutilizacion_informacion_sector_publico.md)
-- **Fundamento de**: [**BOE-A-2008-979**](./LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md)
-- **Fundamento de**: [**BOE-A-2021-11382**](../07_convivencia_bienestar_y_protocolos/L2_2021_igualdad_social_no_discriminacion_razon_identidad.md)
-- **Fundamento de**: [**BOE-A-2025-2039**](../03_ordenacion_curricular_y_ensenanzas/RD69_2025_desarrollan_elementos_integrantes_instrumentos_gestion_sistema.md)
-- **Fundamento de**: [**BOE-A-2026-12038**](../03_ordenacion_curricular_y_ensenanzas/RD452_2026_establece_ordenacion_ensenanzas_profesionales_artes_plasticas.md)
-- **Fundamento de**: [**L19_2013 Transparencia y Buen Gobierno**](../01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md)
-- **Fundamento de**: [**LO10_2022 Garantia Integral de la Libertad Sexual**](../07_convivencia_bienestar_y_protocolos/LO10_2022_garantia_integral_libertad_sexual.md)
-- **Fundamento de**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
-- **Fundamento de**: [**RD157_2022 Ensenanzas Minimas de Educacion Primaria**](../03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
-- **Fundamento de**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
-- **Fundamento de**: [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
-- **Fundamento de**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- **Fundamento de**: [**O28_9_2023 Instrucciones de Organizacion y Funcionamiento de Centros**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/O28_9_2023_aprueban_instrucciones_organizacion_funcionamiento_centros_docentes.md)
-- **Fundamento de**: [**Resolucion BOC 26**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R16_6_2026_ordena_publicacion_protocolo_general_actuacion_entre.md)
-- **Fundamento de**: [**Resolucion BOC 125**](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/R19_2_2025_establece_protocolo_actuacion_ante_situaciones_acoso.md)
-- **Fundamento de**: [**Resolucion BOC 111**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R5_2_2026_dgacesc_convoca_procedimiento_admision_alumnado_centros.md)
-- **Fundamento de**: [**Resolucion BOC 99**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R25_3_2026_aprueba_instruccion_ayudas_prestamo_libros_texto.md)
-- **Fundamento de**: [**Resolucion BOC 14**](../../autonómica/canarias/02_gestion_y_administracion_centros/R27_10_2021_ordena_publicacion_convenio_marco_cooperacion_entre.md)
-- **Fundamento de**: [**Resolucion BOC 97**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R11_4_2025_escolarizacion_servicios_complementarios_aprueba_instruccion_ayudas.md)
-- **Fundamento de**: [**Resolucion BOC 25**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- **Fundamentado en**: **BOE-A-1999-23750**
+- **Fundamentado en**: **BOE-A-2008-979**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2013-12632**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **CE_1978 Constitucion Espanola**
+- **Fundamentado en**: **L19_2013 Transparencia y Buen Gobierno**
+- **Fundamentado en**: **L31_1995 Prevencion de Riesgos Laborales (LPRL)**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamentado en**: **L40_2015 Regimen Juridico del Sector Publico**
+- **Fundamentado en**: **LO1_1996 Proteccion Juridica del Menor**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **RDL2_2015 Texto Refundido del Estatuto de los Trabajadores (ET)**
+- **Fundamentado en**: **RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**
+- **Fundamento de**: **BOE-A-2007-19814**
+- **Fundamento de**: **BOE-A-2008-979**
+- **Fundamento de**: **BOE-A-2021-11382**
+- **Fundamento de**: **BOE-A-2025-2039**
+- **Fundamento de**: **BOE-A-2026-12038**
+- **Fundamento de**: **L19_2013 Transparencia y Buen Gobierno**
+- **Fundamento de**: **LO10_2022 Garantia Integral de la Libertad Sexual**
+- **Fundamento de**: **LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**
+- **Fundamento de**: **RD157_2022 Ensenanzas Minimas de Educacion Primaria**
+- **Fundamento de**: **RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**
+- **Fundamento de**: **RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**
+- **Fundamento de**: **RD659_2023 Ordenacion General de la Formacion Profesional**
+- **Fundamento de**: **O28_9_2023 Instrucciones de Organizacion y Funcionamiento de Centros**
+- **Fundamento de**: **Resolucion BOC 26**
+- **Fundamento de**: **Resolucion BOC 125**
+- **Fundamento de**: **Resolucion BOC 111**
+- **Fundamento de**: **Resolucion BOC 99**
+- **Fundamento de**: **Resolucion BOC 14**
+- **Fundamento de**: **Resolucion BOC 97**
+- **Fundamento de**: **Resolucion BOC 25**
 
 ### Fundamentos de Derecho
 
-- [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- [**L16_2003 Prevencion y Proteccion de Mujeres contra la Violencia de Genero**](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/L16_2003_prevencion_proteccion_integral_mujeres_contra_violencia.md)
-- [**L19_2013 Transparencia y Buen Gobierno**](../01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md)
-- [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- [**LO1_1996 Proteccion Juridica del Menor**](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
-- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
-- [**BOE-A-1999-23750**](./LO15_1999_proteccion_datos_caracter_personal.md)
-- [**BOE-A-2008-979**](./LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md)
-- [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md)
-- [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- [**BOE-A-2013-12632**](../07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
-- [**RDL2_2015 Texto Refundido del Estatuto de los Trabajadores (ET)**](../09_personal_laboral_y_no_docente/RDL2_2015_aprueba_texto_refundido_ley_estatuto_trabajadores.md)
+- **CE_1978 Constitucion Espanola**
+- **L16_2003 Prevencion y Proteccion de Mujeres contra la Violencia de Genero**
+- **L19_2013 Transparencia y Buen Gobierno**
+- **L39_2015 Procedimiento Administrativo Comun**
+- **L40_2015 Regimen Juridico del Sector Publico**
+- **LO1_1996 Proteccion Juridica del Menor**
+- **LO2_2006 Ley Organica de Educacion**
+- **RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**
+- **BOE-A-1999-23750**
+- **BOE-A-2008-979**
+- **L31_1995 Prevencion de Riesgos Laborales (LPRL)**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
+- **BOE-A-2013-12632**
+- **RDL2_2015 Texto Refundido del Estatuto de los Trabajadores (ET)**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: `norm-es-c-1978` (Art. 18)
-- **Desarrolla**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md) desde *(Título X, D. Final decimoquinta. Desarrollo normativo.)*
-- **Modifica**: [**BOE-A-1999-23750**](./LO15_1999_proteccion_datos_caracter_personal.md) (Art. 23, Art. 24, Art. 95, Art. 15, Art. 16, Art. 17, Art. 18, Art. 19, Art. 20, Art. 21, Art. 22, D. Adicional decimocuarta)
-- **Modifica**: [**L19_2013 Transparencia y Buen Gobierno**](../01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md)
-- **Modifica**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md) desde *(Título X, Art. 84)*
-- **Modifica**: [**BOE-A-1999-23750**](./LO15_1999_proteccion_datos_caracter_personal.md) (Art. 13, Art. 23, Art. 24) desde *(Título X, D. Adicional decimocuarta. Normas dictadas en desarrollo del artículo 13 de la Directiva 95/46/CE.)*
-- **Modifica**: [**BOE-A-1999-23750**](./LO15_1999_proteccion_datos_caracter_personal.md) (Art. 12, Art. 28) desde *(Título X, D. Transitoria quinta. Contratos de encargado del tratamiento.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título X, D. Final décima. Modificación de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título X, D. Final décima. Modificación de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título X, D. Final décima. Modificación de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 2) desde *(Título X, D. Final décima. Modificación de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 2) desde *(Título X, D. Final décima. Modificación de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 2) desde *(Título X, D. Final décima. Modificación de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.)*
-- **Modifica**: [**L19_2013 Transparencia y Buen Gobierno**](../01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md) desde *(Título X, D. Final undécima. Modificación de la [Ley 19/2013](../01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md), de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno.)*
-- **Modifica**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) desde *(Título X, D. Final duodécima. Modificación de la [Ley 39/2015](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.)*
-- **Modifica**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 28) desde *(Título X, D. Final duodécima. Modificación de la [Ley 39/2015](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.)*
-- **Deroga**: [**BOE-A-1999-23750**](./LO15_1999_proteccion_datos_caracter_personal.md) (Art. 22) desde *(Título X, D. Transitoria cuarta. Tratamientos sometidos a la Directiva (UE) 2016/680.)*
-- **Deroga**: [**BOE-A-1999-23750**](./LO15_1999_proteccion_datos_caracter_personal.md) (D. Adicional decimocuarta, D. Transitoria cuarta) desde *(Título X, D. Derogatoria única. Derogación normativa.)*
-- **Fundamentado en**: `norm-es-c-1978` (Título I, Art. 18)
-- **Fundamentado en**: `norm-es-c-1978` (Art. 18) desde *(Título I, Art. 1)*
-- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Art. 109) desde *(Título VI, Capítulo I. La Agencia Española de Protección de Datos., Art. 44)*
-- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Art. 63, Art. 110) desde *(Título VI, Capítulo I. La Agencia Española de Protección de Datos., Art. 45)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149) desde *(Título X, D. Final segunda. Título competencial.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 87, Art. 88, Art. 89, Art. 90, Art. 149) desde *(Título X, D. Final segunda. Título competencial.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, D. Adicional quinta) desde *(Título X, D. Final segunda. Título competencial.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, D. Adicional tercera) desde *(Título X, D. Final segunda. Título competencial.)*
+### Relaciones Directas
+- **Desarrolla**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- **Concordancia**: [**BOE-A-1999-23750**](./LO15_1999_proteccion_datos_caracter_personal.md)
+- **Cita**: [**BOE-A-1999-23750**](./LO15_1999_proteccion_datos_caracter_personal.md)
+- **Cita**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Cita**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+- **Cita**: [**L19_2013 Transparencia y Buen Gobierno**](../01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md)
+- **Cita**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Cita**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md)
+- **Cita**: [**BOE-A-2013-12632**](../07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
+- **Cita**: [**BOE-A-2008-979**](./LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md)
+- **Cita**: [**RDL2_2015 Texto Refundido del Estatuto de los Trabajadores (ET)**](../09_personal_laboral_y_no_docente/RDL2_2015_aprueba_texto_refundido_ley_estatuto_trabajadores.md)
+- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
 - **Fundamentado en**: [**BOE-A-1999-23750**](./LO15_1999_proteccion_datos_caracter_personal.md)
 - **Fundamentado en**: [**BOE-A-2008-979**](./LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md)
 - **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
@@ -2441,6 +2216,14 @@ PEDRO SÁNCHEZ PÉREZ-CASTEJÓN
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**RDL2_2015 Texto Refundido del Estatuto de los Trabajadores (ET)**](../09_personal_laboral_y_no_docente/RDL2_2015_aprueba_texto_refundido_ley_estatuto_trabajadores.md)
 - **Fundamentado en**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+- **Modifica**: [**BOE-A-1999-23750**](./LO15_1999_proteccion_datos_caracter_personal.md)
+- **Modifica**: [**L19_2013 Transparencia y Buen Gobierno**](../01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md)
+- **Modifica**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+- **Deroga**: [**BOE-A-1999-23750**](./LO15_1999_proteccion_datos_caracter_personal.md)
 - **Fundamento de**: [**BOE-A-2007-19814**](../01_marco_normativo_general_y_organico/L37_2007_reutilizacion_informacion_sector_publico.md)
 - **Fundamento de**: [**BOE-A-2008-979**](./LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md)
 - **Fundamento de**: [**BOE-A-2021-11382**](../07_convivencia_bienestar_y_protocolos/L2_2021_igualdad_social_no_discriminacion_razon_identidad.md)
@@ -2453,26 +2236,33 @@ PEDRO SÁNCHEZ PÉREZ-CASTEJÓN
 - **Fundamento de**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
 - **Fundamento de**: [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
 - **Fundamento de**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- **En concordancia con**: [**BOE-A-1999-23750**](./LO15_1999_proteccion_datos_caracter_personal.md)
-- **Cita a**: `norm-es-c-1978` (Art. 18)
-- **Cita a**: [**BOE-A-1999-23750**](./LO15_1999_proteccion_datos_caracter_personal.md) (D. Transitoria cuarta)
-- **Cita a**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Título VII)
-- **Cita a**: [**BOE-A-1999-23750**](./LO15_1999_proteccion_datos_caracter_personal.md) (Art. 83, Art. 45)
-- **Cita a**: `norm-es-c-1978` (Título X)
-- **Cita a**: `norm-es-c-1978` (Art. 18) desde *(Título I, Art. 1)*
-- **Cita a**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) desde *(Título VI, Capítulo I. La Agencia Española de Protección de Datos., Art. 44)*
-- **Cita a**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md) desde *(Título VI, Capítulo I. La Agencia Española de Protección de Datos., Art. 46)*
-- **Cita a**: `norm-es-rdleg-5-2015` desde *(Título VI, Capítulo I. La Agencia Española de Protección de Datos., Art. 46)*
-- **Cita a**: `norm-es-c-1978` desde *(Título X, Art. 79)*
-- **Cita a**: [**L19_2013 Transparencia y Buen Gobierno**](../01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md) (Título I, Art. 5) desde *(Título X, D. Adicional segunda. Protección de datos y transparencia y acceso a la información pública.)*
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 44) desde *(Título X, D. Adicional séptima. Identificación de los interesados en las notificaciones por medio de anuncios y publicaciones de actos administrativos.)*
-- **Cita a**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md) desde *(Título X, D. Adicional decimoquinta. Requerimiento de información por parte de la Comisión Nacional del Mercado de Valores.)*
-- **Cita a**: [**BOE-A-2013-12632**](../07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md) desde *(Título X, D. Adicional decimoquinta. Requerimiento de información por parte de la Comisión Nacional del Mercado de Valores.)*
-- **Cita a**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Art. 50) desde *(Título X, D. Adicional decimoquinta. Requerimiento de información por parte de la Comisión Nacional del Mercado de Valores.)*
-- **Cita a**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Art. 85) desde *(Título X, D. Adicional decimoquinta. Requerimiento de información por parte de la Comisión Nacional del Mercado de Valores.)*
-- **Cita a**: [**BOE-A-1999-23750**](./LO15_1999_proteccion_datos_caracter_personal.md) (D. Transitoria segunda) desde *(Título X, D. Transitoria segunda. Códigos tipo inscritos en las autoridades de protección de datos conforme a la [Ley Orgánica 15/1999](./LO15_1999_proteccion_datos_caracter_personal.md), de 13 de diciembre, de Protección de Datos de Carácter Personal.)*
-- **Cita a**: [**BOE-A-1999-23750**](./LO15_1999_proteccion_datos_caracter_personal.md) (Título IX, Capítulo III, Sección 2.ª) desde *(Título X, D. Transitoria tercera. Régimen transitorio de los procedimientos.)*
-- **Cita a**: [**BOE-A-2008-979**](./LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md) (Título IX, Capítulo III, Sección 2.ª) desde *(Título X, D. Transitoria tercera. Régimen transitorio de los procedimientos.)*
-- **Cita a**: [**RDL2_2015 Texto Refundido del Estatuto de los Trabajadores (ET)**](../09_personal_laboral_y_no_docente/RDL2_2015_aprueba_texto_refundido_ley_estatuto_trabajadores.md) desde *(Título X, Art. 20 bis)*
-- **Cita a**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md) desde *(Título X, D. Final decimocuarta. Modificación del texto refundido de la Ley del Estatuto Básico del Empleado Público.)*
-- **Cita a**: `norm-es-rdleg-5-2015` desde *(Título X, D. Final decimocuarta. Modificación del texto refundido de la Ley del Estatuto Básico del Empleado Público.)*
+- **Fundamentos derecho**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Articulos**: [**L19_2013 Transparencia y Buen Gobierno**](../01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md)
+- **Articulos**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Articulos**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Articulos**: [**LO1_1996 Proteccion Juridica del Menor**](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+- **Articulos**: [**BOE-A-1999-23750**](./LO15_1999_proteccion_datos_caracter_personal.md)
+- **Articulos**: [**BOE-A-2008-979**](./LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md)
+- **Articulos**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md)
+- **Articulos**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**BOE-A-2013-12632**](../07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
+- **Articulos**: [**RDL2_2015 Texto Refundido del Estatuto de los Trabajadores (ET)**](../09_personal_laboral_y_no_docente/RDL2_2015_aprueba_texto_refundido_ley_estatuto_trabajadores.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L19_2013 Transparencia y Buen Gobierno**](../01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**LO1_1996 Proteccion Juridica del Menor**](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+- [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+- [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](./L31_1995_prevencion_riesgos_laborales.md)
+- [**BOE-A-1999-23750**](./LO15_1999_proteccion_datos_caracter_personal.md)
+- [**BOE-A-2008-979**](./LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md)
+- [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**BOE-A-2013-12632**](../07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
+- [**RDL2_2015 Texto Refundido del Estatuto de los Trabajadores (ET)**](../09_personal_laboral_y_no_docente/RDL2_2015_aprueba_texto_refundido_ley_estatuto_trabajadores.md)
+

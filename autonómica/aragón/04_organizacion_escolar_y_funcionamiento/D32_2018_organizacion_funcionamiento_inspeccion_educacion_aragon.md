@@ -1,7 +1,8 @@
 ---
 id: norm-ara-d32-2018
 codigo_sintetizado: D32/2018
-titulo: Decreto 32/2018, de 20 de febrero, del Gobierno de Aragón, por el que se regula la Inspección de Educación de la Comunidad Autónoma de Aragón
+titulo: Decreto 32/2018, de 20 de febrero, del Gobierno de Aragón, por el que se regula
+  la Inspección de Educación de la Comunidad Autónoma de Aragón
 jurisdiccion: Aragón
 ambito: Autonómico
 organo_emisor: Departamento de Educación, Cultura y Deporte
@@ -24,15 +25,13 @@ tags:
 - plan-actuacion
 - supervision-docente
 - Aragon
-relaciones:
-  fundamentado_en:
-  - norma_id: norm-est-lo-2-2006
-    tipo: Ley Orgánica
-    numero: 2/2006
-    titulo: Ley Orgánica 2/2006, de 3 de mayo, de Educación
-  desarrolla: []
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-es-rd-276-2007
 ---
-
 # Decreto 32/2018, de 20 de febrero, del Gobierno de Aragón, por el que se regula la Inspección de Educación de la Comunidad Autónoma de Aragón
 
 ## Preámbulo
@@ -43,14 +42,14 @@ caso, incluye la ordenación del sector de la enseñanza y de la actividad docen
 su programación, inspección y evaluación, de acuerdo con lo dispuesto en la Constitución 
 Española y en las leyes orgánicas que la desarrollan, sin perjuicio de las facultades que atri -
 buye al Estado el artículo 149.1.30.ª y a la Alta Inspección para su cumplimiento y garantía.
-En cumplimiento del mandato constitucional y de la normativa vigente en su día, la Comunidad Autónoma de Aragón procedió a regular la organización y funcionamiento de la Inspección de Educación mediante el Decreto 211/2000, de 5 de diciembre. Sin embargo, la posterior publicación de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, estableció un nuevo 
+En cumplimiento del mandato constitucional y de la normativa vigente en su día, la Comunidad Autónoma de Aragón procedió a regular la organización y funcionamiento de la Inspección de Educación mediante el Decreto 211/2000, de 5 de diciembre. Sin embargo, la posterior publicación de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, estableció un nuevo 
 marco normativo para el ejercicio de la inspección educativa por parte de las Administraciones 
 públicas, lo que hace necesaria la publicación de una nueva norma autonómica que adapte la 
 organización y el funcionamiento de la inspección educativa de Aragón a lo establecido por 
 esa Ley Orgánica e introduzca las modificaciones y cambios necesarios para que su funcio -
 namiento proporcione una adecuada respuesta a las demandas surgidas en nuestro sistema 
 educativo, teniendo en cuenta sus prioridades y peculiaridades y las políticas educativas desarrolladas en la Comunidad Autónoma.
-Asimismo, el Real Decreto 276/2007, de 23 de febrero, modificó las normas básicas para 
+Asimismo, el [Real Decreto 276/2007](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md), de 23 de febrero, modificó las normas básicas para 
 el acceso al Cuerpo de Inspectores de Educación.
 Como consecuencia de estos cambios normativos y de las demandas de la sociedad, resulta esencial para el buen funcionamiento de nuestro sistema educativo configurar una ins -
 pección educativa eficiente, cuya práctica profesional contribuya de manera decisiva a la 
@@ -92,7 +91,7 @@ boración de lista para el desempeño temporal de puestos de trabajo de inspecto
 cación, con carácter accidental en comisión de servicios.
 El título IV del presente decreto se dedica a la formación de los inspectores de educación 
 y a la evaluación de la Inspección de Educación.
-En cumplimiento del artículo 129 de la Ley 39/2015, de 1 de octubre, del Procedimiento 
+En cumplimiento del artículo 129 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento 
 Administrativo Común de las Administraciones Públicas, en la tramitación de este decreto se 
 han respetado los principios de buena regulación, de necesidad y eficacia, proporcionalidad, 
 seguridad jurídica, transparencia y eficiencia.
@@ -102,7 +101,7 @@ dades del sistema educativo; el decreto contiene la regulación imprescindible p
 atender la obligación de supervisión del sistema educativo que corresponde al Departa -
 mento con competencias en materia de educación no universitaria de la Comunidad Au -
 tónoma; los preceptos que establece son coherentes con el ordenamiento jurídico, en 
-especial con la Ley Orgánica 2/2006, de mayo, de Educación, para generar estabilidad, 
+especial con la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de mayo, de Educación, para generar estabilidad, 
 claridad y certidumbre en la regulación de la inspección educativa; se ha posibilitado el 
 acceso sencillo, universal y actualizado a los documentos propios de su proceso de ela -
 boración y se ha facilitado la participación activa de los potenciales destinatarios en la 
@@ -163,7 +162,7 @@ mejora continua, mediante la evaluación y el asesoramiento.
 d) Evaluar los centros y servicios educativos, la función directiva y la práctica docente y 
 participar en la evaluación del sistema educativo y de los elementos que lo integran.
 e) V elar por el respeto y aplicación de los principios y valores recogidos en la Constitución 
-Española, en la Ley Orgánica 8/1985, de 3 de julio, reguladora del derecho a la educación, en la Ley Orgánica 2/2006, de 3 de mayo, de Educación, y en el Estatuto de Autonomía de Aragón, incluidos los destinados a fomentar la igualdad real entre hombres 
+Española, en la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del derecho a la educación, en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y en el Estatuto de Autonomía de Aragón, incluidos los destinados a fomentar la igualdad real entre hombres 
 y mujeres y la educación para la resolución pacífica de los conflictos.
 f) V elar por el cumplimiento, en los centros, servicios y programas educativos, de las 
 leyes, reglamentos y demás disposiciones vigentes que afecten al sistema educativo.
@@ -666,3 +665,14 @@ y Administración Pública,
 FERNANDO GIMENO MARÍN
 La Consejera de Educación, Cultura y Deporte,
 MARÍA TERESA PÉREZ ESTEBAN
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+

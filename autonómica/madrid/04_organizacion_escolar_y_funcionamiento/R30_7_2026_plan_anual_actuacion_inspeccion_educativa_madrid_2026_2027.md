@@ -27,10 +27,13 @@ tags:
 - evaluación centros
 relaciones:
   fundamenta_en:
-  - norm-mad-d61-2019
-  - norm-mad-d248-2023
+  - norma_id: norm-mad-d248-2023
+  deroga:
+  - norma_id: norm-mad-r9-10-2019-plan-general-actuacion-inspeccion-educativa-madrid
+  - norma_id: norm-mad-r29-9-2020-plan-general-actuacion-inspeccion-educativa-madrid
+  - norma_id: norm-mad-r26-7-2024-plan-anual-actuacion-inspeccion-educativa-madrid
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-d248-2023
 - norma_id: norm-mad-l1-2022
 - norma_id: norm-mad-d61-2019-organizacion-estructura-funcionamiento-inspeccion-educativa-madrid
@@ -38,10 +41,10 @@ fundamentos_derecho:
 - norma_id: norm-mad-d32-2019
 - norma_id: norm-mad-o6-2023
 - norma_id: norm-mad-r26-11-2024-instrucciones-protocolo-prevencion-conductas-autolesivas-suicidio-centros-educativos-madrid
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2026-2622
 - norma_id: norm-es-2010-12201
+- norma_id: norm-mad-d120-2017
 ---
 # Resolución de 30 de julio de 2026, de la Viceconsejería de Política y Organización Educativa, por la que se aprueba el Plan Anual de Actuación de la Inspección Educativa para el curso 2026-2027.
 
@@ -146,7 +149,7 @@ Territoriales de Actuación.
 territoriales. 
  
 1. Legislación aplicable. 
-1.1. [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación. 
+1.1. [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. 
 1.2. [Ley 1/2022](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md), de 10 de febrero, Maestra de Libertad de Elección Educativa de 
 la Comunidad de Madrid. 
 1.3. [Real Decreto 68/2026](../../../estatal/04_organizacion_escolar_y_funcionamiento/RD68_2026_regula_inspeccion_educativa.md), de 4 de febrero, por el que se regula la inspección 
@@ -400,7 +403,7 @@ Las actuaciones de los inspectores que se lleven a cabo en el campo de Informaci
 apoyo y colaboración a las Direcciones de Área Territorial y a otros órganos de la 
 Administración educativa, solo se realizarán en aquellas circunstancias que no puedan 
 ser resueltas por los directores de los centros en el ejercicio de sus competencias 
-recogidas en el artículo 132 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.  
+recogidas en el artículo 132 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.  
 Algunas actuaciones habituales serán objeto de un tratamiento homogéneo en los cinco 
 servicios territoriales mediante la utilización de los correspondientes instrumentos 
 específicos o, en su caso, de guías para la supervisión, proporcionados a tal efecto por 
@@ -981,7 +984,7 @@ inspectores de educación. El artículo 53 de la [Orden 732/2021](./O732_2021_de
 que la formación permanente de los inspectores de educación estará orientada a la 
 adquisición y profundización en los conocimientos y técnicas relativas a sus funciones, 
 capacidades y actuaciones. 
-El Decreto 120/2017, de 3 de octubre, del Consejo de Gobierno, por el que se regula la 
+El [Decreto 120/2017](../08_personal_docente/D120_2017_formacion_permanente_dedicacion_innovacion_personal_docente_madrid.md), de 3 de octubre, del Consejo de Gobierno, por el que se regula la 
 formación permanente, la dedicación y la innovación del personal docente no 
 universitario de la Comunidad de Madrid recoge en su disposición adicional primera, 
 que las actividades integradas en los planes de formación y de actualización profesional 
@@ -1075,3 +1078,28 @@ ante cualquier incidencia.
 se atendrán a las indicaciones que se detallan en el Manual de Estilo de la Inspección 
 Educativa. 
 (03/13.113/26)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamenta en**: [**D248_2023 Estructura Organica Consejeria Educacion Ciencia Universidades Madrid**](../01_marco_normativo_general_y_organico/D248_2023_estructura_organica_consejeria_educacion_ciencia_universidades_madrid.md)
+- **Deroga**: [**R9 10 2019 Plan General Actuacion Inspeccion Educativa Madrid**](./R9_10_2019_plan_general_actuacion_inspeccion_educativa_madrid.md)
+- **Deroga**: [**R29 9 2020 Plan General Actuacion Inspeccion Educativa Madrid**](./R29_9_2020_plan_general_actuacion_inspeccion_educativa_madrid.md)
+- **Deroga**: [**R26 7 2024 Plan Anual Actuacion Inspeccion Educativa Madrid**](./R26_7_2024_plan_anual_actuacion_inspeccion_educativa_madrid.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D248_2023 Estructura Organica Consejeria Educacion Ciencia Universidades Madrid**](../01_marco_normativo_general_y_organico/D248_2023_estructura_organica_consejeria_educacion_ciencia_universidades_madrid.md)
+- [Ley 1/2022, de 10 de febrero, Maestra de Libertad de Elección Educativa de la Comunidad...](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md)
+- [**Reglamento Organico De La Inspeccion Educativa De La Comunidad De Madrid**](./D61_2019_organizacion_estructura_funcionamiento_inspeccion_educativa_madrid.md)
+- [**Desarrollo De La Organizacion Y Funcionamiento De La Inspeccion Educativa Madrid**](./O732_2021_desarrollo_decreto_inspeccion_educativa_madrid.md)
+- [Decreto 32/2019, de 9 de abril, por el que se establece el marco regulador de la conviv...](../07_convivencia_bienestar_y_protocolos/D32_2019_marco_regulador_convivencia_centros_docentes_madrid.md)
+- [**O6_2023 Creacion Unidad Convivencia Acoso Escolar Madrid**](../07_convivencia_bienestar_y_protocolos/O6_2023_creacion_unidad_convivencia_contra_acoso_escolar_madrid.md)
+- [**R26 11 2024 Instrucciones Protocolo Prevencion Conductas Autolesivas Suicidio Centros Educativos Madrid**](../07_convivencia_bienestar_y_protocolos/R26_11_2024_instrucciones_protocolo_prevencion_conductas_autolesivas_suicidio_centros_educativos_madrid.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2026-2622**](../../../estatal/04_organizacion_escolar_y_funcionamiento/RD68_2026_regula_inspeccion_educativa.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**D120_2017 Formacion Permanente Dedicacion e Innovacion del Personal Docente Madrid**](../08_personal_docente/D120_2017_formacion_permanente_dedicacion_innovacion_personal_docente_madrid.md)
+

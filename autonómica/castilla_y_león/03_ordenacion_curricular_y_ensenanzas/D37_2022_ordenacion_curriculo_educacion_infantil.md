@@ -23,18 +23,13 @@ tags:
 - currículo
 - LOMLOE
 - Educación Infantil
-relaciones:
-  desarrolla:
-  - norma_id: norm-es-lo2-2006
-    titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-    descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos
-      de la etapa
+relaciones: {}
 fundamentos_derecho:
-- norma_id: norm-es-lo2-2006
-  titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-  descripcion: Marco orgánico estatal de las enseñanzas mínimas
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-rd-95-2022
+- norma_id: norm-cyl-l-3-1999
 ---
-
 # Decreto 37/2022, de 29 de septiembre, por el que se establece la ordenación y el currículo de la educación infantil en la Comunidad de Castilla y León
 
 Núm. 190
@@ -50,7 +45,7 @@ El Estatuto de Autonomía de Castilla y León, en su artículo 73.1, atribuye a 
 Comunidad de Castilla y León la competencia de desarrollo legislativo y ejecución de
 la enseñanza en toda su extensión, niveles y grados, modalidades y especialidades
 de acuerdo con lo dispuesto en la normativa estatal.
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación, tras su modificación por la Ley
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, tras su modificación por la Ley
 Orgánica 3/2020, de 29 de diciembre, establece en el artículo 6.3 que el Gobierno
 fijará, en relación con los objetivos, competencias, contenidos y criterios de
 evaluación, los aspectos básicos del currículo, que constituyen las enseñanzas
@@ -74,7 +69,7 @@ CV: BOCYL-D-30092022-1
 
 Núm. 190
 Viernes, 30 de septiembre de 2022
-Mediante Real Decreto 95/2022, de 1 de febrero, se establece la ordenación y las
+Mediante [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1 de febrero, se establece la ordenación y las
 enseñanzas mínimas de la Educación Infantil, en cuyo artículo 10.1 determina que
 las administraciones educativas establecerán el currículo de toda la etapa de
 Educación Infantil, del que formarán parte, en todo caso, las enseñanzas mínimas
@@ -166,7 +161,7 @@ en vigor, que se producirá al día siguiente de su publicación en el Boletín 
 Castilla y León.
 En la elaboración de este decreto se han observado los principios de necesidad,
 eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia exigidos por
-el artículo 129 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo
+el artículo 129 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo
 Común de las Administraciones Públicas, y los de coherencia, accesibilidad y
 responsabilidad, que añade la Ley 2/2010, de 11 de marzo, de Derechos de los
 Ciudadanos en sus relaciones con la Administración de la Comunidad de Castilla y
@@ -174,7 +169,7 @@ León y de Gestión Pública.
 En virtud del principio de necesidad y eficacia, el presente decreto se ha
 elaborado, para adecuar la ordenación de estas enseñanzas, así como su currículo
 en la Comunidad de Castilla y León, a los cambios normativos operados en la
-redacción de la Ley Orgánica 2/2006, de 3 de mayo, como consecuencia de la
+redacción de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, como consecuencia de la
 modificación de la Ley Orgánica 2/2020, de 29 de diciembre, afectando a las materias
 enumeradas anteriormente.
 En relación con el principio de proporcionalidad, este decreto contiene la
@@ -208,13 +203,13 @@ El principio de transparencia se ha cumplido en la tramitación del decreto a tr
 del Portal de Gobierno Abierto de la Junta de Castilla y León, de conformidad con lo
 previsto en el artículo 76 en relación con el artículo 75 de la Ley 3/2001, del Gobierno
 y de la Administración de la Comunidad de Castilla y León, así como del artículo 133
-de la Ley 39/2015, de 1 de octubre, respecto de los trámites de consulta pública
+de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, respecto de los trámites de consulta pública
 previa y de audiencia e información pública, y del artículo 16 de la Ley 3/2015, de 4
 de marzo, de Transparencia y Participación Ciudadana de Castilla y León, respecto
 del trámite de participación ciudadana.
 En la tramitación del procedimiento llevado a cabo para la elaboración del
 presente decreto se ha recabado dictamen del Consejo Escolar de Castilla y León de
-conformidad con el artículo 8.1.a) de la Ley 3/1999, de 17 de marzo, del Consejo
+conformidad con el artículo 8.1.a) de la [Ley 3/1999](../02_gestion_y_administracion_centros/L3_1999_consejo_escolar_castilla_leon.md), de 17 de marzo, del Consejo
 Escolar de Castilla y León.
 En su virtud, la Junta de Castilla y León, a propuesta de la Consejera de
 Educación, de acuerdo con el dictamen del Consejo Consultivo de Castilla y León, y
@@ -241,7 +236,7 @@ identidad propia que atiende al alumnado desde el nacimiento hasta los seis año
 edad.
 2. Esta etapa se ordena en dos ciclos. El primer ciclo comprende desde los cero
 hasta los tres años y el segundo desde los tres hasta los seis años.
-3. En virtud del artículo 5.2 del Real Decreto 95/2022, de 1 de febrero, por el que
+3. En virtud del artículo 5.2 del [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1 de febrero, por el que
 se establece la ordenación y las enseñanzas mínimas de la Educación Infantil, en el
 primer ciclo, la Comunidad de Castilla y León realizará un incremento progresivo de
 la gratuidad de la oferta de plazas a partir del curso académico 2022-2023. El
@@ -249,7 +244,7 @@ segundo ciclo será gratuito en los centros sostenidos con fondos públicos.
 ### Artículo 3. Finalidad de la etapa.
 
 La educación infantil en la Comunidad de Castilla y León tendrá por finalidad,
-además de la establecida en el artículo 4 del Real Decreto 95/2022, de 1 de febrero,
+además de la establecida en el artículo 4 del [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1 de febrero,
 la de contribuir a la identificación y establecimiento de vínculos compartidos por parte
 del alumnado con la historia y tradiciones propias, con el fin de iniciarse en el
 reconocimiento y valoración de su patrimonio artístico, cultural y natural, con una
@@ -257,8 +252,8 @@ actitud de interés y respeto que contribuya a su conservación.
 ### Artículo 4. Principios generales de la etapa.
 
 Los principios generales de la educación infantil en la Comunidad de Castilla y
-León, son los establecidos en el artículo 12 de la Ley Orgánica 2/2006, de 3 de mayo,
-de Educación y en el artículo 5 del Real Decreto 95/2022, de 1 de febrero, y además
+León, son los establecidos en el artículo 12 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo,
+de Educación y en el artículo 5 del [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1 de febrero, y además
 los siguientes:
 CV: BOCYL-D-30092022-1
 
@@ -303,7 +298,7 @@ Núm. 190
 Viernes, 30 de septiembre de 2022
 h) Principios metodológicos.
 i) Situaciones de aprendizaje.
-2. De conformidad con lo establecido en el artículo 10.2 del Real Decreto 95/2022,
+2. De conformidad con lo establecido en el artículo 10.2 del [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md),
 de 1 de febrero, los centros educativos, como parte de su propuesta pedagógica,
 desarrollarán y completarán el currículo establecido en este decreto, adaptándolo a
 las características personales de cada alumno, así como a su realidad
@@ -311,7 +306,7 @@ socioeducativa.
 ### Artículo 6. Objetivos de la etapa.
 
 Los objetivos de la educación infantil en la Comunidad de Castilla y León son los
-establecidos en el artículo 13 de la Ley Orgánica 2/2006, de 3 de mayo, y en el
+establecidos en el artículo 13 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, y en el
 ### artículo 7 del Real Decreto 95/2022, de 1 de febrero, y además los siguientes:
 
 a) Iniciarse en el conocimiento y valoración de la cultura, tradiciones y valores
@@ -324,7 +319,7 @@ ciencia, ingeniería y tecnología, de manera que fomente el descubrimiento,
 curiosidad, cuidado y respeto por el entorno.
 ### Artículo 7. Competencias clave.
 
-1. De conformidad con el anexo I del Real Decreto 95/2022, de 1 de febrero, las
+1. De conformidad con el anexo I del [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1 de febrero, las
 competencias clave son las siguientes:
 a) Competencia en comunicación lingüística.
 b) Competencia plurilingüe.
@@ -378,7 +373,7 @@ Núm. 190
 Viernes, 30 de septiembre de 2022
 ### Artículo 10. Principios pedagógicos.
 
-1. Sin perjuicio de lo establecido en el artículo 6 del Real Decreto 95/2022, de 1
+1. Sin perjuicio de lo establecido en el artículo 6 del [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1
 de febrero, y como concreción de los principios generales reflejados en el artículo 4
 de este decreto, se determinan los siguientes principios pedagógicos que identifican
 el conjunto de normas que deben orientar la vida del centro educativo, al objeto de
@@ -470,7 +465,7 @@ el alumnado, adecuándolas a sus características evolutivas y a sus ritmos
 y estilos de aprendizaje.
 ### Artículo 13. Elementos transversales del currículo.
 
-1. Además de los establecidos en el artículo 6 del Real Decreto 95/2022, de 1 de
+1. Además de los establecidos en el artículo 6 del [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1 de
 febrero, durante esta etapa se trabajarán la cooperación y colaboración, la
 estimulación creativa y el desarrollo de hábitos y rutinas.
 2. Asimismo, se favorecerá que el alumnado establezca relaciones proactivas,
@@ -483,7 +478,7 @@ patrimonio rural de la Comunidad de Castilla y León.
 Organización de la etapa
 ### Artículo 14. Áreas de la etapa.
 
-1. De acuerdo con lo establecido en el artículo 8 del Real Decreto 95/2022, de 1
+1. De acuerdo con lo establecido en el artículo 8 del [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1
 de febrero, las áreas de la educación infantil son las siguientes:
 a) Crecimiento en Armonía.
 b) Descubrimiento y Exploración del Entorno.
@@ -552,7 +547,7 @@ educativa.
 ### Artículo 16. Enseñanzas impartidas en lenguas extranjeras o en lenguas
 
 cooficiales de otras Comunidades Autónomas.
-1. En virtud de la disposición adicional segunda del Real Decreto 95/2022, de 1
+1. En virtud de la disposición adicional segunda del [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1
 de febrero, la consejería competente en materia de educación podrá establecer el
 uso de metodologías de aprendizaje integrado de contenidos y lenguas extranjeras.
 Igualmente, la consejería competente en materia de educación podrá establecer
@@ -567,7 +562,7 @@ Núm. 190
 Viernes, 30 de septiembre de 2022
 2. Las secciones lingüísticas creadas en centros educativos de la Comunidad de
 Castilla y León por la consejería competente en materia de educación que, de
-acuerdo con lo previsto en el artículo 6.9 de la Ley Orgánica 2/2006, de 3 de mayo,
+acuerdo con lo previsto en el artículo 6.9 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo,
 impartan currículos mixtos de enseñanzas del sistema educativo español y de otros
 sistemas educativos, se regirán por lo establecido en el presente decreto y, en todo
 caso, en sus disposiciones específicas.
@@ -576,7 +571,7 @@ caso, en sus disposiciones específicas.
 Evaluación y promoción
 ### Artículo 17. Evaluación del alumnado.
 
-1. En virtud de lo dispuesto en el artículo 12.1 del Real Decreto 95/2022, de 1 de
+1. En virtud de lo dispuesto en el artículo 12.1 del [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1 de
 febrero, la evaluación en esta etapa será global, continua y formativa. Además, en la
 Comunidad de Castilla y León será criterial y orientadora.
 2. La evaluación en esta etapa estará orientada a identificar las condiciones
@@ -653,7 +648,7 @@ Viernes, 30 de septiembre de 2022
 respeto a las diferencias individuales, a los que se refiere el artículo 10, constituirán
 la pauta ordinaria de la acción educativa de los docentes y demás profesionales de
 la educación.
-3. En base al artículo 13.2 del Real Decreto 95/2022, de 1 de febrero, con el
+3. En base al artículo 13.2 del [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1 de febrero, con el
 objetivo de garantizar la plena inclusión de todo el alumnado, la práctica educativa
 se adaptará a sus características personales y sociales, necesidades, intereses y
 estilo de aprendizaje. Igualmente, la intervención educativa procurará la identificación
@@ -712,7 +707,7 @@ infantil en la Comunidad de Castilla y León.
 opongan a lo dispuesto en el presente decreto.
 DISPOSICIONES FINALES
 Primera.- Calendario de implantación.
-De conformidad con la disposición final tercera del Real Decreto 95/2022, de 1 de
+De conformidad con la disposición final tercera del [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1 de
 febrero, el contenido del presente decreto se implantará en el curso 2022-2023.
 CV: BOCYL-D-30092022-1
 
@@ -742,7 +737,7 @@ La finalidad más importante de todo sistema educativo es lograr que los jóvene
 alcancen su máximo desarrollo integral, en un contexto de igualdad de oportunidades,
 adquiriendo las competencias que les permitan desenvolverse con garantías en la
 sociedad global de las próximas décadas.
-De acuerdo con los principios rectores que inspiran la Ley Orgánica 2/2006, de 3
+De acuerdo con los principios rectores que inspiran la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3
 de mayo, la educación se concibe como un aprendizaje permanente que se desarrolla
 a lo largo de la vida. En consecuencia, la educación infantil, como primera etapa que es
 de nuestro sistema educativo, supone el inicio del proceso de adquisición de las
@@ -916,7 +911,7 @@ desarrollar y expresar las ideas propias y un sentido de pertenencia a la socied
 desempeñar una función en esta en distintas formas y contextos.
 Relación entre las competencias clave y los objetivos de etapa.
 Dado que la adquisición de las competencias clave está ligada a la consecución
-de los objetivos planteados en la Ley Orgánica 2/2006, de 3 de mayo, para cada una de
+de los objetivos planteados en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, para cada una de
 las etapas, con carácter general, debe entenderse que la adquisición de aquellas
 implica, lógicamente, la consecución de estos, y viceversa. Esta relación entre
 competencias y objetivos de etapa pone de manifiesto el modo en que el dominio de
@@ -5231,3 +5226,14 @@ Competencia Específica 5
 
 
 CV: BOCYL-D-30092022-1
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**RD95_2022 Ensenanzas Minimas de Educacion Infantil**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md)
+- [**L3_1999 Consejo Escolar de Castilla y Leon**](../02_gestion_y_administracion_centros/L3_1999_consejo_escolar_castilla_leon.md)
+

@@ -1,7 +1,8 @@
 ---
 id: norm-ext-d61-2023
 codigo_sintetizado: D61/2023
-titulo: Decreto 61/2023, de 24 de mayo, por el que se regula la Inspección de Educación en la Comunidad Autónoma de Extremadura
+titulo: Decreto 61/2023, de 24 de mayo, por el que se regula la Inspección de Educación
+  en la Comunidad Autónoma de Extremadura
 jurisdiccion: Extremadura
 ambito: Autonómico
 organo_emisor: Consejería de Educación y Empleo
@@ -23,15 +24,12 @@ tags:
 - estructura-organizativa
 - supervision-docente
 - Extremadura
-relaciones:
-  fundamentado_en:
-  - norma_id: norm-est-lo-2-2006
-    tipo: Ley Orgánica
-    numero: 2/2006
-    titulo: Ley Orgánica 2/2006, de 3 de mayo, de Educación
-  desarrolla: []
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-ext-l-4-2011
 ---
-
 # Decreto 61/2023, de 24 de mayo, por el que se regula la Inspección de Educación en la Comunidad Autónoma de Extremadura
 
 ## Preámbulo
@@ -154,7 +152,7 @@ En el ejercicio de sus funciones, la inspección deberá asegurar el cumplimient
 
 y la garantía de derechos y deberes por los ciudadanos en el ámbito educativo.
 
-El artículo 148 de la Ley Orgánica 2/2006, de 2 de mayo, de Educación, concreta que la
+El artículo 148 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 2 de mayo, de Educación, concreta que la
 
 inspección del sistema educativo es competencia y responsabilidad de los poderes pú -
 
@@ -170,7 +168,7 @@ de cuantos participan en los procesos de enseñanza aprendizaje, la mejora del s
 
 educativo y la calidad y equidad de la enseñanza.
 
-La Ley 4/2011, de 7 de marzo, de Educación de Extremadura, se refiere a la Inspección de
+La [Ley 4/2011](../01_marco_normativo_general_y_organico/L4_2011_educacion_extremadura.md), de 7 de marzo, de Educación de Extremadura, se refiere a la Inspección de
 
 Educación en el capítulo IV de su título VIII y en el artículo 184 insta a la Administración
 
@@ -202,7 +200,7 @@ la Consejería de Educación y Empleo, atribuye a la Secretaría General de Educ
 
 ejercicio de las funciones de dirección, coordinación y supervisión de todas las materias
 
-de educación no universitaria reguladas por la Ley 4/2011, de 7 de marzo, de Educación
+de educación no universitaria reguladas por la [Ley 4/2011](../01_marco_normativo_general_y_organico/L4_2011_educacion_extremadura.md), de 7 de marzo, de Educación
 
 de Extremadura y, en concreto, la dirección, supervisión y coordinación de la Inspección
 
@@ -236,7 +234,7 @@ inspección de educación en Extremadura(DOE núm. 138, de 18 de julio).
 
 El 30 de diciembre de 2020 se publica la Ley Orgánica 3/2020, de 29 de diciembre, por
 
-la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación, que introduce
+la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, que introduce
 
 los principios de actuación, así como modificaciones en las funciones y atribuciones de la
 
@@ -392,11 +390,11 @@ El capítulo V regula la evaluación de la actuación inspectora.
 
 Esta norma se ajusta a los principios de buena regulación en el ejercicio de la potestad
 
-reglamentaria recogidos en el artículo 129 de la Ley 39/2015, de 1 de octubre, del Proce -
+reglamentaria recogidos en el artículo 129 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Proce -
 
 dimiento Administrativo Común de la Administraciones Públicas. El principio de necesidad
 
-trae su causa de la adecuación de la normativa vigente a la Ley Orgánica 2/2006, de 3 de
+trae su causa de la adecuación de la normativa vigente a la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de
 
 mayo, de Educación, modificada por la Ley Orgánica 3/2020, de 29 de diciembre, cuyos ar-
 
@@ -454,7 +452,7 @@ atribuciones, así como los mecanismos de acceso, movilidad, formación y evalua
 
 Las funciones de la Inspección de Educación serán las establecidas en el artículo 151 y 146.2
 
-de la Ley Orgánica 2/2006, de 3 de mayo, de Educación y en el artículo 182 de la Ley 4/2011,
+de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación y en el artículo 182 de la [Ley 4/2011](../01_marco_normativo_general_y_organico/L4_2011_educacion_extremadura.md),
 
 de 7 de marzo, de educación de Extremadura.
 
@@ -464,7 +462,7 @@ de 7 de marzo, de educación de Extremadura.
 
 tes del Cuerpo de Inspectores de Educación, según el artículo 152 y la disposición adicional
 
-séptima de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, así como los pertenecien-
+séptima de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, así como los pertenecien-
 
 tes al extinguido Cuerpo de Inspectores al Servicio de la Administración Educativa.
 
@@ -488,7 +486,7 @@ colaboración precisas para el desarrollo de su actividad.
 
 zada por el Cuerpo de Inspectores de Educación y formará parte de sus competencias, según
 
-se establece en el artículo 146.2 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+se establece en el artículo 146.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 Martes 30 de mayo de 2023
 
@@ -498,9 +496,9 @@ Martes 30 de mayo de 2023
 
 1.  Los inspectores e inspectoras de educación en el ejercicio de sus funciones, tendrán las
 
-atribuciones que se establecen en el artículo 153 de la Ley Orgánica 2/2006, de 3 de mayo,
+atribuciones que se establecen en el artículo 153 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo,
 
-de Educación y en el artículo 183 de la Ley 4/2011, de 7 de marzo, de educación de Ex -
+de Educación y en el artículo 183 de la [Ley 4/2011](../01_marco_normativo_general_y_organico/L4_2011_educacion_extremadura.md), de 7 de marzo, de educación de Ex -
 
 tremadura.
 
@@ -538,7 +536,7 @@ principios de jerarquía, planificación, tipicidad de las actuaciones, especial
 
 en equipo, coordinación y autonomía profesional y evaluación de resultados. Igualmente,
 
-de acuerdo a lo establecido en el artículo 153.bis de la Ley Orgánica 2/2006, de 3 de mayo,
+de acuerdo a lo establecido en el artículo 153.bis de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo,
 
 de Educación, la inspección educativa se realizará respetando los siguientes principios de
 
@@ -1206,7 +1204,7 @@ Martes 30 de mayo de 2023
 
 33550
 
-Ley Orgánica 2/2006, de 3 de mayo, de Educación, así como con el Real Decreto que regule
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, así como con el Real Decreto que regule
 
 el ingreso, acceso y adquisición de nuevas especialidades de los cuerpos docentes que esté
 
@@ -1238,7 +1236,7 @@ c) La secretaría del tribunal será asumida por uno de los cuatro vocales desig
 
 ## Artículo 23. Concurso de traslados.
 
-De conformidad con el apartado 4 de la disposición adicional sexta de la Ley Orgánica 2/2006,
+De conformidad con el apartado 4 de la disposición adicional sexta de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
 
 de 3 de mayo, de Educación, la Consejería con competencias en materia de educación podrá
 
@@ -1371,3 +1369,13 @@ El Presidente de la Junta de Extremadura,
 GUILLERMO FERNÁNDEZ VARA
 
 • • •
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L4_2011 Ley de Educacion de Extremadura**](../01_marco_normativo_general_y_organico/L4_2011_educacion_extremadura.md)
+

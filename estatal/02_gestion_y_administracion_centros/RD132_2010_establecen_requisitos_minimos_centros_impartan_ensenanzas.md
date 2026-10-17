@@ -62,40 +62,6 @@ relaciones:
     articulos_destino:
     - Art. 111
     - Art. 114
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título I
-    articulos_origen:
-    - Art. 3
-  - norma_id: norm-es-lo-8-1985
-    titulo_origen: Título I
-    articulos_origen:
-    - Art. 3
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título I
-    articulos_origen:
-    - Art. 3
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título I
-    articulos_origen:
-    - Art. 3
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título II
-    articulos_origen:
-    - Art. 8
-    articulos_destino:
-    - Art. 14
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título II
-    articulos_origen:
-    - Art. 8
-    articulos_destino:
-    - Art. 14
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título II
-    articulos_origen:
-    - Art. 8
-    articulos_destino:
-    - Art. 14
   desarrolla:
   - norma_id: norm-es-rd-659-2023
     titulo_origen: Título IV
@@ -127,30 +93,15 @@ relaciones:
     - D. Adicional séptima. Centros sometidos al Derecho común.
     articulos_destino:
     - Art. 24
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título IV
-    articulos_origen:
-    - D. Final primera. Título competencial.
-    articulos_destino:
-    - Art. 149
-    - Art. 27
   fundamento_de:
   - norma_id: norm-es-2012-5337
   - norma_id: norm-es-rd-476-2013
-  desarrollado_por:
-  - norma_id: norm-mad-d-43-2024
-  - norma_id: norm-mad-d-126-2017
-  - norma_id: norm-mad-d-15-2016
   fundamentos_derecho:
   - norma_id: norm-es-lo-2-2006
   articulos:
-  - norma_id: '1'
-  - norma_id: '6'
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
 fundamentos_derecho:
-- norma_id: norm-can-res-boc-2024-230-25
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-8-1985
 - norma_id: norm-es-2021-20113
@@ -175,12 +126,12 @@ Disposiciones de carácter general
 
 #### Artículo 2. Denominación de los centros docentes.
 
-Los centros docentes tendrán la denominación genérica que establecen los artículos 111 y 114 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+Los centros docentes tendrán la denominación genérica que establecen los artículos 111 y 114 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 #### Artículo 3. Requisitos de instalaciones comunes a todos los centros.
 
 1. Todos los centros docentes que impartan las enseñanzas de educación infantil de
-segundo ciclo, educación primaria, educación secundaria obligatoria, bachillerato y formación profesional se ajustarán a lo establecido en la [Ley Orgánica 8/1985](./LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, en la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de Educación y en las normas que las desarrollen, así como a lo dispuesto en el Real Decreto 314/2006, de 17 de marzo, por el que se aprueba el Código Técnico de Edificación.
+segundo ciclo, educación primaria, educación secundaria obligatoria, bachillerato y formación profesional se ajustarán a lo establecido en la [Ley Orgánica 8/1985](./LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, en la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de Educación y en las normas que las desarrollen, así como a lo dispuesto en el Real Decreto 314/2006, de 17 de marzo, por el que se aprueba el Código Técnico de Edificación.
 
 2. Los centros docentes mencionados en el apartado anterior deberán cumplir, como mínimo, los siguientes requisitos relativos a las instalaciones:
 a) Situarse en edificios independientes, destinados exclusivamente a uso escolar, si bien sus instalaciones podrán ser utilizadas fuera del horario escolar para la realización de otras actividades de carácter educativo, cultural o deportivo. En el caso de centros docentes que impartan el segundo ciclo de educación infantil, tendrán, además, acceso independiente del resto de instalaciones. Excepcionalmente, en el caso de centros públicos que impartan ciclos formativos de grado medio, grado superior o cursos de especialización de formación profesional, se podrá autorizar la ubicación de únicamente estas enseñanzas en edificios de titularidad pública con uso compartido, siempre que se halle claramente delimitado el espacio específicamente destinado a uso educativo.
@@ -229,7 +180,7 @@ Los centros docentes que ofrecen el segundo ciclo de la educación infantil tend
 
 1. La atención educativa en el primer ciclo de educación infantil correrá a cargo de profesionales que posean el título de Grado que habilite para el ejercicio de la profesión de maestro de educación infantil, el título de Maestro con la especialidad de educación infantil, o el título de Técnico Superior en Educación Infantil regulado en el Real Decreto 1394/2007, de 29 de octubre.
 
-2. Las Administraciones educativas garantizarán la presencia en los centros a los que se refiere el anterior apartado, del número necesario de graduados en el título que habilite para el ejercicio de la profesión de maestro de educación infantil, o de maestros con la especialidad en educación infantil para garantizar la elaboración, el seguimiento y la evaluación de la propuesta pedagógica a la que se refiere el artículo 14.2 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de educación.
+2. Las Administraciones educativas garantizarán la presencia en los centros a los que se refiere el anterior apartado, del número necesario de graduados en el título que habilite para el ejercicio de la profesión de maestro de educación infantil, o de maestros con la especialidad en educación infantil para garantizar la elaboración, el seguimiento y la evaluación de la propuesta pedagógica a la que se refiere el artículo 14.2 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación.
 
 3. El segundo ciclo de educación infantil correrá a cargo de profesionales que posean el
 título de Grado en Educación infantil, o el título de Maestro con la especialidad de educación infantil. Cuando las enseñanzas impartidas lo requieran, el grupo podrá ser atendido por maestros de otras especialidades.
@@ -276,7 +227,7 @@ De los centros de educación secundaria
 3. (Derogado)
 4. (Derogado)
 
-5. Los centros docentes que imparten títulos de Formación profesional estarán sometidos a los requisitos mínimos que establece este real decreto, así como los establecidos en el [Real Decreto 659/2023](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se desarrolla la Ordenación del Sistema de Formación Profesional, y la normativa que regule los títulos de técnico básico, técnico y técnico superior de formación profesional.
+5. Los centros docentes que imparten títulos de Formación profesional estarán sometidos a los requisitos mínimos que establece este real decreto, así como los establecidos en el [Real Decreto 659/2023](../03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se desarrolla la Ordenación del Sistema de Formación Profesional, y la normativa que regule los títulos de técnico básico, técnico y técnico superior de formación profesional.
 
 #### Artículo 14. Instalaciones y condiciones materiales de los centros que imparten educación secundaria obligatoria.
 
@@ -380,7 +331,7 @@ Los centros públicos y los centros privados autorizados serán inscritos en un 
 
 #### Disposición adicional séptima. Centros sometidos al Derecho común.
 
-En aplicación de lo establecido en el artículo 24.1 de la [Ley Orgánica 8/1985](./LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, los centros privados que impartan enseñanzas que no estén reguladas en la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, que están sometidos a las normas de derecho común, no podrán utilizar ninguna de las denominaciones genéricas establecidas en dicha ley para los centros docentes, ni cualesquiera otras que pudieran inducir a error o confusión con aquellas.
+En aplicación de lo establecido en el artículo 24.1 de la [Ley Orgánica 8/1985](./LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, los centros privados que impartan enseñanzas que no estén reguladas en la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, que están sometidos a las normas de derecho común, no podrán utilizar ninguna de las denominaciones genéricas establecidas en dicha ley para los centros docentes, ni cualesquiera otras que pudieran inducir a error o confusión con aquellas.
 
 #### Disposición adicional octava. Profesionales habilitados.
 
@@ -430,24 +381,27 @@ El presente real decreto entrará en vigor el día siguiente al de su publicaci�
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) desde *(Título IV, Art. 13)*
+### Relaciones Directas
+- **Cita**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md)
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
 - **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 24) desde *(Título IV, D. Adicional séptima. Centros sometidos al Derecho común.)*
-- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md) (Art. 24) desde *(Título IV, D. Adicional séptima. Centros sometidos al Derecho común.)*
-- **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 24) desde *(Título IV, D. Adicional séptima. Centros sometidos al Derecho común.)*
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 24) desde *(Título IV, D. Adicional séptima. Centros sometidos al Derecho común.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, Art. 27) desde *(Título IV, D. Final primera. Título competencial.)*
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md)
+- **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamento de**: [**BOE-A-2012-5337**](../08_personal_docente/RD14_2012_real_decreto_ley_medidas_urgentes_racionalizacion.md)
 - **Fundamento de**: [**RD476_2013 Cualificacion del Profesorado en Centros Privados**](./RD476_2013_regulan_condiciones_cualificacion_formacion_profesorado_centros.md)
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md) (Art. 14)
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 111, Art. 114) desde *(Título I, Art. 2)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 111, Art. 114) desde *(Título I, Art. 2)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 111, Art. 114) desde *(Título I, Art. 2)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título I, Art. 3)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md) desde *(Título I, Art. 3)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título I, Art. 3)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título I, Art. 3)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 14) desde *(Título II, Art. 8)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 14) desde *(Título II, Art. 8)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 14) desde *(Título II, Art. 8)*
+- **Fundamentos derecho**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md)
+- [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**RD659_2023 Ordenacion General de la Formacion Profesional**](../03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

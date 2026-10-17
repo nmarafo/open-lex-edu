@@ -37,188 +37,6 @@ relaciones:
     capitulo_destino: Capítulo VI
   - norma_id: norm-es-2010-12201
     capitulo_destino: Capítulo VI
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: 'Capítulo II. Ordenación de las enseñanzas profesionales de artes
-      plásticas y diseño: Títulos y ciclos formativos.'
-    articulos_origen:
-    - Art. 4
-    articulos_destino:
-    - Art. 53
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: 'Capítulo II. Ordenación de las enseñanzas profesionales de artes
-      plásticas y diseño: Títulos y ciclos formativos.'
-    articulos_origen:
-    - Art. 4
-    articulos_destino:
-    - Art. 53
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: 'Capítulo II. Ordenación de las enseñanzas profesionales de artes
-      plásticas y diseño: Títulos y ciclos formativos.'
-    articulos_origen:
-    - Art. 4
-    articulos_destino:
-    - Art. 53
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo IV. Currículo de los ciclos formativos.
-    articulos_origen:
-    - Art. 13
-    articulos_destino:
-    - Art. 6
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo IV. Currículo de los ciclos formativos.
-    articulos_origen:
-    - Art. 13
-    articulos_destino:
-    - Art. 6
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo IV. Currículo de los ciclos formativos.
-    articulos_origen:
-    - Art. 13
-    articulos_destino:
-    - Art. 6
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo V. Acceso y admisión.
-    articulos_origen:
-    - Art. 14
-    articulos_destino:
-    - Art. 52
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo V. Acceso y admisión.
-    articulos_origen:
-    - Art. 14
-    articulos_destino:
-    - Art. 52
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo V. Acceso y admisión.
-    articulos_origen:
-    - Art. 14
-    articulos_destino:
-    - Art. 52
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo V. Acceso y admisión.
-    articulos_origen:
-    - Art. 15
-    articulos_destino:
-    - Art. 52
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo V. Acceso y admisión.
-    articulos_origen:
-    - Art. 15
-    articulos_destino:
-    - Art. 52
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo V. Acceso y admisión.
-    articulos_origen:
-    - Art. 15
-    articulos_destino:
-    - Art. 52
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo V. Acceso y admisión.
-    articulos_origen:
-    - Art. 16
-    articulos_destino:
-    - Art. 52
-    - Art. 14
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo V. Acceso y admisión.
-    articulos_origen:
-    - Art. 16
-    articulos_destino:
-    - Art. 52
-    - Art. 14
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo V. Acceso y admisión.
-    articulos_origen:
-    - Art. 16
-    articulos_destino:
-    - Art. 52
-    - Art. 14
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo V. Acceso y admisión.
-    articulos_origen:
-    - Art. 16
-    articulos_destino:
-    - Art. 52
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo V. Acceso y admisión.
-    articulos_origen:
-    - Art. 16
-    articulos_destino:
-    - Art. 52
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo V. Acceso y admisión.
-    articulos_origen:
-    - Art. 16
-    articulos_destino:
-    - Art. 52
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo VIII. Convalidaciones y exenciones.
-    articulos_origen:
-    - D. Adicional cuarta. Otras titulaciones equivalentes a efectos de acceso.
-    articulos_destino:
-    - Art. 52
-    - Art. 14
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo VIII. Convalidaciones y exenciones.
-    articulos_origen:
-    - D. Adicional cuarta. Otras titulaciones equivalentes a efectos de acceso.
-    articulos_destino:
-    - Art. 52
-    - Art. 14
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo VIII. Convalidaciones y exenciones.
-    articulos_origen:
-    - D. Adicional cuarta. Otras titulaciones equivalentes a efectos de acceso.
-    articulos_destino:
-    - Art. 52
-    - Art. 14
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo VIII. Convalidaciones y exenciones.
-    articulos_origen:
-    - D. Final primera. Equivalencia entre los actuales títulos de Técnico y Técnico
-      superior de Artes Plásticas y Diseño y las nuevas titulaciones.
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo VIII. Convalidaciones y exenciones.
-    articulos_origen:
-    - D. Final primera. Equivalencia entre los actuales títulos de Técnico y Técnico
-      superior de Artes Plásticas y Diseño y las nuevas titulaciones.
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo VIII. Convalidaciones y exenciones.
-    articulos_origen:
-    - D. Final primera. Equivalencia entre los actuales títulos de Técnico y Técnico
-      superior de Artes Plásticas y Diseño y las nuevas titulaciones.
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo VIII. Convalidaciones y exenciones.
-    articulos_origen:
-    - D. Final segunda. Título competencial.
-    articulos_destino:
-    - Art. 149
-    disposiciones_destino:
-    - D. Final sexta
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo VIII. Convalidaciones y exenciones.
-    articulos_origen:
-    - D. Final segunda. Título competencial.
-    articulos_destino:
-    - Art. 149
-    disposiciones_destino:
-    - D. Final sexta
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo VIII. Convalidaciones y exenciones.
-    articulos_origen:
-    - D. Final segunda. Título competencial.
-    articulos_destino:
-    - Art. 149
-    disposiciones_destino:
-    - D. Final sexta
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo VIII. Convalidaciones y exenciones.
-    articulos_origen:
-    - D. Final segunda. Título competencial.
-    articulos_destino:
-    - Art. 149
-    disposiciones_destino:
-    - D. Final sexta
   deroga:
   - norma_id: norm-es-2001-7022
     capitulo_origen: Capítulo VIII. Convalidaciones y exenciones.
@@ -235,12 +53,10 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-lo-2-2006
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-2001-7022
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2001-7022
 - norma_id: norm-es-2021-20113
@@ -600,7 +416,7 @@ Periódicamente, el Gobierno procederá a la revisión y, en su caso, actualizac
 
 #### Disposición derogatoria única. Derogación normativa.
 
-Queda derogada la Orden de 16 de febrero de 1996, por la que se establecen los elementos básicos de los informes de evaluación del alumnado que curse los ciclos formativos de artes plásticas y diseño regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, así como los requisitos formales derivados del proceso de evaluación que son precisos para garantizar la movilidad de los alumnos.
+Queda derogada la Orden de 16 de febrero de 1996, por la que se establecen los elementos básicos de los informes de evaluación del alumnado que curse los ciclos formativos de artes plásticas y diseño regulados por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, así como los requisitos formales derivados del proceso de evaluación que son precisos para garantizar la movilidad de los alumnos.
 
 Igualmente quedan derogadas cuantas disposiciones de igual o inferior rango se opongan a lo dispuesto en este real decreto.
 
@@ -624,64 +440,47 @@ MERCEDES CABRERA CALVO-SOTELO
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](./LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](../02_gestion_y_administracion_centros/L31_1995_prevencion_riesgos_laborales.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamento de**: [**BOE-A-2026-12038**](../03_ordenacion_curricular_y_ensenanzas/RD452_2026_establece_ordenacion_ensenanzas_profesionales_artes_plasticas.md)
-- **Fundamento de**: [**Resolucion BOC 114**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R22_5_2018_dictan_instrucciones_concesion_premios_extraordinarios_ensenanzas.md)
-- **Fundamento de**: [**Resolucion BOC 103**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R13_2_2026_dictan_instrucciones_proceso_admision_alumnado_ciclos.md)
-- **Fundamento de**: [**Resolucion BOC 70**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R6_11_2017_dictan_instrucciones_organizacion_evaluacion_modulos_obra.md)
+- **Fundamentado en**: **BOE-A-2001-7022**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **L31_1995 Prevencion de Riesgos Laborales (LPRL)**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamento de**: **BOE-A-2026-12038**
+- **Fundamento de**: **Resolucion BOC 114**
+- **Fundamento de**: **Resolucion BOC 103**
+- **Fundamento de**: **Resolucion BOC 70**
 
 ### Fundamentos de Derecho
 
-- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](../02_gestion_y_administracion_centros/L31_1995_prevencion_riesgos_laborales.md)
-- [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](./LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **LO2_2006 Ley Organica de Educacion**
+- **L31_1995 Prevencion de Riesgos Laborales (LPRL)**
+- **BOE-A-2001-7022**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Capítulo VI)
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Capítulo VI)
-- **Modifica**: [**BOE-A-2010-12201**](./LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Capítulo VI)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 53) desde *(Capítulo II. Ordenación de las enseñanzas profesionales de artes plásticas y diseño: Títulos y ciclos formativos., Art. 4)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 53) desde *(Capítulo II. Ordenación de las enseñanzas profesionales de artes plásticas y diseño: Títulos y ciclos formativos., Art. 4)*
-- **Modifica**: [**BOE-A-2010-12201**](./LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 53) desde *(Capítulo II. Ordenación de las enseñanzas profesionales de artes plásticas y diseño: Títulos y ciclos formativos., Art. 4)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 6) desde *(Capítulo IV. Currículo de los ciclos formativos., Art. 13)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 6) desde *(Capítulo IV. Currículo de los ciclos formativos., Art. 13)*
-- **Modifica**: [**BOE-A-2010-12201**](./LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 6) desde *(Capítulo IV. Currículo de los ciclos formativos., Art. 13)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 52) desde *(Capítulo V. Acceso y admisión., Art. 14)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 52) desde *(Capítulo V. Acceso y admisión., Art. 14)*
-- **Modifica**: [**BOE-A-2010-12201**](./LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 52) desde *(Capítulo V. Acceso y admisión., Art. 14)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 52) desde *(Capítulo V. Acceso y admisión., Art. 15)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 52) desde *(Capítulo V. Acceso y admisión., Art. 15)*
-- **Modifica**: [**BOE-A-2010-12201**](./LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 52) desde *(Capítulo V. Acceso y admisión., Art. 15)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 52, Art. 14) desde *(Capítulo V. Acceso y admisión., Art. 16)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 52, Art. 14) desde *(Capítulo V. Acceso y admisión., Art. 16)*
-- **Modifica**: [**BOE-A-2010-12201**](./LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 52, Art. 14) desde *(Capítulo V. Acceso y admisión., Art. 16)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 52) desde *(Capítulo V. Acceso y admisión., Art. 16)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 52) desde *(Capítulo V. Acceso y admisión., Art. 16)*
-- **Modifica**: [**BOE-A-2010-12201**](./LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 52) desde *(Capítulo V. Acceso y admisión., Art. 16)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 52, Art. 14) desde *(Capítulo VIII. Convalidaciones y exenciones., D. Adicional cuarta. Otras titulaciones equivalentes a efectos de acceso.)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 52, Art. 14) desde *(Capítulo VIII. Convalidaciones y exenciones., D. Adicional cuarta. Otras titulaciones equivalentes a efectos de acceso.)*
-- **Modifica**: [**BOE-A-2010-12201**](./LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 52, Art. 14) desde *(Capítulo VIII. Convalidaciones y exenciones., D. Adicional cuarta. Otras titulaciones equivalentes a efectos de acceso.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo VIII. Convalidaciones y exenciones., D. Final primera. Equivalencia entre los actuales títulos de Técnico y Técnico superior de Artes Plásticas y Diseño y las nuevas titulaciones.)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo VIII. Convalidaciones y exenciones., D. Final primera. Equivalencia entre los actuales títulos de Técnico y Técnico superior de Artes Plásticas y Diseño y las nuevas titulaciones.)*
-- **Modifica**: [**BOE-A-2010-12201**](./LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo VIII. Convalidaciones y exenciones., D. Final primera. Equivalencia entre los actuales títulos de Técnico y Técnico superior de Artes Plásticas y Diseño y las nuevas titulaciones.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 149, D. Final sexta) desde *(Capítulo VIII. Convalidaciones y exenciones., D. Final segunda. Título competencial.)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 149, D. Final sexta) desde *(Capítulo VIII. Convalidaciones y exenciones., D. Final segunda. Título competencial.)*
-- **Modifica**: [**BOE-A-2010-12201**](./LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 149, D. Final sexta) desde *(Capítulo VIII. Convalidaciones y exenciones., D. Final segunda. Título competencial.)*
-- **Modifica**: `norm-es-c-1978` (Art. 149, D. Final sexta) desde *(Capítulo VIII. Convalidaciones y exenciones., D. Final segunda. Título competencial.)*
-- **Deroga**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) desde *(Capítulo VIII. Convalidaciones y exenciones., D. Derogatoria única. Derogación normativa.)*
+### Relaciones Directas
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](./LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Deroga**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
 - **Fundamentado en**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
 - **Fundamentado en**: [**BOE-A-2010-12201**](./LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Fundamentado en**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](../02_gestion_y_administracion_centros/L31_1995_prevencion_riesgos_laborales.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamento de**: [**BOE-A-2026-12038**](../03_ordenacion_curricular_y_ensenanzas/RD452_2026_establece_ordenacion_ensenanzas_profesionales_artes_plasticas.md)
+- **Fundamentos derecho**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Articulos**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](./LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](./LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

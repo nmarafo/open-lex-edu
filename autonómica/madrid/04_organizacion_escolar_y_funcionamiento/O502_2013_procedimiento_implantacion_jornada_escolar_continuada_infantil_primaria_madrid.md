@@ -15,7 +15,7 @@ fecha_disposicion: '2013-02-25'
 fecha_publicacion: '2013-03-05'
 boletin: BOCM
 numero_boletin: '54'
-estado: Vigente
+estado: Derogada
 redaccion: pdf_oficial_bocm
 fuente_oficial: https://www.bocm.es/boletin/CM_Orden_BOCM/2013/03/05/BOCM-20130305-2.PDF
 clasificacion:
@@ -28,8 +28,8 @@ tags:
 - educacion_primaria
 - comunidad_de_madrid
 relaciones:
-  desarrolla:
-  - norma_id: norm-mad-d94-2025
+  derogada_por:
+  - norma_id: norm-mad-d94-2025-regulacion-jornada-escolar-centros-docentes-madrid
 fundamentos_derecho:
 - norma_id: norm-mad-l12-1999-creacion-consejo-escolar-comunidad-madrid
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
@@ -400,3 +400,16 @@ Fdo.: _____________
  
 2 Táchese lo que no proceda. 
 (03/6.955/13)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Derogada por**: [**D94 2025 Regulacion Jornada Escolar Centros Docentes Madrid**](../02_gestion_y_administracion_centros/D94_2025_regulacion_jornada_escolar_centros_docentes_madrid.md)
+
+### Fundamentos de Derecho
+- [**Ley De Creacion Del Consejo Escolar De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L12_1999_creacion_consejo_escolar_comunidad_madrid.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [**Regulacion De La Jornada Escolar En Centros De Educacion Infantil Y Primaria Madrid**](../02_gestion_y_administracion_centros/O11994_2012_regulacion_jornada_escolar_centros_infantil_primaria_madrid.md)
+

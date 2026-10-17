@@ -26,7 +26,12 @@ fundamentos_derecho:
 - norma_id: norm-and-o-13-7-2007
 - norma_id: norm-and-o-26-7-2023
 - norma_id: norm-and-115-2002
+relaciones: {}
+categoria: 04_organizacion_escolar_y_funcionamiento
+fecha_promulgacion: '2026-08-10'
+comunidad_autonoma: Andalucía
 ---
+
 # Resolución de 3 de agosto de 2026, de la Viceconsejería, por la que se aprueban las instrucciones para el desarrollo, la dirección y la coordinación del Plan General de Actuación de la Inspección Educativa y el Plan de Formación para el Perfeccionamiento y Actualización Profesional, para el curso escolar 2026-2027.
 
 ## Preámbulo
@@ -298,3 +303,14 @@ Sexta. Seguimiento y evaluación de las actuaciones.
 Descargar PDF
 Disposición anterior
 Disposición siguiente
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md)
+- [**O13_7_2007 Organizacion Funcionamiento Inspeccion Educativa Andalucia**](../01_marco_normativo_general_y_organico/O13_7_2007_organizacion_funcionamiento_inspeccion_educativa_andalucia.md)
+- [**O26_7_2023 Plan General Actuacion Inspeccion Educativa Andalucia 2023 2027**](../01_marco_normativo_general_y_organico/O26_7_2023_plan_general_actuacion_inspeccion_educativa_andalucia_2023_2027.md)
+- [DECRETO 115/2002, de 25 de marzo, por el que se regula la organización y el funcionamie...](./D115_2002_reglamento_inspeccion_educativa_andalucia.md)

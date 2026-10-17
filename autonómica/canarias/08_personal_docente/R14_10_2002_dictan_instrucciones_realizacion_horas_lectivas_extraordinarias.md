@@ -35,27 +35,20 @@ relaciones:
   - norma_id: norm-es-lo-2-2006
   fundamentado_en:
   - norma_id: norm-can-l-6-2014
-  - norma_id: norm-can-res-boc-2002-148-77
   - norma_id: norm-es-rdl-5-2015
   - norma_id: norm-es-lo-2-2006
-  fundamento_de:
-  - norma_id: norm-can-res-boc-2002-148-77
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
-  articulos:
-  - norma_id: '1'
-  - norma_id: norm-can-res-boc-2002-148-77
 fuente_pdf_oficial: http://www.gobiernodecanarias.org/boc/2002/148/boc-2002-148-011.pdf
 fuente_juriscan: http://www.gobcan.es/juriscan/ficha.jsp?id=41360
 fundamentos_derecho:
-- norma_id: norm-can-res-boc-2002-148-77
 - norma_id: norm-can-d-140-1996
 ---
-# Dirección General de Promoción Educativa.- [Resolución de 14 de octubre de 2002](../03_ordenacion_curricular_y_ensenanzas/R14_10_2002_dictan_instrucciones_realizacion_horas_lectivas_extraordinarias.md), por la que se dictan instrucciones para la realización de horas lectivas extraordinarias en centros que desarrollen ofertas formativas de Educación de Personas Adultas (BOC n.º 148, de 6 de noviembre).
+# Dirección General de Promoción Educativa.- Resolución de 14 de octubre de 2002, por la que se dictan instrucciones para la realización de horas lectivas extraordinarias en centros que desarrollen ofertas formativas de Educación de Personas Adultas (BOC n.º 148, de 6 de noviembre).
 
 ## Preámbulo
 
-[Resolución de 14 de octubre de 2002](../03_ordenacion_curricular_y_ensenanzas/R14_10_2002_dictan_instrucciones_realizacion_horas_lectivas_extraordinarias.md), por la que se dictan instrucciones para la realización de horas lectivas extraordinarias en centros que desarrollen ofertas formativas de Educación de Personas Adultas. El [Decreto 140/1996](./D140_1996_regula_condiciones_imparticion_educacion_adultos_personal_adscrito.md), de 20 de junio (B.O.C. nº 81, de 5 de julio), regula las condiciones de impartición de la Educación de personas adultas por parte del personal adscrito a la Consejería de Educación, Cultura y Deportes. La Orden de 10 de mayo de 1991 (B.O.C. nº 91, de 10 de julio), de la Consejería de Educación, Cultura y Deportes, por la que se establece el contenido y objetivos del Programa de Educación de Personas Adultas, dispone la posibilidad de que los Centros de Educación de Personas Adultas cuenten con funcionarios docentes de distintos niveles no universitarios para el desarrollo de sus actividades. La Orden de 31 de agosto de 1999 (B.O.C. nº 148, de 8 de diciembre), de la Consejería de Educación, Cultura y Deportes, por la que se regulan distintos aspectos del funcionamiento de los Centros de Educación de Personas Adultas públicos, presenciales y a distancia, dependientes de la misma, establece el personal formador de dichos centros. La Orden de 10 de junio de 2002 (B.O.C. nº 88, de 28 de junio), por la que se normalizan las denominaciones genéricas y se hace público el directorio de los centros docentes públicos y privados, que escolarizan alumnado en enseñanzas no universitarias en el curso 2001/2002 en la Comunidad Autónoma de Canarias, modifica la denominación de los Centros de Educación de Adultos (C.E.A.) y de los Institutos de Bachilleratos a distancia (I.B.A.D.) y los transforma en Centros de Educación de Personas Adultas (C.E.P.A.) y Centros de Educación a distancia (C.E.A.D.), respectivamente. La especial estructura y organización de la Educación de Personas Adultas requiere la participación de profesorado que realiza sus tareas en horas extraordinarias una vez cumplida su jornada laboral, con la finalidad de facilitar la igualdad de oportunidades en el acceso a la formación y el desarrollo de las distintas ofertas formativas. Con el fin de concretar el desarrollo de estas actividades, y lo previsto en el Decreto 305/1991, de 29 de noviembre, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Cultura y Deportes (B.O.C. nº 161, de 9 de diciembre), esta Dirección General resuelve dictar las siguientes instrucciones para la realización de horas lectivas extraordinarias:
+Resolución de 14 de octubre de 2002, por la que se dictan instrucciones para la realización de horas lectivas extraordinarias en centros que desarrollen ofertas formativas de Educación de Personas Adultas. El [Decreto 140/1996](./D140_1996_regula_condiciones_imparticion_educacion_adultos_personal_adscrito.md), de 20 de junio (B.O.C. nº 81, de 5 de julio), regula las condiciones de impartición de la Educación de personas adultas por parte del personal adscrito a la Consejería de Educación, Cultura y Deportes. La Orden de 10 de mayo de 1991 (B.O.C. nº 91, de 10 de julio), de la Consejería de Educación, Cultura y Deportes, por la que se establece el contenido y objetivos del Programa de Educación de Personas Adultas, dispone la posibilidad de que los Centros de Educación de Personas Adultas cuenten con funcionarios docentes de distintos niveles no universitarios para el desarrollo de sus actividades. La Orden de 31 de agosto de 1999 (B.O.C. nº 148, de 8 de diciembre), de la Consejería de Educación, Cultura y Deportes, por la que se regulan distintos aspectos del funcionamiento de los Centros de Educación de Personas Adultas públicos, presenciales y a distancia, dependientes de la misma, establece el personal formador de dichos centros. La Orden de 10 de junio de 2002 (B.O.C. nº 88, de 28 de junio), por la que se normalizan las denominaciones genéricas y se hace público el directorio de los centros docentes públicos y privados, que escolarizan alumnado en enseñanzas no universitarias en el curso 2001/2002 en la Comunidad Autónoma de Canarias, modifica la denominación de los Centros de Educación de Adultos (C.E.A.) y de los Institutos de Bachilleratos a distancia (I.B.A.D.) y los transforma en Centros de Educación de Personas Adultas (C.E.P.A.) y Centros de Educación a distancia (C.E.A.D.), respectivamente. La especial estructura y organización de la Educación de Personas Adultas requiere la participación de profesorado que realiza sus tareas en horas extraordinarias una vez cumplida su jornada laboral, con la finalidad de facilitar la igualdad de oportunidades en el acceso a la formación y el desarrollo de las distintas ofertas formativas. Con el fin de concretar el desarrollo de estas actividades, y lo previsto en el Decreto 305/1991, de 29 de noviembre, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Cultura y Deportes (B.O.C. nº 161, de 9 de diciembre), esta Dirección General resuelve dictar las siguientes instrucciones para la realización de horas lectivas extraordinarias:
 
 1. Aspectos organizativos generales.
 
@@ -115,32 +108,35 @@ las imparte, salvo que circunstancias organizativas del centro hiciesen necesari
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**Resolucion BOC 77**](../03_ordenacion_curricular_y_ensenanzas/R14_10_2002_dictan_instrucciones_realizacion_horas_lectivas_extraordinarias.md)
-- **Fundamentado en**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamento de**: [**Resolucion BOC 77**](../03_ordenacion_curricular_y_ensenanzas/R14_10_2002_dictan_instrucciones_realizacion_horas_lectivas_extraordinarias.md)
-- **Desarrolla**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
-- **Desarrolla**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **Resolucion BOC 77**
+- **Fundamentado en**: **RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamento de**: **Resolucion BOC 77**
+- **Desarrolla**: **RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**
+- **Desarrolla**: **RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**Resolucion BOC 77**](../03_ordenacion_curricular_y_ensenanzas/R14_10_2002_dictan_instrucciones_realizacion_horas_lectivas_extraordinarias.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **Resolucion BOC 77**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
+### Relaciones Directas
 - **Desarrolla**: [**Decreto Educación Adultos 1996**](./D140_1996_regula_condiciones_imparticion_educacion_adultos_personal_adscrito.md)
 - **Desarrolla**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
 - **Desarrolla**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
 - **Desarrolla**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
 - **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**Resolucion BOC 77**](../03_ordenacion_curricular_y_ensenanzas/R14_10_2002_dictan_instrucciones_realizacion_horas_lectivas_extraordinarias.md)
 - **Fundamentado en**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamento de**: [**Resolucion BOC 77**](../03_ordenacion_curricular_y_ensenanzas/R14_10_2002_dictan_instrucciones_realizacion_horas_lectivas_extraordinarias.md)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+
+### Fundamentos de Derecho
+- [**Decreto Educación Adultos 1996**](./D140_1996_regula_condiciones_imparticion_educacion_adultos_personal_adscrito.md)
+

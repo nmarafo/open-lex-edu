@@ -24,25 +24,18 @@ tags:
 - escolarización
 - alumnos
 - Cantabria
-relaciones:
-  desarrolla:
-  - norma_id: norm-es-lo2-2006
-    titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-    descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos
-      de la etapa
+relaciones: {}
 fundamentos_derecho:
-- norma_id: norm-es-lo2-2006
-  titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-  descripcion: Marco orgánico estatal de las enseñanzas mínimas
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-ctb-d16-2009
 ---
-
 # Decreto 30/2022, de 21 de abril, que modifica el Decreto 16/2009, de 12 de marzo, por el que se regula el procedimiento para la admisión de alumnos en los centros docentes sostenidos con fondos públicos en la Comunidad Autónoma de Cantabria
 
 ## Preámbulo
 
-Con fecha de 20 de marzo de 2009, se publicó, en aplicación de la Ley Orgánica 2/2006, de Educación , el Decreto 16/2009, de 12 de marzo , destinado a regular los procesos de admisión de alumnos en centros sostenidos con fondos públicos, modificado posteriormente por el Decreto 7/2016, de 11 de febrero .
+Con fecha de 20 de marzo de 2009, se publicó, en aplicación de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de Educación , el [Decreto 16/2009](./D16_2009_procedimiento_admision_alumnos_centros_docentes_cantabria.md), de 12 de marzo , destinado a regular los procesos de admisión de alumnos en centros sostenidos con fondos públicos, modificado posteriormente por el Decreto 7/2016, de 11 de febrero .
 
-Ley Orgánica 3/2020, de 29 de diciembre , por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación , ha modificado el artículo 84.2 de la Ley Orgánica 2/2006 , estableciendo los nuevos criterios de admisión de alumnos en centros sostenidos con fondos públicos cuando no existan plazas suficientes.
+Ley Orgánica 3/2020, de 29 de diciembre , por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación , ha modificado el artículo 84.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) , estableciendo los nuevos criterios de admisión de alumnos en centros sostenidos con fondos públicos cuando no existan plazas suficientes.
 
 Esta modificación legal obliga a revisar las normas vigentes para admisión de alumnos en centros sostenidos con fondos públicos con el fin de recoger el nuevo conjunto de criterios fijados en la Ley Orgánica.
 
@@ -54,7 +47,7 @@ DISPONGO
 
 Modificación del
 
-Decreto 16/2009, de 12 de marzo
+[Decreto 16/2009](./D16_2009_procedimiento_admision_alumnos_centros_docentes_cantabria.md), de 12 de marzo
 
 , por el que se regula el procedimiento de admisión de alumnos en los Centros Públicos y Centros Privados Concertados que imparten Educación Infantil, Educación Primaria, Educación Secundaria Obligatoria, Bachillerato y Formación Profesional.
 
@@ -68,7 +61,7 @@ Se modifica el artículo 8 que pasará a tener la siguiente redacción:
 
 De conformidad con lo establecido en el
 
-artículo 84.2 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 84.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , y sin perjuicio de lo dispuesto en el artículo 5 del presente Decreto, la admisión en los centros públicos y en los centros privados concertados, cuando no existan plazas suficientes, se regirá de acuerdo con los siguientes criterios prioritarios:
 
@@ -120,7 +113,7 @@ Condición de víctima de violencia de género o de terrorismo.
 
 Tendrán preferencia en el área o zona de escolarización que corresponda al domicilio o al lugar de trabajo, indistintamente, de alguno de los padres, madres o personas que ostenten la tutoría legal aquellos alumnos y alumnas que se encuentren en alguna de las circunstancias recogidas en el
 
-artículo 84.7 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 84.7 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 .
 
@@ -343,3 +336,12 @@ LE0000355063_20220429
 Primera Se faculta a la titular de la Consejería de Educación y Formación Profesional para dictar las disposiciones precisas de ejecución del presente Decreto.
 
 Segunda El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial de Cantabria.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D16/2009**](./D16_2009_procedimiento_admision_alumnos_centros_docentes_cantabria.md)
+

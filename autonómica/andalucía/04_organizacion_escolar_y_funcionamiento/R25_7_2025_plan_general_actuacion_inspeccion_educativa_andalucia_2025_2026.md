@@ -26,11 +26,14 @@ fundamentos_derecho:
 - norma_id: norm-and-o-13-7-2007
 - norma_id: norm-and-o-26-7-2023
 - norma_id: norm-and-115-2002
-- norma_id: norm-can-res-boc-2024-230-25
-- norma_id: norm-can-res-134
 - norma_id: norm-es-lo-3-2022
 - norma_id: norm-es-rd-659-2023
+relaciones: {}
+categoria: 04_organizacion_escolar_y_funcionamiento
+fecha_promulgacion: '2025-07-31'
+comunidad_autonoma: Andalucía
 ---
+
 # Resolución de 25 de julio de 2025, de la Viceconsejería, por la que se aprueban las Instrucciones para el desarrollo, la dirección y la coordinación del Plan General de Actuación de la Inspección Educativa y el Plan de Formación para el Perfeccionamiento y Actualización Profesional, para el curso escolar 2025-2026.
 
 ## Preámbulo
@@ -848,8 +851,8 @@ demandas profesionales que la Consejería de Desarrollo Educativo y Formación P
 2. Responder a la necesidad formativa derivada del Plan General de Actuación de la Inspección de Educación para los cursos 2023/2027 
 y su concreción anual para el curso 2025/26.
 CONTENIDOS
-1. [Ley Orgánica 3/2022](../../canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de ordenación e integración de la Formación Profesional.
-2. [Real Decreto 659/2023](../../canarias/03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, que regula la ordenación del Sistema de Formación Profesional.
+1. [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de ordenación e integración de la Formación Profesional.
+2. [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, que regula la ordenación del Sistema de Formación Profesional.
 3. Marco normativo andaluz.
 4. Actuación Prioritaria 1, en el marco de la Formación Profesional.
 ACCIONES FORMATIVAS
@@ -1128,3 +1131,16 @@ Servicio Provincial de Inspección de SEVILLA
 3er. Trimestre
 3. Bases del Derecho Administrativo aplicado a los procedimientos habituales de actuación de la 
 Inspección Educativa.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md)
+- [**O13_7_2007 Organizacion Funcionamiento Inspeccion Educativa Andalucia**](../01_marco_normativo_general_y_organico/O13_7_2007_organizacion_funcionamiento_inspeccion_educativa_andalucia.md)
+- [**O26_7_2023 Plan General Actuacion Inspeccion Educativa Andalucia 2023 2027**](../01_marco_normativo_general_y_organico/O26_7_2023_plan_general_actuacion_inspeccion_educativa_andalucia_2023_2027.md)
+- [DECRETO 115/2002, de 25 de marzo, por el que se regula la organización y el funcionamie...](./D115_2002_reglamento_inspeccion_educativa_andalucia.md)
+- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)

@@ -71,55 +71,7 @@ relaciones:
     - Art. 9
     - Art. 29
     - Art. 21
-  - norma_id: norm-es-lo-3-2020
-    articulos_destino:
-    - Art. 6
-    - Art. 13
-    - Art. 129
-    - Art. 2
-    - Art. 9
-    - Art. 29
-    - Art. 21
-  - norma_id: norm-es-rd-217-2022
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 2
-  - norma_id: norm-es-rd-217-2022
-    capitulo_origen: Capítulo II. Organización y currículo.
-    seccion_origen: Sección 2. a
-    articulos_origen:
-    - Art. 13
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo II. Organización y currículo.
-    seccion_origen: Sección 2. a
-    articulos_origen:
-    - Art. 15
-    articulos_destino:
-    - Art. 3
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo II. Organización y currículo.
-    seccion_origen: Sección 2. a
-    articulos_origen:
-    - Art. 15
-    articulos_destino:
-    - Art. 3
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo II. Organización y currículo.
-    seccion_origen: Sección 2. a
-    articulos_origen:
-    - Art. 15
-    articulos_destino:
-    - Art. 3
   - norma_id: norm-mad-l1-2022
-    capitulo_origen: Capítulo IV. Evaluación.
-    seccion_origen: Sección 1. a
-    articulos_origen:
-    - Art. 20
-    articulos_destino:
-    - Art. 34
-    - Art. 29
-    - Art. 121
-  - norma_id: norm-es-lo-2-2006
     capitulo_origen: Capítulo IV. Evaluación.
     seccion_origen: Sección 1. a
     articulos_origen:
@@ -137,72 +89,6 @@ relaciones:
     - Art. 34
     - Art. 29
     - Art. 121
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo IV. Evaluación.
-    seccion_origen: Sección 1. a
-    articulos_origen:
-    - Art. 20
-    articulos_destino:
-    - Art. 34
-    - Art. 29
-    - Art. 121
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo IV. Evaluación.
-    seccion_origen: Sección 1. a
-    articulos_origen:
-    - Art. 20
-    articulos_destino:
-    - Art. 34
-    - Art. 29
-    - Art. 121
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo IV. Evaluación.
-    seccion_origen: Sección 2. a
-    articulos_origen:
-    - D. Adicional tercera.
-    articulos_destino:
-    - Art. 68
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo IV. Evaluación.
-    seccion_origen: Sección 2. a
-    articulos_origen:
-    - D. Adicional tercera.
-    articulos_destino:
-    - Art. 68
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo IV. Evaluación.
-    seccion_origen: Sección 2. a
-    articulos_origen:
-    - D. Adicional tercera.
-    articulos_destino:
-    - Art. 68
-  - norma_id: norm-es-rd-217-2022
-    capitulo_origen: Capítulo IV. Evaluación.
-    seccion_origen: Sección 2. a
-    articulos_origen:
-    - D. Adicional tercera.
-    articulos_destino:
-    - Art. 8
-    - Art. 9
-    disposiciones_destino:
-    - D. Adicional tercera
-  - norma_id: norm-es-rd-217-2022
-    capitulo_origen: Capítulo IV. Evaluación.
-    seccion_origen: Sección 2. a
-    articulos_origen:
-    - D. Final tercera. Entrada en vigor.
-    articulos_destino:
-    - Art. 6
-  - norma_id: norm-es-rd-217-2022
-    capitulo_origen: Capítulo IV. Evaluación.
-    seccion_origen: Sección 2. a
-    articulos_origen:
-    - D. Final tercera. Entrada en vigor.
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo IV. Evaluación.
-    seccion_origen: Sección 2. a
-    articulos_origen:
-    - D. Final tercera. Entrada en vigor.
   cita:
   - norma_id: norm-es-lo-2-2006
     capitulo_origen: Capítulo I
@@ -220,47 +106,9 @@ relaciones:
     capitulo_origen: Capítulo I
     titulo_destino: Título I
     capitulo_destino: Capítulo III
-  - norma_id: norm-es-rd-217-2022
-    capitulo_origen: Capítulo II. Organización y currículo.
-    seccion_origen: Sección 1. a
-    articulos_origen:
-    - Art. 11
-    disposiciones_destino:
-    - D. Adicional cuarta
   - norma_id: norm-es-lo-3-2018
     capitulo_origen: Capítulo IV. Evaluación.
     seccion_origen: Sección 3. a
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo IV. Evaluación.
-    seccion_origen: Sección 2. a
-    articulos_origen:
-    - D. Adicional primera.
-    disposiciones_destino:
-    - D. Adicional segunda
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo IV. Evaluación.
-    seccion_origen: Sección 2. a
-    articulos_origen:
-    - D. Adicional primera.
-    disposiciones_destino:
-    - D. Adicional segunda
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo IV. Evaluación.
-    seccion_origen: Sección 2. a
-    articulos_origen:
-    - D. Adicional primera.
-    disposiciones_destino:
-    - D. Adicional segunda
-  - norma_id: norm-es-rd-217-2022
-    capitulo_origen: Capítulo IV. Evaluación.
-    seccion_origen: Sección 2. a
-    articulos_origen:
-    - D. Final tercera. Entrada en vigor.
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo IV. Evaluación.
-    seccion_origen: Sección 2. a
-    articulos_origen:
-    - D. Final tercera. Entrada en vigor.
   fundamentado_en:
   - norma_id: norm-mad-l1-2022
     capitulo_origen: Capítulo I
@@ -290,13 +138,6 @@ relaciones:
     - Art. 12
     articulos_destino:
     - Art. 6
-  - norma_id: norm-es-rd-217-2022
-    capitulo_origen: Capítulo II. Organización y currículo.
-    seccion_origen: Sección 2. a
-    articulos_origen:
-    - Art. 12
-    articulos_destino:
-    - Art. 6
   - norma_id: norm-es-2010-12201
     capitulo_origen: Capítulo II. Organización y currículo.
     seccion_origen: Sección 2. a
@@ -304,63 +145,6 @@ relaciones:
     - Art. 12
     articulos_destino:
     - Art. 6
-  - norma_id: norm-es-rd-217-2022
-    capitulo_origen: Capítulo II. Organización y currículo.
-    seccion_origen: Sección 2. a
-    articulos_origen:
-    - Art. 14
-    articulos_destino:
-    - Art. 11
-  - norma_id: norm-es-rd-217-2022
-    capitulo_origen: Capítulo IV. Evaluación.
-    seccion_origen: Sección 2. a
-    articulos_origen:
-    - Art. 23
-    articulos_destino:
-    - Art. 31
-    - Art. 3
-    - Art. 22
-  - norma_id: norm-es-rd-217-2022
-    capitulo_origen: Capítulo IV. Evaluación.
-    seccion_origen: Sección 3. a
-    articulos_origen:
-    - Art. 25
-    articulos_destino:
-    - Art. 31
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo IV. Evaluación.
-    seccion_origen: Sección 1. a
-    articulos_origen:
-    - Art. 31
-    articulos_destino:
-    - Art. 73
-    - Art. 22
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo IV. Evaluación.
-    seccion_origen: Sección 1. a
-    articulos_origen:
-    - Art. 31
-    articulos_destino:
-    - Art. 73
-    - Art. 22
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo IV. Evaluación.
-    seccion_origen: Sección 1. a
-    articulos_origen:
-    - Art. 31
-    articulos_destino:
-    - Art. 73
-    - Art. 22
-  - norma_id: norm-es-rd-217-2022
-    capitulo_origen: Capítulo IV. Evaluación.
-    seccion_origen: Sección 2. a
-    articulos_origen:
-    - D. Final tercera. Entrada en vigor.
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo IV. Evaluación.
-    seccion_origen: Sección 2. a
-    articulos_origen:
-    - D. Final tercera. Entrada en vigor.
   - norma_id: norm-es-l-39-2015
   - norma_id: norm-mad-d-29-2013
   modifica:
@@ -385,11 +169,6 @@ relaciones:
     seccion_origen: Sección 2. a
     articulos_origen:
     - D. Adicional segunda.
-  - norma_id: norm-es-rd-217-2022
-    capitulo_origen: Capítulo IV. Evaluación.
-    seccion_origen: Sección 2. a
-    articulos_origen:
-    - D. Final tercera. Entrada en vigor.
   concordancia:
   - norma_id: norm-es-rd-217-2022
     capitulo_origen: Capítulo IV. Evaluación.
@@ -397,9 +176,8 @@ relaciones:
     articulos_origen:
     - D. Final tercera. Entrada en vigor.
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-mad-l1-2022
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-mad-l1-2022
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-rd-217-2022
@@ -410,14 +188,14 @@ fundamentos_derecho:
 ## Preámbulo
 
 **I**
-La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, introduce en la anterior redacción de la norma importantes cambios, promovidos con la finalidad de revisar las medidas previstas en el texto original y ulteriores modificaciones. De conformidad con el artículo 6.3 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, con el fin de asegurar una formación común y garantizar la validez de los títulos correspondientes, el Gobierno, previa consulta a las Comunidades Autónomas, ha fijado, en relación con los objetivos, competencias, contenidos y criterios de evaluación, los aspectos básicos del currículo, que constituyen las enseñanzas mínimas. En virtud de lo anterior, el Gobierno ha promulgado el [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo, por el que se establece la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria. El citado real decreto establece los objetivos, fines y principios generales y pedagógicos del conjunto de la etapa. La concreción en términos competenciales de estos fines y principios establece las competencias clave y el grado de desarrollo de las mismas previsto al finalizar estas enseñanzas. Asimismo, el referido real decreto fija, para cada una de las materias, las competencias específicas previstas para la Educación Secundaria Obligatoria, así como los criterios de evaluación y contenidos. De conformidad con el artículo 13.3 del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo, las administraciones educativas establecerán el currículo de la Educación Secundaria Obligatoria, del que formarán parte, en todo caso, las enseñanzas mínimas fijadas en el mismo y que requerirán, en el caso de la Comunidad de Madrid, el sesenta por ciento de los horarios escolares. A su vez, de acuerdo con el artículo 13.4, los centros docentes, en el uso de su autonomía, desarrollarán y completarán, en su caso, el currículo de esta etapa establecido por las administraciones educativas, concreción que formará parte de su proyecto educativo.
+La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, introduce en la anterior redacción de la norma importantes cambios, promovidos con la finalidad de revisar las medidas previstas en el texto original y ulteriores modificaciones. De conformidad con el artículo 6.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, con el fin de asegurar una formación común y garantizar la validez de los títulos correspondientes, el Gobierno, previa consulta a las Comunidades Autónomas, ha fijado, en relación con los objetivos, competencias, contenidos y criterios de evaluación, los aspectos básicos del currículo, que constituyen las enseñanzas mínimas. En virtud de lo anterior, el Gobierno ha promulgado el [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo, por el que se establece la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria. El citado real decreto establece los objetivos, fines y principios generales y pedagógicos del conjunto de la etapa. La concreción en términos competenciales de estos fines y principios establece las competencias clave y el grado de desarrollo de las mismas previsto al finalizar estas enseñanzas. Asimismo, el referido real decreto fija, para cada una de las materias, las competencias específicas previstas para la Educación Secundaria Obligatoria, así como los criterios de evaluación y contenidos. De conformidad con el artículo 13.3 del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo, las administraciones educativas establecerán el currículo de la Educación Secundaria Obligatoria, del que formarán parte, en todo caso, las enseñanzas mínimas fijadas en el mismo y que requerirán, en el caso de la Comunidad de Madrid, el sesenta por ciento de los horarios escolares. A su vez, de acuerdo con el artículo 13.4, los centros docentes, en el uso de su autonomía, desarrollarán y completarán, en su caso, el currículo de esta etapa establecido por las administraciones educativas, concreción que formará parte de su proyecto educativo.
 **II**
 sección a los programas de diversificación curricular, que vuelven a implantarse tras la promulgación de la Ley Orgánica 3/2020, de 29 de diciembre. Las enseñanzas de Religión, la impartición del currículo en lengua extranjera, la oferta de esta etapa educativa para las personas adultas y las condiciones de simultaneidad para cursar la Educación Secundaria Obligatoria y las enseñanzas profesionales de Música y Danza se abordan en las disposiciones adicionales.
 **III**
 
 ### Capítulo I. ### Disposiciones generales artículo 1 Objeto y ámbito de aplicación
 
-1. El presente decreto tiene por objeto establecer la ordenación y el currículo de la etapa de Educación Secundaria Obligatoria, según lo dispuesto en el Título I, Capítulo III, de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, y en el [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo, por el que se establece la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria. 2. Este decreto será de aplicación en los centros docentes públicos y en los centros docentes privados de la Comunidad de Madrid que, debidamente autorizados, impartan enseñanzas de Educación Secundaria Obligatoria.
+1. El presente decreto tiene por objeto establecer la ordenación y el currículo de la etapa de Educación Secundaria Obligatoria, según lo dispuesto en el Título I, Capítulo III, de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y en el [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo, por el que se establece la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria. 2. Este decreto será de aplicación en los centros docentes públicos y en los centros docentes privados de la Comunidad de Madrid que, debidamente autorizados, impartan enseñanzas de Educación Secundaria Obligatoria.
 
 #### Artículo 2. Finalidad.
 
@@ -488,7 +266,7 @@ Currículo
 
 #### Artículo 12. Currículo de la Educación Secundaria Obligatoria.
 
-1. De conformidad con lo dispuesto en el artículo 6.1 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, se entiende por currículo de la Educación Secundaria Obligatoria el conjunto de objetivos, competencias, contenidos, métodos pedagógicos y criterios de evaluación de esta etapa educativa. 2. Las orientaciones metodológicas, las competencias específicas asociadas en cada caso con los descriptores fijados en el anexo I del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo, que establece el perfil de salida de los alumnos al término de la etapa, los criterios de evaluación y los contenidos para cada materia de la Educación Secundaria Obligatoria se recogen en el anexo II del presente decreto. 3. El currículo de las diferentes materias se complementará con los contenidos transversales, de tal forma que la comprensión lectora, la expresión oral y escrita, la comunicación audiovisual, la competencia digital, el emprendimiento social y empresarial, el fomento del espíritu crítico y científico, la educación emocional y en valores, la igualdad de género y la creatividad se trabajarán en todas las materias. En todo caso se fomentará de manera transversal la educación para la salud, incluida la afectivo-sexual, la formación estética, la educación ambiental y para el consumo, la educación vial, los derechos humanos, el respeto mutuo y la cooperación entre iguales.
+1. De conformidad con lo dispuesto en el artículo 6.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, se entiende por currículo de la Educación Secundaria Obligatoria el conjunto de objetivos, competencias, contenidos, métodos pedagógicos y criterios de evaluación de esta etapa educativa. 2. Las orientaciones metodológicas, las competencias específicas asociadas en cada caso con los descriptores fijados en el anexo I del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo, que establece el perfil de salida de los alumnos al término de la etapa, los criterios de evaluación y los contenidos para cada materia de la Educación Secundaria Obligatoria se recogen en el anexo II del presente decreto. 3. El currículo de las diferentes materias se complementará con los contenidos transversales, de tal forma que la comprensión lectora, la expresión oral y escrita, la comunicación audiovisual, la competencia digital, el emprendimiento social y empresarial, el fomento del espíritu crítico y científico, la educación emocional y en valores, la igualdad de género y la creatividad se trabajarán en todas las materias. En todo caso se fomentará de manera transversal la educación para la salud, incluida la afectivo-sexual, la formación estética, la educación ambiental y para el consumo, la educación vial, los derechos humanos, el respeto mutuo y la cooperación entre iguales.
 
 #### Artículo 13. Objetivos de la Educación Secundaria Obligatoria De conformidad con el artículo 7 l.
 
@@ -501,7 +279,7 @@ a) **Competencia en comunicación lingüística.** b) Competencia plurilingüe. 
 
 #### Artículo 15. Ciclos formativos de grado básico.
 
-1. De conformidad con el artículo 3.3 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, la Educación Primaria, la Educación Secundaria Obligatoria y los ciclos formativos de grado básico constituyen la educación básica. 2. Los ciclos formativos de grado básico se dirigen, preferentemente, a los alumnos que presentan mayores posibilidades de aprendizaje y de alcanzar las competencias de la Educación Secundaria Obligatoria en un entorno vinculado al mundo profesional. 3. El currículo de la Educación Secundaria Obligatoria en los ciclos formativos de grado básico se desarrolla dentro del ámbito de Comunicación y Ciencias Sociales y del ámbito de Ciencias Aplicadas, lo que facilita la adquisición de las competencias de la etapa mediante la organización de las enseñanzas en estos ámbitos. 4. Las orientaciones metodológicas, las competencias específicas, los criterios de evaluación y los contenidos del ámbito de Comunicación y Ciencias Sociales y del ámbito de Ciencias Aplicadas se recogen en el anexo III. 5. Los equipos docentes podrán proponer a los padres o tutores legales de un alumno la incorporación de este a un ciclo formativo de grado básico, a través del consejo orientador, cuando su perfil académico y vocacional así lo aconseje. Para ello, una vez oído el
+1. De conformidad con el artículo 3.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, la Educación Primaria, la Educación Secundaria Obligatoria y los ciclos formativos de grado básico constituyen la educación básica. 2. Los ciclos formativos de grado básico se dirigen, preferentemente, a los alumnos que presentan mayores posibilidades de aprendizaje y de alcanzar las competencias de la Educación Secundaria Obligatoria en un entorno vinculado al mundo profesional. 3. El currículo de la Educación Secundaria Obligatoria en los ciclos formativos de grado básico se desarrolla dentro del ámbito de Comunicación y Ciencias Sociales y del ámbito de Ciencias Aplicadas, lo que facilita la adquisición de las competencias de la etapa mediante la organización de las enseñanzas en estos ámbitos. 4. Las orientaciones metodológicas, las competencias específicas, los criterios de evaluación y los contenidos del ámbito de Comunicación y Ciencias Sociales y del ámbito de Ciencias Aplicadas se recogen en el anexo III. 5. Los equipos docentes podrán proponer a los padres o tutores legales de un alumno la incorporación de este a un ciclo formativo de grado básico, a través del consejo orientador, cuando su perfil académico y vocacional así lo aconseje. Para ello, una vez oído el
 
 a) Tener cumplidos quince años o cumplirlos durante el año natural en curso. b) Haber cursado el tercer curso de Educación Secundaria Obligatoria o, excepcionalmente, haber cursado el segundo curso.
 
@@ -534,7 +312,7 @@ realizará también de forma integrada tomando como referentes para la misma las
 
 #### Artículo 20. Participación y derecho a la información de los padres.
 
-1. Los padres o tutores legales, de los alumnos menores de edad, deberán participar y apoyar la evolución del proceso educativo de sus hijos o tutelados, tendrán derecho a conocer las decisiones relativas a su evaluación y promoción, y deberán colaborar en las medidas de apoyo o refuerzo que adopten los centros para facilitar el progreso educativo de estos. Asimismo, de conformidad con lo establecido en el artículo 34.1 de la [Ley 1/2022](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md), de 10 de febrero, participarán en las decisiones que afecten a su escolarización y a la evolución de su aprendizaje. 2. Cuando el alumno sea menor de edad, sus padres o tutores legales tendrán acceso a la información académica del mismo incluida en los documentos oficiales de las evaluaciones y a las pruebas que se le realicen, exclusivamente en la parte referida al alumno de que se trate y sin perjuicio del respeto a las garantías establecidas en la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos Personales y garantías de derechos digitales, y en la normativa aplicable en materia de protección de datos de carácter personal. A tal fin, el acceso a las actas de evaluación se sustituirá por un boletín individualizado con la información del acta referida al alumno de que se trate, o bien, por una certificación académica oficial a las que se refiere el artículo 29.1. 3. Los padres o tutores legales tendrán derecho de acceso a la información sobre la concreción del currículo establecido en el presente decreto desarrollada por el centro a través del proyecto educativo del mismo que, de conformidad con lo dispuesto en el artículo 121.3 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, deberá hacerse público con objeto de facilitar su conocimiento por el conjunto de la comunidad educativa. En el caso de los padres o tutores legales de alumnos con necesidades educativas especiales tendrán, además, acceso a la información sobre los contenidos de las adaptaciones curriculares que se hayan programado para sus hijos o tutelados.
+1. Los padres o tutores legales, de los alumnos menores de edad, deberán participar y apoyar la evolución del proceso educativo de sus hijos o tutelados, tendrán derecho a conocer las decisiones relativas a su evaluación y promoción, y deberán colaborar en las medidas de apoyo o refuerzo que adopten los centros para facilitar el progreso educativo de estos. Asimismo, de conformidad con lo establecido en el artículo 34.1 de la [Ley 1/2022](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md), de 10 de febrero, participarán en las decisiones que afecten a su escolarización y a la evolución de su aprendizaje. 2. Cuando el alumno sea menor de edad, sus padres o tutores legales tendrán acceso a la información académica del mismo incluida en los documentos oficiales de las evaluaciones y a las pruebas que se le realicen, exclusivamente en la parte referida al alumno de que se trate y sin perjuicio del respeto a las garantías establecidas en la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos Personales y garantías de derechos digitales, y en la normativa aplicable en materia de protección de datos de carácter personal. A tal fin, el acceso a las actas de evaluación se sustituirá por un boletín individualizado con la información del acta referida al alumno de que se trate, o bien, por una certificación académica oficial a las que se refiere el artículo 29.1. 3. Los padres o tutores legales tendrán derecho de acceso a la información sobre la concreción del currículo establecido en el presente decreto desarrollada por el centro a través del proyecto educativo del mismo que, de conformidad con lo dispuesto en el artículo 121.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, deberá hacerse público con objeto de facilitar su conocimiento por el conjunto de la comunidad educativa. En el caso de los padres o tutores legales de alumnos con necesidades educativas especiales tendrán, además, acceso a la información sobre los contenidos de las adaptaciones curriculares que se hayan programado para sus hijos o tutelados.
 
 #### Sección 2. a
 
@@ -587,7 +365,7 @@ los agrupamientos flexibles, los desdoblamientos de grupos, la integración de m
 
 #### Artículo 31. Alumnos con necesidades educativas especiales.
 
-1. De conformidad con el artículo 73 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, se entiende por alumno con necesidades educativas especiales aquel que afronta barreras que limitan su acceso, presencia, participación o aprendizaje, derivadas de discapacidad o trastornos graves de conducta, de la comunicación y del lenguaje, por un período de su escolarización o a lo largo de toda ella, y que requiere determinados apoyos y atenciones educativas específicas para la consecución de los objetivos de aprendizaje adecuados a su desarrollo. 2. Los centros adoptarán las medidas organizativas y metodológicas necesarias, y dispondrán, en su caso, de los recursos de apoyo, humanos y materiales que favorezcan el acceso al currículo del alumnado con necesidades educativas especiales. También adaptarán los instrumentos de evaluación, y en su caso, los tiempos y apoyos que aseguren una adecuada evaluación de este alumnado. 3. Se podrán realizar adaptaciones que se aparten significativamente de los criterios de evaluación y los contenidos del currículo cuando se precise de ellas para facilitar a estos alumnos la accesibilidad al currículo. Dichas adaptaciones se realizarán buscando el máximo desarrollo posible de las competencias y contendrán los referentes que serán de aplicación en la evaluación de estos alumnos, sin que este hecho pueda impedirles la promoción o la titulación. 4. En particular, se establecerán medidas de flexibilización y alternativas metodológicas en la enseñanza y evaluación de la lengua extranjera para el alumnado con necesidad específica de apoyo educativo que presenta dificultades en su comprensión y expresión. Estas adaptaciones en ningún caso se tendrán en cuenta para minorar las calificaciones obtenidas. 5. Sin menoscabo de que el alumno se hubiera acogido o no a la prórroga establecida en el artículo 22.6, la escolarización de este alumnado en la etapa de Educación Secundaria Obligatoria en centros ordinarios podrá prolongarse un año adicional más, siempre que ello favorezca la obtención del título de Graduado en Educación Secundaria Obligatoria. 6. La escolarización de los alumnos con necesidades educativas especiales se regirá por los principios de normalización e inclusión y asegurará su no discriminación y la igualdad efectiva en el acceso y la permanencia en el sistema educativo.
+1. De conformidad con el artículo 73 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, se entiende por alumno con necesidades educativas especiales aquel que afronta barreras que limitan su acceso, presencia, participación o aprendizaje, derivadas de discapacidad o trastornos graves de conducta, de la comunicación y del lenguaje, por un período de su escolarización o a lo largo de toda ella, y que requiere determinados apoyos y atenciones educativas específicas para la consecución de los objetivos de aprendizaje adecuados a su desarrollo. 2. Los centros adoptarán las medidas organizativas y metodológicas necesarias, y dispondrán, en su caso, de los recursos de apoyo, humanos y materiales que favorezcan el acceso al currículo del alumnado con necesidades educativas especiales. También adaptarán los instrumentos de evaluación, y en su caso, los tiempos y apoyos que aseguren una adecuada evaluación de este alumnado. 3. Se podrán realizar adaptaciones que se aparten significativamente de los criterios de evaluación y los contenidos del currículo cuando se precise de ellas para facilitar a estos alumnos la accesibilidad al currículo. Dichas adaptaciones se realizarán buscando el máximo desarrollo posible de las competencias y contendrán los referentes que serán de aplicación en la evaluación de estos alumnos, sin que este hecho pueda impedirles la promoción o la titulación. 4. En particular, se establecerán medidas de flexibilización y alternativas metodológicas en la enseñanza y evaluación de la lengua extranjera para el alumnado con necesidad específica de apoyo educativo que presenta dificultades en su comprensión y expresión. Estas adaptaciones en ningún caso se tendrán en cuenta para minorar las calificaciones obtenidas. 5. Sin menoscabo de que el alumno se hubiera acogido o no a la prórroga establecida en el artículo 22.6, la escolarización de este alumnado en la etapa de Educación Secundaria Obligatoria en centros ordinarios podrá prolongarse un año adicional más, siempre que ello favorezca la obtención del título de Graduado en Educación Secundaria Obligatoria. 6. La escolarización de los alumnos con necesidades educativas especiales se regirá por los principios de normalización e inclusión y asegurará su no discriminación y la igualdad efectiva en el acceso y la permanencia en el sistema educativo.
 
 #### Artículo 32. Alumnos con dificultades específicas de aprendizaje.
 
@@ -623,9 +401,9 @@ a) Ámbito lingüístico y social, que incluirá, al menos, los aspectos básico
 
 #### Disposición adicional primera. #### Disposición adicional segunda.
 
-Enseñanzas de la Educación Secundaria Obligatoria impartidas en lenguas extranjeras 1. La consejería competente en materia de Educación podrá autorizar que una parte de las materias del currículo se impartan en lenguas extranjeras, con la excepción de Latín, Lengua Castellana y Literatura, Matemáticas y Segunda Lengua Extranjera, sin que ello suponga modificación de los aspectos del currículo regulados en el presente decreto. 2. Los centros que impartan una parte de las materias del currículo en lenguas extranjeras aplicarán, en todo caso, los criterios para la admisión del alumnado establecidos en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo. Entre tales criterios no se incluirán requisitos lingüísticos. 3. En las materias impartidas en lengua extranjera no se utilizará el español, salvo los términos imprescindibles para garantizar que el alumnado adquiere la terminología propia de la materia en ambas lenguas. 4. El titular de la consejería con competencias en materia de Educación regulará el procedimiento de autorización del programa de enseñanza bilingüe en los centros docentes.
+Enseñanzas de la Educación Secundaria Obligatoria impartidas en lenguas extranjeras 1. La consejería competente en materia de Educación podrá autorizar que una parte de las materias del currículo se impartan en lenguas extranjeras, con la excepción de Latín, Lengua Castellana y Literatura, Matemáticas y Segunda Lengua Extranjera, sin que ello suponga modificación de los aspectos del currículo regulados en el presente decreto. 2. Los centros que impartan una parte de las materias del currículo en lenguas extranjeras aplicarán, en todo caso, los criterios para la admisión del alumnado establecidos en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo. Entre tales criterios no se incluirán requisitos lingüísticos. 3. En las materias impartidas en lengua extranjera no se utilizará el español, salvo los términos imprescindibles para garantizar que el alumnado adquiere la terminología propia de la materia en ambas lenguas. 4. El titular de la consejería con competencias en materia de Educación regulará el procedimiento de autorización del programa de enseñanza bilingüe en los centros docentes.
 
-#### Disposición adicional tercera. Educación de Personas Adultas 1. De acuerdo con lo dispuesto en el artículo 68.1 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, las personas adultas que quieran adquirir las competencias y los conocimientos correspondientes a la Educación Secundaria Obligatoria contarán con una oferta adaptada a sus condiciones y necesidades, que se regirá por los principios de igualdad de oportunidades, no discriminación, accesibilidad universal, movilidad y transparencia y podrá desarrollarse a través de la enseñanza presencial y también mediante la educación a distancia que podrá incluir una formación semipresencial. 2. Con objeto de que el alumnado adquiera una visión integrada del contenido que le permita desarrollar las competencias y afrontar con éxito los principales retos y desafíos globales del siglo XXI, las enseñanzas de esta etapa se organizarán de forma modular en tres ámbitos y dos niveles en cada uno de ellos:
+#### Disposición adicional tercera. Educación de Personas Adultas 1. De acuerdo con lo dispuesto en el artículo 68.1 de la Ley Orgánica 2/2006, de 3 de mayo, las personas adultas que quieran adquirir las competencias y los conocimientos correspondientes a la Educación Secundaria Obligatoria contarán con una oferta adaptada a sus condiciones y necesidades, que se regirá por los principios de igualdad de oportunidades, no discriminación, accesibilidad universal, movilidad y transparencia y podrá desarrollarse a través de la enseñanza presencial y también mediante la educación a distancia que podrá incluir una formación semipresencial. 2. Con objeto de que el alumnado adquiera una visión integrada del contenido que le permita desarrollar las competencias y afrontar con éxito los principales retos y desafíos globales del siglo XXI, las enseñanzas de esta etapa se organizarán de forma modular en tres ámbitos y dos niveles en cada uno de ellos:
 
 a) Ámbito de Comunicación, en el que se integrarán las materias Lengua Castellana y Literatura y Lengua extranjera.
 
@@ -685,7 +463,7 @@ Competencias Específicas. 1. Interpretar y transmitir información y datos cien
 
 Esta competencia específica se conecta con los siguientes descriptores recogidos en el anexo I del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo: CCL3, STEM4, CD1, CD2, CD3, CD4, CD5, CPSAA4. 3. Planificar y desarrollar proyectos de investigación, siguiendo los pasos de las metodologías científicas y cooperando cuando sea necesario, para indagar en aspectos relacionados con las ciencias geológicas y biológicas. Los métodos científicos son el sistema de trabajo utilizado para dar una respuesta rigurosa a cuestiones y problemas relacionados con la naturaleza y la sociedad. Estos constituyen el motor de nuestro avance social y económico. Los procesos que componen el trabajo científico cobran sentido cuando son integrados dentro de un proyecto relacionado con la realidad del alumnado o su entorno. El desarrollo de un proyecto requiere de iniciativa, actitud crítica, visión de conjunto, capacidad de planificación, movilización de recursos materiales y personales y argumentación, entre otros, y permite al alumnado cultivar el autoconocimiento y la confianza ante la resolución de problemas, adaptándose a los recursos disponibles, a sus propias limitaciones, a la incertidumbre y a los retos que pueda encontrar. Asimismo, la creación y participación en proyectos científicos proporciona al alumnado la oportunidad de trabajar destrezas que pueden ser de gran utilidad no solo dentro del ámbito científico, sino también en su desarrollo personal y profesional y en su participación social. Esta competencia específica es el crisol en el que se entremezclan todos los elementos de la competencia STEM y muchos de otras competencias clave. Por estos motivos, es imprescindible ofrecer al alumnado la oportunidad creativa y de crecimiento que aporta esta modalidad de trabajo, impulsando la igualdad de oportunidades entre el alumnado y fomentando las vocaciones científicas. Esta competencia específica se conecta con los siguientes descriptores recogidos en el
 
-## Anexo I. del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo: CCL1, CCL2, STEM2, STEM3, STEM4, CD1,
+## Anexo I. del Real Decreto 217/2022, de 29 de marzo: CCL1, CCL2, STEM2, STEM3, STEM4, CD1,
 
 **1.1** Analizar de forma sencilla, conceptos y procesos biológicos y geológicos, interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.).
 
@@ -3026,7 +2804,7 @@ Competencias específicas. 1. Identificar y proponer problemas tecnológicos con
 
 Esta competencia específica se conecta con los siguientes descriptores recogidos en el
 
-## Anexo I. del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo: STEM1, STEM2, CD1, CD3, CPSAA3,
+## Anexo I. del Real Decreto 217/2022, de 29 de marzo: STEM1, STEM2, CD1, CD3, CPSAA3,
 
 CPSAA4, CE1, CE3. 2. Aplicar de forma apropiada y segura distintas técnicas y conocimientos interdisciplinares utilizando procedimientos y recursos tecnológicos y analizando el ciclo de vida de productos para fabricar soluciones tecnológicas adecuadas que den respuesta a necesidades planteadas. Esta competencia hace referencia tanto al proceso de fabricación de productos o desarrollo de sistemas que aportan soluciones a problemas planteados como a las actuaciones implicadas en dicho proceso. Se abordan las técnicas y procedimientos necesarios para la construcción y creación de productos o sistemas tecnológicos, incluyendo tanto la fabricación manual como la fabricación mediante tecnologías asistidas por ordenador. De esta forma, se pretende desarrollar las destrezas necesarias para la creación de productos, fomentando la aplicación de técnicas de fabricación digitales y el aprovechamiento de los recursos tecnológicos. Las distintas actuaciones que se desencadenan en el proceso creativo implican la intervención de conocimientos propios de esta materia (operadores mecánicos, eléctricos y electrónicos), que se integran con otros. Además, se hace referencia al estudio de las fases del ciclo de vida del producto, analizando las características y condiciones del proceso que pudieran mejorar el resultado final. Se incluyen, por ejemplo, aspectos relativos al consumo energético del proceso de fabricación, a la obsolescencia, a los ciclos de uso o a las repercusiones medioambientales tanto de la fabricación del producto, como de su uso o retirada del ciclo. Esta competencia específica se conecta con los siguientes descriptores recogidos en el anexo I del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo: STEM2, STEM5, CD2, CPSAA4, CC4, CCEC4. 3. Expresar, comunicar y difundir ideas, propuestas o soluciones tecnológicas en diferentes foros de manera efectiva, empleando los recursos disponibles y aplicando los elementos y técnicas necesarias para intercambiar la información de manera responsable y fomentar el trabajo en equipo. La competencia abarca aspectos necesarios para comunicar, expresar y difundir ideas, propuestas y opiniones de manera clara y fluida en diversos contextos, medios y canales. Se hace referencia al buen uso del lenguaje y a la incorporación de la terminología técnica requerida en el proceso de diseño y creación de soluciones tecnológicas. En este sentido, se abordan aspectos necesarios para una comunicación efectiva (por ejemplo, asertividad, gestión adecuada del tiempo de exposición, buena expresión, entonación, adaptación al contexto...) así como otros aspectos relativos al uso de herramientas digitales para difundir y compartir recursos, documentos e información en diferentes formatos, realzando la importancia del uso de técnicas de posicionamiento de contenidos en la red. La necesidad de intercambiar información con otras personas implica una actitud responsable y de respeto hacia el equipo de trabajo, así como hacia los protocolos establecidos, aplicables tanto en el contexto personal como a las interacciones en la red a través de herramientas digitales, plataformas virtuales o redes sociales de comunicación. Esta competencia específica se conecta con los siguientes descriptores recogidos en el anexo I del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo: CCL1, STEM4, CD3, CPSAA3, CCEC3. 4. Desarrollar soluciones automatizadas a problemas planteados aplicando los conocimientos necesarios e incorporando tecnologías emergentes para diseñar y construir sistemas de control, programables y robóticos. Esta competencia hace referencia a la aplicación de los conocimientos científicos y tecnológicos y de los principios del pensamiento computacional en el proceso de diseño, simulación y construcción de sistemas capaces de realizar funciones de forma autónoma. Por un lado, implica actuaciones dirigidas a la modelización y dimensionado de sistemas automáticos o
 
@@ -3080,7 +2858,7 @@ percepción sobre las ciencias y las matemáticas y enriquece y consolida los co
 
 Esta competencia específica se conecta con los siguientes descriptores del recogidos en el
 
-## Anexo I. del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo: CCL1, CCL2, CCL3, STEM4, CD1, CPSAA4,
+## Anexo I. del Real Decreto 217/2022, de 29 de marzo: CCL1, CCL2, CCL3, STEM4, CD1, CPSAA4,
 
 CC4, CCEC3. 6. Identificar las ciencias y las matemáticas implicadas en contextos diversos, interrelacionando conceptos y procedimientos para aplicarlos en situaciones de la vida cotidiana y del ámbito profesional correspondiente. El conocimiento de ciencias y de matemáticas responde a una necesidad de la sociedad, así como a los grandes desafíos y retos de carácter multidisciplinar que la humanidad tiene planteados. La presencia del ámbito de Ciencias Aplicadas en el currículo de los ciclos formativos de grado básico debe ser valorado por el alumnado como una herramienta esencial para aumentar su competencia científica porque le permite conectar los conocimientos que adquiere con su experiencia académica y profesional, haciendo que su aprendizaje sea más significativo y pueda ser empleado con posterioridad en diferentes situaciones. Por lo tanto, es importante que el alumnado tenga la oportunidad de identificar y experimentar la aplicación de las ciencias y las matemáticas en diferentes contextos. La conexión entre las ciencias y las matemáticas y otros ámbitos no debería limitarse a los saberes conceptuales, sino ampliarse a los procedimientos y actitudes científicos, de forma que puedan ser transferidos y aplicados a otros contextos de la vida real y a la resolución de problemas. Esta competencia específica se conecta con los siguientes descriptores recogidos en el anexo I del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo: STEM1, STEM2, STEM5, CD5, CPSAA5, CC4, CE1, CCEC2. 7. Desarrollar destrezas personales, poniendo en práctica estrategias de aceptación del error como parte del proceso de aprendizaje y adaptándose ante situaciones de incertidumbre, para mejorar la perseverancia en la consecución de objetivos y la valoración del aprendizaje de las ciencias. Formular preguntas y resolver problemas científicos o retos más globales en los que interviene el pensamiento científico y el razonamiento matemático no debe resultar una tarea tediosa para el alumnado. El desarrollo de esta competencia conlleva identificar y desarrollar sus destrezas personales. Para contribuir a la adquisición de esta competencia es necesario que el alumnado se enfrente a pequeños retos que contribuyan a la reflexión sobre el propio pensamiento. Esta competencia específica se conecta con los siguientes descriptores recogidos en el anexo I del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo: STEM5, CD2, CPSAA1, CPSAA4, CPSAA5, CC1, CE1, CE3. 8. Desarrollar destrezas sociales y trabajar de forma colaborativa en equipos diversos con roles asignados que permitan potenciar el crecimiento entre los alumnos. El avance científico es producto del trabajo en equipo y rara vez el resultado del trabajo de un solo individuo. La ciencia implica comunicación y colaboración entre profesionales, en ocasiones adscritos a diferentes disciplinas. Asimismo, para la generación de nuevos conocimientos es esencial que se compartan las conclusiones y procedimientos obtenidos por un grupo de investigación con el resto de la comunidad científica. A su vez, estos conocimientos sirven de base para la construcción de nuevas investigaciones y descubrimientos. Cabe destacar, además, que la interacción y colaboración son de gran importancia en diversos ámbitos y no exclusivamente en un contexto científico. El trabajo en equipo tiene un efecto enriquecedor sobre los resultados obtenidos y a nivel del desarrollo personal de sus participantes, pues permite el intercambio de puntos de vista en ocasiones muy diversos. La colaboración implica movilizar las destrezas comunicativas y sociales del alumnado y requiere de una actitud tolerante y abierta frente a las ideas ajenas.
 
@@ -3498,60 +3276,37 @@ Contenidos. A. Comunicación oral en lengua extranjera. – Distinguir ideas pri
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 6, Art. 13, Art. 129, Art. 2, Art. 9, Art. 29, Art. 21)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 6, Art. 13, Art. 129, Art. 2, Art. 9, Art. 29, Art. 21)
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 6, Art. 13, Art. 129, Art. 2, Art. 9, Art. 29, Art. 21)
-- **Desarrolla**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md) (Art. 6, Art. 13, Art. 129, Art. 2, Art. 9, Art. 29, Art. 21)
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 6, Art. 13, Art. 129, Art. 2, Art. 9, Art. 29, Art. 21)
-- **Desarrolla**: `norm-es-lo-3-2020` (Art. 6, Art. 13, Art. 129, Art. 2, Art. 9, Art. 29, Art. 21)
-- **Desarrolla**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md) desde *(Capítulo I, Art. 2)*
-- **Desarrolla**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md) desde *(Capítulo II. Organización y currículo., Art. 13)*
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 3) desde *(Capítulo II. Organización y currículo., Art. 15)*
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 3) desde *(Capítulo II. Organización y currículo., Art. 15)*
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 3) desde *(Capítulo II. Organización y currículo., Art. 15)*
-- **Desarrolla**: [**Ley 1/2022, de 10 de febrero, Maestra de Libertad de Elección Educativa de **](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md) (Art. 34, Art. 29, Art. 121) desde *(Capítulo IV. Evaluación., Art. 20)*
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 34, Art. 29, Art. 121) desde *(Capítulo IV. Evaluación., Art. 20)*
-- **Desarrolla**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md) (Art. 34, Art. 29, Art. 121) desde *(Capítulo IV. Evaluación., Art. 20)*
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 34, Art. 29, Art. 121) desde *(Capítulo IV. Evaluación., Art. 20)*
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 34, Art. 29, Art. 121) desde *(Capítulo IV. Evaluación., Art. 20)*
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 68) desde *(Capítulo IV. Evaluación., D. Adicional tercera.)*
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 68) desde *(Capítulo IV. Evaluación., D. Adicional tercera.)*
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 68) desde *(Capítulo IV. Evaluación., D. Adicional tercera.)*
-- **Desarrolla**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md) (Art. 8, Art. 9, D. Adicional tercera) desde *(Capítulo IV. Evaluación., D. Adicional tercera.)*
-- **Desarrolla**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md) (Art. 6) desde *(Capítulo IV. Evaluación., D. Final tercera. Entrada en vigor.)*
-- **Desarrolla**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md) desde *(Capítulo IV. Evaluación., D. Final tercera. Entrada en vigor.)*
-- **Desarrolla**: `norm-es-c-1978` desde *(Capítulo IV. Evaluación., D. Final tercera. Entrada en vigor.)*
-- **Modifica**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md) (Art. 9) desde *(Capítulo III. Autonomía de los centros., Art. 16)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo IV. Evaluación., D. Adicional segunda.)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo IV. Evaluación., D. Adicional segunda.)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo IV. Evaluación., D. Adicional segunda.)*
-- **Modifica**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md) desde *(Capítulo IV. Evaluación., D. Final tercera. Entrada en vigor.)*
-- **Fundamentado en**: [**Ley 1/2022, de 10 de febrero, Maestra de Libertad de Elección Educativa de **](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md) (Art. 6, Art. 5) desde *(Capítulo I, Art. 4)*
-- **Fundamentado en**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md) (Art. 6, Art. 5) desde *(Capítulo I, Art. 4)*
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 6) desde *(Capítulo II. Organización y currículo., Art. 12)*
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 6) desde *(Capítulo II. Organización y currículo., Art. 12)*
-- **Fundamentado en**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md) (Art. 6) desde *(Capítulo II. Organización y currículo., Art. 12)*
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 6) desde *(Capítulo II. Organización y currículo., Art. 12)*
-- **Fundamentado en**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md) (Art. 11) desde *(Capítulo II. Organización y currículo., Art. 14)*
-- **Fundamentado en**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md) (Art. 31, Art. 3, Art. 22) desde *(Capítulo IV. Evaluación., Art. 23)*
-- **Fundamentado en**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md) (Art. 31) desde *(Capítulo IV. Evaluación., Art. 25)*
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 73, Art. 22) desde *(Capítulo IV. Evaluación., Art. 31)*
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 73, Art. 22) desde *(Capítulo IV. Evaluación., Art. 31)*
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 73, Art. 22) desde *(Capítulo IV. Evaluación., Art. 31)*
-- **Fundamentado en**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md) desde *(Capítulo IV. Evaluación., D. Final tercera. Entrada en vigor.)*
-- **Fundamentado en**: `norm-es-c-1978` desde *(Capítulo IV. Evaluación., D. Final tercera. Entrada en vigor.)*
+### Relaciones Directas
+- **Desarrolla**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Desarrolla**: [Ley 1/2022, de 10 de febrero, Maestra de Libertad de Elección Educativa de la Comunidad...](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md)
+- **Desarrolla**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
+- **Cita**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- **Fundamentado en**: [Ley 1/2022, de 10 de febrero, Maestra de Libertad de Elección Educativa de la Comunidad...](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md)
+- **Fundamentado en**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - **Fundamentado en**: [**D29_2013 Libertad Eleccion Centro Escolar Madrid**](../05_alumnado_y_servicios_escolares/D29_2013_libertad_eleccion_centro_escolar_madrid.md)
-- **En concordancia con**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md) desde *(Capítulo IV. Evaluación., D. Final tercera. Entrada en vigor.)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título I, Capítulo III) desde *(Capítulo I)*
-- **Cita a**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título I, Capítulo III) desde *(Capítulo I)*
-- **Cita a**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md) (Título I, Capítulo III) desde *(Capítulo I)*
-- **Cita a**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título I, Capítulo III) desde *(Capítulo I)*
-- **Cita a**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md) (D. Adicional cuarta) desde *(Capítulo II. Organización y currículo., Art. 11)*
-- **Cita a**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md) desde *(Capítulo IV. Evaluación.)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Adicional segunda) desde *(Capítulo IV. Evaluación., D. Adicional primera.)*
-- **Cita a**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Adicional segunda) desde *(Capítulo IV. Evaluación., D. Adicional primera.)*
-- **Cita a**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Adicional segunda) desde *(Capítulo IV. Evaluación., D. Adicional primera.)*
-- **Cita a**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md) desde *(Capítulo IV. Evaluación., D. Final tercera. Entrada en vigor.)*
-- **Cita a**: `norm-es-c-1978` desde *(Capítulo IV. Evaluación., D. Final tercera. Entrada en vigor.)*
+- **Modifica**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Concordancia**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley 1/2022, de 10 de febrero, Maestra de Libertad de Elección Educativa de la Comunidad...](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

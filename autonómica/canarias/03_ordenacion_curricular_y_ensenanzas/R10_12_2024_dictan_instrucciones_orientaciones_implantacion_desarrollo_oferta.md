@@ -76,9 +76,6 @@ relaciones:
   - norma_id: norm-can-d-84-2024
     articulos_destino:
     - Art. 20
-  - norma_id: norm-can-res-boc-2024-230-25
-    articulos_destino:
-    - Art. 20
   - norma_id: norm-es-2024-10683
     articulos_destino:
     - Art. 20
@@ -88,17 +85,12 @@ relaciones:
   - norma_id: norm-es-2024-10685
     articulos_destino:
     - Art. 20
-  - norma_id: norm-es-rd-659-2023
-    articulos_destino:
-    - Art. 20
   - norma_id: norm-can-d-81-2010
     articulos_destino:
     - Art. 49
   - norma_id: norm-can-o-2013-10-09
     articulos_destino:
     - Art. 49
-  - norma_id: norm-can-res-boc-2024-230-25
-  - norma_id: norm-es-rd-659-2023
   fundamentado_en:
   - norma_id: norm-can-res-boc-2024-230-25
     articulos_destino:
@@ -108,12 +100,6 @@ relaciones:
     articulos_destino:
     - Art. 32
     - Art. 33
-  - norma_id: norm-can-res-boc-2024-230-25
-    articulos_destino:
-    - Art. 24
-  - norma_id: norm-es-rd-659-2023
-    articulos_destino:
-    - Art. 24
   - norma_id: norm-can-d-81-2010
   - norma_id: norm-can-d-84-2024
   - norma_id: norm-can-l-6-2014
@@ -129,50 +115,9 @@ relaciones:
   cita:
   - norma_id: norm-can-res-boc-2024-230-25
   - norma_id: norm-es-rd-659-2023
-  - norma_id: norm-can-res-boc-2024-230-25
-    titulo_destino: Título IV
-  - norma_id: norm-es-rd-659-2023
-    titulo_destino: Título IV
-  - norma_id: norm-can-res-boc-2024-230-25
-    articulos_destino:
-    - Art. 9
-  - norma_id: norm-es-rd-659-2023
-    articulos_destino:
-    - Art. 9
-  - norma_id: norm-can-res-boc-2024-230-25
-    articulos_destino:
-    - Art. 131
-    - Art. 161
-  - norma_id: norm-es-rd-659-2023
-    articulos_destino:
-    - Art. 131
-    - Art. 161
-  - norma_id: norm-can-res-boc-2024-230-25
-    articulos_destino:
-    - Art. 18
-    - Art. 27
-    - Art. 107
-  - norma_id: norm-es-rd-659-2023
-    articulos_destino:
-    - Art. 18
-    - Art. 27
-    - Art. 107
-  - norma_id: norm-can-res-boc-2024-230-25
-    articulos_destino:
-    - Art. 18
-  - norma_id: norm-es-rd-659-2023
-    articulos_destino:
-    - Art. 18
-  - norma_id: norm-can-res-boc-2024-230-25
-    articulos_destino:
-    - Art. 15
-  - norma_id: norm-es-rd-659-2023
-    articulos_destino:
-    - Art. 15
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-can-d-84-2024
   - norma_id: norm-can-res-boc-2024-230-25
   - norma_id: norm-can-d-81-2010
@@ -193,9 +138,8 @@ fundamentos_derecho:
 - norma_id: norm-can-res-boc-2024-230-25
 - norma_id: norm-can-d-81-2010
 - norma_id: norm-can-o-2013-10-09
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-can-res-134
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-can-res-134
 - norma_id: norm-es-rd-132-2010
 - norma_id: norm-es-lo-3-2022
 - norma_id: norm-es-2021-20113
@@ -209,8 +153,8 @@ fundamentos_derecho:
 
 ## Preámbulo
 
-Consejería de Educación, Formación Profesional, Actividad Física y Deportes Resolución de 10 de diciembre de 2024, por la que se dictan instrucciones y orientaciones para la implantación y desarrollo de la oferta en las modalidades semipresencial y virtual de certificados profesionales de Grado C, ciclos formativos de Grado D y cursos especialización de Grado E a partir del curso 2024/2025 en el ámbito de la Comunidad Autónoma de Canarias. La [Ley Orgánica 3/2022](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de ordenación e integración de la Formación Profesional, concreta la relación de las modalidades de la oferta de Formación Profesional, atendiendo a las competencias que tienen las administraciones competentes respecto a la planificación de la oferta educativa, en cuanto a las modalidades de impartición presencial, semipresencial, virtual o mixta. En este marco, las modalidades formativas que no requieren asistencia presencial completa en la Formación Profesional ofrecen una gran flexibilidad para compaginar los estudios con otras actividades como el trabajo, las responsabilidades familiares o situaciones de personales que dificultan la asistencia presencial a un centro educativo. Vista la necesidad de establecer instrucciones y orientaciones para adaptar la organización y funcionamiento de la oferta de Formación Profesional a distancia, en sus modalidades semipresencial y virtual, a lo establecido en la Ley 3/2022 y a los Reales Decretos que la desarrollan en la Comunidad Autónoma de Canarias, a partir del curso 2024-2025, y de acuerdo con los siguientes ANTECEDENTES DE HECHO
-Primero.- La [Ley Orgánica 3/2022](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de ordenación e integración de la Formación Profesional, en adelante LOOIFP, concreta el compromiso asumido por España de modernización de nuestro país, facilitando la cualificación, la empleabilidad y, en consecuencia, la generación de riqueza. Pone en el centro de la acción política, respecto a la formación, a la persona y su necesidad de cualificarse y mantenerse actualizada a lo largo de toda su vida.
+Consejería de Educación, Formación Profesional, Actividad Física y Deportes Resolución de 10 de diciembre de 2024, por la que se dictan instrucciones y orientaciones para la implantación y desarrollo de la oferta en las modalidades semipresencial y virtual de certificados profesionales de Grado C, ciclos formativos de Grado D y cursos especialización de Grado E a partir del curso 2024/2025 en el ámbito de la Comunidad Autónoma de Canarias. La [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de ordenación e integración de la Formación Profesional, concreta la relación de las modalidades de la oferta de Formación Profesional, atendiendo a las competencias que tienen las administraciones competentes respecto a la planificación de la oferta educativa, en cuanto a las modalidades de impartición presencial, semipresencial, virtual o mixta. En este marco, las modalidades formativas que no requieren asistencia presencial completa en la Formación Profesional ofrecen una gran flexibilidad para compaginar los estudios con otras actividades como el trabajo, las responsabilidades familiares o situaciones de personales que dificultan la asistencia presencial a un centro educativo. Vista la necesidad de establecer instrucciones y orientaciones para adaptar la organización y funcionamiento de la oferta de Formación Profesional a distancia, en sus modalidades semipresencial y virtual, a lo establecido en la Ley 3/2022 y a los Reales Decretos que la desarrollan en la Comunidad Autónoma de Canarias, a partir del curso 2024-2025, y de acuerdo con los siguientes ANTECEDENTES DE HECHO
+Primero.- La [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de ordenación e integración de la Formación Profesional, en adelante LOOIFP, concreta el compromiso asumido por España de modernización de nuestro país, facilitando la cualificación, la empleabilidad y, en consecuencia, la generación de riqueza. Pone en el centro de la acción política, respecto a la formación, a la persona y su necesidad de cualificarse y mantenerse actualizada a lo largo de toda su vida.
 Segundo.- En el curso 2024/2025 se completará la implantación del primer curso de todos los ciclos formativos de las ofertas de Grado D y, con carácter general, de las ofertas de Grado E, de conformidad con lo dispuesto en el artículo 11 l.
 
 Real Decreto 278/2023, de 11 de abril, por el que se establece el calendario de implantación del Sistema de Formación Profesional establecido por la LOOIFP. Asimismo, continuarán en vigor las enseñanzas existentes correspondientes a los cursos de segundo de los ciclos formativos de grado básico, grado medio y superior, manteniéndose vigentes los currículos y planes de estudios, hasta su extinción gradual conforme al calendario de implantación del nuevo Sistema de Formación Profesional.
@@ -222,16 +166,16 @@ Primero.- La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_
 Segundo.- La LOOIFP indica que las enseñanzas de formación profesional pertenecientes al sistema educativo en las modalidades semipresencial y virtual se deben adaptar a lo dispuesto en el artículo 42.8 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, manteniendo una oferta pública en estas modalidades que garanticen el acceso a las personas a la formación profesional, siempre que esté garantizada, síncrona o asíncronamente, la interacción didáctica adecuada y continua para las ofertas de los diferentes grados formativos.
 Tercero.- La [Ley 6/2014](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md), de 25 de julio, Canaria de Educación no Universitaria, en su exposición de motivos, hace referencia al aprendizaje a lo largo de la vida, considerando la educación como un "factor decisivo para alcanzar una sociedad más culta, más justa, más crítica y solidaria, una sociedad con más oportunidades para que cada persona pueda desarrollar plenamente sus capacidades". Entre sus principios, el artículo 5.2.j) de la Ley señala que se deben "Adaptar todas las enseñanzas profesionales, incluyendo la educación de personas adultas y las enseñanzas de régimen especial, a las necesidades propias del desarrollo inteligente, sostenible e integrador, que permita a Canarias aprovechar sus fortalezas en una economía globalizada". Asimismo, en el artículo 40.1 se señala que "El Gobierno, para facilitar el derecho universal a la educación, debe desarrollar una oferta adecuada de educación no presencial, ya sea en la modalidad semipresencial o a distancia" y en al artículo 40.2 que "se pueden impartir en la modalidad de educación no presencial (...) la formación profesional, la formación para el empleo y la formación permanente".
 
-Cuarto.- El [Real Decreto 659/2023](R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, regula en su artículo 25 las condiciones y requisitos básicos para el desarrollo de todas las modalidades de la formación profesional, haciendo énfasis en las modalidades semipresencial y virtual, mientras que en su artículo 26 hace hincapié que las modalidades semipresencial y virtual deben permitir combinar la formación con la actividad laboral u otras responsabilidades, así como con aquellas situaciones personales que dificulten la formación en régimen presencial. La organización y metodología de estas modalidades deben permitir a las personas que opten por ellas un proceso de aprendizaje, de seguimiento y de tutorización sistemático y personalizado, basados en los principios de accesibilidad del Diseño Universal para el Aprendizaje (DUA).
-Quinto.- El Real Decreto 658/2024, de 9 de julio, por el que se modifican el [Real Decreto 132/2010](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md), de 12 de febrero, por el que se establecen los requisitos mínimos de los centros que impartan las enseñanzas del segundo ciclo de la educación infantil, la educación primaria y la educación secundaria, y el [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, que modifica el apartado 13 del artículo 18 l [Real.
+Cuarto.- El [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, regula en su artículo 25 las condiciones y requisitos básicos para el desarrollo de todas las modalidades de la formación profesional, haciendo énfasis en las modalidades semipresencial y virtual, mientras que en su artículo 26 hace hincapié que las modalidades semipresencial y virtual deben permitir combinar la formación con la actividad laboral u otras responsabilidades, así como con aquellas situaciones personales que dificulten la formación en régimen presencial. La organización y metodología de estas modalidades deben permitir a las personas que opten por ellas un proceso de aprendizaje, de seguimiento y de tutorización sistemático y personalizado, basados en los principios de accesibilidad del Diseño Universal para el Aprendizaje (DUA).
+Quinto.- El Real Decreto 658/2024, de 9 de julio, por el que se modifican el [Real Decreto 132/2010](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md), de 12 de febrero, por el que se establecen los requisitos mínimos de los centros que impartan las enseñanzas del segundo ciclo de la educación infantil, la educación primaria y la educación secundaria, y el [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, que modifica el apartado 13 del artículo 18 l Real.
 
-Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) respecto al número de convocatorias objeto de evaluación de cada módulo profesional en función de la oferta formativa que se trate.
-Sexto.- Respecto a la formación en empresas u organismos equiparados en las ofertas de ciclos formativos de Grado D y E, los siguientes Reales Decretos que complementan al [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md):
+Decreto 659/2023 respecto al número de convocatorias objeto de evaluación de cada módulo profesional en función de la oferta formativa que se trate.
+Sexto.- Respecto a la formación en empresas u organismos equiparados en las ofertas de ciclos formativos de Grado D y E, los siguientes Reales Decretos que complementan al [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md):
 - Real Decreto 497/2024, de 21 de mayo, por el que se modifican determinados reales decretos por los que se establecen, en el ámbito de la Formación Profesional, cursos de especialización de grado medio y superior y se fijan sus enseñanzas mínimas.
 - [Real Decreto 498/2024](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD498_2024_modifican_determinados_reales_decretos_establecen_titulos.md), de 21 de mayo, por el que se modifican determinados reales decretos por los que se establecen títulos de Formación Profesional de grado básico y se fijan sus enseñanzas mínimas.
 - [Real Decreto 499/2024](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD499_2024_modifican_determinados_reales_decretos_establecen_titulos.md), de 21 de mayo, por el que se modifican determinados reales decretos por los que se establecen títulos de Formación Profesional de grado medio y se fijan sus enseñanzas mínimas.
 - [Real Decreto 500/2024](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD500_2024_modifican_determinados_reales_decretos_establecen_titulos.md), de 21 de mayo, por el que se modifican determinados reales decretos por los que se establecen títulos de Formación Profesional de grado superior y se fijan sus enseñanzas mínimas.
-Séptimo.- La organización y funcionamiento de la oferta de Formación Profesional Semipresencial dirigida a las personas adultas en la Comunidad Autónoma de Canarias fueron establecidos mediante la Resolución de 23 de septiembre de 2020, por la que se dictan instrucciones para la organización y funcionamiento de la oferta de Formación Profesional semipresencial, a partir del curso 2020-2021. Por todo lo expuesto, de conformidad con lo establecido en el artículo 20.2.d) del [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md), de 10 de junio, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes,
+Séptimo.- La organización y funcionamiento de la oferta de Formación Profesional Semipresencial dirigida a las personas adultas en la Comunidad Autónoma de Canarias fueron establecidos mediante la Resolución de 23 de septiembre de 2020, por la que se dictan instrucciones para la organización y funcionamiento de la oferta de Formación Profesional semipresencial, a partir del curso 2020-2021. Por todo lo expuesto, de conformidad con lo establecido en el artículo 20.2.d) del [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md), de 10 de junio, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes,
 
 RESUELVO:
 Primero.- Aprobar instrucciones y orientaciones específicas para la organización de las modalidades semipresencial y virtual de las ofertas de Grado C, D y E a partir del curso escolar 2024/2025 en el ámbito de la Comunidad Autónoma de Canarias, que figuran como
@@ -276,7 +220,7 @@ b) Modalidad virtual, aquella en la que el desarrollo del proceso de enseñanza 
 
 1. Los oferta formativa de Grados C, D y E en modalidad semipresencial y virtual será la planificada y autorizada por la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial para cada centro educativo.
 
-2. Los centros educativos que impartan formación de Grados C, D y E en modalidad semipresencial o virtual podrán realizar una oferta de formación modular asociada a estándares de competencia, de conformidad con los artículos 32 y 33 de la LOOIFP y los artículos del 28 al 31 del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio. En caso de efectuarse esta oferta, la matrícula del alumnado no comportará ocupación de plaza general, sino, en su caso, a efectos de desdobles en los módulos profesionales afectados por la matrícula parcial.
+2. Los centros educativos que impartan formación de Grados C, D y E en modalidad semipresencial o virtual podrán realizar una oferta de formación modular asociada a estándares de competencia, de conformidad con los artículos 32 y 33 de la LOOIFP y los artículos del 28 al 31 del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio. En caso de efectuarse esta oferta, la matrícula del alumnado no comportará ocupación de plaza general, sino, en su caso, a efectos de desdobles en los módulos profesionales afectados por la matrícula parcial.
 
 3. El centro educativo deberá integrar en la Programación General Anual el proyecto formativo correspondiente a las modalidades semipresencial o virtual de los diferentes grados formativos, que formará parte del proyecto educativo o funcional de centro.
 
@@ -302,7 +246,7 @@ En casos excepcionales, la dirección del centro solicitará, de manera razonada
 
 2. El proceso de admisión y matrícula para los Grados C, D y E en modalidad semipresencial y virtual permanecerá abierto en los periodos establecidos para ello por la DGFPERE, sin menoscabo de lo establecido en el artículo 49.4 de la [Orden de 9 de octubre de 2013](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md), por la que se desarrolla el [Decreto 81/2010](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md), de 8 de julio, por el que se aprueba el Reglamento Orgánico de los centros docentes públicos no universitarios de la Comunidad Autónoma de Canarias. En cualquier caso, la atención al alumnado incorporado una vez iniciado el curso escolar deberá atender al apartado A9.5 de la instrucción novena de este anexo.
 
-3. Para cursar las ofertas de tipo completo o parcial de los Grados D o E en modalidad semipresencial o virtual, deberá acreditarse el cumplimiento de los requisitos académicos de acceso a la Formación Profesional contemplados para los diferentes grados en la LOOIFP y en el [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio.
+3. Para cursar las ofertas de tipo completo o parcial de los Grados D o E en modalidad semipresencial o virtual, deberá acreditarse el cumplimiento de los requisitos académicos de acceso a la Formación Profesional contemplados para los diferentes grados en la LOOIFP y en el [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio.
 
 4. Se podrá permitir el acceso a la formación modular, en la modalidad semipresencial o virtual, a personas con experiencia laboral que no reúnan las condiciones académicas establecidas para el acceso a la formación. En este caso, el cumplimiento de los requisitos de acceso no condicionará el reconocimiento de la formación modular realizada en términos de certificación, siendo exigibles únicamente en caso de solicitud de un certificado profesional (Grado C) o título correspondiente (Grado D).
 
@@ -325,9 +269,9 @@ En casos excepcionales, la dirección del centro solicitará, de manera razonada
 7. El alumnado que por motivos de enfermedad, incorporación tardía u otras razones debidamente justificadas que hubieran condicionado su asistencia al centro educativo impidiéndole completar las horas obligatorias de presencialidad, tendrá derecho a realizar dichas actividades evaluables con carácter previo a la prueba de evaluación final del módulo. El alumnado afectado solicitará al docente, a través de la plataforma de formación, la realización de dichas actividades en las tutorías individuales.
 
 8. La organización de las enseñanzas en modalidad semipresencial contemplará:
-a) **La atención tutorial individual.** La atención individual incluye todas aquellas acciones que favorezcan el acompañamiento, orientación y apoyo al proceso de aprendizaje, realizadas por medios telemáticos, con el fin de que el alumnado pueda alcanzar de manera autónoma y autosuficiente los resultados de aprendizaje previstos en los diferentes módulos. Se emplearán en esta atención los soportes didácticos y herramientas digitales que posibiliten la comunicación síncrona y asíncrona entre el profesorado tutor y el alumnado en estas modalidades, tal y como indica el artículo 24 l [Real.
+a) **La atención tutorial individual.** La atención individual incluye todas aquellas acciones que favorezcan el acompañamiento, orientación y apoyo al proceso de aprendizaje, realizadas por medios telemáticos, con el fin de que el alumnado pueda alcanzar de manera autónoma y autosuficiente los resultados de aprendizaje previstos en los diferentes módulos. Se emplearán en esta atención los soportes didácticos y herramientas digitales que posibiliten la comunicación síncrona y asíncrona entre el profesorado tutor y el alumnado en estas modalidades, tal y como indica el artículo 24 l Real.
 
-Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio.
+Decreto 659/2023, de 18 de julio.
 b) **La atención tutorial colectiva.** La atención colectiva incluye todas aquellas acciones que favorezcan el acompañamiento, orientación y apoyo durante el proceso de aprendizaje del alumnado realizadas, de forma presencial o telemática, siendo programadas por el centro educativo al inicio del curso escolar, y estableciendo el calendario y horario de tutorías colectivas para cada módulo profesional. Se distinguirán:
 b.1) Tutorías presenciales:
 • Las tutorías presenciales incluirán actividades que requieran necesariamente la utilización de espacios, equipamientos, materiales específicos, o la supervisión y el apoyo directo del docente para la adquisición de los resultados de aprendizaje que correspondan.
@@ -338,7 +282,7 @@ b.1) Tutorías presenciales:
 • Cada centro programará sobre la base de los criterios pedagógicos establecidos las tutorías tal y como vienen establecidas en el apartado c) de esta instrucción para el desarrollo de aquellos procedimientos de carácter práctico de cada módulo. Dichos criterios deberán ser recogidos en el proyecto formativo de la modalidad y concretado en la programación general anual, teniendo en cuenta la disponibilidad de aulas, de profesorado y número de alumnos y alumnas que deban ser atendidos.
 • Para facilitar el desarrollo de estas tutorías colectivas, el alumnado podrá desdoblarse en subgrupos, cuando supere el 10% de la ratio de las enseñanzas presenciales, con un máximo de 25 alumnos o alumnas por grupo. b.2) Tutorías no presenciales:
 • Las tutorías no presenciales incluirán aquellas actividades que no requieran la asistencia obligatoria del alumnado al centro, teniendo como finalidad la consolidación del contenido y resolución de dudas. Se llevarán a cabo, preferentemente, de forma telemática, o, en su caso, de forma presencial, siendo su asistencia voluntaria.
-• En la modalidad semipresencial, excepcionalmente, la asistencia del alumnado a estas tutorías podrá ser obligatoria, cuando así se considere por el profesorado para el logro de los resultados de aprendizaje. En tal caso, estas sesiones se grabarán y se pondrán a disposición del alumnado en la plataforma de aprendizaje, para que el alumnado pueda consultarlas de manera asíncrona cuando así lo necesite, en cumplimiento del artículo 24.1.b) del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md). Las actividades realizadas en estas tutorías podrán ser tenidas en cuenta por el profesorado en la programación didáctica del módulo profesional para su evaluación y calificación.
+• En la modalidad semipresencial, excepcionalmente, la asistencia del alumnado a estas tutorías podrá ser obligatoria, cuando así se considere por el profesorado para el logro de los resultados de aprendizaje. En tal caso, estas sesiones se grabarán y se pondrán a disposición del alumnado en la plataforma de aprendizaje, para que el alumnado pueda consultarlas de manera asíncrona cuando así lo necesite, en cumplimiento del artículo 24.1.b) del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md). Las actividades realizadas en estas tutorías podrán ser tenidas en cuenta por el profesorado en la programación didáctica del módulo profesional para su evaluación y calificación.
 • Cada centro podrá programar, en base a criterios pedagógicos establecidos por el departamento didáctico correspondiente, cuantas tutorías considere necesarias para el adecuado aprendizaje de contenidos y procedimientos establecidos para cada módulo. Dichos criterios deberán ser recogidos en el proyecto formativo de la modalidad y concretado en la programación general anual de cada centro, teniendo en cuenta la disponibilidad de aulas, de profesorado y número de alumnos y alumnas que deban ser atendidos.
 c) La distribución horaria se realizará atendiendo a la siguiente distribución:
 Carga lectiva semanal establecida en el cuadro horario del ciclo formativo (h/sem) Horario del alumnado Horario del profesorado Tutorías presenciales obligatorias con el alumnado (total de horas) Tutorías presenciales obligatorias (h/sem) Desdoble grupo (superado 10 % ratio presencial) (h/sem) Tutorías individualizadas y colectivas no presenciales (h/sem) Horas lectivas semanales de dedicación docente (h/sem) 1 1 1 ≤ 32 10 4 20 2 1 1 ≤ 4 5 25 2 1 2 ≤ 5 6 30 3 1 2 ≤ 6 7 35 4 1 2 ≤ 7 8 40 4 1 3 ≤ 8 Superior a 9 h 45 5 1 ≤ 3 ≤ 9
@@ -361,7 +305,7 @@ Semanas 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 
 Semanas 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Sesiones (2 h) IJK (5 sesiones) DHI (5 sesiones) MOD_1 (20 sesiones) Sesiones (3 h) ITK (5 sesiones) MOD_2 (10 sesiones) MOD_3 (15 sesiones)
 
 9. La organización de las enseñanzas en modalidad virtual contemplará que:
-• La asistencia del alumnado a las tutorías colectivas presenciales en esta modalidad no será obligatoria, pudiendo ser atendido de manera síncrona o asíncrona por el profesorado y mediante la plataforma de teleformación dispuesta al efecto, siguiendo lo establecido para esta modalidad en el [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md).
+• La asistencia del alumnado a las tutorías colectivas presenciales en esta modalidad no será obligatoria, pudiendo ser atendido de manera síncrona o asíncrona por el profesorado y mediante la plataforma de teleformación dispuesta al efecto, siguiendo lo establecido para esta modalidad en el [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md).
 • La asistencia presencial del alumnado será obligatoria a efectos de pruebas y exámenes o actividades de aprendizaje de carácter obligatorio y que se consideran imprescindibles. Tanto los criterios considerados para ello como el calendario de celebración deberán recogerse en el proyecto formativo de la modalidad y concretarse en la programación general anual, teniendo en cuenta la disponibilidad de aulas, profesorado y número de alumnado que deba ser atendido.
 • Para el resto de cuestiones, se obrará de la misma forma que en la modalidad semipresencial.
 
@@ -387,15 +331,15 @@ Semanas 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 
 
 2. En el caso de los Grados C y D, la formación en empresa u organismo equiparado contemplará entre el 10 y el 20% de los resultados de aprendizaje y representará el 25% (500 horas) de la duración total de la enseñanza. En el caso del Grado E, cuando se contemple formación en empresa u organismo equiparado, su duración será la establecida para la modalidad presencial, realizándose en un único periodo.
 
-3. Con carácter general, la formación en empresa u organismo equiparado contemplada en las ofertas de Grado C, D y, E en modalidad semipresencial y virtual, será presencial, salvo que la empresa en la que se realiza permita el desarrollo de las actividades productivas en forma de teletrabajo. Esta formación viene regulada por lo establecido en el Título IV del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, y por la Resolución que establezca la DGFPERE a tal efecto.
+3. Con carácter general, la formación en empresa u organismo equiparado contemplada en las ofertas de Grado C, D y, E en modalidad semipresencial y virtual, será presencial, salvo que la empresa en la que se realiza permita el desarrollo de las actividades productivas en forma de teletrabajo. Esta formación viene regulada por lo establecido en el Título IV del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, y por la Resolución que establezca la DGFPERE a tal efecto.
 
-4. El inicio de la estancia en empresa u organismo equiparado se realizará de acuerdo con lo establecido en el artículo 158 l [Real.
+4. El inicio de la estancia en empresa u organismo equiparado se realizará de acuerdo con lo establecido en el artículo 158 l Real.
 
-Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, y en la resolución que dicte la DGFPERE a tal efecto.
+Decreto 659/2023, de 18 de julio, y en la resolución que dicte la DGFPERE a tal efecto.
 
 5. Los centros educativos podrán establecer, al inicio de cada oferta formativa de Grado C, D y E, atendiendo a las necesidades tanto del alumnado como del tejido empresarial del entorno, la forma en que se desarrollará la formación en empresa u organismo equiparado en la modalidad semipresencial y virtual. La decisión respecto al desarrollo de la formación en empresa u organismo equiparado deberá incluirse en el proyecto formativo de la modalidad y en la programación general anual del centro.
 
-6. Con carácter general, el alumnado acumulará la totalidad de las horas de formación en empresa u organismo equiparado al final del ciclo formativo, una vez superados todos los módulos, hasta completar el periodo de formación en empresa u organismo equiparado. Se podrá aplicar la excepción contemplada en el artículo 9.5 del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, preferentemente cuando el alumnado esté en condiciones de obtener el título, sin menoscabo que lo pueda hacer al principio o durante su formación.
+6. Con carácter general, el alumnado acumulará la totalidad de las horas de formación en empresa u organismo equiparado al final del ciclo formativo, una vez superados todos los módulos, hasta completar el periodo de formación en empresa u organismo equiparado. Se podrá aplicar la excepción contemplada en el artículo 9.5 del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, preferentemente cuando el alumnado esté en condiciones de obtener el título, sin menoscabo que lo pueda hacer al principio o durante su formación.
 
 7. Con carácter particular, atendiendo a las circunstancias profesionales y personales del alumnado y siempre que la disponibilidad del centro para realizar el seguimiento del alumnado en la empresa lo permita, el alumnado de primer curso, en los meses de mayo y junio, podrá simultanear los módulos que se encuentra cursando en esas fechas con horas de formación en empresa u organismo equiparado. Durante el siguiente curso académico, podrá completar el número de horas totales requeridas para superar el periodo de formación en empresa u organismo equiparado.
 
@@ -403,15 +347,15 @@ Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual
 
 9. El alumnado podrá realizar la formación en empresa u organismo equiparado fuera de la isla donde se ubique el centro, así como en otra Comunidad Autónoma o en el marco del plan de internacionalización del centro, atendiendo a lo establecido en la resolución de la DGFPERE para dichas circunstancias.
 
-10. La exención del periodo de formación en empresa u organismo equiparado se realizará según lo establecido en los artículos 131 y 161 del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, o la normativa específica que se establezca por parte de la DGFPERE.
+10. La exención del periodo de formación en empresa u organismo equiparado se realizará según lo establecido en los artículos 131 y 161 del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, o la normativa específica que se establezca por parte de la DGFPERE.
 
-11. El alumnado podrá realizar la formación en empresa en un máximo de dos ocasiones, tanto en modalidad semipresencial como en virtual, según lo previsto en el [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio.
+11. El alumnado podrá realizar la formación en empresa en un máximo de dos ocasiones, tanto en modalidad semipresencial como en virtual, según lo previsto en el [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio.
 
 #### Novena. Evaluación.
 
 A) Características generales.
 
-1. La evaluación del aprendizaje del alumnado que curse formación en estas modalidades se ajustará a lo dispuesto en la normativa vigente, adaptando las características, procedimientos y documentos de evaluación a las peculiaridades organizativas y curriculares de estas enseñanzas. En todo caso, se llevará a cabo de acuerdo con lo recogido en los artículos 18, 27 y 107 del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio.
+1. La evaluación del aprendizaje del alumnado que curse formación en estas modalidades se ajustará a lo dispuesto en la normativa vigente, adaptando las características, procedimientos y documentos de evaluación a las peculiaridades organizativas y curriculares de estas enseñanzas. En todo caso, se llevará a cabo de acuerdo con lo recogido en los artículos 18, 27 y 107 del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio.
 
 2. La evaluación respetará el carácter práctico de la formación, así como las necesidades de adaptación metodológica y de recursos de las personas con necesidades específicas de apoyo educativo o formativo, garantizando la accesibilidad de la evaluación.
 
@@ -419,7 +363,7 @@ A) Características generales.
 
 4. El profesorado reflejará los resultados obtenidos por el alumnado en los distintos instrumentos de evaluación aplicados, de acuerdo con el artículo 19 l.
 
-[Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio. En el caso de que personas expertas hayan impartido uno o varios módulos profesionales, bajo la supervisión del responsable de la modalidad de la oferta formativa, firmarán conjuntamente los documentos de evaluación y, en particular, las actas de evaluación. La enseñanza semipresencial y virtual tendrá en los Grados D, al menos, el mismo número de sesiones de evaluación que la enseñanza presencial. En dichas sesiones se evaluarán y calificarán los módulos que en dicho momento se estén impartiendo, los finalizados reflejarán en los documentos de evaluación la calificación correspondiente y los no finalizados se consignarán como "No evaluado" (N.E.).
+[Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio. En el caso de que personas expertas hayan impartido uno o varios módulos profesionales, bajo la supervisión del responsable de la modalidad de la oferta formativa, firmarán conjuntamente los documentos de evaluación y, en particular, las actas de evaluación. La enseñanza semipresencial y virtual tendrá en los Grados D, al menos, el mismo número de sesiones de evaluación que la enseñanza presencial. En dichas sesiones se evaluarán y calificarán los módulos que en dicho momento se estén impartiendo, los finalizados reflejarán en los documentos de evaluación la calificación correspondiente y los no finalizados se consignarán como "No evaluado" (N.E.).
 
 5. El alumnado incorporado una vez iniciado el curso, con posterioridad a la realización de actividades de evaluación, o con módulos ya finalizados, tendrá acceso a todo el material didáctico, debiendo realizar las actividades evaluables pendientes con carácter previo a la prueba de evaluación final.
 
@@ -433,12 +377,12 @@ carácter presencial obligatoria. Los criterios de evaluación y calificación d
 
 9. De acuerdo con el calendario establecido para cada curso escolar, durante el mes de junio se realizará la convocatoria de la prueba de evaluación final a la que tiene derecho el alumnado por cada curso académico, sin perjuicio de que puedan programarse pruebas parciales que permitan la superación parcial de los contenidos y procedimientos de cada módulo.
 
-10. La expresión de la calificación para cada módulo profesional y proyecto intermodular atenderá a lo establecido en artículo 18.8 del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, siendo numérica entre 1 y 10, sin decimales.
+10. La expresión de la calificación para cada módulo profesional y proyecto intermodular atenderá a lo establecido en artículo 18.8 del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, siendo numérica entre 1 y 10, sin decimales.
 B) Evaluación de la formación en empresa u organismo equiparado.
 
 1. La evaluación de la formación en empresa u organismo equiparado en modalidad semipresencial y virtual se regirá por lo dispuesto en el artículo 163 l.
 
-[Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, así como por la Resolución de la DGFPERE por la que se dictan instrucciones para la formación en empresa u organismo equiparado. En ningún caso se considerará que un módulo está superado hasta que no se haya finalizado y superado la formación en la empresa u organismo equiparado en los Grados C, D y E que así lo tuvieran contemplado en sus currículos.
+[Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, así como por la Resolución de la DGFPERE por la que se dictan instrucciones para la formación en empresa u organismo equiparado. En ningún caso se considerará que un módulo está superado hasta que no se haya finalizado y superado la formación en la empresa u organismo equiparado en los Grados C, D y E que así lo tuvieran contemplado en sus currículos.
 
 2. La formación en empresa u organismo equiparado será evaluada en términos de superado o no superado, aplicando los mismos criterios que para la formación en empresa u organismo equiparado en la modalidad presencial. Para ello se tendrán en cuenta los resultados de aprendizaje y criterios de evaluación recogidos en el plan formativo individual coordinado entre el equipo educativo y el tutor o tutora de empresa.
 
@@ -530,78 +474,72 @@ D) Titulación y certificación:
 a) **Curso 2024-2025.** Se implementa la nueva distribución horaria del primer curso de los Grados D y de los nuevos Cursos de Especialización de los Grados E establecida por la nueva ordenación académica LOOIFP. En este curso escolar se mantiene la distribución horaria y las instrucciones que para la oferta de Formación Profesional semipresencial estableció la Resolución de 23 de septiembre de 2020 para el segundo y tercer cursos, dejando de impartirse el primer curso, salvo aquellos módulos que el alumnado que ha promocionado al segundo curso tiene que recuperar. Quienes en el curso 2024-2025 deban repetir el primer curso serán adaptados a la nueva ordenación académica. Las personas que al finalizar el curso escolar 2023-2024 no hayan superado ningún módulo profesional en el anterior régimen de enseñanza, deberán matricularse obligatoriamente en la nueva ordenación académica. Por otro lado, si tuvieran superados módulos del sistema que se extingue, dichos módulos se considerarán superados, en su caso, en el nuevo plan de estudios. De igual forma, si tuvieran superados los módulos de FOL y/o Empresa e iniciativa emprendedora, se considerarán superados los módulos de Itinerario personal para la empleabilidad I e Itinerario personal para la empleabilidad II, respectivamente; asimismo, de igual forma, si se hubiera obtenido una evaluación positiva en los antiguos módulos de Inglés (código 0156) para ciclos de grado medio, Inglés (código
 0179) y Lengua Extranjera (Inglés) para ciclos de grado superior, se considerará superado el módulo de Inglés Profesional (GM y GS, respectivamente). En todo caso, se le aplicarán las convalidaciones para los módulos superados que han sido establecidas en el artículo 15 l.
 
-Real Decreto que establece el título correspondiente y se fijan los aspectos básicos del currículo, dado en su redacción actual, y en el [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio.
+Real Decreto que establece el título correspondiente y se fijan los aspectos básicos del currículo, dado en su redacción actual, y en el [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio.
 b) **Curso 2025-2026.** Se implementa la nueva distribución horaria del segundo curso de los Grados D establecida por la nueva ordenación académica LOOIFP, completando su implantación. En este curso escolar se mantiene la distribución horaria y las instrucciones que para la oferta de Formación Profesional semipresencial estableció la Resolución de 23 de septiembre de 2020 para el tercer curso, dejando de impartirse los segundos cursos, tanto en los ciclos formativos estructurados en dos cursos como en tres, salvo aquellos módulos que el alumnado que ha promocionado al tercer curso tiene que recuperar, o en el caso de los ciclos formativos estructurados en dos cursos, los módulos que tenga pendientes y/o la Formación en Centros de Trabajo para poder acceder a la titulación.
 c) **Curso 2026-2027.** En este curso escolar se deja de impartir la organización del sistema anterior, quedando sin efecto la Resolución de 23 de septiembre de 2020, por la que se dictan instrucciones para la organización y funcionamiento de la oferta de Formación Profesional semipresencial en la Comunidad Autónoma de Canarias, a partir del curso 2020-2021, salvo aquellos módulos que el alumnado tenga pendientes y/o la Formación en
 
-Centros de Trabajo para poder titular. A partir del 1 de septiembre de 2027, para el alumnado que no haya superado la oferta de Formación Profesional semipresencial, conforme a la ordenación académica vigente en el curso 2023-2024, se le aplicarán las convalidaciones que para los módulos superados, han sido establecidas en el artículo 15, en su redacción actual, de cada uno de los Reales Decretos que establece el título correspondiente y se fijan los aspectos básicos del currículo y en el [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio.
+Centros de Trabajo para poder titular. A partir del 1 de septiembre de 2027, para el alumnado que no haya superado la oferta de Formación Profesional semipresencial, conforme a la ordenación académica vigente en el curso 2023-2024, se le aplicarán las convalidaciones que para los módulos superados, han sido establecidas en el artículo 15, en su redacción actual, de cada uno de los Reales Decretos que establece el título correspondiente y se fijan los aspectos básicos del currículo y en el [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio.
 
 2. En relación a los ciclos residuales LOGSE, aún en vigor, quedan con la ordenación del Sistema de Formación Profesional anterior, sin alteración alguna, manteniendo el módulo de Formación en Centros de Trabajo y su distribución modular y horaria de acuerdo con la normativa básica y autonómica que le sea de aplicación. En aquellos ciclos LOGSE impartidos en la modalidad semipresencial, seguirá siendo de aplicación la Resolución de la Dirección General de Formación Profesional y Educación de Adultos de 23 de septiembre de 2020, por la que se dictan instrucciones para la organización y funcionamiento de la oferta de Formación Profesional Semipresencial en la Comunidad Autónoma de Canarias, a partir del curso 2020-2021. ## Relaciones Normativas y Fundamentos de Derecho
 
 ### Relaciones Directas
 
-- **Desarrolla**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
-- **Fundamentado en**: [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
-- **Fundamentado en**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
-- **Fundamentado en**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**BOE-A-2024-10683**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD498_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
-- **Fundamentado en**: [**BOE-A-2024-10684**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD499_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
-- **Fundamentado en**: [**BOE-A-2024-10685**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD500_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Desarrolla**: **LO3_2022 Ley de Ordenacion e Integracion de la FP**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **D81_2010 Reglamento Organico de Centros (ROC)**
+- **Fundamentado en**: **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**
+- **Fundamentado en**: **Resolucion BOC 134**
+- **Fundamentado en**: **Resolucion BOC 25**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **BOE-A-2024-10683**
+- **Fundamentado en**: **BOE-A-2024-10684**
+- **Fundamentado en**: **BOE-A-2024-10685**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **RD659_2023 Ordenacion General de la Formacion Profesional**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
-- [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
-- [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
-- [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
-- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2024-10683**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD498_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
-- [**BOE-A-2024-10684**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD499_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
-- [**BOE-A-2024-10685**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD500_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
-- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
-- [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **Resolucion BOC 25**
+- **D81_2010 Reglamento Organico de Centros (ROC)**
+- **O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**
+- **Resolucion BOC 134**
+- **LO2_2006 Ley Organica de Educacion**
+- **BOE-A-2021-20113**
+- **BOE-A-2024-10683**
+- **BOE-A-2024-10684**
+- **BOE-A-2024-10685**
+- **LO3_2022 Ley de Ordenacion e Integracion de la FP**
+- **RD659_2023 Ordenacion General de la Formacion Profesional**
+- **BOE-A-2010-12201**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md) (Art. 11)
-- **Desarrolla**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md) (Art. 11)
-- **Desarrolla**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md) (Art. 3, Art. 85, Art. 5, Art. 42, Art. 40)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 3, Art. 85, Art. 5, Art. 42, Art. 40)
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 3, Art. 85, Art. 5, Art. 42, Art. 40)
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 3, Art. 85, Art. 5, Art. 42, Art. 40)
-- **Desarrolla**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 25, Art. 26, Art. 18)
-- **Desarrolla**: [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md) (Art. 25, Art. 26, Art. 18)
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 25, Art. 26, Art. 18)
-- **Desarrolla**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 20)
-- **Desarrolla**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 20)
-- **Desarrolla**: [**BOE-A-2024-10683**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD498_2024_modifican_determinados_reales_decretos_establecen_titulos.md) (Art. 20)
-- **Desarrolla**: [**BOE-A-2024-10684**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD499_2024_modifican_determinados_reales_decretos_establecen_titulos.md) (Art. 20)
-- **Desarrolla**: [**BOE-A-2024-10685**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD500_2024_modifican_determinados_reales_decretos_establecen_titulos.md) (Art. 20)
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 20)
-- **Desarrolla**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) (Art. 49)
-- **Desarrolla**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md) (Art. 49)
+### Relaciones Directas
+- **Desarrolla**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
+- **Desarrolla**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- **Desarrolla**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Desarrolla**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- **Desarrolla**: [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
 - **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- **Fundamentado en**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 32, Art. 33)
-- **Fundamentado en**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 32, Art. 33)
-- **Fundamentado en**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 24)
-- **Fundamentado en**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 24)
+- **Desarrolla**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Desarrolla**: [**BOE-A-2024-10683**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD498_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
+- **Desarrolla**: [**BOE-A-2024-10684**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD499_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
+- **Desarrolla**: [**BOE-A-2024-10685**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD500_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
+- **Desarrolla**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- **Desarrolla**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- **Fundamentado en**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- **Fundamentado en**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
 - **Fundamentado en**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
 - **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
@@ -614,17 +552,37 @@ Centros de Trabajo para poder titular. A partir del 1 de septiembre de 2027, par
 - **Fundamentado en**: [**BOE-A-2024-10685**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD500_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Cita a**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
-- **Cita a**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- **Cita a**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Título IV)
-- **Cita a**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Título IV)
-- **Cita a**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 9)
-- **Cita a**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 9)
-- **Cita a**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 131, Art. 161)
-- **Cita a**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 131, Art. 161)
-- **Cita a**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 18, Art. 27, Art. 107)
-- **Cita a**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 18, Art. 27, Art. 107)
-- **Cita a**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 18)
-- **Cita a**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 18)
-- **Cita a**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 15)
-- **Cita a**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 15)
+- **Cita**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- **Cita**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Articulos**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- **Articulos**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- **Articulos**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- **Articulos**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2024-10683**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD498_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
+- **Articulos**: [**BOE-A-2024-10684**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD499_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
+- **Articulos**: [**BOE-A-2024-10685**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD500_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
+- **Articulos**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- **Articulos**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- **Articulos**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+
+### Fundamentos de Derecho
+- [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
+- [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
+- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2024-10683**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD498_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
+- [**BOE-A-2024-10684**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD499_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
+- [**BOE-A-2024-10685**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD500_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
+- [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

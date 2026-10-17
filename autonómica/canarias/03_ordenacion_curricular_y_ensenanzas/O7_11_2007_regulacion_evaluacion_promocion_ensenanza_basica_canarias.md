@@ -15,7 +15,7 @@ fecha_disposicion: '2007-11-07'
 fecha_publicacion: '2007-11-23'
 boletin: BOC
 numero_boletin: '235'
-estado: Vigente
+estado: Derogada
 redaccion: pdf_oficial_boc
 fuente_oficial: https://www.gobiernodecanarias.org/boc/2007/235/001.html
 fuente_pdf_oficial: https://www.gobiernodecanarias.org/boc/2007/235/boc-2007-235-001.pdf
@@ -31,12 +31,12 @@ tags:
 - canarias
 relaciones:
   desarrolla:
-  - norm-es-lo-2-2006
+  - norma_id: norm-es-lo-2-2006
   fundamentado_en:
-  - norm-es-lo-2-2006
+  - norma_id: norm-es-lo-2-2006
 fundamentos_derecho:
 - norma_id: norm-can-l-14-1990
-- norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
+derogada_por: Orden de 31 de mayo de 2023 (norm-can-o-31-5-2023)
 ---
 # Orden de 7 de noviembre de 2007, por la que se regula la evaluación y promoción del alumnado que cursa la enseñanza básica y se establecen los requisitos para la obtención del título de Graduado en Educación Secundaria Obligatoria.
 
@@ -114,7 +114,7 @@ del sistema educativo, establecida por la Ley Orgá-
 nica 2/2006, de 3 de mayo, de Educación (B.O.E. de
 14 de julio).
 En su virtud, de acuerdo con las competencias atri-
-buidas en el artículo 32 de la [Ley 1/1983](../../madrid/01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md), de 14 de
+buidas en el artículo 32 de la Ley 1/1983, de 14 de
 abril, del Gobierno y de la Administración Pública
 de la Comunidad Autónoma de Canarias (B.O.C. de
 30 de mayo), en el artículo 29 de la [Ley 14/1990](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md), de
@@ -1378,5 +1378,10 @@ portes.
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**LO2_2006 Ley Orgánica de Educación**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+

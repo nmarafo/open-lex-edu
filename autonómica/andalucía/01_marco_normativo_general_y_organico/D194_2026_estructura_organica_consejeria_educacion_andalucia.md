@@ -9,7 +9,7 @@ organo_emisor: Consejería de Educación de la Junta de Andalucía
 tipo_disposicion: Decreto
 numero_disposicion: 194/2026
 fecha_disposicion: 2026-07-30
-fecha_publicacion: 2026-07-31
+fecha_publicacion: &id001 2026-07-31
 boletin: BOJA
 numero_boletin: Extraordinario 15
 estado: Vigente
@@ -27,7 +27,6 @@ tags:
 relaciones:
   fundamentado_en:
   - norma_id: norm-es-lo-2-2006
-  - norma_id: norm-and-l-17-2007
 fundamentos_derecho:
 - norma_id: norm-and-d-164-2024
 - norma_id: norm-and-l12-2007-promocion-igualdad-genero-andalucia
@@ -37,7 +36,11 @@ fundamentos_derecho:
 - norma_id: norm-and-l9-1999-solidaridad-en-la-educacion-andalucia
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-2007-6115
+categoria: 01_marco_normativo_general_y_organico
+fecha_promulgacion: *id001
+comunidad_autonoma: Andalucía
 ---
+
 Extraordinario núm. 15 - Viernes, 31 de julio de 2026
 página 10513/1
 BOJABOJA
@@ -1144,3 +1147,20 @@ JUAN MANUEL MORENO BONILLA
 Presidente de la Junta de Andalucía
 MARÍA DEL CARMEN CASTILLO MENA
 Consejera de Educación
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**D164_2024 Estructura Organica Consejeria Desarrollo Educativo Andalucia**](./D164_2024_estructura_organica_consejeria_desarrollo_educativo_andalucia.md)
+- [Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía.](./L12_2007_promocion_igualdad_genero_andalucia.md)
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](./L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](./L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](./L9_2007_administracion_junta_andalucia_laja.md)
+- [LEY 9/1999, de 18 de noviembre, de Solidaridad en la Educación.](../06_atencion_diversidad_y_orientacion/L9_1999_solidaridad_en_la_educacion_andalucia.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-2007-6115**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)

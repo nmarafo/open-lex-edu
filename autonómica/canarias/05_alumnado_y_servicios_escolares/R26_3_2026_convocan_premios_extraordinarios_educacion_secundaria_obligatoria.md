@@ -59,24 +59,6 @@ relaciones:
     - Art. 122
     disposiciones_destino:
     - D. Adicional vigesimotercera
-  - norma_id: norm-es-lo-2-2006
-    articulos_destino:
-    - Art. 121
-    - Art. 122
-    disposiciones_destino:
-    - D. Adicional vigesimotercera
-  - norma_id: norm-es-2021-20113
-    articulos_destino:
-    - Art. 121
-    - Art. 122
-    disposiciones_destino:
-    - D. Adicional vigesimotercera
-  - norma_id: norm-es-2010-12201
-    articulos_destino:
-    - Art. 121
-    - Art. 122
-    disposiciones_destino:
-    - D. Adicional vigesimotercera
   fundamento_de:
   - norma_id: norm-can-res-028
   - norma_id: norm-can-res-boc-2026-070-115
@@ -86,7 +68,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-can-lo-1-2018
   - norma_id: norm-can-d-84-2024
   - norma_id: norm-es-l-39-2015
@@ -102,26 +83,25 @@ fundamentos_derecho:
 - norma_id: norm-can-lo-1-2018
 - norma_id: norm-can-d-30-2023
 - norma_id: norm-can-res-boc-2026-070-41
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-can-res-boc-2026-070-115
-- norma_id: norm-mad-r26-3-2026-convocatoria-licencias-estudios-retribuidas-docentes-madrid
-- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-can-res-boc-2026-070-115
+- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+- norma_id: norm-can-o-2017-03-29
 ---
-# [Resolución de 26 de marzo de 2026](../03_ordenacion_curricular_y_ensenanzas/R26_3_2026_amplian_resolucion_dicta_instrucciones_orientaciones_implantacion.md), por la que se convocan los Premios Extraordinarios de Educación Secundaria Obligatoria en el ámbito de la Comunidad Autónoma de Canarias, correspondientes al curso escolar 2025-2026. Plazo para realizar la solicitud de participación: del 19 de junio de 2026, día de la entrega de las calificaciones finales de ESO, al 26 de junio de 2026. ## Preámbulo
+# Resolución de 26 de marzo de 2026, por la que se convocan los Premios Extraordinarios de Educación Secundaria Obligatoria en el ámbito de la Comunidad Autónoma de Canarias, correspondientes al curso escolar 2025-2026. Plazo para realizar la solicitud de participación: del 19 de junio de 2026, día de la entrega de las calificaciones finales de ESO, al 26 de junio de 2026. ## Preámbulo
 
-Consejería de Educación, Formación Profesional, Actividad Física y Deportes [Resolución de 26 de marzo de 2026](../03_ordenacion_curricular_y_ensenanzas/R26_3_2026_amplian_resolucion_dicta_instrucciones_orientaciones_implantacion.md), por la que se convocan los Premios Extraordinarios de Educación Secundaria Obligatoria en el ámbito de la Comunidad Autónoma de Canarias, correspondientes al curso escolar 2025-2026. Al objeto de mejorar la calidad educativa, y de reconocer el esfuerzo y la dedicación del alumnado que termina la etapa educativa de Educación Secundaria Obligatoria ( ESO) en la Comunidad Autónoma de Canarias en el curso 2025/2026 con un excelente rendimiento académico, y en atención a los siguientes ANTECEDENTES DE HECHO
+Consejería de Educación, Formación Profesional, Actividad Física y Deportes [Resolución de 26 de marzo de 2026](./R26_3_2026_convocan_premios_extraordinarios_bachillerato_ambito_comunidad.md), por la que se convocan los Premios Extraordinarios de Educación Secundaria Obligatoria en el ámbito de la Comunidad Autónoma de Canarias, correspondientes al curso escolar 2025-2026. Al objeto de mejorar la calidad educativa, y de reconocer el esfuerzo y la dedicación del alumnado que termina la etapa educativa de Educación Secundaria Obligatoria ( ESO) en la Comunidad Autónoma de Canarias en el curso 2025/2026 con un excelente rendimiento académico, y en atención a los siguientes ANTECEDENTES DE HECHO
 Primero.- Con carácter anual la Consejería de Educación, Formación Profesional, Actividad Física y Deportes ( CEFPAFD) convoca los Premios Extraordinarios de ESO para el alumnado de dicha etapa educativa en el ámbito de la Comunidad Autónoma de Canarias, como reconocimiento oficial de los méritos basados en el esfuerzo y en el trabajo del alumnado que ha cursado esos estudios con un excelente rendimiento académico, constituyendo, en este sentido, un estímulo y un aliciente para que pueda proseguir con éxito sus estudios
 Segundo.- A su vez, la Orden ECD/1611/2015, de 29 de julio, por la que se crean y regulan los Premios Nacionales al rendimiento académico del alumnado de Educación Secundaria Obligatoria y de Enseñanzas Artísticas Profesionales en los ámbitos de Música, Danza y Artes Plásticas y Diseño, establece que para optar a los Premios Nacionales de Educación Secundaria Obligatoria el alumnado debe haber obtenido previamente Premio Extraordinario en la Comunidad Autónoma en la que haya finalizado dichas enseñanzas. FUNDAMENTOS DE DERECHO
 Primero.- La Comunidad Autónoma de Canarias ostenta la competencia de desarrollo legislativo y de ejecución del régimen de fomento del estudio, en materia de enseñanza no universitaria, en virtud del artículo 133.1.f) de la [Ley Orgánica 1/2018](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md), de 5 de noviembre, de reforma del Estatuto de Autonomía de Canarias.
 Segundo.- En virtud del artículo 3, letra a), de la [Ley 6/2014](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md), de 25 de julio, Canaria de Educación no Universitaria, entre los principios rectores que han de regir el sistema educativo canario se encuentra el siguiente: "un sistema educativo de calidad, entendido como un sistema que garantice la equidad y la excelencia, con capacidad de ofrecer a cada persona el tipo de atención pedagógica que necesita, garantizar una amplia igualdad de oportunidades, facilitar la participación social, promover la eficacia en todos los centros para atender a las necesidades educativas del alumnado y alcanzar los mejores resultados de aprendizaje en todo el alumnado".
-Tercero.- Las bases que regulan esta convocatoria se regirán por la Orden de 29 de marzo de 2017, por la que se crean y regulan los Premios Extraordinarios de Educación Secundaria Obligatoria, en el ámbito de la Comunidad Autónoma de Canarias, reconociendo, de esta forma, al alumnado que haya cursado esta etapa con un especial aprovechamiento.
+Tercero.- Las bases que regulan esta convocatoria se regirán por la [Orden de 29 de marzo de 2017](./O29_3_2017_crean_regulan_premios_extraordinarios_bachillerato_canarias.md), por la que se crean y regulan los Premios Extraordinarios de Educación Secundaria Obligatoria, en el ámbito de la Comunidad Autónoma de Canarias, reconociendo, de esta forma, al alumnado que haya cursado esta etapa con un especial aprovechamiento.
 
-Cuarto.- Dicha Orden de 29 de marzo de 2017, en su artículo 4.2, dispone que "podrá concederse un Premio Extraordinario por cada mil setecientos cincuenta, o fracción superior a quinientos, del total del alumnado matriculado en cuarto curso de ESO, en el año académico al que se refiere la convocatoria en centros docentes, tanto de carácter público como privado que impartan el sistema educativo español en la Comunidad Autónoma de Canarias".
+Cuarto.- Dicha [Orden de 29 de marzo de 2017](./O29_3_2017_crean_regulan_premios_extraordinarios_bachillerato_canarias.md), en su artículo 4.2, dispone que "podrá concederse un Premio Extraordinario por cada mil setecientos cincuenta, o fracción superior a quinientos, del total del alumnado matriculado en cuarto curso de ESO, en el año académico al que se refiere la convocatoria en centros docentes, tanto de carácter público como privado que impartan el sistema educativo español en la Comunidad Autónoma de Canarias".
 Quinto.- Los currículos de las materias objeto de la prueba para la obtención de los Premios Extraordinarios de ESO son los establecidos en el [Decreto 30/2023](../03_ordenacion_curricular_y_ensenanzas/D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md), de 16 de marzo, por el que se establece la ordenación y el currículo de la Educación Secundaria Obligatoria y del Bachillerato en la Comunidad Autónoma de Canarias.
-Sexto.- El Director General de Ordenación de las Enseñanzas, Inclusión e Innovación es competente para dictar la presente Resolución, según lo dispuesto en el artículo 17.2.y) del anexo del [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md), de 10 de junio, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes. Por todo lo expuesto anteriormente, oídas la Agencia Canaria de Calidad Universitaria y Evaluación Educativa ( ACCUEE), y la Inspección de Educación,
+Sexto.- El Director General de Ordenación de las Enseñanzas, Inclusión e Innovación es competente para dictar la presente Resolución, según lo dispuesto en el artículo 17.2.y) del anexo del [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md), de 10 de junio, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes. Por todo lo expuesto anteriormente, oídas la Agencia Canaria de Calidad Universitaria y Evaluación Educativa ( ACCUEE), y la Inspección de Educación,
 RESUELVO:
 
 #### Primero. Objeto.
@@ -236,7 +216,7 @@ la Comunidad Autónoma de Canarias, correspondientes al curso académico 2025/20
 
 ## Anexo I
 
-ALUMNADO ACREDITADO PARA INSCRIBIRSE EN LA CONVOCATORIA DE LOS PREMIOS EXTRAORDINARIOS DE ESO DE LA COMUNIDAD AUTÓNOMA DE CANARIAS (CURSO 2025/2026) D./D.ª …………………………………………………………………, secretario o secretaria del centro educativo …....................................................., certifico que, según consta en los archivos del mismo, el alumnado que se relaciona a continuación cumple los requisitos para inscribirse para los Premios Extraordinarios de ESO, de acuerdo con las Instrucciones de la Orden de 29 de marzo de 2017, por la que se crean y regulan los Premios Extraordinarios de Educación Secundaria Obligatoria, para la obtención de los Premios Extraordinarios de ESO del curso 2025/2026. Apellidos y Nombre Nota media de la etapa de ESO 4.º de ESO 3.º de ESO Nota media 2.º de ESO Nota media 1.º de ESO Nota mediaNota media Calificación Lengua Castellana y Literatura Matemáticas Lengua ExtranjeraA B Y para que así conste y tenga los efectos correspondientes, firmo el presente certificado en …............................................., a …..........., de …........., de 2026 El secretario/La secretaria Sello del centro V .º B.º El director/La directora Fdo.: …............................................. Fdo.: …...................................................... DIRECCIÓN GENERAL DE ORDENACIÓN DE LAS ENSEÑANZAS, INCLUSIÓN E INNOV ACIÓN
+ALUMNADO ACREDITADO PARA INSCRIBIRSE EN LA CONVOCATORIA DE LOS PREMIOS EXTRAORDINARIOS DE ESO DE LA COMUNIDAD AUTÓNOMA DE CANARIAS (CURSO 2025/2026) D./D.ª …………………………………………………………………, secretario o secretaria del centro educativo …....................................................., certifico que, según consta en los archivos del mismo, el alumnado que se relaciona a continuación cumple los requisitos para inscribirse para los Premios Extraordinarios de ESO, de acuerdo con las Instrucciones de la [Orden de 29 de marzo de 2017](./O29_3_2017_crean_regulan_premios_extraordinarios_bachillerato_canarias.md), por la que se crean y regulan los Premios Extraordinarios de Educación Secundaria Obligatoria, para la obtención de los Premios Extraordinarios de ESO del curso 2025/2026. Apellidos y Nombre Nota media de la etapa de ESO 4.º de ESO 3.º de ESO Nota media 2.º de ESO Nota media 1.º de ESO Nota mediaNota media Calificación Lengua Castellana y Literatura Matemáticas Lengua ExtranjeraA B Y para que así conste y tenga los efectos correspondientes, firmo el presente certificado en …............................................., a …..........., de …........., de 2026 El secretario/La secretaria Sello del centro V .º B.º El director/La directora Fdo.: …............................................. Fdo.: …...................................................... DIRECCIÓN GENERAL DE ORDENACIÓN DE LAS ENSEÑANZAS, INCLUSIÓN E INNOV ACIÓN
 
 ## Anexo I
 
@@ -271,55 +251,75 @@ FUERTEVENTURA CENTRO DEL PROFESORADO PUERTO DEL ROSARIO Dirección: Calle Secund
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
-- **Fundamentado en**: [**Resolucion BOC 115**](./R26_3_2026_convocan_premios_extraordinarios_bachillerato_ambito_comunidad.md)
-- **Fundamentado en**: [**Resolucion BOC 41**](../03_ordenacion_curricular_y_ensenanzas/R26_3_2026_amplian_resolucion_dicta_instrucciones_orientaciones_implantacion.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamento de**: [**Resolucion BOC 28**](../03_ordenacion_curricular_y_ensenanzas/R17_4_2026_corrige_error_resolucion_amplian_resolucion_dicta.md)
-- **Fundamento de**: [**Resolucion BOC 115**](./R26_3_2026_convocan_premios_extraordinarios_bachillerato_ambito_comunidad.md)
-- **Fundamento de**: [**Resolucion BOC 41**](../03_ordenacion_curricular_y_ensenanzas/R26_3_2026_amplian_resolucion_dicta_instrucciones_orientaciones_implantacion.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **LO1_2018 Estatuto de Autonomia de Canarias**
+- **Fundamentado en**: **Resolucion BOC 115**
+- **Fundamentado en**: **Resolucion BOC 41**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamento de**: **Resolucion BOC 28**
+- **Fundamento de**: **Resolucion BOC 115**
+- **Fundamento de**: **Resolucion BOC 41**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
-- [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- [**Resolucion BOC 41**](../03_ordenacion_curricular_y_ensenanzas/R26_3_2026_amplian_resolucion_dicta_instrucciones_orientaciones_implantacion.md)
-- [**Resolucion BOC 115**](./R26_3_2026_convocan_premios_extraordinarios_bachillerato_ambito_comunidad.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **LO1_2018 Estatuto de Autonomia de Canarias**
+- **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **L39_2015 Procedimiento Administrativo Comun**
+- **LO2_2006 Ley Organica de Educacion**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
+- **Resolucion BOC 41**
+- **Resolucion BOC 115**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Modifica**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 121, Art. 122, D. Adicional vigesimotercera)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 121, Art. 122, D. Adicional vigesimotercera)
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 121, Art. 122, D. Adicional vigesimotercera)
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 121, Art. 122, D. Adicional vigesimotercera)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md) (Art. 133, Art. 3)
-- **Fundamentado en**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md) (Art. 133, Art. 3)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 68)
+### Relaciones Directas
+- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Fundamentado en**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
 - **Fundamentado en**: [**Resolucion BOC 115**](./R26_3_2026_convocan_premios_extraordinarios_bachillerato_ambito_comunidad.md)
 - **Fundamentado en**: [**Resolucion BOC 41**](../03_ordenacion_curricular_y_ensenanzas/R26_3_2026_amplian_resolucion_dicta_instrucciones_orientaciones_implantacion.md)
 - **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Modifica**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - **Fundamento de**: [**Resolucion BOC 28**](../03_ordenacion_curricular_y_ensenanzas/R17_4_2026_corrige_error_resolucion_amplian_resolucion_dicta.md)
 - **Fundamento de**: [**Resolucion BOC 115**](./R26_3_2026_convocan_premios_extraordinarios_bachillerato_ambito_comunidad.md)
 - **Fundamento de**: [**Resolucion BOC 41**](../03_ordenacion_curricular_y_ensenanzas/R26_3_2026_amplian_resolucion_dicta_instrucciones_orientaciones_implantacion.md)
-- **Cita a**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 4, Art. 17)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- **Articulos**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Articulos**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**Resolucion BOC 41**](../03_ordenacion_curricular_y_ensenanzas/R26_3_2026_amplian_resolucion_dicta_instrucciones_orientaciones_implantacion.md)
+- **Articulos**: [**Resolucion BOC 115**](./R26_3_2026_convocan_premios_extraordinarios_bachillerato_ambito_comunidad.md)
+
+### Fundamentos de Derecho
+- [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- [**D30_2023 Ordenacion y Curriculo de ESO y Bachillerato en Canarias**](../03_ordenacion_curricular_y_ensenanzas/D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md)
+- [**Resolucion BOC 41**](../03_ordenacion_curricular_y_ensenanzas/R26_3_2026_amplian_resolucion_dicta_instrucciones_orientaciones_implantacion.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**Resolucion BOC 115**](./R26_3_2026_convocan_premios_extraordinarios_bachillerato_ambito_comunidad.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**Orden Premios Extraordinarios Bachillerato Canarias 2017**](./O29_3_2017_crean_regulan_premios_extraordinarios_bachillerato_canarias.md)
+

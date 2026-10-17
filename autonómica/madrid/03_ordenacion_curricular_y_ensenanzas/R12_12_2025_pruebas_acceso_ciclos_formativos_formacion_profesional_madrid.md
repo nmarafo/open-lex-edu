@@ -28,18 +28,16 @@ tags:
 - grado_superior
 - madrid
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-can-res-134
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-d248-2023
-- norma_id: norm-mad-d-27-2025
 - norma_id: norm-mad-o3299-2020-regulacion-pruebas-titulos-tecnico-tecnico-superior-formacion-profesional-madrid
 - norma_id: norm-mad-o893-2022
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2001-7022
 - norma_id: norm-es-lo-3-2022
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+relaciones: {}
 ---
 # Resolución de 12 de diciembre de 2025, de la Dirección General de Educación Secundaria, Formación Profesional y Régimen Especial, por la que se convocan, en el curso 2025-2026, las pruebas para la obtención de los títulos de Técnico y Técnico Superior de Formación Profesional
 
@@ -51,7 +49,7 @@ RESOLUCIÓN de 12 de diciembre de 2025, de la Dirección General de Educa-
 ción Secundaria, Formación Profesional y Régimen Especial, por la que se con-
 vocan, en el curso 2025-2026, las pruebas para la obtención de los títulos de
 Técnico y Técnico Superior de Formación Profesional.
-El artículo 55.7 del [Decreto 27/2025](./D27_2025_ordenacion_organizacion_sistema_formacion_profesional_madrid.md), de 21 de mayo, del Consejo de Gobierno, por el
+El artículo 55.7 del Decreto 27/2025, de 21 de mayo, del Consejo de Gobierno, por el
 que se regula la ordenación y organización del Sistema de Formación Profesional de la Co-
 munidad de Madrid, establece que la consejería competente en materia de Educación regu-
 lará la organización de pruebas para la superación de módulos profesionales incluidos en
@@ -69,12 +67,12 @@ general con competencias en materia de formación profesional a dictar las resol
 trucciones que se consideren necesarias para la aplicación de lo dispuesto en ella.
 Por otra parte, la aprobación del Real Decreto 278/2023, de 11 de abril, por el que se
 establece el calendario de implantación del Sistema de Formación Profesional establecido
-por la [Ley Orgánica 3/2022](../../canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de ordenación e integración de la Formación
+por la [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de ordenación e integración de la Formación
 Profesional, implica un cambio en la estructura de las enseñanzas reguladas al amparo de
 la Ley 2/2006, de 3 de mayo, de Educación. En cumplimiento de esta norma, la presente
 convocatoria de pruebas para la obtención de los títulos de Técnico y Técnico Superior de
 Formación Profesional es la última que se realiza con arreglo a los planes de estudios ante-
-riores a la nueva ordenación derivada de la [Ley Orgánica 3/2022](../../canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de orde-
+riores a la nueva ordenación derivada de la [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de orde-
 nación e integración de la Formación Profesional.
 El [Decreto 248/2023](../01_marco_normativo_general_y_organico/D248_2023_estructura_organica_consejeria_educacion_ciencia_universidades_madrid.md), de 11 de octubre, del Consejo de Gobierno, por el que se esta-
 blece la estructura orgánica de la Consejería de Educación, Ciencia y Universidades, deter-
@@ -99,9 +97,9 @@ cación (en adelante, LOE), en aplicación de lo dispuesto en el Real Decreto 27
 BOCM-20260105-40
 BOCM
 abril, por el que se establece el calendario de implantación del Sistema de Formación Profesio-
-nal establecido por la [Ley Orgánica 3/2022](../../canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de ordenación e integración de la
+nal establecido por la [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de ordenación e integración de la
 Formación Profesional, la convocatoria de estas pruebas se realiza, por última vez, con arreglo
-a los planes de estudios anteriores a la nueva ordenación derivada de la [Ley Orgánica 3/2022](../../canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md),
+a los planes de estudios anteriores a la nueva ordenación derivada de la [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md),
 de 31 de marzo, de ordenación e integración de la Formación Profesional.
 Asimismo, con arreglo a lo establecido en la disposición adicional segunda de la Or-
 den 3299/2020, de 15 de diciembre, de la Consejería de Educación y Juventud, por la que
@@ -567,7 +565,7 @@ lo de Técnico o Técnico Superior de Formación Profesional en el que solicita 
 así como la denominación y código, o en su caso, clave de los módulos profesionales de los
 que se solicita el traslado de calificación.
 En el caso de los módulos profesionales correspondientes a títulos de formación pro-
-fesional regulados al amparo de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, se indicará el códi-
+fesional regulados al amparo de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, se indicará el códi-
 go asignado en el real decreto por el que se establece el título. En el caso de módulos pro-
 fesionales propios incorporados por la Comunidad de Madrid, el código que ha de
 consignarse será el que figure en el decreto que establece el currículo.
@@ -717,8 +715,8 @@ Características de las pruebas
 Las pruebas, que deberán ser presenciales, se estructurarán incluyendo ejercicios
 teóricos y prácticos, de manera que permitan evidenciar, a través de los criterios de evalua-
 ción correspondientes, que los alumnos han alcanzado todos los resultados de aprendizaje o
-capacidades terminales, según sean títulos regulados al amparo de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md),
-de 3 de mayo, o de la [Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, respectivamente y, en su caso,
+capacidades terminales, según sean títulos regulados al amparo de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
+de 3 de mayo, o de la Ley Orgánica 1/1990, de 3 de octubre, respectivamente y, en su caso,
 las competencias asociadas al módulo profesional. Los elementos de referencia para el dise-
 ño y elaboración de estas pruebas serán los establecidos en los currículos o planes de estu-
 dios de los ciclos formativos implantados en la Comunidad de Madrid, así como sus respec-
@@ -846,3 +844,19 @@ La presente resolución tendrá efectos a partir del día siguiente al de su pub
 Madrid, a 12 de diciembre de 2025.—La Directora General de Educación Secundaria,
 Formación Profesional y Régimen Especial, María Luz Rodríguez de Llera Tejeda.
 (01/21.169/25)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D248_2023 Estructura Organica Consejeria Educacion Ciencia Universidades Madrid**](../01_marco_normativo_general_y_organico/D248_2023_estructura_organica_consejeria_educacion_ciencia_universidades_madrid.md)
+- [**Regulacion Pruebas Titulos Tecnico Y Tecnico Superior De Formacion Profesional Madrid**](./O3299_2020_regulacion_pruebas_titulos_tecnico_tecnico_superior_formacion_profesional_madrid.md)
+- [Orden 893/2022, de 21 de abril, de la Consejería de Educación, Universidades, Ciencia y...](../04_organizacion_escolar_y_funcionamiento/O893_2022_procedimientos_evaluacion_matricula_formacion_profesional_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

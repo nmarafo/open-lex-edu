@@ -1,7 +1,9 @@
 ---
 id: norm-es-rd-722-2026
 codigo_sintetizado: RD722_2026 Modifica Reglamento Consejo General Formacion Profesional
-titulo: "Real Decreto 722/2026, de 9 de septiembre, por el que se modifica el Real Decreto 1684/1997, de 7 de noviembre, por el que se aprueba el Reglamento de Funcionamiento del Consejo General de Formación Profesional."
+titulo: Real Decreto 722/2026, de 9 de septiembre, por el que se modifica el Real
+  Decreto 1684/1997, de 7 de noviembre, por el que se aprueba el Reglamento de Funcionamiento
+  del Consejo General de Formación Profesional.
 jurisdiccion: Estatal
 ambito: Estatal
 organo_emisor: Ministerio de Educación, Formación Profesional y Deportes
@@ -15,26 +17,21 @@ estado: Vigente
 redaccion: original
 fuente_oficial: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18998
 fuente_pdf_oficial: https://www.boe.es/boe/dias/2026/09/11/pdfs/BOE-A-2026-18998.pdf
-
 clasificacion:
   categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
   subcategoria: Formación Profesional
-
 tags:
-  - formacion-profesional
-  - consejo-general-fp
-  - participacion-educativa
-  - organos-colegiados
-  - estatal
-
+- formacion-profesional
+- consejo-general-fp
+- participacion-educativa
+- organos-colegiados
+- estatal
 relaciones:
-  modifica:
-    - norma_id: norm-es-rd-1684-1997
   fundamentado_en:
-    - norma_id: norm-es-lo-3-2022
-    - norma_id: norm-es-rd-659-2023
+  - norma_id: norm-es-lo-3-2022
+  - norma_id: norm-es-rd-659-2023
+fundamentos_derecho: []
 ---
-
 # Real Decreto 722/2026, de 9 de septiembre, por el que se modifica el Real Decreto 1684/1997, de 7 de noviembre, por el que se aprueba el Reglamento de Funcionamiento del Consejo General de Formación Profesional.
 
 ## Preámbulo
@@ -288,3 +285,12 @@ FELIPE R.
 La Ministra de Educación, Formación Profesional y Deportes,
 
 MILAGROS TOLÓN JAIME
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](./LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- **Fundamentado en**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](./RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+

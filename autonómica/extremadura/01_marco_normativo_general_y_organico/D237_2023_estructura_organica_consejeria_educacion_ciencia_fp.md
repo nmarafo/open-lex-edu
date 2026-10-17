@@ -12,7 +12,7 @@ fecha_disposicion: '2023-09-12'
 fecha_publicacion: '2023-09-16'
 boletin: DOE
 numero_boletin: Extraordinario 3
-estado: Vigente
+estado: Derogada
 redaccion: pdf_oficial_doe
 fuente_oficial: https://doe.juntaex.es/pdfs/doe/2023/30e/23040315.pdf
 clasificacion:
@@ -25,8 +25,13 @@ tags:
 relaciones:
   fundamentado_en:
   - norma_id: norm-ext-l-4-2011
+  derogada_por:
+  - norma_id: norm-ext-d112-2026
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-ext-d61-2023
+- norma_id: norm-ext-l-4-2011
 ---
-
 ## Preámbulo
 
 Sábado, 16 de septiembre de 2023
@@ -179,7 +184,7 @@ de la Ley 1/2002, de 28 de febrero, del Gobierno y de la Administración de la C
 
 Autónoma de Extremadura, el ejercicio de las funciones de dirección, coordinación y su­
 
-pervisión de todas las materias de educación no universitaria reguladas por la Ley 4/2011,
+pervisión de todas las materias de educación no universitaria reguladas por la [Ley 4/2011](./L4_2011_educacion_extremadura.md),
 
 de 7 de marzo, de Educación de Extremadura asignadas a la Consejería, y concretamente
 
@@ -277,7 +282,7 @@ Sábado, 16 de septiembre de 2023
 
 r) Propuesta de creación o autorización de centros docentes para impartir las enseñanzas
 
-no universitarias reguladas por la Ley Orgánica 2/2006, de 3 de mayo, de Educación, así
+no universitarias reguladas por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, así
 
 como de las enseñanzas que en los mismos se imparten.
 
@@ -335,9 +340,9 @@ meño.
 
 Sábado, 16 de septiembre de 2023
 
-g) Las previstas en el artículo 140 de la Ley Orgánica 2/2006, de 3 de mayo, de Educa­
+g) Las previstas en el artículo 140 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educa­
 
-ción y en el Título VII de la Ley 4/2011, de 7 de marzo, de Educación de Extremadura,
+ción y en el Título VII de la [Ley 4/2011](./L4_2011_educacion_extremadura.md), de 7 de marzo, de Educación de Extremadura,
 
 así como ejercer cualesquiera otras que le puedan ser encomendadas con relación a la
 
@@ -359,7 +364,7 @@ e) Delegación Provincial de Educación de Cáceres.
 
 pección General de Educación y Evaluación, a la que corresponderá el ejercicio de las
 
-funciones y competencias contempladas en el Decreto 61/2023, de 24 de mayo, por el que
+funciones y competencias contempladas en el [Decreto 61/2023](../04_organizacion_escolar_y_funcionamiento/D61_2023_regulacion_inspeccion_educacion.md), de 24 de mayo, por el que
 
 se regula la Inspección de Educación en la Comunidad Autónoma de Extremadura, que
 
@@ -419,7 +424,7 @@ de Educación, a la que corresponderá el ejercicio de las funciones y competenc
 
 ostenta la Junta de Extremadura con relación a la inspección educativa en los términos
 
-recogidos en el artículo 10 y siguientes del Decreto 61/2023, de 24 de mayo, por el que
+recogidos en el artículo 10 y siguientes del [Decreto 61/2023](../04_organizacion_escolar_y_funcionamiento/D61_2023_regulacion_inspeccion_educacion.md), de 24 de mayo, por el que
 
 se regula la Inspección de Educación en la Comunidad Autónoma de Extremadura. Di­
 
@@ -1032,3 +1037,16 @@ La Presidenta de la Junta de
 Extremadura
 
 MARÍA GUARDIOLA MARTÍN
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**L4_2011 Ley de Educacion de Extremadura**](./L4_2011_educacion_extremadura.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D61/2023**](../04_organizacion_escolar_y_funcionamiento/D61_2023_regulacion_inspeccion_educacion.md)
+- [**L4_2011 Ley de Educacion de Extremadura**](./L4_2011_educacion_extremadura.md)
+

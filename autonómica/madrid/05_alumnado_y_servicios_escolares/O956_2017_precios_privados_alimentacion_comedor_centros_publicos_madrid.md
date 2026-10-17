@@ -101,3 +101,13 @@ El Consejero de Educación, Juventud y Deporte, 		RAFAEL VAN GRIEKEN SALVADOR
 
 (03/13.366/17)
 
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+

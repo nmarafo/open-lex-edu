@@ -38,16 +38,13 @@ relaciones:
   desarrolla:
   - norma_id: norm-es-lo-2-2006
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-can-res-134
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-d-52-2021
 - norma_id: norm-mad-d65-2022
-- norma_id: norm-mad-o457-2023
 - norma_id: norm-mad-d-29-2013
 - norma_id: norm-mad-d23-2023
 - norma_id: norm-mad-d32-2019
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-lo-8-1985
 - norma_id: norm-es-lo-3-2022
@@ -66,10 +63,10 @@ Vicepresidencia, Consejería de Educación y Universidades
 ORDEN 1712/2023, de 19 de mayo, de la Vicepresidencia, Consejería de Educa-
 ción y Universidades, por la que se regulan determinados aspectos de organiza-
 ción, funcionamiento y evaluación en la Educación Secundaria Obligatoria.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, establece el marco normativo en
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece el marco normativo en
 el que se sustenta la organización y la evaluación de la Educación Secundaria Obligatoria.Como
 desarrollo de las modificaciones establecidas por la Ley Orgánica 3/2020, de 29 de diciembre,
-por la que se modifica la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, se promulgó el Real
+por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, se promulgó el Real
 Decreto 217/2022, de 29 de marzo, por el que se establece la ordenación y las enseñanzas mí-
 nimas de la Educación Secundaria Obligatoria, en el que se concreta el marco legislativo bá-
 sico relativo, entre otros aspectos, a la evaluación y organización de la Educación Secundaria
@@ -169,7 +166,7 @@ sejería de Educación, Universidades, Ciencia y Portavocía de la Comunidad de 
 relación con el Decreto 38/2022, de 15 de junio, del Consejo de Gobierno, por el que se crea
 la Vicepresidencia, Consejería de Educación y Universidades, así como las atribuidas en la
 
-#### Disposición final segunda. del [Decreto 65/2022](./D65_2022_ordenacion_curriculo_educacion_secundaria_obligatoria_madrid.md), de 20 de julio, el Vicepresidente, Conseje-
+#### Disposición final segunda. del Decreto 65/2022, de 20 de julio, el Vicepresidente, Conseje-
 
 ro de Educación y Universidades,
 
@@ -216,7 +213,7 @@ materia optativa Segunda Lengua Extranjera.
 Los centros podrán impartir en el primer y segundo curso de la etapa materias in-
 tegradas en ámbitos, de acuerdo con las condiciones establecidas en el artículo 7 del Decre-
 to 65/2022, de 20 de julio, y conforme al procedimiento establecido en el artículo 5 de la
-[Orden 457/2023](./O457_2023_autonomia_pedagogica_organizativa_bachillerato_madrid.md), de 17 de febrero, de la Vicepresidencia, Consejería de Educación y Uni-
+Orden 457/2023, de 17 de febrero, de la Vicepresidencia, Consejería de Educación y Uni-
 versidades, por la que se concreta el procedimiento para el ejercicio de la autonomía de los
 centros docentes que impartan la Educación Secundaria Obligatoria y el Bachillerato en la
 Comunidad de Madrid.
@@ -351,7 +348,7 @@ del grupo de referencia
 1.
 Los grupos de referencia tendrán una ratio máxima de treinta alumnos, sin perjui-
 cio de los supuestos de incremento de ratio que pudieran producirse en aplicación de lo dis-
-puesto en el artículo 87.2 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+puesto en el artículo 87.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 2.
 En los centros sostenidos con fondos públicos, los grupos de materias de opción
 del cuarto curso de la Educación Secundaria Obligatoria se conformarán con un mínimo de
@@ -439,7 +436,7 @@ c)
 La integración de materias en ámbitos en el primer y segundo curso de la Educación
 Secundaria Obligatoria, que se organizarán de conformidad con lo dispuesto en el
 
-#### Artículo 7. del [Decreto 65/2022](./D65_2022_ordenacion_curriculo_educacion_secundaria_obligatoria_madrid.md), de 20 de julio, y con la finalidad establecida en el ar-
+#### Artículo 7. del Decreto 65/2022, de 20 de julio, y con la finalidad establecida en el ar-
 
 tículo 2.4 de la presente orden.
 
@@ -689,7 +686,7 @@ la toma de decisiones por el equipo docente. Sin perjuicio de la implantación d
 didas ordinarias procedan, si el alumno alcanza el nivel de competencia curricular adecua-
 do, se podrá incorporar al curso que le corresponda por edad.
 6.
-De conformidad con el artículo 44.3 la [Ley Orgánica 3/2022](../../canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de
+De conformidad con el artículo 44.3 la [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de
 ordenación e integración de la formación profesional, excepcionalmente, no regirán los re-
 quisitos de acceso vinculados a la escolarización para jóvenes entre quince y dieciocho años
 que no hayan estado escolarizados en el sistema educativo español y cuyo itinerario educa-
@@ -1925,7 +1922,7 @@ oficial a la que se refiere el artículo 40.
 3.
 Los padres o tutores legales tendrán derecho de acceso a la información sobre la
 concreción del currículo desarrollada por el centro a través del proyecto educativo del mis-
-mo que, de conformidad con lo dispuesto en el artículo 121.3 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md),
+mo que, de conformidad con lo dispuesto en el artículo 121.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
 de 3 de mayo, deberá hacerse público con objeto de facilitar su conocimiento por el conjun-
 to de la comunidad educativa.
 
@@ -2246,11 +2243,11 @@ ni se tendrá en cuenta a efectos del cálculo de la calificación final de la e
 #### Disposición ADICIONAL PRIMERA. Expediente académico e historial académico de la Educación Secundaria Obligatoria
 
 de los alumnos que cursen parte de esta etapa educativa en el marco del sistema
-derivado de la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, y otra parte en el marco
+derivado de la Ley Orgánica 8/2013, de 9 de diciembre, y otra parte en el marco
 del sistema derivado de la Ley Orgánica 3/2020, de 29 de diciembre
 1.
 El expediente académico del alumnado que haya cursado enseñanzas de Educación
-Secundaria Obligatoria derivadas de la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la me-
+Secundaria Obligatoria derivadas de la Ley Orgánica 8/2013, de 9 de diciembre, para la me-
 jora de la calidad educativa, y se incorpore al sistema educativo derivado de la Ley Orgá-
 nica 3/2020, de 29 de diciembre, será un expediente académico mixto que recogerá, al menos,
 conforme al artículo 26 del [Decreto 65/2022](./D65_2022_ordenacion_curriculo_educacion_secundaria_obligatoria_madrid.md), de 20 de julio, las calificaciones y los resulta-
@@ -2262,7 +2259,7 @@ su caso, la fecha de entrega de la certificación de haber concluido la escolari
 toria a la que se refiere el artículo 23.5 del citado [Decreto 65/2022](./D65_2022_ordenacion_curriculo_educacion_secundaria_obligatoria_madrid.md), de 20 de julio.
 2.
 El historial académico del alumnado que haya cursado enseñanzas de Educación
-Secundaria Obligatoria derivadas de la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la me-
+Secundaria Obligatoria derivadas de la Ley Orgánica 8/2013, de 9 de diciembre, para la me-
 jora de la calidad educativa, y se incorpore al sistema educativo derivado de la Ley Orgá-
 nica 3/2020, de 29 de diciembre, será un historial académico mixto que recogerá, confor-
 me al artículo 27 del [Decreto 65/2022](./D65_2022_ordenacion_curriculo_educacion_secundaria_obligatoria_madrid.md), de 20 de julio, los datos identificativos del alumno,
@@ -2367,13 +2364,13 @@ su caso, podrán ejercer en aquellos aspectos en que sea de aplicación la auton
 da en el artículo veinticinco de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Dere-
 cho a la Educación.
 
-#### Disposición ADICIONAL SÉPTIMA. Alumnado que haya cursado enseñanzas derivadas de la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md),
+#### Disposición ADICIONAL SÉPTIMA. Alumnado que haya cursado enseñanzas derivadas de la Ley Orgánica 8/2013,
 
 de 9 de diciembre, y finalice la Educación Secundaria Obligatoria con
 las enseñanzas derivadas de la Ley Orgánica 3/2020, de 29 de diciembre
 1.
 Los alumnos con materias pendientes de superar de cursos anteriores que hayan
-sido cursadas conforme a la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 29 de diciembre, serán evaluados de
+sido cursadas conforme a la Ley Orgánica 8/2013, de 29 de diciembre, serán evaluados de
 las mismas, si continúan formando parte de la organización del curso correspondiente a la
 ordenación derivada de la Ley Orgánica 3/2020, de 29 de diciembre, o bien, si las materias
 están incluidas en el anexo I del Real Decreto 205/2023, de 28 de marzo, por el que se es-
@@ -2426,3 +2423,30 @@ Madrid, a 19 de mayo de 2023.
 El Vicepresidente, Consejero de Educación y Universidades,
 ENRIQUE OSSORIO CRESPO
 (03/8.850/23)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**D29_2013 Libertad Eleccion Centro Escolar Madrid**](../05_alumnado_y_servicios_escolares/D29_2013_libertad_eleccion_centro_escolar_madrid.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D52_2021 Procedimiento Elaboracion Disposiciones Normativas en Madrid**](../01_marco_normativo_general_y_organico/D52_2021_procedimiento_elaboracion_disposiciones_normativas_madrid.md)
+- [Decreto 65/2022, de 20 de julio, por el que se establece la ordenación y el currículo d...](./D65_2022_ordenacion_curriculo_educacion_secundaria_obligatoria_madrid.md)
+- [**D29_2013 Libertad Eleccion Centro Escolar Madrid**](../05_alumnado_y_servicios_escolares/D29_2013_libertad_eleccion_centro_escolar_madrid.md)
+- [Decreto 23/2023, de 22 de marzo, por el que se regula la atención a las diferencias ind...](../06_atencion_diversidad_y_orientacion/D23_2023_atencion_diferencias_individuales_alumnos_madrid.md)
+- [Decreto 32/2019, de 9 de abril, por el que se establece el marco regulador de la conviv...](../07_convivencia_bienestar_y_protocolos/D32_2019_marco_regulador_convivencia_centros_docentes_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

@@ -12,7 +12,7 @@ fecha_disposicion: '2022-05-05'
 fecha_publicacion: '2022-05-06'
 boletin: BOCYL
 numero_boletin: '86'
-estado: Vigente
+estado: Derogada
 redaccion: original
 fuente_oficial: https://bocyl.jcyl.es/html/2022/05/06/html/BOCYL-D-06052022-9.do
 clasificacion:
@@ -24,10 +24,10 @@ tags:
 - organizacion
 - castilla y leon
 relaciones:
-  fundamentado_en:
-  - norma_id: norm-es-constitucion-1978
+  derogada_por:
+  - norma_id: norm-cyl-d18-2026
+fundamentos_derecho: []
 ---
-
 ## Preámbulo
 
 I. COMUNIDAD DE CASTILLA Y LEÓN

@@ -29,18 +29,21 @@ tags:
 - andalucia
 relaciones:
   fundamentado_en:
-  - norm-es-lo-8-2021
-  - norm-es-lo-2-2006
-  - norm-and-l17-2007
+  - norma_id: norm-es-lo-8-2021
+  - norma_id: norm-es-lo-2-2006
+  - norma_id: norm-and-l17-2007
 fundamentos_derecho:
 - norma_id: norm-and-l17-2007
 - norma_id: norm-and-o20-6-2011-promocion-convivencia-mediacion-escolar-andalucia
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 - norma_id: norm-es-lo-8-2021
+categoria: 07_convivencia_bienestar_y_protocolos
+fecha_promulgacion: '2022-07-01'
+comunidad_autonoma: Andalucía
 ---
+
 # Instrucciones de 1 de julio de 2022, de la Dirección General de Atención a la Diversidad, Participación y Convivencia Escolar, relativa a la coordinación de bienestar y protección de la infancia y adolescencia en los centros docentes públicos de Andalucía.
 
 ## Preámbulo
@@ -55,7 +58,7 @@ INSTRUCCIONES DE 1 DE JULIO DE 2022, DE LA DIRECCIÓN GENERAL DE ATENCIÓN A LA
 DIVERSIDAD, PARTICIPACIÓN Y CONVIVENCIA ESCOLAR RELATIVA A LA COORDINACIÓN DE
 BIENESTAR Y PROTECCIÓN DE LA INFANCIA Y ADOLESCENCIA EN LOS CENTROS DOCENTES
 PÚBLICOS DE ANDALUCÍA.
-La [ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, en la redacción dada por la Ley Orgánica 3/2020, de 29
+La [ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en la redacción dada por la Ley Orgánica 3/2020, de 29
 de diciembre, establece en su artículo 124.5 que las Administraciones educativas regularán los requisitos y
 las funciones que debe desempeñar el coordinador o coordinadora de bienestar y protección, que debe
 designarse en todos los centros educativos independientemente de su titularidad.
@@ -88,7 +91,7 @@ normativa vigente sobre horario del profesorado. Esta figura que actualmente pue
 través del Sistema de Información Séneca, de acuerdo con sus necesidades organizativas y de gestión, y que
 cuenta con el correspondiente reconocimiento a efectos de procedimientos de provisión de vacantes y de
 reconocimiento de sexenios, sería plenamente asimilable a la de coordinación de bienestar y protección, que
-según el citado artículo 124.5 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, debe designarse en todos los centros
+según el citado artículo 124.5 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, debe designarse en todos los centros
 educativos independientemente de su titularidad.
 FIRMADO POR
 ALMUDENA GARCIA ROSADO
@@ -206,7 +209,15 @@ https://ws050.juntadeandalucia.es/verificarFirma
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**LO8_2021 Protección Integral a la Infancia y Adolescencia frente a la Violencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_violencia.md)
-- **Fundamentado en**: [**LO2_2006 Ley Orgánica de Educación**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)**](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+### Relaciones Directas
+- **Fundamentado en**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+
+### Fundamentos de Derecho
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Orden de 20 de junio de 2011, por la que se adoptan medidas para la promoción de la con...](./O20_6_2011_promocion_convivencia_mediacion_escolar_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)

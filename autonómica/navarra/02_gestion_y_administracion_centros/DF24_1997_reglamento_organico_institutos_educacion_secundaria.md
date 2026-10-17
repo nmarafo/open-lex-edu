@@ -2,7 +2,9 @@
 id: norm-nav-df-24-1997
 codigo_sintetizado: DF24_1997 Reglamento Organico IES
 titulo: Decreto Foral 24/1997, de 10 de febrero, por el que se aprueba el Reglamento
-  Orgánico de los Institutos de Educación Secundaria.
+  Orgánico de las Escuelas Públicas de Educación Infantil, Colegios Públicos de Educación
+  Primaria y Colegios Públicos de Educación Infantil y Primaria en el ámbito territorial
+  de la Comunidad Foral de Navarra
 jurisdiccion: Comunidad Foral de Navarra
 ambito: Autonómico
 organo_emisor: Gobierno de Navarra
@@ -12,7 +14,7 @@ fecha_disposicion: '1997-02-10'
 fecha_publicacion: '1997-02-28'
 boletin: BON
 numero_boletin: '26'
-estado: Vigente
+estado: Derogada
 redaccion: consolidada
 fuente_oficial: https://www.lexnavarra.navarra.es/detalle.asp?r=28161
 clasificacion:
@@ -26,7 +28,14 @@ tags:
 relaciones:
   desarrolla:
   - norma_id: norm-es-lo-2-2006
+  derogada_por:
+  - norm-nav-df14-2026
+fundamentos_derecho:
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-es-rd-1533-1986
 ---
+
+# Decreto Foral 24/1997, de 10 de febrero, por el que se aprueba el Reglamento Orgánico de las Escuelas Públicas de Educación Infantil, Colegios Públicos de Educación Primaria y Colegios Públicos de Educación Infantil y Primaria en el ámbito territorial de la Comunidad Foral de Navarra
 
 ## Preámbulo
 
@@ -330,7 +339,7 @@ A la vista de esta modificación del marco normativo, es necesario aprobar un nu
 
 , sustituya al aprobado por Decreto Foral 185/1994, de 10 de octubre.
 
-En virtud de lo previsto en la Ley Orgánica 8/1985, de 3 de julio, Reguladora del Derecho a la Educación
+En virtud de lo previsto en la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, Reguladora del Derecho a la Educación
 
 , la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo
 
@@ -380,7 +389,7 @@ b) Los centros cumplirán los requisitos previstos en el Real Decreto 1004/1991,
 
 c) Los centros serán creados y suprimidos por el Gobierno de Navarra mediante Decreto Foral.
 
-5. Los centros creados con arreglo a lo establecido en el apartado anterior tendrán, a todos los efectos, el carácter de centros públicos, de acuerdo con lo previsto en la Disposición Adicional segunda de la Ley Orgánica 8/1985, de 3 de julio, Reguladora del Derecho a la Educación
+5. Los centros creados con arreglo a lo establecido en el apartado anterior tendrán, a todos los efectos, el carácter de centros públicos, de acuerdo con lo previsto en la Disposición Adicional segunda de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, Reguladora del Derecho a la Educación
 
 (“Boletín Oficial del Estado” 4-07-1985).
 
@@ -1450,9 +1459,9 @@ Asociaciones de padres y madres de alumnos.
 
 , y por medio de las Asociaciones de Padres y Madres de alumnos.
 
-3. En las Escuelas Públicas de Educación Infantil, en los Colegios Públicos de Educación Primaria y en los Colegios Públicos de Educación Infantil y Primaria podrán existir las Asociaciones de Padres y Madres de alumnos reguladas en el artículo 5 de la Ley Orgánica 8/1985, de 3 de julio, Reguladora del Derecho a la Educación
+3. En las Escuelas Públicas de Educación Infantil, en los Colegios Públicos de Educación Primaria y en los Colegios Públicos de Educación Infantil y Primaria podrán existir las Asociaciones de Padres y Madres de alumnos reguladas en el artículo 5 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, Reguladora del Derecho a la Educación
 
-, y en el Real Decreto 1533/1986, de 11 de julio
+, y en el [Real Decreto 1533/1986](../../../estatal/04_organizacion_escolar_y_funcionamiento/RD1533_1986_regulan_asociaciones_padres_alumnos.md), de 11 de julio
 
 .
 
@@ -1631,3 +1640,14 @@ Accesibilidad
 Aviso legal
 
 |
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**RD1533_1986 Regulacion de Asociaciones de Padres de Alumnos (AMPAS)**](../../../estatal/04_organizacion_escolar_y_funcionamiento/RD1533_1986_regulan_asociaciones_padres_alumnos.md)

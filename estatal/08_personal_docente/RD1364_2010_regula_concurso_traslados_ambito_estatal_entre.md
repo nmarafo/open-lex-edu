@@ -39,23 +39,6 @@ relaciones:
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo I. Objeto y ámbito de aplicación.
-    articulos_origen:
-    - Art. 1
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo I. Objeto y ámbito de aplicación.
-    articulos_origen:
-    - Art. 1
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo I. Objeto y ámbito de aplicación.
-    articulos_origen:
-    - Art. 1
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo III. Concurso de traslados de ámbito estatal.
-    seccion_origen: Sección 4. ª Resolución del concurso de traslados de ámbito estatal
-    articulos_origen:
-    - D. Final tercera. Entrada en vigor.
   desarrolla:
   - norma_id: norm-es-lo-2-2006
     capitulo_origen: Capítulo II. Procedimientos de provisión de plazas y puestos
@@ -94,21 +77,6 @@ relaciones:
     seccion_origen: Sección 2. ª Requisitos y condiciones de participación
     articulos_origen:
     - Art. 10
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo III. Concurso de traslados de ámbito estatal.
-    seccion_origen: Sección 4. ª Resolución del concurso de traslados de ámbito estatal
-    articulos_origen:
-    - D. Transitoria segunda. Profesores Técnicos de Formación Profesional.
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo III. Concurso de traslados de ámbito estatal.
-    seccion_origen: Sección 4. ª Resolución del concurso de traslados de ámbito estatal
-    articulos_origen:
-    - D. Transitoria segunda. Profesores Técnicos de Formación Profesional.
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo III. Concurso de traslados de ámbito estatal.
-    seccion_origen: Sección 4. ª Resolución del concurso de traslados de ámbito estatal
-    articulos_origen:
-    - D. Transitoria segunda. Profesores Técnicos de Formación Profesional.
   - norma_id: norm-es-1995-22212
     capitulo_origen: Capítulo III. Concurso de traslados de ámbito estatal.
     seccion_origen: Sección 4. ª Resolución del concurso de traslados de ámbito estatal
@@ -130,13 +98,6 @@ relaciones:
     disposiciones_destino:
     - D. Adicional quinta
     - D. Adicional segunda
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo III. Concurso de traslados de ámbito estatal.
-    seccion_origen: Sección 4. ª Resolución del concurso de traslados de ámbito estatal
-    articulos_origen:
-    - D. Final segunda. Título competencial.
-    articulos_destino:
-    - Art. 149
   - norma_id: norm-es-1984-17387
     capitulo_origen: Capítulo III. Concurso de traslados de ámbito estatal.
     seccion_origen: Sección 4. ª Resolución del concurso de traslados de ámbito estatal
@@ -169,25 +130,21 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-lo-2-2006
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-1984-17387
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
   - norma_id: norm-es-1995-22212
   - norma_id: norm-es-1998-10720
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-can-res-134
-- norma_id: norm-mad-r23-7-2026-clasificacion-centros-puestos-especial-dificultad-madrid
-- norma_id: norm-es-1984-17387
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-1984-17387
 - norma_id: norm-es-lo-3-2022
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 - norma_id: norm-es-1995-22212
 - norma_id: norm-es-1998-10720
 ---
-# [Real Decreto 1364/2010](../../autonómica/madrid/08_personal_docente/R23_7_2026_clasificacion_centros_puestos_especial_dificultad_madrid.md), de 29 de octubre, por el que se regula el concurso de traslados de ámbito estatal entre personal funcionario de los cuerpos docentes contemplados en la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación y otros procedimientos de provisión de plazas a cubrir por los mismos.
+# Real Decreto 1364/2010, de 29 de octubre, por el que se regula el concurso de traslados de ámbito estatal entre personal funcionario de los cuerpos docentes contemplados en la Ley Orgánica 2/2006, de 3 de mayo, de Educación y otros procedimientos de provisión de plazas a cubrir por los mismos.
 
 ## Preámbulo
 
@@ -199,7 +156,7 @@ DISPONGO:
 #### Artículo 1. Objeto y ámbito de aplicación.
 
 1. El objeto de este Real Decreto es:
-a) Establecer las normas básicas por las que se rige el concurso de traslados de ámbito estatal en el que participan las funcionarias y funcionarios de los cuerpos docentes previstos en el apartado 1 de la disposición adicional séptima de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+a) Establecer las normas básicas por las que se rige el concurso de traslados de ámbito estatal en el que participan las funcionarias y funcionarios de los cuerpos docentes previstos en el apartado 1 de la disposición adicional séptima de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 b) Regular otros procedimientos de provisión de plazas o puestos docentes dependientes de las distintas Administraciones educativas.
 
 2. La provisión de puestos en el exterior se regirá por su normativa específica.
@@ -212,7 +169,7 @@ b) Regular otros procedimientos de provisión de plazas o puestos docentes depen
 
 1. El concurso es el procedimiento normal de provisión de las plazas o puestos vacantes dependientes de las Administraciones educativas, a cubrir por el personal docente. El personal funcionario docente que obtenga una plaza o puesto por concurso, deberá permanecer en ella un mínimo de dos años desde la toma de posesión de la misma, para poder participar en sucesivos concursos de provisión de plazas o puestos.
 
-2. De conformidad con el apartado 4 de la disposición adicional sexta de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, durante los cursos escolares en los que no se celebren los concursos de ámbito estatal, las Administraciones educativas podrán desarrollar procedimientos de provisión referidos al ámbito territorial cuya gestión les corresponda, destinados a la cobertura de sus plazas o puestos, todo ello sin perjuicio de que en cualquier momento puedan realizar procesos de redistribución o de recolocación del profesorado dependiente de las mismas.
+2. De conformidad con el apartado 4 de la disposición adicional sexta de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, durante los cursos escolares en los que no se celebren los concursos de ámbito estatal, las Administraciones educativas podrán desarrollar procedimientos de provisión referidos al ámbito territorial cuya gestión les corresponda, destinados a la cobertura de sus plazas o puestos, todo ello sin perjuicio de que en cualquier momento puedan realizar procesos de redistribución o de recolocación del profesorado dependiente de las mismas.
 
 #### Artículo 3. Comisiones de servicio.
 
@@ -277,7 +234,7 @@ d) Las especificaciones del baremo único de méritos.
 #### Artículo 10. Requisitos generales de participación.
 
 1. En los concursos de traslados de ámbito estatal podrán participar, de conformidad con lo establecido en este Real Decreto y en las respectivas convocatorias:
-a) Las funcionarias y los funcionarios docentes de carrera de los cuerpos a que se refiere el apartado 1 de la disposición adicional séptima de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación cualquiera que sea la Administración educativa de la que dependan o por la que hayan ingresado.
+a) Las funcionarias y los funcionarios docentes de carrera de los cuerpos a que se refiere el apartado 1 de la disposición adicional séptima de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación cualquiera que sea la Administración educativa de la que dependan o por la que hayan ingresado.
 b) Las funcionarias y los funcionarios en prácticas seleccionados en los últimos procedimientos selectivos convocados por las distintas Administraciones educativas.
 
 2. Las personas participantes podrán solicitar las plazas o puestos correspondientes a la especialidad o especialidades docentes de las que sean titulares, así como, en su caso, aquellos otros que puedan solicitar por reunir los requisitos establecidos en las correspondientes convocatorias.
@@ -420,7 +377,7 @@ e) Que se emita informe previo favorable por la unidad administrativa de la que 
 
 los cursos primero y segundo de la Educación Secundaria Obligatoria.
 
-1. El personal funcionario del Cuerpo de Maestros, que a la entrada en vigor de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, estuviera adscrito con carácter definitivo a puestos de los dos primeros cursos de la educación secundaria obligatoria, podrá continuar en dichos puestos indefinidamente, así como ejercer su movilidad en relación con las vacantes de estos dos primeros cursos que a tal fin determine cada Administración educativa. Asimismo, podrán ejercer su movilidad a plazas o puestos de educación infantil y primaria para los que esté habilitado y, caso de obtenerlas, perderá toda opción a futuras vacantes de los cursos primero y segundo de la educación secundaria obligatoria.
+1. El personal funcionario del Cuerpo de Maestros, que a la entrada en vigor de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, estuviera adscrito con carácter definitivo a puestos de los dos primeros cursos de la educación secundaria obligatoria, podrá continuar en dichos puestos indefinidamente, así como ejercer su movilidad en relación con las vacantes de estos dos primeros cursos que a tal fin determine cada Administración educativa. Asimismo, podrán ejercer su movilidad a plazas o puestos de educación infantil y primaria para los que esté habilitado y, caso de obtenerlas, perderá toda opción a futuras vacantes de los cursos primero y segundo de la educación secundaria obligatoria.
 
 2. En el caso de supresión del puesto de los cursos primero y segundo de la educación secundaria obligatoria, en el que se estuviera adscrito con carácter definitivo, se podrá seguir optando en los concursos de traslados a la obtención de un nuevo destino en dichos puestos.
 
@@ -428,7 +385,7 @@ los cursos primero y segundo de la Educación Secundaria Obligatoria.
 
 #### Disposición transitoria segunda. Profesores Técnicos de Formación Profesional.
 
-El personal funcionario del Cuerpo de Profesores Técnicos de Formación Profesional que, en virtud de lo establecido en las disposiciones transitoria primera del Real Decreto 1701/1991, de 29 de noviembre, transitorias segunda y quinta del [Real Decreto 1635/1995](./RD1635_1995_adscribe_profesorado_cuerpos_profesores_ensenanza_secundaria.md), de 6 de octubre y en la transitoria tercera del [Real Decreto 777/1998](./RD777_1998_desarrollan_determinados_aspectos_ordenacion_formacion_profesional.md), de 30 de abril, a la entrada en vigor de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, tuviera un destino definitivo en plazas o puestos correspondientes a especialidades del Cuerpo de Profesores de Enseñanza Secundaria, en el supuesto de que, a través de los procedimientos selectivos de acceso convocados por las distintas Administraciones educativas, accediera al citado Cuerpo podrá permanecer en su mismo destino en los términos que se establezcan en las respectivas convocatorias, siempre y cuando la especialidad de acceso se corresponda con la de la plaza o puesto que desempeña con carácter definitivo.
+El personal funcionario del Cuerpo de Profesores Técnicos de Formación Profesional que, en virtud de lo establecido en las disposiciones transitoria primera del Real Decreto 1701/1991, de 29 de noviembre, transitorias segunda y quinta del [Real Decreto 1635/1995](./RD1635_1995_adscribe_profesorado_cuerpos_profesores_ensenanza_secundaria.md), de 6 de octubre y en la transitoria tercera del [Real Decreto 777/1998](./RD777_1998_desarrollan_determinados_aspectos_ordenacion_formacion_profesional.md), de 30 de abril, a la entrada en vigor de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, tuviera un destino definitivo en plazas o puestos correspondientes a especialidades del Cuerpo de Profesores de Enseñanza Secundaria, en el supuesto de que, a través de los procedimientos selectivos de acceso convocados por las distintas Administraciones educativas, accediera al citado Cuerpo podrá permanecer en su mismo destino en los términos que se establezcan en las respectivas convocatorias, siempre y cuando la especialidad de acceso se corresponda con la de la plaza o puesto que desempeña con carácter definitivo.
 
 #### Disposición transitoria tercera. Personal funcionario transferido.
 
@@ -436,7 +393,7 @@ Los funcionarios de carrera que accedieron a la función pública docente median
 
 #### Disposición transitoria cuarta. Personal funcionario de carrera del Cuerpo de Profesores.
 
-de Enseñanza Secundaria, del Cuerpo, a extinguir de Profesores Técnicos de Formación Profesional y del Cuerpo de Profesores Especialistas en Sectores Singulares de Formación Profesional. El personal funcionario de carrera del Cuerpo de Profesores de Enseñanza Secundaria, del Cuerpo, a extinguir, de Profesores Técnicos de Formación Profesional y del Cuerpo de Profesores Especialistas en Sectores Singulares de Formación Profesional, que sea titular de aquellas especialidades establecidas en la disposición adicional quinta de la [Ley Orgánica 3/2022](../../autonómica/canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de ordenación e integración de la Formación Profesional, participarán de forma conjunta en los concursos de traslados que se convoquen, pudiendo ejercer su movilidad a aquellas plazas vacantes de la especialidad o especialidades de las que sean titulares que se oferten por las Administraciones educativas, valorándose, en los supuestos contemplados en los subapartados 1.1 y 1.2 del anexo I, con la misma puntuación los servicios efectivos en las especialidades pertenecientes al mismo cuerpo al que pertenece la vacante, con independencia del cuerpo en el que hayan sido prestados. A los efectos de cómputo del plazo previsto en el artículo 2.1 de este real decreto, al personal funcionario de carrera del Cuerpo de Profesores de Enseñanza Secundaria que sea titular de aquellas especialidades establecidas en la disposición adicional quinta de la [Ley Orgánica 3/2022](../../autonómica/canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, se le tendrá en cuenta el tiempo que anteriormente hubiera permanecido en la misma plaza o puesto como personal funcionario de carrera del cuerpo, a extinguir, de profesores técnicos de formación profesional. Asimismo, para el cómputo de los servicios efectivos como personal funcionario en los supuestos establecidos en la disposición adicional segunda de este real decreto, al personal funcionario de carrera del Cuerpo de Profesores de Enseñanza Secundaria que sea titular de aquellas especialidades establecidas en la disposición adicional quinta de la [Ley Orgánica 3/2022](../../autonómica/canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, se le tendrá en cuenta el tiempo de servicios que anteriormente hubiera prestado como personal funcionario del Cuerpo, a extinguir, de Profesores Técnicos de Formación Profesional. El personal de las especialidades establecidas en la disposición adicional quinta de la [Ley Orgánica 3/2022](../../autonómica/canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, podrá ejercer el derecho de concurrencia previsto en el artículo 18 de este real decreto desde el Cuerpo de Profesores de Enseñanza Secundaria y desde el Cuerpo, a extinguir, de Profesores Técnicos de Formación Profesional si se participa a las plazas de una especialidad perteneciente al Cuerpo de Profesores de Enseñanza Secundaria, o desde el Cuerpo de Profesores de Enseñanza Secundaria, el Cuerpo, a extinguir, de Profesores Técnicos de Formación Profesional y el Cuerpo de Profesores Especialistas en Sectores Singulares de Formación Profesional si participan a las plazas de una especialidad perteneciente al Cuerpo de Profesores Especialistas en Sectores Singulares de Formación Profesional.
+de Enseñanza Secundaria, del Cuerpo, a extinguir de Profesores Técnicos de Formación Profesional y del Cuerpo de Profesores Especialistas en Sectores Singulares de Formación Profesional. El personal funcionario de carrera del Cuerpo de Profesores de Enseñanza Secundaria, del Cuerpo, a extinguir, de Profesores Técnicos de Formación Profesional y del Cuerpo de Profesores Especialistas en Sectores Singulares de Formación Profesional, que sea titular de aquellas especialidades establecidas en la disposición adicional quinta de la [Ley Orgánica 3/2022](../03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de ordenación e integración de la Formación Profesional, participarán de forma conjunta en los concursos de traslados que se convoquen, pudiendo ejercer su movilidad a aquellas plazas vacantes de la especialidad o especialidades de las que sean titulares que se oferten por las Administraciones educativas, valorándose, en los supuestos contemplados en los subapartados 1.1 y 1.2 del anexo I, con la misma puntuación los servicios efectivos en las especialidades pertenecientes al mismo cuerpo al que pertenece la vacante, con independencia del cuerpo en el que hayan sido prestados. A los efectos de cómputo del plazo previsto en el artículo 2.1 de este real decreto, al personal funcionario de carrera del Cuerpo de Profesores de Enseñanza Secundaria que sea titular de aquellas especialidades establecidas en la disposición adicional quinta de la [Ley Orgánica 3/2022](../03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, se le tendrá en cuenta el tiempo que anteriormente hubiera permanecido en la misma plaza o puesto como personal funcionario de carrera del cuerpo, a extinguir, de profesores técnicos de formación profesional. Asimismo, para el cómputo de los servicios efectivos como personal funcionario en los supuestos establecidos en la disposición adicional segunda de este real decreto, al personal funcionario de carrera del Cuerpo de Profesores de Enseñanza Secundaria que sea titular de aquellas especialidades establecidas en la disposición adicional quinta de la [Ley Orgánica 3/2022](../03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, se le tendrá en cuenta el tiempo de servicios que anteriormente hubiera prestado como personal funcionario del Cuerpo, a extinguir, de Profesores Técnicos de Formación Profesional. El personal de las especialidades establecidas en la disposición adicional quinta de la [Ley Orgánica 3/2022](../03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, podrá ejercer el derecho de concurrencia previsto en el artículo 18 de este real decreto desde el Cuerpo de Profesores de Enseñanza Secundaria y desde el Cuerpo, a extinguir, de Profesores Técnicos de Formación Profesional si se participa a las plazas de una especialidad perteneciente al Cuerpo de Profesores de Enseñanza Secundaria, o desde el Cuerpo de Profesores de Enseñanza Secundaria, el Cuerpo, a extinguir, de Profesores Técnicos de Formación Profesional y el Cuerpo de Profesores Especialistas en Sectores Singulares de Formación Profesional si participan a las plazas de una especialidad perteneciente al Cuerpo de Profesores Especialistas en Sectores Singulares de Formación Profesional.
 
 #### Disposición derogatoria única. Derogación normativa.
 
@@ -590,30 +547,38 @@ Especialidades docentes del cuerpo de Maestros (Derogado) Este documento es de c
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Adicional sexta) desde *(Capítulo II. Procedimientos de provisión de plazas y puestos docentes., Art. 2)*
-- **Desarrolla**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Adicional sexta) desde *(Capítulo II. Procedimientos de provisión de plazas y puestos docentes., Art. 2)*
-- **Desarrolla**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Adicional sexta) desde *(Capítulo II. Procedimientos de provisión de plazas y puestos docentes., Art. 2)*
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo III. Concurso de traslados de ámbito estatal., Art. 10)*
-- **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo III. Concurso de traslados de ámbito estatal., Art. 10)*
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo III. Concurso de traslados de ámbito estatal., Art. 10)*
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo III. Concurso de traslados de ámbito estatal., D. Transitoria segunda. Profesores Técnicos de Formación Profesional.)*
-- **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo III. Concurso de traslados de ámbito estatal., D. Transitoria segunda. Profesores Técnicos de Formación Profesional.)*
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo III. Concurso de traslados de ámbito estatal., D. Transitoria segunda. Profesores Técnicos de Formación Profesional.)*
-- **Fundamentado en**: [**BOE-A-1995-22212**](./RD1635_1995_adscribe_profesorado_cuerpos_profesores_ensenanza_secundaria.md) desde *(Capítulo III. Concurso de traslados de ámbito estatal., D. Transitoria segunda. Profesores Técnicos de Formación Profesional.)*
-- **Fundamentado en**: [**BOE-A-1998-10720**](./RD777_1998_desarrollan_determinados_aspectos_ordenacion_formacion_profesional.md) desde *(Capítulo III. Concurso de traslados de ámbito estatal., D. Transitoria segunda. Profesores Técnicos de Formación Profesional.)*
-- **Fundamentado en**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md) (Art. 2, Art. 18, D. Adicional quinta, D. Adicional segunda) desde *(Capítulo III. Concurso de traslados de ámbito estatal., D. Transitoria cuarta. Personal funcionario de carrera del Cuerpo de Profesores.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149) desde *(Capítulo III. Concurso de traslados de ámbito estatal., D. Final segunda. Título competencial.)*
-- **Fundamentado en**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md) (D. Adicional decimoquinta) desde *(Capítulo III. Concurso de traslados de ámbito estatal., D. Final tercera. Entrada en vigor.)*
+### Relaciones Directas
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Fundamentado en**: [**BOE-A-1995-22212**](./RD1635_1995_adscribe_profesorado_cuerpos_profesores_ensenanza_secundaria.md)
+- **Fundamentado en**: [**BOE-A-1998-10720**](./RD777_1998_desarrollan_determinados_aspectos_ordenacion_formacion_profesional.md)
+- **Fundamentado en**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- **Fundamentado en**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
 - **Fundamentado en**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+- **Concordancia**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Concordancia**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Concordancia**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamento de**: [**BOE-A-2022-16194**](./RD800_2022_regula_integracion_profesorado_cuerpo_extinguir_profesores.md)
-- **En concordancia con**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo III. Concurso de traslados de ámbito estatal., D. Transitoria primera. Personal funcionario del Cuerpo de Maestros adscritos a.)*
-- **En concordancia con**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo III. Concurso de traslados de ámbito estatal., D. Transitoria primera. Personal funcionario del Cuerpo de Maestros adscritos a.)*
-- **En concordancia con**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo III. Concurso de traslados de ámbito estatal., D. Transitoria primera. Personal funcionario del Cuerpo de Maestros adscritos a.)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo I. Objeto y ámbito de aplicación., Art. 1)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo I. Objeto y ámbito de aplicación., Art. 1)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo I. Objeto y ámbito de aplicación., Art. 1)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo III. Concurso de traslados de ámbito estatal., D. Final tercera. Entrada en vigor.)*
+- **Fundamentos derecho**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
+- **Articulos**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**BOE-A-1995-22212**](./RD1635_1995_adscribe_profesorado_cuerpos_profesores_ensenanza_secundaria.md)
+- **Articulos**: [**BOE-A-1998-10720**](./RD777_1998_desarrollan_determinados_aspectos_ordenacion_formacion_profesional.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
+- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**BOE-A-1995-22212**](./RD1635_1995_adscribe_profesorado_cuerpos_profesores_ensenanza_secundaria.md)
+- [**BOE-A-1998-10720**](./RD777_1998_desarrollan_determinados_aspectos_ordenacion_formacion_profesional.md)
+

@@ -30,7 +30,6 @@ tags:
 - titulacion
 relaciones:
   cita:
-  - norma_id: norm-es-c-1978
   - norma_id: norm-es-2002-12018
   - norma_id: norm-es-lo-2-2006
     titulo_destino: Título VII
@@ -43,308 +42,14 @@ relaciones:
   - norma_id: norm-es-l-39-2015
     articulos_destino:
     - Art. 129
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título Preliminar
-    articulos_origen:
-    - Art. 1
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título Preliminar
-    articulos_origen:
-    - Art. 4
-    articulos_destino:
-    - Art. 27
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título Preliminar
-    articulos_origen:
-    - Art. 4
-    articulos_destino:
-    - Art. 35
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título I
-    capitulo_origen: Capítulo II. Elementos integrantes del Sistema de Formación Profesional.
-    seccion_origen: Sección 4. ª Elementos básicos del currículo
-    articulos_origen:
-    - Art. 13
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título I
-    capitulo_origen: Capítulo II. Elementos integrantes del Sistema de Formación Profesional.
-    seccion_origen: Sección 4. ª Elementos básicos del currículo
-    articulos_origen:
-    - Art. 13
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título I
-    capitulo_origen: Capítulo II. Elementos integrantes del Sistema de Formación Profesional.
-    seccion_origen: Sección 4. ª Elementos básicos del currículo
-    articulos_origen:
-    - Art. 13
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I. Aspectos generales, programación y ejecución de la
-      oferta.
-    articulos_origen:
-    - Art. 23
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I. Aspectos generales, programación y ejecución de la
-      oferta.
-    articulos_origen:
-    - Art. 23
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I. Aspectos generales, programación y ejecución de la
-      oferta.
-    articulos_origen:
-    - Art. 23
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título II
-    capitulo_origen: Capítulo II. Tipología de ofertas y grados de formación.
-    seccion_origen: Sección 4. ª Grado D. Ciclos formativos de formación profesional
-    articulos_origen:
-    - Art. 39
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título II
-    capitulo_origen: Capítulo II. Tipología de ofertas y grados de formación.
-    seccion_origen: Sección 4. ª Grado D. Ciclos formativos de formación profesional
-    articulos_origen:
-    - Art. 39
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título II
-    capitulo_origen: Capítulo II. Tipología de ofertas y grados de formación.
-    seccion_origen: Sección 4. ª Grado D. Ciclos formativos de formación profesional
-    articulos_origen:
-    - Art. 39
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título II
-    capitulo_origen: Capítulo II. Tipología de ofertas y grados de formación.
-    seccion_origen: Sección 4. ª Grado D. Ciclos formativos de formación profesional
-    articulos_origen:
-    - Art. 44
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título II
-    capitulo_origen: Capítulo II. Tipología de ofertas y grados de formación.
-    seccion_origen: Sección 4. ª Grado D. Ciclos formativos de formación profesional
-    articulos_origen:
-    - Art. 44
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título II
-    capitulo_origen: Capítulo II. Tipología de ofertas y grados de formación.
-    seccion_origen: Sección 4. ª Grado D. Ciclos formativos de formación profesional
-    articulos_origen:
-    - Art. 44
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título II
-    capitulo_origen: Capítulo II. Tipología de ofertas y grados de formación.
-    seccion_origen: Sección 4. ª Grado D. Ciclos formativos de formación profesional
-    articulos_origen:
-    - Art. 44
-    articulos_destino:
-    - Art. 41
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título II
-    capitulo_origen: Capítulo II. Tipología de ofertas y grados de formación.
-    seccion_origen: Sección 4. ª Grado D. Ciclos formativos de formación profesional
-    articulos_origen:
-    - Art. 44
-    articulos_destino:
-    - Art. 41
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título II
-    capitulo_origen: Capítulo II. Tipología de ofertas y grados de formación.
-    seccion_origen: Sección 4. ª Grado D. Ciclos formativos de formación profesional
-    articulos_origen:
-    - Art. 44
-    articulos_destino:
-    - Art. 41
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título II
-    capitulo_origen: Capítulo II. Tipología de ofertas y grados de formación.
-    seccion_origen: Sección 4. ª Grado D. Ciclos formativos de formación profesional
-    articulos_origen:
-    - Art. 46
-    articulos_destino:
-    - Art. 41
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título II
-    capitulo_origen: Capítulo II. Tipología de ofertas y grados de formación.
-    seccion_origen: Sección 4. ª Grado D. Ciclos formativos de formación profesional
-    articulos_origen:
-    - Art. 46
-    articulos_destino:
-    - Art. 41
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título II
-    capitulo_origen: Capítulo II. Tipología de ofertas y grados de formación.
-    seccion_origen: Sección 4. ª Grado D. Ciclos formativos de formación profesional
-    articulos_origen:
-    - Art. 46
-    articulos_destino:
-    - Art. 41
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título II
-    capitulo_origen: Capítulo II. Tipología de ofertas y grados de formación.
-    seccion_origen: Sección 4. ª Grado D. Ciclos formativos de formación profesional
-    articulos_origen:
-    - Art. 47
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título II
-    capitulo_origen: Capítulo II. Tipología de ofertas y grados de formación.
-    seccion_origen: Sección 4. ª Grado D. Ciclos formativos de formación profesional
-    articulos_origen:
-    - Art. 47
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título II
-    capitulo_origen: Capítulo II. Tipología de ofertas y grados de formación.
-    seccion_origen: Sección 4. ª Grado D. Ciclos formativos de formación profesional
-    articulos_origen:
-    - Art. 47
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título III
-    capitulo_origen: Capítulo III. Modalidades de la oferta de la formación profesional.
-    seccion_origen: Sección 1. ª Formación presencial, semipresencial y virtual
-    articulos_origen:
-    - Art. 68
-    articulos_destino:
-    - Art. 42
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título III
-    capitulo_origen: Capítulo III. Modalidades de la oferta de la formación profesional.
-    seccion_origen: Sección 1. ª Formación presencial, semipresencial y virtual
-    articulos_origen:
-    - Art. 68
-    articulos_destino:
-    - Art. 42
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título III
-    capitulo_origen: Capítulo III. Modalidades de la oferta de la formación profesional.
-    seccion_origen: Sección 1. ª Formación presencial, semipresencial y virtual
-    articulos_origen:
-    - Art. 68
-    articulos_destino:
-    - Art. 42
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo I. Centros.
-    articulos_origen:
-    - Art. 79
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo I. Centros.
-    articulos_origen:
-    - Art. 79
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo I. Centros.
-    articulos_origen:
-    - Art. 79
-  - norma_id: norm-es-lo-8-1985
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo I. Centros.
-    articulos_origen:
-    - Art. 79
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título V
-    capitulo_origen: Capítulo I. Profesorado y personal formador.
-    articulos_origen:
-    - Art. 85
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título V
-    capitulo_origen: Capítulo I. Profesorado y personal formador.
-    articulos_origen:
-    - Art. 85
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título V
-    capitulo_origen: Capítulo I. Profesorado y personal formador.
-    articulos_origen:
-    - Art. 85
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título VIII
-    articulos_origen:
-    - Art. 104
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título X
-    articulos_origen:
-    - Art. 110
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título X
-    articulos_origen:
-    - Art. 110
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título X
-    articulos_origen:
-    - Art. 110
   - norma_id: norm-es-l-40-2015
     titulo_origen: Título XI
     articulos_origen:
     - Art. 114
-  - norma_id: norm-es-lo-8-1985
-    titulo_origen: Título XI
-    articulos_origen:
-    - D. Adicional tercera. Participación del Consejo Escolar del Estado en el Sistema
-      de Formación Profesional.
-    articulos_destino:
-    - Art. 32
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título XI
-    articulos_origen:
-    - D. Transitoria cuarta. Profesorado de formación profesional del sistema educativo.
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título XI
-    articulos_origen:
-    - D. Transitoria cuarta. Profesorado de formación profesional del sistema educativo.
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título XI
-    articulos_origen:
-    - D. Transitoria cuarta. Profesorado de formación profesional del sistema educativo.
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título XI
-    articulos_origen:
-    - D. Final tercera. Ordenación de las enseñanzas de formación profesional de la
-      Ley Orgánica 2/2006, de 3 de mayo, de Educación.
-    disposiciones_destino:
-    - D. Final tercera
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título XI
-    articulos_origen:
-    - D. Final tercera. Ordenación de las enseñanzas de formación profesional de la
-      Ley Orgánica 2/2006, de 3 de mayo, de Educación.
-    disposiciones_destino:
-    - D. Final tercera
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título XI
-    articulos_origen:
-    - D. Final tercera. Ordenación de las enseñanzas de formación profesional de la
-      Ley Orgánica 2/2006, de 3 de mayo, de Educación.
-    disposiciones_destino:
-    - D. Final tercera
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título XI
-    articulos_origen:
-    - D. Final tercera. Ordenación de las enseñanzas de formación profesional de la
-      Ley Orgánica 2/2006, de 3 de mayo, de Educación.
-    titulo_destino: Título I
-    capitulo_destino: Capítulo V
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título XI
-    articulos_origen:
-    - D. Final tercera. Ordenación de las enseñanzas de formación profesional de la
-      Ley Orgánica 2/2006, de 3 de mayo, de Educación.
-    titulo_destino: Título I
-    capitulo_destino: Capítulo V
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título XI
-    articulos_origen:
-    - D. Final tercera. Ordenación de las enseñanzas de formación profesional de la
-      Ley Orgánica 2/2006, de 3 de mayo, de Educación.
-    titulo_destino: Título I
-    capitulo_destino: Capítulo V
   deroga:
   - norma_id: norm-es-2002-12018
     disposiciones_destino:
     - D. Derogatoria única
-  - norma_id: norm-es-2002-12018
-    titulo_origen: Título XI
-    articulos_origen:
-    - D. Derogatoria única. Derogación normativa.
   modifica:
   - norma_id: norm-es-lo-2-2006
     disposiciones_destino:
@@ -355,91 +60,7 @@ relaciones:
   - norma_id: norm-es-2010-12201
     disposiciones_destino:
     - D. Adicional quinta
-  - norma_id: norm-es-lo-3-2020
-    disposiciones_destino:
-    - D. Adicional quinta
-  - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-2002-12018
-  - norma_id: norm-es-2021-20113
-  - norma_id: norm-es-2010-12201
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título XI
-    articulos_origen:
-    - D. Final primera. Modificación de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
-    disposiciones_destino:
-    - D. Final primera
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título XI
-    articulos_origen:
-    - D. Final primera. Modificación de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
-    disposiciones_destino:
-    - D. Final primera
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título XI
-    articulos_origen:
-    - D. Final primera. Modificación de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
-    disposiciones_destino:
-    - D. Final primera
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título XI
-    articulos_origen:
-    - D. Final primera. Modificación de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título XI
-    articulos_origen:
-    - D. Final primera. Modificación de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título XI
-    articulos_origen:
-    - D. Final primera. Modificación de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título XI
-    articulos_origen:
-    - D. Final segunda. Modificación de la Ley Orgánica 3/2020, de 29 de diciembre,
-      por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
-    disposiciones_destino:
-    - D. Final segunda
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título XI
-    articulos_origen:
-    - D. Final segunda. Modificación de la Ley Orgánica 3/2020, de 29 de diciembre,
-      por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
-    disposiciones_destino:
-    - D. Final segunda
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título XI
-    articulos_origen:
-    - D. Final segunda. Modificación de la Ley Orgánica 3/2020, de 29 de diciembre,
-      por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
-    disposiciones_destino:
-    - D. Final segunda
-  - norma_id: norm-es-lo-3-2020
-    titulo_origen: Título XI
-    articulos_origen:
-    - D. Final segunda. Modificación de la Ley Orgánica 3/2020, de 29 de diciembre,
-      por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
-    disposiciones_destino:
-    - D. Final segunda
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título XI
-    articulos_origen:
-    - D. Final segunda. Modificación de la Ley Orgánica 3/2020, de 29 de diciembre,
-      por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título XI
-    articulos_origen:
-    - D. Final segunda. Modificación de la Ley Orgánica 3/2020, de 29 de diciembre,
-      por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título XI
-    articulos_origen:
-    - D. Final segunda. Modificación de la Ley Orgánica 3/2020, de 29 de diciembre,
-      por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
-  - norma_id: norm-es-lo-3-2020
-    titulo_origen: Título XI
-    articulos_origen:
-    - D. Final segunda. Modificación de la Ley Orgánica 3/2020, de 29 de diciembre,
-      por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
   fundamentado_en:
   - norma_id: norm-es-lo-2-2006
     titulo_origen: Título II
@@ -465,43 +86,6 @@ relaciones:
     - Art. 52
     articulos_destino:
     - Art. 6
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título XI
-    articulos_origen:
-    - D. Adicional octava.
-    articulos_destino:
-    - Art. 95
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título XI
-    articulos_origen:
-    - D. Adicional octava.
-    articulos_destino:
-    - Art. 95
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título XI
-    articulos_origen:
-    - D. Adicional octava.
-    articulos_destino:
-    - Art. 95
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título XI
-    articulos_origen:
-    - D. Final sexta. Título competencial.
-    articulos_destino:
-    - Art. 149
-    - Art. 27
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título XI
-    articulos_origen:
-    - D. Final sexta. Título competencial.
-    articulos_destino:
-    - Art. 149
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título XI
-    articulos_origen:
-    - D. Final octava. Desarrollo de la presente ley.
-    articulos_destino:
-    - Art. 149
   - norma_id: norm-es-2002-12018
   - norma_id: norm-es-ce-1978
   - norma_id: norm-es-l-39-2015
@@ -521,8 +105,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-ce-1978
   articulos:
-  - norma_id: '27'
-  - norma_id: 149.1.30
   - norma_id: norm-es-l-39-2015
   - norma_id: norm-es-l-40-2015
   - norma_id: norm-es-lo-2-2006
@@ -531,17 +113,15 @@ relaciones:
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-can-res-134
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-8-1985
 - norma_id: norm-es-2002-12018
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 ---
-# [Ley Orgánica 3/2022](../../autonómica/canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de ordenación e integración de la Formación Profesional.
+# Ley Orgánica 3/2022, de 31 de marzo, de ordenación e integración de la Formación Profesional.
 
 ## Preámbulo
 
@@ -591,7 +171,7 @@ Esta alianza entre estos tres actores es especialmente importante por el caráct
 
 **III**
 
-La actual regulación de la formación profesional en España no cumple con los requisitos y resultados de un buen sistema que acaban de señalarse. La base de nuestro ordenamiento en materia de formación profesional, la [Ley Orgánica 5/2002](LO5_2002_cualificaciones_formacion_profesional.md) de las Cualificaciones y la Formación Profesional, creó un Sistema de Formación Profesional ligado al Sistema Nacional de Cualificaciones Profesionales que supuso un indudable avance. Pero los dos sistemas creados desde entonces, la formación profesional del sistema educativo, con sus correspondientes ciclos formativos, y la formación profesional para el empleo, a través de los certificados de profesionalidad, no sirven para dar una respuesta eficaz, veinte años después, a las necesidades y al modelo que la nueva economía requiere. Su división en dos subsistemas destinados a diferentes colectivos, sin relación entre ellos, es fuente de limitaciones importantes en la cualificación y recualificación profesional en España.
+La actual regulación de la formación profesional en España no cumple con los requisitos y resultados de un buen sistema que acaban de señalarse. La base de nuestro ordenamiento en materia de formación profesional, la [Ley Orgánica 5/2002](./LO5_2002_cualificaciones_formacion_profesional.md) de las Cualificaciones y la Formación Profesional, creó un Sistema de Formación Profesional ligado al Sistema Nacional de Cualificaciones Profesionales que supuso un indudable avance. Pero los dos sistemas creados desde entonces, la formación profesional del sistema educativo, con sus correspondientes ciclos formativos, y la formación profesional para el empleo, a través de los certificados de profesionalidad, no sirven para dar una respuesta eficaz, veinte años después, a las necesidades y al modelo que la nueva economía requiere. Su división en dos subsistemas destinados a diferentes colectivos, sin relación entre ellos, es fuente de limitaciones importantes en la cualificación y recualificación profesional en España.
 
 De aquí la urgente necesidad de su reforma. Esta urgencia se ve facilitada por la oportunidad que ahora representan los Fondos Europeos «Next Generation UE» para financiar el nuevo Sistema de Formación Profesional.
 
@@ -723,7 +303,7 @@ El sistema, tal y como se había venido desarrollando hasta ahora, no había alc
 
 Así pues, este deja de depender de convocatorias de las administraciones para convertirse en un procedimiento abierto de manera permanente y referido constantemente a cualquier competencia, sea cual sea el ámbito profesional en que la persona haya mantenido su experiencia profesional.
 
-En el Título VII se aborda el proceso de orientación como un servicio de acompañamiento obligado al del aprendizaje a lo largo de la vida. En este sentido, se definen su cometido, objetivos, fines, y condiciones de la prestación, sin perjuicio de las regulaciones que, sobre esta materia, se establecen en la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, y de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+En el Título VII se aborda el proceso de orientación como un servicio de acompañamiento obligado al del aprendizaje a lo largo de la vida. En este sentido, se definen su cometido, objetivos, fines, y condiciones de la prestación, sin perjuicio de las regulaciones que, sobre esta materia, se establecen en la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, y de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 A este mismo fin, las diferentes administraciones implicadas promoverán la coordinación para garantizar la calidad y complementariedad del servicio de información y orientación profesional facilitado desde el Sistema de Formación Profesional y el sistema nacional de empleo.
 
@@ -755,13 +335,13 @@ En las disposiciones transitorias, se regula: primera, los centros y entidades a
 
 En la disposición derogatoria única, se derogan la [Ley Orgánica 5/2002](./LO5_2002_cualificaciones_formacion_profesional.md), de 19 de junio de las Cualificaciones y de la Formación Profesional, así como las disposiciones de la Ley 30/2015, de 9 de septiembre, por la que se regula el Sistema de Formación Profesional para el empleo en el ámbito laboral, en aquellos aspectos que se opongan a lo regulado en la presente ley, y también cuantas disposiciones de igual o inferior rango se opongan a lo dispuesto en esta ley.
 
-En las disposiciones finales, primera, se modifica la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación; segunda, se modifica la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación; tercera, se dedica a la ordenación de las enseñanzas de formación profesional de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación; cuarta, a la salvaguardia del rango reglamentario de la disposición adicional quinta; quinta, contiene el calendario de implantación; sexta, el título competencial; séptima, el carácter de ley orgánica de la presente ley; octava, el desarrollo de la presente ley; y novena, la entrada en vigor.
+En las disposiciones finales, primera, se modifica la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación; segunda, se modifica la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación; tercera, se dedica a la ordenación de las enseñanzas de formación profesional de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación; cuarta, a la salvaguardia del rango reglamentario de la disposición adicional quinta; quinta, contiene el calendario de implantación; sexta, el título competencial; séptima, el carácter de ley orgánica de la presente ley; octava, el desarrollo de la presente ley; y novena, la entrada en vigor.
 
 **VI**
 
 Por todo lo dicho anteriormente, esta ley es coherente con los principios de buena regulación establecidos en el artículo 129 de la [Ley 39/2015](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas: necesidad y eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia.
 
-En primer lugar, se adecua a los principios de necesidad y eficacia. Su necesidad viene indicada por las razones de interés general que se han mencionado al principio. Por un lado, dotar a las personas de los derechos, capacidades y habilidades necesarias para lograr una ciudadanía plena. Por otro, fortalecer la capacidad del sistema productivo. Su eficacia viene asegurada por el hecho de que esta ley establece un sistema ágil y flexible de formación y aprendizaje a lo largo de la vida, que da respuesta de forma fiable en un espacio de tiempo suficientemente corto, a las necesidades de formación de los perfiles profesionales de los distintos sectores productivos y de prestación de servicios en nuestro país. La norma es además eficaz, en tanto establece un sistema que permite a cualquier ciudadano, en cualquier situación, tener el acceso a una oferta formativa adecuada a sus capacidades y expectativas. Por otra parte, y como complementos a los principios de eficacia y de seguridad jurídica, se establece un marco normativo claro que integra en la misma norma las modificaciones que desde 2002 y 2006 han afectado respectivamente a la [Ley Orgánica 5/2002](./LO5_2002_cualificaciones_formacion_profesional.md), de 19 de junio, de las Cualificaciones y de la Formación Profesional, así como a la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+En primer lugar, se adecua a los principios de necesidad y eficacia. Su necesidad viene indicada por las razones de interés general que se han mencionado al principio. Por un lado, dotar a las personas de los derechos, capacidades y habilidades necesarias para lograr una ciudadanía plena. Por otro, fortalecer la capacidad del sistema productivo. Su eficacia viene asegurada por el hecho de que esta ley establece un sistema ágil y flexible de formación y aprendizaje a lo largo de la vida, que da respuesta de forma fiable en un espacio de tiempo suficientemente corto, a las necesidades de formación de los perfiles profesionales de los distintos sectores productivos y de prestación de servicios en nuestro país. La norma es además eficaz, en tanto establece un sistema que permite a cualquier ciudadano, en cualquier situación, tener el acceso a una oferta formativa adecuada a sus capacidades y expectativas. Por otra parte, y como complementos a los principios de eficacia y de seguridad jurídica, se establece un marco normativo claro que integra en la misma norma las modificaciones que desde 2002 y 2006 han afectado respectivamente a la [Ley Orgánica 5/2002](./LO5_2002_cualificaciones_formacion_profesional.md), de 19 de junio, de las Cualificaciones y de la Formación Profesional, así como a la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 La adecuación al principio de proporcionalidad se logra en la medida en que la ley contiene la regulación imprescindible para la consecución de los objetivos anteriormente mencionados, a la vez que no contiene restricciones de derechos ni impone obligaciones a sus destinarios.
 
@@ -1111,9 +691,9 @@ A tal fin deberá incorporar contenidos culturales, científicos, tecnológicos 
 
 2. El contenido básico del currículo, que deberá mantenerse actualizado por el procedimiento que reglamentariamente se establezca, definirá las enseñanzas mínimas y tendrá por finalidad asegurar una formación común y garantizar la validez estatal de los títulos, certificados y acreditaciones correspondientes.
 
-No obstante lo dispuesto en el párrafo anterior, el currículo de las ofertas de Grado D y E se regirá por lo dispuesto en la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, siendo de aplicación, en todo caso, las siguientes reglas:
+No obstante lo dispuesto en el párrafo anterior, el currículo de las ofertas de Grado D y E se regirá por lo dispuesto en la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, siendo de aplicación, en todo caso, las siguientes reglas:
 
-a) Podrán exceptuarse los cursos de especialización de los porcentajes fijados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, en cuanto a enseñanzas mínimas y horarios, pudiendo efectuarse ofertas de cursos de especialización con una duración a partir del número de horas previsto en el currículo básico de cada uno de ellos.
+a) Podrán exceptuarse los cursos de especialización de los porcentajes fijados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en cuanto a enseñanzas mínimas y horarios, pudiendo efectuarse ofertas de cursos de especialización con una duración a partir del número de horas previsto en el currículo básico de cada uno de ellos.
 
 b) En el contexto de la cooperación internacional, se podrán establecer currículos básicos que constituyan un currículo mixto de enseñanzas de formación profesional del sistema educativo español y de otros sistemas educativos.
 
@@ -1223,7 +803,7 @@ d) La referencia al estándar o estándares de competencia o elementos de compet
 
 2. Las ofertas de formación deberán diseñarse por módulos profesionales, a partir del Catálogo Modular de Formación Profesional, sin perjuicio de poder añadirse a ellos, en su caso, otros módulos profesionales no vinculados a estándares de competencia considerados necesarios para dar cobertura a la totalidad de las competencias generales previstas.
 
-3. Las ofertas de formación profesional integradas como enseñanzas del sistema educativo se atendrán, a efectos de duración, currículo y enseñanzas mínimas, a la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+3. Las ofertas de formación profesional integradas como enseñanzas del sistema educativo se atendrán, a efectos de duración, currículo y enseñanzas mínimas, a la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 4. Las ofertas de formación profesional prestarán especial atención al establecimiento de medidas de flexibilización y alternativas organizativas y metodológicas para facilitar la igualdad de oportunidades en el acceso a los currículos de las personas con necesidad específica de apoyo educativo, permanente o transitoria y suficientemente acreditada, pudiendo incluir, a tal efecto, adaptaciones técnicas, materiales o de ampliación del periodo de formación o de permanencia.
 
@@ -1385,7 +965,7 @@ c) Para el Grado C de nivel 3 se requiere el título de Técnico, de Bachiller o
 
 #### Artículo 39. Reglas generales.
 
-1. El Grado D del Sistema de Formación Profesional se corresponde con los ciclos formativos de formación profesional que forman parte del sistema educativo español en los términos establecidos en la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, debiendo contribuir, además de a los objetivos del Sistema de Formación Profesional, a los previstos para este tipo de enseñanzas en dicha ley orgánica para cada uno de los grados básico, medio y superior.
+1. El Grado D del Sistema de Formación Profesional se corresponde con los ciclos formativos de formación profesional que forman parte del sistema educativo español en los términos establecidos en la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, debiendo contribuir, además de a los objetivos del Sistema de Formación Profesional, a los previstos para este tipo de enseñanzas en dicha ley orgánica para cada uno de los grados básico, medio y superior.
 
 2. Los ciclos formativos de formación profesional:
 
@@ -1453,7 +1033,7 @@ Los ciclos formativos y cursos de especialización estarán referenciados al niv
 
 1. Son ciclos formativos de grado básico, con carácter general, los vinculados a estándares de competencia de nivel 1 del Catálogo Nacional de Estándares de Competencias Profesionales.
 
-2. Conforme a la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, los ciclos formativos de grado básico constarán de tres ámbitos y el proyecto siguientes:
+2. Conforme a la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, los ciclos formativos de grado básico constarán de tres ámbitos y el proyecto siguientes:
 
 a) Ámbito de Comunicación y Ciencias Sociales, que incluirá las siguientes materias: 1.º Lengua castellana. 2.º Lengua extranjera de iniciación profesional. 3.º Ciencias sociales. 4.º En su caso, lengua cooficial.
 
@@ -1465,7 +1045,7 @@ d) Proyecto anual de aprendizaje colaborativo vinculado a los tres ámbitos ante
 
 Estos ciclos podrán incluir, además, otros complementos de formación que contribuyan al desarrollo de las competencias de la educación secundaria obligatoria.
 
-3. Para el acceso a los ciclos formativos de grado básico regirán los requisitos establecidos en el artículo 41.1 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+3. Para el acceso a los ciclos formativos de grado básico regirán los requisitos establecidos en el artículo 41.1 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 Excepcionalmente, no regirán los requisitos de acceso vinculados a la escolarización para jóvenes entre 15 y 18 años que no hayan estado escolarizados en el sistema educativo español y cuyo itinerario educativo aconseje su incorporación a un ciclo formativo de grado básico como el itinerario más adecuado y en las condiciones que reglamentariamente se determinen.
 
@@ -1515,7 +1095,7 @@ b) Autorizar, a propuesta de los centros de formación profesional y en el conte
 
 #### Artículo 46. Acceso a los ciclos de grado medio y superior.
 
-1. Podrán acceder a los ciclos de grado medio y superior quienes reúnan los requisitos exigidos en el artículo 41 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, o quienes cuenten con un Certificado Profesional contenido en el ciclo formativo.
+1. Podrán acceder a los ciclos de grado medio y superior quienes reúnan los requisitos exigidos en el artículo 41 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, o quienes cuenten con un Certificado Profesional contenido en el ciclo formativo.
 
 2. Las administraciones educativas deberán:
 
@@ -1535,9 +1115,9 @@ La superación de la totalidad o de parte de estos cursos dependientes de las ad
 
 #### Artículo 47. Itinerarios formativos de los ciclos de grado medio y superior.
 
-1. Los itinerarios formativos se ajustarán a los requisitos establecidos en la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+1. Los itinerarios formativos se ajustarán a los requisitos establecidos en la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
-2. El título de Técnico de Formación Profesional permitirá el acceso a los ciclos formativos de grado superior de la formación profesional y de las enseñanzas profesionales de artes plásticas y diseño, sin perjuicio de la superación de la prueba específica que para estas enseñanzas establece la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+2. El título de Técnico de Formación Profesional permitirá el acceso a los ciclos formativos de grado superior de la formación profesional y de las enseñanzas profesionales de artes plásticas y diseño, sin perjuicio de la superación de la prueba específica que para estas enseñanzas establece la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 3. Se entenderá, a los efectos de la presente ley, la equivalencia genérica regulada con el título de Técnico y Técnico Superior de las titulaciones de Técnico auxiliar y Técnico especialista.
 
@@ -1587,7 +1167,7 @@ c) Podrán estar asociados a los mismos o a distintos estándares de competencia
 
 1. Los cursos de especialización tendrán una duración básica de entre 300 y 900 horas y, en su caso, podrán desarrollarse con carácter dual.
 
-2. Se determinará la duración de los cursos de especialización teniendo en cuenta el régimen excepcional previsto en el artículo 6.5 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+2. Se determinará la duración de los cursos de especialización teniendo en cuenta el régimen excepcional previsto en el artículo 6.5 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 #### Artículo 53. Acceso.
 
@@ -1869,7 +1449,7 @@ b) Utilizarán los recursos de las tecnologías de la información y la comunica
 
 Excepcionalmente, se podrán autorizar centros que, contando con la autorización previa para la impartición de las ofertas formativas en modalidad presencial pero sin disponer de la misma simultáneamente, establezcan un acuerdo, mediante convenio o cualquier otra forma jurídica ajustada a derecho, con un centro de formación profesional que cumpla este requisito y garantice la presencialidad en los casos necesarios. Quedarán exceptuados los centros designados por las administraciones como centros especializados en innovación en metodologías no presenciales, de acuerdo con las condiciones que reglamentariamente se desarrollen.
 
-5. Las enseñanzas de formación profesional pertenecientes al sistema educativo en las modalidades semipresencial y virtual se adaptarán a lo dispuesto en el apartado 8 del artículo 42 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md) de 3 de mayo, de Educación.
+5. Las enseñanzas de formación profesional pertenecientes al sistema educativo en las modalidades semipresencial y virtual se adaptarán a lo dispuesto en el apartado 8 del artículo 42 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) de 3 de mayo, de Educación.
 
 6. Las administraciones públicas deberán:
 
@@ -2059,7 +1639,7 @@ Los centros no podrán emplear denominación o dato identificativo otro alguno d
 
 Los registros autonómicos deberán mantenerse actualizados y trasferir la inscripción de cualquier centro en los plazos que se establezcan reglamentariamente.
 
-c) Deberán participar en los controles y procesos de calidad que acuerde la administración competente, en el marco de los sistemas de evaluación y calidad del Sistema de Formación Profesional, sin perjuicio de las atribuciones asignadas a la inspección educativa en la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación en los centros del sistema educativo no universitario.
+c) Deberán participar en los controles y procesos de calidad que acuerde la administración competente, en el marco de los sistemas de evaluación y calidad del Sistema de Formación Profesional, sin perjuicio de las atribuciones asignadas a la inspección educativa en la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación en los centros del sistema educativo no universitario.
 
 2. Los centros y entidades que desarrollen ofertas formativas sostenidas con fondos públicos deberán:
 
@@ -2163,7 +1743,7 @@ b) Facilitarán, en la mayor medida posible, las estancias formativas de docente
 
 #### Artículo 85. Profesorado de formación profesional perteneciente a los cuerpos docentes del sistema educativo.
 
-1. Para impartir docencia en enseñanzas de Formación Profesional integradas en el sistema educativo se exigirán los requisitos de titulación y formación establecidos en la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+1. Para impartir docencia en enseñanzas de Formación Profesional integradas en el sistema educativo se exigirán los requisitos de titulación y formación establecidos en la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 2. Podrán impartir docencia en Formación Profesional del sistema educativo:
 
@@ -2175,7 +1755,7 @@ ii. El de profesores especialistas en sectores singulares de formación profes
 
 iii. El cuerpo a extinguir de profesores técnicos de formación profesional.
 
-b) Quienes dispongan, además del título de Grado universitario, Licenciado o Licenciada, Ingeniero o Ingeniera y Arquitecto o Arquitecta o, en su caso, titulación de Técnico Superior de Formación Profesional o Técnico Especialista, declarada equivalente a efectos de docencia, de la formación pedagógica y didáctica de nivel de postgrado o la establecida para la capacitación pedagógica y didáctica de Técnicos Superiores o equivalente, de acuerdo con lo dispuesto en la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+b) Quienes dispongan, además del título de Grado universitario, Licenciado o Licenciada, Ingeniero o Ingeniera y Arquitecto o Arquitecta o, en su caso, titulación de Técnico Superior de Formación Profesional o Técnico Especialista, declarada equivalente a efectos de docencia, de la formación pedagógica y didáctica de nivel de postgrado o la establecida para la capacitación pedagógica y didáctica de Técnicos Superiores o equivalente, de acuerdo con lo dispuesto en la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 c) Los que para la docencia en determinadas especialidades, se determinen reglamentariamente, previa consulta a las comunidades autónomas.
 
@@ -2537,7 +2117,7 @@ Los centros de formación profesional podrán llevar a cabo proyectos de ofertas
 
 1. La evaluación de la calidad del Sistema de Formación Profesional se realizará con arreglo a los indicadores establecidos en el Marco Europeo de Garantía de la Calidad de la Formación Profesional (EQAVET).
 
-2. Todas las administraciones públicas con competencia en la materia velarán por la calidad de todas las acciones y los servicios del Sistema de Formación Profesional, en especial la orientación profesional, la formación impartida en los dos regímenes, en todos sus entornos de aprendizaje y en todas sus modalidades, y la acreditación de competencias profesionales. A estos efectos, se contará con la alta inspección de educación y la inspección educativa para las actuaciones de inspección, supervisión y evaluación del Sistema de Formación Profesional, en los términos establecidos en la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, y sin perjuicio de las competencias de otros órganos.
+2. Todas las administraciones públicas con competencia en la materia velarán por la calidad de todas las acciones y los servicios del Sistema de Formación Profesional, en especial la orientación profesional, la formación impartida en los dos regímenes, en todos sus entornos de aprendizaje y en todas sus modalidades, y la acreditación de competencias profesionales. A estos efectos, se contará con la alta inspección de educación y la inspección educativa para las actuaciones de inspección, supervisión y evaluación del Sistema de Formación Profesional, en los términos establecidos en la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y sin perjuicio de las competencias de otros órganos.
 
 3. La Administración General del Estado establecerá y coordinará un sistema de evaluación del Sistema de Formación Profesional para asegurar su mejora e innovación continuas, en colaboración con las administraciones con competencias en la materia, y las organizaciones empresariales y sindicales más representativas.
 
@@ -2743,7 +2323,7 @@ Las disposiciones de la presente ley referidas a los diversos registros del ámb
 
 #### Disposición adicional octava.
 
-El profesorado de los cuerpos docentes que pueden impartir docencia en formación profesional, sin perjuicio de lo establecido en el artículo 95 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md) de 3 de mayo, de Educación, podrá impartir todos los grados de formación profesional establecidos en esta ley de conformidad con su perfil académico y profesional.
+El profesorado de los cuerpos docentes que pueden impartir docencia en formación profesional, sin perjuicio de lo establecido en el artículo 95 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) de 3 de mayo, de Educación, podrá impartir todos los grados de formación profesional establecidos en esta ley de conformidad con su perfil académico y profesional.
 
 Las administraciones competentes podrán contemplar, entre sus actuaciones, tanto la docencia como la evaluación y acreditación de las competencias profesionales.
 
@@ -2769,7 +2349,7 @@ La ordenación académica de las enseñanzas de Formación Profesional del Siste
 
 #### Disposición transitoria cuarta. Profesorado de formación profesional del sistema educativo.
 
-Se habilita a las administraciones educativas para que, en tanto no se complete el desarrollo reglamentario que proceda de las disposiciones sobre el profesorado de formación profesional, establecidas en la presente ley y en la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, puedan realizar selección de funcionarios de carrera de las convocatorias derivadas de las ofertas de empleo público aprobadas, en el Cuerpo de Profesores Técnicos de Formación Profesional, así como nombramientos de personal interino en ese cuerpo, con los requisitos que existían para el mismo.
+Se habilita a las administraciones educativas para que, en tanto no se complete el desarrollo reglamentario que proceda de las disposiciones sobre el profesorado de formación profesional, establecidas en la presente ley y en la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, puedan realizar selección de funcionarios de carrera de las convocatorias derivadas de las ofertas de empleo público aprobadas, en el Cuerpo de Profesores Técnicos de Formación Profesional, así como nombramientos de personal interino en ese cuerpo, con los requisitos que existían para el mismo.
 
 #### Disposición transitoria quinta. Transición del sistema de beca a contrato de formación en el régimen de formación profesional intensiva.
 
@@ -2791,9 +2371,9 @@ El Gobierno modificará las disposiciones de la Ley 30/2015, de 9 de septiembre,
 
 4. Quedan derogadas cuantas disposiciones de igual o inferior rango se opongan a lo dispuesto en la presente ley.
 
-#### Disposición final primera. Modificación de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+#### Disposición final primera. Modificación de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
 
-Se modifica la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, en los siguientes términos:
+Se modifica la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en los siguientes términos:
 
 Uno. El artículo 95 queda.
 
@@ -2813,9 +2393,9 @@ Tres. Se añade un apartado 2 bis en la disposición adicional novena, redacta
 
 «2 bis. Para el ingreso en el cuerpo de profesores especialistas en sectores singulares de formación profesional será necesario estar en posesión de la titulación de Diplomado, Arquitecto Técnico, Ingeniero Técnico o el título de Grado, Licenciado o Licenciada, Ingeniero o Ingeniera y Arquitecto o Arquitecta, correspondiente u otros títulos de Técnico Superior de Formación Profesional declarados equivalentes, a efectos de docencia, además de la formación pedagógica y didáctica a la que se refiere el artículo 100.2 de esta ley, o la establecida para la capacitación pedagógica y didáctica de Técnicos Superiores o equivalente, así como superar el correspondiente proceso selectivo.»
 
-#### Disposición final segunda. Modificación de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+#### Disposición final segunda. Modificación de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
 
-Se modifica la disposición adicional undécima de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, en los siguientes términos:
+Se modifica la disposición adicional undécima de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en los siguientes términos:
 
 #### «Disposición adicional undécima. Integración de profesorado del Cuerpo a extinguir de Profesores Técnicos de Formación Profesional en el Cuerpo de Profesores de Enseñanza Secundaria.
 
@@ -2827,9 +2407,9 @@ Se modifica la disposición adicional undécima de la Ley Orgánica 3/2020, de 2
 
 4. El profesorado del cuerpo a extinguir de profesores técnicos de formación profesional que no quedase integrado en el cuerpo de profesores de enseñanza secundaria, permanecerá en el cuerpo a extinguir de profesores técnicos de formación profesional, manteniendo su atribución docente y todos los derechos inherentes a su condición de funcionario. No obstante lo anterior este profesorado podrá participar en los procesos de promoción interna que se convoquen.»
 
-#### Disposición final tercera. Ordenación de las enseñanzas de formación profesional de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+#### Disposición final tercera. Ordenación de las enseñanzas de formación profesional de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
 
-La ordenación de las enseñanzas de formación profesional comprendidas en el articulado del capítulo V, del Título I, de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, se entenderá efectuada de acuerdo con lo que se dispone en esta ley, y todas las referencias que se realicen en la normativa a estos preceptos, se entenderán asimismo efectuadas de acuerdo con lo que se dispone en la presente ley.
+La ordenación de las enseñanzas de formación profesional comprendidas en el articulado del capítulo V, del Título I, de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, se entenderá efectuada de acuerdo con lo que se dispone en esta ley, y todas las referencias que se realicen en la normativa a estos preceptos, se entenderán asimismo efectuadas de acuerdo con lo que se dispone en la presente ley.
 
 #### Disposición final cuarta. Salvaguardia del rango reglamentario de la disposición adicional quinta.
 
@@ -2871,162 +2451,109 @@ PEDRO SÁNCHEZ PÉREZ-CASTEJÓN
 
 ### Relaciones Directas
 
-- **Desarrollado por**: [**BOE-A-2024-10683**](./RD498_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
-- **Desarrollado por**: [**BOE-A-2025-2039**](./RD69_2025_desarrollan_elementos_integrantes_instrumentos_gestion_sistema.md)
-- **Desarrollado por**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](./RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- **Desarrollado por**: [**Resolucion BOC 44**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R30_10_2024_dictan_instrucciones_orientaciones_implantacion_desarrollo_grados.md)
-- **Desarrollado por**: [**Resolucion BOC 34**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_2.md)
-- **Desarrollado por**: [**Resolucion BOC 36**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_4.md)
-- **Desarrollado por**: [**Resolucion BOC 32**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R25_2_2026_niveles_ciclos_formativos_grado_medio_ciclos.md)
-- **Desarrollado por**: [**Resolucion BOC 27**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R10_12_2024_dictan_instrucciones_orientaciones_implantacion_desarrollo_oferta.md)
-- **Desarrollado por**: [**Resolucion BOC 39**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_7.md)
-- **Desarrollado por**: [**Resolucion BOC 38**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_6.md)
-- **Desarrollado por**: [**Resolucion BOC 47**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R21_2_2025_dictan_instrucciones_implantacion_itinerarios_formativos_formacion.md)
-- **Desarrollado por**: [**Resolucion BOC 108**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R24_2_2025_dictan_instrucciones_proceso_admision_alumnado_ciclos.md)
-- **Desarrollado por**: [**Resolucion BOC 31**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R21_4_2022_dictan_instrucciones_organizacion_funcionamiento_curso_especifico.md)
-- **Desarrollado por**: [**Resolucion BOC 46**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R9_6_2025_dictan_instrucciones_respecto_proceso_evaluacion_ciclos.md)
-- **Desarrollado por**: [**Resolucion BOC 134**](../../autonómica/canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
-- **Desarrollado por**: [**Resolucion BOC 42**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R26_11_2025_dictan_instrucciones_implantacion_desarrollo_oferta_dobles.md)
-- **Desarrollado por**: [**Resolucion BOC 35**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_3.md)
-- **Desarrollado por**: [**Resolucion BOC 37**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_5.md)
-- **Desarrollado por**: [**Resolucion BOC 33**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R25_2_2026_establece_distribucion_horaria_estructura_modular_grados.md)
-- **Desarrollado por**: [**Resolucion BOC 25**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
-- **Fundamentado en**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
-- **Fundamento de**: [**BOE-A-2022-16194**](../08_personal_docente/RD800_2022_regula_integracion_profesorado_cuerpo_extinguir_profesores.md)
-- **Fundamento de**: [**BOE-A-2023-9553**](../08_personal_docente/RD286_2023_regula_asignacion_materias_educacion_secundaria_obligatoria.md)
-- **Fundamento de**: [**BOE-A-2024-10684**](./RD499_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
-- **Fundamento de**: [**BOE-A-2024-10685**](./RD500_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
-- **Fundamento de**: [**BOE-A-2024-11613**](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md)
-- **Fundamento de**: [**BOE-A-2026-12038**](./RD452_2026_establece_ordenacion_ensenanzas_profesionales_artes_plasticas.md)
-- **Fundamento de**: [**Resolucion BOC 40**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R25_6_2026_dictan_instrucciones_organizacion_funcionamiento_cursos_acceso.md)
-- **Fundamento de**: [**Resolucion BOC 43**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R29_7_2025_comunidad_autonoma_canarias_celebrar_curso_escolar.md)
-- **Fundamento de**: [**Resolucion BOC 26**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R16_6_2026_ordena_publicacion_protocolo_general_actuacion_entre.md)
-- **Fundamento de**: [**Resolucion BOC 103**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R13_2_2026_dictan_instrucciones_proceso_admision_alumnado_ciclos.md)
-- **Fundamento de**: [**Resolucion BOC 102**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R13_2_2026_convoca_procedimiento_admision_alumnado_ciclos_formativos.md)
-- **Fundamento de**: [**Resolucion BOC 107**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R24_2_2025_convoca_procedimiento_admision_alumnado_ciclos_formativos.md)
-- **Fundamento de**: [**Resolucion BOC 29**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R2_7_2026_modifican_cuadros_horarios_establecidos_resoluciones_dictan.md)
+- **Desarrollado por**: **BOE-A-2024-10683**
+- **Desarrollado por**: **BOE-A-2025-2039**
+- **Desarrollado por**: **RD659_2023 Ordenacion General de la Formacion Profesional**
+- **Desarrollado por**: **Resolucion BOC 44**
+- **Desarrollado por**: **Resolucion BOC 34**
+- **Desarrollado por**: **Resolucion BOC 36**
+- **Desarrollado por**: **Resolucion BOC 32**
+- **Desarrollado por**: **Resolucion BOC 27**
+- **Desarrollado por**: **Resolucion BOC 39**
+- **Desarrollado por**: **Resolucion BOC 38**
+- **Desarrollado por**: **Resolucion BOC 47**
+- **Desarrollado por**: **Resolucion BOC 108**
+- **Desarrollado por**: **Resolucion BOC 31**
+- **Desarrollado por**: **Resolucion BOC 46**
+- **Desarrollado por**: **Resolucion BOC 134**
+- **Desarrollado por**: **Resolucion BOC 42**
+- **Desarrollado por**: **Resolucion BOC 35**
+- **Desarrollado por**: **Resolucion BOC 37**
+- **Desarrollado por**: **Resolucion BOC 33**
+- **Desarrollado por**: **Resolucion BOC 25**
+- **Fundamentado en**: **BOE-A-2002-12018**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **CE_1978 Constitucion Espanola**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamentado en**: **L40_2015 Regimen Juridico del Sector Publico**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**
+- **Fundamento de**: **BOE-A-2022-16194**
+- **Fundamento de**: **BOE-A-2023-9553**
+- **Fundamento de**: **BOE-A-2024-10684**
+- **Fundamento de**: **BOE-A-2024-10685**
+- **Fundamento de**: **BOE-A-2024-11613**
+- **Fundamento de**: **BOE-A-2026-12038**
+- **Fundamento de**: **Resolucion BOC 40**
+- **Fundamento de**: **Resolucion BOC 43**
+- **Fundamento de**: **Resolucion BOC 26**
+- **Fundamento de**: **Resolucion BOC 103**
+- **Fundamento de**: **Resolucion BOC 102**
+- **Fundamento de**: **Resolucion BOC 107**
+- **Fundamento de**: **Resolucion BOC 29**
 
 ### Fundamentos de Derecho
 
-- [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- [**Resolucion BOC 134**](../../autonómica/canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
-- [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
-- [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
-- [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **CE_1978 Constitucion Espanola**
+- **Resolucion BOC 134**
+- **L39_2015 Procedimiento Administrativo Comun**
+- **L40_2015 Regimen Juridico del Sector Publico**
+- **LO2_2006 Ley Organica de Educacion**
+- **LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**
+- **BOE-A-2002-12018**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Adicional quinta)
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Adicional quinta)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Adicional quinta)
-- **Modifica**: `norm-es-lo-3-2020` (D. Adicional quinta)
+### Relaciones Directas
+- **Cita**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Cita**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Cita**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Deroga**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
 - **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Modifica**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
 - **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Final primera) desde *(Título XI, D. Final primera. Modificación de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Final primera) desde *(Título XI, D. Final primera. Modificación de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Final primera) desde *(Título XI, D. Final primera. Modificación de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título XI, D. Final primera. Modificación de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título XI, D. Final primera. Modificación de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título XI, D. Final primera. Modificación de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Final segunda) desde *(Título XI, D. Final segunda. Modificación de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Final segunda) desde *(Título XI, D. Final segunda. Modificación de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Final segunda) desde *(Título XI, D. Final segunda. Modificación de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.)*
-- **Modifica**: `norm-es-lo-3-2020` (D. Final segunda) desde *(Título XI, D. Final segunda. Modificación de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título XI, D. Final segunda. Modificación de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título XI, D. Final segunda. Modificación de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título XI, D. Final segunda. Modificación de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.)*
-- **Modifica**: `norm-es-lo-3-2020` desde *(Título XI, D. Final segunda. Modificación de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.)*
-- **Deroga**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md) (D. Derogatoria única)
-- **Deroga**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md) desde *(Título XI, D. Derogatoria única. Derogación normativa.)*
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 6) desde *(Título II, Capítulo II. Tipología de ofertas y grados de formación., Art. 52)*
-- **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 6) desde *(Título II, Capítulo II. Tipología de ofertas y grados de formación., Art. 52)*
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 6) desde *(Título II, Capítulo II. Tipología de ofertas y grados de formación., Art. 52)*
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 95) desde *(Título XI, D. Adicional octava.)*
-- **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 95) desde *(Título XI, D. Adicional octava.)*
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 95) desde *(Título XI, D. Adicional octava.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, Art. 27) desde *(Título XI, D. Final sexta. Título competencial.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149) desde *(Título XI, D. Final sexta. Título competencial.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149) desde *(Título XI, D. Final octava. Desarrollo de la presente ley.)*
+- **Modifica**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
 - **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
 - **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Desarrollado por**: [**BOE-A-2024-10683**](./RD498_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
+- **Desarrollado por**: [**BOE-A-2025-2039**](./RD69_2025_desarrollan_elementos_integrantes_instrumentos_gestion_sistema.md)
+- **Desarrollado por**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](./RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
 - **Fundamento de**: [**BOE-A-2022-16194**](../08_personal_docente/RD800_2022_regula_integracion_profesorado_cuerpo_extinguir_profesores.md)
 - **Fundamento de**: [**BOE-A-2023-9553**](../08_personal_docente/RD286_2023_regula_asignacion_materias_educacion_secundaria_obligatoria.md)
 - **Fundamento de**: [**BOE-A-2024-10684**](./RD499_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
 - **Fundamento de**: [**BOE-A-2024-10685**](./RD500_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
 - **Fundamento de**: [**BOE-A-2024-11613**](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md)
 - **Fundamento de**: [**BOE-A-2026-12038**](./RD452_2026_establece_ordenacion_ensenanzas_profesionales_artes_plasticas.md)
-- **Cita a**: `norm-es-c-1978`
-- **Cita a**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título VII)
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Título VII)
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título VII)
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título VII)
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 129)
-- **Cita a**: `norm-es-c-1978` desde *(Título Preliminar, Art. 1)*
-- **Cita a**: `norm-es-c-1978` (Art. 27) desde *(Título Preliminar, Art. 4)*
-- **Cita a**: `norm-es-c-1978` (Art. 35) desde *(Título Preliminar, Art. 4)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título I, Capítulo II. Elementos integrantes del Sistema de Formación Profesional., Art. 13)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título I, Capítulo II. Elementos integrantes del Sistema de Formación Profesional., Art. 13)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título I, Capítulo II. Elementos integrantes del Sistema de Formación Profesional., Art. 13)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título II, Capítulo I. Aspectos generales, programación y ejecución de la oferta., Art. 23)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título II, Capítulo I. Aspectos generales, programación y ejecución de la oferta., Art. 23)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título II, Capítulo I. Aspectos generales, programación y ejecución de la oferta., Art. 23)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título II, Capítulo II. Tipología de ofertas y grados de formación., Art. 39)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título II, Capítulo II. Tipología de ofertas y grados de formación., Art. 39)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título II, Capítulo II. Tipología de ofertas y grados de formación., Art. 39)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título II, Capítulo II. Tipología de ofertas y grados de formación., Art. 44)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título II, Capítulo II. Tipología de ofertas y grados de formación., Art. 44)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título II, Capítulo II. Tipología de ofertas y grados de formación., Art. 44)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 41) desde *(Título II, Capítulo II. Tipología de ofertas y grados de formación., Art. 44)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 41) desde *(Título II, Capítulo II. Tipología de ofertas y grados de formación., Art. 44)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 41) desde *(Título II, Capítulo II. Tipología de ofertas y grados de formación., Art. 44)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 41) desde *(Título II, Capítulo II. Tipología de ofertas y grados de formación., Art. 46)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 41) desde *(Título II, Capítulo II. Tipología de ofertas y grados de formación., Art. 46)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 41) desde *(Título II, Capítulo II. Tipología de ofertas y grados de formación., Art. 46)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título II, Capítulo II. Tipología de ofertas y grados de formación., Art. 47)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título II, Capítulo II. Tipología de ofertas y grados de formación., Art. 47)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título II, Capítulo II. Tipología de ofertas y grados de formación., Art. 47)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 42) desde *(Título III, Capítulo III. Modalidades de la oferta de la formación profesional., Art. 68)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 42) desde *(Título III, Capítulo III. Modalidades de la oferta de la formación profesional., Art. 68)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 42) desde *(Título III, Capítulo III. Modalidades de la oferta de la formación profesional., Art. 68)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título IV, Capítulo I. Centros., Art. 79)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título IV, Capítulo I. Centros., Art. 79)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título IV, Capítulo I. Centros., Art. 79)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) desde *(Título IV, Capítulo I. Centros., Art. 79)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título V, Capítulo I. Profesorado y personal formador., Art. 85)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título V, Capítulo I. Profesorado y personal formador., Art. 85)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título V, Capítulo I. Profesorado y personal formador., Art. 85)*
-- **Cita a**: `norm-es-c-1978` desde *(Título VIII, Art. 104)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título X, Art. 110)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título X, Art. 110)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título X, Art. 110)*
-- **Cita a**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) desde *(Título XI, Art. 114)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 32) desde *(Título XI, D. Adicional tercera. Participación del Consejo Escolar del Estado en el Sistema de Formación Profesional.)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título XI, D. Transitoria cuarta. Profesorado de formación profesional del sistema educativo.)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título XI, D. Transitoria cuarta. Profesorado de formación profesional del sistema educativo.)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título XI, D. Transitoria cuarta. Profesorado de formación profesional del sistema educativo.)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Final tercera) desde *(Título XI, D. Final tercera. Ordenación de las enseñanzas de formación profesional de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Final tercera) desde *(Título XI, D. Final tercera. Ordenación de las enseñanzas de formación profesional de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Final tercera) desde *(Título XI, D. Final tercera. Ordenación de las enseñanzas de formación profesional de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título I, Capítulo V) desde *(Título XI, D. Final tercera. Ordenación de las enseñanzas de formación profesional de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título I, Capítulo V) desde *(Título XI, D. Final tercera. Ordenación de las enseñanzas de formación profesional de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título I, Capítulo V) desde *(Título XI, D. Final tercera. Ordenación de las enseñanzas de formación profesional de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.)*
+- **Fundamentos derecho**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Articulos**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Articulos**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Articulos**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
+- **Articulos**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
+- [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

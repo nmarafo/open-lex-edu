@@ -30,7 +30,12 @@ relaciones:
   - norma_id: norm-and-l17-2007
 fundamentos_derecho:
 - norma_id: norm-es-2001-7022
+categoria: 04_organizacion_escolar_y_funcionamiento
+fecha_promulgacion: '2002-03-30'
+comunidad_autonoma: Andalucía
+fuente_pdf_oficial: http://www.juntadeandalucia.es/boja/2002/37/3
 ---
+
 # DECRETO 115/2002, de 25 de marzo, por el que se regula la organización y el funcionamiento de la Inspección Educativa.
 
 ## Preámbulo
@@ -53,7 +58,7 @@ El artículo 27.8 de la Constitución dispone que los poderes
 públicos inspeccionarán y homologarán el sistema educativo
 para garantizar el cumplimiento de las Leyes.
 En cumplimiento de lo dispuesto en el artículo 55 de
-la [Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación Gene-
+la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación Gene-
 ral del Sistema Educativo, el Gobierno andaluz ordenó la ins-
 pección educativa en esta Comunidad Autónoma mediante
 Decreto 66/1993, de 11 de mayo, a la que ha venido prestando
@@ -709,7 +714,7 @@ cativa.
 2. De acuerdo con lo establecido en el artículo 15 del
 Real Decreto 2193/1995, de 28 de diciembre, estos concursos
 deberán atenerse a lo establecido en el apartado 4 de la dis-
-posición adicional novena de la [Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3
+posición adicional novena de la Ley Orgánica 1/1990, de 3
 de octubre, de Ordenación General del Sistema Educativo,
 a las disposiciones de la Ley 24/1994, de 12 de julio, por
 el que se establecen normas sobre concursos de provisión
@@ -877,3 +882,14 @@ y con cargo a la aplicación presupuestaria 01.01.32.01.00.
 la presente Resolución.
 Sevilla, 27 de febrero de 2002.- El Director General,
 Joaquín Dobladez Soriano.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+
+### Fundamentos de Derecho
+- [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)

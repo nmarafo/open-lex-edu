@@ -50,7 +50,6 @@ relaciones:
   - norma_id: norm-es-l-40-2015
     articulos_destino:
     - Art. 6
-  - norma_id: norm-can-d-114-2011
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-ce-1978
   cita:
@@ -76,7 +75,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-can-d-106-2009
   - norma_id: norm-can-d-81-2010
   - norma_id: norm-can-o-2013-10-09
@@ -96,13 +94,12 @@ fundamentos_derecho:
 - norma_id: norm-can-d-106-2009
 - norma_id: norm-can-d-81-2010
 - norma_id: norm-can-o-2013-10-09
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-can-o-2007-03-27
 - norma_id: norm-can-d-114-2011
 - norma_id: norm-can-o-2014-06-27
 - norma_id: norm-es-2015-8470
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2015-8222
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
@@ -113,7 +110,7 @@ fundamentos_derecho:
 
 El actual sistema educativo español reconoce que los padres, las madres o las personas representantes legales son los primeros responsables de la educación de sus hijos o menores tutelados, y tienen el derecho a elegir el tipo de educación y el centro para ellos. Esta aserción afecta al alumnado menor de edad no emancipado, sujeto a la patria potestad de los padres, las madres o personas representantes, que la ejercerán conjuntamente o por uno solo con el consentimiento expreso o tácito de la otra persona (artículo 156 del Código Civil). Si bien la patria potestad se ejercerá siempre en beneficio de los hijos con el deber de velar por ellos, educarlos y darles una formación integral, en los casos de separación, divorcio o ruptura de la convivencia en parejas de hecho, corresponde a los juzgados de familia determinar el alcance de la patria potestad, normalmente compartida entre ambos progenitores y, excepcionalmente, atribuida a una sola persona, privando a la otra de la misma mediante sentencia. En cambio, la guarda y custodia del menor de edad suele atribuirse, de forma tradicional, a uno de los progenitores, aunque en la actualidad están aumentando las decisiones judiciales que determinan el carácter compartido entre ambos progenitores, por lo que se habrá de estar a lo dictado por la Administración de justicia al respecto. Por ello, son los jueces quienes tienen la competencia para adoptar o modificar las medidas concernientes al alcance de la patria potestad, guarda y custodia, régimen de visitas ..., de los menores de edad, incorporando, si así lo estimasen; o las medidas o decisiones concernientes al ámbito educativo recogidas en la resolución judicial correspondiente (auto o sentencia). Aunque las situaciones de separación o divorcio no eximen a los padres, las madres o personas representantes de sus obligaciones para con sus hijos e hijas o menores tutelados, ni de la responsabilidad en su educación, de hecho, surgen cada vez más discrepancias entre ellos que revierten en los centros docentes al proyectarse asuntos de orden personal y privado en el ámbito educativo, lo que perjudica la organización, el funcionamiento, el clima escolar y la normalidad de la vida del centro, afectando, de manera especial, al alumnado que sufre ante estas discrepancias. En consecuencia, la actividad cotidiana de los centros docentes, en numerosas y frecuentes ocasiones, se resiente ante tales conflictos de pareja, por lo que los directores o directoras, cargos directivos, profesorado, servicio de orientación, o personal de administración y servicios, se encuentran con situaciones delicadas e imprevistas que les obliga a tomar decisiones en relación con el alumnado cuyos padres, madres o personas representantes
 
-legales están atravesando por diferentes situaciones familiares: procesos de separación, divorcio, ruptura de parejas de hecho, establecimiento o modificación de medidas judiciales paterno-filiales, denuncias, acusaciones de toda índole, etc. Esta realidad, cada vez más presente en los centros, traslada al personal docente y no docente la necesidad de intervenir en cuestiones que no pueden esperar hasta la resolución judicial de un conflicto familiar o, incluso, teniendo esta resolución no se sabe cómo llevarla a la práctica, sin lesionar el derecho de cada uno de los progenitores, y al mismo tiempo protegiendo el interés superior del menor, auténtica finalidad de esta norma, evitando que el alumnado sea víctima en el centro de las discrepancias o los enfrentamientos de sus progenitores, mediando o resolviendo el conflicto, al menos provisionalmente, con una actuación inmediata que garantice no solo el derecho a la educación, sino también los derechos y deberes de los progenitores, primeros responsables de la educación de sus hijos. Para ello, debe tenerse en cuenta la consecución de los fines hacia los que se orienta nuestro sistema educativo, definidos por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, como son el respeto de los derechos y libertades fundamentales, la prevención de conflictos y la resolución pacífica de los mismos. En la misma línea, se destaca la [Ley 6/2014](L6_2014_canaria_educacion_no_universitaria.md), de 25 de julio, Canaria de Educación no universitaria, que establece, entre sus principios rectores, la educación en y para la convivencia basada en el respeto, la solidaridad y la igualdad, la construcción de una cultura de paz dirigida a la prevención de los conflictos y su resolución mediante el diálogo, reconociendo a las familias, asimismo, su derecho a recibir información sobre sus hijos e hijas y a ser oídas en aquellas decisiones que afecten su evolución escolar y sus oportunidades educativas. Por su parte, la publicación de la [Ley Orgánica 8/2015](../../../estatal/01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md), de 22 de julio y la [Ley 26/2015](../../../estatal/01_marco_normativo_general_y_organico/L26_2015_modificacion_sistema_proteccion_infancia_adolescencia.md), de 28 de julio, ambas denominadas de modificación del sistema de protección a la infancia y a la adolescencia, introducen cambios jurídicos-procesales y sustantivos que refuerzan el derecho del menor a que su interés superior sea prioritario, siendo este un principio rector de la actuación de los poderes públicos, entre los que se encuentra la Administración educativa y los centros docentes públicos. En este sentido, se insiste que, si bien la regulación legal de las relaciones familiares no es una competencia administrativa sino judicial, ello no impide el deber de la Administración educativa de respetar y hacer cumplir las decisiones judiciales sobre el ejercicio de la patria potestad, guarda y custodia, régimen de visitas o recogida de los menores y demás pronunciamientos que incidan en el ámbito educativo, estableciendo para este fin unos criterios básicos de actuación. Para ello, la Administración educativa de Canarias en el desarrollo de sus competencias, a través de la presente Resolución, presenta cumplida respuesta a la demanda reiterada de las direcciones de los centros docentes y, en su caso de los padres, las madres o personas representantes legales del alumnado menor de edad separados, divorciados o que han cesado la convivencia de hecho, sobre la necesidad de establecer un marco de actuación para los centros docentes en lo que a la educación de sus hijos e hijas se refiere y que básicamente se centran en lo siguiente: la escolarización, los cambios de centro, la información, y la recogida y entrega del menor en horario escolar.
+legales están atravesando por diferentes situaciones familiares: procesos de separación, divorcio, ruptura de parejas de hecho, establecimiento o modificación de medidas judiciales paterno-filiales, denuncias, acusaciones de toda índole, etc. Esta realidad, cada vez más presente en los centros, traslada al personal docente y no docente la necesidad de intervenir en cuestiones que no pueden esperar hasta la resolución judicial de un conflicto familiar o, incluso, teniendo esta resolución no se sabe cómo llevarla a la práctica, sin lesionar el derecho de cada uno de los progenitores, y al mismo tiempo protegiendo el interés superior del menor, auténtica finalidad de esta norma, evitando que el alumnado sea víctima en el centro de las discrepancias o los enfrentamientos de sus progenitores, mediando o resolviendo el conflicto, al menos provisionalmente, con una actuación inmediata que garantice no solo el derecho a la educación, sino también los derechos y deberes de los progenitores, primeros responsables de la educación de sus hijos. Para ello, debe tenerse en cuenta la consecución de los fines hacia los que se orienta nuestro sistema educativo, definidos por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, como son el respeto de los derechos y libertades fundamentales, la prevención de conflictos y la resolución pacífica de los mismos. En la misma línea, se destaca la [Ley 6/2014](./L6_2014_canaria_educacion_no_universitaria.md), de 25 de julio, Canaria de Educación no universitaria, que establece, entre sus principios rectores, la educación en y para la convivencia basada en el respeto, la solidaridad y la igualdad, la construcción de una cultura de paz dirigida a la prevención de los conflictos y su resolución mediante el diálogo, reconociendo a las familias, asimismo, su derecho a recibir información sobre sus hijos e hijas y a ser oídas en aquellas decisiones que afecten su evolución escolar y sus oportunidades educativas. Por su parte, la publicación de la [Ley Orgánica 8/2015](../../../estatal/01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md), de 22 de julio y la [Ley 26/2015](../../../estatal/01_marco_normativo_general_y_organico/L26_2015_modificacion_sistema_proteccion_infancia_adolescencia.md), de 28 de julio, ambas denominadas de modificación del sistema de protección a la infancia y a la adolescencia, introducen cambios jurídicos-procesales y sustantivos que refuerzan el derecho del menor a que su interés superior sea prioritario, siendo este un principio rector de la actuación de los poderes públicos, entre los que se encuentra la Administración educativa y los centros docentes públicos. En este sentido, se insiste que, si bien la regulación legal de las relaciones familiares no es una competencia administrativa sino judicial, ello no impide el deber de la Administración educativa de respetar y hacer cumplir las decisiones judiciales sobre el ejercicio de la patria potestad, guarda y custodia, régimen de visitas o recogida de los menores y demás pronunciamientos que incidan en el ámbito educativo, estableciendo para este fin unos criterios básicos de actuación. Para ello, la Administración educativa de Canarias en el desarrollo de sus competencias, a través de la presente Resolución, presenta cumplida respuesta a la demanda reiterada de las direcciones de los centros docentes y, en su caso de los padres, las madres o personas representantes legales del alumnado menor de edad separados, divorciados o que han cesado la convivencia de hecho, sobre la necesidad de establecer un marco de actuación para los centros docentes en lo que a la educación de sus hijos e hijas se refiere y que básicamente se centran en lo siguiente: la escolarización, los cambios de centro, la información, y la recogida y entrega del menor en horario escolar.
 
 Estas instrucciones pretenden guiar, fundamentalmente, al personal de los centros docentes en su quehacer diario y también a las propias familias, proporcionando soluciones ya pautadas ante determinadas situaciones o favoreciendo que puedan alcanzar un acuerdo en lo que no esté previsto. En definitiva, se trata de extraer de la normativa existente el protocolo de actuación que deben seguir los centros educativos para abordar estos supuestos, a través de instrucciones dictadas de acuerdo con lo previsto en el artículo 6 de la [Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md), de 1 de octubre, de Régimen Jurídico del Sector Público. Partiendo de esta legislación básica, las presentes instrucciones especifican los criterios de interpretación y aplicación de la normativa educativa que incide sobre aquellas materias en las que, con más frecuencia, aparecen discrepancias entre los progenitores del alumno o de la alumna, y que se expone a continuación:
 1) Decreto 61/2007, de 26 de marzo, por el que se regula la admisión del alumnado de enseñanzas no universitarias en los centros docentes públicos y privados concertados de la Comunidad Autónoma de Canarias (BOC nº 67, de 3 de abril).
@@ -125,9 +122,9 @@ Estas instrucciones pretenden guiar, fundamentalmente, al personal de los centro
 7) Orden de 15 de marzo de 2017, por la que se modifica la [Orden de 27 de marzo de 2007](../05_alumnado_y_servicios_escolares/O27_3_2007_desarrolla_procedimiento_admision_alumnado_ensenanzas_no_universitarias.md), que desarrolla el procedimiento de admisión del alumnado en las enseñanzas no universitarias en los centros docentes públicos y privados concertados de la Comunidad Autónoma de Canarias (BOC nº 58, de 23 de marzo).
 8) [Orden de 9 de octubre de 2013](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md), por la que se desarrolla el [Decreto 81/2010](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md), de 8 de julio, por el que se aprueba el Reglamento Orgánico de los centros docentes públicos no universitarios de la Comunidad Autónoma de Canarias, en lo referente a su organización y funcionamiento (BOC nº 200, de 16 de octubre).
 
-Considerando todo lo expuesto anteriormente, consultadas la Inspección de Educación y las Direcciones Territoriales de Educación; y en uso de las atribuciones que me son propias, conforme al artículo 10 l [Decreto.
+Considerando todo lo expuesto anteriormente, consultadas la Inspección de Educación y las Direcciones Territoriales de Educación; y en uso de las atribuciones que me son propias, conforme al artículo 10 l Decreto.
 
-135/2016](D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md), de 10 de octubre, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación y Universidades (BOC nº 203, de 19 de octubre),
+135/2016, de 10 de octubre, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación y Universidades (BOC nº 203, de 19 de octubre),
 RESUELVO:
 Primero.- Aprobar las instrucciones para su aplicación en los centros docentes sostenidos con fondos públicos de enseñanzas no universitarias de la Comunidad Autónoma de Canarias, sobre la actuación con los padres, las madres, separados, divorciados, personas que hayan finalizado su convivencia, o representantes legales, respecto a la educación de sus hijos e hijas o tutelados, menores de edad, y especialmente ante situaciones de discrepancia o conflicto que inciden en el ámbito escolar; y que se recogen en el anexo de la presente Resolución.
 
@@ -438,59 +435,59 @@ SEGUNDO.- Que NO HA SIDO POSIBLE lograr una solución ante la discrepancia surgi
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](../04_organizacion_escolar_y_funcionamiento/D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
-- **Fundamentado en**: [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
-- **Fundamentado en**: [**Decreto BOC 135/2016**](./D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
-- **Fundamentado en**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](./L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2015-8222**](../../../estatal/01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
-- **Fundamentado en**: [**BOE-A-2015-8470**](../../../estatal/01_marco_normativo_general_y_organico/L26_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamento de**: [**Resolucion BOC 104**](../05_alumnado_y_servicios_escolares/R17_2_2025_escolarizacion_servicios_complementarios_dictan_instrucciones_especificas.md)
-- **Fundamento de**: [**Resolucion BOC 108**](../05_alumnado_y_servicios_escolares/R24_2_2025_dictan_instrucciones_proceso_admision_alumnado_ciclos.md)
-- **Fundamento de**: [**Resolucion BOC 103**](../05_alumnado_y_servicios_escolares/R13_2_2026_dictan_instrucciones_proceso_admision_alumnado_ciclos.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Desarrolla**: [**CE_1978 Constitucion Espanola**](../../../estatal/01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Fundamentado en**: **D106_2009 Funcion Directiva en Centros Docentes Publicos**
+- **Fundamentado en**: **D114_2011 Decreto de Convivencia Escolar**
+- **Fundamentado en**: **Decreto BOC 135/2016**
+- **Fundamentado en**: **D81_2010 Reglamento Organico de Centros (ROC)**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2015-8222**
+- **Fundamentado en**: **BOE-A-2015-8470**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **L40_2015 Regimen Juridico del Sector Publico**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamento de**: **Resolucion BOC 104**
+- **Fundamento de**: **Resolucion BOC 108**
+- **Fundamento de**: **Resolucion BOC 103**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
+- **Desarrolla**: **CE_1978 Constitucion Espanola**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](./L6_2014_canaria_educacion_no_universitaria.md)
-- [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](../04_organizacion_escolar_y_funcionamiento/D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
-- [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
-- [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
-- [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
-- [**BOE-A-2015-8222**](../../../estatal/01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
-- [**BOE-A-2015-8470**](../../../estatal/01_marco_normativo_general_y_organico/L26_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
-- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- [**Decreto BOC 135/2016**](./D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **D106_2009 Funcion Directiva en Centros Docentes Publicos**
+- **D81_2010 Reglamento Organico de Centros (ROC)**
+- **O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**
+- **D114_2011 Decreto de Convivencia Escolar**
+- **BOE-A-2015-8222**
+- **BOE-A-2015-8470**
+- **L40_2015 Regimen Juridico del Sector Publico**
+- **LO2_2006 Ley Organica de Educacion**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
+- **Decreto BOC 135/2016**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](../04_organizacion_escolar_y_funcionamiento/D106_2009_regula_funcion_directiva_centros_docentes_publicos.md) (Art. 6)
-- **Desarrolla**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) (Art. 6)
-- **Desarrolla**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md) (Art. 6)
-- **Desarrolla**: [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md) (Art. 6)
-- **Desarrolla**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Art. 6)
-- **Desarrolla**: [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Desarrolla**: [**CE_1978 Constitucion Espanola**](../../../estatal/01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+### Relaciones Directas
 - **Modifica**: [**L6_2014 Ley Canaria de Educacion**](./L6_2014_canaria_educacion_no_universitaria.md)
 - **Modifica**: [**BOE-A-2015-8470**](../../../estatal/01_marco_normativo_general_y_organico/L26_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
 - **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Modifica**: [**BOE-A-2015-8222**](../../../estatal/01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
 - **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Desarrolla**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](../04_organizacion_escolar_y_funcionamiento/D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
+- **Desarrolla**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- **Desarrolla**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- **Desarrolla**: [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
+- **Desarrolla**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**CE_1978 Constitucion Espanola**](../../../estatal/01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Cita**: [**D84_2024 ROC Consejeria de Educacion Canarias**](./D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
 - **Fundamentado en**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](../04_organizacion_escolar_y_funcionamiento/D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
 - **Fundamentado en**: [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
 - **Fundamentado en**: [**Decreto BOC 135/2016**](./D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
@@ -507,4 +504,31 @@ SEGUNDO.- Que NO HA SIDO POSIBLE lograr una solución ante la discrepancia surgi
 - **Fundamento de**: [**Resolucion BOC 104**](../05_alumnado_y_servicios_escolares/R17_2_2025_escolarizacion_servicios_complementarios_dictan_instrucciones_especificas.md)
 - **Fundamento de**: [**Resolucion BOC 108**](../05_alumnado_y_servicios_escolares/R24_2_2025_dictan_instrucciones_proceso_admision_alumnado_ciclos.md)
 - **Fundamento de**: [**Resolucion BOC 103**](../05_alumnado_y_servicios_escolares/R13_2_2026_dictan_instrucciones_proceso_admision_alumnado_ciclos.md)
-- **Cita a**: [**D84_2024 ROC Consejeria de Educacion Canarias**](./D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](./L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](../04_organizacion_escolar_y_funcionamiento/D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
+- **Articulos**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- **Articulos**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- **Articulos**: [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
+- **Articulos**: [**BOE-A-2015-8222**](../../../estatal/01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
+- **Articulos**: [**BOE-A-2015-8470**](../../../estatal/01_marco_normativo_general_y_organico/L26_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
+- **Articulos**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**Decreto BOC 135/2016**](./D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
+
+### Fundamentos de Derecho
+- [**L6_2014 Ley Canaria de Educacion**](./L6_2014_canaria_educacion_no_universitaria.md)
+- [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](../04_organizacion_escolar_y_funcionamiento/D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
+- [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**Orden Admisión 2007**](../05_alumnado_y_servicios_escolares/O27_3_2007_desarrolla_procedimiento_admision_alumnado_ensenanzas_no_universitarias.md)
+- [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
+- [**Orden Mediación Convivencia 2014**](../07_convivencia_bienestar_y_protocolos/O27_6_2014_regula_gestion_conflicto_convivencia_procedimiento_mediacion_centros_educativos.md)
+- [**BOE-A-2015-8470**](../../../estatal/01_marco_normativo_general_y_organico/L26_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**BOE-A-2015-8222**](../../../estatal/01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

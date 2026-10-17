@@ -28,8 +28,9 @@ tags:
 - madrid
 fundamentos_derecho:
 - norma_id: norm-mad-o-956-2017
+relaciones: {}
 ---
-# Orden 1641/2021, de 8 de junio, del Consejero de Educación y Juventud, por la que se modifica la [Orden 956/2017](./O956_2017_precios_privados_alimentacion_comedor_centros_publicos_madrid.md), de 30 de marzo, de la Consejería de Educación, Juventud y Deporte, por la que se fija la cuantía de los precios privados de alimentación mensual o comedor de los centros de la red pública de Educación Infantil de la Comunidad de Madrid a partir del curso 2017-2018
+# Orden 1641/2021, de 8 de junio, del Consejero de Educación y Juventud, por la que se modifica la Orden 956/2017, de 30 de marzo, de la Consejería de Educación, Juventud y Deporte, por la que se fija la cuantía de los precios privados de alimentación mensual o comedor de los centros de la red pública de Educación Infantil de la Comunidad de Madrid a partir del curso 2017-2018
 
 ## Preámbulo
 
@@ -68,7 +69,7 @@ de 12 noviembre, del Consejo de Gobierno, por el que se establece la estructura 
 de la Consejería de Educación y Juventud,
 DISPONGO:
 
-#### Artículo . #### Artículo . Primero
+Primero
 
 Modificación de la [Orden 956/2017](./O956_2017_precios_privados_alimentacion_comedor_centros_publicos_madrid.md), de 30 de marzo, de la Consejería de Educación,
 Juventud y Deporte, por la que se fija la cuantía de los precios privados de alimentación
@@ -106,3 +107,11 @@ Madrid, a 8 de junio de 2021.
 El Consejero de Educación y Juventud en funciones,
 ENRIQUE OSSORIO CRESPO
 (03/20.761/21)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**O956_2017 Precios Alimentacion y Comedor Escolar Centros Publicos Madrid**](./O956_2017_precios_privados_alimentacion_comedor_centros_publicos_madrid.md)
+

@@ -33,18 +33,12 @@ relaciones:
     - Art. 93
     disposiciones_destino:
     - D. Adicional segunda
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 93
-    disposiciones_destino:
-    - D. Adicional segunda
   fundamentado_en:
   - norma_id: norm-es-2001-7022
   - norma_id: norm-es-ce-1978
   fundamentos_derecho:
   - norma_id: norm-es-ce-1978
   articulos:
-  - norma_id: '27'
   - norma_id: norm-es-2001-7022
 fundamentos_derecho:
 - norma_id: norm-es-2001-7022
@@ -54,7 +48,7 @@ fundamentos_derecho:
 
 ## Preámbulo
 
-Con fecha 26 de febrero de 1999, y en aplicación de lo dispuesto en el Acuerdo entre el Estado español y la Santa Sede, sobre Enseñanza y Asuntos Culturales, de 3 de enero de 1979, así como en la disposición adicional segunda de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, modificada por el artículo 93 de la Ley 50/1998, de 30 de diciembre, de Medidas Fiscales, Administrativas y del Orden Social, se firmó el Convenio sobre el régimen económico-laboral de las personas que, no perteneciendo a los Cuerpos de Funcionarios Docentes, están encargadas de la enseñanza de la religión católica en los centros públicos de Educación Infantil, de Educación Primaria y de Educación Secundaria. A fin de dar efectividad al referido acuerdo procede la publicación del mismo.
+Con fecha 26 de febrero de 1999, y en aplicación de lo dispuesto en el Acuerdo entre el Estado español y la Santa Sede, sobre Enseñanza y Asuntos Culturales, de 3 de enero de 1979, así como en la disposición adicional segunda de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, modificada por el artículo 93 de la Ley 50/1998, de 30 de diciembre, de Medidas Fiscales, Administrativas y del Orden Social, se firmó el Convenio sobre el régimen económico-laboral de las personas que, no perteneciendo a los Cuerpos de Funcionarios Docentes, están encargadas de la enseñanza de la religión católica en los centros públicos de Educación Infantil, de Educación Primaria y de Educación Secundaria. A fin de dar efectividad al referido acuerdo procede la publicación del mismo.
 
 En su virtud, a propuesta de los Ministros de Justicia y de Educación y Cultura, dispongo:
 
@@ -70,7 +64,7 @@ Excmos. Sres. Ministros de Justicia y de Educación y Cultura.
 
 Convenio sobre el régimen económico-laboral de las personas que, no perteneciendo a los Cuerpos de Funcionarios Docentes, están encargadas de la enseñanza de la religión católica en los centros públicos de Educación Infantil, de Educación Primaria y de Educación Secundaria
 
-En el marco de la Constitución y de conformidad con lo previsto en el Acuerdo entre el Estado español y la Santa Sede sobre Enseñanza y Asuntos Culturales, de 3 de enero de 1979, así como en la disposición adicional segunda de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, modificada por el artículo 93 de la Ley 50/1998, de 30 de diciembre, de Medidas Fiscales, Administrativas y del Orden Social, se suscribe el presente Convenio que sustituye al celebrado el 20 de mayo de 1993 y tiene por objeto determinar el régimen económico-laboral de las personas que, no perteneciendo a los Cuerpos de funcionarios docentes, están encargadas de la enseñanza de la religión católica en los centros públicos de Educación Infantil, de Educación Primaria y de Educación Secundaria.
+En el marco de la Constitución y de conformidad con lo previsto en el Acuerdo entre el Estado español y la Santa Sede sobre Enseñanza y Asuntos Culturales, de 3 de enero de 1979, así como en la disposición adicional segunda de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, modificada por el artículo 93 de la Ley 50/1998, de 30 de diciembre, de Medidas Fiscales, Administrativas y del Orden Social, se suscribe el presente Convenio que sustituye al celebrado el 20 de mayo de 1993 y tiene por objeto determinar el régimen económico-laboral de las personas que, no perteneciendo a los Cuerpos de funcionarios docentes, están encargadas de la enseñanza de la religión católica en los centros públicos de Educación Infantil, de Educación Primaria y de Educación Secundaria.
 
 A tal fin, los Ministros de Justicia y de Educación y Cultura, en representación del Gobierno, y el Presidente de la Conferencia Episcopal Española, debidamente autorizado por la Santa Sede, firman el siguiente Convenio, de acuerdo con las siguientes cláusulas:
 
@@ -102,7 +96,7 @@ A los efectos anteriores serán consideradas personas competentes para la enseñ
 
 #### Sexta.
 
-En el caso de los profesores de religión católica de Educación Infantil y de Educación Primaria, pendientes aún de que se les aplique la equiparación económica a la retribución por hora de clase impartida por los profesores interinos del nivel correspondiente, se procederá a dicha equiparación retributiva, de conformidad con lo dispuesto en el Acuerdo entre el Estado español y la Santa Sede sobre Enseñanza y Asuntos Culturales, de 3 de enero de 1979; la disposición adicional segunda de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, modificada por el artículo 93 de la Ley 50/1998, de 30 de diciembre, de Medidas Fiscales, Administrativas y del Orden Social; y en todo caso, con respeto a las sentencias firmes recaídas sobre esta cuestión. Los profesores de religión católica de Educación Secundaria, manteniendo la actual equiparación de su retribución con la del profesorado interino correspondiente, pasarán a prestar su actividad en régimen de contratación laboral de acuerdo con lo previsto en el apartado 2 de la cláusula anterior.
+En el caso de los profesores de religión católica de Educación Infantil y de Educación Primaria, pendientes aún de que se les aplique la equiparación económica a la retribución por hora de clase impartida por los profesores interinos del nivel correspondiente, se procederá a dicha equiparación retributiva, de conformidad con lo dispuesto en el Acuerdo entre el Estado español y la Santa Sede sobre Enseñanza y Asuntos Culturales, de 3 de enero de 1979; la disposición adicional segunda de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, modificada por el artículo 93 de la Ley 50/1998, de 30 de diciembre, de Medidas Fiscales, Administrativas y del Orden Social; y en todo caso, con respeto a las sentencias firmes recaídas sobre esta cuestión. Los profesores de religión católica de Educación Secundaria, manteniendo la actual equiparación de su retribución con la del profesorado interino correspondiente, pasarán a prestar su actividad en régimen de contratación laboral de acuerdo con lo previsto en el apartado 2 de la cláusula anterior.
 
 #### Séptima.
 
@@ -122,20 +116,26 @@ El presente Convenio deroga y sustituye al suscrito por las mismas partes con fe
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Fundamentado en**: **BOE-A-2001-7022**
+- **Fundamentado en**: **CE_1978 Constitucion Espanola**
 
 ### Fundamentos de Derecho
 
-- [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **CE_1978 Constitucion Espanola**
+- **BOE-A-2001-7022**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Modifica**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) (Art. 93, D. Adicional segunda)
-- **Modifica**: `norm-es-c-1978` (Art. 93, D. Adicional segunda)
+### Relaciones Directas
+- **Modifica**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
 - **Fundamentado en**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
 - **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Fundamentos derecho**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Articulos**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+
+### Fundamentos de Derecho
+- [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- [**BOE-A-1993-23257**](./RD850_1993_aprueban_temarios_han_regir_procedimientos_ingreso.md)
+

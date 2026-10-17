@@ -17,6 +17,11 @@ fuente_pdf_oficial: http://www.juntadeandalucia.es/boja/2002/52/d1.pdf
 clasificacion:
   categoria_canonica: 05_alumnado_y_servicios_escolares
   subcategoria: Servicios escolares y complementarios
+relaciones: {}
+fundamentos_derecho: []
+categoria: 05_alumnado_y_servicios_escolares
+fecha_promulgacion: '2002-05-04'
+comunidad_autonoma: Andalucía
 ---
 
 # DECRETO 137/2002, de 30 de abril, de apoyo a las familias andaluzas.

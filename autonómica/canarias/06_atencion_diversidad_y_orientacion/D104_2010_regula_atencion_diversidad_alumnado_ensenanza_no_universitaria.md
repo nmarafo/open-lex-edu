@@ -12,7 +12,7 @@ fecha_disposicion: '2010-07-29'
 fecha_publicacion: '2010-08-06'
 boletin: BOC
 numero_boletin: '154'
-estado: Vigente
+estado: Derogada
 redaccion: original
 fuente_oficial: https://sede.gobiernodecanarias.org/boc/boc-a-2010-154-4580.pdf
 clasificacion:
@@ -25,10 +25,12 @@ tags:
 - orientacion
 - canarias
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+- norma_id: norm-can-d-201-2008
+derogada_por: Decreto 25/2018, de 26 de febrero (norm-can-d-25-2018)
+relaciones: {}
 ---
 # Decreto 104/2010, de 29 de julio, por el que se regula la atención a la diversidad del alumnado en el ámbito de la enseñanza no universitaria de Canarias.
 
@@ -54,13 +56,13 @@ BOC-A-2010-154-4580.
             Firma electrónica-Descargar
 
 
-Este Decreto encuentra su fundamento en el reconocimiento y aceptación de las diferentes necesidades educativas que presenta la diversidad de escolares en las aulas y en el ajuste de las respuestas a las posibilidades y capacidades de cada escolar. Se sustenta, como expone la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación (LOE), en la atención a la diversidad, que se establece como principio fundamental que debe regir toda la enseñanza básica, con el objetivo de proporcionar a todo el alumnado una educación adecuada a sus características y necesidades. El presente Decreto regula la atención a la diversidad del alumnado y, especialmente, la atención de quienes presentan necesidades específicas de apoyo educativo contempladas en los artículos 71 a 79 de la LOE.
+Este Decreto encuentra su fundamento en el reconocimiento y aceptación de las diferentes necesidades educativas que presenta la diversidad de escolares en las aulas y en el ajuste de las respuestas a las posibilidades y capacidades de cada escolar. Se sustenta, como expone la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE), en la atención a la diversidad, que se establece como principio fundamental que debe regir toda la enseñanza básica, con el objetivo de proporcionar a todo el alumnado una educación adecuada a sus características y necesidades. El presente Decreto regula la atención a la diversidad del alumnado y, especialmente, la atención de quienes presentan necesidades específicas de apoyo educativo contempladas en los artículos 71 a 79 de la LOE.
 
 La diversidad constituye una realidad en los centros educativos que ha de ser atendida por todo el profesorado. La adecuada respuesta educativa a todo el alumnado se concibe a partir del principio de inclusión, entendiendo que únicamente de ese modo se garantiza su desarrollo, se favorece la equidad y se contribuye a una mayor cohesión social. La atención a la diversidad es una necesidad que abarca a todas las etapas educativas y a todo el alumnado. Es decir, se trata de contemplar la diversidad de los escolares como principio y no como una disposición que corresponde a las necesidades de un grupo reducido de alumnado. De este modo, las medidas y acciones para la atención a las necesidades específicas de apoyo educativo deben ajustarse, entre otros, a los principios de normalización de servicios, de flexibilidad en la respuesta educativa, de prevención en las actuaciones desde edades más tempranas y de atención personalizada.
 
 Es preciso iniciar y regular la detección precoz para conseguir que el alumnado de los primeros niveles con estas características sean estimulados de manera adecuada en la familia y en la escuela, optimizando así el desarrollo de sus competencias básicas, evitando que sus dificultades o condiciones iniciales, de no ser atendidas tempranamente, restrinjan la eficacia de la respuesta educativa y limiten su crecimiento como personas. Además, parece también necesario precisar y definir los conceptos de cada una de las discapacidades, dificultades, trastornos u otras características personales que generan las necesidades específicas de apoyo educativo, con el objetivo de facilitar la identificación de este alumnado con un lenguaje común y proporcionar así la determinación de las necesidades educativas que den lugar a una respuesta educativa más ajustada a sus singularidades.
 
-En el ámbito autonómico los desarrollos normativos que regulan la ordenación y el currículo de las distintas etapas educativas, reconocen la atención a la diversidad como uno de los principios fundamentales en la intervención educativa. Así, el Decreto 201/2008, de 30 de septiembre, por el que se establecen los contenidos educativos y los requisitos de los centros que imparten el primer ciclo de Educación Infantil en la Comunidad Autónoma de Canarias.
+En el ámbito autonómico los desarrollos normativos que regulan la ordenación y el currículo de las distintas etapas educativas, reconocen la atención a la diversidad como uno de los principios fundamentales en la intervención educativa. Así, el [Decreto 201/2008](../03_ordenacion_curricular_y_ensenanzas/D201_2008_contenidos_educativos_requisitos_centros_primer_ciclo_educacion_infantil.md), de 30 de septiembre, por el que se establecen los contenidos educativos y los requisitos de los centros que imparten el primer ciclo de Educación Infantil en la Comunidad Autónoma de Canarias.
 
 Del mismo modo, se establecen pautas para las distintas etapas educativas en el Decreto 183/2008, de 29 de julio, por el que se establece la ordenación y el currículo del segundo ciclo de la Educación Infantil, el Decreto 126/2007, de 24 de mayo, por el que se establece la ordenación y el currículo de la Educación Primaria, el Decreto 127/2007, de 24 de mayo, por el que se establece la ordenación y el currículo de la Educación Secundaria Obligatoria. Finalmente el Decreto 187/2008, de 2 de septiembre, por el que se establece la ordenación del Bachillerato en la Comunidad Autónoma de Canarias, dedica las disposiciones adicionales cuarta y quinta al alumnado con altas capacidades intelectuales y al alumnado con necesidades educativas especiales respectivamente.
 
@@ -391,3 +393,14 @@ LA CONSEJERA DE EDUCACIÓN,
 UNIVERSIDADES, CULTURA Y DEPORTES,
 
 Milagros Luis Brito.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**D201/2008**](../03_ordenacion_curricular_y_ensenanzas/D201_2008_contenidos_educativos_requisitos_centros_primer_ciclo_educacion_infantil.md)
+

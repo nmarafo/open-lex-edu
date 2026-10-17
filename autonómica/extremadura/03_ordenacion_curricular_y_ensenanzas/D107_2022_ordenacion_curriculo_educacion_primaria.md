@@ -23,18 +23,15 @@ tags:
 - currículo
 - LOMLOE
 - Educación Primaria
-relaciones:
-  desarrolla:
-  - norma_id: norm-es-lo2-2006
-    titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-    descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos
-      de la etapa
+relaciones: {}
 fundamentos_derecho:
-- norma_id: norm-es-lo2-2006
-  titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-  descripcion: Marco orgánico estatal de las enseñanzas mínimas
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-es-rd-157-2022
+- norma_id: norm-ext-d-128-2021
+- norma_id: norm-ext-l-4-2011
 ---
-
 # Decreto 107/2022, de 28 de julio, por el que se establecen la ordenación y el currículo de la Educación Primaria para la Comunidad Autónoma de Extremadura
 
 DECRETO 107/2022, DE 28 DE JULIO, POR EL QUE SE ESTABLECEN LA
@@ -148,7 +145,7 @@ competencia de desarrollo normativo y ejecución en materia de educación, en to
 extensión, niveles, grados, modalidades y especialidades, sin perjuicio de lo dispuesto
 en los artículos 27 y 149.1.30 de la Constitución española y las leyes orgánicas que lo
 desarrollen.
-El artículo 6.1 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, en su redacción
+El artículo 6.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en su redacción
 dada por la Ley Orgánica 3/2020, de 29 de diciembre, define el currículo como el
 conjunto de objetivos, competencias, contenidos, métodos pedagógicos y criterios de
 evaluación de cada una de las enseñanzas reguladas en la citada Ley. El currículo irá
@@ -170,7 +167,7 @@ antes mencionados. Finalmente, corresponderá a los propios centros desarrollar 
 completar, en su caso, el currículo de las diferentes etapas y ciclos en el uso de su
 autonomía tal como se recoge en la propia ley.
 En consecuencia, se fija por el Gobierno la ordenación y enseñanzas mínimas
-correspondientes a la Educación Primaria mediante el Real Decreto 157/2022, de 1 de
+correspondientes a la Educación Primaria mediante el [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de
 marzo, por el que se establecen la ordenación y las enseñanzas mínimas de la
 Educación Primaria.
 En dicho Real Decreto se establecen los objetivos, fines y principios generales y
@@ -253,7 +250,7 @@ segunda lengua extranjera en este currículo, con especial atención al Portugu�
 Otro aspecto prioritario establecido en el Título IV, Capítulo III, de la citada Ley de
 Educación de Extremadura, es el relacionado con las Tecnologías de la Información y
 la Comunicación, cuya importancia en relación con el currículo es igualmente reconocida
-en el Real Decreto 157/2022, de 1 de marzo, al incluir entre los objetivos generales de
+en el [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo, al incluir entre los objetivos generales de
 la etapa, en su artículo 7, letra i) lo siguiente: “Desarrollar las competencias tecnológicas
 básicas e iniciarse en su utilización, para el aprendizaje, desarrollando un espíritu crítico
 ante su funcionamiento y los mensajes que reciben y elaboran”.
@@ -299,8 +296,8 @@ PRINCIPIOS GENERALES
 
 1. El objeto del presente decreto es establecer la ordenación y el currículo para la
 Educación Primaria en Extremadura, de acuerdo con lo dispuesto en el artículo 6 y en
-el capítulo II del título I de la Ley Orgánica 2/2006, de 3 de mayo, de Educación y en el
-Real Decreto 157/2022, de 1 de marzo, por el que se establecen la ordenación y las
+el capítulo II del título I de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación y en el
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo, por el que se establecen la ordenación y las
 enseñanzas mínimas de la Educación Primaria.
 2. Este decreto será de aplicación en todos los centros docentes que impartan las
 enseñanzas de Educación Primaria en la Comunidad Autónoma de Extremadura.
@@ -402,8 +399,8 @@ reflexión, la responsabilidad y el respeto por las diferencias.
 solo como apoyo y se priorizarán la comprensión, la expresión y la interacción oral.
 ### Artículo 6. Objetivos.
 
-De conformidad con el artículo 17 de la Ley Orgánica 2/2006, de 3 de mayo, de
-Educación, y del artículo 7 del Real Decreto 157/2022, de 1 de marzo, la Educación
+De conformidad con el artículo 17 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de
+Educación, y del artículo 7 del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo, la Educación
 Primaria contribuirá a desarrollar en los niños y niñas las capacidades que les permitan:
 a) Conocer y apreciar los valores y las normas de convivencia, aprender a obrar de
 
@@ -507,9 +504,9 @@ concreción que formará parte del proyecto educativo.
 currículo, ajustándolo a las características del entorno social, económico, natural y
 cultural del alumnado del centro, así como las relaciones con agentes educativos,
 sociales, económicos y culturales. Esta concreción curricular formará parte del proyecto
-educativo, tal y como se establece en el artículo 121.1 de la Ley Orgánica 2/2006, de 3
+educativo, tal y como se establece en el artículo 121.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3
 de mayo, de Educación.
-2. De conformidad con el artículo 141 de la Ley 4/2011, de 7 de marzo, de Educación
+2. De conformidad con el artículo 141 de la [Ley 4/2011](../01_marco_normativo_general_y_organico/L4_2011_educacion_extremadura.md), de 7 de marzo, de Educación
 de Extremadura, el proyecto educativo en cuanto instrumento básico en el que se
 concreta la autonomía pedagógica de los centros, establecerá las prioridades, los
 valores y objetivos necesarios para alcanzar una educación de calidad.
@@ -584,7 +581,7 @@ deporte.
 Ordenación de la Educación Primaria
 ### Artículo 12. Organización de la etapa.
 
-1. De conformidad con el artículo 18 de la Ley Orgánica 2/2006, de 3 de mayo, de
+1. De conformidad con el artículo 18 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de
 Educación, la etapa de Educación Primaria comprende tres ciclos de dos años
 académicos cada uno y se organiza en áreas que tendrán un carácter global e
 integrador.
@@ -634,7 +631,7 @@ presente decreto. En este caso, procurarán que a lo largo de la etapa el alumna
 adquiera la terminología propia de las áreas en ambas lenguas.
 2. Los centros sostenidos con fondos públicos que impartan una parte de las áreas del
 currículo en lenguas extranjeras aplicarán, en todo caso, los criterios para la admisión
-del alumnado establecidos en el Decreto 128/2021, de 17 de noviembre por el que se
+del alumnado establecidos en el [Decreto 128/2021](../05_alumnado_y_servicios_escolares/D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17 de noviembre por el que se
 regula la admisión del alumnado de Educación Infantil, Educación Primaria, Educación
 
 Secundaria Obligatoria y Bachillerato en centros docentes sostenidos con fondos
@@ -674,7 +671,7 @@ tutoriza y mantendrá una relación permanente con la familia, a fin de facilita
 de los derechosde padres, madres o tutores legales a estar informados sobre el
 progreso del aprendizaje e integración socio-educativa de sus hijos e hijas y a ser oídos
 en aquellas decisiones que afectan a la orientación educativa de los mismos, según se
-establece en el artículo 4.1. d) y g) de la Ley Orgánica 8/1985, de 3 de julio, reguladora
+establece en el artículo 4.1. d) y g) de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora
 del Derecho a la Educación.
 7. Con el fin de que los padres, madres y tutores legales puedan ejercer el derecho al
 que hace mención el apartado anterior, los centros fijarán una hora para garantizarlo,
@@ -742,7 +739,7 @@ oportunos para prevenir, detectar e intervenir ante las dificultades de aprendiz
 alumnado y llevará a cabo actuaciones para facilitar a los centros su puesta en práctica.
 ### Artículo 17. Alumnado con necesidad específica de apoyo educativo.
 
-1. De acuerdo con lo establecido en el artículo 71 de la Ley Orgánica 2/2006, de 3 de
+1. De acuerdo con lo establecido en el artículo 71 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de
 mayo, de Educación, son alumnos y alumnas que requieran una atención educativa
 diferente a la ordinaria, por presentar necesidades educativas especiales, por retraso
 madurativo, por trastornos del desarrollo del lenguaje y la comunicación, por trastornos
@@ -889,7 +886,7 @@ será responsabilidad de la Consejería competente en materia de educación, ten
 carácter informativo, formativo y orientador para los centros, para el profesorado, para
 el alumnado y sus familias o tutores legales y para el conjunto de la comunidad
 educativa. Estas evaluaciones, de carácter censal, tendrán como marco de referencia
-el establecido en el artículo 144.1 de la Ley Orgánica 2/2006, de 3 de mayo, de
+el establecido en el artículo 144.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de
 Educación.
 ### Artículo 25. Documentos oficiales de evaluación.
 
@@ -907,7 +904,7 @@ correspondiente.
 4. Con carácter general, el resultado de la evaluación se expresará en los siguientes
 niveles: Insuficiente (IN) para las calificaciones negativas; Suficiente (SU), Bien (BI),
 Notable (NT) o Sobresaliente (SB) para las calificaciones positivas.
-5. De acuerdo con lo establecido en el artículo 30 del Real decreto 157/2022 de 1 de
+5. De acuerdo con lo establecido en el artículo 30 del [Real decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md) de 1 de
 marzo por el que se establece la ordenación y las enseñanzas mínimas de la Educación
 
 Primaria, la Consejería competente en materia de educación regulará los
@@ -923,7 +920,7 @@ Tendrán, además, derecho a conocer las decisiones relativas a su evaluación y
 promoción, así como al acceso a los documentos oficiales de su evaluación y a las
 pruebas y documentos de las evaluaciones que se les realicen, en la parte referida al
 alumno o alumna de que se trate, sin perjuicio del respeto a las garantías establecidas
-en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y
+en la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos Personales y
 garantía de los derechos digitales, y demás normativa aplicable en materia de protección
 de datos de carácter personal.
 2. Para favorecer y garantizar el efectivo cumplimiento del derecho que asiste al
@@ -939,7 +936,7 @@ Autonomía de los centros
 
 1. La Consejería con competencias en materia de educación facilitará a los centros el
 ejercicio de su autonomía pedagógica, de organización y de gestión, en los términos
-recogidos en la Ley Orgánica 2/2006, de 3 de mayo de Educación y en las normas que
+recogidos en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo de Educación y en las normas que
 la desarrollen.
 2. Los centros docentes desarrollarán y complementarán el currículo, adaptándolo,
 cuando sea necesario, a las características de los alumnos y de las alumnas y a su
@@ -979,7 +976,7 @@ establecerán mecanismos para favorecer la coordinación entre las diferentes et
 ## Disposición adicional única. Enseñanzas de religión.
 
 1. Las enseñanzas de religión se incluirán en la Educación Primaria de acuerdo con lo
-establecido en la disposición adicional segunda de la Ley Orgánica 2/2006, de 3 de
+establecido en la disposición adicional segunda de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de
 mayo, de Educación.
 2. La Consejería competente en materia de educación garantizará que, al inicio del
 curso, las madres, padres o tutores legales de los alumnos y las alumnas puedan
@@ -21314,3 +21311,16 @@ Recreos
 TOTAL
 Los centros educativos, dentro de su autonomía pedagógica, establecerán una
 distribución equitativa por cursos, que respete un equilibrio entre los cursos del ciclo.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**RD157_2022 Ensenanzas Minimas de Educacion Primaria**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
+- [**D128_2021 Admision del Alumnado**](../05_alumnado_y_servicios_escolares/D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md)
+- [**L4_2011 Ley de Educacion de Extremadura**](../01_marco_normativo_general_y_organico/L4_2011_educacion_extremadura.md)
+

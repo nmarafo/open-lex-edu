@@ -23,7 +23,12 @@ clasificacion:
   subcategoria: Protocolos de convivencia y protección
 fundamentos_derecho:
 - norma_id: norm-and-d19-2007
+relaciones: {}
+categoria: 07_convivencia_bienestar_y_protocolos
+fecha_promulgacion: '2007-11-14'
+comunidad_autonoma: Andalucía
 ---
+
 # Resolución de 26 de septiembre de 2007, de la Dirección General de Participación y Solidaridad en la Educación, por la que se acuerda dar publicidad a los protocolos de actuación que deben seguir los centros educativos ante supuestos de acoso escolar, agresión hacia el Profesorado o el Personal de Administración y Servicios o maltrato infantil.
 
 ## Preámbulo
@@ -897,3 +902,10 @@ formación que fuera necesaria. De volver a detectarse
 una situación de maltrato, volvería a iniciarse el proce-
 so, siempre en este caso notificándolo a las autoridades 
 competentes.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [Decreto 19/2007, de 23 de enero, por el que se adoptan medidas para la promoción de la ...](./D19_2007_promocion_cultura_paz_mejora_convivencia_centros_andalucia.md)

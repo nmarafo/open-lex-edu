@@ -1,5 +1,5 @@
 ---
-id: norm-and-o-30-5-2023-bachillerato
+id: norm-and-o-30-5-2023-bac
 codigo_sintetizado: O30_5_2023 Desarrollo Curriculo Evaluacion Bachillerato Andalucia
 titulo: Orden de 30 de mayo de 2023, por la que se desarrolla el currículo correspondiente
   a la etapa de Bachillerato en la Comunidad Autónoma de Andalucía, se regulan determinados
@@ -45,16 +45,21 @@ fundamentos_derecho:
 - norma_id: norm-and-o-30-5-2023-primaria
 - norma_id: norm-and-d301-2009
 - norma_id: norm-and-o15-1-2021-atencion-diversidad-orientacion-educativa-andalucia
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-rd-1834-2008
 - norma_id: norm-es-2010-11426
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-rd-243-2022
 - norma_id: norm-es-2010-12201
+deroga:
+- norm-and-o-15-12-2008
+categoria: 03_ordenacion_curricular_y_ensenanzas
+fecha_promulgacion: '2023-06-02'
+comunidad_autonoma: Andalucía
 ---
-# [Orden de 30 de mayo de 2023](./O30_5_2023_desarrollo_curriculo_evaluacion_eso_andalucia.md), por la que se desarrolla el currículo correspondiente a la etapa de Bachillerato en la Comunidad Autónoma de Andalucía, se regulan determinados aspectos de la atención a la diversidad y a las diferencias individuales y se establece la ordenación de la evaluación del proceso de aprendizaje del alumnado.
+
+# Orden de 30 de mayo de 2023, por la que se desarrolla el currículo correspondiente a la etapa de Bachillerato en la Comunidad Autónoma de Andalucía, se regulan determinados aspectos de la atención a la diversidad y a las diferencias individuales y se establece la ordenación de la evaluación del proceso de aprendizaje del alumnado.
 
 ## Preámbulo
 
@@ -1603,7 +1608,7 @@ habrá de publicarse en el Boletín Oficial de la Junta de Andalucía.
 Estado al amparo del artículo 149.1.30.ª de la Constitución Española, recogidas en los 
 artículos: 32.4 de «Principios generales», 34.1, 34.4 y 34.6 de «Organización general del 
 bachillerato», 36.1 y 36.2 de «Evaluación y promoción», 37.1, 37.2, 37.3 y 37.4 de «Título 
-de Bachiller» y 75.2 de «Inclusión educativa, social y laboral», de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), 
+de Bachiller» y 75.2 de «Inclusión educativa, social y laboral», de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), 
 de 3 de mayo.
 2. El contenido de los artículos 4.1, 4.5, 5.2, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8, 6.9, 6.10, 7.3, 
 7.4, 7.5, 7.6, 7.7, 7.8, 7.9, 7.10, 10.1, 10.2, 10.4, 12.1, 12.2, 12.6, 13.7, 18.1, 18.2, 19.1, 19.8, 
@@ -18933,7 +18938,26 @@ técnicas y herramientas.
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)**](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
-- **Desarrolla**: [**LO2_2006 Ley Orgánica de Educación**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 
+### Fundamentos de Derecho
+- [Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía.](../01_marco_normativo_general_y_organico/L12_2007_promocion_igualdad_genero_andalucia.md)
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [Decreto 103/2023, de 9 de mayo, por el que se establece la ordenación y el currículo de...](./D103_2023_ordenacion_curriculo_bachillerato_andalucia.md)
+- [**O30_5_2023 Desarrollo Curriculo Evaluacion Eso Andalucia**](./O30_5_2023_desarrollo_curriculo_evaluacion_eso_andalucia.md)
+- [**O30_5_2023 Desarrollo Curriculo Evaluacion Infantil Andalucia**](./O30_5_2023_desarrollo_curriculo_evaluacion_infantil_andalucia.md)
+- [**O30_5_2023 Desarrollo Curriculo Evaluacion Primaria Andalucia**](./O30_5_2023_desarrollo_curriculo_evaluacion_primaria_andalucia.md)
+- [Decreto 301/2009, de 14 de julio, por el que se regula el calendario y la jornada escol...](../04_organizacion_escolar_y_funcionamiento/D301_2009_regulacion_calendario_jornada_escolar_andalucia.md)
+- [Orden de 15 de enero de 2021, por la que se desarrolla el currículo correspondiente a l...](../06_atencion_diversidad_y_orientacion/O15_1_2021_atencion_diversidad_orientacion_educativa_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**](../../../estatal/02_gestion_y_administracion_centros/RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md)
+- [**BOE-A-2010-11426**](../../../estatal/02_gestion_y_administracion_centros/RD860_2010_regulan_condiciones_formacion_inicial_profesorado_centros.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

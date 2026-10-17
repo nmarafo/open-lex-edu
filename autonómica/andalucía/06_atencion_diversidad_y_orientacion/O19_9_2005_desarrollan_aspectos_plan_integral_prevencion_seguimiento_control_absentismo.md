@@ -30,15 +30,18 @@ tags:
 - andalucia
 relaciones:
   fundamentado_en:
-  - norm-and-l-9-1999
-  - norm-es-lo-2-2006
+  - norma_id: norm-es-lo-2-2006
 fundamentos_derecho:
 - norma_id: norm-and-d-155-1997
 - norma_id: norm-and-d-167-2003
 - norma_id: norm-and-l9-1999-solidaridad-en-la-educacion-andalucia
 - norma_id: norm-es-1985-5392
 - norma_id: norm-es-lo-8-1985
+categoria: 06_atencion_diversidad_y_orientacion
+fecha_promulgacion: '2005-10-17'
+comunidad_autonoma: Andalucía
 ---
+
 # Orden de 19 de septiembre de 2005, por la que se desarrollan determinados aspectos del Plan Integral para la Prevención, Seguimiento y Control del Absentismo Escolar (BOJA n.º 202, de 17 de octubre de 2005).
 
 ## Preámbulo
@@ -1322,6 +1325,12 @@ y a petición del interesado ante esta Dirección General, los
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**Ley 9/1999 de Solidaridad en la Educación de Andalucía**](L9_1999_solidaridad_en_la_educacion_andalucia.md)
-- **Fundamentado en**: [**LO2_2006 Ley Orgánica de Educación**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+### Relaciones Directas
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**D155_1997 Regulacion Escuelas Infantiles Andalucía**](../02_gestion_y_administracion_centros/D155_1997_regulacion_centros_especificos_educacion_infantil_andalucia.md)
+- [DECRETO 167/2003, de 17 de junio, por el que se establece la ordenación de la atención ...](./D167_2003_atencion_alumnado_necesidades_educativas_especiales_andalucia.md)
+- [LEY 9/1999, de 18 de noviembre, de Solidaridad en la Educación.](./L9_1999_solidaridad_en_la_educacion_andalucia.md)
+- [**BOE-A-1985-5392**](../../../estatal/02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)

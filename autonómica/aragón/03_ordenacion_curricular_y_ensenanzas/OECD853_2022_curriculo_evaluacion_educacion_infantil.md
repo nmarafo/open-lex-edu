@@ -24,18 +24,13 @@ tags:
 - currículo
 - LOMLOE
 - Educación Infantil
-relaciones:
-  desarrolla:
-  - norma_id: norm-es-lo2-2006
-    titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-    descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos
-      de la etapa
+relaciones: {}
 fundamentos_derecho:
-- norma_id: norm-es-lo2-2006
-  titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-  descripcion: Marco orgánico estatal de las enseñanzas mínimas
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-1-2004
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-rd-95-2022
 ---
-
 # Orden ECD/853/2022, de 13 de junio, por la que se aprueban el currículo y las características de la evaluación de la Educación Infantil y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón
 
 17/06/2022
@@ -65,7 +60,7 @@ cumplimiento efectivo de los derechos de la infancia según lo establecido en la
 sobre los Derechos del Niño de Naciones Unidas, la inclusión educativa y la aplicación de los
 principios del Diseño Universal para el Aprendizaje. En el marco general de esta renovación
 la nueva redacción de la norma modifica, en concreto, la ordenación de la Educación Infantil.
-El Real Decreto 95/2022, de 1 de febrero, por el que se establece la ordenación y las en­
+El [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1 de febrero, por el que se establece la ordenación y las en­
 señanzas mínimas de la Educación Infantil, desarrolla las modificaciones anteriormente seña­
 ladas. En la norma la Educación Infantil es entendida como una etapa educativa única, con
 identidad propia y organizada en dos ciclos que responden ambos a una misma intenciona­
@@ -77,7 +72,7 @@ definen nuevos elementos curriculares como las competencias específicas, los sa
 sicos y las situaciones de aprendizaje en las diferentes áreas de conocimiento. El citado Real
 Decreto tiene carácter básico y según el calendario de implantación contemplado en su dis­
 posición final tercera su contenido se implantará en el curso escolar 2022-2023.
-El Real Decreto 95/2022, de 1 de febrero, deroga el Real Decreto 1630/2006, de 29 de
+El [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1 de febrero, deroga el Real Decreto 1630/2006, de 29 de
 diciembre, por el que se establecen las enseñanzas mínimas del segundo ciclo de Educación
 Infantil, en el que se basa el actual desarrollo curricular autonómico de la etapa de Educación
 Infantil a través de la Orden de 28 de marzo de 2008, del Departamento de Educación, Cul­
@@ -88,7 +83,7 @@ en Educación Infantil en los centros docentes de la Comunidad Autónoma de Arag
 En cumplimiento de nuestro Estatuto de Autonomía y en aplicación del ámbito de compe­
 tencias autonómico, esta Orden desarrolla el nuevo marco normativo de la Comunidad Autó­
 noma de Aragón relativo a la ordenación curricular y la evaluación de la etapa de Educación
-Infantil para adecuarse al citado Real Decreto 95/2022, de 1 de febrero.
+Infantil para adecuarse al citado [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1 de febrero.
 Esta Orden desarrolla los objetivos, fines y principios generales de la ordenación acadé­
 mica en esta etapa educativa, así como los principios pedagógicos básicos que deben regir
 la práctica educativa. Además, se contextualiza el desarrollo normativo a la realidad de la
@@ -133,7 +128,7 @@ modalidades lingüísticas propias de la Comunidad Autónoma de Aragón a travé
 especial relevancia el desarrollo de las competencias comunicativas en lenguas extran­
 jeras, por lo que se promoverá el inicio del aprendizaje de una lengua extranjera.
 Para la elaboración y tramitación de esta orden han sido tenidos en cuenta los principios
-de buena regulación previstos en el artículo 129, de la Ley 39/2015, de 1 de octubre, del
+de buena regulación previstos en el artículo 129, de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del
 Procedimiento Administrativo Común de las Administraciones Públicas, y en el artículo 39
 del texto refundido de la Ley del Presidente o Presidenta y del Gobierno de Aragón, apro­
 bado mediante el Decreto Legislativo 1/2022, de 6 de abril, del Gobierno de Aragón. En
@@ -178,7 +173,7 @@ Disposiciones generales
 2. Esta Orden será de aplicación en todos los centros docentes en los que se imparta el
 primero, el segundo o ambos ciclos de Educación Infantil.
 3. El currículo de las diferentes áreas de conocimiento, que se inserta como anexo a esta
-Orden, constituye el desarrollo de lo dispuesto en el Real Decreto 95/2022, de 1 de febrero,
+Orden, constituye el desarrollo de lo dispuesto en el [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1 de febrero,
 por el que se establece la ordenación y las enseñanzas mínimas de la Educación Infantil.
 ### Artículo 2. Fines.
 
@@ -319,7 +314,7 @@ clave y las competencias específicas y cuyo diseño involucra el aprendizaje de
 rentes saberes básicos asociados a una o varias áreas de conocimiento.
 ### Artículo 8. Objetivos generales de la etapa.
 
-1. Como establece el Real Decreto 95/2022, de 1 de febrero, la Educación Infantil contri­
+1. Como establece el [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1 de febrero, la Educación Infantil contri­
 buirá a desarrollar en los niños y las niñas las capacidades que les permitan:
 a)	 Conocer su propio cuerpo y el de las otras personas, así como sus posibilidades de
 acción y aprender a respetar las diferencias.
@@ -431,7 +426,7 @@ que ayuden a establecer relaciones entre todos los elementos que las conforman.
 ### Artículo 11. Competencias, criterios de evaluación, saberes básicos y situaciones de
 
 aprendizaje.
-1. Como señala el anexo I del Real Decreto 95/2022, de 1 de febrero, en el anexo I de esta
+1. Como señala el anexo I del [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1 de febrero, en el anexo I de esta
 Orden se establecen las competencias clave de la etapa.
 2. En el anexo II de esta Orden se fijan las competencias específicas de cada área de
 conocimiento, que serán comunes para los dos ciclos de la etapa, así como los criterios de
@@ -965,7 +960,7 @@ lares que se vayan a utilizar en cada curso. Tales materiales deberán adaptarse
 establecido y al concretado en el propio centro.
 2. Los materiales curriculares adoptados deberán reflejar y fomentar el respeto a los prin­
 cipios, valores, libertades, derechos y deberes constitucionales, así como los principios y va­
-lores establecidos en la Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección
+lores establecidos en la [Ley Orgánica 1/2004](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre, de Medidas de Protección
 Integral contra la Violencia de Género.
 3. Los materiales curriculares adoptados no podrán ser sustituidos por otros durante un
 período mínimo de tres años. Con carácter excepcional, previo informe de la Inspección edu­
@@ -989,7 +984,7 @@ establecido en esta Orden a las necesidades y características de su alumnado.
 ## Disposición adicional novena. Enseñanzas de religión.
 
 1. Las enseñanzas de religión se incluirán en el segundo ciclo de la Educación Infantil de
-acuerdo con lo establecido en la disposición adicional segunda de la Ley Orgánica 2/2006, de
+acuerdo con lo establecido en la disposición adicional segunda de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de
 3 de mayo, de Educación.
 2. Los centros garantizarán que, al inicio de curso, los padres, madres, tutores o tutoras
 del alumnado puedan manifestar su voluntad de que estos reciban o no reciban enseñanzas
@@ -1049,7 +1044,7 @@ Competencias clave de la Educación Infantil
 La etapa de Educación Infantil supone el inicio del proceso de adquisición de las competencias clave para el
 aprendizaje permanente que aparecen recogidas en la Recomendación del Consejo de la Unión Europea de 22
 de mayo de 2018 y han sido adaptadas al contexto escolar, así como a los principios y fines del sistema
-educativo establecidos en la Ley Orgánica 2/2006, de 3 de mayo, de Educación. Dichas competencias son las
+educativo establecidos en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. Dichas competencias son las
 siguientes:
 
 Competencia en comunicación lingüística (CCL)
@@ -1088,7 +1083,7 @@ estructural y funcional de las competencias clave, en la que sus tres dimensione
 conocimientos; la instrumental o destrezas, y la actitudinal o actitudes— se integran en acciones concretas
 para resolver de manera eficaz una tarea significativa y contextualizada orientada al desarrollo integral de
 niños y niñas, respondiendo así al objetivo establecido para la etapa en la Ley Orgánica 3/2020, de 29 de
-diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 Con este mismo objetivo, entre las competencias se han incorporado destrezas esenciales como el
 pensamiento crítico, la resolución de problemas, el trabajo en equipo, las destrezas de comunicación y
 negociación, las destrezas analíticas, la creatividad o las destrezas interculturales. Estas facilitan a niños y niñas
@@ -5207,3 +5202,14 @@ VºBº del/de la Director/a
 Sello del Centro
 Fdo.: ______________________
 Fdo.: ________________________
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**RD95_2022 Ensenanzas Minimas de Educacion Infantil**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md)
+

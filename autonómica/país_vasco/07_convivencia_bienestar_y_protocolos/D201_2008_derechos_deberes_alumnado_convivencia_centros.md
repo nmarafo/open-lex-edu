@@ -24,8 +24,14 @@ tags:
 - convivencia escolar
 - disciplina escolar
 - país vasco
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-1999-23750
+- norma_id: norm-es-2008-979
+- norma_id: norm-es-lo-1-1996
+- norma_id: norm-es-lo-5-2000
+- norma_id: norm-pva-l10-1982
 ---
-
 ## Preámbulo
 
 Decreto 201/2008, de 2 de diciembre, sobre derechos y deberes de los alumnos y alumnas en los centros docentes no universitarios de la Comunidad Autónoma del País Vasco.
@@ -203,7 +209,7 @@ las familias.
 Tampoco hay que olvidar que, en algunas ocasiones, 
 las conductas de los alumnos o alumnas pueden revestir 
 mayor gravedad, hasta tal punto que, en caso de mayoría de edad, podrían constituir delitos o faltas sancionables en el ámbito penal. Pero, incluso en estos casos, la 
-actuación del centro docente debe mantener su carácter educativo. Independientemente de que, en cumplimiento de lo dispuesto por la Ley Orgánica 5/2000, de 
+actuación del centro docente debe mantener su carácter educativo. Independientemente de que, en cumplimiento de lo dispuesto por la [Ley Orgánica 5/2000](../../../estatal/01_marco_normativo_general_y_organico/LO5_2000_reguladora_responsabilidad_penal_menores.md), de 
 12 de enero, reguladora de la responsabilidad penal de 
 los menores, se dé traslado al Ministerio Fiscal de los 
 hechos o, en el caso de los mayores de edad, se denuncie 
@@ -729,7 +735,7 @@ los artículos anteriores, así como de todos aquellos que
 a los alumnos y alumnas les reconocen las Leyes, y los 
 Tratados Internacionales. Serán objeto de protección 
 especial, en el caso de alumnos y alumnas menores de 
-edad, los que les reconoce la Ley Orgánica 1/1996, de 
+edad, los que les reconoce la [Ley Orgánica 1/1996](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md), de 
 15 de enero, de Protección Jurídica del Menor y la Ley 
 3/2005, de 18 de febrero, de Atención y Protección a la 
 Infancia y la Adolescencia, primando, como principio 
@@ -2160,7 +2166,7 @@ presente Decreto de sus padres, madres o representantes
 legales, así como las notificaciones e informaciones que 
 se les envíen, se realizarán en la Lengua Oficial elegida 
 por los mismos de acuerdo con los artículos 5 y 6 de la 
-Ley 10/1982, de 24 de noviembre, básica de normalización del uso del euskera.
+[Ley 10/1982](../03_ordenacion_curricular_y_ensenanzas/L10_1982_normalizacion_uso_euskera_ensenanza.md), de 24 de noviembre, básica de normalización del uso del euskera.
 
 Sexta.– Salvo aquellos casos en que una resolución 
 judicial atribuya a uno sólo de los cónyuges la patria 
@@ -2180,8 +2186,8 @@ las familias de los alumnos y alumnas.
 
 Octava.– Durante el tiempo en que la documentación generada en los procedimientos regulados en este 
 Decreto sea conservada, su tratamiento estará sometido 
-a lo que se dispone en Ley Orgánica 15/1999, de 13 de 
-diciembre, de Protección de Datos de Carácter Personal, así como en el Real Decreto 1720/2007, de 21 de 
+a lo que se dispone en [Ley Orgánica 15/1999](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md), de 13 de 
+diciembre, de Protección de Datos de Carácter Personal, así como en el [Real Decreto 1720/2007](../../../estatal/02_gestion_y_administracion_centros/LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md), de 21 de 
 diciembre, por el que se aprueba el reglamento de desarrollo de dicha Ley y, en lo que se refiere a los centros 
 docentes públicos, en el Decreto 308/2005, de 18 de 
 octubre, por el que se desarrolla la Ley 2/2004, de 25 de 
@@ -2232,3 +2238,15 @@ JUAN JOSÉ IBARRETXE MARKUARTU.
 
 El Consejero de Educación, Universidades e Investigación,
 JOSÉ ANTONIO CAMPOS GRANADOS.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- [**BOE-A-2008-979**](../../../estatal/02_gestion_y_administracion_centros/LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md)
+- [**LO1_1996 Proteccion Juridica del Menor**](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+- [**LO5_2000 Responsabilidad Penal de los Menores**](../../../estatal/01_marco_normativo_general_y_organico/LO5_2000_reguladora_responsabilidad_penal_menores.md)
+- [**L 10/1982**](../03_ordenacion_curricular_y_ensenanzas/L10_1982_normalizacion_uso_euskera_ensenanza.md)
+

@@ -22,14 +22,15 @@ tags:
 - politica linguistica
 - centros educativos
 - valencia
-relaciones:
-  fundamentado_en:
-  - norma_id: norm-es-constitucion-1978
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-2024-11613
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-8-1985
 ---
-
 ## Preámbulo
 
-Ley 1/2024, de 27 de junio, por la que se regula la libertad educativa.
+[Ley 1/2024](../../../estatal/03_ordenacion_curricular_y_ensenanzas/L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md), de 27 de junio, por la que se regula la libertad educativa.
 
 ### Texto consolidado : «Última actualización, publicada el 28/06/2024»
 
@@ -43,7 +44,7 @@ La Ley Orgánica 5/1982, de 1 de julio , de Estatuto de Autonomía de la Comunit
 
 El artículo 3 de la Constitución Española establece que el castellano es la lengua española oficial del Estado. Todos los españoles tienen el deber de conocerla y el derecho a usarla. Las demás lenguas españolas serán también oficiales en las respectivas comunidades autónomas de acuerdo con sus estatutos. A su vez, el artículo 27 de nuestra Carta Magna reconoce el derecho a la educación.
 
-En el ámbito educativo, la Ley Orgánica 2/2006, de 3 de mayo , de educación, dispone que la lengua cooficial constituye una asignatura propia en las enseñanzas de Educación Primaria, Educación Secundaria Obligatoria, Bachillerato y ciclos formativos de Grado Básico. También establece en su disposición adicional trigésima octava, que las administraciones educativas garantizarán el derecho del alumnado a recibir enseñanzas en castellano y en las demás lenguas cooficiales en sus respectivos territorios, de conformidad con la Constitución Española , los estatutos de autonomía y la normativa aplicable.
+En el ámbito educativo, la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , de educación, dispone que la lengua cooficial constituye una asignatura propia en las enseñanzas de Educación Primaria, Educación Secundaria Obligatoria, Bachillerato y ciclos formativos de Grado Básico. También establece en su disposición adicional trigésima octava, que las administraciones educativas garantizarán el derecho del alumnado a recibir enseñanzas en castellano y en las demás lenguas cooficiales en sus respectivos territorios, de conformidad con la Constitución Española , los estatutos de autonomía y la normativa aplicable.
 
 Las previsiones estatutarias acerca de los criterios de aplicación del valenciano en la enseñanza, los territorios de predominio de cada lengua cooficial y las excepciones en cuanto a la enseñanza del valenciano se encuentran regulados en la Ley 4/1983, de 23 de noviembre , de uso y enseñanza del valenciano. Los artículos 35 y 36 de la citada ley, regulan, respectivamente, los términos municipales que se declaran, respectivamente, de predominio lingüístico valenciano y castellano. En lo relativo a la aplicación del valenciano en la enseñanza, el artículo 18 dispone que la incorporación del valenciano a la enseñanza en todos los niveles educativos es obligatoria, y que el valenciano y el castellano son lenguas obligatorias en los planes de enseñanza de los niveles no universitarios, con la salvedad que en los territorios castellanoparlantes que se relacionan en el título quinto, esta incorporación se llevará a cabo de forma progresiva, atendiendo a su particular situación sociolingüística. En relación con dichos territorios, el artículo 24.2 establece que el Consell de la Generalitat Valenciana introducirá progresivamente la enseñanza del valenciano en los territorios de predominio lingüístico castellano, sin perjuicio de que los padres o tutores residentes en dichas zonas puedan obtener la exención de la enseñanza del valenciano para sus hijos o tutelados, cuando así lo soliciten al formalizar su inscripción. Por otra parte, el artículo 19 de la citada ley dispone que se tenderá, en la medida de las posibilidades organizativas de los centros, a que todos los escolares reciban las primeras enseñanzas en su lengua habitual, valenciano o castellano. No obstante, y sin perjuicio de las excepciones reguladas en el artículo 24, al final de los ciclos en que se declara obligatoria la incorporación del valenciano a la enseñanza, y cualesquiera que hubiera sido la lengua habitual al iniciar los mismos, los alumnos han de estar capacitados para utilizar, oralmente y por escrito, el valenciano en igualdad con el castellano.
 
@@ -91,9 +92,9 @@ Finalmente, el título IV regula el uso de las lenguas cooficiales en los centro
 
 El objeto de la presente ley es regular la libertad de elección de lengua y el uso de las lenguas cooficiales en los centros docentes no universitarios de la Comunitat Valenciana.
 
-1. La presente ley se aplicará en los centros docentes públicos y privados concertados de la Comunitat Valenciana que impartan enseñanzas no universitarias reguladas por la Ley Orgánica 2/2006, de 3 de mayo , de educación.
+1. La presente ley se aplicará en los centros docentes públicos y privados concertados de la Comunitat Valenciana que impartan enseñanzas no universitarias reguladas por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , de educación.
 
-2. Los centros privados no concertados podrán acogerse a lo que dispone esta ley, en virtud de la autonomía que les confiere el artículo 25 de la Ley Orgánica 8/1985, de 3 de julio , reguladora del derecho a la educación.
+2. Los centros privados no concertados podrán acogerse a lo que dispone esta ley, en virtud de la autonomía que les confiere el artículo 25 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio , reguladora del derecho a la educación.
 
 1. Asignatura lingüística: área, materia, ámbito o módulo, que tiene como finalidad fundamental el aprendizaje de una lengua cooficial concreta ya sea el valenciano o el castellano, o bien el aprendizaje de una lengua extranjera determinada, de manera que dicha asignatura debe impartirse en la lengua correspondiente, objeto de aprendizaje.
 
@@ -315,7 +316,7 @@ Desde la entrada en vigor de la presente ley:
 
 En aquellos niveles del segundo ciclo de Educación Infantil, de Educación Primaria y de Educación Secundaria Obligatoria en que el alumnado continúe escolarizado en el mismo centro, o bien en un centro diferente al cual se encuentre adscrito, sin necesidad de participar en el procedimiento de admisión, los representantes legales del alumnado podrán elegir la lengua base mediante un procedimiento de consulta a los mismos, en los términos que establezca la conselleria competente en materia de educación.
 
-Lo establecido en el artículo 16 de esta ley, relativo a la certificación de niveles de referencia de valenciano, producirá efectos para todo el alumnado que hubiese finalizado las correspondientes etapas educativas a partir de la ordenación académica regulada por la Ley orgánica 2/2006, de 3 de mayo , de educación, o bien con una ordenación académica posterior. En consecuencia, dichos efectos serán:
+Lo establecido en el artículo 16 de esta ley, relativo a la certificación de niveles de referencia de valenciano, producirá efectos para todo el alumnado que hubiese finalizado las correspondientes etapas educativas a partir de la ordenación académica regulada por la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , de educación, o bien con una ordenación académica posterior. En consecuencia, dichos efectos serán:
 
 1. En educación primaria, el alumnado que hubiese finalizado la etapa a partir del curso escolar 2009-2010, inclusive.
 
@@ -388,3 +389,13 @@ Zona de predominio lingüístico castellano
 Zona de predominio lingüístico valenciano
 
 *En ESO, el porcentaje se puede ver reducido para el alumnado que curse la materia optativa Segunda Lengua Extranjera.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-2024-11613**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+

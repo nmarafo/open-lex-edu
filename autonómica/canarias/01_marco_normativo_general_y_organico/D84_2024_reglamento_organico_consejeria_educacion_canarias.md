@@ -44,23 +44,7 @@ relaciones:
     - D. Adicional primera
     - D. Adicional segunda
     - D. Final primera
-  - norma_id: norm-can-d-123-2023
-    articulos_destino:
-    - Art. 27
-    - Art. 129
-    - Art. 66
-    disposiciones_destino:
-    - D. Final cuarta
-    - D. Adicional primera
   - norma_id: norm-can-l-14-1990
-    articulos_destino:
-    - Art. 27
-    - Art. 129
-    - Art. 66
-    disposiciones_destino:
-    - D. Final cuarta
-    - D. Adicional primera
-  - norma_id: norm-can-l-4-2023
     articulos_destino:
     - Art. 27
     - Art. 129
@@ -76,16 +60,6 @@ relaciones:
     disposiciones_destino:
     - D. Final cuarta
     - D. Adicional primera
-  - norma_id: norm-can-d-123-2023
-    articulos_origen:
-    - D. Final cuarta. Modificación del Decreto 123/2023, de 17 de julio, por el.
-    disposiciones_destino:
-    - D. Final cuarta
-  - norma_id: norm-can-d-123-2023
-    articulos_origen:
-    - D. Final cuarta. Modificación del Decreto 123/2023, de 17 de julio, por el.
-    disposiciones_destino:
-    - D. Adicional primera
   cita:
   - norma_id: norm-can-d-123-2023
     articulos_origen:
@@ -95,13 +69,6 @@ relaciones:
   - norma_id: norm-es-2010-4518
     articulos_origen:
     - D. Final segunda. del citado Decreto 123/2023, de 17 de julio.
-  - norma_id: norm-can-d-123-2023
-    articulos_origen:
-    - D. Final segunda. del citado Decreto 123/2023, de 17 de julio.
-    articulos_destino:
-    - Art. 31
-    disposiciones_destino:
-    - D. Final segunda
   - norma_id: norm-can-l-4-2023
     articulos_origen:
     - D. Final segunda. del citado Decreto 123/2023, de 17 de julio.
@@ -137,84 +104,6 @@ relaciones:
     - Art. 32
     - Art. 69
     - Art. 3
-  - norma_id: norm-can-d-212-1991
-    capitulo_origen: Capítulo III. Órganos superiores de la consejería.
-    seccion_origen: Sección 1. ª
-    articulos_origen:
-    - Art. 8
-    articulos_destino:
-    - Art. 11
-    - Art. 20
-  - norma_id: norm-can-d-212-1991
-    capitulo_origen: Capítulo III. Órganos superiores de la consejería.
-    seccion_origen: Sección 2. ª
-    articulos_origen:
-    - Art. 9
-    articulos_destino:
-    - Art. 11
-    - Art. 20
-  - norma_id: norm-can-d-212-1991
-    capitulo_origen: Capítulo III. Órganos superiores de la consejería.
-    seccion_origen: Sección 3. ª
-    articulos_origen:
-    - Art. 10
-    articulos_destino:
-    - Art. 11
-    - Art. 20
-  - norma_id: norm-can-d-212-1991
-    capitulo_origen: Capítulo III. Órganos superiores de la consejería.
-    seccion_origen: Sección 4. ª
-    articulos_origen:
-    - Art. 11
-  - norma_id: norm-can-d-212-1991
-    capitulo_origen: Capítulo III. Órganos superiores de la consejería.
-    seccion_origen: Sección 5. ª
-    articulos_origen:
-    - Art. 16
-  - norma_id: norm-can-d-212-1991
-    capitulo_origen: Capítulo III. Órganos superiores de la consejería.
-    seccion_origen: Sección 6. ª
-    articulos_origen:
-    - Art. 17
-  - norma_id: norm-can-d-212-1991
-    capitulo_origen: Capítulo III. Órganos superiores de la consejería.
-    seccion_origen: Sección 7. ª
-    articulos_origen:
-    - Art. 18
-  - norma_id: norm-can-d-212-1991
-    capitulo_origen: Capítulo III. Órganos superiores de la consejería.
-    seccion_origen: Sección 8. ª
-    articulos_origen:
-    - Art. 19
-  - norma_id: norm-can-d-212-1991
-    capitulo_origen: Capítulo III. Órganos superiores de la consejería.
-    seccion_origen: Sección 9. ª
-    articulos_origen:
-    - Art. 20
-  - norma_id: norm-can-d-212-1991
-    capitulo_origen: Capítulo III. Órganos superiores de la consejería.
-    seccion_origen: Sección 10. ª
-    articulos_origen:
-    - Art. 21
-  - norma_id: norm-can-d-212-1991
-    capitulo_origen: Capítulo III. Órganos superiores de la consejería.
-    seccion_origen: Sección 11. ª
-    articulos_origen:
-    - Art. 22
-  - norma_id: norm-can-d-212-1991
-    capitulo_origen: Capítulo III. Órganos superiores de la consejería.
-    seccion_origen: Sección 12. ª
-    articulos_origen:
-    - Art. 23
-  - norma_id: norm-can-d-212-1991
-    capitulo_origen: Capítulo IV. Direcciones territoriales de educación.
-    articulos_origen:
-    - Art. 26
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo VII. Órganos colegiados.
-    seccion_origen: Sección 1. ª
-    articulos_origen:
-    - Art. 30
   - norma_id: norm-es-l-40-2015
     capitulo_origen: Capítulo VII. Órganos colegiados.
     seccion_origen: Sección 1. ª
@@ -223,19 +112,6 @@ relaciones:
     articulos_destino:
     - Art. 17
     - Art. 18
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo VII. Órganos colegiados.
-    seccion_origen: Sección 1. ª
-    articulos_origen:
-    - Art. 30
-    articulos_destino:
-    - Art. 17
-    - Art. 18
-  - norma_id: norm-es-2010-4518
-    capitulo_origen: Capítulo VII. Órganos colegiados.
-    seccion_origen: Sección 1. ª
-    articulos_origen:
-    - Art. 30
   desarrolla:
   - norma_id: norm-can-res-boc-2024-230-25
     articulos_origen:
@@ -260,24 +136,17 @@ relaciones:
     articulos_destino:
     - Art. 29
     - Art. 58
-  - norma_id: norm-can-l-4-2023
-    capitulo_origen: Capítulo III. Órganos superiores de la consejería.
-    seccion_origen: Sección 3. ª
-    articulos_origen:
-    - Art. 10
   fundamentado_en:
   - norma_id: norm-can-l-6-2014
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-l-39-2015
   - norma_id: norm-es-l-40-2015
 fundamentos_derecho:
-- norma_id: norm-and-dl2-2021-procedimientos-admision-alumnado-centros-docentes-andalucia
 - norma_id: norm-can-d-123-2023
 - norma_id: norm-can-d-212-1991
 - norma_id: norm-can-l-14-1990
 - norma_id: norm-can-l-4-2023
 - norma_id: norm-can-res-boc-2024-230-25
-- norma_id: norm-mad-l4-2023
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
 - norma_id: norm-es-l-9-2017
@@ -296,13 +165,13 @@ El Decreto 41/2023, de 14 de julio, del Presidente, por el que se determinan las
 
 y Funcionamiento del Consejo Canario de Formación Profesional, aprobado por Decreto 143/2008, de 1 de julio. La modificación de los mencionados Decretos corresponde al Gobierno, toda vez que de conformidad con lo previsto en el artículo 27.4 de la [Ley 14/1990](./L14_1990_regimen_juridico_administraciones_publicas_canarias.md), de 26 de julio, de Régimen Jurídico de las Administraciones Públicas de Canarias, le compete la creación, organización y funcionamiento de órganos colegiados de la Administración Pública autonómica a los que se atribuyan competencias decisorias, de propuesta o informes preceptivos, así como de seguimiento o control de órganos administrativos, por lo que ha de entenderse que respecto de las modificaciones que se introduzcan en tales decretos corresponderá igualmente al Gobierno. A su vez, a través de la disposición final cuarta del presente Decreto se incluye la modificación de la disposición adicional primera del [Decreto 123/2023](./D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md), de 17 de julio, por el que se determina la estructura orgánica y las sedes de las Consejerías del Gobierno de Canarias, por una parte, en relación con la supresión de la Dirección General de Formación Profesional y Educación de Adultos, al objeto de atribuir sus competencias en materia de educación de personas adultas a la Dirección General de Ordenación de las Enseñanzas, Inclusión e Innovación, y las restantes a la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial, y, por otra parte, en lo concerniente a la supresión de la Dirección General de Ordenación, Innovación y Calidad, cuyas competencias son asumidas por la Dirección General de Ordenación de las Enseñanzas, Inclusión e Innovación, excepto las relativas a la formación y perfeccionamiento del profesorado, que se atribuyen a la Dirección General de Personal y Formación del Profesorado. De conformidad con lo previsto en el artículo 27.3 de la antedicha [Ley 14/1990](./L14_1990_regimen_juridico_administraciones_publicas_canarias.md), de 26 de julio, la estructura orgánica y las sedes de las consejerías serán aprobadas por decreto del Gobierno de Canarias, a propuesta de la Presidencia del Gobierno, por lo que debe entenderse que las modificaciones que se introduzcan en tales decretos de estructura orgánica corresponderán, asimismo, al Gobierno. La regulación que se contiene en esta norma se ajusta a los principios contemplados en el artículo 129 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, así como en los artículos 66.2 y 80.5 de la [Ley 4/2023](./L4_2023_presidencia_gobierno_canarias.md), de 23 de marzo, de la Presidencia y del Gobierno de Canarias. En concreto, cumple con los principios de necesidad y eficacia, pues se trata de dar cumplimiento a lo establecido en la
 
-#### Disposición final segunda. del citado [Decreto 123/2023](./D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md), de 17 de julio.
+#### Disposición final segunda. del citado Decreto 123/2023, de 17 de julio.
 
 También se adecúa.
 
 al principio de proporcionalidad, pues contiene la regulación imprescindible para atender la necesidad que se pretende satisfacer con su aprobación y no es restrictiva de derechos ni impone obligaciones ya que se trata de una norma organizativa. En cuanto a los principios de seguridad jurídica, transparencia y eficiencia, dicha norma se adecúa a los mismos, pues es coherente con el resto del ordenamiento jurídico y, si bien no resultan preceptivos los trámites de consulta pública previa, audiencia e información pública al tratarse de una norma organizativa interna, se definen claramente sus objetivos y su justificación al tiempo que no se imponen cargas administrativas innecesarias o accesorias. Atiende, a su vez, al principio de eficiencia puesto que su aplicación permite llevar a cabo una organización racional coherente de los recursos existentes. Por otro lado, en lo relativo a la igualdad de género y de expresión de género, el presente Decreto en su redacción da cumplimiento, respectivamente, a la [Ley 1/2010](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md), de 26 de
 
-febrero, Canaria de Igualdad entre Mujeres y Hombres, y a la [Ley 2/2021](../../andalucía/05_alumnado_y_servicios_escolares/DL2_2021_procedimientos_admision_alumnado_centros_docentes_andalucia.md), de 7 de junio, de igualdad social y no discriminación por razón de identidad de género, expresión de género y características sexuales. Conforme a ello, la presente disposición ni prevé ni recoge condiciones discriminatorias que supongan impacto negativo alguno en la igualdad de género, ni afecta negativamente a la igualdad y no discriminación por razón de la identidad y expresión de género o de las características sexuales, por lo que dichos impactos en las personas destinatarias de la norma son totalmente positivos. El presente Decreto aprueba el Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, dando cumplimiento a las previsiones anteriormente citadas, especialmente a lo previsto en la disposición final segunda del referido [Decreto 123/2023](./D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md), de 17 de julio. Compete al Gobierno aprobar la estructura orgánica y las sedes de las consejerías, así como los reglamentos orgánicos de las mismas y de sus organismos públicos según lo dispuesto en el artículo 31.a) de la citada [Ley 4/2023](./L4_2023_presidencia_gobierno_canarias.md), de 23 de marzo. En su virtud, a propuesta conjunta del Presidente, de la Consejera de Presidencia, Administraciones Públicas, Justicia y Seguridad y del Consejero de Educación, Formación Profesional, Actividad Física y Deportes y previa deliberación del Gobierno en su reunión celebrada el día 10 de junio de 2024,
+febrero, Canaria de Igualdad entre Mujeres y Hombres, y a la [Ley 2/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/L2_2021_igualdad_social_no_discriminacion_razon_identidad.md), de 7 de junio, de igualdad social y no discriminación por razón de identidad de género, expresión de género y características sexuales. Conforme a ello, la presente disposición ni prevé ni recoge condiciones discriminatorias que supongan impacto negativo alguno en la igualdad de género, ni afecta negativamente a la igualdad y no discriminación por razón de la identidad y expresión de género o de las características sexuales, por lo que dichos impactos en las personas destinatarias de la norma son totalmente positivos. El presente Decreto aprueba el Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, dando cumplimiento a las previsiones anteriormente citadas, especialmente a lo previsto en la disposición final segunda del referido [Decreto 123/2023](./D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md), de 17 de julio. Compete al Gobierno aprobar la estructura orgánica y las sedes de las consejerías, así como los reglamentos orgánicos de las mismas y de sus organismos públicos según lo dispuesto en el artículo 31.a) de la citada [Ley 4/2023](./L4_2023_presidencia_gobierno_canarias.md), de 23 de marzo. En su virtud, a propuesta conjunta del Presidente, de la Consejera de Presidencia, Administraciones Públicas, Justicia y Seguridad y del Consejero de Educación, Formación Profesional, Actividad Física y Deportes y previa deliberación del Gobierno en su reunión celebrada el día 10 de junio de 2024,
 DISPONGO:
 Artículo único.- Aprobación del Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes. Se aprueba el Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes en los términos que figuran en el anexo de este Decreto.
 
@@ -370,7 +239,7 @@ redactado con el siguiente contenido:
 
 redactados de la siguiente forma:
 "1. Realizar los estudios y las actuaciones necesarias, y elaborar y formular propuestas a la Dirección General de Cualificaciones Profesionales, así como al Consejo Canario de Formación Profesional, solicitando, en su caso, la cooperación de la consejería competente en materia de empleo, sobre:
-a) Realizar la gestión del procedimiento de acreditación de competencias adquiridas a través de la experiencia laboral u otras vías no formales e informales, de acuerdo con lo dispuesto en el [Real Decreto 659/2023](../03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, o norma que lo sustituya.
+a) Realizar la gestión del procedimiento de acreditación de competencias adquiridas a través de la experiencia laboral u otras vías no formales e informales, de acuerdo con lo dispuesto en el [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, o norma que lo sustituya.
 b) Promover el consenso de las organizaciones sindicales y empresariales más representativas para asegurar el efectivo acceso al procedimiento de acreditación.
 
 c) Priorizar a partir de las necesidades acreditativas detectadas los estándares de competencia objeto de acreditación.
@@ -439,7 +308,7 @@ redactado de la siguiente forma:
 redactado de la siguiente forma:
 "La Vicepresidencia del Consejo corresponderá a la persona titular del Departamento competente en materia de empleo."
 
-#### Disposición final cuarta. Modificación del [Decreto 123/2023](./D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md), de 17 de julio, por el.
+#### Disposición final cuarta. Modificación del Decreto 123/2023, de 17 de julio, por el.
 
 que se determina la estructura orgánica y las sedes de las Consejerías del Gobierno de Canarias. Se modifica la disposición adicional primera del [Decreto 123/2023](./D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md), de 17 de julio, por el que se determina la estructura orgánica y las sedes de las Consejerías del Gobierno de Canarias, relativa a la supresión de órganos, en lo concerniente a los párrafos correspondientes a la supresión de la Dirección General de Formación Profesional y Educación de Adultos y de la Dirección General de Ordenación, Innovación y Calidad, que quedarán redactados en los siguientes términos:
 "- Se suprime la Dirección General de Formación Profesional y Educación de Adultos, cuyas competencias se atribuyen a la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial, salvo en materia de educación de personas adultas, que se atribuyen a la Dirección General de Ordenación de las Enseñanzas, Inclusión e Innovación." "- Se suprime la Dirección General de Ordenación, Innovación y Calidad, cuyas competencias se atribuyen a la Dirección General de Ordenación de las Enseñanzas, Inclusión e Innovación, excepto las relativas a la formación y perfeccionamiento del profesorado, que se atribuyen a la Dirección General de Personal y Formación del Profesorado."
@@ -1176,48 +1045,41 @@ El Tribunal Arbitral del Deporte Canario es el órgano dedicado a la mediación 
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**Resolucion BOC 25**](../03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) desde *(D. Final primera. Modificación del Decreto 43/2003, de 7 de abril, por el.)*
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) desde *(D. Final primera. Modificación del Decreto 43/2003, de 7 de abril, por el.)*
+### Relaciones Directas
+- **Modifica**: [**D123/2023 Estructura Organica del Gobierno de Canarias**](./D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md)
+- **Modifica**: [**L4_2023 Ley del Gobierno de Canarias**](./L4_2023_presidencia_gobierno_canarias.md)
+- **Modifica**: [**L14_1990 Regimen Juridico Administraciones Canarias**](./L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- **Modifica**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Cita**: [**D123/2023 Estructura Organica del Gobierno de Canarias**](./D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md)
+- **Cita**: [**BOE-A-2010-4518**](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
+- **Cita**: [**L4_2023 Ley del Gobierno de Canarias**](./L4_2023_presidencia_gobierno_canarias.md)
+- **Cita**: [**BOE-A-2021-11382**](../../../estatal/07_convivencia_bienestar_y_protocolos/L2_2021_igualdad_social_no_discriminacion_razon_identidad.md)
+- **Cita**: [**Decreto BOC 212/1991**](./D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- **Cita**: [**L9_2017 Contratos del Sector Publico (LCSP)**](../../../estatal/02_gestion_y_administracion_centros/L9_2017_contratos_sector_publico_transponen_ordenamiento_juridico.md)
+- **Cita**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- **Cita**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Desarrolla**: [**Resolucion BOC 25**](../03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
 - **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Desarrolla**: [**CE_1978 Constitucion Espanola**](../../../estatal/01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **Modifica**: [**D123/2023 Estructura Organica del Gobierno de Canarias**](./D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md) (Art. 7, Art. 5, Art. 13, D. Adicional primera, D. Adicional segunda, D. Final primera)
-- **Modifica**: [**L4_2023 Ley del Gobierno de Canarias**](./L4_2023_presidencia_gobierno_canarias.md) (Art. 7, Art. 5, Art. 13, D. Adicional primera, D. Adicional segunda, D. Final primera)
-- **Modifica**: [**D123/2023 Estructura Organica del Gobierno de Canarias**](./D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md) (Art. 27, Art. 129, Art. 66, D. Final cuarta, D. Adicional primera)
-- **Modifica**: [**L14_1990 Regimen Juridico Administraciones Canarias**](./L14_1990_regimen_juridico_administraciones_publicas_canarias.md) (Art. 27, Art. 129, Art. 66, D. Final cuarta, D. Adicional primera)
-- **Modifica**: [**L4_2023 Ley del Gobierno de Canarias**](./L4_2023_presidencia_gobierno_canarias.md) (Art. 27, Art. 129, Art. 66, D. Final cuarta, D. Adicional primera)
-- **Modifica**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 27, Art. 129, Art. 66, D. Final cuarta, D. Adicional primera)
-- **Modifica**: [**D123/2023 Estructura Organica del Gobierno de Canarias**](./D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md) (D. Final cuarta) desde *(D. Final cuarta. Modificación del [Decreto 123/2023](./D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md), de 17 de julio, por el.)*
-- **Modifica**: [**D123/2023 Estructura Organica del Gobierno de Canarias**](./D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md) (D. Adicional primera) desde *(D. Final cuarta. Modificación del [Decreto 123/2023](./D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md), de 17 de julio, por el.)*
+- **Concordancia**: [**L14_1990 Regimen Juridico Administraciones Canarias**](./L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- **Concordancia**: [**L4_2023 Ley del Gobierno de Canarias**](./L4_2023_presidencia_gobierno_canarias.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](./L6_2014_canaria_educacion_no_universitaria.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- **En concordancia con**: [**L14_1990 Regimen Juridico Administraciones Canarias**](./L14_1990_regimen_juridico_administraciones_publicas_canarias.md) (Art. 29, Art. 58) desde *(Capítulo II. Consejera O consejero., Art. 5)*
-- **En concordancia con**: [**L4_2023 Ley del Gobierno de Canarias**](./L4_2023_presidencia_gobierno_canarias.md) (Art. 29, Art. 58) desde *(Capítulo II. Consejera O consejero., Art. 5)*
-- **En concordancia con**: [**L4_2023 Ley del Gobierno de Canarias**](./L4_2023_presidencia_gobierno_canarias.md) desde *(Capítulo III. Órganos superiores de la consejería., Art. 10)*
-- **Cita a**: [**D123/2023 Estructura Organica del Gobierno de Canarias**](./D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md) (D. Final segunda) desde *(D. Final segunda. del citado [Decreto 123/2023](./D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md), de 17 de julio.)*
-- **Cita a**: [**BOE-A-2010-4518**](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md) desde *(D. Final segunda. del citado [Decreto 123/2023](./D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md), de 17 de julio.)*
-- **Cita a**: [**D123/2023 Estructura Organica del Gobierno de Canarias**](./D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md) (Art. 31, D. Final segunda) desde *(D. Final segunda. del citado [Decreto 123/2023](./D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md), de 17 de julio.)*
-- **Cita a**: [**L4_2023 Ley del Gobierno de Canarias**](./L4_2023_presidencia_gobierno_canarias.md) (Art. 31, D. Final segunda) desde *(D. Final segunda. del citado [Decreto 123/2023](./D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md), de 17 de julio.)*
-- **Cita a**: [**BOE-A-2021-11382**](../../../estatal/07_convivencia_bienestar_y_protocolos/L2_2021_igualdad_social_no_discriminacion_razon_identidad.md) (Art. 31, D. Final segunda) desde *(D. Final segunda. del citado [Decreto 123/2023](./D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md), de 17 de julio.)*
-- **Cita a**: [**Decreto BOC 212/1991**](./D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) (Art. 27) desde *(D. Final primera. Modificación del Decreto 43/2003, de 7 de abril, por el.)*
-- **Cita a**: [**L9_2017 Contratos del Sector Publico (LCSP)**](../../../estatal/02_gestion_y_administracion_centros/L9_2017_contratos_sector_publico_transponen_ordenamiento_juridico.md) (Art. 32, Art. 69, Art. 3) desde *(Capítulo II. Consejera O consejero., Art. 5)*
-- **Cita a**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md) (Art. 32, Art. 69, Art. 3) desde *(Capítulo II. Consejera O consejero., Art. 5)*
-- **Cita a**: [**Decreto BOC 212/1991**](./D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) (Art. 11, Art. 20) desde *(Capítulo III. Órganos superiores de la consejería., Art. 8)*
-- **Cita a**: [**Decreto BOC 212/1991**](./D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) (Art. 11, Art. 20) desde *(Capítulo III. Órganos superiores de la consejería., Art. 9)*
-- **Cita a**: [**Decreto BOC 212/1991**](./D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) (Art. 11, Art. 20) desde *(Capítulo III. Órganos superiores de la consejería., Art. 10)*
-- **Cita a**: [**Decreto BOC 212/1991**](./D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) desde *(Capítulo III. Órganos superiores de la consejería., Art. 11)*
-- **Cita a**: [**Decreto BOC 212/1991**](./D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) desde *(Capítulo III. Órganos superiores de la consejería., Art. 16)*
-- **Cita a**: [**Decreto BOC 212/1991**](./D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) desde *(Capítulo III. Órganos superiores de la consejería., Art. 17)*
-- **Cita a**: [**Decreto BOC 212/1991**](./D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) desde *(Capítulo III. Órganos superiores de la consejería., Art. 18)*
-- **Cita a**: [**Decreto BOC 212/1991**](./D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) desde *(Capítulo III. Órganos superiores de la consejería., Art. 19)*
-- **Cita a**: [**Decreto BOC 212/1991**](./D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) desde *(Capítulo III. Órganos superiores de la consejería., Art. 20)*
-- **Cita a**: [**Decreto BOC 212/1991**](./D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) desde *(Capítulo III. Órganos superiores de la consejería., Art. 21)*
-- **Cita a**: [**Decreto BOC 212/1991**](./D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) desde *(Capítulo III. Órganos superiores de la consejería., Art. 22)*
-- **Cita a**: [**Decreto BOC 212/1991**](./D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) desde *(Capítulo III. Órganos superiores de la consejería., Art. 23)*
-- **Cita a**: [**Decreto BOC 212/1991**](./D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) desde *(Capítulo IV. Direcciones territoriales de educación., Art. 26)*
-- **Cita a**: `norm-es-c-1978` desde *(Capítulo VII. Órganos colegiados., Art. 30)*
-- **Cita a**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Art. 17, Art. 18) desde *(Capítulo VII. Órganos colegiados., Art. 30)*
-- **Cita a**: `norm-es-c-1978` (Art. 17, Art. 18) desde *(Capítulo VII. Órganos colegiados., Art. 30)*
-- **Cita a**: [**BOE-A-2010-4518**](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md) desde *(Capítulo VII. Órganos colegiados., Art. 30)*
+
+### Fundamentos de Derecho
+- [**D123/2023 Estructura Organica del Gobierno de Canarias**](./D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md)
+- [**Decreto BOC 212/1991**](./D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- [**L14_1990 Regimen Juridico Administraciones Canarias**](./L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- [**L4_2023 Ley del Gobierno de Canarias**](./L4_2023_presidencia_gobierno_canarias.md)
+- [**Resolucion BOC 25**](../03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**L9_2017 Contratos del Sector Publico (LCSP)**](../../../estatal/02_gestion_y_administracion_centros/L9_2017_contratos_sector_publico_transponen_ordenamiento_juridico.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- [**BOE-A-2010-4518**](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
+- [**BOE-A-2021-11382**](../../../estatal/07_convivencia_bienestar_y_protocolos/L2_2021_igualdad_social_no_discriminacion_razon_identidad.md)
+

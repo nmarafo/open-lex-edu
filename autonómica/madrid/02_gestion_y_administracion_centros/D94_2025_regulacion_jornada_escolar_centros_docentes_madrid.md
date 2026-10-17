@@ -26,8 +26,7 @@ tags:
 - centros_docentes
 - madrid
 fundamentos_derecho:
-- norma_id: norm-can-l-4-2023
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-d-52-2021
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-mad-l4-2023
@@ -36,11 +35,14 @@ fundamentos_derecho:
 - norma_id: norm-mad-d-61-2022
 - norma_id: norm-mad-o-502-2013
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-rd-157-2022
 - norma_id: norm-es-rd-95-2022
 - norma_id: norm-es-2010-12201
+relaciones:
+  deroga:
+  - norma_id: norm-mad-o11994-2012-regulacion-jornada-escolar-centros-infantil-primaria-madrid
+  - norma_id: norm-mad-o-502-2013
 ---
 # Decreto 94/2025, de 23 de diciembre, del Consejo de Gobierno, por el que se regula la jornada escolar en los centros docentes que imparten segundo ciclo de Educación Infantil y Educación Primaria y en centros de Educación Especial en la Comunidad de Madrid
 
@@ -59,7 +61,7 @@ Autonomía, en el desarrollo legislativo y ejecución de la enseñanza en toda s
 niveles y grados, modalidades y especialidades, de acuerdo con lo dispuesto en el artículo
 27 de la Constitución española y leyes orgánicas que, conforme a su artículo 81.1, lo desa-
 rrollen, y sin perjuicio de las facultades que atribuye al Estado el artículo 149.
-El artículo 120.4 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación señala que:
+El artículo 120.4 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación señala que:
 “Los centros, en el ejercicio de su autonomía, pueden adoptar experimentaciones, innova-
 ciones pedagógicas, programas educativos, planes de trabajo, formas de organización, nor-
 mas de convivencia o ampliación del calendario escolar o del horario lectivo de ámbitos,
@@ -108,7 +110,7 @@ Por todo ello, para lograr mejorar la calidad de la enseñanza, y proteger a ni�
 venes, ayudándolos a afrontar los problemas que se encuentran para crecer y formarse, en-
 tre otras medidas, la Comunidad de Madrid quiere fomentar la jornada partida en los cole-
 gios públicos.
-El interés superior del menor, tal como se recoge en la [Ley 4/2023](../../canarias/01_marco_normativo_general_y_organico/L4_2023_presidencia_gobierno_canarias.md), de 22 de marzo, de
+El interés superior del menor, tal como se recoge en la [Ley 4/2023](../01_marco_normativo_general_y_organico/L4_2023_derechos_garantias_proteccion_integral_infancia_adolescencia_madrid.md), de 22 de marzo, de
 Derechos, Garantías y Protección Integral de la Infancia y la Adolescencia de la Comuni-
 dad de Madrid, impulsa a la consejería competente en materia educativa a revisar la actual
 normativa, y ajustar la regulación de la jornada escolar en los centros educativos de Educa-
@@ -460,3 +462,27 @@ Fdo.:____________ Fdo.: _____________
 (1)
 Se completará con los datos del centro correspondiente.
 (03/21.516/25)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Deroga**: [**Regulacion De La Jornada Escolar En Centros De Educacion Infantil Y Primaria Madrid**](./O11994_2012_regulacion_jornada_escolar_centros_infantil_primaria_madrid.md)
+- **Deroga**: [**O502_2013 Procedimiento Implantacion Jornada Escolar Continuada Madrid**](../04_organizacion_escolar_y_funcionamiento/O502_2013_procedimiento_implantacion_jornada_escolar_continuada_infantil_primaria_madrid.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D52_2021 Procedimiento Elaboracion Disposiciones Normativas en Madrid**](../01_marco_normativo_general_y_organico/D52_2021_procedimiento_elaboracion_disposiciones_normativas_madrid.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [**L4_2023 Derechos Garantias Proteccion Integral Infancia Adolescencia Madrid**](../01_marco_normativo_general_y_organico/L4_2023_derechos_garantias_proteccion_integral_infancia_adolescencia_madrid.md)
+- [**Regulacion De La Jornada Escolar En Centros De Educacion Infantil Y Primaria Madrid**](./O11994_2012_regulacion_jornada_escolar_centros_infantil_primaria_madrid.md)
+- [**D36_2022 Ordenacion y Curriculo Educacion Infantil Madrid**](../03_ordenacion_curricular_y_ensenanzas/D36_2022_ordenacion_curriculo_educacion_infantil_madrid.md)
+- [**D61_2022 Ordenacion y Curriculo Educacion Primaria Madrid**](../03_ordenacion_curricular_y_ensenanzas/D61_2022_ordenacion_curriculo_educacion_primaria_madrid.md)
+- [**O502_2013 Procedimiento Implantacion Jornada Escolar Continuada Madrid**](../04_organizacion_escolar_y_funcionamiento/O502_2013_procedimiento_implantacion_jornada_escolar_continuada_infantil_primaria_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**RD157_2022 Ensenanzas Minimas de Educacion Primaria**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
+- [**RD95_2022 Ensenanzas Minimas de Educacion Infantil**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

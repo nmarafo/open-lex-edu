@@ -32,6 +32,7 @@ fundamentos_derecho:
 - norma_id: norm-mad-d-187-2021
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-3-2018
+relaciones: {}
 ---
 # Resolución de 12 de mayo de 2026, de la Dirección General de Enseñanzas Artísticas, por la que se concreta para el año 2026 la inscripción en la parte y prueba específica de acceso a ciclos formativos de grado medio y de grado superior de las enseñanzas profesionales de artes plásticas y diseño en la Comunidad de Madrid
 
@@ -399,3 +400,15 @@ TÍN OFICIAL DE LA COMUNIDAD DE MADRID.
 Madrid, a 12 de mayo de 2026.—El Director General de Enseñanzas Artísticas, Mi-
 guel Olite Lumbreras.
 (01/8.162/26)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**D248_2023 Estructura Organica Consejeria Educacion Ciencia Universidades Madrid**](../01_marco_normativo_general_y_organico/D248_2023_estructura_organica_consejeria_educacion_ciencia_universidades_madrid.md)
+- [**D17/2023**](./D17_2023_ordenacion_organizacion_ensenanzas_profesionales_artes_plasticas_diseno_madrid.md)
+- [**D187/2021**](./D187_2021_pruebas_acceso_ciclos_formativos_fp_artes_plasticas_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+

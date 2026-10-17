@@ -23,15 +23,19 @@ tags:
 - conselleria de educacion
 - organizacion
 - galicia
-relaciones:
-  fundamentado_en:
-  - norma_id: norm-es-constitucion-1978
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-l-9-2017
+- norma_id: norm-gal-d-8-2015
+- norma_id: norm-gal-d99-2004
+- norma_id: norm-gal-l3-1986
 ---
-
 ## Preámbulo
 
 Descargar PDF
- Galego |
+ Galego |
+
 					Castellano| 
   Português
 
@@ -75,11 +79,11 @@ b) La Agencia para la Calidad del Sistema universitario de Galicia.
 3. Asimismo, queda adscrito a esta consellería el siguiente organismo:
 La Real Academia Gallega de Ciencias, a través de la Agencia Gallega de Innovación.
 4. Están adscritos a esta consellería con el carácter, misión y funciones establecidas en sus respectivas normas reguladoras, los órganos colegiados siguientes:
-a) El Consello Escolar de Galicia, creado por la Ley 3/1986, de 18 de diciembre.
+a) El Consello Escolar de Galicia, creado por la [Ley 3/1986](../02_gestion_y_administracion_centros/L3_1986_consejos_escolares_galicia.md), de 18 de diciembre.
 b) El Consejo Gallego de Universidades, creado por la Ley 2/2003, de 22 de mayo.
 c) El Consejo para la Coordinación de la Docencia Clínica en Galicia, creado por el Decreto 104/2011, de 11 de mayo.
 d) El Consejo Gallego de Formación Profesional, creado por el Decreto 110/1999, de 8 de abril, modificado por el Decreto 214/2003, de 20 de marzo.
-e) El Consejo para la Convivencia Escolar de la Comunidad Autónoma de Galicia, creado por el Decreto 8/2015, de 8 de enero.
+e) El Consejo para la Convivencia Escolar de la Comunidad Autónoma de Galicia, creado por el [Decreto 8/2015](../07_convivencia_bienestar_y_protocolos/D8_2015_desarrollo_ley_convivencia_participacion_comunidad_educativa.md), de 8 de enero.
 f) La Junta Autonómica de Directores de Centros de Enseñanza no Universitarios, creada por la Orden de 11 de noviembre de 1999 y, a nivel territorial, las juntas provinciales de directores de centros de enseñanza no universitaria, creadas por la Orden de 10 de diciembre de 1997.
 En la composición de los órganos colegiados adscritos a esta consellería se atenderá al principio de presencia equilibrada de hombres y mujeres.
 TÍTULO II
@@ -725,13 +729,13 @@ e) Tramitación de los conciertos educativos.
 f) Cualquier otra función análoga que le sea encomendada.
 5. Asimismo, en los departamentos territoriales existirán las siguientes unidades administrativas, que contarán con el nivel orgánico que se establezca a través de la relación de puestos de trabajo:
 5.1. Servicio Territorial de Inspección Educativa.
-A esta unidad le corresponden las funciones establecidas en el Decreto 99/2004, de 21 de mayo, que son las siguientes:
+A esta unidad le corresponden las funciones establecidas en el [Decreto 99/2004](../04_organizacion_escolar_y_funcionamiento/D99_2004_regulacion_inspeccion_educativa_galicia.md), de 21 de mayo, que son las siguientes:
 a) Asesoramiento, información y orientación a los distintos sectores de la comunidad educativa en materia de enseñanza.
 b) Inspección a los centros docentes, públicos y privados, no universitarios y de los recursos complementarios.
 c) Supervisión de las actas de evaluación, parciales y finales.
 d) Propuesta de medidas sobre la gestión de los recursos educativos y las demás funciones establecidas en el citado decreto.
 e) Cualquier otra función análoga que le sea encomendada.
-El Departamento Territorial de Pontevedra contará con una oficina de la Inspección Educativa en la ciudad de Vigo, integrada orgánica y funcionalmente en el indicado ámbito territorial, que realizará las funciones establecidas en el Decreto 99/2004, de 21 de mayo, ya citadas.
+El Departamento Territorial de Pontevedra contará con una oficina de la Inspección Educativa en la ciudad de Vigo, integrada orgánica y funcionalmente en el indicado ámbito territorial, que realizará las funciones establecidas en el [Decreto 99/2004](../04_organizacion_escolar_y_funcionamiento/D99_2004_regulacion_inspeccion_educativa_galicia.md), de 21 de mayo, ya citadas.
 Disposición adicional primera. Centros de Formación Profesional
 Los centros que impartan formación profesional, dependientes orgánicamente de las Consellerías de Promoción del Empleo, Comercio y Emigración, Consellería del Medio Rural y Consellería del Mar planificarán su oferta formativa anual de ciclos y orientada a la adquisición e incremento de las cualificaciones profesionales a lo largo de la vida, conforme a una planificación conjunta con la Consellería de Educación, Ciencia, Universidades y Formación Profesional.
 Disposición adicional segunda. Integración de la dimensión de igualdad de oportunidades entre las mujeres y los hombres
@@ -769,7 +773,7 @@ k) Apoyar la promoción y divulgación del conocimiento científico y tecnológi
 Dos. Se modifica el artículo 4, que queda redactado como sigue:
 «Artículo 4. Condición de medio propio y servicio técnico de la Administración general de la Comunidad Autónoma de Galicia
 1. La Agencia Gallega de Innovación tiene la consideración de medio propio y servicio técnico de la Administración general de la Comunidad Autónoma de Galicia y de los poderes adjudicadores dependientes de ella, por lo que está obligada a realizar los trabajos que aquella o éstos le encomienden en el ámbito de sus competencias y en los términos fijados en estos estatutos.
-2. Las relaciones de la Agencia Gallega de Innovación con los poderes adjudicadores de los cuáles es medio propio y servicio técnico tienen naturaleza instrumental y no contractual, y se articulan a través de los encargos a medios propios personificados previstos en el artículo 32 de la Ley 9/2017, de 8 de noviembre, de contratos del sector público, por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014. Las encomiendas o encargos se retribuirán mediante tarifas y comportarán la facultad del órgano que las efectúa de dictar instrucciones necesarias para su ejecución.
+2. Las relaciones de la Agencia Gallega de Innovación con los poderes adjudicadores de los cuáles es medio propio y servicio técnico tienen naturaleza instrumental y no contractual, y se articulan a través de los encargos a medios propios personificados previstos en el artículo 32 de la [Ley 9/2017](../../../estatal/02_gestion_y_administracion_centros/L9_2017_contratos_sector_publico_transponen_ordenamiento_juridico.md), de 8 de noviembre, de contratos del sector público, por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014. Las encomiendas o encargos se retribuirán mediante tarifas y comportarán la facultad del órgano que las efectúa de dictar instrucciones necesarias para su ejecución.
 La Agencia Gallega de Innovación no podrá participar en los procedimientos para la adjudicación de contratos convocados por los poderes adjudicadores de los cuáles sea medio propio y servicio técnico. No obstante, cuando no concurra ningún licitador se le podrá encargar la ejecución de la actividad objeto de licitación pública.
 En todo caso será de aplicación a Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia».
 Tres. Se modifica el artículo 9, que queda redactado como sigue:
@@ -803,7 +807,7 @@ Cinco. Se modifica el artículo 13, que queda redactado como sigue:
 1. Son competencias de la persona titular de la presidencia:
 a) La representación institucional y legal de la Agencia, sin perjuicio de las delegaciones que pueda establecer en la persona titular de la Dirección de la Agencia y de las funciones que a ésta le puedan corresponder.
 b) Las relaciones de la Agencia Gallega de Innovación con los órganos de la Administración general de la Comunidad Autónoma y de las restantes administraciones públicas a que dé lugar el ejercicio de las competencias y funciones establecidas en estos estatutos las mantendrá la Presidencia de la Agencia en el marco que, por propuesta de ella, establezca el Consejo Rector. La Presidencia podrá delegar el desarrollo ordinario de dichas relaciones en la persona titular de la Secretaría General Técnica de la Consellería de adscripción, en la persona titular de la Dirección y en el personal directivo de la Agencia.
-c) Presidir el Consejo Rector y desempeñar las demás competencias que, en ejercicio de esta función, le correspondan, según lo dispuesto en la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas y en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia.
+c) Presidir el Consejo Rector y desempeñar las demás competencias que, en ejercicio de esta función, le correspondan, según lo dispuesto en la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas y en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia.
 d) Suscribir con entidades públicas y privadas, en nombre de la Agencia Gallega de Innovación, convenios de colaboración excluidos de la legislación de contratos del sector público, sin perjuicio de su posible desconcentración.
 e) Proponer al Consello de la Xunta el nombramiento y cese de la persona titular de la Dirección de la Agencia.
 f) Remitir la propuesta de contrato plurianual de gestión a la Consellería con competencias en materia de hacienda y a la Consellería competente en materia de administraciones públicas para su presentación al Consello de la Xunta.
@@ -827,7 +831,7 @@ Ocho. Se modifica el artículo 16, que queda redactado como sigue:
 2. La convocatoria del Consejo Rector será realizada por el secretario con una antelación mínima de setenta y dos horas e incorporará la orden del día de los asuntos que se van a tratar.
 3. Para la válida constitución del Consejo Rector, además del presidente y del secretario o de quien los sustituya, deberán estar presentes, en la primera convocatoria, la mitad de sus miembros y, en la segunda convocatoria, la tercera parte de ellos.
 4. Los acuerdos del Consejo Rector se tomarán por mayoría de votos de sus miembros presentes o representados. En caso de empate, la Presidencia tendrá voto de calidad.
-5. Los demás aspectos relativos al funcionamiento del Consejo Rector se ajustarán a lo dispuesto en sus estatutos y reglamento de régimen interno; en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia, y en la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas.
+5. Los demás aspectos relativos al funcionamiento del Consejo Rector se ajustarán a lo dispuesto en sus estatutos y reglamento de régimen interno; en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia, y en la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas.
 6. El cargo en el Consejo Rector no será retribuido.
 7. Podrán asistir a las reuniones del Pleno del Consejo Rector, con voz pero sin voto, los representantes de entidades públicas o privadas, así como todas aquellas personas que sean convocadas por el presidente en calidad de expertos en alguna de las materias incluidas en el orden del día».
 Nueve. Se modifica el artículo 17, que queda redactado como sigue:
@@ -874,7 +878,7 @@ b) Informar al Consejo Rector con la periodicidad que éste decida, y cuando men
 c) Analizar los resultados de la gestión económico-financiera a través de la información que, de forma periódica, deberán proporcionarle los órganos gestores.
 d) Informar al Consejo Rector sobre la ejecución del presupuesto de la Agencia. Para tal efecto, deberá recibir de la Dirección informes trimestrales sobre el estado de ejecución presupuestaria.
 e) Recoger información sobre los sistemas de control y procedimientos internos establecidos para asegurar el debido cumplimiento de las disposiciones legales y demás normas aplicables, así como conocer de los informes de auditoría de cuentas e informes adicionales sobre funcionamiento del control interno y proponer al Consejo Rector las estrategias encaminadas a corregir las deficiencias observadas.
-3. El funcionamiento de la Comisión de Control se ajustará a lo dispuesto en su reglamento de régimen interno; en la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas y en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia.
+3. El funcionamiento de la Comisión de Control se ajustará a lo dispuesto en su reglamento de régimen interno; en la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas y en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia.
 4. El cargo en la Comisión de Control no será retribuido».
 Once. Se modifica el apartado 2 del artículo 20, que queda redactado como sigue:
 «2. Las unidades orgánicas en que se estructurará la Agencia serán cuatro áreas:
@@ -1030,11 +1034,11 @@ b) La Agencia para la Calidad del Sistema universitario de Galicia.
 3. Asimismo, queda adscrito a esta consellería el siguiente organismo:
 La Real Academia Gallega de Ciencias, a través de la Agencia Gallega de Innovación.
 4. Están adscritos a esta consellería con el carácter, misión y funciones establecidas en sus respectivas normas reguladoras, los órganos colegiados siguientes:
-a) El Consello Escolar de Galicia, creado por la Ley 3/1986, de 18 de diciembre.
+a) El Consello Escolar de Galicia, creado por la [Ley 3/1986](../02_gestion_y_administracion_centros/L3_1986_consejos_escolares_galicia.md), de 18 de diciembre.
 b) El Consejo Gallego de Universidades, creado por la Ley 2/2003, de 22 de mayo.
 c) El Consejo para la Coordinación de la Docencia Clínica en Galicia, creado por el Decreto 104/2011, de 11 de mayo.
 d) El Consejo Gallego de Formación Profesional, creado por el Decreto 110/1999, de 8 de abril, modificado por el Decreto 214/2003, de 20 de marzo.
-e) El Consejo para la Convivencia Escolar de la Comunidad Autónoma de Galicia, creado por el Decreto 8/2015, de 8 de enero.
+e) El Consejo para la Convivencia Escolar de la Comunidad Autónoma de Galicia, creado por el [Decreto 8/2015](../07_convivencia_bienestar_y_protocolos/D8_2015_desarrollo_ley_convivencia_participacion_comunidad_educativa.md), de 8 de enero.
 f) La Junta Autonómica de Directores de Centros de Enseñanza no Universitarios, creada por la Orden de 11 de noviembre de 1999 y, a nivel territorial, las juntas provinciales de directores de centros de enseñanza no universitaria, creadas por la Orden de 10 de diciembre de 1997.
 En la composición de los órganos colegiados adscritos a esta consellería se atenderá al principio de presencia equilibrada de hombres y mujeres.
 TÍTULO II
@@ -1680,13 +1684,13 @@ e) Tramitación de los conciertos educativos.
 f) Cualquier otra función análoga que le sea encomendada.
 5. Asimismo, en los departamentos territoriales existirán las siguientes unidades administrativas, que contarán con el nivel orgánico que se establezca a través de la relación de puestos de trabajo:
 5.1. Servicio Territorial de Inspección Educativa.
-A esta unidad le corresponden las funciones establecidas en el Decreto 99/2004, de 21 de mayo, que son las siguientes:
+A esta unidad le corresponden las funciones establecidas en el [Decreto 99/2004](../04_organizacion_escolar_y_funcionamiento/D99_2004_regulacion_inspeccion_educativa_galicia.md), de 21 de mayo, que son las siguientes:
 a) Asesoramiento, información y orientación a los distintos sectores de la comunidad educativa en materia de enseñanza.
 b) Inspección a los centros docentes, públicos y privados, no universitarios y de los recursos complementarios.
 c) Supervisión de las actas de evaluación, parciales y finales.
 d) Propuesta de medidas sobre la gestión de los recursos educativos y las demás funciones establecidas en el citado decreto.
 e) Cualquier otra función análoga que le sea encomendada.
-El Departamento Territorial de Pontevedra contará con una oficina de la Inspección Educativa en la ciudad de Vigo, integrada orgánica y funcionalmente en el indicado ámbito territorial, que realizará las funciones establecidas en el Decreto 99/2004, de 21 de mayo, ya citadas.
+El Departamento Territorial de Pontevedra contará con una oficina de la Inspección Educativa en la ciudad de Vigo, integrada orgánica y funcionalmente en el indicado ámbito territorial, que realizará las funciones establecidas en el [Decreto 99/2004](../04_organizacion_escolar_y_funcionamiento/D99_2004_regulacion_inspeccion_educativa_galicia.md), de 21 de mayo, ya citadas.
 Disposición adicional primera. Centros de Formación Profesional
 Los centros que impartan formación profesional, dependientes orgánicamente de las Consellerías de Promoción del Empleo, Comercio y Emigración, Consellería del Medio Rural y Consellería del Mar planificarán su oferta formativa anual de ciclos y orientada a la adquisición e incremento de las cualificaciones profesionales a lo largo de la vida, conforme a una planificación conjunta con la Consellería de Educación, Ciencia, Universidades y Formación Profesional.
 Disposición adicional segunda. Integración de la dimensión de igualdad de oportunidades entre las mujeres y los hombres
@@ -1724,7 +1728,7 @@ k) Apoyar la promoción y divulgación del conocimiento científico y tecnológi
 Dos. Se modifica el artículo 4, que queda redactado como sigue:
 «Artículo 4. Condición de medio propio y servicio técnico de la Administración general de la Comunidad Autónoma de Galicia
 1. La Agencia Gallega de Innovación tiene la consideración de medio propio y servicio técnico de la Administración general de la Comunidad Autónoma de Galicia y de los poderes adjudicadores dependientes de ella, por lo que está obligada a realizar los trabajos que aquella o éstos le encomienden en el ámbito de sus competencias y en los términos fijados en estos estatutos.
-2. Las relaciones de la Agencia Gallega de Innovación con los poderes adjudicadores de los cuáles es medio propio y servicio técnico tienen naturaleza instrumental y no contractual, y se articulan a través de los encargos a medios propios personificados previstos en el artículo 32 de la Ley 9/2017, de 8 de noviembre, de contratos del sector público, por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014. Las encomiendas o encargos se retribuirán mediante tarifas y comportarán la facultad del órgano que las efectúa de dictar instrucciones necesarias para su ejecución.
+2. Las relaciones de la Agencia Gallega de Innovación con los poderes adjudicadores de los cuáles es medio propio y servicio técnico tienen naturaleza instrumental y no contractual, y se articulan a través de los encargos a medios propios personificados previstos en el artículo 32 de la [Ley 9/2017](../../../estatal/02_gestion_y_administracion_centros/L9_2017_contratos_sector_publico_transponen_ordenamiento_juridico.md), de 8 de noviembre, de contratos del sector público, por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014. Las encomiendas o encargos se retribuirán mediante tarifas y comportarán la facultad del órgano que las efectúa de dictar instrucciones necesarias para su ejecución.
 La Agencia Gallega de Innovación no podrá participar en los procedimientos para la adjudicación de contratos convocados por los poderes adjudicadores de los cuáles sea medio propio y servicio técnico. No obstante, cuando no concurra ningún licitador se le podrá encargar la ejecución de la actividad objeto de licitación pública.
 En todo caso será de aplicación a Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia».
 Tres. Se modifica el artículo 9, que queda redactado como sigue:
@@ -1758,7 +1762,7 @@ Cinco. Se modifica el artículo 13, que queda redactado como sigue:
 1. Son competencias de la persona titular de la presidencia:
 a) La representación institucional y legal de la Agencia, sin perjuicio de las delegaciones que pueda establecer en la persona titular de la Dirección de la Agencia y de las funciones que a ésta le puedan corresponder.
 b) Las relaciones de la Agencia Gallega de Innovación con los órganos de la Administración general de la Comunidad Autónoma y de las restantes administraciones públicas a que dé lugar el ejercicio de las competencias y funciones establecidas en estos estatutos las mantendrá la Presidencia de la Agencia en el marco que, por propuesta de ella, establezca el Consejo Rector. La Presidencia podrá delegar el desarrollo ordinario de dichas relaciones en la persona titular de la Secretaría General Técnica de la Consellería de adscripción, en la persona titular de la Dirección y en el personal directivo de la Agencia.
-c) Presidir el Consejo Rector y desempeñar las demás competencias que, en ejercicio de esta función, le correspondan, según lo dispuesto en la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas y en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia.
+c) Presidir el Consejo Rector y desempeñar las demás competencias que, en ejercicio de esta función, le correspondan, según lo dispuesto en la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas y en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia.
 d) Suscribir con entidades públicas y privadas, en nombre de la Agencia Gallega de Innovación, convenios de colaboración excluidos de la legislación de contratos del sector público, sin perjuicio de su posible desconcentración.
 e) Proponer al Consello de la Xunta el nombramiento y cese de la persona titular de la Dirección de la Agencia.
 f) Remitir la propuesta de contrato plurianual de gestión a la Consellería con competencias en materia de hacienda y a la Consellería competente en materia de administraciones públicas para su presentación al Consello de la Xunta.
@@ -1782,7 +1786,7 @@ Ocho. Se modifica el artículo 16, que queda redactado como sigue:
 2. La convocatoria del Consejo Rector será realizada por el secretario con una antelación mínima de setenta y dos horas e incorporará la orden del día de los asuntos que se van a tratar.
 3. Para la válida constitución del Consejo Rector, además del presidente y del secretario o de quien los sustituya, deberán estar presentes, en la primera convocatoria, la mitad de sus miembros y, en la segunda convocatoria, la tercera parte de ellos.
 4. Los acuerdos del Consejo Rector se tomarán por mayoría de votos de sus miembros presentes o representados. En caso de empate, la Presidencia tendrá voto de calidad.
-5. Los demás aspectos relativos al funcionamiento del Consejo Rector se ajustarán a lo dispuesto en sus estatutos y reglamento de régimen interno; en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia, y en la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas.
+5. Los demás aspectos relativos al funcionamiento del Consejo Rector se ajustarán a lo dispuesto en sus estatutos y reglamento de régimen interno; en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia, y en la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas.
 6. El cargo en el Consejo Rector no será retribuido.
 7. Podrán asistir a las reuniones del Pleno del Consejo Rector, con voz pero sin voto, los representantes de entidades públicas o privadas, así como todas aquellas personas que sean convocadas por el presidente en calidad de expertos en alguna de las materias incluidas en el orden del día».
 Nueve. Se modifica el artículo 17, que queda redactado como sigue:
@@ -1829,7 +1833,7 @@ b) Informar al Consejo Rector con la periodicidad que éste decida, y cuando men
 c) Analizar los resultados de la gestión económico-financiera a través de la información que, de forma periódica, deberán proporcionarle los órganos gestores.
 d) Informar al Consejo Rector sobre la ejecución del presupuesto de la Agencia. Para tal efecto, deberá recibir de la Dirección informes trimestrales sobre el estado de ejecución presupuestaria.
 e) Recoger información sobre los sistemas de control y procedimientos internos establecidos para asegurar el debido cumplimiento de las disposiciones legales y demás normas aplicables, así como conocer de los informes de auditoría de cuentas e informes adicionales sobre funcionamiento del control interno y proponer al Consejo Rector las estrategias encaminadas a corregir las deficiencias observadas.
-3. El funcionamiento de la Comisión de Control se ajustará a lo dispuesto en su reglamento de régimen interno; en la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas y en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia.
+3. El funcionamiento de la Comisión de Control se ajustará a lo dispuesto en su reglamento de régimen interno; en la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas y en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia.
 4. El cargo en la Comisión de Control no será retribuido».
 Once. Se modifica el apartado 2 del artículo 20, que queda redactado como sigue:
 «2. Las unidades orgánicas en que se estructurará la Agencia serán cuatro áreas:
@@ -1985,11 +1989,11 @@ b) La Agencia para la Calidad del Sistema universitario de Galicia.
 3. Asimismo, queda adscrito a esta consellería el siguiente organismo:
 La Real Academia Gallega de Ciencias, a través de la Agencia Gallega de Innovación.
 4. Están adscritos a esta consellería con el carácter, misión y funciones establecidas en sus respectivas normas reguladoras, los órganos colegiados siguientes:
-a) El Consello Escolar de Galicia, creado por la Ley 3/1986, de 18 de diciembre.
+a) El Consello Escolar de Galicia, creado por la [Ley 3/1986](../02_gestion_y_administracion_centros/L3_1986_consejos_escolares_galicia.md), de 18 de diciembre.
 b) El Consejo Gallego de Universidades, creado por la Ley 2/2003, de 22 de mayo.
 c) El Consejo para la Coordinación de la Docencia Clínica en Galicia, creado por el Decreto 104/2011, de 11 de mayo.
 d) El Consejo Gallego de Formación Profesional, creado por el Decreto 110/1999, de 8 de abril, modificado por el Decreto 214/2003, de 20 de marzo.
-e) El Consejo para la Convivencia Escolar de la Comunidad Autónoma de Galicia, creado por el Decreto 8/2015, de 8 de enero.
+e) El Consejo para la Convivencia Escolar de la Comunidad Autónoma de Galicia, creado por el [Decreto 8/2015](../07_convivencia_bienestar_y_protocolos/D8_2015_desarrollo_ley_convivencia_participacion_comunidad_educativa.md), de 8 de enero.
 f) La Junta Autonómica de Directores de Centros de Enseñanza no Universitarios, creada por la Orden de 11 de noviembre de 1999 y, a nivel territorial, las juntas provinciales de directores de centros de enseñanza no universitaria, creadas por la Orden de 10 de diciembre de 1997.
 En la composición de los órganos colegiados adscritos a esta consellería se atenderá al principio de presencia equilibrada de hombres y mujeres.
 TÍTULO II
@@ -2635,13 +2639,13 @@ e) Tramitación de los conciertos educativos.
 f) Cualquier otra función análoga que le sea encomendada.
 5. Asimismo, en los departamentos territoriales existirán las siguientes unidades administrativas, que contarán con el nivel orgánico que se establezca a través de la relación de puestos de trabajo:
 5.1. Servicio Territorial de Inspección Educativa.
-A esta unidad le corresponden las funciones establecidas en el Decreto 99/2004, de 21 de mayo, que son las siguientes:
+A esta unidad le corresponden las funciones establecidas en el [Decreto 99/2004](../04_organizacion_escolar_y_funcionamiento/D99_2004_regulacion_inspeccion_educativa_galicia.md), de 21 de mayo, que son las siguientes:
 a) Asesoramiento, información y orientación a los distintos sectores de la comunidad educativa en materia de enseñanza.
 b) Inspección a los centros docentes, públicos y privados, no universitarios y de los recursos complementarios.
 c) Supervisión de las actas de evaluación, parciales y finales.
 d) Propuesta de medidas sobre la gestión de los recursos educativos y las demás funciones establecidas en el citado decreto.
 e) Cualquier otra función análoga que le sea encomendada.
-El Departamento Territorial de Pontevedra contará con una oficina de la Inspección Educativa en la ciudad de Vigo, integrada orgánica y funcionalmente en el indicado ámbito territorial, que realizará las funciones establecidas en el Decreto 99/2004, de 21 de mayo, ya citadas.
+El Departamento Territorial de Pontevedra contará con una oficina de la Inspección Educativa en la ciudad de Vigo, integrada orgánica y funcionalmente en el indicado ámbito territorial, que realizará las funciones establecidas en el [Decreto 99/2004](../04_organizacion_escolar_y_funcionamiento/D99_2004_regulacion_inspeccion_educativa_galicia.md), de 21 de mayo, ya citadas.
 Disposición adicional primera. Centros de Formación Profesional
 Los centros que impartan formación profesional, dependientes orgánicamente de las Consellerías de Promoción del Empleo, Comercio y Emigración, Consellería del Medio Rural y Consellería del Mar planificarán su oferta formativa anual de ciclos y orientada a la adquisición e incremento de las cualificaciones profesionales a lo largo de la vida, conforme a una planificación conjunta con la Consellería de Educación, Ciencia, Universidades y Formación Profesional.
 Disposición adicional segunda. Integración de la dimensión de igualdad de oportunidades entre las mujeres y los hombres
@@ -2679,7 +2683,7 @@ k) Apoyar la promoción y divulgación del conocimiento científico y tecnológi
 Dos. Se modifica el artículo 4, que queda redactado como sigue:
 «Artículo 4. Condición de medio propio y servicio técnico de la Administración general de la Comunidad Autónoma de Galicia
 1. La Agencia Gallega de Innovación tiene la consideración de medio propio y servicio técnico de la Administración general de la Comunidad Autónoma de Galicia y de los poderes adjudicadores dependientes de ella, por lo que está obligada a realizar los trabajos que aquella o éstos le encomienden en el ámbito de sus competencias y en los términos fijados en estos estatutos.
-2. Las relaciones de la Agencia Gallega de Innovación con los poderes adjudicadores de los cuáles es medio propio y servicio técnico tienen naturaleza instrumental y no contractual, y se articulan a través de los encargos a medios propios personificados previstos en el artículo 32 de la Ley 9/2017, de 8 de noviembre, de contratos del sector público, por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014. Las encomiendas o encargos se retribuirán mediante tarifas y comportarán la facultad del órgano que las efectúa de dictar instrucciones necesarias para su ejecución.
+2. Las relaciones de la Agencia Gallega de Innovación con los poderes adjudicadores de los cuáles es medio propio y servicio técnico tienen naturaleza instrumental y no contractual, y se articulan a través de los encargos a medios propios personificados previstos en el artículo 32 de la [Ley 9/2017](../../../estatal/02_gestion_y_administracion_centros/L9_2017_contratos_sector_publico_transponen_ordenamiento_juridico.md), de 8 de noviembre, de contratos del sector público, por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014. Las encomiendas o encargos se retribuirán mediante tarifas y comportarán la facultad del órgano que las efectúa de dictar instrucciones necesarias para su ejecución.
 La Agencia Gallega de Innovación no podrá participar en los procedimientos para la adjudicación de contratos convocados por los poderes adjudicadores de los cuáles sea medio propio y servicio técnico. No obstante, cuando no concurra ningún licitador se le podrá encargar la ejecución de la actividad objeto de licitación pública.
 En todo caso será de aplicación a Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia».
 Tres. Se modifica el artículo 9, que queda redactado como sigue:
@@ -2713,7 +2717,7 @@ Cinco. Se modifica el artículo 13, que queda redactado como sigue:
 1. Son competencias de la persona titular de la presidencia:
 a) La representación institucional y legal de la Agencia, sin perjuicio de las delegaciones que pueda establecer en la persona titular de la Dirección de la Agencia y de las funciones que a ésta le puedan corresponder.
 b) Las relaciones de la Agencia Gallega de Innovación con los órganos de la Administración general de la Comunidad Autónoma y de las restantes administraciones públicas a que dé lugar el ejercicio de las competencias y funciones establecidas en estos estatutos las mantendrá la Presidencia de la Agencia en el marco que, por propuesta de ella, establezca el Consejo Rector. La Presidencia podrá delegar el desarrollo ordinario de dichas relaciones en la persona titular de la Secretaría General Técnica de la Consellería de adscripción, en la persona titular de la Dirección y en el personal directivo de la Agencia.
-c) Presidir el Consejo Rector y desempeñar las demás competencias que, en ejercicio de esta función, le correspondan, según lo dispuesto en la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas y en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia.
+c) Presidir el Consejo Rector y desempeñar las demás competencias que, en ejercicio de esta función, le correspondan, según lo dispuesto en la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas y en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia.
 d) Suscribir con entidades públicas y privadas, en nombre de la Agencia Gallega de Innovación, convenios de colaboración excluidos de la legislación de contratos del sector público, sin perjuicio de su posible desconcentración.
 e) Proponer al Consello de la Xunta el nombramiento y cese de la persona titular de la Dirección de la Agencia.
 f) Remitir la propuesta de contrato plurianual de gestión a la Consellería con competencias en materia de hacienda y a la Consellería competente en materia de administraciones públicas para su presentación al Consello de la Xunta.
@@ -2737,7 +2741,7 @@ Ocho. Se modifica el artículo 16, que queda redactado como sigue:
 2. La convocatoria del Consejo Rector será realizada por el secretario con una antelación mínima de setenta y dos horas e incorporará la orden del día de los asuntos que se van a tratar.
 3. Para la válida constitución del Consejo Rector, además del presidente y del secretario o de quien los sustituya, deberán estar presentes, en la primera convocatoria, la mitad de sus miembros y, en la segunda convocatoria, la tercera parte de ellos.
 4. Los acuerdos del Consejo Rector se tomarán por mayoría de votos de sus miembros presentes o representados. En caso de empate, la Presidencia tendrá voto de calidad.
-5. Los demás aspectos relativos al funcionamiento del Consejo Rector se ajustarán a lo dispuesto en sus estatutos y reglamento de régimen interno; en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia, y en la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas.
+5. Los demás aspectos relativos al funcionamiento del Consejo Rector se ajustarán a lo dispuesto en sus estatutos y reglamento de régimen interno; en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia, y en la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas.
 6. El cargo en el Consejo Rector no será retribuido.
 7. Podrán asistir a las reuniones del Pleno del Consejo Rector, con voz pero sin voto, los representantes de entidades públicas o privadas, así como todas aquellas personas que sean convocadas por el presidente en calidad de expertos en alguna de las materias incluidas en el orden del día».
 Nueve. Se modifica el artículo 17, que queda redactado como sigue:
@@ -2784,7 +2788,7 @@ b) Informar al Consejo Rector con la periodicidad que éste decida, y cuando men
 c) Analizar los resultados de la gestión económico-financiera a través de la información que, de forma periódica, deberán proporcionarle los órganos gestores.
 d) Informar al Consejo Rector sobre la ejecución del presupuesto de la Agencia. Para tal efecto, deberá recibir de la Dirección informes trimestrales sobre el estado de ejecución presupuestaria.
 e) Recoger información sobre los sistemas de control y procedimientos internos establecidos para asegurar el debido cumplimiento de las disposiciones legales y demás normas aplicables, así como conocer de los informes de auditoría de cuentas e informes adicionales sobre funcionamiento del control interno y proponer al Consejo Rector las estrategias encaminadas a corregir las deficiencias observadas.
-3. El funcionamiento de la Comisión de Control se ajustará a lo dispuesto en su reglamento de régimen interno; en la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas y en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia.
+3. El funcionamiento de la Comisión de Control se ajustará a lo dispuesto en su reglamento de régimen interno; en la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas y en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia.
 4. El cargo en la Comisión de Control no será retribuido».
 Once. Se modifica el apartado 2 del artículo 20, que queda redactado como sigue:
 «2. Las unidades orgánicas en que se estructurará la Agencia serán cuatro áreas:
@@ -2942,11 +2946,11 @@ b) La Agencia para la Calidad del Sistema universitario de Galicia.
 3. Asimismo, queda adscrito a esta consellería el siguiente organismo:
 La Real Academia Gallega de Ciencias, a través de la Agencia Gallega de Innovación.
 4. Están adscritos a esta consellería con el carácter, misión y funciones establecidas en sus respectivas normas reguladoras, los órganos colegiados siguientes:
-a) El Consello Escolar de Galicia, creado por la Ley 3/1986, de 18 de diciembre.
+a) El Consello Escolar de Galicia, creado por la [Ley 3/1986](../02_gestion_y_administracion_centros/L3_1986_consejos_escolares_galicia.md), de 18 de diciembre.
 b) El Consejo Gallego de Universidades, creado por la Ley 2/2003, de 22 de mayo.
 c) El Consejo para la Coordinación de la Docencia Clínica en Galicia, creado por el Decreto 104/2011, de 11 de mayo.
 d) El Consejo Gallego de Formación Profesional, creado por el Decreto 110/1999, de 8 de abril, modificado por el Decreto 214/2003, de 20 de marzo.
-e) El Consejo para la Convivencia Escolar de la Comunidad Autónoma de Galicia, creado por el Decreto 8/2015, de 8 de enero.
+e) El Consejo para la Convivencia Escolar de la Comunidad Autónoma de Galicia, creado por el [Decreto 8/2015](../07_convivencia_bienestar_y_protocolos/D8_2015_desarrollo_ley_convivencia_participacion_comunidad_educativa.md), de 8 de enero.
 f) La Junta Autonómica de Directores de Centros de Enseñanza no Universitarios, creada por la Orden de 11 de noviembre de 1999 y, a nivel territorial, las juntas provinciales de directores de centros de enseñanza no universitaria, creadas por la Orden de 10 de diciembre de 1997.
 En la composición de los órganos colegiados adscritos a esta consellería se atenderá al principio de presencia equilibrada de hombres y mujeres.
 TÍTULO II
@@ -3592,13 +3596,13 @@ e) Tramitación de los conciertos educativos.
 f) Cualquier otra función análoga que le sea encomendada.
 5. Asimismo, en los departamentos territoriales existirán las siguientes unidades administrativas, que contarán con el nivel orgánico que se establezca a través de la relación de puestos de trabajo:
 5.1. Servicio Territorial de Inspección Educativa.
-A esta unidad le corresponden las funciones establecidas en el Decreto 99/2004, de 21 de mayo, que son las siguientes:
+A esta unidad le corresponden las funciones establecidas en el [Decreto 99/2004](../04_organizacion_escolar_y_funcionamiento/D99_2004_regulacion_inspeccion_educativa_galicia.md), de 21 de mayo, que son las siguientes:
 a) Asesoramiento, información y orientación a los distintos sectores de la comunidad educativa en materia de enseñanza.
 b) Inspección a los centros docentes, públicos y privados, no universitarios y de los recursos complementarios.
 c) Supervisión de las actas de evaluación, parciales y finales.
 d) Propuesta de medidas sobre la gestión de los recursos educativos y las demás funciones establecidas en el citado decreto.
 e) Cualquier otra función análoga que le sea encomendada.
-El Departamento Territorial de Pontevedra contará con una oficina de la Inspección Educativa en la ciudad de Vigo, integrada orgánica y funcionalmente en el indicado ámbito territorial, que realizará las funciones establecidas en el Decreto 99/2004, de 21 de mayo, ya citadas.
+El Departamento Territorial de Pontevedra contará con una oficina de la Inspección Educativa en la ciudad de Vigo, integrada orgánica y funcionalmente en el indicado ámbito territorial, que realizará las funciones establecidas en el [Decreto 99/2004](../04_organizacion_escolar_y_funcionamiento/D99_2004_regulacion_inspeccion_educativa_galicia.md), de 21 de mayo, ya citadas.
 Disposición adicional primera. Centros de Formación Profesional
 Los centros que impartan formación profesional, dependientes orgánicamente de las Consellerías de Promoción del Empleo, Comercio y Emigración, Consellería del Medio Rural y Consellería del Mar planificarán su oferta formativa anual de ciclos y orientada a la adquisición e incremento de las cualificaciones profesionales a lo largo de la vida, conforme a una planificación conjunta con la Consellería de Educación, Ciencia, Universidades y Formación Profesional.
 Disposición adicional segunda. Integración de la dimensión de igualdad de oportunidades entre las mujeres y los hombres
@@ -3636,7 +3640,7 @@ k) Apoyar la promoción y divulgación del conocimiento científico y tecnológi
 Dos. Se modifica el artículo 4, que queda redactado como sigue:
 «Artículo 4. Condición de medio propio y servicio técnico de la Administración general de la Comunidad Autónoma de Galicia
 1. La Agencia Gallega de Innovación tiene la consideración de medio propio y servicio técnico de la Administración general de la Comunidad Autónoma de Galicia y de los poderes adjudicadores dependientes de ella, por lo que está obligada a realizar los trabajos que aquella o éstos le encomienden en el ámbito de sus competencias y en los términos fijados en estos estatutos.
-2. Las relaciones de la Agencia Gallega de Innovación con los poderes adjudicadores de los cuáles es medio propio y servicio técnico tienen naturaleza instrumental y no contractual, y se articulan a través de los encargos a medios propios personificados previstos en el artículo 32 de la Ley 9/2017, de 8 de noviembre, de contratos del sector público, por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014. Las encomiendas o encargos se retribuirán mediante tarifas y comportarán la facultad del órgano que las efectúa de dictar instrucciones necesarias para su ejecución.
+2. Las relaciones de la Agencia Gallega de Innovación con los poderes adjudicadores de los cuáles es medio propio y servicio técnico tienen naturaleza instrumental y no contractual, y se articulan a través de los encargos a medios propios personificados previstos en el artículo 32 de la [Ley 9/2017](../../../estatal/02_gestion_y_administracion_centros/L9_2017_contratos_sector_publico_transponen_ordenamiento_juridico.md), de 8 de noviembre, de contratos del sector público, por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014. Las encomiendas o encargos se retribuirán mediante tarifas y comportarán la facultad del órgano que las efectúa de dictar instrucciones necesarias para su ejecución.
 La Agencia Gallega de Innovación no podrá participar en los procedimientos para la adjudicación de contratos convocados por los poderes adjudicadores de los cuáles sea medio propio y servicio técnico. No obstante, cuando no concurra ningún licitador se le podrá encargar la ejecución de la actividad objeto de licitación pública.
 En todo caso será de aplicación a Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia».
 Tres. Se modifica el artículo 9, que queda redactado como sigue:
@@ -3670,7 +3674,7 @@ Cinco. Se modifica el artículo 13, que queda redactado como sigue:
 1. Son competencias de la persona titular de la presidencia:
 a) La representación institucional y legal de la Agencia, sin perjuicio de las delegaciones que pueda establecer en la persona titular de la Dirección de la Agencia y de las funciones que a ésta le puedan corresponder.
 b) Las relaciones de la Agencia Gallega de Innovación con los órganos de la Administración general de la Comunidad Autónoma y de las restantes administraciones públicas a que dé lugar el ejercicio de las competencias y funciones establecidas en estos estatutos las mantendrá la Presidencia de la Agencia en el marco que, por propuesta de ella, establezca el Consejo Rector. La Presidencia podrá delegar el desarrollo ordinario de dichas relaciones en la persona titular de la Secretaría General Técnica de la Consellería de adscripción, en la persona titular de la Dirección y en el personal directivo de la Agencia.
-c) Presidir el Consejo Rector y desempeñar las demás competencias que, en ejercicio de esta función, le correspondan, según lo dispuesto en la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas y en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia.
+c) Presidir el Consejo Rector y desempeñar las demás competencias que, en ejercicio de esta función, le correspondan, según lo dispuesto en la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas y en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia.
 d) Suscribir con entidades públicas y privadas, en nombre de la Agencia Gallega de Innovación, convenios de colaboración excluidos de la legislación de contratos del sector público, sin perjuicio de su posible desconcentración.
 e) Proponer al Consello de la Xunta el nombramiento y cese de la persona titular de la Dirección de la Agencia.
 f) Remitir la propuesta de contrato plurianual de gestión a la Consellería con competencias en materia de hacienda y a la Consellería competente en materia de administraciones públicas para su presentación al Consello de la Xunta.
@@ -3694,7 +3698,7 @@ Ocho. Se modifica el artículo 16, que queda redactado como sigue:
 2. La convocatoria del Consejo Rector será realizada por el secretario con una antelación mínima de setenta y dos horas e incorporará la orden del día de los asuntos que se van a tratar.
 3. Para la válida constitución del Consejo Rector, además del presidente y del secretario o de quien los sustituya, deberán estar presentes, en la primera convocatoria, la mitad de sus miembros y, en la segunda convocatoria, la tercera parte de ellos.
 4. Los acuerdos del Consejo Rector se tomarán por mayoría de votos de sus miembros presentes o representados. En caso de empate, la Presidencia tendrá voto de calidad.
-5. Los demás aspectos relativos al funcionamiento del Consejo Rector se ajustarán a lo dispuesto en sus estatutos y reglamento de régimen interno; en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia, y en la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas.
+5. Los demás aspectos relativos al funcionamiento del Consejo Rector se ajustarán a lo dispuesto en sus estatutos y reglamento de régimen interno; en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia, y en la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas.
 6. El cargo en el Consejo Rector no será retribuido.
 7. Podrán asistir a las reuniones del Pleno del Consejo Rector, con voz pero sin voto, los representantes de entidades públicas o privadas, así como todas aquellas personas que sean convocadas por el presidente en calidad de expertos en alguna de las materias incluidas en el orden del día».
 Nueve. Se modifica el artículo 17, que queda redactado como sigue:
@@ -3741,7 +3745,7 @@ b) Informar al Consejo Rector con la periodicidad que éste decida, y cuando men
 c) Analizar los resultados de la gestión económico-financiera a través de la información que, de forma periódica, deberán proporcionarle los órganos gestores.
 d) Informar al Consejo Rector sobre la ejecución del presupuesto de la Agencia. Para tal efecto, deberá recibir de la Dirección informes trimestrales sobre el estado de ejecución presupuestaria.
 e) Recoger información sobre los sistemas de control y procedimientos internos establecidos para asegurar el debido cumplimiento de las disposiciones legales y demás normas aplicables, así como conocer de los informes de auditoría de cuentas e informes adicionales sobre funcionamiento del control interno y proponer al Consejo Rector las estrategias encaminadas a corregir las deficiencias observadas.
-3. El funcionamiento de la Comisión de Control se ajustará a lo dispuesto en su reglamento de régimen interno; en la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas y en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia.
+3. El funcionamiento de la Comisión de Control se ajustará a lo dispuesto en su reglamento de régimen interno; en la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas y en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia.
 4. El cargo en la Comisión de Control no será retribuido».
 Once. Se modifica el apartado 2 del artículo 20, que queda redactado como sigue:
 «2. Las unidades orgánicas en que se estructurará la Agencia serán cuatro áreas:
@@ -3895,11 +3899,11 @@ b) La Agencia para la Calidad del Sistema universitario de Galicia.
 3. Asimismo, queda adscrito a esta consellería el siguiente organismo:
 La Real Academia Gallega de Ciencias, a través de la Agencia Gallega de Innovación.
 4. Están adscritos a esta consellería con el carácter, misión y funciones establecidas en sus respectivas normas reguladoras, los órganos colegiados siguientes:
-a) El Consello Escolar de Galicia, creado por la Ley 3/1986, de 18 de diciembre.
+a) El Consello Escolar de Galicia, creado por la [Ley 3/1986](../02_gestion_y_administracion_centros/L3_1986_consejos_escolares_galicia.md), de 18 de diciembre.
 b) El Consejo Gallego de Universidades, creado por la Ley 2/2003, de 22 de mayo.
 c) El Consejo para la Coordinación de la Docencia Clínica en Galicia, creado por el Decreto 104/2011, de 11 de mayo.
 d) El Consejo Gallego de Formación Profesional, creado por el Decreto 110/1999, de 8 de abril, modificado por el Decreto 214/2003, de 20 de marzo.
-e) El Consejo para la Convivencia Escolar de la Comunidad Autónoma de Galicia, creado por el Decreto 8/2015, de 8 de enero.
+e) El Consejo para la Convivencia Escolar de la Comunidad Autónoma de Galicia, creado por el [Decreto 8/2015](../07_convivencia_bienestar_y_protocolos/D8_2015_desarrollo_ley_convivencia_participacion_comunidad_educativa.md), de 8 de enero.
 f) La Junta Autonómica de Directores de Centros de Enseñanza no Universitarios, creada por la Orden de 11 de noviembre de 1999 y, a nivel territorial, las juntas provinciales de directores de centros de enseñanza no universitaria, creadas por la Orden de 10 de diciembre de 1997.
 En la composición de los órganos colegiados adscritos a esta consellería se atenderá al principio de presencia equilibrada de hombres y mujeres.
 TÍTULO II
@@ -4545,13 +4549,13 @@ e) Tramitación de los conciertos educativos.
 f) Cualquier otra función análoga que le sea encomendada.
 5. Asimismo, en los departamentos territoriales existirán las siguientes unidades administrativas, que contarán con el nivel orgánico que se establezca a través de la relación de puestos de trabajo:
 5.1. Servicio Territorial de Inspección Educativa.
-A esta unidad le corresponden las funciones establecidas en el Decreto 99/2004, de 21 de mayo, que son las siguientes:
+A esta unidad le corresponden las funciones establecidas en el [Decreto 99/2004](../04_organizacion_escolar_y_funcionamiento/D99_2004_regulacion_inspeccion_educativa_galicia.md), de 21 de mayo, que son las siguientes:
 a) Asesoramiento, información y orientación a los distintos sectores de la comunidad educativa en materia de enseñanza.
 b) Inspección a los centros docentes, públicos y privados, no universitarios y de los recursos complementarios.
 c) Supervisión de las actas de evaluación, parciales y finales.
 d) Propuesta de medidas sobre la gestión de los recursos educativos y las demás funciones establecidas en el citado decreto.
 e) Cualquier otra función análoga que le sea encomendada.
-El Departamento Territorial de Pontevedra contará con una oficina de la Inspección Educativa en la ciudad de Vigo, integrada orgánica y funcionalmente en el indicado ámbito territorial, que realizará las funciones establecidas en el Decreto 99/2004, de 21 de mayo, ya citadas.
+El Departamento Territorial de Pontevedra contará con una oficina de la Inspección Educativa en la ciudad de Vigo, integrada orgánica y funcionalmente en el indicado ámbito territorial, que realizará las funciones establecidas en el [Decreto 99/2004](../04_organizacion_escolar_y_funcionamiento/D99_2004_regulacion_inspeccion_educativa_galicia.md), de 21 de mayo, ya citadas.
 Disposición adicional primera. Centros de Formación Profesional
 Los centros que impartan formación profesional, dependientes orgánicamente de las Consellerías de Promoción del Empleo, Comercio y Emigración, Consellería del Medio Rural y Consellería del Mar planificarán su oferta formativa anual de ciclos y orientada a la adquisición e incremento de las cualificaciones profesionales a lo largo de la vida, conforme a una planificación conjunta con la Consellería de Educación, Ciencia, Universidades y Formación Profesional.
 Disposición adicional segunda. Integración de la dimensión de igualdad de oportunidades entre las mujeres y los hombres
@@ -4589,7 +4593,7 @@ k) Apoyar la promoción y divulgación del conocimiento científico y tecnológi
 Dos. Se modifica el artículo 4, que queda redactado como sigue:
 «Artículo 4. Condición de medio propio y servicio técnico de la Administración general de la Comunidad Autónoma de Galicia
 1. La Agencia Gallega de Innovación tiene la consideración de medio propio y servicio técnico de la Administración general de la Comunidad Autónoma de Galicia y de los poderes adjudicadores dependientes de ella, por lo que está obligada a realizar los trabajos que aquella o éstos le encomienden en el ámbito de sus competencias y en los términos fijados en estos estatutos.
-2. Las relaciones de la Agencia Gallega de Innovación con los poderes adjudicadores de los cuáles es medio propio y servicio técnico tienen naturaleza instrumental y no contractual, y se articulan a través de los encargos a medios propios personificados previstos en el artículo 32 de la Ley 9/2017, de 8 de noviembre, de contratos del sector público, por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014. Las encomiendas o encargos se retribuirán mediante tarifas y comportarán la facultad del órgano que las efectúa de dictar instrucciones necesarias para su ejecución.
+2. Las relaciones de la Agencia Gallega de Innovación con los poderes adjudicadores de los cuáles es medio propio y servicio técnico tienen naturaleza instrumental y no contractual, y se articulan a través de los encargos a medios propios personificados previstos en el artículo 32 de la [Ley 9/2017](../../../estatal/02_gestion_y_administracion_centros/L9_2017_contratos_sector_publico_transponen_ordenamiento_juridico.md), de 8 de noviembre, de contratos del sector público, por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014. Las encomiendas o encargos se retribuirán mediante tarifas y comportarán la facultad del órgano que las efectúa de dictar instrucciones necesarias para su ejecución.
 La Agencia Gallega de Innovación no podrá participar en los procedimientos para la adjudicación de contratos convocados por los poderes adjudicadores de los cuáles sea medio propio y servicio técnico. No obstante, cuando no concurra ningún licitador se le podrá encargar la ejecución de la actividad objeto de licitación pública.
 En todo caso será de aplicación a Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia».
 Tres. Se modifica el artículo 9, que queda redactado como sigue:
@@ -4623,7 +4627,7 @@ Cinco. Se modifica el artículo 13, que queda redactado como sigue:
 1. Son competencias de la persona titular de la presidencia:
 a) La representación institucional y legal de la Agencia, sin perjuicio de las delegaciones que pueda establecer en la persona titular de la Dirección de la Agencia y de las funciones que a ésta le puedan corresponder.
 b) Las relaciones de la Agencia Gallega de Innovación con los órganos de la Administración general de la Comunidad Autónoma y de las restantes administraciones públicas a que dé lugar el ejercicio de las competencias y funciones establecidas en estos estatutos las mantendrá la Presidencia de la Agencia en el marco que, por propuesta de ella, establezca el Consejo Rector. La Presidencia podrá delegar el desarrollo ordinario de dichas relaciones en la persona titular de la Secretaría General Técnica de la Consellería de adscripción, en la persona titular de la Dirección y en el personal directivo de la Agencia.
-c) Presidir el Consejo Rector y desempeñar las demás competencias que, en ejercicio de esta función, le correspondan, según lo dispuesto en la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas y en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia.
+c) Presidir el Consejo Rector y desempeñar las demás competencias que, en ejercicio de esta función, le correspondan, según lo dispuesto en la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas y en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia.
 d) Suscribir con entidades públicas y privadas, en nombre de la Agencia Gallega de Innovación, convenios de colaboración excluidos de la legislación de contratos del sector público, sin perjuicio de su posible desconcentración.
 e) Proponer al Consello de la Xunta el nombramiento y cese de la persona titular de la Dirección de la Agencia.
 f) Remitir la propuesta de contrato plurianual de gestión a la Consellería con competencias en materia de hacienda y a la Consellería competente en materia de administraciones públicas para su presentación al Consello de la Xunta.
@@ -4647,7 +4651,7 @@ Ocho. Se modifica el artículo 16, que queda redactado como sigue:
 2. La convocatoria del Consejo Rector será realizada por el secretario con una antelación mínima de setenta y dos horas e incorporará la orden del día de los asuntos que se van a tratar.
 3. Para la válida constitución del Consejo Rector, además del presidente y del secretario o de quien los sustituya, deberán estar presentes, en la primera convocatoria, la mitad de sus miembros y, en la segunda convocatoria, la tercera parte de ellos.
 4. Los acuerdos del Consejo Rector se tomarán por mayoría de votos de sus miembros presentes o representados. En caso de empate, la Presidencia tendrá voto de calidad.
-5. Los demás aspectos relativos al funcionamiento del Consejo Rector se ajustarán a lo dispuesto en sus estatutos y reglamento de régimen interno; en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia, y en la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas.
+5. Los demás aspectos relativos al funcionamiento del Consejo Rector se ajustarán a lo dispuesto en sus estatutos y reglamento de régimen interno; en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia, y en la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas.
 6. El cargo en el Consejo Rector no será retribuido.
 7. Podrán asistir a las reuniones del Pleno del Consejo Rector, con voz pero sin voto, los representantes de entidades públicas o privadas, así como todas aquellas personas que sean convocadas por el presidente en calidad de expertos en alguna de las materias incluidas en el orden del día».
 Nueve. Se modifica el artículo 17, que queda redactado como sigue:
@@ -4694,7 +4698,7 @@ b) Informar al Consejo Rector con la periodicidad que éste decida, y cuando men
 c) Analizar los resultados de la gestión económico-financiera a través de la información que, de forma periódica, deberán proporcionarle los órganos gestores.
 d) Informar al Consejo Rector sobre la ejecución del presupuesto de la Agencia. Para tal efecto, deberá recibir de la Dirección informes trimestrales sobre el estado de ejecución presupuestaria.
 e) Recoger información sobre los sistemas de control y procedimientos internos establecidos para asegurar el debido cumplimiento de las disposiciones legales y demás normas aplicables, así como conocer de los informes de auditoría de cuentas e informes adicionales sobre funcionamiento del control interno y proponer al Consejo Rector las estrategias encaminadas a corregir las deficiencias observadas.
-3. El funcionamiento de la Comisión de Control se ajustará a lo dispuesto en su reglamento de régimen interno; en la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas y en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia.
+3. El funcionamiento de la Comisión de Control se ajustará a lo dispuesto en su reglamento de régimen interno; en la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas y en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia.
 4. El cargo en la Comisión de Control no será retribuido».
 Once. Se modifica el apartado 2 del artículo 20, que queda redactado como sigue:
 «2. Las unidades orgánicas en que se estructurará la Agencia serán cuatro áreas:
@@ -4854,11 +4858,11 @@ b) La Agencia para la Calidad del Sistema universitario de Galicia.
 3. Asimismo, queda adscrito a esta consellería el siguiente organismo:
 La Real Academia Gallega de Ciencias, a través de la Agencia Gallega de Innovación.
 4. Están adscritos a esta consellería con el carácter, misión y funciones establecidas en sus respectivas normas reguladoras, los órganos colegiados siguientes:
-a) El Consello Escolar de Galicia, creado por la Ley 3/1986, de 18 de diciembre.
+a) El Consello Escolar de Galicia, creado por la [Ley 3/1986](../02_gestion_y_administracion_centros/L3_1986_consejos_escolares_galicia.md), de 18 de diciembre.
 b) El Consejo Gallego de Universidades, creado por la Ley 2/2003, de 22 de mayo.
 c) El Consejo para la Coordinación de la Docencia Clínica en Galicia, creado por el Decreto 104/2011, de 11 de mayo.
 d) El Consejo Gallego de Formación Profesional, creado por el Decreto 110/1999, de 8 de abril, modificado por el Decreto 214/2003, de 20 de marzo.
-e) El Consejo para la Convivencia Escolar de la Comunidad Autónoma de Galicia, creado por el Decreto 8/2015, de 8 de enero.
+e) El Consejo para la Convivencia Escolar de la Comunidad Autónoma de Galicia, creado por el [Decreto 8/2015](../07_convivencia_bienestar_y_protocolos/D8_2015_desarrollo_ley_convivencia_participacion_comunidad_educativa.md), de 8 de enero.
 f) La Junta Autonómica de Directores de Centros de Enseñanza no Universitarios, creada por la Orden de 11 de noviembre de 1999 y, a nivel territorial, las juntas provinciales de directores de centros de enseñanza no universitaria, creadas por la Orden de 10 de diciembre de 1997.
 En la composición de los órganos colegiados adscritos a esta consellería se atenderá al principio de presencia equilibrada de hombres y mujeres.
 TÍTULO II
@@ -5504,13 +5508,13 @@ e) Tramitación de los conciertos educativos.
 f) Cualquier otra función análoga que le sea encomendada.
 5. Asimismo, en los departamentos territoriales existirán las siguientes unidades administrativas, que contarán con el nivel orgánico que se establezca a través de la relación de puestos de trabajo:
 5.1. Servicio Territorial de Inspección Educativa.
-A esta unidad le corresponden las funciones establecidas en el Decreto 99/2004, de 21 de mayo, que son las siguientes:
+A esta unidad le corresponden las funciones establecidas en el [Decreto 99/2004](../04_organizacion_escolar_y_funcionamiento/D99_2004_regulacion_inspeccion_educativa_galicia.md), de 21 de mayo, que son las siguientes:
 a) Asesoramiento, información y orientación a los distintos sectores de la comunidad educativa en materia de enseñanza.
 b) Inspección a los centros docentes, públicos y privados, no universitarios y de los recursos complementarios.
 c) Supervisión de las actas de evaluación, parciales y finales.
 d) Propuesta de medidas sobre la gestión de los recursos educativos y las demás funciones establecidas en el citado decreto.
 e) Cualquier otra función análoga que le sea encomendada.
-El Departamento Territorial de Pontevedra contará con una oficina de la Inspección Educativa en la ciudad de Vigo, integrada orgánica y funcionalmente en el indicado ámbito territorial, que realizará las funciones establecidas en el Decreto 99/2004, de 21 de mayo, ya citadas.
+El Departamento Territorial de Pontevedra contará con una oficina de la Inspección Educativa en la ciudad de Vigo, integrada orgánica y funcionalmente en el indicado ámbito territorial, que realizará las funciones establecidas en el [Decreto 99/2004](../04_organizacion_escolar_y_funcionamiento/D99_2004_regulacion_inspeccion_educativa_galicia.md), de 21 de mayo, ya citadas.
 Disposición adicional primera. Centros de Formación Profesional
 Los centros que impartan formación profesional, dependientes orgánicamente de las Consellerías de Promoción del Empleo, Comercio y Emigración, Consellería del Medio Rural y Consellería del Mar planificarán su oferta formativa anual de ciclos y orientada a la adquisición e incremento de las cualificaciones profesionales a lo largo de la vida, conforme a una planificación conjunta con la Consellería de Educación, Ciencia, Universidades y Formación Profesional.
 Disposición adicional segunda. Integración de la dimensión de igualdad de oportunidades entre las mujeres y los hombres
@@ -5548,7 +5552,7 @@ k) Apoyar la promoción y divulgación del conocimiento científico y tecnológi
 Dos. Se modifica el artículo 4, que queda redactado como sigue:
 «Artículo 4. Condición de medio propio y servicio técnico de la Administración general de la Comunidad Autónoma de Galicia
 1. La Agencia Gallega de Innovación tiene la consideración de medio propio y servicio técnico de la Administración general de la Comunidad Autónoma de Galicia y de los poderes adjudicadores dependientes de ella, por lo que está obligada a realizar los trabajos que aquella o éstos le encomienden en el ámbito de sus competencias y en los términos fijados en estos estatutos.
-2. Las relaciones de la Agencia Gallega de Innovación con los poderes adjudicadores de los cuáles es medio propio y servicio técnico tienen naturaleza instrumental y no contractual, y se articulan a través de los encargos a medios propios personificados previstos en el artículo 32 de la Ley 9/2017, de 8 de noviembre, de contratos del sector público, por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014. Las encomiendas o encargos se retribuirán mediante tarifas y comportarán la facultad del órgano que las efectúa de dictar instrucciones necesarias para su ejecución.
+2. Las relaciones de la Agencia Gallega de Innovación con los poderes adjudicadores de los cuáles es medio propio y servicio técnico tienen naturaleza instrumental y no contractual, y se articulan a través de los encargos a medios propios personificados previstos en el artículo 32 de la [Ley 9/2017](../../../estatal/02_gestion_y_administracion_centros/L9_2017_contratos_sector_publico_transponen_ordenamiento_juridico.md), de 8 de noviembre, de contratos del sector público, por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014. Las encomiendas o encargos se retribuirán mediante tarifas y comportarán la facultad del órgano que las efectúa de dictar instrucciones necesarias para su ejecución.
 La Agencia Gallega de Innovación no podrá participar en los procedimientos para la adjudicación de contratos convocados por los poderes adjudicadores de los cuáles sea medio propio y servicio técnico. No obstante, cuando no concurra ningún licitador se le podrá encargar la ejecución de la actividad objeto de licitación pública.
 En todo caso será de aplicación a Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia».
 Tres. Se modifica el artículo 9, que queda redactado como sigue:
@@ -5582,7 +5586,7 @@ Cinco. Se modifica el artículo 13, que queda redactado como sigue:
 1. Son competencias de la persona titular de la presidencia:
 a) La representación institucional y legal de la Agencia, sin perjuicio de las delegaciones que pueda establecer en la persona titular de la Dirección de la Agencia y de las funciones que a ésta le puedan corresponder.
 b) Las relaciones de la Agencia Gallega de Innovación con los órganos de la Administración general de la Comunidad Autónoma y de las restantes administraciones públicas a que dé lugar el ejercicio de las competencias y funciones establecidas en estos estatutos las mantendrá la Presidencia de la Agencia en el marco que, por propuesta de ella, establezca el Consejo Rector. La Presidencia podrá delegar el desarrollo ordinario de dichas relaciones en la persona titular de la Secretaría General Técnica de la Consellería de adscripción, en la persona titular de la Dirección y en el personal directivo de la Agencia.
-c) Presidir el Consejo Rector y desempeñar las demás competencias que, en ejercicio de esta función, le correspondan, según lo dispuesto en la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas y en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia.
+c) Presidir el Consejo Rector y desempeñar las demás competencias que, en ejercicio de esta función, le correspondan, según lo dispuesto en la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas y en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia.
 d) Suscribir con entidades públicas y privadas, en nombre de la Agencia Gallega de Innovación, convenios de colaboración excluidos de la legislación de contratos del sector público, sin perjuicio de su posible desconcentración.
 e) Proponer al Consello de la Xunta el nombramiento y cese de la persona titular de la Dirección de la Agencia.
 f) Remitir la propuesta de contrato plurianual de gestión a la Consellería con competencias en materia de hacienda y a la Consellería competente en materia de administraciones públicas para su presentación al Consello de la Xunta.
@@ -5606,7 +5610,7 @@ Ocho. Se modifica el artículo 16, que queda redactado como sigue:
 2. La convocatoria del Consejo Rector será realizada por el secretario con una antelación mínima de setenta y dos horas e incorporará la orden del día de los asuntos que se van a tratar.
 3. Para la válida constitución del Consejo Rector, además del presidente y del secretario o de quien los sustituya, deberán estar presentes, en la primera convocatoria, la mitad de sus miembros y, en la segunda convocatoria, la tercera parte de ellos.
 4. Los acuerdos del Consejo Rector se tomarán por mayoría de votos de sus miembros presentes o representados. En caso de empate, la Presidencia tendrá voto de calidad.
-5. Los demás aspectos relativos al funcionamiento del Consejo Rector se ajustarán a lo dispuesto en sus estatutos y reglamento de régimen interno; en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia, y en la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas.
+5. Los demás aspectos relativos al funcionamiento del Consejo Rector se ajustarán a lo dispuesto en sus estatutos y reglamento de régimen interno; en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia, y en la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas.
 6. El cargo en el Consejo Rector no será retribuido.
 7. Podrán asistir a las reuniones del Pleno del Consejo Rector, con voz pero sin voto, los representantes de entidades públicas o privadas, así como todas aquellas personas que sean convocadas por el presidente en calidad de expertos en alguna de las materias incluidas en el orden del día».
 Nueve. Se modifica el artículo 17, que queda redactado como sigue:
@@ -5653,7 +5657,7 @@ b) Informar al Consejo Rector con la periodicidad que éste decida, y cuando men
 c) Analizar los resultados de la gestión económico-financiera a través de la información que, de forma periódica, deberán proporcionarle los órganos gestores.
 d) Informar al Consejo Rector sobre la ejecución del presupuesto de la Agencia. Para tal efecto, deberá recibir de la Dirección informes trimestrales sobre el estado de ejecución presupuestaria.
 e) Recoger información sobre los sistemas de control y procedimientos internos establecidos para asegurar el debido cumplimiento de las disposiciones legales y demás normas aplicables, así como conocer de los informes de auditoría de cuentas e informes adicionales sobre funcionamiento del control interno y proponer al Consejo Rector las estrategias encaminadas a corregir las deficiencias observadas.
-3. El funcionamiento de la Comisión de Control se ajustará a lo dispuesto en su reglamento de régimen interno; en la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas y en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia.
+3. El funcionamiento de la Comisión de Control se ajustará a lo dispuesto en su reglamento de régimen interno; en la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas y en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia.
 4. El cargo en la Comisión de Control no será retribuido».
 Once. Se modifica el apartado 2 del artículo 20, que queda redactado como sigue:
 «2. Las unidades orgánicas en que se estructurará la Agencia serán cuatro áreas:
@@ -5837,7 +5841,7 @@ La Real Academia Gallega de Ciencias, a través de la Agencia Gallega de Innovac
 
 4. Están adscritos a esta consellería con el carácter, misión y funciones establecidas en sus respectivas normas reguladoras, los órganos colegiados siguientes:
 
-a) El Consello Escolar de Galicia, creado por la Ley 3/1986, de 18 de diciembre.
+a) El Consello Escolar de Galicia, creado por la [Ley 3/1986](../02_gestion_y_administracion_centros/L3_1986_consejos_escolares_galicia.md), de 18 de diciembre.
 
 b) El Consejo Gallego de Universidades, creado por la Ley 2/2003, de 22 de mayo.
 
@@ -5845,7 +5849,7 @@ c) El Consejo para la Coordinación de la Docencia Clínica en Galicia, creado p
 
 d) El Consejo Gallego de Formación Profesional, creado por el Decreto 110/1999, de 8 de abril, modificado por el Decreto 214/2003, de 20 de marzo.
 
-e) El Consejo para la Convivencia Escolar de la Comunidad Autónoma de Galicia, creado por el Decreto 8/2015, de 8 de enero.
+e) El Consejo para la Convivencia Escolar de la Comunidad Autónoma de Galicia, creado por el [Decreto 8/2015](../07_convivencia_bienestar_y_protocolos/D8_2015_desarrollo_ley_convivencia_participacion_comunidad_educativa.md), de 8 de enero.
 
 f) La Junta Autonómica de Directores de Centros de Enseñanza no Universitarios, creada por la Orden de 11 de noviembre de 1999 y, a nivel territorial, las juntas provinciales de directores de centros de enseñanza no universitaria, creadas por la Orden de 10 de diciembre de 1997.
 
@@ -7137,7 +7141,7 @@ f) Cualquier otra función análoga que le sea encomendada.
 
 5.1. Servicio Territorial de Inspección Educativa.
 
-A esta unidad le corresponden las funciones establecidas en el Decreto 99/2004, de 21 de mayo, que son las siguientes:
+A esta unidad le corresponden las funciones establecidas en el [Decreto 99/2004](../04_organizacion_escolar_y_funcionamiento/D99_2004_regulacion_inspeccion_educativa_galicia.md), de 21 de mayo, que son las siguientes:
 
 a) Asesoramiento, información y orientación a los distintos sectores de la comunidad educativa en materia de enseñanza.
 
@@ -7149,7 +7153,7 @@ d) Propuesta de medidas sobre la gestión de los recursos educativos y las demá
 
 e) Cualquier otra función análoga que le sea encomendada.
 
-El Departamento Territorial de Pontevedra contará con una oficina de la Inspección Educativa en la ciudad de Vigo, integrada orgánica y funcionalmente en el indicado ámbito territorial, que realizará las funciones establecidas en el Decreto 99/2004, de 21 de mayo, ya citadas.
+El Departamento Territorial de Pontevedra contará con una oficina de la Inspección Educativa en la ciudad de Vigo, integrada orgánica y funcionalmente en el indicado ámbito territorial, que realizará las funciones establecidas en el [Decreto 99/2004](../04_organizacion_escolar_y_funcionamiento/D99_2004_regulacion_inspeccion_educativa_galicia.md), de 21 de mayo, ya citadas.
 
 ### Disposición adicional primera. Centros de Formación Profesional
 
@@ -7225,7 +7229,7 @@ Dos. Se modifica el artículo 4, que queda redactado como sigue:
 
 1. La Agencia Gallega de Innovación tiene la consideración de medio propio y servicio técnico de la Administración general de la Comunidad Autónoma de Galicia y de los poderes adjudicadores dependientes de ella, por lo que está obligada a realizar los trabajos que aquella o éstos le encomienden en el ámbito de sus competencias y en los términos fijados en estos estatutos.
 
-2. Las relaciones de la Agencia Gallega de Innovación con los poderes adjudicadores de los cuáles es medio propio y servicio técnico tienen naturaleza instrumental y no contractual, y se articulan a través de los encargos a medios propios personificados previstos en el artículo 32 de la Ley 9/2017, de 8 de noviembre, de contratos del sector público, por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014. Las encomiendas o encargos se retribuirán mediante tarifas y comportarán la facultad del órgano que las efectúa de dictar instrucciones necesarias para su ejecución.
+2. Las relaciones de la Agencia Gallega de Innovación con los poderes adjudicadores de los cuáles es medio propio y servicio técnico tienen naturaleza instrumental y no contractual, y se articulan a través de los encargos a medios propios personificados previstos en el artículo 32 de la [Ley 9/2017](../../../estatal/02_gestion_y_administracion_centros/L9_2017_contratos_sector_publico_transponen_ordenamiento_juridico.md), de 8 de noviembre, de contratos del sector público, por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014. Las encomiendas o encargos se retribuirán mediante tarifas y comportarán la facultad del órgano que las efectúa de dictar instrucciones necesarias para su ejecución.
 
 La Agencia Gallega de Innovación no podrá participar en los procedimientos para la adjudicación de contratos convocados por los poderes adjudicadores de los cuáles sea medio propio y servicio técnico. No obstante, cuando no concurra ningún licitador se le podrá encargar la ejecución de la actividad objeto de licitación pública.
 
@@ -7293,7 +7297,7 @@ a) La representación institucional y legal de la Agencia, sin perjuicio de las 
 
 b) Las relaciones de la Agencia Gallega de Innovación con los órganos de la Administración general de la Comunidad Autónoma y de las restantes administraciones públicas a que dé lugar el ejercicio de las competencias y funciones establecidas en estos estatutos las mantendrá la Presidencia de la Agencia en el marco que, por propuesta de ella, establezca el Consejo Rector. La Presidencia podrá delegar el desarrollo ordinario de dichas relaciones en la persona titular de la Secretaría General Técnica de la Consellería de adscripción, en la persona titular de la Dirección y en el personal directivo de la Agencia.
 
-c) Presidir el Consejo Rector y desempeñar las demás competencias que, en ejercicio de esta función, le correspondan, según lo dispuesto en la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas y en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia.
+c) Presidir el Consejo Rector y desempeñar las demás competencias que, en ejercicio de esta función, le correspondan, según lo dispuesto en la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas y en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia.
 
 d) Suscribir con entidades públicas y privadas, en nombre de la Agencia Gallega de Innovación, convenios de colaboración excluidos de la legislación de contratos del sector público, sin perjuicio de su posible desconcentración.
 
@@ -7341,7 +7345,7 @@ Ocho. Se modifica el artículo 16, que queda redactado como sigue:
 
 4. Los acuerdos del Consejo Rector se tomarán por mayoría de votos de sus miembros presentes o representados. En caso de empate, la Presidencia tendrá voto de calidad.
 
-5. Los demás aspectos relativos al funcionamiento del Consejo Rector se ajustarán a lo dispuesto en sus estatutos y reglamento de régimen interno; en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia, y en la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas.
+5. Los demás aspectos relativos al funcionamiento del Consejo Rector se ajustarán a lo dispuesto en sus estatutos y reglamento de régimen interno; en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia, y en la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas.
 
 6. El cargo en el Consejo Rector no será retribuido.
 
@@ -7435,7 +7439,7 @@ d) Informar al Consejo Rector sobre la ejecución del presupuesto de la Agencia.
 
 e) Recoger información sobre los sistemas de control y procedimientos internos establecidos para asegurar el debido cumplimiento de las disposiciones legales y demás normas aplicables, así como conocer de los informes de auditoría de cuentas e informes adicionales sobre funcionamiento del control interno y proponer al Consejo Rector las estrategias encaminadas a corregir las deficiencias observadas.
 
-3. El funcionamiento de la Comisión de Control se ajustará a lo dispuesto en su reglamento de régimen interno; en la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas y en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia.
+3. El funcionamiento de la Comisión de Control se ajustará a lo dispuesto en su reglamento de régimen interno; en la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas y en la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia.
 
 4. El cargo en la Comisión de Control no será retribuido».
 
@@ -7664,3 +7668,15 @@ Santiago de Compostela, veinte de mayo de dos mil veinticuatro
 Alfonso Rueda ValenzuelaPresidente
 
 Román Rodríguez GonzálezConselleiro de Educación, Ciencia,Universidades y Formación Profesional
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L9_2017 Contratos del Sector Publico (LCSP)**](../../../estatal/02_gestion_y_administracion_centros/L9_2017_contratos_sector_publico_transponen_ordenamiento_juridico.md)
+- [**D8_2015 Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D8_2015_desarrollo_ley_convivencia_participacion_comunidad_educativa.md)
+- [**D99/2004**](../04_organizacion_escolar_y_funcionamiento/D99_2004_regulacion_inspeccion_educativa_galicia.md)
+- [**L3/1986**](../02_gestion_y_administracion_centros/L3_1986_consejos_escolares_galicia.md)
+

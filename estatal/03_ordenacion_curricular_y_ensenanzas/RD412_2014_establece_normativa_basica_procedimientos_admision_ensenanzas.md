@@ -39,235 +39,9 @@ relaciones:
   - norma_id: norm-es-2010-12201
     articulos_destino:
     - Art. 38
-  - norma_id: norm-es-lo-2-2006
-    articulos_destino:
-    - Art. 42
-    - Art. 38
-  - norma_id: norm-es-2016-3229
-    articulos_destino:
-    - Art. 42
-    - Art. 38
-  - norma_id: norm-es-2021-20113
-    articulos_destino:
-    - Art. 42
-    - Art. 38
-  - norma_id: norm-es-2010-12201
-    articulos_destino:
-    - Art. 42
-    - Art. 38
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo I
-    articulos_destino:
-    - Art. 1
-    - Art. 38
-    - Art. 69
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo I
-    articulos_destino:
-    - Art. 1
-    - Art. 38
-    - Art. 69
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo I
-    articulos_destino:
-    - Art. 1
-    - Art. 38
-    - Art. 69
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo V. Criterios específicos para la adjudicación de plazas
-      por las Universidades públicas.
-    articulos_origen:
-    - D. Adicional tercera. Estudiantes en posesión de títulos, estudios y diplomas
-      obtenidos con anterioridad a la entrada en vigor de la [Ley Orgánica 8/2013](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md),
-      de 9 de diciembre, para la Mejora de la Calidad Educativa.
-    articulos_destino:
-    - Art. 38
-  - norma_id: norm-es-2016-3229
-    capitulo_origen: Capítulo V. Criterios específicos para la adjudicación de plazas
-      por las Universidades públicas.
-    articulos_origen:
-    - D. Adicional tercera. Estudiantes en posesión de títulos, estudios y diplomas
-      obtenidos con anterioridad a la entrada en vigor de la [Ley Orgánica 8/2013](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md),
-      de 9 de diciembre, para la Mejora de la Calidad Educativa.
-    articulos_destino:
-    - Art. 38
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo V. Criterios específicos para la adjudicación de plazas
-      por las Universidades públicas.
-    articulos_origen:
-    - D. Adicional tercera. Estudiantes en posesión de títulos, estudios y diplomas
-      obtenidos con anterioridad a la entrada en vigor de la [Ley Orgánica 8/2013](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md),
-      de 9 de diciembre, para la Mejora de la Calidad Educativa.
-    articulos_destino:
-    - Art. 38
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo V. Criterios específicos para la adjudicación de plazas
-      por las Universidades públicas.
-    articulos_origen:
-    - D. Adicional tercera. Estudiantes en posesión de títulos, estudios y diplomas
-      obtenidos con anterioridad a la entrada en vigor de la [Ley Orgánica 8/2013](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md),
-      de 9 de diciembre, para la Mejora de la Calidad Educativa.
-    articulos_destino:
-    - Art. 38
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo V. Criterios específicos para la adjudicación de plazas
-      por las Universidades públicas.
-    articulos_origen:
-    - D. Adicional tercera. Estudiantes en posesión de títulos, estudios y diplomas
-      obtenidos con anterioridad a la entrada en vigor de la [Ley Orgánica 8/2013](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md),
-      de 9 de diciembre, para la Mejora de la Calidad Educativa.
-    articulos_destino:
-    - Art. 37
-  - norma_id: norm-es-2016-3229
-    capitulo_origen: Capítulo V. Criterios específicos para la adjudicación de plazas
-      por las Universidades públicas.
-    articulos_origen:
-    - D. Adicional tercera. Estudiantes en posesión de títulos, estudios y diplomas
-      obtenidos con anterioridad a la entrada en vigor de la [Ley Orgánica 8/2013](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md),
-      de 9 de diciembre, para la Mejora de la Calidad Educativa.
-    articulos_destino:
-    - Art. 37
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo V. Criterios específicos para la adjudicación de plazas
-      por las Universidades públicas.
-    articulos_origen:
-    - D. Adicional tercera. Estudiantes en posesión de títulos, estudios y diplomas
-      obtenidos con anterioridad a la entrada en vigor de la [Ley Orgánica 8/2013](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md),
-      de 9 de diciembre, para la Mejora de la Calidad Educativa.
-    articulos_destino:
-    - Art. 37
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo V. Criterios específicos para la adjudicación de plazas
-      por las Universidades públicas.
-    articulos_origen:
-    - D. Adicional tercera. Estudiantes en posesión de títulos, estudios y diplomas
-      obtenidos con anterioridad a la entrada en vigor de la [Ley Orgánica 8/2013](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md),
-      de 9 de diciembre, para la Mejora de la Calidad Educativa.
-    articulos_destino:
-    - Art. 37
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo V. Criterios específicos para la adjudicación de plazas
-      por las Universidades públicas.
-    articulos_origen:
-    - D. Adicional cuarta. Calendario de implantación.
-    articulos_destino:
-    - Art. 37
-  - norma_id: norm-es-2016-3229
-    capitulo_origen: Capítulo V. Criterios específicos para la adjudicación de plazas
-      por las Universidades públicas.
-    articulos_origen:
-    - D. Adicional cuarta. Calendario de implantación.
-    articulos_destino:
-    - Art. 37
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo V. Criterios específicos para la adjudicación de plazas
-      por las Universidades públicas.
-    articulos_origen:
-    - D. Adicional cuarta. Calendario de implantación.
-    articulos_destino:
-    - Art. 37
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo V. Criterios específicos para la adjudicación de plazas
-      por las Universidades públicas.
-    articulos_origen:
-    - D. Adicional cuarta. Calendario de implantación.
-    articulos_destino:
-    - Art. 37
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo V. Criterios específicos para la adjudicación de plazas
-      por las Universidades públicas.
-    articulos_origen:
-    - D. Transitoria única. Cursos académicos 2014-2015 a 2016-2017. 1. Sin perjuicio
-      de lo dispuesto en la disposición adicional cuarta, para la admisión a los estudios
-      universitarios oficiales de Grado en las Universidades españolas en los cursos
-      académicos 2014-2015, 2015-2016 y 2016-2017 las Universidades podrán utilizar
-      como criterio de valoración en los procedimientos de admisión la superación
-      de las materias de la prueba de acceso a la universidad y la calificación obtenida
-      en las mismas.
-    articulos_destino:
-    - Art. 38
-    - Art. 9
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo V. Criterios específicos para la adjudicación de plazas
-      por las Universidades públicas.
-    articulos_origen:
-    - D. Transitoria única. Cursos académicos 2014-2015 a 2016-2017. 1. Sin perjuicio
-      de lo dispuesto en la disposición adicional cuarta, para la admisión a los estudios
-      universitarios oficiales de Grado en las Universidades españolas en los cursos
-      académicos 2014-2015, 2015-2016 y 2016-2017 las Universidades podrán utilizar
-      como criterio de valoración en los procedimientos de admisión la superación
-      de las materias de la prueba de acceso a la universidad y la calificación obtenida
-      en las mismas.
-    articulos_destino:
-    - Art. 38
-    - Art. 9
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo V. Criterios específicos para la adjudicación de plazas
-      por las Universidades públicas.
-    articulos_origen:
-    - D. Transitoria única. Cursos académicos 2014-2015 a 2016-2017. 1. Sin perjuicio
-      de lo dispuesto en la disposición adicional cuarta, para la admisión a los estudios
-      universitarios oficiales de Grado en las Universidades españolas en los cursos
-      académicos 2014-2015, 2015-2016 y 2016-2017 las Universidades podrán utilizar
-      como criterio de valoración en los procedimientos de admisión la superación
-      de las materias de la prueba de acceso a la universidad y la calificación obtenida
-      en las mismas.
-    articulos_destino:
-    - Art. 38
-    - Art. 9
   cita:
   - norma_id: norm-es-2016-3229
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 27
-  - norma_id: norm-es-2016-3229
-    capitulo_origen: Capítulo II. Acceso a los estudios universitarios oficiales de
-      Grado.
-    articulos_origen:
-    - Art. 3
-  - norma_id: norm-es-2016-3229
-    capitulo_origen: Capítulo III. Admisión a las enseñanzas universitarias oficiales
-      de Grado.
-    articulos_origen:
-    - Art. 9
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo IV. Procedimientos específicos de acceso y admisión.
-    seccion_origen: Sección 1. ª Personas mayores de 25 años artículo 11 Acceso a
-      las enseñanzas universitarias oficiales de Grado para mayores de 25 años. Las
-      personas mayores de 25 años de edad que no posean ninguna titulación académica
-      que de acceso a la universidad por otras vías, podrán acceder a las enseñanzas
-      universitarias oficiales de Grado mediante la superación de una prueba de acceso.
-      Sólo podrán concurrir a dicha prueba de acceso quienes cumplan o hayan cumplido
-      los 25 años de edad en el año natural en que se celebre dicha prueba.
-    articulos_origen:
-    - Art. 15
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo IV. Procedimientos específicos de acceso y admisión.
-    seccion_origen: Sección 3. ª Personas mayores de 45 años
-    articulos_origen:
-    - Art. 20
-  - norma_id: norm-es-2016-3229
-    capitulo_origen: Capítulo V. Criterios específicos para la adjudicación de plazas
-      por las Universidades públicas.
-    articulos_origen:
-    - D. Adicional tercera. Estudiantes en posesión de títulos, estudios y diplomas
-      obtenidos con anterioridad a la entrada en vigor de la [Ley Orgánica 8/2013](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md),
-      de 9 de diciembre, para la Mejora de la Calidad Educativa.
-    disposiciones_destino:
-    - D. Adicional tercera
   fundamentado_en:
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 149
-    - Art. 27
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo V. Criterios específicos para la adjudicación de plazas
-      por las Universidades públicas.
-    articulos_origen:
-    - D. Final primera. Título competencial y carácter básico.
-    articulos_destino:
-    - Art. 149
-    - Art. 27
   - norma_id: norm-es-2010-12201
   - norma_id: norm-es-2016-3229
   - norma_id: norm-es-2021-20113
@@ -278,13 +52,10 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-ce-1978
   articulos:
-  - norma_id: '1'
-  - norma_id: '2'
   - norma_id: norm-es-2016-3229
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2016-3229
 - norma_id: norm-es-2021-20113
@@ -294,7 +65,7 @@ fundamentos_derecho:
 
 ## Preámbulo
 
-La [Ley Orgánica 8/2013](LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de la Calidad Educativa (LOMCE) modifica los requisitos de acceso y admisión a las enseñanzas oficiales de Grado desde el título de Bachiller o equivalente, desde el título de Técnico Superior de Formación Profesional, de Técnico Superior de Artes Plásticas y Diseño o de Técnico Deportivo Superior así como para los estudiantes procedentes de sistemas educativos extranjeros.
+La Ley Orgánica 8/2013, de 9 de diciembre, para la Mejora de la Calidad Educativa (LOMCE) modifica los requisitos de acceso y admisión a las enseñanzas oficiales de Grado desde el título de Bachiller o equivalente, desde el título de Técnico Superior de Formación Profesional, de Técnico Superior de Artes Plásticas y Diseño o de Técnico Deportivo Superior así como para los estudiantes procedentes de sistemas educativos extranjeros.
 
 En esta nueva regulación desaparece la superación de la prueba de acceso a la universidad como requisito de acceso a las enseñanzas universitarias oficiales de Grado y se establece como requisito la posesión de la titulación que da acceso a la universidad: título de Bachiller o título, diploma o estudios equivalentes, y títulos de Técnico Superior de Formación Profesional, de Técnico Superior de Artes Plásticas y Diseño, o de Técnico Deportivo Superior.
 
@@ -304,11 +75,11 @@ Los criterios de valoración y procedimientos de admisión establecidos por las 
 
 Los estudiantes procedentes de sistemas educativos pertenecientes a países con los que no se hayan suscrito acuerdos internacionales para el reconocimiento de títulos en régimen de reciprocidad podrán acceder a los estudios oficiales de Grado previa homologación de sus estudios por los correspondientes españoles, de acuerdo con los criterios de admisión específicos establecidos por las Universidades y regulados en este real decreto.
 
-Esta nueva regulación exige, de acuerdo con lo dispuesto en el apartado 3 del artículo 42 de la Ley Orgánica 6/2001, de 21 de diciembre, de Universidades, en su redacción introducida por la [Ley Orgánica 8/2013](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, que el Gobierno, previo informe de la Conferencia General de Política Universitaria, establezca las normas básicas para la admisión de los estudiantes que soliciten ingresar en los centros universitarios, siempre con respeto a los principios de igualdad, mérito y capacidad y en todo caso de conformidad con lo indicado en el artículo 38 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
+Esta nueva regulación exige, de acuerdo con lo dispuesto en el apartado 3 del artículo 42 de la Ley Orgánica 6/2001, de 21 de diciembre, de Universidades, en su redacción introducida por la Ley Orgánica 8/2013, de 9 de diciembre, que el Gobierno, previo informe de la Conferencia General de Política Universitaria, establezca las normas básicas para la admisión de los estudiantes que soliciten ingresar en los centros universitarios, siempre con respeto a los principios de igualdad, mérito y capacidad y en todo caso de conformidad con lo indicado en el artículo 38 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 De acuerdo con este mandato, el presente real decreto tiene por objeto establecer la normativa básica de los procedimientos de admisión a las enseñanzas universitarias oficiales de Grado. Asimismo, se establece el calendario de implantación de este procedimiento, se determinan los criterios y condiciones para el mantenimiento de la calificación obtenida en la prueba de acceso a la universidad y se establece un período transitorio hasta llegar a la implantación general de esta nueva normativa.
 
-En cuanto al calendario de implantación, este nuevo sistema de admisión a las enseñanzas universitarias oficiales de Grado será de aplicación a los estudiantes que hayan obtenido el título de Bachiller del Sistema Educativo Español regulado en la [Ley Orgánica 8/2013](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, y que accedan a estas enseñanzas a partir del curso académico 2017-2018. Para los estudiantes en posesión de los títulos de Técnico Superior de Formación Profesional, de Técnico Superior de Artes Plásticas y Diseño o de Técnico Deportivo Superior, así como para los estudiantes procedentes de sistemas educativos extranjeros, los nuevos criterios de acceso y admisión a las enseñanzas universitarias oficiales de Grado serán de aplicación a partir del curso académico 2014-2015. Para este período transitorio que abarca los cursos académicos 2014-2015 a 2016-2017, este real decreto regula criterios de admisión específicos que las Universidades podrán aplicar para garantizar la admisión en condiciones de igualdad.
+En cuanto al calendario de implantación, este nuevo sistema de admisión a las enseñanzas universitarias oficiales de Grado será de aplicación a los estudiantes que hayan obtenido el título de Bachiller del Sistema Educativo Español regulado en la Ley Orgánica 8/2013, de 9 de diciembre, y que accedan a estas enseñanzas a partir del curso académico 2017-2018. Para los estudiantes en posesión de los títulos de Técnico Superior de Formación Profesional, de Técnico Superior de Artes Plásticas y Diseño o de Técnico Deportivo Superior, así como para los estudiantes procedentes de sistemas educativos extranjeros, los nuevos criterios de acceso y admisión a las enseñanzas universitarias oficiales de Grado serán de aplicación a partir del curso académico 2014-2015. Para este período transitorio que abarca los cursos académicos 2014-2015 a 2016-2017, este real decreto regula criterios de admisión específicos que las Universidades podrán aplicar para garantizar la admisión en condiciones de igualdad.
 
 Este real decreto se adecua al régimen de distribución de competencias entre el Estado y las Comunidades Autónomas. El acceso a la universidad se encuadra en la materia de enseñanza superior, de acuerdo con lo afirmado por el Tribunal Constitucional en su Sentencia 207/2012, de 14 de noviembre. En esta materia el Estado tiene atribuida, además de la regulación de las condiciones de obtención, expedición y homologación de títulos académicos, la competencia para dictar normas básicas para el desarrollo del artículo 27 de la Constitución, a fin de garantizar el cumplimiento de las obligaciones de los poderes públicos en esta materia, si bien dicha competencia ha de entenderse, conforme al marco constitucional y estatutario, circunscrita al contenido básico de la misma.
 
@@ -322,7 +93,7 @@ En su virtud, a propuesta del Ministro de Educación, Cultura y Deporte, previa 
 
 ### Capítulo I
 
-### Disposiciones generales artículo 1 Objeto y ámbito de aplicación. El presente real decreto tiene por objeto establecer los requisitos de acceso y la normativa básica relativa a los procedimientos de admisión a las enseñanzas universitarias oficiales de Grado, de acuerdo con los criterios establecidos en los artículos 38 y 69 y las disposiciones adicionales trigésimo tercera y trigésimo sexta de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
+### Disposiciones generales artículo 1 Objeto y ámbito de aplicación. El presente real decreto tiene por objeto establecer los requisitos de acceso y la normativa básica relativa a los procedimientos de admisión a las enseñanzas universitarias oficiales de Grado, de acuerdo con los criterios establecidos en los artículos 38 y 69 y las disposiciones adicionales trigésimo tercera y trigésimo sexta de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
 
 #### Artículo 2. Definiciones A efectos de este real decreto, se entenderá por:.
 
@@ -358,7 +129,7 @@ k) Estudiantes en posesión de un título universitario oficial de Diplomado uni
 
 l) Estudiantes que hayan cursado estudios universitarios parciales extranjeros o españoles, o que habiendo finalizado los estudios universitarios extranjeros no hayan obtenido su homologación en España y deseen continuar estudios en una universidad española. En este supuesto, será requisito indispensable que la universidad correspondiente les haya reconocido al menos 30 créditos ECTS.
 
-m) Estudiantes que estuvieran en condiciones de acceder a la universidad según ordenaciones del Sistema Educativo Español anteriores a la [Ley Orgánica 8/2013](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre.
+m) Estudiantes que estuvieran en condiciones de acceder a la universidad según ordenaciones del Sistema Educativo Español anteriores a la Ley Orgánica 8/2013, de 9 de diciembre.
 
 2. En el ámbito de sus competencias, las Administraciones educativas podrán coordinar los procedimientos de acceso a las Universidades de su territorio.
 
@@ -426,7 +197,7 @@ b) Estudiantes en posesión de un título universitario oficial de Diplomado uni
 
 c) Estudiantes que hayan cursado estudios universitarios parciales extranjeros o españoles, o que habiendo finalizado los estudios universitarios extranjeros no hayan obtenido su homologación o equivalencia en España y deseen continuar estudios en una universidad española. En este supuesto, será requisito indispensable que la Universidad correspondiente les haya reconocido al menos 30 créditos ECTS.
 
-d) Estudiantes que estuvieran en condiciones de acceder a la universidad según ordenaciones del Sistema Educativo Español anteriores a la [Ley Orgánica 8/2013](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre.
+d) Estudiantes que estuvieran en condiciones de acceder a la universidad según ordenaciones del Sistema Educativo Español anteriores a la Ley Orgánica 8/2013, de 9 de diciembre.
 
 e) Estudiantes en posesión de títulos, diplomas o estudios diferentes de los equivalentes a los títulos de Bachiller, Técnico Superior de Formación Profesional, Técnico Superior de Artes Plásticas y Diseño, o de Técnico Deportivo Superior del Sistema Educativo Español, obtenidos o realizados en un Estado miembro de la Unión Europea o en otros Estados con los que se hayan suscrito acuerdos internacionales aplicables a este respecto, en régimen de reciprocidad, cuando dichos estudiantes cumplan los requisitos académicos exigidos en dicho Estado miembro para acceder a sus Universidades.
 
@@ -704,9 +475,9 @@ La admisión a las enseñanzas universitarias oficiales de Grado que se impartan
 
 2. No se aplicará al total de plazas ofertadas para las centros universitarios de la defensa los cupos de reserva a los que se refieren los artículos 24 al 28, ambos inclusive, del presente real decreto.
 
-#### Disposición adicional tercera. Estudiantes en posesión de títulos, estudios y diplomas obtenidos con anterioridad a la entrada en vigor de la [Ley Orgánica 8/2013](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de la Calidad Educativa.
+#### Disposición adicional tercera. Estudiantes en posesión de títulos, estudios y diplomas obtenidos con anterioridad a la entrada en vigor de la Ley Orgánica 8/2013, de 9 de diciembre, para la Mejora de la Calidad Educativa.
 
-1. Aquellos estudiantes que hubieran superado la prueba de acceso a la universidad establecida en el artículo 38 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, con anterioridad a su modificación por la [Ley Orgánica 8/2013](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, mantendrán la calificación obtenida en la misma en los siguientes términos:
+1. Aquellos estudiantes que hubieran superado la prueba de acceso a la universidad establecida en el artículo 38 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, con anterioridad a su modificación por la Ley Orgánica 8/2013, de 9 de diciembre, mantendrán la calificación obtenida en la misma en los siguientes términos:
 
 a) La calificación obtenida en la fase general de la prueba de acceso a la universidad tendrá validez indefinida como requisito de acceso y admisión a las enseñanzas universitarias oficiales de Grado.
 
@@ -714,9 +485,9 @@ b) La calificación de las materias de la fase específica tendrá validez como 
 
 Asimismo, y con la finalidad de mejorar la calificación obtenida en esta prueba de acceso, estos estudiantes podrán presentarse a los procedimientos de admisión fijados por las Universidades, de acuerdo con las disposiciones de este real decreto.
 
-2. Aquellos estudiantes que hubieran superado pruebas de acceso a la universidad española previas a la establecida en el artículo 38 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, con anterioridad a su modificación por la [Ley Orgánica 8/2013](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, mantendrán la calificación obtenida con carácter indefinido, si bien podrán presentarse a los procedimientos de admisión fijados por las Universidades, de acuerdo con las disposiciones de este real decreto, con la finalidad de mejorar la calificación obtenida en esta prueba de acceso.
+2. Aquellos estudiantes que hubieran superado pruebas de acceso a la universidad española previas a la establecida en el artículo 38 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, con anterioridad a su modificación por la Ley Orgánica 8/2013, de 9 de diciembre, mantendrán la calificación obtenida con carácter indefinido, si bien podrán presentarse a los procedimientos de admisión fijados por las Universidades, de acuerdo con las disposiciones de este real decreto, con la finalidad de mejorar la calificación obtenida en esta prueba de acceso.
 
-3. Quienes no hubieran superado ninguna prueba de acceso a la universidad y hubieran obtenido el título de Bachiller con anterioridad a la implantación de la evaluación final de Bachillerato establecida en el artículo 37 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, en la redacción dada por la [Ley Orgánica 8/2013](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, podrán acceder directamente a las enseñanzas universitarias oficiales de Grado, si bien deberán superar los procedimientos de admisión que fijen las Universidades.
+3. Quienes no hubieran superado ninguna prueba de acceso a la universidad y hubieran obtenido el título de Bachiller con anterioridad a la implantación de la evaluación final de Bachillerato establecida en el artículo 37 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, en la redacción dada por la Ley Orgánica 8/2013, de 9 de diciembre, podrán acceder directamente a las enseñanzas universitarias oficiales de Grado, si bien deberán superar los procedimientos de admisión que fijen las Universidades.
 
 4. Los estudiantes procedentes de sistemas educativos extranjeros que hayan superado la prueba de acceso a la universidad establecida en la Orden EDU/473/2010, de 26 de febrero, por la que se establece el procedimiento de acceso a las enseñanzas universitarias oficiales de Grado para los estudiantes procedentes de sistemas educativos extranjeros con estudios homologables al título de Bachiller español, mantendrán la calificación obtenida en la misma en los siguientes términos:
 
@@ -730,7 +501,7 @@ Los estudiantes podrán presentarse a los procedimientos de admisión fijados po
 
 Los procedimientos de admisión a las enseñanzas universitarias oficiales de Grado regulados en el presente real decreto se aplicarán a partir de los siguientes cursos académicos:
 
-a) A partir del curso académico 2017-2018, a los estudiantes que hayan obtenido el título de Bachiller del Sistema Educativo Español de acuerdo con la redacción del artículo 37 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, introducida por la [Ley Orgánica 8/2013](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre.
+a) A partir del curso académico 2017-2018, a los estudiantes que hayan obtenido el título de Bachiller del Sistema Educativo Español de acuerdo con la redacción del artículo 37 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, introducida por la Ley Orgánica 8/2013, de 9 de diciembre.
 
 b) A partir del curso académico 2014-2015, al resto de estudiantes.
 
@@ -768,65 +539,46 @@ JOSÉ IGNACIO WERT ORTEGA
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamento de**: [**BOE-A-2023-3846**](../02_gestion_y_administracion_centros/R13_2_2023_subsecretaria_publica_resolucion_conjunta_secretaria_estado.md)
-- **Fundamento de**: [**Resolucion BOC 78**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R18_2_2015_dispone_publicacion_reglamento_acceso_universidad_laguna.md)
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2016-3229**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **CE_1978 Constitucion Espanola**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamento de**: **BOE-A-2023-3846**
+- **Fundamento de**: **Resolucion BOC 78**
 
 ### Fundamentos de Derecho
 
-- [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
-- [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **CE_1978 Constitucion Espanola**
+- **LO2_2006 Ley Organica de Educacion**
+- **BOE-A-2016-3229**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
+### Relaciones Directas
 - **Modifica**: [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 38)
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 38)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 38)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 42, Art. 38)
-- **Modifica**: [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md) (Art. 42, Art. 38)
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 42, Art. 38)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 42, Art. 38)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 1, Art. 38, Art. 69) desde *(Capítulo I)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 1, Art. 38, Art. 69) desde *(Capítulo I)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 1, Art. 38, Art. 69) desde *(Capítulo I)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 38) desde *(Capítulo V. Criterios específicos para la adjudicación de plazas por las Universidades públicas., D. Adicional tercera. Estudiantes en posesión de títulos, estudios y diplomas obtenidos con anterioridad a la entrada en vigor de la [Ley Orgánica 8/2013](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de la Calidad Educativa.)*
-- **Modifica**: [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md) (Art. 38) desde *(Capítulo V. Criterios específicos para la adjudicación de plazas por las Universidades públicas., D. Adicional tercera. Estudiantes en posesión de títulos, estudios y diplomas obtenidos con anterioridad a la entrada en vigor de la [Ley Orgánica 8/2013](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de la Calidad Educativa.)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 38) desde *(Capítulo V. Criterios específicos para la adjudicación de plazas por las Universidades públicas., D. Adicional tercera. Estudiantes en posesión de títulos, estudios y diplomas obtenidos con anterioridad a la entrada en vigor de la [Ley Orgánica 8/2013](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de la Calidad Educativa.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 38) desde *(Capítulo V. Criterios específicos para la adjudicación de plazas por las Universidades públicas., D. Adicional tercera. Estudiantes en posesión de títulos, estudios y diplomas obtenidos con anterioridad a la entrada en vigor de la [Ley Orgánica 8/2013](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de la Calidad Educativa.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 37) desde *(Capítulo V. Criterios específicos para la adjudicación de plazas por las Universidades públicas., D. Adicional tercera. Estudiantes en posesión de títulos, estudios y diplomas obtenidos con anterioridad a la entrada en vigor de la [Ley Orgánica 8/2013](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de la Calidad Educativa.)*
-- **Modifica**: [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md) (Art. 37) desde *(Capítulo V. Criterios específicos para la adjudicación de plazas por las Universidades públicas., D. Adicional tercera. Estudiantes en posesión de títulos, estudios y diplomas obtenidos con anterioridad a la entrada en vigor de la [Ley Orgánica 8/2013](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de la Calidad Educativa.)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 37) desde *(Capítulo V. Criterios específicos para la adjudicación de plazas por las Universidades públicas., D. Adicional tercera. Estudiantes en posesión de títulos, estudios y diplomas obtenidos con anterioridad a la entrada en vigor de la [Ley Orgánica 8/2013](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de la Calidad Educativa.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 37) desde *(Capítulo V. Criterios específicos para la adjudicación de plazas por las Universidades públicas., D. Adicional tercera. Estudiantes en posesión de títulos, estudios y diplomas obtenidos con anterioridad a la entrada en vigor de la [Ley Orgánica 8/2013](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de la Calidad Educativa.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 37) desde *(Capítulo V. Criterios específicos para la adjudicación de plazas por las Universidades públicas., D. Adicional cuarta. Calendario de implantación.)*
-- **Modifica**: [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md) (Art. 37) desde *(Capítulo V. Criterios específicos para la adjudicación de plazas por las Universidades públicas., D. Adicional cuarta. Calendario de implantación.)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 37) desde *(Capítulo V. Criterios específicos para la adjudicación de plazas por las Universidades públicas., D. Adicional cuarta. Calendario de implantación.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 37) desde *(Capítulo V. Criterios específicos para la adjudicación de plazas por las Universidades públicas., D. Adicional cuarta. Calendario de implantación.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 38, Art. 9) desde *(Capítulo V. Criterios específicos para la adjudicación de plazas por las Universidades públicas., D. Transitoria única. Cursos académicos 2014-2015 a 2016-2017. 1. Sin perjuicio de lo dispuesto en la disposición adicional cuarta, para la admisión a los estudios universitarios oficiales de Grado en las Universidades españolas en los cursos académicos 2014-2015, 2015-2016 y 2016-2017 las Universidades podrán utilizar como criterio de valoración en los procedimientos de admisión la superación de las materias de la prueba de acceso a la universidad y la calificación obtenida en las mismas.)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 38, Art. 9) desde *(Capítulo V. Criterios específicos para la adjudicación de plazas por las Universidades públicas., D. Transitoria única. Cursos académicos 2014-2015 a 2016-2017. 1. Sin perjuicio de lo dispuesto en la disposición adicional cuarta, para la admisión a los estudios universitarios oficiales de Grado en las Universidades españolas en los cursos académicos 2014-2015, 2015-2016 y 2016-2017 las Universidades podrán utilizar como criterio de valoración en los procedimientos de admisión la superación de las materias de la prueba de acceso a la universidad y la calificación obtenida en las mismas.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 38, Art. 9) desde *(Capítulo V. Criterios específicos para la adjudicación de plazas por las Universidades públicas., D. Transitoria única. Cursos académicos 2014-2015 a 2016-2017. 1. Sin perjuicio de lo dispuesto en la disposición adicional cuarta, para la admisión a los estudios universitarios oficiales de Grado en las Universidades españolas en los cursos académicos 2014-2015, 2015-2016 y 2016-2017 las Universidades podrán utilizar como criterio de valoración en los procedimientos de admisión la superación de las materias de la prueba de acceso a la universidad y la calificación obtenida en las mismas.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, Art. 27)
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, Art. 27) desde *(Capítulo V. Criterios específicos para la adjudicación de plazas por las Universidades públicas., D. Final primera. Título competencial y carácter básico.)*
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
 - **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
 - **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamento de**: [**BOE-A-2023-3846**](../02_gestion_y_administracion_centros/R13_2_2023_subsecretaria_publica_resolucion_conjunta_secretaria_estado.md)
-- **Cita a**: [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
-- **Cita a**: `norm-es-c-1978` (Art. 27)
-- **Cita a**: [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md) desde *(Capítulo II. Acceso a los estudios universitarios oficiales de Grado., Art. 3)*
-- **Cita a**: [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md) desde *(Capítulo III. Admisión a las enseñanzas universitarias oficiales de Grado., Art. 9)*
-- **Cita a**: `norm-es-c-1978` desde *(Capítulo IV. Procedimientos específicos de acceso y admisión., Art. 15)*
-- **Cita a**: `norm-es-c-1978` desde *(Capítulo IV. Procedimientos específicos de acceso y admisión., Art. 20)*
-- **Cita a**: [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md) (D. Adicional tercera) desde *(Capítulo V. Criterios específicos para la adjudicación de plazas por las Universidades públicas., D. Adicional tercera. Estudiantes en posesión de títulos, estudios y diplomas obtenidos con anterioridad a la entrada en vigor de la [Ley Orgánica 8/2013](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de la Calidad Educativa.)*
+- **Fundamentos derecho**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Articulos**: [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- **Articulos**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

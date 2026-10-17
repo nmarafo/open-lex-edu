@@ -38,9 +38,6 @@ relaciones:
   - norma_id: norm-es-2010-12201
     articulos_destino:
     - Art. 32
-  - norma_id: norm-es-lo-3-2020
-    articulos_destino:
-    - Art. 32
   - norma_id: norm-can-d-84-2024
     articulos_destino:
     - Art. 17
@@ -50,11 +47,6 @@ relaciones:
   - norma_id: norm-es-l-40-2015
     articulos_destino:
     - Art. 17
-  - norma_id: norm-can-d-84-2024
-    articulos_destino:
-    - Art. 17
-    - Art. 121
-    - Art. 122
   - norma_id: norm-es-l-39-2015
     articulos_destino:
     - Art. 17
@@ -80,7 +72,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-can-d-84-2024
   - norma_id: norm-can-res-boc-2019-069-48
   - norma_id: norm-can-d-25-2018
@@ -95,13 +86,13 @@ fundamentos_derecho:
 - norma_id: norm-can-l-6-2014
 - norma_id: norm-can-d-30-2023
 - norma_id: norm-can-o-2016-09-21-acreditacion-idiomas
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-can-d-25-2018
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+- norma_id: norm-can-o-25-11-2022
 ---
 # Resolución de la Dirección General de Ordenación de las Enseñanzas, Inclusión e Innovación, por la que se dictan instrucciones para regular la implantación, con carácter de experiencia piloto, del Programa del Diploma del Bachillerato Internacional en centros educativos públicos de la Comunidad Autónoma de Canarias, durante el curso 2026-2027. Presentación de solicitudes de participación del alumnado por vía telemática: del 20 de abril al 11 de mayo (BOC nº 60, de 27 de marzo).
 
@@ -131,10 +122,10 @@ Séptimo.- En particular, el artículo 37 l.
 
 citado Decreto dispone que la Consejería competente en materia de educación ampliará, de manera progresiva, la oferta de plazas en las diferentes modalidades y vías del Bachillerato, ofreciendo cobertura normativa para promover, de forma gradual y planificada, nuevas opciones formativas en Bachillerato, como el pilotaje del Programa del Diploma, en el marco de la red pública.
 Octavo.- La [Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md), de 1 de octubre, de Régimen Jurídico del Sector Público, dispone que los órganos administrativos podrán dirigir la actividad de sus órganos jerárquicamente dependientes mediante instrucciones y órdenes de servicio, resultando procedente dictar la presente Resolución con el fin de ordenar y homogeneizar la actuación administrativa vinculada al procedimiento de participación regulado y a sus anexos.
-Noveno.- El [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md), de 10 de junio, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, establece en su artículo 17.2.j) que corresponde a la Dirección General de Ordenación de las Enseñanzas, Inclusión e Innovación desarrollar e impulsar iniciativas de investigación e innovación educativas, incluidas la gestión económica y administrativa de las mismas, habilitando la actuación administrativa necesaria para la ordenación del pilotaje y del procedimiento de participación.
+Noveno.- El [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md), de 10 de junio, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, establece en su artículo 17.2.j) que corresponde a la Dirección General de Ordenación de las Enseñanzas, Inclusión e Innovación desarrollar e impulsar iniciativas de investigación e innovación educativas, incluidas la gestión económica y administrativa de las mismas, habilitando la actuación administrativa necesaria para la ordenación del pilotaje y del procedimiento de participación.
 Décimo.- El [Decreto 25/2018](../06_atencion_diversidad_y_orientacion/D25_2018_regula_atencion_diversidad_ambito_ensenanzas_no.md), de 26 de febrero, por el que se regula la atención a la diversidad en el ámbito de las enseñanzas no universitarias de la Comunidad Autónoma de Canarias, dispone medidas para favorecer una atención a la diversidad desde un enfoque inclusivo. En consecuencia, el procedimiento previsto deberá aplicarse garantizando la igualdad de oportunidades, la equidad y la respuesta educativa adecuada a las necesidades del alumnado.
 
-Undécimo.- La normativa vigente en la Comunidad Autónoma de Canarias que regula el procedimiento ordinario de admisión del alumnado en Bachillerato en centros educativos sostenidos con fondos públicos constituye el marco de referencia con el que debe coordinarse el procedimiento específico de participación previsto en la presente Resolución. En atención a lo anterior, y a fin de ordenar un procedimiento único y transparente para todo el alumnado de Canarias que desee optar a las plazas ofertadas en los centros participantes, se establecen las presentes instrucciones y sus anexos, sin perjuicio de la condición de autorización definitiva de los centros por la Organización del Bachillerato Internacional. En virtud de lo anteriormente expuesto y conforme a la competencia prevista en el artículo 17 2.j) del [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md), de 10 de junio, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, para desarrollar e impulsar iniciativas de investigación e innovación educativas, incluidas la gestión económica y administrativa de las mismas,
+Undécimo.- La normativa vigente en la Comunidad Autónoma de Canarias que regula el procedimiento ordinario de admisión del alumnado en Bachillerato en centros educativos sostenidos con fondos públicos constituye el marco de referencia con el que debe coordinarse el procedimiento específico de participación previsto en la presente Resolución. En atención a lo anterior, y a fin de ordenar un procedimiento único y transparente para todo el alumnado de Canarias que desee optar a las plazas ofertadas en los centros participantes, se establecen las presentes instrucciones y sus anexos, sin perjuicio de la condición de autorización definitiva de los centros por la Organización del Bachillerato Internacional. En virtud de lo anteriormente expuesto y conforme a la competencia prevista en el artículo 17 2.j) del [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md), de 10 de junio, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, para desarrollar e impulsar iniciativas de investigación e innovación educativas, incluidas la gestión económica y administrativa de las mismas,
 RESUELVO:
 Primero.- Dictar las instrucciones para regular la implantación, con carácter de experiencia piloto, del Programa del Diploma del Bachillerato Internacional en centros educativos públicos de la Comunidad Autónoma de Canarias durante el curso 2026-2027. Segundo.- Aprobar los Anexos I, II, III y IV , que forman parte integrante de esta Resolución, y que establecen el procedimiento, el calendario, la documentación y los modelos necesarios para su ejecución.
 Tercero.- Ordenar la publicación de la presente Resolución en el Boletín Oficial de Canarias y en la página web de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes del Gobierno de Canarias. A la presente Resolución, que no pone fin a la vía administrativa, podrá interponerse recurso de alzada ante el órgano superior jerárquico, en el plazo de un mes contado a partir del día siguiente al de su publicación, de conformidad con lo previsto en los artículos 121 y 122 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas. Las Palmas de Gran Canaria, a 13 de marzo de 2026.- El Director General de Ordenación de las Enseñanzas, Inclusión e Innovación, David Pablos González.
@@ -258,9 +249,9 @@ https://www3.gobiernodecanarias.org/medusa/procedimientos/convocatoria/diplomaib
 #### Cuarta. Documentación.
 
 1. A la solicitud deberá adjuntarse, cuando proceda, la siguiente documentación:
-a) Certificación idiomática del alumnado, a efectos del criterio de desempate previsto en la instrucción sexta del presente anexo, conforme a la Orden de 25 de noviembre de 2022, por la que se actualizan los títulos y certificados establecidos en el Anexo I de la
+a) Certificación idiomática del alumnado, a efectos del criterio de desempate previsto en la instrucción sexta del presente anexo, conforme a la [Orden de 25 de noviembre de 2022](./O25_11_2022_actualizan_titulos_certificados_formacion_profesional_canarias.md), por la que se actualizan los títulos y certificados establecidos en el Anexo I de la
 
-[Orden de 21 de septiembre de 2016](R26_3_2019_determina_acceso_distintos_cursos_ensenanzas_idiomas.md), que regula el reconocimiento de la acreditación de la competencia lingüística conforme al Marco Común Europeo de Referencia para las Lenguas en la Comunidad Autónoma de Canarias.
+[Orden de 21 de septiembre de 2016](./O21_9_2016_reconocimiento_acreditacion_competencia_linguistica_mcerl_canarias.md), que regula el reconocimiento de la acreditación de la competencia lingüística conforme al Marco Común Europeo de Referencia para las Lenguas en la Comunidad Autónoma de Canarias.
 b) Cualquier otra documentación que, en su caso, se requiera para la correcta tramitación del procedimiento.
 
 2. La DGOEII realizará la comprobación y el contraste de la información consignada en la solicitud, en particular la relativa a la nota media y a los criterios de desempate, con la documentación o datos obrantes en los centros y en los aplicativos de esta Consejería de Educación, Formación Profesional, Actividad Física y Deportes (en adelante, CEFPAFD).
@@ -279,7 +270,7 @@ b) Cualquier otra documentación que, en su caso, se requiera para la correcta t
 
 En caso de empate en la nota media, se aplicarán, por este orden, los siguientes criterios:
 
-a) Certificación de competencia lingüística aportada por la persona solicitante, conforme a los niveles y certificados admitidos en la mencionada Orden de 25 de noviembre de 2022. A estos efectos, prevalecerá el nivel más alto acreditado según el Marco Común Europeo de Referencia. En caso de aportarse varias certificaciones, se tomará la más favorable.
+a) Certificación de competencia lingüística aportada por la persona solicitante, conforme a los niveles y certificados admitidos en la mencionada [Orden de 25 de noviembre de 2022](./O25_11_2022_actualizan_titulos_certificados_formacion_profesional_canarias.md). A estos efectos, prevalecerá el nivel más alto acreditado según el Marco Común Europeo de Referencia. En caso de aportarse varias certificaciones, se tomará la más favorable.
 b) Alumnado que se encuentre cursando 4.º de la ESO en alguno de los centros educativos seleccionados para impartir el IB.
 c) Alumnado que provenga de un centro participante en el Programa AICLE, modalidad D, durante el curso en el que se presenta la solicitud.
 d) Si persistiera el empate tras la aplicación de los criterios anteriores, se resolverá conforme al criterio general de desempate establecido para el procedimiento ordinario de admisión a Bachillerato en la Comunidad Autónoma de Canarias.
@@ -363,43 +354,42 @@ SOLICITUD DE PARTICIPACIÓN EN EL PROGRAMA DEL DIPLOMA DEL BACHILLERATO INTERNAC
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**D25_2018 Regulacion de la Atencion a la Diversidad en Canarias**](../06_atencion_diversidad_y_orientacion/D25_2018_regula_atencion_diversidad_ambito_ensenanzas_no.md)
-- **Fundamentado en**: [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**Resolucion BOC 48**](./R26_3_2019_determina_acceso_distintos_cursos_ensenanzas_idiomas.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **D25_2018 Regulacion de la Atencion a la Diversidad en Canarias**
+- **Fundamentado en**: **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **Resolucion BOC 48**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamentado en**: **L40_2015 Regimen Juridico del Sector Publico**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- [**Resolucion BOC 48**](./R26_3_2019_determina_acceso_distintos_cursos_ensenanzas_idiomas.md)
-- [**D25_2018 Regulacion de la Atencion a la Diversidad en Canarias**](../06_atencion_diversidad_y_orientacion/D25_2018_regula_atencion_diversidad_ambito_ensenanzas_no.md)
-- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **Resolucion BOC 48**
+- **D25_2018 Regulacion de la Atencion a la Diversidad en Canarias**
+- **L39_2015 Procedimiento Administrativo Comun**
+- **L40_2015 Regimen Juridico del Sector Publico**
+- **LO2_2006 Ley Organica de Educacion**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 32)
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 32)
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 32)
-- **Desarrolla**: `norm-es-lo-3-2020` (Art. 32)
-- **Desarrolla**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 17)
-- **Desarrolla**: [**D25_2018 Regulacion de la Atencion a la Diversidad en Canarias**](../06_atencion_diversidad_y_orientacion/D25_2018_regula_atencion_diversidad_ambito_ensenanzas_no.md) (Art. 17)
-- **Desarrolla**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Art. 17)
-- **Desarrolla**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 17, Art. 121, Art. 122)
-- **Desarrolla**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 17, Art. 121, Art. 122)
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Desarrolla**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Desarrolla**: [**D25_2018 Regulacion de la Atencion a la Diversidad en Canarias**](../06_atencion_diversidad_y_orientacion/D25_2018_regula_atencion_diversidad_ambito_ensenanzas_no.md)
+- **Desarrolla**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Desarrolla**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Cita**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - **Fundamentado en**: [**D25_2018 Regulacion de la Atencion a la Diversidad en Canarias**](../06_atencion_diversidad_y_orientacion/D25_2018_regula_atencion_diversidad_ambito_ensenanzas_no.md)
 - **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
@@ -409,4 +399,26 @@ SOLICITUD DE PARTICIPACIÓN EN EL PROGRAMA DEL DIPLOMA DEL BACHILLERATO INTERNAC
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Cita a**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md) (Art. 1, Art. 3, Art. 5, Art. 37)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Articulos**: [**Resolucion BOC 48**](./R26_3_2019_determina_acceso_distintos_cursos_ensenanzas_idiomas.md)
+- **Articulos**: [**D25_2018 Regulacion de la Atencion a la Diversidad en Canarias**](../06_atencion_diversidad_y_orientacion/D25_2018_regula_atencion_diversidad_ambito_ensenanzas_no.md)
+- **Articulos**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Articulos**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+
+### Fundamentos de Derecho
+- [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**D30_2023 Ordenacion y Curriculo de ESO y Bachillerato en Canarias**](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md)
+- [**O21_9_2016 Reconocimiento Acreditacion Competencia Linguistica MCERL Canarias**](./O21_9_2016_reconocimiento_acreditacion_competencia_linguistica_mcerl_canarias.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D25_2018 Regulacion de la Atencion a la Diversidad en Canarias**](../06_atencion_diversidad_y_orientacion/D25_2018_regula_atencion_diversidad_ambito_ensenanzas_no.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**O25/11/2022**](./O25_11_2022_actualizan_titulos_certificados_formacion_profesional_canarias.md)
+

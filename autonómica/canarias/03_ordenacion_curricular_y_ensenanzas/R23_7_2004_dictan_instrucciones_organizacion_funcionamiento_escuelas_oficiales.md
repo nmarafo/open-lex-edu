@@ -28,9 +28,6 @@ tags:
 - fp-basica
 relaciones:
   desarrolla:
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 4
   - norma_id: norm-es-lo-2-2006
   modifica:
   - norma_id: norm-can-l-2-1987
@@ -45,10 +42,6 @@ relaciones:
     - Art. 48
     - Art. 49
     - Art. 36
-  - norma_id: norm-can-l-2-1987
-    articulos_destino:
-    - Art. 47
-    - Art. 48
   cita:
   - norma_id: norm-es-2001-7022
   - norma_id: norm-can-l-1-1997
@@ -63,7 +56,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-can-l-1-1997
   - norma_id: norm-can-l-2-1987
   - norma_id: norm-es-1984-17387
@@ -75,6 +67,7 @@ fundamentos_derecho:
 - norma_id: norm-can-l-2-1987
 - norma_id: norm-es-1984-17387
 - norma_id: norm-es-2001-7022
+- norma_id: norm-can-o-15-1-2001
 ---
 # Resolución de 23 de julio de 2004, de la Dirección General de Formación Profesional y Educación de Adultos, por la que se dictan instrucciones para la organización y funcionamiento de las Escuelas Oficiales de Idiomas dependientes de la Consejería de Educación, Cultura y Deportes del Gobierno de Canarias (BOC n.º 160, de 19 de agosto).
 
@@ -224,7 +217,7 @@ f) Descripción del plan de atención establecido por el Claustro para los alumn
 g) Informe sobre los recursos materiales y económicos que el centro posee, elaborado por el Secretario. Para ello los Departamentos aportarán los inventarios del material de posible uso general que tengan asignado.
 h) Programa de organización y coordinación de las tareas del personal no docente. Será elaborado por el Secretario.
 i) Plan de reuniones del Consejo Escolar del centro, indicando el número mínimo de ellas que habrán de realizarse a lo largo del curso.
-j) El programa anual de actividades complementarias y extraescolares, conforme a las directrices que establezca el Consejo Escolar con especificación de su cobertura presupuestaria y departamentos participantes. Las actividades extraescolares deberán seguir las instrucciones de la Orden de 15 de enero de 2001. k) Los medios previstos para facilitar e impulsar la colaboración entre los distintos sectores de la comunidad educativa y las Instituciones relacionadas con la enseñanza o la práctica de idioma.
+j) El programa anual de actividades complementarias y extraescolares, conforme a las directrices que establezca el Consejo Escolar con especificación de su cobertura presupuestaria y departamentos participantes. Las actividades extraescolares deberán seguir las instrucciones de la [Orden de 15 de enero de 2001](../04_organizacion_escolar_y_funcionamiento/O15_1_2001_regulan_actividades_extraescolares_complementarias_centros_publicos_canarias.md). k) Los medios previstos para facilitar e impulsar la colaboración entre los distintos sectores de la comunidad educativa y las Instituciones relacionadas con la enseñanza o la práctica de idioma.
 l) Las aportaciones y sugerencias planteadas por los alumnos y los padres y, en su caso, por las Asociaciones correspondientes.
 m) Sugerencias a la Administración Educativa tendentes a mejorar la organización y funcionamiento de las Escuelas Oficiales de Idiomas.
 
@@ -463,7 +456,7 @@ Las Secretarías de las Escuelas, a través de los tablones de anuncios, así co
 
 **6.1.** Certificación del ciclo elemental. De acuerdo con el Real Decreto 967/1988, de 2 de septiembre, los alumnos que han superado el Ciclo Elemental del Primer Nivel de las enseñanzas especializadas de idiomas, tienen derecho a la expedición a su favor de un Certificado Académico que acredite haber culminado tales enseñanzas. La Escuela reflejará en el correspondiente Libro de Registro la relación circunstanciada de las certificaciones académicas expedidas, así como la recepción de las mismas por parte del interesado o persona debidamente autorizada.
 
-**6.2.** Certificado de Aptitud. Las solicitudes de expedición del Certificado de Aptitud del Ciclo Superior del Primer Nivel de las Enseñanzas Especializadas de Idiomas, en el idioma que corresponda, se tramitarán en la Escuela donde el alumno haya finalizado sus enseñanzas, de acuerdo con lo establecido en la Orden de 10 de noviembre de 1997, por la que se regula en el ámbito de la Comunidad Autónoma de Canarias el procedimiento de expedición de los títulos académicos y profesionales correspondientes a las enseñanzas establecidas por la [Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo (B.O.C. nº155, de 1 de diciembre), así como por las instrucciones de la Dirección General de Formación Profesional y Educación de Adultos. El procedimiento se iniciará a solicitud del interesado y previo pago de las tasas correspondientes. La información que se facilite a los alumnos sobre la validez del título deberá precisarse que el mismo acredita la consecución de los objetivos del Ciclo Superior del Primer Nivel de las Enseñanzas Oficiales de Idiomas.
+**6.2.** Certificado de Aptitud. Las solicitudes de expedición del Certificado de Aptitud del Ciclo Superior del Primer Nivel de las Enseñanzas Especializadas de Idiomas, en el idioma que corresponda, se tramitarán en la Escuela donde el alumno haya finalizado sus enseñanzas, de acuerdo con lo establecido en la Orden de 10 de noviembre de 1997, por la que se regula en el ámbito de la Comunidad Autónoma de Canarias el procedimiento de expedición de los títulos académicos y profesionales correspondientes a las enseñanzas establecidas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo (B.O.C. nº155, de 1 de diciembre), así como por las instrucciones de la Dirección General de Formación Profesional y Educación de Adultos. El procedimiento se iniciará a solicitud del interesado y previo pago de las tasas correspondientes. La información que se facilite a los alumnos sobre la validez del título deberá precisarse que el mismo acredita la consecución de los objetivos del Ciclo Superior del Primer Nivel de las Enseñanzas Oficiales de Idiomas.
 
 **6.3.** Libros de texto y materiales curriculares. Los libros de texto y materiales curriculares que se utilicen en las Escuelas Oficiales de Idiomas han de contar con la correspondiente autorización de la Administración Educativa y no podrán ser sustituidos antes de transcurrido un mínimo de cuatro años, conforme a lo dispuesto en el Real Decreto 388/1992, de 15 de abril. Los libros de texto y materiales curriculares se relacionarán en el tablón de anuncios del centro antes del 30 de junio de cada año. La Dirección de la Escuela garantizará el estricto cumplimiento de los plazos y publicidad de los mismos. Cuando existan circunstancias excepcionales que aconsejen realizar el cambio antes del período de vigencia se deberá tener autorización expresa de la Dirección Territorial de Educación, previa propuesta del Departamento Didáctico correspondiente y con la aprobación del Claustro. La solicitud se cursará antes del día quince de mayo de cada año.
 
@@ -483,33 +476,33 @@ Las Secretarías de las Escuelas, a través de los tablones de anuncios, así co
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**L1_1997 Ley de Atencion Integral a los Menores de Canarias**](../01_marco_normativo_general_y_organico/L1_1997_atencion_integral_menores.md)
-- **Fundamentado en**: [**L2_1987 Ley de la Funcion Publica Canaria**](../01_marco_normativo_general_y_organico/L2_1987_funcion_publica_canaria.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**BOE-A-1984-17387**](../../../estatal/01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
-- **Fundamentado en**: [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **L1_1997 Ley de Atencion Integral a los Menores de Canarias**
+- **Fundamentado en**: **L2_1987 Ley de la Funcion Publica Canaria**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **BOE-A-1984-17387**
+- **Fundamentado en**: **BOE-A-2001-7022**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**L1_1997 Ley de Atencion Integral a los Menores de Canarias**](../01_marco_normativo_general_y_organico/L1_1997_atencion_integral_menores.md)
-- [**L2_1987 Ley de la Funcion Publica Canaria**](../01_marco_normativo_general_y_organico/L2_1987_funcion_publica_canaria.md)
-- [**BOE-A-1984-17387**](../../../estatal/01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
-- [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **L1_1997 Ley de Atencion Integral a los Menores de Canarias**
+- **L2_1987 Ley de la Funcion Publica Canaria**
+- **BOE-A-1984-17387**
+- **BOE-A-2001-7022**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: `norm-es-c-1978` (Art. 4)
+### Relaciones Directas
 - **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Modifica**: [**L2_1987 Ley de la Funcion Publica Canaria**](../01_marco_normativo_general_y_organico/L2_1987_funcion_publica_canaria.md) (Art. 47, Art. 48, Art. 49, Art. 36)
-- **Modifica**: [**BOE-A-1984-17387**](../../../estatal/01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md) (Art. 47, Art. 48, Art. 49, Art. 36)
-- **Modifica**: [**L2_1987 Ley de la Funcion Publica Canaria**](../01_marco_normativo_general_y_organico/L2_1987_funcion_publica_canaria.md) (Art. 47, Art. 48)
+- **Modifica**: [**L2_1987 Ley de la Funcion Publica Canaria**](../01_marco_normativo_general_y_organico/L2_1987_funcion_publica_canaria.md)
+- **Modifica**: [**BOE-A-1984-17387**](../../../estatal/01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
+- **Cita**: [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Cita**: [**L1_1997 Ley de Atencion Integral a los Menores de Canarias**](../01_marco_normativo_general_y_organico/L1_1997_atencion_integral_menores.md)
 - **Fundamentado en**: [**L1_1997 Ley de Atencion Integral a los Menores de Canarias**](../01_marco_normativo_general_y_organico/L1_1997_atencion_integral_menores.md)
 - **Fundamentado en**: [**L2_1987 Ley de la Funcion Publica Canaria**](../01_marco_normativo_general_y_organico/L2_1987_funcion_publica_canaria.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
@@ -517,5 +510,16 @@ Las Secretarías de las Escuelas, a través de los tablones de anuncios, así co
 - **Fundamentado en**: [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Cita a**: [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- **Cita a**: [**L1_1997 Ley de Atencion Integral a los Menores de Canarias**](../01_marco_normativo_general_y_organico/L1_1997_atencion_integral_menores.md)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**L1_1997 Ley de Atencion Integral a los Menores de Canarias**](../01_marco_normativo_general_y_organico/L1_1997_atencion_integral_menores.md)
+- **Articulos**: [**L2_1987 Ley de la Funcion Publica Canaria**](../01_marco_normativo_general_y_organico/L2_1987_funcion_publica_canaria.md)
+- **Articulos**: [**BOE-A-1984-17387**](../../../estatal/01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
+- **Articulos**: [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+
+### Fundamentos de Derecho
+- [**L1_1997 Ley de Atencion Integral a los Menores de Canarias**](../01_marco_normativo_general_y_organico/L1_1997_atencion_integral_menores.md)
+- [**L2_1987 Ley de la Funcion Publica Canaria**](../01_marco_normativo_general_y_organico/L2_1987_funcion_publica_canaria.md)
+- [**BOE-A-1984-17387**](../../../estatal/01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
+- [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- [**O15/01/2001**](../04_organizacion_escolar_y_funcionamiento/O15_1_2001_regulan_actividades_extraescolares_complementarias_centros_publicos_canarias.md)
+

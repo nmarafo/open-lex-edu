@@ -28,11 +28,9 @@ fundamentos_derecho:
 - norma_id: norm-and-d285-2010-regulacion-sistema-informacion-seneca-andalucia
 - norma_id: norm-and-d301-2009
 - norma_id: norm-and-d93-2013-regulacion-formacion-profesorado-sistema-andaluz-andalucia
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-can-res-134
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-rd-1834-2008
 - norma_id: norm-es-lo-3-2022
@@ -40,7 +38,12 @@ fundamentos_derecho:
 - norma_id: norm-es-rd-217-2022
 - norma_id: norm-es-2021-18812
 - norma_id: norm-es-2010-12201
+relaciones: {}
+categoria: 03_ordenacion_curricular_y_ensenanzas
+fecha_promulgacion: '2023-05-15'
+comunidad_autonoma: Andalucía
 ---
+
 # Decreto 102/2023, de 9 de mayo, por el que se establece la ordenación y el currículo de la etapa de Educación Secundaria Obligatoria en la Comunidad Autónoma de Andalucía.
 
 ## Preámbulo
@@ -680,7 +683,7 @@ Lengua Extranjera junto con la materia en cuestión de manera que se conforme un
 3. Los centros que impartan una parte de las materias en lenguas extranjeras 
 aplicarán, en todo caso, los criterios para la admisión del alumnado establecidos en el 
 
-### artículo 84 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación. Entre tales criterios
+### artículo 84 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación. Entre tales criterios
 
 no se incluirán requisitos lingüísticos. 
 
@@ -834,7 +837,7 @@ que, al tiempo de su nombramiento, se hayan designado. Adecuarán sus procedimie
 a lo regulado en la Subsección 1.ª de la Sección 3.ª del Capítulo II del Título preliminar 
 de la [Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md), de 1 de octubre, de Régimen Jurídico del Sector Público, y en el 
 
-## Capítulo II del Título IV de la [Ley 9/2007](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md), de 22 de octubre, de la Administración de la
+## Capítulo II del Título IV de la Ley 9/2007, de 22 de octubre, de la Administración de la
 
 Junta de Andalucía.
 3. A fin de garantizar la representación equilibrada de mujeres y hombres en la 
@@ -908,7 +911,7 @@ protección de datos de carácter personal y en materia de documentos y archivos
 los mismos de unos centros a otros y a la seguridad y confidencialidad de estos, se estará 
 a lo dispuesto en la legislación vigente en materia de protección de datos de carácter 
 personal y, en todo caso, a lo establecido en la disposición adicional vigesimotercera de 
-la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 
 00283504
  Número 90 - Lunes, 15 de mayo de 2023
@@ -951,7 +954,7 @@ en la etapa de Educación Secundaria Obligatoria en centros ordinarios podrá pr
 un año más, siempre que ello favorezca el desarrollo de las competencias clave, la 
 consecución de los objetivos de la etapa o bien favorezca su integración socioeducativa.
 4. La escolarización del alumnado que se incorpora tardíamente al Sistema Educativo, 
-al que se refiere el artículo 78 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, se realizará 
+al que se refiere el artículo 78 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, se realizará 
 atendiendo a sus circunstancias, conocimientos, edad e historial académico, de modo 
 que se pueda incorporar al curso más adecuado a sus características y conocimientos 
 previos con los apoyos oportunos, y de esta forma continuar con aprovechamiento su 
@@ -982,7 +985,7 @@ son estas las medidas más adecuadas para el desarrollo de su equilibrio persona
 socialización.
 7. La Consejería competente en materia de educación, con el fin de facilitar la 
 accesibilidad al currículo del alumnado con necesidades educativas especiales, al que 
-se refiere el artículo 73.1 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, establecerá los 
+se refiere el artículo 73.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, establecerá los 
 procedimientos oportunos cuando sea necesario realizar adaptaciones que se aparten 
 significativamente de los elementos del currículo. La escolarización de este alumnado en 
 unidades o centros de educación especial, podrá extenderse hasta los veintiún años.
@@ -1106,12 +1109,12 @@ https://www.juntadeandalucia.es/eboja
 
 ### Artículo 24. Ciclos Formativos de Grado Básico.
 
-1. De conformidad con el artículo 44.1 de [Ley Orgánica 3/2022](../../canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de 
+1. De conformidad con el artículo 44.1 de [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de 
 Ordenación e Integración de la Formación profesional, son Ciclos Formativos de Grado 
 Básico, con carácter general, los vinculados a estándares de competencia de nivel 1 del 
 Catálogo Nacional de Estándares de Competencias Profesionales. Lo dispuesto en el 
 presente artículo se encuentra regulado en el artículo 25 del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 
-29 de marzo, así como por el artículo 44 de la [Ley Orgánica 3/2022](../../canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo.
+29 de marzo, así como por el artículo 44 de la [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo.
 2. De acuerdo con lo dispuesto en el artículo 25.2 del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 
 29 de marzo, los mismos irán dirigidos preferentemente a quienes presenten mayores 
 posibilidades de aprendizaje y de alcanzar las competencias de Educación Secundaria 
@@ -1125,16 +1128,16 @@ b) Haber cursado el tercer curso de Educación Secundaria Obligatoria o,
 excepcionalmente, haber cursado el segundo curso.
 c) Contar con la propuesta del equipo educativo de incorporación del alumno o 
 alumna a un Ciclo Formativo de Grado Básico, a través del consejo orientador al que 
-hace referencia el artículo 28.9 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+hace referencia el artículo 28.9 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 La Consejería competente en materia de educación determinará la intervención del 
 propio alumnado, sus familias y los equipos o servicios de orientación en este proceso.
-4. Según lo dispuesto en el artículo 44.3 de la [Ley Orgánica 3/2022](../../canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, 
+4. Según lo dispuesto en el artículo 44.3 de la [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, 
 excepcionalmente, no regirán los requisitos de acceso vinculados a la escolarización 
 para jóvenes entre 15 y 18 años que no hayan estado escolarizados en el Sistema 
 Educativo español y cuyo itinerario educativo aconseje su incorporación a un Ciclo 
 Formativo de Grado Básico como el itinerario más adecuado y en las condiciones que 
 reglamentariamente se determinen. 
-5. No obstante, según lo dispuesto en el artículo 44.4 de la [Ley Orgánica 3/2022](../../canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), 
+5. No obstante, según lo dispuesto en el artículo 44.4 de la [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), 
 de 31 de marzo, podrán autorizarse excepcionalmente Ciclos Formativos de Grado 
 Básico específicos para:
 a) Quienes hayan cumplido, al menos, 17 años, cuando su historia escolar así lo 
@@ -1147,7 +1150,7 @@ b) Jóvenes de hasta 21 años de edad con necesidades educativas especiales, una
 vez agotadas las medidas de adaptación en la oferta ordinaria, o cuando no sea posible 
 su inclusión en dicha oferta ordinaria y sus necesidades no puedan ser atendidas en el 
 marco de las medidas de atención a la diversidad.
-6. De conformidad con el artículo 44.2 de la [Ley Orgánica 3/2022](../../canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, 
+6. De conformidad con el artículo 44.2 de la [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, 
 los Ciclos Formativos de Grado Básico facilitarán la adquisición de las competencias 
 establecidas en el Perfil de salida y constarán de tres ámbitos y el proyecto siguientes:
 a) Ámbito de Comunicación y Ciencias Sociales, que incluirá las siguientes materias: 
@@ -1176,7 +1179,7 @@ exentos quienes acrediten una experiencia laboral que se corresponda con los est
 profesionales cursados.
 Además, se podrán incluir otras materias o módulos que contribuyan al desarrollo de 
 las competencias de la etapa.
-7. Según lo dispuesto en el artículo 44.5 de la [Ley Orgánica 3/2022](../../canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, 
+7. Según lo dispuesto en el artículo 44.5 de la [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, 
 los criterios pedagógicos con los que se desarrollarán los programas formativos de 
 estos ciclos se adaptarán a las características específicas del alumnado, adoptando 
 preferentemente una organización del currículo por proyectos de aprendizaje colaborativo 
@@ -1187,7 +1190,7 @@ aprendizaje, de acceso a la información y a la comunicación y garantizar la ig
 oportunidades.
 Asimismo, la tutoría y la orientación profesional tendrán una especial consideración, 
 realizando un acompañamiento socioeducativo personalizado.
-8. Según lo dispuesto en el artículo 44.6 de la [Ley Orgánica 3/2022](../../canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, la 
+8. Según lo dispuesto en el artículo 44.6 de la [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, la 
 evaluación del aprendizaje del alumnado deberá efectuarse de forma continua, formativa 
 e integradora y realizarse por ámbitos y proyectos, teniendo en cuenta la globalidad del 
 ciclo desde la perspectiva de las nuevas metodologías de aprendizaje. La evaluación 
@@ -1203,17 +1206,17 @@ Los referentes de la evaluación, en el caso del alumnado con necesidades educat
 especiales que cursa ofertas ordinarias de Ciclos Formativos de Grado Básico, serán los 
 incluidos en las correspondientes adaptaciones del currículo, sin que este hecho pueda 
 impedirles la promoción o titulación.
-9. Según lo dispuesto en el artículo 44.7 de la [Ley Orgánica 3/2022](../../canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, 
+9. Según lo dispuesto en el artículo 44.7 de la [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, 
 se establecerán las medidas más adecuadas para que las condiciones de realización de 
 los procesos asociados a la evaluación se adapten a las necesidades de cada persona 
 en formación con necesidad específica de apoyo educativo.
-10. De conformidad con lo dispuesto en el artículo 44.8 de la [Ley Orgánica 3/2022](../../canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), 
+10. De conformidad con lo dispuesto en el artículo 44.8 de la [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), 
 de 31 de marzo, se promoverán el apoyo, la colaboración y participación de los agentes 
 sociales del entorno, instituciones y entidades, especialmente las Corporaciones locales, 
 las asociaciones profesionales, las organizaciones no gubernamentales y centros de 
 segunda oportunidad, y otras entidades empresariales y sindicales, para la oferta de 
 Ciclos Formativos de Grado Básico.
-11. De conformidad con lo dispuesto en el artículo 44.9 de la [Ley Orgánica 3/2022](../../canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), 
+11. De conformidad con lo dispuesto en el artículo 44.9 de la [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), 
 de 31 de marzo, la superación de un ciclo formativo de grado básico requerirá la 
 evaluación positiva colegiada respecto a la adquisición de las competencias básicas y 
 profesionales.
@@ -1252,7 +1255,7 @@ Tutoría y orientación
 1. La tutoría y la orientación forman parte de la función docente. Corresponderá a los 
 centros docentes la programación, desarrollo y evaluación de la acción tutorial que será 
 recogida en el Plan de orientación y acción tutorial, incluido en su Proyecto educativo, de 
-acuerdo con lo establecido en el artículo 121.2 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+acuerdo con lo establecido en el artículo 121.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 2. Según lo dispuesto en el artículo 18.1 del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo, 
 en la etapa de Educación Secundaria Obligatoria, la orientación y la acción tutorial 
 acompañarán el proceso educativo individual y colectivo del alumnado. A tales efectos, 
@@ -1326,7 +1329,7 @@ los centros docentes desarrollarán y concretarán, en su caso, el currículo en
 educativo y lo adaptarán a las necesidades de su alumnado y a las características 
 específicas del entorno social y cultural en el que se encuentra, configurando así su 
 oferta formativa.
-3. De conformidad con lo dispuesto en el artículo 120.4 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), 
+3. De conformidad con lo dispuesto en el artículo 120.4 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), 
 de 3 de mayo, los centros docentes, en el ejercicio de su autonomía, podrán adoptar 
 experimentaciones, innovaciones pedagógicas, programas educativos, planes de trabajo, 
 formas de organización, normas de convivencia o ampliación del calendario escolar o 
@@ -1349,7 +1352,7 @@ BOJA
 BOJA
 Depósito Legal: SE-410/1979. ISSN: 2253-802X	
 https://www.juntadeandalucia.es/eboja
-5. Conforme a lo dispuesto en el artículo 110.4 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 
+5. Conforme a lo dispuesto en el artículo 110.4 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 
 de mayo, los centros docentes, como espacios abiertos a la sociedad de los que son 
 elemento nuclear, promoverán el trabajo y la coordinación con las administraciones, 
 entidades y asociaciones de su entorno inmediato, creando comunidades educativas 
@@ -1424,13 +1427,13 @@ trabajo.
 
 adultas.
 1. La Consejería competente en materia de educación establecerá el procedimiento 
-para que, de acuerdo con lo dispuesto en el artículo 68.1 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 
+para que, de acuerdo con lo dispuesto en el artículo 68.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 
 de mayo, las personas adultas que quieran adquirir las competencias y los conocimientos 
 correspondientes a la etapa de Educación Secundaria Obligatoria cuenten con una oferta 
 adaptada a sus condiciones y necesidades, que se regirá por los principios de igualdad 
 de oportunidades, no discriminación, accesibilidad universal, movilidad y transparencia, y 
 podrá desarrollarse a través de las modalidades de enseñanza presencial, semipresencial 
-y a distancia, de conformidad con el artículo 67.2 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de 
+y a distancia, de conformidad con el artículo 67.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de 
 mayo, y el artículo 110 de la [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de diciembre.
 2. Con objeto de que el alumnado adulto adquiera una visión integrada del saber 
 que le permita desarrollar las competencias para afrontar con éxito los principales 
@@ -1451,7 +1454,7 @@ Formación y Orientación Personal y Profesional y de Música.
 c) Ámbito científico-tecnológico, en el que se integrarán los aspectos básicos de 
 las enseñanzas mínimas relacionados con las materias Física y Química, Biología y 
 Geología, Matemáticas y Tecnología y Digitalización.
-3. De conformidad con el artículo 67.2 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, la 
+3. De conformidad con el artículo 67.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, la 
 organización y la metodología de las enseñanzas para las personas adultas se basarán 
 en el autoaprendizaje y tendrán en cuenta sus experiencias, necesidades e intereses.
 4. De acuerdo con lo establecido en el apartado cuarto de la disposición adicional 
@@ -1550,7 +1553,7 @@ certificación será emitida por el centro docente en que el alumno o alumna est
 matriculado en el último curso escolar, y se ajustará a lo recogido en el artículo 17.4 del 
 [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo.
 15. La Consejería competente en materia de educación, de acuerdo con lo dispuesto 
-en el artículo 68.2 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, y el apartado octavo de 
+en el artículo 68.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, y el apartado octavo de 
 la Disposición adicional tercera del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo, organizará 
 periódicamente pruebas para que las personas mayores de dieciocho años puedan 
 obtener directamente el título de Graduado en Educación Secundaria Obligatoria, siempre 
@@ -1603,7 +1606,7 @@ BOJA
 Depósito Legal: SE-410/1979. ISSN: 2253-802X	
 https://www.juntadeandalucia.es/eboja
 
-### Disposición final primera. Modificación del [Decreto 301/2009](../04_organizacion_escolar_y_funcionamiento/D301_2009_regulacion_calendario_jornada_escolar_andalucia.md), de 14 de julio, por el
+### Disposición final primera. Modificación del Decreto 301/2009, de 14 de julio, por el
 
 que se regula el calendario y la jornada escolar en los centros docentes, a excepción de 
 los universitarios.
@@ -1646,7 +1649,7 @@ en los artículos 22.2 de los «Principios generales», 23 de los «Objetivos»,
 25 de la «Organización del cuarto curso de Educación Secundaria Obligatoria», 73 de la 
 «Sección primera. Alumnado que presenta necesidades educativas especiales. Ámbito», 
 75 de la «Inclusión educativa, social y laboral», 78 de la «Escolarización» y 121 del 
-«Proyecto educativo», de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+«Proyecto educativo», de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 2. El contenido de los artículos 2, 4, 5, 6, 8.1, 9.1, 9.2, 9.3, 9.4, 9.6, 9.7, 9.10, 10.1, 
 10.2, 10.3, 10.4, 10.5, 11, 12.1, 13.2, 13.5, 13.6, 13.7, 13.8, 14.4, 14.5, 14.6, 14.7, 14.8, 15, 
 18.1, 18.3, 23 y 24.3 reproduce, total o parcialmente, normas dictadas por el Estado al 
@@ -1692,7 +1695,7 @@ PERFIL COMPETENCIAL DEL ALUMNADO AL TÉRMINO DEL SEGUNDO CURSO
 DE LA ETAPA DE EDUCACIÓN SECUNDARIA OBLIGATORIA Y PERFIL DE 
 SALIDA AL TÉRMINO DE LA ENSEÑANZA BÁSICA
 Con carácter general, debe entenderse que la consecución de las competencias y 
-los objetivos previstos en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación para 
+los objetivos previstos en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación para 
 las distintas etapas educativas están vinculados a la adquisición y al desarrollo de las 
 competencias clave recogidas en estos perfiles, y son las siguientes:
 - Competencia en comunicación lingüística.
@@ -2498,3 +2501,26 @@ la creación de productos artísticos y culturales, tanto
 de forma individual como colaborativa, identificando 
 oportunidades de desarrollo personal, social y laboral, 
 así como de emprendimiento.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía.](../01_marco_normativo_general_y_organico/L12_2007_promocion_igualdad_genero_andalucia.md)
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md)
+- [Decreto 285/2010, de 11 de mayo, por el que se regula el Sistema de Información Séneca ...](../02_gestion_y_administracion_centros/D285_2010_regulacion_sistema_informacion_seneca_andalucia.md)
+- [Decreto 301/2009, de 14 de julio, por el que se regula el calendario y la jornada escol...](../04_organizacion_escolar_y_funcionamiento/D301_2009_regulacion_calendario_jornada_escolar_andalucia.md)
+- [Decreto 93/2013, de 27 de agosto, por el que se regula la formación inicial y permanent...](../08_personal_docente/D93_2013_regulacion_formacion_profesorado_sistema_andaluz_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**](../../../estatal/02_gestion_y_administracion_centros/RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md)
+- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
+- [**BOE-A-2021-18812**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

@@ -30,15 +30,10 @@ relaciones:
     articulos_destino:
     - Art. 6
     - Art. 14
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 6
-    - Art. 14
   - norma_id: norm-es-lo-3-2018
     articulos_destino:
     - Art. 76
   - norma_id: norm-es-l-39-2015
-  - norma_id: norm-es-c-1978
   - norma_id: norm-mad-d-29-2013
   - norma_id: norm-es-lo-2-2006
   cita:
@@ -50,19 +45,9 @@ relaciones:
     articulos_destino:
     - Art. 23
     - Art. 60
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 23
-    - Art. 60
-  - norma_id: norm-es-rdleg-5-2015
-    articulos_destino:
-    - Art. 23
-    - Art. 60
   - norma_id: norm-es-l-19-2013
   - norma_id: norm-es-l-39-2015
-  - norma_id: norm-es-l-40-2015
   - norma_id: norm-es-lo-3-2018
-  - norma_id: norm-es-c-1978
   - norma_id: norm-es-2007-6115
   - norma_id: norm-es-1984-17387
   desarrolla:
@@ -76,23 +61,14 @@ relaciones:
     - Art. 53
     - Art. 60
     - Art. 14
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 53
-    - Art. 60
-    - Art. 14
-  - norma_id: norm-es-rdleg-5-2015
-    articulos_destino:
-    - Art. 53
-    - Art. 60
-    - Art. 14
   - norma_id: norm-es-lo-2-2006
+  deroga:
+  - norma_id: norm-mad-d17-2008-desarrollo-ensenanzas-educacion-infantil-madrid
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-d-52-2021
 - norma_id: norm-mad-d17-2008-desarrollo-ensenanzas-educacion-infantil-madrid
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-rd-95-2022
 - norma_id: norm-es-2010-12201
@@ -108,8 +84,8 @@ Ciencia y Portavocía
 DECRETO 36/2022, de 8 de junio, del Consejo de Gobierno, por el que se esta-
 blece para la Comunidad de Madrid la ordenación y el currículo de la etapa de
 Educación Infantil.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, tras su modificación por la Ley
-Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, tras su modificación por la Ley
+Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de
 mayo, de Educación, define el currículo como el conjunto de objetivos, competencias, conte-
 nidos, métodos pedagógicos y criterios de evaluación de cada una de las enseñanzas. El capí-
 tulo III del título preliminar, referido al currículo y a la distribución de competencias, dispo-
@@ -168,7 +144,7 @@ zones de interés general, pues el objeto de esta norma es determinar, conforme 
 to en el [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1 de febrero, la ordenación y el currículo de la Educación
 Infantil de la Comunidad de Madrid.
 La necesidad y la eficacia se acreditan por la nueva redacción dada al artículo 6.5 de
-la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, tras su modificación por la Ley Or-
+la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, tras su modificación por la Ley Or-
 gánica 3/2020, de 29 de diciembre, y su desarrollo posterior en el artículo 10.1 del Real De-
 creto 95/2022, de 1 de febrero, en el que se determina que las administraciones educativas
 establecerán el currículo de la Educación Infantil. Por su parte, la disposición final tercera
@@ -237,7 +213,7 @@ proyecto educativo y, en su caso, a su carácter propio.
 
 #### Artículo 4. Elementos curriculares
 
-El artículo 6.1 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, establece que el currículo lo
+El artículo 6.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, establece que el currículo lo
 conforman el conjunto de objetivos, competencias, contenidos, métodos pedagógicos y cri-
 terios de evaluación de cada una de las enseñanzas. El artículo 2 del [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md),
 de 1 de febrero, define objetivos, competencias clave, competencias específicas y criterios
@@ -386,7 +362,7 @@ profesorado que cuente con la debida especialización o habilitación para impar
 en el idioma correspondiente. En el caso de centros públicos, de acuerdo con lo estipulado
 en el Real Decreto 1594/2011, de 4 de noviembre, por el que se establecen las especialida-
 des docentes del Cuerpo de Maestros que desempeñen sus funciones en las etapas de Edu-
-cación Infantil y de Educación Primaria reguladas en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo,
+cación Infantil y de Educación Primaria reguladas en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo,
 los maestros con la especialidad de Lengua extranjera del idioma correspondiente serán los
 encargados de esta función educativa.
 4.
@@ -623,7 +599,7 @@ en las medidas que adopten los centros para facilitar su desarrollo formativo.
 
 1.
 Los centros dispondrán de autonomía pedagógica, de organización y de gestión,
-en los términos recogidos en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md) de 3 de mayo, en las normas que la
+en los términos recogidos en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) de 3 de mayo, en las normas que la
 desarrollan, así como en lo dispuesto en este decreto y en su normativa de desarrollo.
 2.
 Los centros fijarán la concreción del currículo establecido en este decreto en uni-
@@ -697,7 +673,7 @@ El procedimiento de solicitud y autorización de la permanencia de un año más 
 la etapa de Educación Infantil se regulará mediante orden del consejero competente en ma-
 teria de Educación.
 
-#### Disposición TRANSITORIA PRIMERA. Aplicación del [Decreto 17/2008](./D17_2008_desarrollo_ensenanzas_educacion_infantil_madrid.md), de 6 de marzo, del Consejo de Gobierno,
+#### Disposición TRANSITORIA PRIMERA. Aplicación del Decreto 17/2008, de 6 de marzo, del Consejo de Gobierno,
 
 por el que se desarrollan para la Comunidad de Madrid las enseñanzas
 de la Educación Infantil
@@ -1979,3 +1955,35 @@ socialmente establecidas para iniciar, mantener y terminar una conversación
 canciones, adivinanzas.
 
 (03/11.993/22)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**BOE-A-2007-6115**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+- **Fundamentado en**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Fundamentado en**: [**D29_2013 Libertad Eleccion Centro Escolar Madrid**](../05_alumnado_y_servicios_escolares/D29_2013_libertad_eleccion_centro_escolar_madrid.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Cita**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+- **Cita**: [**L19_2013 Transparencia y Buen Gobierno**](../../../estatal/01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md)
+- **Cita**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Cita**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- **Cita**: [**BOE-A-2007-6115**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+- **Cita**: [**BOE-A-1984-17387**](../../../estatal/01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
+- **Desarrolla**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+- **Desarrolla**: [**BOE-A-2007-6115**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Deroga**: [**Desarrollo De Las Ensenanzas De La Educacion Infantil En Madrid**](./D17_2008_desarrollo_ensenanzas_educacion_infantil_madrid.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D52_2021 Procedimiento Elaboracion Disposiciones Normativas en Madrid**](../01_marco_normativo_general_y_organico/D52_2021_procedimiento_elaboracion_disposiciones_normativas_madrid.md)
+- [**Desarrollo De Las Ensenanzas De La Educacion Infantil En Madrid**](./D17_2008_desarrollo_ensenanzas_educacion_infantil_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**RD95_2022 Ensenanzas Minimas de Educacion Infantil**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

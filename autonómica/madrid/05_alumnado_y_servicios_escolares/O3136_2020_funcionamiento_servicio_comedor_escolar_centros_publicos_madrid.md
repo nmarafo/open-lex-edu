@@ -15,7 +15,7 @@ fecha_disposicion: '2020-12-10'
 fecha_publicacion: '2020-12-10'
 boletin: BOCM
 numero_boletin: '301'
-estado: Vigente
+estado: Derogada
 redaccion: original
 fuente_oficial: https://www.bocm.es/boletin/CM_Orden_BOCM/2020/12/10/BOCM-20201210-12.PDF
 clasificacion:
@@ -29,6 +29,9 @@ tags:
 fundamentos_derecho:
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-es-l-39-2015
+relaciones:
+  derogada_por:
+  - norma_id: norm-mad-o-956-2017
 ---
 # Orden 3136/2020, de 1 de diciembre, de la Consejería de Educación y Juventud, por la que se regula la gestión económica del servicio de comedor escolar en Colegios Públicos de Educación Infantil y Primaria en caso de confinamiento de alumnos por causa del COVID-19 durante el curso 2020-2021
 
@@ -231,3 +234,15 @@ Madrid, a 1 de diciembre de 2020.
 El Consejero de Educación y Juventud,
 ENRIQUE OSSORIO CRESPO
 (03/33.266/20)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Derogada por**: [**O956_2017 Precios Alimentacion y Comedor Escolar Centros Publicos Madrid**](./O956_2017_precios_privados_alimentacion_comedor_centros_publicos_madrid.md)
+
+### Fundamentos de Derecho
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+

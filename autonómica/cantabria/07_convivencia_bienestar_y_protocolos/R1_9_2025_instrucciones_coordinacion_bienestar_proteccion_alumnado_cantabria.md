@@ -1,7 +1,11 @@
 ---
 id: norm-ctb-r1-9-2025
-codigo_sintetizado: R01_09_2025 Coordinacion de bienestar y proteccion del alumnado en Cantabria
-titulo: Resolución de 1 de septiembre de 2025, de la Dirección General de Calidad y Equidad Educativa, por la que se dictan instrucciones sobre la figura del coordinador o coordinadora de bienestar y protección del alumnado en centros educativos no universitarios de Cantabria
+codigo_sintetizado: R01_09_2025 Coordinacion de bienestar y proteccion del alumnado
+  en Cantabria
+titulo: Resolución de 1 de septiembre de 2025, de la Dirección General de Calidad
+  y Equidad Educativa, por la que se dictan instrucciones sobre la figura del coordinador
+  o coordinadora de bienestar y protección del alumnado en centros educativos no universitarios
+  de Cantabria
 jurisdiccion: Cantabria
 ambito: Autonómico
 organo_emisor: Dirección General de Calidad y Equidad Educativa
@@ -29,17 +33,21 @@ relaciones:
   - norma_id: norm-es-lo-8-2021
   fundamentado_en:
   - norma_id: norm-ctb-d53-2009
+fundamentos_derecho:
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-es-lo-8-2021
+- norma_id: norm-ctb-d53-2009
+- norma_id: norm-ctb-o-61-2022
 ---
-
 # Resolución de 1 de septiembre de 2025, de la Dirección General de Calidad y Equidad Educativa, por la que se dictan instrucciones sobre la figura del coordinador o coordinadora de bienestar y protección del alumnado en centros educativos no universitarios de Cantabria
 
 ## Preámbulo
 
-La Ley Orgánica 8/2021, de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia (LOPIVI), consagra el derecho de los menores a desarrollarse en entornos libres de cualquier modalidad de maltrato o violencia.
+La [Ley Orgánica 8/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md), de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia (LOPIVI), consagra el derecho de los menores a desarrollarse en entornos libres de cualquier modalidad de maltrato o violencia.
 
 En el marco de la organización escolar, el artículo 35 de dicha ley orgánica mandata la designación obligatoria en todos los centros escolares de la figura del Coordinador o Coordinadora de Bienestar y Protección del alumnado.
 
-En la Comunidad Autónoma de Cantabria, el Decreto 53/2009, de 25 de junio, que regula la convivencia escolar y los derechos y deberes de la comunidad educativa, y la Orden EDU/61/2022, establecen el compromiso del sistema educativo cántabro con la cultura de paz, la prevención de la violencia y la mediación escolar.
+En la Comunidad Autónoma de Cantabria, el [Decreto 53/2009](./D53_2009_convivencia_escolar_derechos_deberes.md), de 25 de junio, que regula la convivencia escolar y los derechos y deberes de la comunidad educativa, y la [Orden EDU/61/2022](./O61_2022_convivencia_escolar_protocolos_bienestar_infantil.md), establecen el compromiso del sistema educativo cántabro con la cultura de paz, la prevención de la violencia y la mediación escolar.
 
 Con el fin de unificar los criterios de designación, ámbito funcional, dotación horaria y vías de intervención de esta figura en los colegios e institutos cántabros, se dictan las presentes instrucciones.
 
@@ -79,8 +87,23 @@ f) Promover la participación del alumnado mediante equipos de ayuda entre igual
 
 ## Quinta. Sigilo y reserva profesional
 
-Todas las actuaciones, informes y deliberaciones vinculadas a la protección de menores se tramitarán con absoluta reserva y sigilo profesional, en estricto cumplimiento de la Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales.
+Todas las actuaciones, informes y deliberaciones vinculadas a la protección de menores se tramitarán con absoluta reserva y sigilo profesional, en estricto cumplimiento de la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de Protección de Datos Personales y garantía de los derechos digitales.
 
 ## Disposición final única. Aplicación
 
 Las presentes instrucciones surtirán efectos a partir del inicio del curso escolar de su publicación en todos los centros docentes comprendidos en su ámbito.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- **Fundamentado en**: [**D53/2009**](./D53_2009_convivencia_escolar_derechos_deberes.md)
+
+### Fundamentos de Derecho
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- [**D53/2009**](./D53_2009_convivencia_escolar_derechos_deberes.md)
+- [**O61_2022 Convivencia Escolar Bienestar Infantil**](./O61_2022_convivencia_escolar_protocolos_bienestar_infantil.md)
+

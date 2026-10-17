@@ -1,7 +1,10 @@
 ---
 id: norm-ara-r7-8-2026
 codigo_sintetizado: R07_08_2026 Regulacion fase de practicas cuerpos docentes Aragon
-titulo: Resolución de 7 de agosto de 2026, de la Dirección General de Personal Docente, por la que se regula la fase de prácticas de las personas aspirantes seleccionadas en los procedimientos selectivos de ingreso a los cuerpos docentes en la Comunidad Autónoma de Aragón
+titulo: Resolución de 7 de agosto de 2026, de la Dirección General de Personal Docente,
+  por la que se regula la fase de prácticas de las personas aspirantes seleccionadas
+  en los procedimientos selectivos de ingreso a los cuerpos docentes en la Comunidad
+  Autónoma de Aragón
 jurisdiccion: Aragón
 ambito: Autonómico
 organo_emisor: Dirección General de Personal Docente
@@ -27,19 +30,22 @@ tags:
 relaciones:
   fundamentado_en:
   - norma_id: norm-es-rd-276-2007
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-rd-276-2007
+- norma_id: norm-ara-d45-2024
 ---
-
 # Resolución de 7 de agosto de 2026, de la Dirección General de Personal Docente, por la que se regula la fase de prácticas de las personas aspirantes seleccionadas en los procedimientos selectivos de ingreso a los cuerpos docentes en la Comunidad Autónoma de Aragón
 
 ## Preámbulo
 
-El Real Decreto 276/2007, de 23 de febrero, por el que se aprueba el Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la Ley Orgánica 2/2006, de 3 de mayo, de Educación, y se regula el régimen transitorio de ingreso a que se refiere la disposición transitoria decimoséptima de la citada ley, dispone en su artículo 29 que los procedimientos selectivos comprenderán una fase de prácticas que formará parte del proceso selectivo.
+El [Real Decreto 276/2007](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md), de 23 de febrero, por el que se aprueba el Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y se regula el régimen transitorio de ingreso a que se refiere la disposición transitoria decimoséptima de la citada ley, dispone en su artículo 29 que los procedimientos selectivos comprenderán una fase de prácticas que formará parte del proceso selectivo.
 
 La Orden de convocatoria de los procedimientos selectivos de ingreso al cuerpo de maestros y cuerpos docentes de educación secundaria y formación profesional en Aragón prevé que las personas aspirantes que superen las fases de oposición y concurso serán nombradas funcionarias en prácticas por resolución de la Dirección General competente en materia de personal docente.
 
 Es necesario establecer las normas reguladoras de la organización, tutorización, formación obligatoria y evaluación de la fase de prácticas, fijando las comisiones calificadoras provinciales y los criterios para calificar a los aspirantes como "aptos" o "no aptos".
 
-Por todo ello, en uso de las competencias que le atribuye el Decreto 45/2024, de 20 de marzo, del Gobierno de Aragón, esta Dirección General resuelve:
+Por todo ello, en uso de las competencias que le atribuye el [Decreto 45/2024](../01_marco_normativo_general_y_organico/D45_2024_estructura_organica_departamento_educacion_ciencia_universidades.md), de 20 de marzo, del Gobierno de Aragón, esta Dirección General resuelve:
 
 ## Primero. Objeto y duración de la fase de prácticas
 
@@ -96,3 +102,16 @@ Finalizada la evaluación, las Comisiones Provinciales remitirán las actas de c
 ## Disposición final única. Entrada en vigor
 
 La presente resolución entrará en vigor el día siguiente al de su publicación en el Boletín Oficial de Aragón.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- [**D45/2024**](../01_marco_normativo_general_y_organico/D45_2024_estructura_organica_departamento_educacion_ciencia_universidades.md)
+

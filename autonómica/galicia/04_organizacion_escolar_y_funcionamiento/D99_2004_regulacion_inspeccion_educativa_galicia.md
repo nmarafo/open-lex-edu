@@ -1,7 +1,8 @@
 ---
 id: norm-gal-d99-2004
 codigo_sintetizado: D99/2004
-titulo: Decreto 99/2004, de 21 de mayo, por el que se regula la Inspección Educativa de Galicia
+titulo: Decreto 99/2004, de 21 de mayo, por el que se regula la Inspección Educativa
+  de Galicia
 jurisdiccion: Galicia
 ambito: Autonómico
 organo_emisor: Consellería de Educación y Ordenación Universitaria
@@ -23,23 +24,10 @@ tags:
 - organizacion_inspeccion
 - supervision_docente
 - evaluacion_centros
-relaciones:
-  fundamentado_en:
-  - norma_id: norm-est-lo-2-2006
-    tipo: Ley Orgánica
-    numero: 2/2006
-    titulo: Ley Orgánica 2/2006, de 3 de mayo, de Educación
-  - norma_id: norm-est-l-1-1990
-    tipo: Ley Orgánica
-    numero: 1/1990
-    titulo: Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo
-  - norma_id: norm-gal-l-1-1983
-    tipo: Ley
-    numero: 1/1983
-    titulo: Ley 1/1983, de 22 de febrero, reguladora de la Xunta y de su Presidencia
-  desarrolla: []
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-1984-17387
 ---
-
 # Decreto 99/2004, de 21 de mayo, por el que se regula la Inspección Educativa de Galicia
 
 ## Preámbulo
@@ -736,7 +724,7 @@ Una vez aplicados los criterios anteriores, si persistiese el empate, la convoca
 
 ## Artículo 49º.-Publicación de las listas de aspirantes seleccionados que superaron la fase de concurso y oposición.
 
-Una vez concluida la selección de los aspirantes, los órganos de selección harán pública la relación de aspirantes seleccionados que superaron las fases de concurso y oposición por orden de puntuación, no pudiendo superar estos el número de plazas convocadas y elevarán dicha relación a la Consellería de Educación y Ordenación Universitaria, de acuerdo con lo dispuesto en el artículo 18.5º de la Ley 30/1984, de 2 de agosto, de medidas para la reforma de la función pública.
+Una vez concluida la selección de los aspirantes, los órganos de selección harán pública la relación de aspirantes seleccionados que superaron las fases de concurso y oposición por orden de puntuación, no pudiendo superar estos el número de plazas convocadas y elevarán dicha relación a la Consellería de Educación y Ordenación Universitaria, de acuerdo con lo dispuesto en el artículo 18.5º de la [Ley 30/1984](../../../estatal/01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md), de 2 de agosto, de medidas para la reforma de la función pública.
 
 Sección octava
 
@@ -886,3 +874,11 @@ Serán determinados en la convocatoria y entre elllos se tendrá en cuenta la pr
 CONSELLERÍA DE LA PRESIDENCIA, RELACIONES INSTITUCIONALES
 
 Y ADMINISTRACIÓN PÚBLICA
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-1984-17387**](../../../estatal/01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
+

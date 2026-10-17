@@ -1,7 +1,8 @@
 ---
 id: norm-bal-d28-2023
 codigo_sintetizado: Decret 28/2023
-titulo: Decret 28/2023, de 15 de maig, pel qual es regula la Inspecció Educativa a les Illes Balears
+titulo: Decret 28/2023, de 15 de maig, pel qual es regula la Inspecció Educativa a
+  les Illes Balears
 jurisdiccion: Illes Balears
 ambito: Autonómico
 organo_emisor: Consell de Govern
@@ -22,20 +23,9 @@ tags:
 - organitzacio-escolar
 - supervisio-docent
 - illes-balears
-relaciones:
-  fundamentado_en:
-  - norma_id: norm-bal-l1-2022
-    tipo: Llei
-    numero: 1/2022
-    titulo: Llei 1/2022, de 8 de març, d'educació de les Illes Balears
-  - norma_id: norm-est-lo-2-2006
-    tipo: Ley Orgánica
-    numero: 2/2006
-    titulo: Ley Orgánica 2/2006, de 3 de mayo, de Educación
-  desarrolla:
-  - norma_id: norm-bal-l1-2022
+relaciones: {}
+fundamentos_derecho: []
 ---
-
 # Decret 28/2023, de 15 de maig, pel qual es regula la Inspecció Educativa a les Illes Balears
 
 ## Preàmbul

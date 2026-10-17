@@ -25,10 +25,13 @@ tags:
 relaciones:
   desarrolla:
   - norma_id: norm-es-lo-2-2006
-  fundamentado_en:
-  - norma_id: norm-es-constitucion-1978
+fundamentos_derecho:
+- norma_id: norm-es-2002-12018
+- norma_id: norm-es-2021-11382
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-clm-l-3-2007
 ---
-
 ## Preámbulo
 
 [Bloque 1: #preambulo]
@@ -47,7 +50,7 @@ Y en el artículo 37 del mismo se establece la competencia de desarrollo legisla
 
 Es el 1 de enero de 2000, con la entrada en vigor del Real Decreto 1844/1999, de 3 de diciembre, sobre traspaso de funciones y servicios de la Administración del Estado a la Comunidad Autónoma de Castilla-La Mancha en materia de enseñanza no universitaria («BOE» núm. 311, de 29 de diciembre), cuando Castilla-La Mancha asume el ejercicio efectivo de sus competencias en materia de enseñanza no universitaria.
 
-Con la publicación de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, se ofrece un marco legislativo que permite desplegar en toda su extensión una política educativa propia a la vez que solidaria con el resto de las Comunidades Autónomas en el marco común del sistema educativo español. Una política que responde al carácter prioritario que tiene la educación para la Junta de Comunidades de Castilla-La Mancha.
+Con la publicación de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, se ofrece un marco legislativo que permite desplegar en toda su extensión una política educativa propia a la vez que solidaria con el resto de las Comunidades Autónomas en el marco común del sistema educativo español. Una política que responde al carácter prioritario que tiene la educación para la Junta de Comunidades de Castilla-La Mancha.
 
 II
 
@@ -143,7 +146,7 @@ Subir
 
 ### Artículo 3. El sistema educativo de Castilla-La Mancha.
 
-1. El sistema educativo de Castilla-La Mancha comprende las enseñanzas reguladas por la Ley Orgánica 2/2006, de 3 de mayo, de Educación, los centros docentes en las que se imparten, y los servicios educativos, con independencia de la titularidad del centro y su forma de financiación, y de los destinatarios de la enseñanza.
+1. El sistema educativo de Castilla-La Mancha comprende las enseñanzas reguladas por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, los centros docentes en las que se imparten, y los servicios educativos, con independencia de la titularidad del centro y su forma de financiación, y de los destinatarios de la enseñanza.
 
 2. Todas las personas tienen el derecho de acceder al sistema educativo en condiciones de igualdad y el derecho a la elección de centro en el marco de la oferta educativa.
 
@@ -245,7 +248,7 @@ n) Prestar un servicio educativo de calidad, sea cual sea la titularidad del cen
 
 o) Garantizar un servicio educativo más próximo y cercano a todos los ciudadanos y ciudadanas, desde un mejor conocimiento de la realidad educativa, una cuidadosa planificación y la descentralización en la toma de decisiones.
 
-Se modifica la letra c) por la disposición final 7.1 de la Ley 2/2021, de 7 de mayo. Ref. BOE-A-2021-11513
+Se modifica la letra c) por la disposición final 7.1 de la [Ley 2/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/L2_2021_igualdad_social_no_discriminacion_razon_identidad.md), de 7 de mayo. Ref. BOE-A-2021-11513
 
 Última actualización, publicada el 12/05/2021, en vigor a partir del 01/06/2021.
 
@@ -265,7 +268,7 @@ a) Los centros docentes de titularidad de la Junta de Comunidades de Castilla-La
 
 b) Los centros docentes de titularidad de las Corporaciones locales y de otras Administraciones públicas ubicados en el territorio de la Comunidad Autónoma.
 
-c) Los centros docentes de titularidad privada que tengan establecido concierto con la Consejería competente en materia de educación de acuerdo con la normativa autonómica vigente y sin perjuicio de lo establecido en el Capítulo IV del Título IV de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, y demás disposiciones que la desarrollan, y aquellos que están sostenidos con fondos públicos.
+c) Los centros docentes de titularidad privada que tengan establecido concierto con la Consejería competente en materia de educación de acuerdo con la normativa autonómica vigente y sin perjuicio de lo establecido en el Capítulo IV del Título IV de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y demás disposiciones que la desarrollan, y aquellos que están sostenidos con fondos públicos.
 
 d) Los servicios, programas y actividades de la Consejería competente en materia de educación.
 
@@ -275,7 +278,7 @@ f) Los servicios, programas y actividades que se adscriban al servicio educativo
 
 3. La coordinación de todos los elementos que integran el servicio educativo de Castilla-La Mancha corresponde a la Consejería competente en materia de educación.
 
-4. Es facultad del Consejo de Gobierno la programación general de la enseñanza, con la participación de los sectores afectados, y la aprobación de la oferta educativa, en el marco de lo establecido en el artículo 27 y en la Disposición adicional primera de la Ley Orgánica 8/1985, de 3 de julio, Reguladora del Derecho a la Educación.
+4. Es facultad del Consejo de Gobierno la programación general de la enseñanza, con la participación de los sectores afectados, y la aprobación de la oferta educativa, en el marco de lo establecido en el artículo 27 y en la Disposición adicional primera de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, Reguladora del Derecho a la Educación.
 
 Subir
 
@@ -305,13 +308,13 @@ Subir
 
 ### Artículo 9. Igualdad de derechos y deberes.
 
-1. Todo el alumnado tiene los mismos derechos y deberes, de acuerdo con lo establecido en el artículo 6, apartado 1, de la Ley Orgánica 8/1985, de 3 de julio, Reguladora del Derecho a la Educación, sin más distinciones que las derivadas de su edad y del nivel de las enseñanzas que esté cursando.
+1. Todo el alumnado tiene los mismos derechos y deberes, de acuerdo con lo establecido en el artículo 6, apartado 1, de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, Reguladora del Derecho a la Educación, sin más distinciones que las derivadas de su edad y del nivel de las enseñanzas que esté cursando.
 
 2. Todo el alumnado tiene el derecho y el deber de conocer la Constitución Española y el Estatuto de Autonomía de Castilla-La Mancha, con el fin de formarse en los valores y principios democráticos reconocidos en ellos.
 
 3. El ejercicio de los derechos por parte del alumnado implica el deber correlativo de conocimiento y respeto de los derechos de todos los miembros de la comunidad escolar.
 
-4. El Estatuto del alumnado no universitario de Castilla-La Mancha, que será aprobado por Decreto del Consejo de Gobierno, recogerá sus derechos y deberes, entre los que figurarán como mínimo los recogidos en la Ley Orgánica 8/1985, de 3 de julio, Reguladora del Derecho a la Educación, y regulará su ejercicio.
+4. El Estatuto del alumnado no universitario de Castilla-La Mancha, que será aprobado por Decreto del Consejo de Gobierno, recogerá sus derechos y deberes, entre los que figurarán como mínimo los recogidos en la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, Reguladora del Derecho a la Educación, y regulará su ejercicio.
 
 5. La Consejería competente en materia de educación realizará el seguimiento y la evaluación del ejercicio de los derechos y del grado de cumplimiento de los deberes del alumnado.
 
@@ -341,9 +344,9 @@ Subir
 
 ### Artículo 12. Asociaciones del alumnado.
 
-1. El alumnado de los centros educativos tiene el derecho de asociarse de acuerdo con lo dispuesto en la Ley 3/2007, de 8 de marzo, de Participación Social en la Educación y demás normativa vigente.
+1. El alumnado de los centros educativos tiene el derecho de asociarse de acuerdo con lo dispuesto en la [Ley 3/2007](../02_gestion_y_administracion_centros/L3_2007_participacion_social_educacion.md), de 8 de marzo, de Participación Social en la Educación y demás normativa vigente.
 
-2. Los fines de las asociaciones de alumnos y alumnas serán los que se establecen en el artículo 28 de la Ley 3/2007, de 8 de marzo, de Participación Social en la Educación.
+2. Los fines de las asociaciones de alumnos y alumnas serán los que se establecen en el artículo 28 de la [Ley 3/2007](../02_gestion_y_administracion_centros/L3_2007_participacion_social_educacion.md), de 8 de marzo, de Participación Social en la Educación.
 
 Subir
 
@@ -387,7 +390,7 @@ Subir
 
 ### Artículo 16. Funciones del profesorado y apoyo a la profesionalidad.
 
-1. Corresponde al profesorado el desarrollo, bajo el principio de colaboración y trabajo en equipo, de las funciones establecidas en el artículo 91 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+1. Corresponde al profesorado el desarrollo, bajo el principio de colaboración y trabajo en equipo, de las funciones establecidas en el artículo 91 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 2. La Consejería competente en materia de educación apoyará el desarrollo de estas funciones a través de medidas de mejora profesional y personal del profesorado, y fomentará campañas para lograr un mayor apoyo y el reconocimiento social de su labor profesional.
 
@@ -403,11 +406,11 @@ Subir
 
 ### Artículo 17. Ingreso y promoción en los cuerpos de la función pública docente.
 
-1. El ingreso y la promoción interna en la función pública docente se realizará de acuerdo con lo establecido en la Disposición adicional duodécima de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+1. El ingreso y la promoción interna en la función pública docente se realizará de acuerdo con lo establecido en la Disposición adicional duodécima de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 2. La fase de prácticas a que hace referencia el apartado 1 de la citada Disposición incluirá la realización de un curso de formación organizado por la Consejería competente en materia de educación, y la evaluación de la actividad docente en los términos que figuran en la normativa básica y en la que dicte la administración educativa en desarrollo de aquélla.
 
-3. De conformidad con lo establecido en la en letra c, apartado 4, de la disposición adicional duodécima de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, en las convocatorias de acceso al cuerpo de inspectores se reservará como máximo un tercio de las plazas para la provisión mediante concurso de méritos destinado a los profesores y profesoras que, reuniendo los requisitos generales, hayan ejercido con evaluación positiva el cargo de director o directora al menos durante tres mandatos.
+3. De conformidad con lo establecido en la en letra c, apartado 4, de la disposición adicional duodécima de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en las convocatorias de acceso al cuerpo de inspectores se reservará como máximo un tercio de las plazas para la provisión mediante concurso de méritos destinado a los profesores y profesoras que, reuniendo los requisitos generales, hayan ejercido con evaluación positiva el cargo de director o directora al menos durante tres mandatos.
 
 4. La Consejería competente en materia de educación favorecerá la promoción interna entre cuerpos docentes y la movilidad en los puestos de un mismo cuerpo de acuerdo con lo establecido en los puntos 3 y 5 de la citada Disposición adicional.
 
@@ -419,7 +422,7 @@ Subir
 
 ### Artículo 18. Ordenación de los puestos de trabajo docente.
 
-1. La función pública docente en Castilla-La Mancha se ordena de acuerdo con lo regulado en la Disposición adicional séptima de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, y en la presente Ley. En la función pública docente se integra el personal funcionario de los cuerpos recogidos en el apartado 1 de dicha Disposición adicional, y el personal interino asimilado a los referidos cuerpos que desempeña su trabajo en los centros docentes y servicios educativos.
+1. La función pública docente en Castilla-La Mancha se ordena de acuerdo con lo regulado en la Disposición adicional séptima de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y en la presente Ley. En la función pública docente se integra el personal funcionario de los cuerpos recogidos en el apartado 1 de dicha Disposición adicional, y el personal interino asimilado a los referidos cuerpos que desempeña su trabajo en los centros docentes y servicios educativos.
 
 2. El personal funcionario docente de carrera podrá ocupar puestos de trabajo dependientes de la Consejería competente en materia de educación, y acceder a los puestos de la Administración general que se determinen en la Relación de Puestos de Trabajo.
 
@@ -481,7 +484,7 @@ h) La debida protección y asistencia jurídica, así como la cobertura de la re
 
 i) La reducción de jornada lectiva del profesorado mayor de 55 años que lo solicite, con la correspondiente reducción proporcional en las retribuciones, en los términos que regule la Consejería competente en materia de educación. Se podrá, asimismo, favorecer la sustitución parcial de la jornada lectiva por actividades de otra naturaleza, sin reducción de retribuciones, en tanto dicho profesorado no reúna los requisitos legalmente exigidos para optar al régimen de jubilación voluntaria anticipada previsto en la Disposición Transitoria Segunda de la Ley 2/2006, de 3 de mayo, de Educación.
 
-j) La concesión de un permiso parcialmente retribuido a los funcionarios y funcionarias de carrera de los Cuerpos en los que se ordena la función pública docente establecidos en la disposición adicional séptima de la Ley Orgánica 2/2006, de 3 de mayo, en los términos y con los requisitos que establezca la Administración educativa.
+j) La concesión de un permiso parcialmente retribuido a los funcionarios y funcionarias de carrera de los Cuerpos en los que se ordena la función pública docente establecidos en la disposición adicional séptima de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, en los términos y con los requisitos que establezca la Administración educativa.
 
 2. La Consejería competente en materia de educación extenderá progresivamente al profesorado de los centros privados concertados que impartan enseñanzas obligatorias, previo acuerdo con las personas titulares de dichos centros, las medidas que, entre las descritas en el apartado anterior, sean susceptibles de aplicación en virtud de la relación laboral de dicho profesorado. No serán objeto de aplicación, en ningún caso, las recogidas en las letras a), b), c), h) y j).
 
@@ -507,13 +510,13 @@ Subir
 
 ### Artículo 23. La participación de las familias en el proceso educativo.
 
-1. Los padres y madres, y los tutores o tutoras legales tienen derecho a elegir y participar en la definición del modelo de educación de sus hijos e hijas o pupilos, a asociarse en defensa de sus derechos y a participar en el gobierno de los centros de acuerdo con lo dispuesto en la Ley 3/2007, de 8 de marzo, de Participación Social en la Educación y lo establecido en el artículo 4 de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación.
+1. Los padres y madres, y los tutores o tutoras legales tienen derecho a elegir y participar en la definición del modelo de educación de sus hijos e hijas o pupilos, a asociarse en defensa de sus derechos y a participar en el gobierno de los centros de acuerdo con lo dispuesto en la [Ley 3/2007](../02_gestion_y_administracion_centros/L3_2007_participacion_social_educacion.md), de 8 de marzo, de Participación Social en la Educación y lo establecido en el artículo 4 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación.
 
 2. La Consejería competente en materia de educación impulsará programas de formación de las familias o tutores legales para mejorar su papel como educadores y para contribuir a una colaboración más efectiva en la educación de sus hijos e hijas o pupilos y pupilas.
 
 3. La Consejería competente en materia de educación pondrá a disposición de los centros docentes públicos los medios y programas adecuados para desarrollar vías electrónicas de comunicación con las familias, favoreciendo la realización de consultas y el intercambio de información por medios telemáticos, sin detrimento de la relación personal y directa entre las familias y el profesorado de los centros.
 
-4. El Consejo de Gobierno desarrollará los derechos y deberes de las familias del alumnado en tanto que miembros de la comunidad educativa, incluidos los que les reconoce la Ley Orgánica 8/1985, de 3 de julio, Reguladora del Derecho a la Educación, y regulará y garantizará su ejercicio.
+4. El Consejo de Gobierno desarrollará los derechos y deberes de las familias del alumnado en tanto que miembros de la comunidad educativa, incluidos los que les reconoce la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, Reguladora del Derecho a la Educación, y regulará y garantizará su ejercicio.
 
 Subir
 
@@ -539,9 +542,9 @@ Subir
 
 ### Artículo 26. Asociaciones de madres y padres del alumnado.
 
-1. Los padres y madres o tutores y tutoras legales del alumnado matriculado en un centro educativo podrán asociarse de acuerdo con lo dispuesto en la Ley 3/2007, de 8 de marzo, de Participación Social en la Educación y demás normativa vigente.
+1. Los padres y madres o tutores y tutoras legales del alumnado matriculado en un centro educativo podrán asociarse de acuerdo con lo dispuesto en la [Ley 3/2007](../02_gestion_y_administracion_centros/L3_2007_participacion_social_educacion.md), de 8 de marzo, de Participación Social en la Educación y demás normativa vigente.
 
-2. Los fines de las Asociaciones de madres y padres de alumnos y alumnas serán los que se establecen en el artículo 27 de la Ley 3/2007, de 8 de marzo, de Participación Social en la Educación.
+2. Los fines de las Asociaciones de madres y padres de alumnos y alumnas serán los que se establecen en el artículo 27 de la [Ley 3/2007](../02_gestion_y_administracion_centros/L3_2007_participacion_social_educacion.md), de 8 de marzo, de Participación Social en la Educación.
 
 Subir
 
@@ -563,7 +566,7 @@ Subir
 
 ### Artículo 28. La participación de las familias en los consejos escolares.
 
-Las familias tienen el derecho y el deber de participar, en los términos previstos en la ley 3/2007, de 8 de marzo, de Participación Social en la Educación y a través de sus representantes elegidos democráticamente, en el Consejo Escolar del centro y de la localidad, así como en el Consejo Escolar de Castilla-La Mancha.
+Las familias tienen el derecho y el deber de participar, en los términos previstos en la [ley 3/2007](../02_gestion_y_administracion_centros/L3_2007_participacion_social_educacion.md), de 8 de marzo, de Participación Social en la Educación y a través de sus representantes elegidos democráticamente, en el Consejo Escolar del centro y de la localidad, así como en el Consejo Escolar de Castilla-La Mancha.
 
 Subir
 
@@ -629,7 +632,7 @@ Subir
 
 ### Artículo 33. Definición.
 
-El currículo, de acuerdo con lo dispuesto en el artículo 6, apartado 1, de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, es el conjunto de objetivos, competencias básicas, contenidos, métodos pedagógicos y criterios de evaluación de cada una de las enseñanzas reguladas en la presente Ley.
+El currículo, de acuerdo con lo dispuesto en el artículo 6, apartado 1, de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, es el conjunto de objetivos, competencias básicas, contenidos, métodos pedagógicos y criterios de evaluación de cada una de las enseñanzas reguladas en la presente Ley.
 
 Subir
 
@@ -701,7 +704,7 @@ Subir
 
 1. La finalidad de la educación infantil es la de contribuir al desarrollo físico, afectivo, social e intelectual de los niños y niñas hasta los seis años de edad.
 
-2. Los objetivos y la ordenación de la etapa son los que se recogen en el capítulo I del título I de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+2. Los objetivos y la ordenación de la etapa son los que se recogen en el capítulo I del título I de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 Subir
 
@@ -745,7 +748,7 @@ Subir
 
 2. Los objetivos del primer ciclo de la educación infantil y las competencias básicas que el alumnado debe alcanzar servirán de referencia para la evaluación del alumnado y para el informe individualizado que el tutor o tutora elaborará al finalizar el ciclo.
 
-3. De acuerdo con lo recogido en el apartado 7 del artículo 14 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, corresponde a la Consejería competente en materia de educación regular los requisitos que habrán de reunir los centros que impartan el primer ciclo de la educación infantil y, en particular, los relativos a la relación numérica entre alumnado y profesorado, a las instalaciones y al número de puestos escolares.
+3. De acuerdo con lo recogido en el apartado 7 del artículo 14 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, corresponde a la Consejería competente en materia de educación regular los requisitos que habrán de reunir los centros que impartan el primer ciclo de la educación infantil y, en particular, los relativos a la relación numérica entre alumnado y profesorado, a las instalaciones y al número de puestos escolares.
 
 Subir
 
@@ -753,7 +756,7 @@ Subir
 
 ### Artículo 41. La atención educativa.
 
-1. La atención educativa directa en el primer ciclo de la educación infantil, de acuerdo con lo establecido en el artículo 92 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, correrá a cargo de profesionales que posean el título de Maestro con la especialización en educación infantil o el título de Grado equivalente y, en su caso, de personal con la titulación de Técnico superior en educación infantil o equivalente.
+1. La atención educativa directa en el primer ciclo de la educación infantil, de acuerdo con lo establecido en el artículo 92 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, correrá a cargo de profesionales que posean el título de Maestro con la especialización en educación infantil o el título de Grado equivalente y, en su caso, de personal con la titulación de Técnico superior en educación infantil o equivalente.
 
 2. Cuando se escolaricen niños y niñas con necesidades específicas de apoyo educativo serán atendidos mediante metodologías individualizadas.
 
@@ -887,7 +890,7 @@ Subir
 
 ### Artículo 52. Evaluación y promoción.
 
-1. Para el desarrollo de lo establecido en el artículo 20 de la Ley Orgánica 2/2006, de 3 de mayo, la evaluación de los procesos de aprendizaje del alumnado será global y continua, pues tendrá en cuenta su progreso en el conjunto de las áreas y el nivel de madurez alcanzado en el desarrollo de las competencias básicas.
+1. Para el desarrollo de lo establecido en el artículo 20 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, la evaluación de los procesos de aprendizaje del alumnado será global y continua, pues tendrá en cuenta su progreso en el conjunto de las áreas y el nivel de madurez alcanzado en el desarrollo de las competencias básicas.
 
 2. El alumnado accederá al ciclo educativo o etapa siguiente cuando alcance las competencias básicas correspondientes y el adecuado grado de madurez. No obstante lo anterior, el alumnado que no haya alcanzado alguno de los objetivos de las áreas podrá pasar al ciclo o etapa siguiente siempre que esta circunstancia no le impida seguir con aprovechamiento el nuevo curso. En este caso, recibirá los apoyos necesarios para recuperar dichos objetivos.
 
@@ -915,7 +918,7 @@ Subir
 
 ### Artículo 54. Finalidad.
 
-Sin perjuicio de lo establecido en el artículo 22 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, la finalidad de la educación secundaria obligatoria es lograr que los alumnos y alumnas adquieran los elementos básicos de la cultura en sus aspectos humanístico, artístico, científico y tecnológico, desarrollar y consolidar en ellos hábitos de estudio y de trabajo, prepararlos para su incorporación a estudios posteriores y para su futura inserción laboral, educarlos en valores relacionados con la salud y el desarrollo sostenible y formarlos para el ejercicio de sus derechos y obligaciones en la vida como ciudadanos.
+Sin perjuicio de lo establecido en el artículo 22 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, la finalidad de la educación secundaria obligatoria es lograr que los alumnos y alumnas adquieran los elementos básicos de la cultura en sus aspectos humanístico, artístico, científico y tecnológico, desarrollar y consolidar en ellos hábitos de estudio y de trabajo, prepararlos para su incorporación a estudios posteriores y para su futura inserción laboral, educarlos en valores relacionados con la salud y el desarrollo sostenible y formarlos para el ejercicio de sus derechos y obligaciones en la vida como ciudadanos.
 
 Subir
 
@@ -935,7 +938,7 @@ Subir
 
 2. Las materias optativas ofrecidas por los centros, reguladas por la Consejería competente en materia de educación, facilitarán el desarrollo de proyectos interdisciplinares y el uso vehicular de otras lenguas distintas a la castellana.
 
-3. La Consejería competente en materia de educación fomentará y autorizará la agrupación de materias en ámbitos. Los departamentos de coordinación didáctica de los centros que hayan optado por la propuesta curricular por ámbitos elaborarán la programación de las materias y ámbitos definidos por el propio centro, y determinarán el profesorado al que le corresponde impartir dos materias al mismo grupo, de acuerdo con lo establecido en el artículo 26.3 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación. La Consejería competente en materia de educación fijará los criterios para establecer la cualificación necesaria de este profesorado.
+3. La Consejería competente en materia de educación fomentará y autorizará la agrupación de materias en ámbitos. Los departamentos de coordinación didáctica de los centros que hayan optado por la propuesta curricular por ámbitos elaborarán la programación de las materias y ámbitos definidos por el propio centro, y determinarán el profesorado al que le corresponde impartir dos materias al mismo grupo, de acuerdo con lo establecido en el artículo 26.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. La Consejería competente en materia de educación fijará los criterios para establecer la cualificación necesaria de este profesorado.
 
 4. La Consejería competente en materia de educación impulsará la introducción de otras lenguas extranjeras, promoverá secciones bilingües y facilitará los intercambios entre centros y las estancias del alumnado en el extranjero.
 
@@ -955,7 +958,7 @@ Subir
 
 4. La Consejería competente en materia de educación facilitará el desarrollo de medidas de flexibilidad organizativa y curricular para hacer compatibles estas enseñanzas con las enseñanzas musicales y de idiomas, y con la realización de actividades deportivas de alto nivel o alto rendimiento.
 
-5. Asimismo, con el objetivo de facilitar la obtención del Título de Graduado en Educación Secundaria Obligatoria, los centros docentes pondrán en marcha los programas de diversificación curricular y programas de cualificación profesional inicial establecidos en los artículos 27 y 30 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, de acuerdo con lo que determine la normativa vigente en Castilla-La Mancha.
+5. Asimismo, con el objetivo de facilitar la obtención del Título de Graduado en Educación Secundaria Obligatoria, los centros docentes pondrán en marcha los programas de diversificación curricular y programas de cualificación profesional inicial establecidos en los artículos 27 y 30 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, de acuerdo con lo que determine la normativa vigente en Castilla-La Mancha.
 
 Subir
 
@@ -975,15 +978,15 @@ Subir
 
 1. La evaluación de los procesos de aprendizaje del alumnado será diferenciada según las distintas materias del currículo. El proceso de evaluación será continuo e incorporará tanto las pruebas ordinarias como las extraordinarias.
 
-2. La decisión de promoción será colegiada, en función de los objetivos establecidos en el artículo 28 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, y del desarrollo normativo oportuno. Tendrá en cuenta, en todos los casos, la mejor opción educativa posible para el alumnado.
+2. La decisión de promoción será colegiada, en función de los objetivos establecidos en el artículo 28 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y del desarrollo normativo oportuno. Tendrá en cuenta, en todos los casos, la mejor opción educativa posible para el alumnado.
 
-3. De acuerdo con lo dispuesto en el apartado 6 del artículo 28 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, en esta etapa el alumnado podrá repetir el mismo curso una sola vez, y dos veces como máximo en toda la etapa. Excepcionalmente, podrá repetir una segunda vez en cuarto curso si no ha repetido en los cursos anteriores de la etapa.
+3. De acuerdo con lo dispuesto en el apartado 6 del artículo 28 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en esta etapa el alumnado podrá repetir el mismo curso una sola vez, y dos veces como máximo en toda la etapa. Excepcionalmente, podrá repetir una segunda vez en cuarto curso si no ha repetido en los cursos anteriores de la etapa.
 
 4. La decisión de titulación tendrá en cuenta, además, el nivel alcanzado por el alumnado en el desarrollo de las competencias básicas.
 
 5. La evaluación del proceso de enseñanza formará parte de la evaluación del alumnado.
 
-6. Los centros docentes convocarán anualmente una prueba extraordinaria, de acuerdo con lo que determine la Consejería competente en materia de educación, según lo establecido en el apartado 8 del artículo 28 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+6. Los centros docentes convocarán anualmente una prueba extraordinaria, de acuerdo con lo que determine la Consejería competente en materia de educación, según lo establecido en el apartado 8 del artículo 28 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 Subir
 
@@ -1025,7 +1028,7 @@ Subir
 
 1. El currículo se desarrollará a través de materias comunes, de modalidad y optativas, y se orientará a favorecer la capacidad y competencia del alumnado para aprender por sí mismo, para trabajar en equipo y para aplicar los métodos de investigación apropiados. Así mismo, se prestará atención a la formación para la ciudadanía democrática y la educación en valores.
 
-2. Las materias comunes y las de modalidad son las establecidas de conformidad con lo previsto en el artículo 34 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+2. Las materias comunes y las de modalidad son las establecidas de conformidad con lo previsto en el artículo 34 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 3. Las materias optativas, reguladas por la Consejería competente en materia de educación, facilitarán, cuando proceda, el enfoque interdisciplinar del conocimiento.
 
@@ -1061,7 +1064,7 @@ Subir
 
 ### Artículo 66. Evaluación, promoción y titulación.
 
-La evaluación, promoción, titulación y acceso a la universidad se ajustará a lo establecido en los artículos 36, 37 y 38 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+La evaluación, promoción, titulación y acceso a la universidad se ajustará a lo establecido en los artículos 36, 37 y 38 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 Subir
 
@@ -1097,7 +1100,7 @@ Subir
 
 2. La formación profesional inicial se organizará de manera flexible y abierta, con el fin de adaptarse a las condiciones, capacidades, necesidades e intereses de los castellano-manchegos y a las características del sistema productivo de Castilla-La Mancha. Por ello, incluirá enseñanzas presenciales y a distancia.
 
-3. La oferta de formación profesional inicial se decidirá por la Consejería competente en materia de educación en colaboración con la Consejería competente en materia laboral, los agentes sociales y económicos representados en el Consejo de Formación Profesional de Castilla-La Mancha, y las corporaciones locales, sin perjuicio de lo establecido en la Disposición adicional vigesimoctava de la Ley Orgánica 2/2006, de 3 de mayo, de Educación. En la planificación de la misma se tendrán en cuenta las necesidades del tejido productivo de Castilla-La Mancha y los intereses y expectativas de la ciudadanía, con especial protección a los sectores productivos vinculados al desarrollo rural y la lucha contra la despoblación.
+3. La oferta de formación profesional inicial se decidirá por la Consejería competente en materia de educación en colaboración con la Consejería competente en materia laboral, los agentes sociales y económicos representados en el Consejo de Formación Profesional de Castilla-La Mancha, y las corporaciones locales, sin perjuicio de lo establecido en la Disposición adicional vigesimoctava de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. En la planificación de la misma se tendrán en cuenta las necesidades del tejido productivo de Castilla-La Mancha y los intereses y expectativas de la ciudadanía, con especial protección a los sectores productivos vinculados al desarrollo rural y la lucha contra la despoblación.
 
 Se facilitará la participación de empresas del entorno rural en las modalidades de Formación Profesional Dual y en la realización del módulo de Formación en Centros de Trabajo.
 
@@ -1105,7 +1108,7 @@ La Consejería competente en materia de educación impulsará las prácticas en 
 
 4. De forma complementaria a la oferta de ciclos formativos, se impulsará en la educación de personas adultas una formación orientada al mundo laboral.
 
-Se modifica el apartado 3 por la disposición final 7.2 de la Ley 2/2021, de 7 de mayo. Ref. BOE-A-2021-11513
+Se modifica el apartado 3 por la disposición final 7.2 de la [Ley 2/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/L2_2021_igualdad_social_no_discriminacion_razon_identidad.md), de 7 de mayo. Ref. BOE-A-2021-11513
 
 Última actualización, publicada el 12/05/2021, en vigor a partir del 01/06/2021.
 
@@ -1137,7 +1140,7 @@ Subir
 
 2. La Consejería competente en materia de educación establecerá al menos dos periodos anuales de pruebas de acceso.
 
-3. La Consejería competente en materia de educación programará y ofertará cursos destinados a la preparación de las pruebas para el acceso a la formación profesional a las que se refiere el artículo 41, apartado 5, de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+3. La Consejería competente en materia de educación programará y ofertará cursos destinados a la preparación de las pruebas para el acceso a la formación profesional a las que se refiere el artículo 41, apartado 5, de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 Subir
 
@@ -1165,7 +1168,7 @@ Subir
 
 ### Artículo 74. Evaluación, titulación y acceso a los estudios universitarios y régimen de convalidaciones.
 
-La evaluación y titulación, así como el acceso a los estudios universitarios y el régimen de convalidaciones entre éstos y los estudios de formación profesional de grado superior se ajustarán a lo establecido en los artículos 43 y 44 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+La evaluación y titulación, así como el acceso a los estudios universitarios y el régimen de convalidaciones entre éstos y los estudios de formación profesional de grado superior se ajustarán a lo establecido en los artículos 43 y 44 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 Subir
 
@@ -1183,7 +1186,7 @@ Subir
 
 ### Artículo 76. Centros integrados y centros de referencia nacional.
 
-1. Se creará y desarrollará una red de centros integrados de formación profesional, en colaboración con la Consejería competente en materia laboral, que impartirá la oferta correspondiente a los subsistemas de formación profesional, recogida en el Catálogo Nacional de Cualificaciones Profesionales y conducente a la obtención de los títulos y certificados de profesionalidad, a la que hace referencia la Ley Orgánica 5/2002, de 19 de junio, de las Cualificaciones y de la Formación Profesional.
+1. Se creará y desarrollará una red de centros integrados de formación profesional, en colaboración con la Consejería competente en materia laboral, que impartirá la oferta correspondiente a los subsistemas de formación profesional, recogida en el Catálogo Nacional de Cualificaciones Profesionales y conducente a la obtención de los títulos y certificados de profesionalidad, a la que hace referencia la [Ley Orgánica 5/2002](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md), de 19 de junio, de las Cualificaciones y de la Formación Profesional.
 
 2. La Junta de Comunidades de Castilla-La Mancha colaborará con la Administración del Estado en la implantación de centros de referencia nacional, especializados en los distintos sectores productivos, para el desarrollo de la innovación y la experimentación en materia de formación profesional.
 
@@ -1225,7 +1228,7 @@ Subir
 
 ### Artículo 79. Estructura.
 
-1. De acuerdo con lo recogido en el artículo 45.2 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, son enseñanzas artísticas las siguientes:
+1. De acuerdo con lo recogido en el artículo 45.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, son enseñanzas artísticas las siguientes:
 
 a) Las enseñanzas elementales de música y de danza.
 
@@ -1233,7 +1236,7 @@ b) Las enseñanzas artísticas profesionales. Tienen esta condición las enseña
 
 c) Las enseñanzas artísticas superiores. Tienen esta condición los estudios superiores de música y danza, las enseñanzas de arte dramático, las enseñanzas de conservación y restauración de bienes culturales, los estudios superiores de diseño y los estudios superiores de artes plásticas.
 
-2. Se asimilan a las enseñanzas artísticas los estudios de música y de danza que oferten las Escuelas de música y danza reguladas y autorizadas por la Consejería competente en materia de educación, con las limitaciones señaladas en el artículo 48.3 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, sobre la validez académica o profesional de los títulos a que conducen dichos estudios.
+2. Se asimilan a las enseñanzas artísticas los estudios de música y de danza que oferten las Escuelas de música y danza reguladas y autorizadas por la Consejería competente en materia de educación, con las limitaciones señaladas en el artículo 48.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, sobre la validez académica o profesional de los títulos a que conducen dichos estudios.
 
 3. La Consejería competente en materia de educación facilitará que el alumnado pueda cursar simultáneamente las enseñanzas artísticas profesionales y la educación secundaria obligatoria o el bachillerato.
 
@@ -1275,7 +1278,7 @@ Subir
 
 ### Artículo 82. Las enseñanzas profesionales de música y de danza.
 
-1. Las enseñanzas profesionales de música y de danza se organizarán en un grado de seis cursos de duración; y la organización, el acceso y la titulación del alumnado, se llevarán a cabo de acuerdo con lo recogido en la sección 1ª del capítulo VI del título I de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+1. Las enseñanzas profesionales de música y de danza se organizarán en un grado de seis cursos de duración; y la organización, el acceso y la titulación del alumnado, se llevarán a cabo de acuerdo con lo recogido en la sección 1ª del capítulo VI del título I de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 2. Las pruebas de acceso reguladas por el artículo 49 de la citada Ley serán homologadas y se llevarán a cabo en cada uno de los conservatorios profesionales, de acuerdo con el procedimiento que determine la Consejería competente en materia de educación.
 
@@ -1293,7 +1296,7 @@ Subir
 
 ### Artículo 83. Las enseñanzas profesionales de artes plásticas y diseño.
 
-1. Las enseñanzas de artes plásticas y diseño se organizarán en ciclos de grado medio y grado superior, de acuerdo con lo establecido en la sección 2ª del capítulo VI del título I de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+1. Las enseñanzas de artes plásticas y diseño se organizarán en ciclos de grado medio y grado superior, de acuerdo con lo establecido en la sección 2ª del capítulo VI del título I de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 2. Estas enseñanzas incluirán una formación práctica en empresas, estudios y talleres, que podrá realizarse en otros países.
 
@@ -1311,7 +1314,7 @@ Subir
 
 ### Artículo 84. Acceso a las enseñanzas artísticas superiores.
 
-La organización, el acceso y las titulaciones de las enseñanzas artísticas superiores se realizarán de acuerdo con lo dispuesto en la sección 3ª del capítulo VI del título I de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+La organización, el acceso y las titulaciones de las enseñanzas artísticas superiores se realizarán de acuerdo con lo dispuesto en la sección 3ª del capítulo VI del título I de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 Subir
 
@@ -1335,7 +1338,7 @@ Subir
 
 1. Las enseñanzas de idiomas se organizan en tres niveles: básico, intermedio y avanzado.
 
-2. Para la obtención de los certificados oficiales de los citados niveles se habrán de superar las pruebas terminales a que hace referencia el artículo 61 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+2. Para la obtención de los certificados oficiales de los citados niveles se habrán de superar las pruebas terminales a que hace referencia el artículo 61 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 3. La Consejería competente en materia de educación promoverá la impartición de enseñanzas no regladas para el aprendizaje de idiomas.
 
@@ -1361,7 +1364,7 @@ Subir
 
 ### Artículo 88. Niveles intermedio y avanzado.
 
-1. Las enseñanzas de los niveles intermedio y avanzado tendrán las características y organización que se recoge en el capítulo VII del título I de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+1. Las enseñanzas de los niveles intermedio y avanzado tendrán las características y organización que se recoge en el capítulo VII del título I de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 2. El currículo se adaptará a las condiciones del alumnado de forma que incorpore medidas de flexibilización, tanto en lo que respecta al de altas capacidades como para el alumnado con necesidades educativas especiales asociadas a una discapacidad física y/o sensorial.
 
@@ -1375,7 +1378,7 @@ Subir
 
 ### Artículo 89. Otras enseñanzas de idiomas.
 
-1. Las escuelas oficiales de idiomas impartirán, junto a las enseñanzas reguladas por la Ley Orgánica 2/2006, de 3 de mayo, de Educación, cursos y módulos para la formación permanente del profesorado, en colaboración con la Red de formación, y de otros colectivos profesionales.
+1. Las escuelas oficiales de idiomas impartirán, junto a las enseñanzas reguladas por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, cursos y módulos para la formación permanente del profesorado, en colaboración con la Red de formación, y de otros colectivos profesionales.
 
 2. Las escuelas oficiales de idiomas y, en su caso, los centros de educación de personas adultas y las escuelas municipales de idiomas que estén autorizadas para ello impartirán cursos y módulos para la iniciación, actualización o mejora en el uso comunicativo de las lenguas.
 
@@ -1403,7 +1406,7 @@ Subir
 
 ### Artículo 91. Estructura.
 
-1. Las capacidades y competencias que deben desarrollar, la organización, el acceso y titulaciones de estas enseñanzas se llevarán a cabo de acuerdo con lo recogido en el capítulo VIII del título I de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+1. Las capacidades y competencias que deben desarrollar, la organización, el acceso y titulaciones de estas enseñanzas se llevarán a cabo de acuerdo con lo recogido en el capítulo VIII del título I de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 2. Las enseñanzas deportivas se podrán impartir en dos modalidades, presencial y a distancia. La modalidad a distancia se realizará utilizando, preferentemente, las tecnologías de la información y la comunicación.
 
@@ -1441,9 +1444,9 @@ d) La cohesión social, atendiendo especialmente a los colectivos desfavorecidos
 
 2. Las enseñanzas se organizarán a través de modalidades presenciales y a distancia. En todo caso, se fomentará el uso de las tecnologías de la información y la comunicación.
 
-3. El acceso a la educación de personas adultas se ajustará a lo establecido en el artículo 67.1 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+3. El acceso a la educación de personas adultas se ajustará a lo establecido en el artículo 67.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
-Se modifica el apartado 1.d) por la disposición final 7.3 de la Ley 2/2021, de 7 de mayo. Ref. BOE-A-2021-11513
+Se modifica el apartado 1.d) por la disposición final 7.3 de la [Ley 2/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/L2_2021_igualdad_social_no_discriminacion_razon_identidad.md), de 7 de mayo. Ref. BOE-A-2021-11513
 
 Última actualización, publicada el 12/05/2021, en vigor a partir del 01/06/2021.
 
@@ -1461,7 +1464,7 @@ La educación de personas adultas estará orientada:
 
 a) A la formación en enseñanzas iniciales previas a la educación secundaria.
 
-b) A la obtención del Título de Graduado en Educación Secundaria Obligatoria a través de las enseñanzas de educación secundaria de personas adultas y mediante la superación de las pruebas previstas en el artículo 68.2 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+b) A la obtención del Título de Graduado en Educación Secundaria Obligatoria a través de las enseñanzas de educación secundaria de personas adultas y mediante la superación de las pruebas previstas en el artículo 68.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 c) Al acceso al bachillerato, la formación profesional y la universidad a través de la preparación de las correspondientes pruebas.
 
@@ -1539,9 +1542,9 @@ Subir
 
 ### Artículo 99. Definición, clasificación y denominación de los centros docentes.
 
-1. Son centros docentes todos aquellos que, creados o debidamente autorizados, y con independencia de su titularidad, imparten enseñanzas de las establecidas en la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+1. Son centros docentes todos aquellos que, creados o debidamente autorizados, y con independencia de su titularidad, imparten enseñanzas de las establecidas en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
-2. Los centros docentes de la Comunidad Autónoma de Castilla-La Mancha se regirán por lo dispuesto en el título IV de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, en los títulos I y IV de la Ley Orgánica 8/1985, de 3 de julio, Reguladora del Derecho a la Educación, y en las disposiciones de la presente Ley y de la normativa reglamentaria sobre centros docentes que se dicten para el desarrollo y aplicación de ésta.
+2. Los centros docentes de la Comunidad Autónoma de Castilla-La Mancha se regirán por lo dispuesto en el título IV de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en los títulos I y IV de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, Reguladora del Derecho a la Educación, y en las disposiciones de la presente Ley y de la normativa reglamentaria sobre centros docentes que se dicten para el desarrollo y aplicación de ésta.
 
 3. Los centros docentes se clasifican en públicos y privados. Son centros docentes públicos aquellos cuya titularidad corresponde a una Administración pública, y son centros docentes privados los que tienen como titular a una persona física o jurídica de carácter privado.
 
@@ -1549,7 +1552,7 @@ Subir
 
 5. De acuerdo con lo dispuesto en el artículo 7 de esta Ley, el servicio público educativo se realizará por medio de los centros públicos y los privados concertados.
 
-6. Los centros docentes públicos adoptarán la denominación que se recoge en el artículo 111 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación. Además, y de acuerdo con lo previsto en el apartado 5 de dicho artículo:
+6. Los centros docentes públicos adoptarán la denominación que se recoge en el artículo 111 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. Además, y de acuerdo con lo previsto en el apartado 5 de dicho artículo:
 
 a) Los centros públicos de educación infantil que integran unidades de distintas localidades se denominarán escuelas infantiles rurales agrupadas (EIRA).
 
@@ -1567,7 +1570,7 @@ Subir
 
 1. Podrán acogerse al régimen de conciertos, de acuerdo con lo establecido en el capítulo IV de Título IV de la Ley Orgánica, 2/2006, de 3 de mayo, de Educación, los centros de titularidad privada autorizados cuyo carácter propio no contravenga lo dispuesto en el artículo 84.3 de la Ley 2/2006 y en la normativa de Castilla-La Mancha en materia de admisión del alumnado.
 
-2. La Consejería competente en materia de educación podrá establecer, además de las medidas contempladas en el capítulo IV del Titulo IV de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, convenios específicos u otras fórmulas de colaboración con centros privados concertados que atiendan a población especialmente desfavorecida o desarrollen proyectos de interés para el éxito educativo del alumnado.
+2. La Consejería competente en materia de educación podrá establecer, además de las medidas contempladas en el capítulo IV del Titulo IV de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, convenios específicos u otras fórmulas de colaboración con centros privados concertados que atiendan a población especialmente desfavorecida o desarrollen proyectos de interés para el éxito educativo del alumnado.
 
 Subir
 
@@ -1583,7 +1586,7 @@ Subir
 
 4. La Consejería competente en materia de educación podrá establecer un porcentaje máximo de escolarización en un mismo centro de población escolar que necesite de atención educativa específica.
 
-5. La admisión del alumnado, en los casos en los que el número de solicitudes supere la oferta de los centros, se realizará de acuerdo con los criterios establecidos en el artículo 84 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, y con el procedimiento que reglamentariamente determine la Consejería competente en materia de educación.
+5. La admisión del alumnado, en los casos en los que el número de solicitudes supere la oferta de los centros, se realizará de acuerdo con los criterios establecidos en el artículo 84 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y con el procedimiento que reglamentariamente determine la Consejería competente en materia de educación.
 
 6. La Consejería competente en materia de educación garantizará, en todos los casos, el respeto al derecho a la intimidad y la confidencialidad de los datos, de acuerdo con lo establecido en la normativa vigente sobre protección de datos de carácter personal.
 
@@ -1603,9 +1606,9 @@ Subir
 
 ### Artículo 102. Principios generales.
 
-1. La autonomía pedagógica, de organización y de gestión de los centros docentes, de acuerdo con lo establecido en el artículo 120 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, se concreta en el proyecto educativo, el proyecto de gestión y las normas de convivencia, organización y funcionamiento. La Consejería competente en materia de educación podrá establecer y concretar, con carácter general, las líneas básicas y los procedimientos para el ejercicio de dicha autonomía.
+1. La autonomía pedagógica, de organización y de gestión de los centros docentes, de acuerdo con lo establecido en el artículo 120 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, se concreta en el proyecto educativo, el proyecto de gestión y las normas de convivencia, organización y funcionamiento. La Consejería competente en materia de educación podrá establecer y concretar, con carácter general, las líneas básicas y los procedimientos para el ejercicio de dicha autonomía.
 
-2. Los centros docentes y la Consejería competente en materia de educación podrán adoptar compromisos singulares para el desarrollo de proyectos propios o para atender a las condiciones de especial necesidad de la población que escolarizan, previstos en los artículos 120 y 122 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación. Los centros docentes incluirán en su proyecto educativo los compromisos así adquiridos.
+2. Los centros docentes y la Consejería competente en materia de educación podrán adoptar compromisos singulares para el desarrollo de proyectos propios o para atender a las condiciones de especial necesidad de la población que escolarizan, previstos en los artículos 120 y 122 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. Los centros docentes incluirán en su proyecto educativo los compromisos así adquiridos.
 
 Subir
 
@@ -1615,7 +1618,7 @@ Subir
 
 1. El proyecto educativo define y expresa la identidad del centro docente y el modelo de educación que quiere desarrollar, por lo que recoge los valores, los objetivos y prioridades establecidas por la comunidad educativa y la concreción, aprobada por el Claustro, de los currículos establecidos por la Consejería competente en materia de educación.
 
-2. El proyecto educativo se configura como un plan de convivencia que define los principios educativos que regulan la vida del centro y establece las líneas organizativas necesarias para su desarrollo. En este sentido, ha de respetar los principios de no discriminación y de inclusión educativa como valores fundamentales, y también los demás principios y objetivos recogidos en la Ley Orgánica 8/1985, de 3 de julio, Reguladora del Derecho a la Educación y en la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+2. El proyecto educativo se configura como un plan de convivencia que define los principios educativos que regulan la vida del centro y establece las líneas organizativas necesarias para su desarrollo. En este sentido, ha de respetar los principios de no discriminación y de inclusión educativa como valores fundamentales, y también los demás principios y objetivos recogidos en la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, Reguladora del Derecho a la Educación y en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 Los centros privados cuyos titulares hayan optado por establecer su carácter propio, de acuerdo con lo dispuesto en el artículo 115 de la Ley Orgánica de Educación, podrán incorporar al proyecto educativo la formulación de dicho carácter propio, que deberá ser puesto en conocimiento de los distintos sectores de la comunidad educativa y de cuantos pudieran estar interesados en acceder al centro.
 
@@ -1691,11 +1694,11 @@ Subir
 
 ### Artículo 107. Autonomía de gestión de los centros docentes públicos.
 
-1. Los centros docentes públicos gozarán de autonomía de gestión económica para ordenar y utilizar sus recursos, tanto materiales como humanos, para lo que deberán elaborar su proyecto de gestión de acuerdo con lo establecido en el artículo 123 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación. Los centros garantizarán la coherencia del proyecto de gestión con los principios básicos expresados en el proyecto educativo.
+1. Los centros docentes públicos gozarán de autonomía de gestión económica para ordenar y utilizar sus recursos, tanto materiales como humanos, para lo que deberán elaborar su proyecto de gestión de acuerdo con lo establecido en el artículo 123 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. Los centros garantizarán la coherencia del proyecto de gestión con los principios básicos expresados en el proyecto educativo.
 
 2. Los centros docentes públicos podrán obtener recursos económicos complementarios a los recibidos de la Administración, previa aprobación del Consejo Escolar, y se aplicarán a los gastos de funcionamiento. Estos recursos podrán derivarse de la prestación de servicios distintos de los gravados por tasas o precios públicos, o bien de fondos procedentes de entes públicos, privados o particulares, excluyendo las aportaciones de las Asociaciones de madres y padres de alumnos y de las Asociaciones del alumnado en los términos establecidos en el artículo 122 de la Ley Orgánica de Educación.
 
-3. En virtud de lo dispuesto en el artículo 123, punto 2, de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, los órganos de gobierno de los centros públicos podrán, previa delegación de la Consejería competente en materia de educación, adquirir bienes y contratar obras, servicios y suministros, en los términos y con los límites que se fijen en la normativa correspondiente.
+3. En virtud de lo dispuesto en el artículo 123, punto 2, de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, los órganos de gobierno de los centros públicos podrán, previa delegación de la Consejería competente en materia de educación, adquirir bienes y contratar obras, servicios y suministros, en los términos y con los límites que se fijen en la normativa correspondiente.
 
 4. La Junta de Comunidades de Castilla-La Mancha determinará los procedimientos de control y registro de las actuaciones derivadas de la actividad económica de los centros.
 
@@ -1749,9 +1752,9 @@ Subir
 
 ### Artículo 111. Principios generales.
 
-1. El gobierno de los centros es una responsabilidad de toda la comunidad educativa que se ejecuta a través del equipo directivo, el Consejo Escolar y el Claustro de profesores, de acuerdo con lo establecido en los artículos 118 y 119 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+1. El gobierno de los centros es una responsabilidad de toda la comunidad educativa que se ejecuta a través del equipo directivo, el Consejo Escolar y el Claustro de profesores, de acuerdo con lo establecido en los artículos 118 y 119 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
-2. Los órganos colegiados de gobierno de los centros públicos son el equipo directivo, el Claustro de profesores y el Consejo Escolar, de acuerdo con lo establecido en los artículos 119.6 y 131 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+2. Los órganos colegiados de gobierno de los centros públicos son el equipo directivo, el Claustro de profesores y el Consejo Escolar, de acuerdo con lo establecido en los artículos 119.6 y 131 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 Subir
 
@@ -1765,7 +1768,7 @@ Subir
 
 ### Artículo 112. Naturaleza.
 
-El equipo directivo es el órgano ejecutivo de gobierno de los centros públicos y estará integrado por la persona titular de la dirección, las personas responsables de la jefatura de estudios y de la secretaría, y cuantas otras personas determine la Consejería competente en materia de educación a tenor de las características específicas de los centros, de acuerdo con lo establecido en el artículo 131 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+El equipo directivo es el órgano ejecutivo de gobierno de los centros públicos y estará integrado por la persona titular de la dirección, las personas responsables de la jefatura de estudios y de la secretaría, y cuantas otras personas determine la Consejería competente en materia de educación a tenor de las características específicas de los centros, de acuerdo con lo establecido en el artículo 131 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 Subir
 
@@ -1783,7 +1786,7 @@ Subir
 
 ### Artículo 114. Selección.
 
-1. La selección, nombramiento y cese de la persona titular de la dirección y, a propuesta de ésta, del resto de componentes del equipo directivo se realizarán de acuerdo con lo establecido en el capítulo IV del título V de Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+1. La selección, nombramiento y cese de la persona titular de la dirección y, a propuesta de ésta, del resto de componentes del equipo directivo se realizarán de acuerdo con lo establecido en el capítulo IV del título V de [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 2. La evaluación positiva de la práctica docente y de la función directiva como mérito profesional y la formación inicial y permanente tendrán un peso relevante en la selección, nombramiento y renovación.
 
@@ -1811,7 +1814,7 @@ Subir
 
 ### Artículo 116. El Consejo Escolar.
 
-1. El Consejo Escolar es un órgano colegiado de gobierno cuya composición y competencias se ajustarán a lo establecido en los artículos 126 y 127 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, y a lo establecido en la Ley 3/2007, de 8 de marzo, de Participación Social en la Educación en la Comunidad Autónoma de Castilla-La Mancha.
+1. El Consejo Escolar es un órgano colegiado de gobierno cuya composición y competencias se ajustarán a lo establecido en los artículos 126 y 127 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y a lo establecido en la [Ley 3/2007](../02_gestion_y_administracion_centros/L3_2007_participacion_social_educacion.md), de 8 de marzo, de Participación Social en la Educación en la Comunidad Autónoma de Castilla-La Mancha.
 
 2. Con el fin de promover la convivencia, el Consejo Escolar aprobará la Carta de convivencia.
 
@@ -1823,7 +1826,7 @@ Subir
 
 ### Artículo 117. El Claustro de profesores.
 
-1. El Claustro de profesores es un órgano colegiado de gobierno, cuya composición y competencias están establecidas en los artículos 128 y 129 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación. Su régimen de funcionamiento será regulado por la Consejería competente en materia de educación.
+1. El Claustro de profesores es un órgano colegiado de gobierno, cuya composición y competencias están establecidas en los artículos 128 y 129 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. Su régimen de funcionamiento será regulado por la Consejería competente en materia de educación.
 
 2. El Claustro de profesores es el órgano propio de participación del profesorado en el gobierno del centro y tiene la responsabilidad de planificar, coordinar, informar y, en su caso, decidir sobre todos los aspectos educativos del centro.
 
@@ -2023,7 +2026,7 @@ Subir
 
 3. La Consejería competente en materia de educación mantendrá un centro docente público en aquellas localidades donde residan al menos cuatro alumnos y alumnas que cursen los niveles de educación infantil y de educación primaria. Si un centro educativo contase con menos de cuatro alumnos y alumnas y la perspectiva de incorporación de alumnado en los siguientes cursos escolares fuese favorable, se podrá mantener abierta excepcionalmente contando con menos de cuatro alumnos y alumnas.
 
-4. La Consejería competente en materia de educación dispondrá de una red adecuada de transporte o residencias escolares para acercar al alumnado de los centros públicos a la educación secundaria obligatoria y postobligatoria, incluida la formación profesional, y facilitar igualmente su acceso a las enseñanzas artísticas y de idiomas, que atenderá particularmente a las necesidades del alumnado de zonas escasamente pobladas o en riesgo de despoblación, definidas en la Ley 2/2021, de 7 de mayo, de Medidas Económicas, Sociales y Tributarias frente a la Despoblación y para el Desarrollo del Medio Rural en Castilla-La Mancha.
+4. La Consejería competente en materia de educación dispondrá de una red adecuada de transporte o residencias escolares para acercar al alumnado de los centros públicos a la educación secundaria obligatoria y postobligatoria, incluida la formación profesional, y facilitar igualmente su acceso a las enseñanzas artísticas y de idiomas, que atenderá particularmente a las necesidades del alumnado de zonas escasamente pobladas o en riesgo de despoblación, definidas en la [Ley 2/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/L2_2021_igualdad_social_no_discriminacion_razon_identidad.md), de 7 de mayo, de Medidas Económicas, Sociales y Tributarias frente a la Despoblación y para el Desarrollo del Medio Rural en Castilla-La Mancha.
 
 5. La Consejería competente en materia de educación adoptará medidas e incentivos para incrementar el tiempo de permanencia y la estabilidad del profesorado en la escuela rural, y para reducir la itinerancia.
 
@@ -2031,7 +2034,7 @@ Subir
 
 7. La Consejería competente en materia de educación observará y reconocerá las particularidades de la escuela rural a la hora del desarrollo normativo de la Ley.
 
-Se modifican los apartados 3 y 4 por la disposición final 7.4 y 5 de la Ley 2/2021, de 7 de mayo. Ref. BOE-A-2021-11513
+Se modifican los apartados 3 y 4 por la disposición final 7.4 y 5 de la [Ley 2/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/L2_2021_igualdad_social_no_discriminacion_razon_identidad.md), de 7 de mayo. Ref. BOE-A-2021-11513
 
 Se deja sin contenido el apartado 3 por el art. 25.1 de la Ley autonómica 1/2012, de 21 de febrero. Ref. BOE-A-2012-10756.
 
@@ -2103,11 +2106,11 @@ Subir
 
 ### Artículo 132. Cooperación con el Ministerio competente en materia de educación y con otras Comunidades Autónomas.
 
-1. La Consejería competente en materia de educación de Castilla-La Mancha participará en los programas de cooperación territorial a los que hace referencia el artículo 9 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, para reforzar las competencias básicas del alumnado, favorecer su conocimiento y aprecio de la riqueza cultural y lingüística de las distintas Comunidades Autónomas, y contribuir a la solidaridad interterritorial y al equilibrio territorial en la compensación de desigualdades.
+1. La Consejería competente en materia de educación de Castilla-La Mancha participará en los programas de cooperación territorial a los que hace referencia el artículo 9 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, para reforzar las competencias básicas del alumnado, favorecer su conocimiento y aprecio de la riqueza cultural y lingüística de las distintas Comunidades Autónomas, y contribuir a la solidaridad interterritorial y al equilibrio territorial en la compensación de desigualdades.
 
 2. Colaborará igualmente con las Administraciones educativas del resto de Comunidades Autónomas en el desarrollo de programas comunes, con el fin de mejorar la calidad del sistema educativo y garantizar la equidad.
 
-3. La Comunidad Autónoma de Castilla-La Mancha, en aplicación del principio de colaboración establecido en el artículo 11 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, facilitará el acceso a enseñanzas de oferta escasa y a centros de zonas limítrofes al alumnado que no tuviera esa oferta educativa en centros próximos o de su misma Comunidad Autónoma.
+3. La Comunidad Autónoma de Castilla-La Mancha, en aplicación del principio de colaboración establecido en el artículo 11 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, facilitará el acceso a enseñanzas de oferta escasa y a centros de zonas limítrofes al alumnado que no tuviera esa oferta educativa en centros próximos o de su misma Comunidad Autónoma.
 
 Subir
 
@@ -2137,7 +2140,7 @@ i) La realización de cursos y actividades, fuera de la jornada lectiva, para el
 
 j) Cuantas otras se establezcan por acuerdo de ambas partes.
 
-2. La conservación, mantenimiento y vigilancia de los edificios destinados a centros públicos de educación infantil, de educación infantil y primaria y de educación especial dependientes de la Consejería competente en materia de educación corresponderán al municipio respectivo, de conformidad con lo establecido en la disposición adicional decimoquinta, apartado 2, de la Ley Orgánica 2/2006, de 3 de mayo, de Educación. Dichos edificios no podrán destinarse a otros servicios o finalidades sin autorización previa de la Consejería competente en materia de educación.
+2. La conservación, mantenimiento y vigilancia de los edificios destinados a centros públicos de educación infantil, de educación infantil y primaria y de educación especial dependientes de la Consejería competente en materia de educación corresponderán al municipio respectivo, de conformidad con lo establecido en la disposición adicional decimoquinta, apartado 2, de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. Dichos edificios no podrán destinarse a otros servicios o finalidades sin autorización previa de la Consejería competente en materia de educación.
 
 3. Los municipios deben poner a disposición de la Consejería competente en materia de educación los solares necesarios para construir en ellos los centros educativos públicos obtenidos en los procedimientos de gestión urbanística y cooperarán con ésta para obtener los terrenos necesarios para la construcción de centros educativos públicos al margen de los sistemas de ejecución del planeamiento urbanístico.
 
@@ -2165,7 +2168,7 @@ d) La investigación educativa.
 
 e) La elaboración, producción y difusión de materiales pedagógicos y de apoyo al currículo.
 
-f) La incorporación del profesorado de los cuerpos docentes regulados en la Ley Orgánica 2/2006, de 3 de mayo, de Educación, a los departamentos universitarios en los términos establecidos en la disposición adicional vigesimoséptima de la Ley Orgánica 6/2001, de 21 de diciembre, de Universidades.
+f) La incorporación del profesorado de los cuerpos docentes regulados en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, a los departamentos universitarios en los términos establecidos en la disposición adicional vigesimoséptima de la Ley Orgánica 6/2001, de 21 de diciembre, de Universidades.
 
 2. Con independencia de lo establecido en el apartado anterior, la Consejería competente en materia de educación podrá establecer convenios y acuerdos de colaboración con otras universidades nacionales o extranjeras en materias de interés común.
 
@@ -2433,7 +2436,7 @@ Subir
 
 ### Artículo 151. La formación inicial del profesorado.
 
-1. La Consejería competente en materia de educación colaborará, dentro de sus atribuciones, a que la formación inicial del profesorado responda a la finalidad establecida en el artículo 100.1 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, y establecerá los correspondientes convenios con las universidades para colaborar en su organización y desarrollo.
+1. La Consejería competente en materia de educación colaborará, dentro de sus atribuciones, a que la formación inicial del profesorado responda a la finalidad establecida en el artículo 100.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y establecerá los correspondientes convenios con las universidades para colaborar en su organización y desarrollo.
 
 2. La Consejería competente en materia de educación establecerá acuerdos con las universidades cuyo ámbito de gestión sea el territorio de Castilla-La Mancha para regular la participación del profesorado y de los centros docentes públicos y privados concertados en la fase del Practicum de la formación de los futuros docentes.
 
@@ -2611,7 +2614,7 @@ Subir
 
 1. El ejercicio de la inspección a que se refiere el artículo anterior se realizará a través de la inspección de educación.
 
-2. Las funciones de la inspección de educación y las atribuciones de los inspectores e inspectoras que la integran son las recogidas, respectivamente, en los artículos 151 y 153 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación y en su desarrollo reglamentario.
+2. Las funciones de la inspección de educación y las atribuciones de los inspectores e inspectoras que la integran son las recogidas, respectivamente, en los artículos 151 y 153 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación y en su desarrollo reglamentario.
 
 3. En el desempeño de sus funciones, los inspectores e inspectoras de educación tendrán la consideración de autoridad pública y, como tales, recibirán de los miembros de la comunidad educativa, así como de las demás autoridades y funcionarios, la ayuda y colaboración precisas para el desarrollo de su actividad.
 
@@ -2673,7 +2676,7 @@ Subir
 
 1. La evaluación general del sistema educativo de Castilla-La Mancha se desarrollará de acuerdo con el sistema de indicadores que establezca la Consejería competente en materia de educación. Los resultados se plasmarán en un informe bianual que se hará público.
 
-2. La Consejería competente en materia de educación de Castilla-La Mancha colaborará con el Instituto de Evaluación, organismo responsable de la evaluación del sistema educativo español, de acuerdo con lo recogido en el artículo 142 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, en el cumplimiento de sus funciones. Se favorecerá también la participación en las evaluaciones internacionales y nacionales.
+2. La Consejería competente en materia de educación de Castilla-La Mancha colaborará con el Instituto de Evaluación, organismo responsable de la evaluación del sistema educativo español, de acuerdo con lo recogido en el artículo 142 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en el cumplimiento de sus funciones. Se favorecerá también la participación en las evaluaciones internacionales y nacionales.
 
 3. La Consejería competente en materia de educación determinará la periodicidad con la que se han de evaluar los programas y servicios, y particularmente los planes estratégicos para la mejora de la educación, con el fin de garantizar que todos y cada uno de ellos responde a los objetivos establecidos.
 
@@ -2683,7 +2686,7 @@ Subir
 
 ### Artículo 169. Evaluaciones generales de diagnóstico.
 
-1. Las evaluaciones diagnósticas de las competencias básicas establecidas en los artículos 21 y 29 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, que se efectuarán al finalizar el segundo ciclo de la educación primaria y el segundo curso de la educación secundaria obligatoria, tendrán carácter censal para todo el alumnado y serán realizadas por todos los centros docentes.
+1. Las evaluaciones diagnósticas de las competencias básicas establecidas en los artículos 21 y 29 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, que se efectuarán al finalizar el segundo ciclo de la educación primaria y el segundo curso de la educación secundaria obligatoria, tendrán carácter censal para todo el alumnado y serán realizadas por todos los centros docentes.
 
 2. Con el fin de contribuir a la evaluación general del sistema educativo español, la Consejería competente en materia de educación colaborará con el Instituto de Evaluación y el resto de organismos correspondientes de las Administraciones educativas en la realización de evaluaciones generales de diagnóstico.
 
@@ -2811,7 +2814,7 @@ Subir
 
 ### Disposición adicional tercera. La docencia de los maestros y maestras en la educación secundaria.
 
-1. Las maestras y maestros especialistas en pedagogía terapéutica y en audición y lenguaje podrán desempeñar funciones en la educación secundaria obligatoria, con las condiciones y los requisitos que establezca el Gobierno de acuerdo con lo previsto en la Disposición adicional séptima, apartado 1, de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+1. Las maestras y maestros especialistas en pedagogía terapéutica y en audición y lenguaje podrán desempeñar funciones en la educación secundaria obligatoria, con las condiciones y los requisitos que establezca el Gobierno de acuerdo con lo previsto en la Disposición adicional séptima, apartado 1, de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 2. De igual modo, y de acuerdo con lo previsto en la mencionada Disposición adicional séptima, la Consejería competente en materia de educación podrá encomendar excepcionalmente al personal docente, funcionario o interino, el desempeño de funciones en una etapa o, en su caso, enseñanza distinta de las asignadas a su cuerpo docente con carácter general.
 
@@ -2833,7 +2836,7 @@ Subir
 
 2. En las enseñanzas artísticas superiores, la Consejería competente en materia de educación podrá incluir para el profesorado que las imparta otras exigencias distintas a las contempladas con carácter general para el ejercicio de la docencia.
 
-3. Asimismo, se podrá contratar, para las enseñanzas artísticas superiores y para las enseñanzas de idiomas, como profesorado especialista, de acuerdo con lo que establezca la Consejería competente en materia de educación, a profesionales de nacionalidad extranjera, sin que necesariamente cumplan el requisito de titulación establecido con carácter general. La Consejería competente en materia de educación podrá incorporar a las enseñanzas artísticas superiores a profesorado jubilado, con la categoría de emérito establecida conforme a lo dispuesto en el apartado 4 del artículo 96 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+3. Asimismo, se podrá contratar, para las enseñanzas artísticas superiores y para las enseñanzas de idiomas, como profesorado especialista, de acuerdo con lo que establezca la Consejería competente en materia de educación, a profesionales de nacionalidad extranjera, sin que necesariamente cumplan el requisito de titulación establecido con carácter general. La Consejería competente en materia de educación podrá incorporar a las enseñanzas artísticas superiores a profesorado jubilado, con la categoría de emérito establecida conforme a lo dispuesto en el apartado 4 del artículo 96 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 Subir
 
@@ -2954,3 +2957,18 @@ Subir
 Toledo, 20 de julio de 2010.–El Presidente, José María Barreda Fontes.
 
 Subir
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**BOE-A-2002-12018**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md)
+- [**BOE-A-2021-11382**](../../../estatal/07_convivencia_bienestar_y_protocolos/L2_2021_igualdad_social_no_discriminacion_razon_identidad.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**L3_2007 Participacion Social en la Educacion**](../02_gestion_y_administracion_centros/L3_2007_participacion_social_educacion.md)
+

@@ -23,8 +23,10 @@ tags:
 - participación educativa
 - órganos colegiados
 - asturias
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-lo-8-1985
 ---
-
 ## Preámbulo
 
 Ley 9/1996, de 27 de diciembre, reguladora del Consejo Escolar del Principado de Asturias.
@@ -43,7 +45,7 @@ El artículo 9 de la Constitución Española , en su apartado segundo, recoge la
 
 Asimismo, el artículo 27 de nuestra norma constitucional atribuye a los poderes públicos la responsabilidad de garantizar el derecho de todos a la educación, mediante una programación general de enseñanza, con participación de todos los sectores afectados.
 
-Los mencionados preceptos constitucionales hacen ineludible la constitución de un órgano que canalice la participación de los ciudadanos en la enseñanza, órgano que en el ámbito territorial de las Comunidades autónomas deberá ser creado y regulado mediante Ley de las correspondientes asambleas, conforme señala el artículo 34 de la Ley Orgánica 8/1985 , reguladora del Derecho a la Educación.
+Los mencionados preceptos constitucionales hacen ineludible la constitución de un órgano que canalice la participación de los ciudadanos en la enseñanza, órgano que en el ámbito territorial de las Comunidades autónomas deberá ser creado y regulado mediante Ley de las correspondientes asambleas, conforme señala el artículo 34 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) , reguladora del Derecho a la Educación.
 
 A los imperativos, antes señalados, debe añadirse la reciente reforma del Estatuto de Autonomía por la Ley Orgánica 1/1994 , que ha supuesto la asunción de competencias de desarrollo legislativo y ejecución en materia de enseñanza, haciendo, en consecuencia, más urgente la necesidad de que Asturias se dote de un Consejo Escolar, que permita la participación de los sectores afectados, no solo en la formulación de los correspondientes instrumentos normativos y en la aplicación de los mismos, sino también en el proceso que, para el efectivo y pleno ejercicio de las citadas competencias, se ha abierto en el marco de la Comisión mixta de transferencias Administración del Estado-Comunidad Autónoma de Asturias.
 
@@ -250,3 +252,11 @@ Oviedo, 27 de diciembre de 1996.
 SERGIO MARQUÉS FERNÁNDEZ,
 
 Presidente.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+

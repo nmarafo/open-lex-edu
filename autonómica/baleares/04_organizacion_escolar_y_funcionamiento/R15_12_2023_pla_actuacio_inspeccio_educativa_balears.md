@@ -1,10 +1,14 @@
 ---
 id: norm-bal-r15-12-2023
-codigo_sintetizado: R15_12_2023 Pla d'Actuacio del Departament d'Inspeccio Educativa de les Illes Balears
-titulo: Resolució de 15 de desembre de 2023, de la Direcció General d'Ordenació dels Ensenyaments, Inclusió i Política Lingüística, per la qual s'aproven les directrius i el Pla d'Actuació del Departament d'Inspecció Educativa per al quadrienni 2024-2028
+codigo_sintetizado: R15_12_2023 Pla d'Actuacio del Departament d'Inspeccio Educativa
+  de les Illes Balears
+titulo: Resolució de 15 de desembre de 2023, de la Direcció General d'Ordenació dels
+  Ensenyaments, Inclusió i Política Lingüística, per la qual s'aproven les directrius
+  i el Pla d'Actuació del Departament d'Inspecció Educativa per al quadrienni 2024-2028
 jurisdiccion: Baleares
 ambito: Autonómico
-organo_emisor: Direcció General d'Ordenació dels Ensenyaments, Inclusió i Política Lingüística
+organo_emisor: Direcció General d'Ordenació dels Ensenyaments, Inclusió i Política
+  Lingüística
 tipo_disposicion: Resolución
 numero_disposicion: 15/12/2023
 fecha_disposicion: '2023-12-15'
@@ -26,8 +30,8 @@ tags:
 relaciones:
   fundamentado_en:
   - norma_id: norm-bal-l1-2022
+fundamentos_derecho: []
 ---
-
 # Resolució de 15 de desembre de 2023, de la Direcció General d'Ordenació dels Ensenyaments, Inclusió i Política Lingüística, per la qual s'aproven les directrius i el Pla d'Actuació del Departament d'Inspecció Educativa per al quadrienni 2024-2028
 
 ## Preàmbul
@@ -77,3 +81,11 @@ En finalitzar cada curs acadèmic del quadrienni, l'equip directiu del Departame
 ## Disposició final única. Efectes
 
 Aquesta resolució desplegarà els seus efectes des de l'inici de l'any acadèmic corresponent a la seva publicació en el BOIB.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**L 1/2022**](../01_marco_normativo_general_y_organico/L1_2022_educacion_illes_balears.md)
+

@@ -1,7 +1,8 @@
 ---
 id: norm-can-d-154-2022
 codigo_sintetizado: Decreto Creación CIFP Canarias 2022
-titulo: Decreto 154/2022, de 30 de junio, por el que se crean Centros Integrados de Formación Profesional en la Comunidad Autónoma de Canarias.
+titulo: Decreto 154/2022, de 30 de junio, por el que se crean Centros Integrados de
+  Formación Profesional en la Comunidad Autónoma de Canarias.
 jurisdiccion: Canarias
 ambito: Autonómico
 organo_emisor: Consejería de Educación del Gobierno de Canarias
@@ -21,8 +22,17 @@ tags:
 - creacion-centros
 anexos_extraidos_pdf: true
 ocr_procesado: true
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-2002-12018
+- norma_id: norm-es-2005-21534
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-3-2022
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-can-d-112-2011
+- norma_id: norm-can-d-224-2017-roc-cifp
+- norma_id: norm-can-lo-1-2018
 ---
-
 # Decreto 154/2022, de 30 de junio, por el que se crean Centros Integrados de Formación Profesional en la Comunidad Autónoma de Canarias.
 
 ## Preámbulo
@@ -33,10 +43,10 @@ Consejería de Educación, Universidades, Cultura y Deportes
 2326 DECRETO 154/2022, de 30 de junio, por el que se crean Centros Integrados de 
 Formación Profesional por transformación de Institutos de Educación Secundaria 
 en el ámbito de la Comunidad Autónoma de Canarias.
-El artículo 133 del Estatuto de Autonomía de Canarias, aprobado por Ley Orgánica 1/2018, 
+El artículo 133 del Estatuto de Autonomía de Canarias, aprobado por [Ley Orgánica 1/2018](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md), 
 de 5 de noviembre, determina que corresponde a la Comunidad Autónoma de Canarias la 
 competencia de desarrollo legislativo y de ejecución en materia de enseñanza no universitaria.
-La Ley Orgánica 3/2022, de 31 de marzo, de ordenación e integración de la Formación 
+La [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de ordenación e integración de la Formación 
 Profesional, tiene por objeto la constitución y ordenación de un sistema único e integrado 
 de formación profesional, estableciendo un régimen de formación y acompañamiento 
 profesionales que, sirviendo al fortalecimiento, la competitividad y la sostenibilidad de la 
@@ -45,10 +55,10 @@ y las aspiraciones de cualificación profesional de las personas a lo largo de s
 competencias demandadas por las nuevas necesidades productivas y sectoriales tanto para 
 el aumento de la productividad como para la generación de empleo.
 La disposición derogatoria única, apartado 1, de dicha Ley deroga, con efectos 
-de 21 de abril de 2022, la Ley Orgánica 5/2002, de 19 de junio, de las Cualificaciones 
+de 21 de abril de 2022, la [Ley Orgánica 5/2002](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md), de 19 de junio, de las Cualificaciones 
 y de la Formación Profesional, que hasta dicha fecha ha constituido la base de nuestro 
 ordenamiento en materia de formación profesional.
-La citada Ley Orgánica 3/2022, de 31 de marzo, establece que tendrán la consideración 
+La citada [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, establece que tendrán la consideración 
 de centros del Sistema de Formación Profesional los establecidos y gestionados por 
 las Administraciones competentes al efecto, así como los autorizados por dichas 
 administraciones para impartir ofertas de formación profesional en cualquiera de los 
@@ -58,7 +68,7 @@ certificados y títulos de formación profesional establecidos en la presente Le
 autorizados, entre los que se encuentran los centros integrados de formación profesional, 
 deberán inscribirse de forma ineludible y general en el registro administrativo autonómico 
 que corresponda al lugar en que tengan su sede.
-En este sentido, el Real Decreto 1558/2005, de 23 de diciembre, por el que se regulan 
+En este sentido, el [Real Decreto 1558/2005](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1558_2005_regulan_requisitos_basicos_centros_integrados_formacion.md), de 23 de diciembre, por el que se regulan 
 los requisitos básicos de los Centros integrados de formación profesional, establece para 
 estos centros la tipología, los fines y funciones, las características de funcionamiento, 
 las condiciones de creación y autorización, la definición de sus órganos de gobierno y 
@@ -79,7 +89,7 @@ para el empleo en el ámbito laboral, y el Real Decreto 1147/2011, de 29 de juli
 que se establece la ordenación general de la formación profesional del sistema educativo, 
 prevén, asimismo, la oferta de las diferentes modalidades de formación profesional en los 
 Centros integrados de formación profesional.
-El artículo 7.2 del Decreto 112/2011, de 11 de mayo, por el que se regulan los Centros 
+El artículo 7.2 del [Decreto 112/2011](./D112_2011_regulan_centros_integrados_formacion_profesional_canarias.md), de 11 de mayo, por el que se regulan los Centros 
 integrados de formación profesional en la Comunidad Autónoma de Canarias, determina 
 que los centros integrados podrán ser de nueva creación o proceder de la transformación de 
 centros ya existentes.
@@ -87,7 +97,7 @@ Mediante Decreto 92/2013, de 1 de agosto, por el que se crean Centros integrados
 de formación profesional por transformación de Institutos de Enseñanza Secundaria en el 
 ámbito de la Comunidad Autónoma de Canarias, se constituyó la Red de Centros integrados 
 de formación profesional de titularidad pública, de conformidad con lo establecido en el 
-artículo 7.1 del citado Decreto 112/2011, de 11 de mayo.
+artículo 7.1 del citado [Decreto 112/2011](./D112_2011_regulan_centros_integrados_formacion_profesional_canarias.md), de 11 de mayo.
 Con el desarrollo de la Red de Centros integrados de formación profesional se pretende 
 el impulso de mecanismos de mejora de la coordinación entre la administración laboral y la 
 educativa, para responder a las necesidades de cualificación de las personas y del sistema 
@@ -120,7 +130,7 @@ formación profesional por transformación de Institutos de Educación Secundari
 ámbito de la Comunidad Autónoma de Canarias.
 Finalmente, consta informe de fecha 4 de junio de 2022 de la Dirección General de 
 Planificación y Presupuesto.
-A tenor de lo dispuesto en el artículo 17 de la Ley Orgánica 8/1985, de 3 de julio, 
+A tenor de lo dispuesto en el artículo 17 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, 
 reguladora del Derecho a la Educación, la creación y supresión de centros públicos se 
 efectuará por el Gobierno de la Comunidad Autónoma correspondiente, en el ámbito de 
 sus respectivas competencias, correspondiendo a la titular de la Consejería competente en 
@@ -167,9 +177,9 @@ empleo, conducentes a la obtención de certificados de profesionalidad que den r
 las demandas del entorno productivo.
 Quinto.- La organización y funcionamiento de los Centros integrados de formación 
 profesional que se crean, así como la configuración y funciones de sus órganos, se regirán 
-por lo previsto en el Decreto 112/2011, de 11 de mayo, por el que se regulan los Centros 
+por lo previsto en el [Decreto 112/2011](./D112_2011_regulan_centros_integrados_formacion_profesional_canarias.md), de 11 de mayo, por el que se regulan los Centros 
 integrados de formación profesional en la Comunidad Autónoma de Canarias, y por el 
-Decreto 224/2017, de 13 de noviembre, por el que se aprueba el Reglamento de organización 
+[Decreto 224/2017](../04_organizacion_escolar_y_funcionamiento/D224_2017_reglamento_organizacion_funcionamiento_centros_integrados_fp_canarias.md), de 13 de noviembre, por el que se aprueba el Reglamento de organización 
 y funcionamiento de los Centros integrados de formación profesional en la Comunidad 
 Autónoma de Canarias.
 Sexto.- El alumnado de las familias profesionales de los Institutos de Educación 
@@ -179,7 +189,7 @@ Séptimo.- El personal docente afectado por la transformación quedará adscrito
 carácter definitivo al nuevo centro. En todos los casos, mantendrán a todos los efectos la 
 antigüedad que posean en el centro de origen.
 Octavo.- De acuerdo con lo establecido en la disposición adicional segunda del reseñado 
-Decreto 224/2017, de 13 de noviembre, el personal de los Cuerpos de Catedráticos de 
+[Decreto 224/2017](../04_organizacion_escolar_y_funcionamiento/D224_2017_reglamento_organizacion_funcionamiento_centros_integrados_fp_canarias.md), de 13 de noviembre, el personal de los Cuerpos de Catedráticos de 
 Enseñanza Secundaria, de Profesores de Educación Secundaria, de Profesores Técnicos 
 de Formación Profesional y de Personal Laboral Docente con atribución docente en los 
 títulos de Formación Profesional afectado por la transformación pasará a integrarse en los 
@@ -189,7 +199,7 @@ Orden de 2 de agosto de 2010, de la Consejería de Educación, Universidades, Cu
 Deportes, por la que se determinan los puestos de trabajo docentes de carácter singular, sus 
 condiciones y requisitos y se establecen las normas aplicables a los concursos de traslados 
 que se convoquen para funcionarias y funcionarios de los Cuerpos docentes a que se 
-refiere la Ley Orgánica 2/2006, de 3 de mayo, de Educación, así como a la ordenación del 
+refiere la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, así como a la ordenación del 
 personal docente, en el ámbito de la Comunidad Autónoma de Canarias. En todos los casos, 
 mantendrán a todos los efectos la antigüedad que posean en el centro de origen.
 Noveno.- El personal de administración y servicios dependiente de la Consejería 
@@ -218,7 +228,7 @@ Formación Profesional para el Empleo de la Comunidad Autónoma de Canarias.
 Decimotercero.- 1. La elección de la persona titular de la dirección y de los demás 
 órganos unipersonales de los Centros integrados de formación profesional creados se 
 efectuará antes de la finalización del curso escolar 2022/2023, en la forma que se determina 
-por el Decreto 112/2011, de 11 de mayo, y el Decreto 224/2017, de 13 de noviembre. 
+por el [Decreto 112/2011](./D112_2011_regulan_centros_integrados_formacion_profesional_canarias.md), de 11 de mayo, y el [Decreto 224/2017](../04_organizacion_escolar_y_funcionamiento/D224_2017_reglamento_organizacion_funcionamiento_centros_integrados_fp_canarias.md), de 13 de noviembre. 
 En tanto no se produzca la elección de la persona titular de la dirección y de los demás 
 órganos unipersonales desempeñarán dichas funciones funcionarios docentes designados 
 en comisión de servicios por la consejería competente en materia de educación.
@@ -246,3 +256,18 @@ Elena Máñez Rodríguez.
 LA CONSEJERA DE EDUCACIÓN, 
 UNIVERSIDADES, CULTURA Y DEPORTES, 
 Manuela de Armas Rodríguez.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-2002-12018**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md)
+- [**BOE-A-2005-21534**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1558_2005_regulan_requisitos_basicos_centros_integrados_formacion.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**D112_2011 Centros Integrados de Formacion Profesional CIFP**](./D112_2011_regulan_centros_integrados_formacion_profesional_canarias.md)
+- [**D224_2017 ROC Centros Integrados de Formacion Profesional CIFP Canarias**](../04_organizacion_escolar_y_funcionamiento/D224_2017_reglamento_organizacion_funcionamiento_centros_integrados_fp_canarias.md)
+- [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+

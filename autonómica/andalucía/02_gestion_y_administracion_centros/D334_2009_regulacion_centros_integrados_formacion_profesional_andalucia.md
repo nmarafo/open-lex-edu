@@ -26,7 +26,12 @@ fundamentos_derecho:
 - norma_id: norm-es-l-53-1984
 - norma_id: norm-es-2002-12018
 - norma_id: norm-es-2005-21534
+relaciones: {}
+categoria: 02_gestion_y_administracion_centros
+fecha_promulgacion: '2009-10-05'
+comunidad_autonoma: Andalucía
 ---
+
 # Decreto 334/2009, de 22 de septiembre, por el que se regulan los centros integrados de formación profesional en la Comunidad Autónoma de Andalucía.
 
 ## Preámbulo
@@ -1156,3 +1161,15 @@ del Estado y de las Comunidades Autónomas en esta materia,
 ubicándola dentro del ámbito laboral, y por tanto, dentro el 
 ámbito de gestión de las Comunidades Autónomas, al igual 
 que la Formación Profesional Ocupacional.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [**D151_1997 Registro de Centros Docentes Andalucia**](./D151_1997_crea_regula_registro_centros_docentes_andalucia.md)
+- [**L53_1984 Incompatibilidades del Personal Publico**](../../../estatal/01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md)
+- [**BOE-A-2002-12018**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md)
+- [**BOE-A-2005-21534**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1558_2005_regulan_requisitos_basicos_centros_integrados_formacion.md)

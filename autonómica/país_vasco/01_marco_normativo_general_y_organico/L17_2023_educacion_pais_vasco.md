@@ -23,8 +23,11 @@ tags:
 - país vasco
 - sistema educativo vasco
 - euskadi
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-pva-l10-1982
 ---
-
 ## Preámbulo
 
 Ley 17/2023, de 21 de diciembre, de Educación del País Vasco.
@@ -53,7 +56,7 @@ Este proceso de transformación llevará consigo tensiones y dificultades, de ma
 
 II. El porqué y el para qué de una nueva ley
 
-La educación vasca ha desempeñado, sobre todo en la euskaldunización y las políticas de inclusión, un rol transformador, estructurante de una nueva realidad, a lo largo de las últimas décadas, hasta constituir un bien común y compartido por todo el Sistema Educativo Vasco que se incorpora a nuestro habitus o conducta cultural. La acción combinada de las instituciones y agentes sociales ha sido y debe seguir siendo su clave. Cabe destacar que el Estatuto de Gernika establece en su artículo 6 que el euskera es la lengua propia de la Comunidad Autónoma del País Vasco y que tanto el castellano como el euskera son lenguas oficiales. También destaca la importancia de la Ley 10/1982, de 24 de noviembre , de Normalización del Uso del Euskera, que es un desarrollo de esta ley, y que se convirtió en la herramienta legal básica que permitió impulsar un proceso de normalización del euskera, cuyo objetivo final era que el euskera pudiese cumplir con todas las funciones sociales como lengua. En su artículo 2 esta ley señala que el euskera es la lengua propia del País Vasco. Los mapas sociolingüísticos y las encuestas sociolingüísticas de Euskal Herria han demostrado que el euskera es, hoy por hoy, una lengua minoritaria y minorizada en la mayoría de los ámbitos de usos formales e informales. En este sentido, en la tarea de revitalización que ha vivido el euskera desde la aprobación de la ley de normalización del uso de euskera, han sido fundamentales los nuevos hablantes que ha traído la educación vasca.
+La educación vasca ha desempeñado, sobre todo en la euskaldunización y las políticas de inclusión, un rol transformador, estructurante de una nueva realidad, a lo largo de las últimas décadas, hasta constituir un bien común y compartido por todo el Sistema Educativo Vasco que se incorpora a nuestro habitus o conducta cultural. La acción combinada de las instituciones y agentes sociales ha sido y debe seguir siendo su clave. Cabe destacar que el Estatuto de Gernika establece en su artículo 6 que el euskera es la lengua propia de la Comunidad Autónoma del País Vasco y que tanto el castellano como el euskera son lenguas oficiales. También destaca la importancia de la [Ley 10/1982](../03_ordenacion_curricular_y_ensenanzas/L10_1982_normalizacion_uso_euskera_ensenanza.md), de 24 de noviembre , de Normalización del Uso del Euskera, que es un desarrollo de esta ley, y que se convirtió en la herramienta legal básica que permitió impulsar un proceso de normalización del euskera, cuyo objetivo final era que el euskera pudiese cumplir con todas las funciones sociales como lengua. En su artículo 2 esta ley señala que el euskera es la lengua propia del País Vasco. Los mapas sociolingüísticos y las encuestas sociolingüísticas de Euskal Herria han demostrado que el euskera es, hoy por hoy, una lengua minoritaria y minorizada en la mayoría de los ámbitos de usos formales e informales. En este sentido, en la tarea de revitalización que ha vivido el euskera desde la aprobación de la ley de normalización del uso de euskera, han sido fundamentales los nuevos hablantes que ha traído la educación vasca.
 
 Es reseñable también, en materia educativa, el artículo 11 de la Ley 3/2004, del Sistema Universitario Vasco, que, al regular el uso lingüístico, señala lo siguiente: «1. El euskera, lengua propia del País Vasco, y el castellano tienen el carácter de lenguas oficiales en el sistema universitario vasco». Como se ve, en el ámbito educativo ya está regulado el carácter propio del euskera, junto con el régimen de las lenguas oficiales.
 
@@ -115,7 +118,7 @@ El capítulo III recoge la importante regulación de los consejos escolares, cuy
 
 Por su parte, el título IV regula la importante materia de las lenguas en el Sistema Educativo Vasco, aspecto ya tratado en esta exposición de motivos, sobre todo por lo que respecta al papel del euskera como eje vertebrador de un sistema plurilingüe e intercultural por el que apuesta la ley. A ello hace referencia el capítulo I, donde también se recogen determinadas disposiciones en torno a la comunidad multilingüe y multicultural, así como a la relación entre lenguas oficiales y lenguas extranjeras en la educación vasca.
 
-El capítulo II afronta la cuestión de los proyectos lingüísticos en el Sistema Educativo Vasco y el tratamiento integrado de las lenguas, así como sus aspectos metodológicos, abordando, por último, algunas reglas específicas aplicables al alumnado proveniente de fuera de la Comunidad Autónoma y medidas específicas para fomentar las lenguas y las culturas del alumnado en una educación con fuerte impronta multicultural. Todo ello se debe estructurar en el proyecto lingüístico de cada centro, dentro de un marco común que integra los derechos reconocidos y los principios establecidos en el Estatuto de Gernika y en el capítulo II, del título II de la Ley 10/1982, de 24 de noviembre , básica de normalización del uso del Euskera, sobre la base del sistema de modelos lingüísticos vigentes, asegurando que cualquier desarrollo o actualización de los dichos modelos se realice mediante el desarrollo reglamentario, garantizando aquellos mismos derechos y principios.
+El capítulo II afronta la cuestión de los proyectos lingüísticos en el Sistema Educativo Vasco y el tratamiento integrado de las lenguas, así como sus aspectos metodológicos, abordando, por último, algunas reglas específicas aplicables al alumnado proveniente de fuera de la Comunidad Autónoma y medidas específicas para fomentar las lenguas y las culturas del alumnado en una educación con fuerte impronta multicultural. Todo ello se debe estructurar en el proyecto lingüístico de cada centro, dentro de un marco común que integra los derechos reconocidos y los principios establecidos en el Estatuto de Gernika y en el capítulo II, del título II de la [Ley 10/1982](../03_ordenacion_curricular_y_ensenanzas/L10_1982_normalizacion_uso_euskera_ensenanza.md), de 24 de noviembre , básica de normalización del uso del Euskera, sobre la base del sistema de modelos lingüísticos vigentes, asegurando que cualquier desarrollo o actualización de los dichos modelos se realice mediante el desarrollo reglamentario, garantizando aquellos mismos derechos y principios.
 
 Conforme a este desarrollo reglamentario, a través de los proyectos lingüísticos de los centros se debe planificar el aprendizaje de las lenguas, su uso y la actitud positiva hacia ellas del alumnado, teniendo en cuenta el punto de partida y las características sociolingüísticas y socioeconómicas de cada entorno, incluidas las características específicas del alumnado y de sus familias, persiguiendo que el alumnado adquiera el nivel lingüístico y las competencias necesarias requeridas al final de cada etapa educativa. El proyecto lingüístico de centro ha de desarrollar los criterios pedagógicos para la enseñanza y utilización de las lenguas en el proceso de aprendizaje.
 
@@ -1427,7 +1430,7 @@ b) Rigor, credibilidad y utilidad de los procesos y resultados.
 
 c) No discriminación por razón de género, origen étnico, procedencia social, contexto socioeconómico o cualquier otra consideración individual o personal.
 
-d) Uso reservado de la información actualizada, con pleno respeto a la normativa aplicable en materia de protección de datos personales, especialmente teniendo en cuenta la normativa establecida en el Reglamento (UE) 2016/679, de 16 de abril, relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos, en el Reglamento General de Protección de Datos, y en la Ley Orgánica 3/2018, de 5 de diciembre , de Protección de Datos Personales y garantía de los derechos digitales.
+d) Uso reservado de la información actualizada, con pleno respeto a la normativa aplicable en materia de protección de datos personales, especialmente teniendo en cuenta la normativa establecida en el Reglamento (UE) 2016/679, de 16 de abril, relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos, en el Reglamento General de Protección de Datos, y en la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre , de Protección de Datos Personales y garantía de los derechos digitales.
 
 e) Transparencia en la acción e información pública de las actividades y de los resultados, con el régimen jurídico y las limitaciones establecidas en la legislación que sea aplicable.
 
@@ -1876,3 +1879,12 @@ Quedan derogadas todas las leyes y disposiciones reglamentarias que se opongan a
 Por consiguiente, ordeno a todos los ciudadanos y ciudadanas de Euskadi, particulares y autoridades, que la guarden y hagan guardarla.
 
 Vitoria-Gasteiz, 28 de diciembre de 2023.–El Lehendakari, Iñigo Urkullu Renteria.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**L 10/1982**](../03_ordenacion_curricular_y_ensenanzas/L10_1982_normalizacion_uso_euskera_ensenanza.md)
+

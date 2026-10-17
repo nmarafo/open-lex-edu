@@ -25,11 +25,10 @@ tags:
 - consejeria de educacion
 - sector publico
 - la rioja
-relaciones:
-  fundamentado_en:
-  - norma_id: norm-es-constitucion-1978
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-rdl-2-2015
 ---
-
 ## Preámbulo
 
 Decreto 53/2023, de 14 de julio, por el que se establece la estructura orgánica de la Consejería de Educación y Empleo y sus funciones en desarrollo de la Ley 3/2003, de 3 de marzo, de Organización del Sector Público de la Comunidad Autónoma de La Rioja.
@@ -980,7 +979,7 @@ g) Ejercer las funciones de gestión relativas a la obligación de los empresari
 
 los contratos laborales, así como la comunicación a la Oficina de Empleo de la terminación del contrato de trabajo, de
 
-acuerdo con lo establecido en el Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto
+acuerdo con lo establecido en el [Real Decreto Legislativo 2/2015](../../../estatal/09_personal_laboral_y_no_docente/RDL2_2015_aprueba_texto_refundido_ley_estatuto_trabajadores.md), de 23 de octubre, por el que se aprueba el texto
 
 Refundido de la Ley del Estatuto de los Trabajadores y en el Real Decreto Legislativo 3/2015, de 23 de octubre, por el
 
@@ -1087,3 +1086,11 @@ Logroño a 14 de julio de 2023.- El Presidente, Gonzalo Capellán de Miguel.- El
 Pública, Sociedad Digital y Portavocía del Gobierno, Alfonso Domínguez Simón.
 
 Este documento se ha almacenado en el repositorio de documentos electrónicos del Gobierno de La Rioja con código seguro de verificación BOR-20230717-145 Dirección de verificación: < http://www.larioja.org/verificacion > . El documento consta de un total de 204 pagina(s).
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**RDL2_2015 Texto Refundido del Estatuto de los Trabajadores (ET)**](../../../estatal/09_personal_laboral_y_no_docente/RDL2_2015_aprueba_texto_refundido_ley_estatuto_trabajadores.md)
+

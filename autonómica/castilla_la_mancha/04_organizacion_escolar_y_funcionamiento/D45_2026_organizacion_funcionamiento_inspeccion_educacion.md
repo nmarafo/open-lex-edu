@@ -1,7 +1,9 @@
 ---
 id: norm-clm-d45-2026
 codigo_sintetizado: D45/2026
-titulo: Decreto 45/2026, de 1 de septiembre, por el que se regula la organización y el funcionamiento de la Inspección de Educación en la Comunidad Autónoma de Castilla-La Mancha
+titulo: Decreto 45/2026, de 1 de septiembre, por el que se regula la organización
+  y el funcionamiento de la Inspección de Educación en la Comunidad Autónoma de Castilla-La
+  Mancha
 jurisdiccion: Castilla-La Mancha
 ambito: Autonómico
 organo_emisor: Consejería de Educación, Cultura y Deportes
@@ -23,15 +25,14 @@ tags:
 - supervision-docente
 - plan-actuacion
 - Castilla-La Mancha
-relaciones:
-  fundamentado_en:
-  - norma_id: norm-est-lo-2-2006
-    tipo: Ley Orgánica
-    numero: 2/2006
-    titulo: Ley Orgánica 2/2006, de 3 de mayo, de Educación
-  desarrolla: []
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-2026-2622
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-rdl-5-2015
+- norma_id: norm-clm-l-7-2010
 ---
-
 # Decreto 45/2026, de 1 de septiembre, por el que se regula la organización y el funcionamiento de la Inspección de Educación en la Comunidad Autónoma de Castilla-La Mancha
 
 ## Preámbulo
@@ -48,7 +49,7 @@ La Constitución española establece, en su artículo 27.8, la obligatoriedad pa
 
 los centros educativos con el fin de garantizar el cumplimiento de las leyes.
 
-El artículo 148 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, establece que corresponde a los poderes
+El artículo 148 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece que corresponde a los poderes
 
 públicos la inspección, supervisión y evaluación del sistema educativo dentro del respectivo ámbito territorial con el
 
@@ -64,7 +65,7 @@ servicio público, de acuerdo con los principios de objetividad, imparcialidad, 
 
 comunidad educativa.
 
-Con posterioridad a esta modificación se ha aprobado el Real Decreto 68/2026, de 4 de febrero, por el que se
+Con posterioridad a esta modificación se ha aprobado el [Real Decreto 68/2026](../../../estatal/04_organizacion_escolar_y_funcionamiento/RD68_2026_regula_inspeccion_educativa.md), de 4 de febrero, por el que se
 
 regula la inspección educativa, una norma estatal de carácter general que actualiza y unifica el marco regulador de
 
@@ -90,7 +91,7 @@ facultades que atribuye al Estado en el número 30 del apartado 1 del artículo 
 
 cumplimiento y garantía.
 
-La Ley 7/2010, de 20 de julio, de Educación de Castilla-La Mancha, establece en su capítulo V del título VI las
+La [Ley 7/2010](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md), de 20 de julio, de Educación de Castilla-La Mancha, establece en su capítulo V del título VI las
 
 funciones y organización de la Inspección de Educación. Asimismo, en su artículo 164 fija la formación y evaluación,
 
@@ -132,7 +133,7 @@ directrices normativas aprobadas por los órganos competentes de nuestra Comunid
 
 AÑO XLV  Núm. 171 7 de septiembre de 2026 31451
 
-El presente decreto se adecúa a los principios de buena regulación establecidos en el artículo 129 de la Ley 39/2015,
+El presente decreto se adecúa a los principios de buena regulación establecidos en el artículo 129 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md),
 
 de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas cumpliendo con los
 
@@ -140,13 +141,13 @@ criterios de necesidad, eficacia, proporcionalidad, seguridad jurídica, eficien
 
 Se trata de una norma necesaria para la ordenación de la inspección en su conjunto y adecuarla a las modificaciones
 
-introducidas por la Ley Orgánica 3/2020, de 29 de diciembre, y por el Real Decreto 68/2026, de 4 de febrero.
+introducidas por la Ley Orgánica 3/2020, de 29 de diciembre, y por el [Real Decreto 68/2026](../../../estatal/04_organizacion_escolar_y_funcionamiento/RD68_2026_regula_inspeccion_educativa.md), de 4 de febrero.
 
 De acuerdo con el principio de proporcionalidad, contiene la regulación imprescindible al no existir ninguna alternativa
 
 regulatoria menos restrictiva de derechos, pues el rango de la norma debe revestir al menos la forma de decreto del
 
-consejo de gobierno, según dispone el artículo 163 de la ley 7/2010, de 20 de julio.
+consejo de gobierno, según dispone el artículo 163 de la [ley 7/2010](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md), de 20 de julio.
 
 Conforme a los principios de seguridad jurídica y eficiencia, resulta coherente con el ordenamiento jurídico y permite
 
@@ -244,15 +245,15 @@ de las leyes y políticas educativas de la comunidad autónoma y se ajustarán a
 
 autonomía técnica, unidad de acción, transparencia, confidencialidad, actualización permanente y trabajo en equipo,
 
-de conformidad con lo dispuesto en el art. 153 bis de la Ley Orgánica 2/2006, de 3 de mayo, de Educación y en el
+de conformidad con lo dispuesto en el art. 153 bis de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación y en el
 
-Real Decreto 68/2026, de 4 de febrero, por el que se regula la inspección educativa.
+[Real Decreto 68/2026](../../../estatal/04_organizacion_escolar_y_funcionamiento/RD68_2026_regula_inspeccion_educativa.md), de 4 de febrero, por el que se regula la inspección educativa.
 
 2. Los principios de actuación que guían el modelo de inspección de Castilla-La Mancha son los siguientes:
 
 2.1. El desempeño de las tareas que tengan asignadas siguiendo el código de conducta establecido en el texto
 
-refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por el Real Decreto Legislativo 5/2015, de
+refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por el [Real Decreto Legislativo 5/2015](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md), de
 
 30 de octubre.
 
@@ -302,7 +303,7 @@ intervendrá en cualquier tipo de centros, programas y servicios, con independen
 
 En todo caso, la inspección educativa deberá tener en cuenta los principios que inspiran el sistema educativo
 
-español, establecidos en el artículo 1 de la Ley Orgánica 2/2006, de 3 de mayo, para garantizar el interés superior
+español, establecidos en el artículo 1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, para garantizar el interés superior
 
 del menor.
 
@@ -316,7 +317,7 @@ a) Supervisar, evaluar y controlar, desde el punto de vista pedagógico y organi
 
 centros educativos, así como los proyectos y programas que desarrollen, con respeto al marco de autonomía que
 
-ampara la Ley Orgánica 2/2006, de 3 de mayo.
+ampara la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 
 b) Supervisar la práctica docente, la función directiva y colaborar en su mejora continua.
 
@@ -960,7 +961,7 @@ Provincial.
 
 El sistema de acceso al cuerpo de inspectores de educación se regirá por lo dispuesto en el Capítulo II Acceso al
 
-Cuerpo de Inspectores de Educación y provisión de puestos de forma temporal en el Real Decreto 68/2026, de 4 de
+Cuerpo de Inspectores de Educación y provisión de puestos de forma temporal en el [Real Decreto 68/2026](../../../estatal/04_organizacion_escolar_y_funcionamiento/RD68_2026_regula_inspeccion_educativa.md), de 4 de
 
 febrero, por el que se regula la inspección educativa.
 
@@ -1243,3 +1244,15 @@ El Consejero de Educación, Cultura y Deportes
 AMADOR PASTOR NOHEDA
 
 AÑO XLV  Núm. 171 7 de septiembre de 2026 31463
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-2026-2622**](../../../estatal/04_organizacion_escolar_y_funcionamiento/RD68_2026_regula_inspeccion_educativa.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+- [**L7_2010 Ley de Educacion de Castilla-La Mancha**](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md)
+

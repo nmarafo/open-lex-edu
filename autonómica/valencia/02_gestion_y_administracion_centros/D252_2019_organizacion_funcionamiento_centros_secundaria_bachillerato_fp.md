@@ -31,8 +31,14 @@ relaciones:
   - norma_id: norm-es-lo-2-2006
   fundamentado_en:
   - norma_id: norm-val-l-1-2024
+fundamentos_derecho:
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-l-40-2015
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-val-d-104-2018
 ---
-
 ## Preámbulo
 
 Decreto 252/2019, de 29 de noviembre, del Consell, de regulación de la organización y el funcionamiento de los centros públicos que imparten enseñanzas de Educación Secundaria Obligatoria, Bachillerato y Formación Profesional.
@@ -41,13 +47,13 @@ Norma afectada por 4/6/2021 LE0000699367_20210604 D 72/2021 de 21 May. CA Valenc
 
 El Estatuto de Autonomía de la Comunitat Valenciana aprobado por la Ley orgánica 5/1982, de 1 de julio , y reformado por la Ley orgánica 1/2006, de 10 de abril , establece en el artículo 53.1 la competencia exclusiva de la Generalitat en la regulación y administración de la enseñanza en toda su extensión, niveles y grados, modalidades y especialidades, sin perjuicio de lo que disponen el artículo 27 de la Constitución Española y las leyes orgánicas que, de acuerdo con el apartado 1 del artículo 81 de aquella, lo desarrollan, y de las facultades que atribuye al Estado el número 30 del apartado 1 del artículo 149 de la Constitución Española , para dictar normativa básica en materia de educación.
 
-La Ley orgánica 2/2006, de 3 de mayo, de educación , modificada en algunos aspectos por la Ley 8/2013, de 9 de diciembre, para la mejora de la calidad educativa , dedica el título V a la participación, autonomía y gobierno de los centros, y determina que la comunidad educativa ha de participar en el gobierno de los centros a través del consejo escolar y que los centros deben disponer de autonomía pedagógica, de organización y de gestión. De igual manera, establece los órganos colegiados de gobierno y de coordinación docente de los centros públicos y regula los aspectos fundamentales referidos a la dirección de los centros públicos. Finalmente, dedica el título VI a la evaluación del sistema educativo.
+La [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación , modificada en algunos aspectos por la Ley 8/2013, de 9 de diciembre, para la mejora de la calidad educativa , dedica el título V a la participación, autonomía y gobierno de los centros, y determina que la comunidad educativa ha de participar en el gobierno de los centros a través del consejo escolar y que los centros deben disponer de autonomía pedagógica, de organización y de gestión. De igual manera, establece los órganos colegiados de gobierno y de coordinación docente de los centros públicos y regula los aspectos fundamentales referidos a la dirección de los centros públicos. Finalmente, dedica el título VI a la evaluación del sistema educativo.
 
 La Ley 4/2018, de 21 de febrero, de la Generalitat, por la cual se regula y promueve el plurilingüismo en el sistema educativo valenciano, establece el programa de educación plurilingüe e intercultural en todos los centros y regula la elaboración del proyecto lingüístico de centro.
 
 La Ley 23/2018, de 29 de noviembre , de la Generalitat, de igualdad de las personas LGTBI, dedica un capítulo a establecer medidas en el ámbito de la educación.
 
-La Ley orgánica 3/2018, de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales , adapta el ordenamiento jurídico español al Reglamento (UE) 2016/679 del Parlamento Europeo y el Consejo, de 27 de abril de 2016 , relativo a la protección de las personas físicas en cuanto al tratamiento de sus datos personales y a la libre circulación de estos datos, completa sus disposiciones y garantiza los derechos digitales de la ciudadanía conforme al mandato establecido en el artículo 18.4 de la Constitución .
+La [Ley orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales , adapta el ordenamiento jurídico español al Reglamento (UE) 2016/679 del Parlamento Europeo y el Consejo, de 27 de abril de 2016 , relativo a la protección de las personas físicas en cuanto al tratamiento de sus datos personales y a la libre circulación de estos datos, completa sus disposiciones y garantiza los derechos digitales de la ciudadanía conforme al mandato establecido en el artículo 18.4 de la Constitución .
 
 La Ley 26/2018, de 21 de diciembre , de la Generalitat, establece los derechos y garantías de la infancia y adolescencia.
 
@@ -61,7 +67,7 @@ El Decreto 93/2016, de 22 de julio, del Consell, regula el proceso electoral par
 
 El Decreto 84/2018, de 15 de junio , del Consell, de fomento de una alimentación saludable y sostenible en centros de la Generalitat, regula la instalación y el funcionamiento de las máquinas de venta de alimentos y bebidas en establecimientos y centros públicos de la Generalitat y resulta de aplicación a los servicios de restauración colectivos y venta de alimentos y bebidas ubicados en los centros educativos públicos.
 
-El Decreto 104/2018, de 27 de julio , del Consell, desarrolla los principios de equidad y de inclusión en el sistema educativo valenciano.
+El [Decreto 104/2018](../06_atencion_diversidad_y_orientacion/D104_2018_principios_equidad_inclusion_sistema_educativo.md), de 27 de julio , del Consell, desarrolla los principios de equidad y de inclusión en el sistema educativo valenciano.
 
 La igualdad de oportunidades entre mujeres y hombres es un principio jurídico universal y, en este sentido, tanto el Plan director de coeducación como el I Plan de igualdad, impulsados por la conselleria de Educación, Cultura y Deporte, pretenden avanzar hacia un modelo de escuela coeducativa, inclusiva e igualitaria.
 
@@ -87,9 +93,9 @@ En este sentido, y dentro de la mencionada programación general anual, se le ot
 
 Otro aspecto importante de este decreto es lo referido a la evaluación de los centros de Educación Secundaria, cuyo propósito fundamental es proporcionar a todos los agentes implicados en el sistema educativo la información fiable y suficiente para fundamentar los juicios, las decisiones, las prácticas y las políticas de enseñanza que favorezcan el aprendizaje del alumnado y que contribuyan a formar una ciudadanía autónoma, libre, crítica, participativa y responsable.
 
-En la tramitación de esta norma se han respetado los principios de buena regulación previstos en el artículo 129 de la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas : principios de necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia.
+En la tramitación de esta norma se han respetado los principios de buena regulación previstos en el artículo 129 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas : principios de necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia.
 
-Respecto a los principios de necesidad y eficacia, la norma se adecúa al objetivo de desarrollar la normativa básica recogida en la Ley orgánica 2/2006, de 3 de mayo, de educación y su modificación realizada por la Ley orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa , así como el resto de normativa indicada en los párrafos anteriores.
+Respecto a los principios de necesidad y eficacia, la norma se adecúa al objetivo de desarrollar la normativa básica recogida en la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación y su modificación realizada por la Ley orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa , así como el resto de normativa indicada en los párrafos anteriores.
 
 En cuanto al principio de proporcionalidad, la norma contiene la regulación adecuada e imprescindible y establece las obligaciones necesarias a fin de atender el objetivo que se persigue.
 
@@ -221,7 +227,7 @@ Las corporaciones locales podrán proponer la creación de los centros regulados
 
 Estos centros tendrán el carácter de centros públicos, de acuerdo con la
 
-disposición adicional segunda de la Ley orgánica 8/1985, reguladora del derecho a la educación
+disposición adicional segunda de la [Ley orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), reguladora del derecho a la educación
 
 y, por lo tanto, les será aplicable el presente decreto, a excepción de la sección primera, del capítulo II, del título V.
 
@@ -309,7 +315,7 @@ Organizar y liderar el proceso de evaluación y análisis de los factores del co
 
 i)
 
-Garantizar que el proyecto educativo del centro, la programación general anual (PGA), las prácticas educativas y todas las actuaciones que se desarrollan en cada uno de los niveles de respuesta establecidos en el Decreto 104/2018 tengan en cuenta las líneas generales de actuación indicadas en el mismo decreto, considerando la idiosincrasia de cada centro y el análisis de los factores que facilitan o dificultan la inclusión en el contexto escolar, familiar y sociocultural.
+Garantizar que el proyecto educativo del centro, la programación general anual (PGA), las prácticas educativas y todas las actuaciones que se desarrollan en cada uno de los niveles de respuesta establecidos en el [Decreto 104/2018](../06_atencion_diversidad_y_orientacion/D104_2018_principios_equidad_inclusion_sistema_educativo.md) tengan en cuenta las líneas generales de actuación indicadas en el mismo decreto, considerando la idiosincrasia de cada centro y el análisis de los factores que facilitan o dificultan la inclusión en el contexto escolar, familiar y sociocultural.
 
 j)
 
@@ -935,7 +941,7 @@ El consejo escolar de centro es el órgano colegiado de gobierno a través del c
 
 El régimen jurídico de los consejos escolares será el establecido en la normativa básica reguladora de los órganos colegiados de las distintas administraciones públicas, en este decreto y en su normativa de desarrollo, y su funcionamiento, en aquello que no prevea esta normativa, se regirá por las normas relativas a los órganos colegiados de la Administración general del Estado establecidas en el capítulo II, sección 3ª, subsección 2ª, del título preliminar de la
 
-Ley 40/2015, de 1 de octubre, de régimen jurídico del sector público
+[Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md), de 1 de octubre, de régimen jurídico del sector público
 
 y en las propias normas de organización y funcionamiento del centro, siempre que no vayan en contra de las disposiciones anteriormente citadas.
 
@@ -1237,7 +1243,7 @@ El profesorado que se encuentre disfrutando de permisos o licencias reglamentari
 
 No podrán abstenerse en las votaciones quienes, por su cualidad de autoridades o personal al servicio de las administraciones públicas, tengan la condición de miembros natos del consejo escolar, en virtud del cargo que desempeñen, excepto cuando se le pueda aplicar cualquiera de los motivos de abstención regulados en la
 
-Ley 40/2015, de 1 de octubre, de régimen jurídico del sector público
+[Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md), de 1 de octubre, de régimen jurídico del sector público
 
 .
 
@@ -1437,7 +1443,7 @@ Los acuerdos serán aprobados por mayoría de los miembros presentes, que podrá
 
 El profesorado que forme parte del equipo directivo del centro no podrá abstenerse a las votaciones correspondientes a este órgano colegiado, excepto cuando se le pueda aplicar cualquiera de los motivos de abstención regulados en la
 
-Ley 40/2015, de 1 de octubre
+[Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md), de 1 de octubre
 
 .
 
@@ -3530,3 +3536,20 @@ Segunda Referencias al Decreto 234/1997 en normas anteriores Siempre que no se o
 Tercera Desarrollo normativo Se faculta a la persona titular de la conselleria competente en materia de educación para el desarrollo de lo que dispone este decreto.
 
 Cuarta Entrada en vigor Este decreto entrará en vigor el día 1 de septiembre de 2020.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L1_2024 Libertad Educativa**](../01_marco_normativo_general_y_organico/L1_2024_libertad_educativa.md)
+
+### Fundamentos de Derecho
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**D104_2018 Principios Equidad Inclusion Sistema Educativo**](../06_atencion_diversidad_y_orientacion/D104_2018_principios_equidad_inclusion_sistema_educativo.md)
+

@@ -28,9 +28,7 @@ tags:
 - andalucia
 relaciones:
   fundamentado_en:
-  - norm-and-l-1-2020
-  - norm-and-d-25-2007
-  - norm-es-lo-2-2006
+  - norma_id: norm-es-lo-2-2006
 fundamentos_derecho:
 - norma_id: norm-and-d334-2009-regulacion-centros-integrados-formacion-profesional-andalucia
 - norma_id: norm-and-15-2012
@@ -42,8 +40,14 @@ fundamentos_derecho:
 - norma_id: norm-and-l1-2020-bioclimatizacion-condiciones-ambientales-centros-andalucia
 - norma_id: norm-and-d-213-1995
 - norma_id: norm-es-l-31-1995
+categoria: 07_convivencia_bienestar_y_protocolos
+fecha_promulgacion: '2023-05-15'
+comunidad_autonoma: Andalucía
 ---
+
 # Protocolo general de actuación en el ámbito educativo andaluz no universitario ante olas de calor o altas temperaturas excepcionales.
+
+## Preámbulo
 
 ## Protocolo y Directrices
 
@@ -2225,7 +2229,17 @@ universitario ante olas de calor o altas temperaturas excepcionales.
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**Ley 1/2020 Bioclimatización Centros Docentes Andalucía**](../04_organizacion_escolar_y_funcionamiento/L1_2020_bioclimatizacion_condiciones_ambientales_centros_andalucia.md)
-- **Fundamentado en**: [**Decreto 25/2007 Prevención Riesgos Laborales Centros Docentes Andalucía**](../04_organizacion_escolar_y_funcionamiento/D25_2007_prevencion_riesgos_laborales_salud_trabajo_centros_docentes_andalucia.md)
-- **Fundamentado en**: [**LO2_2006 Ley Orgánica de Educación**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+### Relaciones Directas
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [Decreto 334/2009, de 22 de septiembre, por el que se regulan los centros integrados de ...](../02_gestion_y_administracion_centros/D334_2009_regulacion_centros_integrados_formacion_profesional_andalucia.md)
+- [Decreto 15/2012, de 7 de febrero, por el que se aprueba el Reglamento Orgánico de las E...](../04_organizacion_escolar_y_funcionamiento/D15_2012_reglamento_organico_escuelas_oficiales_idiomas_andalucia.md)
+- [Decreto 25/2007, de 6 de febrero, por el que se establecen medidas para el fomento, la ...](../04_organizacion_escolar_y_funcionamiento/D25_2007_prevencion_riesgos_laborales_salud_trabajo_centros_docentes_andalucia.md)
+- [Decreto 327/2010, de 13 de julio, por el que se aprueba el Reglamento Orgánico de los I...](../04_organizacion_escolar_y_funcionamiento/D327_2010_reglamento_organico_institutos_educacion_secundaria_andalucia.md)
+- [Decreto 328/2010, de 13 de julio, por el que se aprueba el Reglamento Orgánico de las e...](../04_organizacion_escolar_y_funcionamiento/D328_2010_reglamento_organico_escuelas_infantiles_colegios_primaria_andalucia.md)
+- [Decreto 360/2011, de 7 de diciembre, por el que se aprueba el Reglamento Orgánico de la...](../04_organizacion_escolar_y_funcionamiento/D360_2011_reglamento_organico_escuelas_arte_andalucia.md)
+- [Decreto 361/2011, de 7 de diciembre, por el que se aprueba el Reglamento Orgánico de lo...](../04_organizacion_escolar_y_funcionamiento/D361_2011_reglamento_organico_conservatorios_musica_danza_andalucia.md)
+- [Ley 1/2020, de 13 de julio, para la mejora de las condiciones térmicas y ambientales de...](../04_organizacion_escolar_y_funcionamiento/L1_2020_bioclimatizacion_condiciones_ambientales_centros_andalucia.md)
+- [**D213_1995 Reglamento AMPAs Andalucía**](../05_alumnado_y_servicios_escolares/D213_1995_reglamento_asociaciones_padres_madres_alumnado_ampas_andalucia.md)
+- [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](../../../estatal/02_gestion_y_administracion_centros/L31_1995_prevencion_riesgos_laborales.md)

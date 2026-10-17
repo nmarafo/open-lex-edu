@@ -24,12 +24,15 @@ tags:
 - autorizacion-centros
 - creacion-centros
 - andalucia
-relaciones:
-  fundamentado_en:
-  - norma_id: norm-es-c-1978
+relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-8-1985
+categoria: 02_gestion_y_administracion_centros
+fecha_promulgacion: '1997-06-26'
+comunidad_autonoma: Andalucía
+fuente_pdf_oficial: https://www.juntadeandalucia.es/boja/1997/74/3
 ---
+
 # Decreto 151/1997, de 27 de mayo, por el que se crea y regula el Registro de Centros Docentes.
 
 ## Preámbulo
@@ -65,3 +68,9 @@ Consejero de Educación y Ciencia
 Disposición anterior
 Disposición siguiente
 
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)

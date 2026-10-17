@@ -26,37 +26,10 @@ fecha_disposicion: '2022-09-15'
 relaciones:
   cita:
   - norma_id: norm-can-lo-1-2018
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 27
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
   - norma_id: norm-can-l-6-2014
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo III. , en el que establece que los objetivos de estas
-      enseñanzas,
-    articulos_destino:
-    - Art. 61
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo III. , en el que establece que los objetivos de estas
-      enseñanzas,
-    articulos_destino:
-    - Art. 61
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo III. , en el que establece que los objetivos de estas
-      enseñanzas,
-    articulos_destino:
-    - Art. 61
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo III. , en el que establece que los objetivos de estas
-      enseñanzas,
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo III. , en el que establece que los objetivos de estas
-      enseñanzas,
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo III. , en el que establece que los objetivos de estas
-      enseñanzas,
   - norma_id: norm-es-l-39-2015
     capitulo_origen: Capítulo V. la certificación
     articulos_origen:
@@ -81,40 +54,6 @@ relaciones:
     capitulo_origen: Capítulo II. EVALUACIÓN DEL ALUMNADO DE ENSEÑANZAS DE IDIOMAS
     articulos_origen:
     - Art. 8
-  - norma_id: norm-es-2019-317
-    capitulo_origen: Capítulo III. EVALUACIÓN DE LAS PRUEBAS DE CERTIFICACIÓN
-    articulos_origen:
-    - Art. 13
-    articulos_destino:
-    - Art. 4
-  - norma_id: norm-es-2019-317
-    capitulo_origen: Capítulo III. EVALUACIÓN DE LAS PRUEBAS DE CERTIFICACIÓN
-    articulos_origen:
-    - Art. 16
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo V. GARANTÍAS EN LOS PROCESOS DE EVALUACIÓN
-    articulos_origen:
-    - D. Adicional vigesimotercera de la. Ley Orgánica 2/2006, de 3 de mayo, de Educación.
-    disposiciones_destino:
-    - D. Adicional vigesimotercera
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo V. GARANTÍAS EN LOS PROCESOS DE EVALUACIÓN
-    articulos_origen:
-    - D. Adicional vigesimotercera de la. Ley Orgánica 2/2006, de 3 de mayo, de Educación.
-    disposiciones_destino:
-    - D. Adicional vigesimotercera
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo V. GARANTÍAS EN LOS PROCESOS DE EVALUACIÓN
-    articulos_origen:
-    - D. Adicional vigesimotercera de la. Ley Orgánica 2/2006, de 3 de mayo, de Educación.
-    disposiciones_destino:
-    - D. Adicional vigesimotercera
-  - norma_id: norm-can-l-6-2014
-    capitulo_origen: Capítulo VII. OTRAS DISPOSICIONES
-    articulos_origen:
-    - Art. 29
-    articulos_destino:
-    - Art. 35
   deroga:
   - norma_id: norm-es-2016-3229
     capitulo_origen: Capítulo III. , en el que establece que los objetivos de estas
@@ -157,10 +96,8 @@ fundamentos_derecho:
 - norma_id: norm-can-d-142-2018
 - norma_id: norm-can-d-81-2010
 - norma_id: norm-can-o-2013-10-09
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
-- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-2016-3229
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-rd-1041-2017
@@ -181,7 +118,7 @@ de lo dispuesto en el artículo 27 de la Constitución y en las Leyes Orgánica
 
 al apartado 1 del artículo 81 de la Carta Magna, lo desarrollen.
 
-La [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, define las enseñanzas de idiomas
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, define las enseñanzas de idiomas
 
 como aquellas de régimen especial que tienen por objeto capacitar al alumnado para el uso
 
@@ -209,7 +146,7 @@ artículo 35, regula aspectos básicos de las enseñanzas de idiomas tales como 
 
 características, y la certificación de idiomas.
 
-La citada [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, dispone en el artículo 61
+La citada [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, dispone en el artículo 61
 
 que la evaluación del alumnado que curse sus estudios en las escuelas oficiales de idiomas
 
@@ -229,7 +166,7 @@ mínimas del nivel básico a efectos de certificación, se establece el currícu
 
 niveles Intermedio B1, Intermedio B2, Avanzado C1, y Avanzado C2, de las Enseñanzas
 
-de idiomas de régimen especial reguladas por la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de
+de idiomas de régimen especial reguladas por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de
 
 Educación, y se establecen las equivalencias entre las Enseñanzas de idiomas de régimen
 
@@ -237,7 +174,7 @@ especial reguladas en diversos planes de estudios y las del citado Real Decreto,
 
 desarrollar las modificaciones que en materia de enseñanzas de régimen especial habían
 
-sido introducidas por la derogada [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, entre las que se
+sido introducidas por la derogada Ley Orgánica 8/2013, de 9 de diciembre, entre las que se
 
 encontraba un nuevo anclaje de los niveles impartidos en las escuelas oficiales de idiomas
 
@@ -355,7 +292,7 @@ así los principios de seguridad jurídica, transparencia y eficiencia.
 
 En virtud de todo ello, de acuerdo con las competencias atribuidas en el artículo 32,
 
-apartado c), de la [Ley 1/1983](../../madrid/01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md), de 14 de abril, del Gobierno y de la Administración Pública
+apartado c), de la Ley 1/1983, de 14 de abril, del Gobierno y de la Administración Pública
 
 de Canarias, así como en el artículo 6 del Decreto 7/2021, de 18 de febrero, por el que se
 
@@ -429,7 +366,7 @@ criterios de evaluación establecidos en los currículos de cada uno de los nive
 
 recogidos en el
 
-## Anexo 1. º del [Decreto 142/2018](./D142_2018_ordenacion_curriculo_ensenanzas_certificacion_idiomas_regimen_especial.md), de 8 de octubre, por el que se establece
+## Anexo 1. º del Decreto 142/2018, de 8 de octubre, por el que se establece
 
 la ordenación y el currículo de las enseñanzas y la certificación de idiomas de régimen
 
@@ -1007,7 +944,7 @@ competencias, contenidos y criterios de evaluación establecidos para cada nivel
 
 de lengua en los currículos fijados en el
 
-## Anexo 1. º del [Decreto 142/2018](./D142_2018_ordenacion_curriculo_ensenanzas_certificacion_idiomas_regimen_especial.md), de 8 de octubre,
+## Anexo 1. º del Decreto 142/2018, de 8 de octubre,
 
 por el que se establece la ordenación y el currículo de las enseñanzas y la certificación de
 
@@ -1649,7 +1586,7 @@ respetar lo que establece la legislación vigente en materia de protección de d
 
 personal, y, en todo caso, lo establecido en la
 
-#### disposición adicional vigesimotercera de la. [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+#### disposición adicional vigesimotercera de la. Ley Orgánica 2/2006, de 3 de mayo, de Educación.
 
 #### Artículo 23. Solicitud de aclaraciones.
 
@@ -1889,7 +1826,7 @@ en todo caso, lo establecido en la
 
 #### Artículo 29. Evaluación de los cursos de especialización.
 
-1. De acuerdo con lo establecido en el artículo 60.4 de la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de
+1. De acuerdo con lo establecido en el artículo 60.4 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de
 
 3 de mayo, de Educación, en los artículos 35.2 y 35.8 de la [Ley 6/2014](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md), de 25 de julio,
 
@@ -1945,33 +1882,34 @@ Manuela de Armas Rodríguez.
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**BOE-A-2019-317**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1_2019_establecen_principios_basicos_comunes_evaluacion_aplicables.md) (Art. 7) desde *(Capítulo V. la certificación, D. Transitoria primera se dispone que hasta que no se produzca. el nuevo desarrollo normativo en materia de evaluación y certificación se mantendrán en)*
-- **Deroga**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md) desde *(Capítulo III. , en el que establece que los objetivos de estas enseñanzas,)*
-- **Fundamentado en**: [**BOE-A-2019-317**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1_2019_establecen_principios_basicos_comunes_evaluacion_aplicables.md) (Art. 3) desde *(Capítulo III. EVALUACIÓN DE LAS PRUEBAS DE CERTIFICACIÓN, Art. 9)*
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 60) desde *(Capítulo VII. OTRAS DISPOSICIONES, Art. 29)*
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 60) desde *(Capítulo VII. OTRAS DISPOSICIONES, Art. 29)*
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 60) desde *(Capítulo VII. OTRAS DISPOSICIONES, Art. 29)*
-- **Cita a**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
-- **Cita a**: `norm-es-c-1978` (Art. 27)
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Cita a**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Cita a**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Cita a**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 61) desde *(Capítulo III. , en el que establece que los objetivos de estas enseñanzas,)*
-- **Cita a**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 61) desde *(Capítulo III. , en el que establece que los objetivos de estas enseñanzas,)*
-- **Cita a**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 61) desde *(Capítulo III. , en el que establece que los objetivos de estas enseñanzas,)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo III. , en el que establece que los objetivos de estas enseñanzas,)*
-- **Cita a**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo III. , en el que establece que los objetivos de estas enseñanzas,)*
-- **Cita a**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo III. , en el que establece que los objetivos de estas enseñanzas,)*
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 129) desde *(Capítulo V. la certificación, D. Transitoria primera se dispone que hasta que no se produzca. el nuevo desarrollo normativo en materia de evaluación y certificación se mantendrán en)*
-- **Cita a**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) desde *(Capítulo V. la certificación, D. Transitoria primera se dispone que hasta que no se produzca. el nuevo desarrollo normativo en materia de evaluación y certificación se mantendrán en)*
-- **Cita a**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) desde *(Capítulo II. EVALUACIÓN DEL ALUMNADO DE ENSEÑANZAS DE IDIOMAS, Art. 3)*
-- **Cita a**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md) desde *(Capítulo II. EVALUACIÓN DEL ALUMNADO DE ENSEÑANZAS DE IDIOMAS, Art. 3)*
-- **Cita a**: [**BOE-A-2019-317**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1_2019_establecen_principios_basicos_comunes_evaluacion_aplicables.md) desde *(Capítulo II. EVALUACIÓN DEL ALUMNADO DE ENSEÑANZAS DE IDIOMAS, Art. 8)*
-- **Cita a**: [**BOE-A-2019-317**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1_2019_establecen_principios_basicos_comunes_evaluacion_aplicables.md) (Art. 4) desde *(Capítulo III. EVALUACIÓN DE LAS PRUEBAS DE CERTIFICACIÓN, Art. 13)*
-- **Cita a**: [**BOE-A-2019-317**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1_2019_establecen_principios_basicos_comunes_evaluacion_aplicables.md) desde *(Capítulo III. EVALUACIÓN DE LAS PRUEBAS DE CERTIFICACIÓN, Art. 16)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Adicional vigesimotercera) desde *(Capítulo V. GARANTÍAS EN LOS PROCESOS DE EVALUACIÓN, D. Adicional vigesimotercera de la. [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.)*
-- **Cita a**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Adicional vigesimotercera) desde *(Capítulo V. GARANTÍAS EN LOS PROCESOS DE EVALUACIÓN, D. Adicional vigesimotercera de la. [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.)*
-- **Cita a**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Adicional vigesimotercera) desde *(Capítulo V. GARANTÍAS EN LOS PROCESOS DE EVALUACIÓN, D. Adicional vigesimotercera de la. [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.)*
-- **Cita a**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md) (Art. 35) desde *(Capítulo VII. OTRAS DISPOSICIONES, Art. 29)*
+### Relaciones Directas
+- **Cita**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Cita**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Cita**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Cita**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- **Cita**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- **Cita**: [**BOE-A-2019-317**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1_2019_establecen_principios_basicos_comunes_evaluacion_aplicables.md)
+- **Deroga**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- **Desarrolla**: [**BOE-A-2019-317**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1_2019_establecen_principios_basicos_comunes_evaluacion_aplicables.md)
+- **Fundamentado en**: [**BOE-A-2019-317**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1_2019_establecen_principios_basicos_comunes_evaluacion_aplicables.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+
+### Fundamentos de Derecho
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**D142_2018 Ordenacion y Curriculo de Idiomas de Regimen Especial**](./D142_2018_ordenacion_curriculo_ensenanzas_certificacion_idiomas_regimen_especial.md)
+- [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**RD1041_2017 Curriculo Basico de Idiomas de Regimen Especial**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1041_2017_exigencias_minimas_curriculo_basico_idiomas_regimen_especial.md)
+- [**BOE-A-2019-317**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1_2019_establecen_principios_basicos_comunes_evaluacion_aplicables.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

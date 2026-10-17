@@ -1,7 +1,8 @@
 ---
 id: norm-can-d-37-2015
 codigo_sintetizado: Decreto Sistema Información Educativa Canarias 2015
-titulo: Decreto 37/2015, de 27 de marzo, por el que se aprueba y regula el Sistema de Información Educativa de Canarias.
+titulo: Decreto 37/2015, de 27 de marzo, por el que se aprueba y regula el Sistema
+  de Información Educativa de Canarias.
 jurisdiccion: Canarias
 ambito: Autonómico
 organo_emisor: Consejería de Educación del Gobierno de Canarias
@@ -22,8 +23,11 @@ tags:
 - datos-escolares
 anexos_extraidos_pdf: true
 ocr_procesado: true
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-1999-23750
+- norma_id: norm-es-2008-979
 ---
-
 # Decreto 37/2015, de 27 de marzo, por el que se aprueba y regula el Sistema de Información Educativa de Canarias.
 
 ## Preámbulo
@@ -275,8 +279,8 @@ oportunas para asegurar el tratamiento confidencial de los datos de carácter pe
 nidos en la solicitud, y el adecuado uso de los mismos por parte del órgano gestor para las 
 funciones propias que tenga atribuidas en el ámbito de sus competencias así como el derecho 
 de acceso, oposición, rectificación y cancelación de datos, todo ello de conformidad con 
-lo establecido en la Ley Orgánica 15/1999, de 13 de diciembre, de Protección de Datos de 
-Carácter Personal, y Real Decreto 1720/2007, de 21 de diciembre, por el que se aprueba el 
+lo establecido en la [Ley Orgánica 15/1999](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md), de 13 de diciembre, de Protección de Datos de 
+Carácter Personal, y [Real Decreto 1720/2007](../../../estatal/02_gestion_y_administracion_centros/LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md), de 21 de diciembre, por el que se aprueba el 
 Reglamento de desarrollo de dicha Ley Orgánica.
 g) Autorización para obtener datos y certificaciones. Cuando la instrucción de las actua-
 ciones administrativas precise que se aporten documentos o certificados que hayan de ser 
@@ -1063,3 +1067,12 @@ Una actuación que ha sido anulada puede ser recuperada. La actuación pasará d
 al estado Borrador, independientemente del estado en que se encontraba cuando fue anulada. 
 Todos los usuarios con permisos sobre la actuación, excepto el RIAC, podrán recuperar una 
 actuación.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- [**BOE-A-2008-979**](../../../estatal/02_gestion_y_administracion_centros/LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md)
+

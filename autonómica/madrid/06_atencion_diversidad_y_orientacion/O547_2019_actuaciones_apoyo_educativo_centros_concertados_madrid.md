@@ -26,14 +26,14 @@ tags:
 - diversidad
 - madrid
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-l12-1999-creacion-consejo-escolar-comunidad-madrid
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2001-7022
 - norma_id: norm-es-2010-11426
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+relaciones: {}
 ---
 # Orden 547/2019, de 24 de febrero, de la Consejería de Educación e Investigación, por la que se regulan los criterios para la organización y funcionamiento de la orientación en Educación Primaria en centros privados concertados de la Comunidad de Madrid, así como las líneas generales para su financiación
 
@@ -53,7 +53,7 @@ en su conjunto. La orientación educativa aporta un asesoramiento especializado 
 tros docentes que contribuye a la adecuada atención a la diversidad del alumnado a lo lar-
 go de toda la escolaridad, con la debida coordinación y atendiendo al desarrollo personal y
 características del alumnado y del entorno.
-A partir de la implantación de la [Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación
+A partir de la implantación de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación
 General del Sistema Educativo, la orientación psicopedagógica, educativa y profesional se
 configura como un principio de la actividad educativa y un factor de calidad y mejora de la
 enseñanza. La disposición adicional tercera de dicha Ley estableció la obligación de las Ad-
@@ -65,7 +65,7 @@ ción como parte de la estructura de los centros de Educación Secundaria. A par
 so 1995-1996, la Administración Educativa comenzó a dotar a los centros privados concer-
 tados de financiación específica para el servicio de orientación educativa en Educación
 Secundaria.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, modificada por la Ley Orgáni-
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por la Ley Orgáni-
 ca 2/2006, de 9 de diciembre, para la Mejora de la Calidad Educativa (LOMCE), en su ar-
 tículo 157.1.h recogió así mismo la obligación de las Administraciones educativas de pro-
 veer los recursos necesarios para garantizar la existencia de servicios o profesionales
@@ -119,7 +119,7 @@ que me confiere el Decreto 127/2017, de 24 de octubre, del Consejo de Gobierno, 
 que se establece la estructura orgánica de la Consejería de Educación e Investigación,
 DISPONGO:
 
-#### Artículo . #### Artículo . #### Capítulo I
+#### Capítulo I
 
 Disposiciones generales
 
@@ -450,3 +450,17 @@ Madrid, a 24 de febrero de 2019.
 El Consejero de Educación e Investigación,
 RAFAEL VAN GRIEKEN SALVADOR
 (03/7.442/19)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**Ley De Creacion Del Consejo Escolar De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L12_1999_creacion_consejo_escolar_comunidad_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- [**BOE-A-2010-11426**](../../../estatal/02_gestion_y_administracion_centros/RD860_2010_regulan_condiciones_formacion_inicial_profesorado_centros.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

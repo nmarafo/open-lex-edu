@@ -12,7 +12,7 @@ fecha_disposicion: '2011-03-01'
 fecha_publicacion: '2011-03-08'
 boletin: BOR
 numero_boletin: '31'
-estado: Vigente
+estado: Derogada
 redaccion: consolidada
 fuente_oficial: https://www.boe.es/buscar/act.php?id=BOE-A-2011-4950
 clasificacion:
@@ -26,9 +26,12 @@ tags:
 relaciones:
   desarrolla:
   - norma_id: norm-es-lo-2-2006
-  fundamentado_en:
-  - norma_id: norm-es-constitucion-1978
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-rio-d-4-2009
 ---
+
+# Ley 2/2011, de 1 de marzo, de autoridad del profesor y de la convivencia en los centros docentes de la Comunidad Autónoma de La Rioja.
 
 ## Preámbulo
 
@@ -48,13 +51,13 @@ El artículo 149.1.30.ª de la Constitución atribuye al Estado como competencia
 
 A su vez, el artículo 10.Uno del Estatuto de Autonomía de la Comunidad Autónoma de La Rioja ha asumido como competencia propia el desarrollo legislativo y ejecución de la enseñanza en toda su extensión, niveles y grados, modalidades y especialidades, de acuerdo con lo dispuesto en el artículo 27 de la Constitución y las leyes orgánicas que, conforme al apartado 1 del artículo 81 de la misma, lo desarrollen.
 
-Integrando este bloque de constitucionalidad, y en lo que respecta a la convivencia, la Ley Orgánica 2/2006, de 3 de mayo , de Educación, en su artículo 121.2 vino a establecer que el proyecto educativo de cada uno de los centros educativos habría de recoger un plan de convivencia, imponiendo su apartado tercero a las Administraciones educativas el deber de regular el marco general que permitiera a los centros públicos y privados concertados elaborar sus proyectos educativos.
+Integrando este bloque de constitucionalidad, y en lo que respecta a la convivencia, la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , de Educación, en su artículo 121.2 vino a establecer que el proyecto educativo de cada uno de los centros educativos habría de recoger un plan de convivencia, imponiendo su apartado tercero a las Administraciones educativas el deber de regular el marco general que permitiera a los centros públicos y privados concertados elaborar sus proyectos educativos.
 
 El Gobierno de La Rioja creó en el año 2006 el Observatorio de Convivencia de La Rioja como un instrumento al servicio de la sociedad para el conocimiento, análisis, evaluación y valoración de la convivencia en los centros escolares de La Rioja y para planificar y coordinar las intervenciones que mejoren la convivencia de los centros.
 
 Al tiempo, el artículo 124 de la misma ley orgánica preceptúa que los centros docentes, en el ámbito de su autonomía, deben elaborar sus normas de organización y funcionamiento, que deberán incluir las que garanticen el cumplimiento del plan de convivencia.
 
-En virtud de esta distribución competencial, el capítulo XI de la Ley 5/2008, de 23 de diciembre , de Medidas Fiscales y Administrativas para el año 2009, destinado a la acción educativa, vino a definir el marco legal dentro del cual habría de desarrollarse el proceso de elaboración de las normas de organización y funcionamiento de los centros docentes. Marco legal que se amplió con la aprobación del Decreto 4/2009, de 23 de enero, por el que se regula la convivencia en los centros docentes y se establecen los derechos y deberes de sus miembros.
+En virtud de esta distribución competencial, el capítulo XI de la Ley 5/2008, de 23 de diciembre , de Medidas Fiscales y Administrativas para el año 2009, destinado a la acción educativa, vino a definir el marco legal dentro del cual habría de desarrollarse el proceso de elaboración de las normas de organización y funcionamiento de los centros docentes. Marco legal que se amplió con la aprobación del [Decreto 4/2009](../07_convivencia_bienestar_y_protocolos/D4_2009_convivencia_escolar_derechos_deberes_comunidad_educativa.md), de 23 de enero, por el que se regula la convivencia en los centros docentes y se establecen los derechos y deberes de sus miembros.
 
 Definido el marco legal que delimita el contenido material de cualquier regulación de la materia, se hace preciso señalar que, para que los procesos educativos puedan resultar eficaces y eficientes, es necesario lograr y mantener un clima escolar propicio en el que los diferentes actores, pero especialmente los docentes, puedan desempeñar las funciones que les son propias en un contexto de máxima coordinación y participación, manteniendo el respeto necesario de acuerdo con las normas de convivencia que definen el modelo de una escuela participativa y democrática. Modelo en el que la figura del profesor adquiere un relieve esencial.
 
@@ -74,7 +77,7 @@ Con ello se pretende reunir en una única disposición normativa la regulación 
 
 2. Establecer el marco general que permita a los centros elaborar sus proyectos educativos y sus normas de organización y funcionamiento para garantizar el cumplimiento del plan de convivencia.
 
-1. Con las especificaciones derivadas de la regulación que establece, la presente ley será de aplicación a los centros educativos de la Comunidad Autónoma de La Rioja debidamente autorizados que impartan algunas de las enseñanzas previstas en la Ley Orgánica 2/2006, de 3 de mayo , de Educación.
+1. Con las especificaciones derivadas de la regulación que establece, la presente ley será de aplicación a los centros educativos de la Comunidad Autónoma de La Rioja debidamente autorizados que impartan algunas de las enseñanzas previstas en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , de Educación.
 
 2. Lo dispuesto en esta ley tendrá efectos tanto en el desarrollo de las actividades docentes realizadas en el interior de los centros educativos como en cualquier actividad complementaria o extraordinaria que se realice desde el centro, en el transporte escolar organizado por el centro para el desplazamiento ordinario de los alumnos o para la realización de las actividades complementarias y extraescolares, así como en cualquier otra relacionada con la vida escolar y el desempeño de la función docente.
 
@@ -116,13 +119,13 @@ La misma condición se reconoce a los inspectores integrados en la Inspección T
 
 En el ejercicio de las competencias disciplinarias, y en el seno de las actuaciones sustanciadas al efecto, los hechos constatados por los directores y demás miembros de los órganos de gobierno, así como por los profesores de los centros docentes públicos y centros privados concertados, gozarán de presunción de veracidad cuando se formalicen por escrito en documento que cumpla con los requisitos que se establezcan reglamentariamente.
 
-1. De acuerdo con lo dispuesto en la disposición adicional vigesimotercera de la Ley Orgánica 2/2006, de 3 de mayo , de Educación, los centros podrán recabar de los padres o representantes legales, o en su caso de las instituciones públicas competentes, la colaboración necesaria para la aplicación de las normas que garanticen la convivencia en los centros educativos, en relación con la información sobre las circunstancias personales, familiares o sociales que concurran en los alumnos, siempre que el derecho a la intimidad y demás derechos constitucionales queden garantizados.
+1. De acuerdo con lo dispuesto en la disposición adicional vigesimotercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , de Educación, los centros podrán recabar de los padres o representantes legales, o en su caso de las instituciones públicas competentes, la colaboración necesaria para la aplicación de las normas que garanticen la convivencia en los centros educativos, en relación con la información sobre las circunstancias personales, familiares o sociales que concurran en los alumnos, siempre que el derecho a la intimidad y demás derechos constitucionales queden garantizados.
 
 2. El incumplimiento del deber de colaboración a que se refiere el presente artículo por parte de quien sea requerido para ello por quien esté revestido de la condición de autoridad podrá ser sancionado de acuerdo con lo que al efecto disponga el ordenamiento jurídico.
 
 ### Sección 2.ª Régimen disciplinario en los centros educativos
 
-De conformidad con lo establecido en el artículo 124 de la Ley Orgánica 2/2006, de 3 de mayo , de Educación, los centros docentes elaborarán sus normas de organización y funcionamiento, entre las que figurarán las que garanticen el cumplimiento del plan de convivencia, las cuales habrán de ajustarse al marco establecido en el presente capítulo y en las disposiciones reglamentarias que se dicten para su desarrollo.
+De conformidad con lo establecido en el artículo 124 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , de Educación, los centros docentes elaborarán sus normas de organización y funcionamiento, entre las que figurarán las que garanticen el cumplimiento del plan de convivencia, las cuales habrán de ajustarse al marco establecido en el presente capítulo y en las disposiciones reglamentarias que se dicten para su desarrollo.
 
 La normativa de desarrollo a que se refiere el párrafo anterior establecerá el sistema de recursos contra las medidas sancionadoras adoptadas por los centros.
 
@@ -199,3 +202,14 @@ La presente ley entrará en vigor el día siguiente al de su publicación en el 
 Por tanto, ordeno a todos los ciudadanos cumplan y cooperen al cumplimiento de la presente Ley y a los Tribunales y Autoridades la hagan cumplir.
 
 Logroño, 1 de marzo de 2011.—El Presidente, Pedro Sanz Alonso.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D4_2009 Convivencia Escolar Derechos Deberes Comunidad Educativa**](../07_convivencia_bienestar_y_protocolos/D4_2009_convivencia_escolar_derechos_deberes_comunidad_educativa.md)

@@ -23,15 +23,18 @@ tags:
 - educación inclusiva
 - alumnado con necesidades específicas
 - orientación educativa
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-cat-d39-2014
+- norma_id: norm-cat-l12-2009
 ---
-
 ## Preámbulo
 
 Decreto 150/2017, de 17 de octubre, de la atención educativa al alumnado en el marco de un sistema educativo inclusivo.
 
-En materia de enseñanza no universitaria la Generalidad dispone de las competencias exclusivas, compartidas y de ejecución que se establecen en el artículo 131 del Estatuto de autonomía de Cataluña y que ha desplegado la Ley 12/2009, de 10 de julio, de educación .
+En materia de enseñanza no universitaria la Generalidad dispone de las competencias exclusivas, compartidas y de ejecución que se establecen en el artículo 131 del Estatuto de autonomía de Cataluña y que ha desplegado la [Ley 12/2009](../01_marco_normativo_general_y_organico/L12_2009_educacion_cataluna.md), de 10 de julio, de educación .
 
-Este Decreto despliega la Ley 12/2009, de 10 de julio, de educación ; da continuidad a las actuaciones desarrolladas por el Departamento de Enseñanza basadas en los principios de inclusión, normalización, escuela para todos, sectorización de servicios y atención personalizada, y tiene en cuenta la normativa vigente, las orientaciones de los organismos internacionales, los adelantos de la investigación en educación, la tradición pedagógica de Cataluña y las prácticas de referencia de muchos profesionales y centros educativos, para avanzar en el objetivo de hacer posible una educación para todos en el marco de un sistema educativo inclusivo.
+Este Decreto despliega la [Ley 12/2009](../01_marco_normativo_general_y_organico/L12_2009_educacion_cataluna.md), de 10 de julio, de educación ; da continuidad a las actuaciones desarrolladas por el Departamento de Enseñanza basadas en los principios de inclusión, normalización, escuela para todos, sectorización de servicios y atención personalizada, y tiene en cuenta la normativa vigente, las orientaciones de los organismos internacionales, los adelantos de la investigación en educación, la tradición pedagógica de Cataluña y las prácticas de referencia de muchos profesionales y centros educativos, para avanzar en el objetivo de hacer posible una educación para todos en el marco de un sistema educativo inclusivo.
 
 El preámbulo de la Ley de educación 12/2009, de 10 de julio, expone la necesidad de adecuar la actividad educativa para atender la diversidad del alumnado y el logro de una igualdad de oportunidades y de accesibilidad. En el título preliminar se incluye, como uno de los principios rectores del sistema educativo catalán, «la cohesión social y la educación inclusiva como base de una escuela para todo el mundo». En este sentido, se toman en consideración los diversos informes del Síndico de Agravios en que alerta sobre situaciones de segregación escolar que afectan a los alumnos de Cataluña y, en particular, a los alumnos con necesidades específicas.
 
@@ -861,7 +864,7 @@ Los campos de aprendizaje (CdA)
 
 Los recursos personales de los centros educativos se fijan de acuerdo con lo que establecen el
 
-Decreto 39/2014, de 25 de marzo
+[Decreto 39/2014](../08_personal_docente/D39_2014_perfil_provisio_llocs_treball_docents.md), de 25 de marzo
 
 , por el que se regulan los procedimientos para definir el perfil y la provisión de los puestos de trabajo docentes, el cual, en el artículo 3, establece que se clasifican en puestos de trabajo ordinarios y específicos, y de acuerdo con el
 
@@ -921,7 +924,7 @@ c)
 
 En el caso del personal docente, ejercer las funciones docentes genéricas previstas en el
 
-Decreto 39/2014, de 25 de marzo
+[Decreto 39/2014](../08_personal_docente/D39_2014_perfil_provisio_llocs_treball_docents.md), de 25 de marzo
 
 , por el que se regulan los procedimientos para definir el perfil y la provisión de los puestos de trabajo docentes.
 
@@ -1029,7 +1032,7 @@ El mapa territorial de recursos tiene que permitir el diseño de itinerarios per
 
 Primera Tratamiento de datos 1. En la obtención y el tratamiento de los datos a los que se refiere este Decreto se tienen que adoptar las medidas que garanticen su seguridad y confidencialidad, de acuerdo con la normativa de protección de datos de carácter personal. 2. Para la publicación de los datos estadísticos de escolarización de los alumnos con necesidades educativas especiales escolarizados tanto en centros ordinarios como en centros de educación especial, se debe tener como referencia el tipo de necesidades educativas y la intensidad de las medidas y apoyos que se han destinado a darles respuesta, de acuerdo con el artículo 3.
 
-Segunda Centros educativos de nuevas oportunidades Los centros educativos de nuevas oportunidades se crean o autorizan de acuerdo con el régimen establecido en el artículo 74 de la Ley 12/2009, de 10 de julio, de educación .
+Segunda Centros educativos de nuevas oportunidades Los centros educativos de nuevas oportunidades se crean o autorizan de acuerdo con el régimen establecido en el artículo 74 de la [Ley 12/2009](../01_marco_normativo_general_y_organico/L12_2009_educacion_cataluna.md), de 10 de julio, de educación .
 
 Tercera Las referencias a las medidas de atención educativa del alumnado que se hacen en la normativa del sistema educativo se tienen que entender hechas a las medidas universales, adicionales e intensivas que se establecen en este Decreto.
 
@@ -1040,3 +1043,12 @@ Disposición derogatoria Este Decreto deroga el Decreto 299/1997, de 25 de novie
 Primera Despliegue reglamentario 1. Se autoriza a la persona titular del Departamento de Enseñanza para que dicte las disposiciones necesarias para desplegar y ejecutar este Decreto. En el plazo de cuatro años desde la entrada en vigor de este Decreto, tiene que establecer: a) La organización y el funcionamiento de las medidas establecidas en los artículos 8, 9, 10 y 11. b) El calendario y la planificación de la oferta de servicios de los centros de educación especial para ser proveedores de servicios y recursos para los centros educativos ordinarios con objeto de completar la red de apoyos a la educación inclusiva. c) La organización y el funcionamiento de los centros de educación especial proveedores de servicios y recursos. 2. Corresponde al Departamento de Enseñanza adaptar los requisitos de los centros educativos a los centros educativos de nuevas oportunidades.
 
 Segunda Entrada en vigor Este Decreto entra en vigor el día siguiente de su publicación en el Diari Oficial de la Generalitat de Catalunya.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**D 39/2014**](../08_personal_docente/D39_2014_perfil_provisio_llocs_treball_docents.md)
+- [**L 12/2009**](../01_marco_normativo_general_y_organico/L12_2009_educacion_cataluna.md)
+

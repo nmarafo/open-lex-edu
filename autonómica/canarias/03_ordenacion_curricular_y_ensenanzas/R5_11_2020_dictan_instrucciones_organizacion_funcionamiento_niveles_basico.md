@@ -29,22 +29,7 @@ relaciones:
   - norma_id: norm-es-2016-3229
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
-  - norma_id: norm-es-lo-2-2006
-    articulos_destino:
-    - Art. 3
-    - Art. 12
-    - Art. 11
-  - norma_id: norm-es-2021-20113
-    articulos_destino:
-    - Art. 3
-    - Art. 12
-    - Art. 11
   - norma_id: norm-es-2019-317
-    articulos_destino:
-    - Art. 3
-    - Art. 12
-    - Art. 11
-  - norma_id: norm-es-2010-12201
     articulos_destino:
     - Art. 3
     - Art. 12
@@ -74,7 +59,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-can-res-boc-2019-069-48
   - norma_id: norm-es-2016-3229
@@ -88,7 +72,6 @@ fundamentos_derecho:
 - norma_id: norm-can-d-142-2018
 - norma_id: norm-can-o-2016-09-21-acreditacion-idiomas
 - norma_id: norm-can-res-boc-2019-069-48
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2016-3229
 - norma_id: norm-es-2021-20113
@@ -101,18 +84,18 @@ fundamentos_derecho:
 ## Preámbulo
 
 Primero.- Mediante la Resolución de la Dirección General de Formación Profesional y Educación de Adultos de 4 de mayo de 2016, se dictaron instrucciones para la organización y funcionamiento de los niveles básico, intermedio y avanzado de la enseñanza del idioma inglés a distancia para personas adultas That's English!
-Segundo.- El [Real Decreto 1041/2017](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1041_2017_exigencias_minimas_curriculo_basico_idiomas_regimen_especial.md), de 22 de diciembre, por el que se fijan las exigencias mínimas del nivel básico a efectos de certificación y se establecen el currículo básico de los niveles Intermedio B1, Intermedio B2, Avanzado C1 y Avanzado C2 de las enseñanzas de idiomas de régimen especial reguladas por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y las equivalencias entre las enseñanzas de idiomas de régimen especial reguladas en diversos planes de estudios y las de este real decreto, viene a desarrollar las modificaciones en materia de enseñanzas de idiomas de régimen especial introducidas por la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la mejora de la calidad educativa. Entre esas modificaciones se encuentra un nuevo anclaje de los diferentes niveles y la regulación básica para la obtención de la certificación oficial de los distintos niveles de idiomas. Posteriormente, mediante [Decreto 142/2018](./D142_2018_ordenacion_curriculo_ensenanzas_certificacion_idiomas_regimen_especial.md), de 8 de octubre, se establece la ordenación y el currículo de las enseñanzas y la certificación de idiomas de régimen especial para la Comunidad Autónoma de Canarias.
+Segundo.- El [Real Decreto 1041/2017](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1041_2017_exigencias_minimas_curriculo_basico_idiomas_regimen_especial.md), de 22 de diciembre, por el que se fijan las exigencias mínimas del nivel básico a efectos de certificación y se establecen el currículo básico de los niveles Intermedio B1, Intermedio B2, Avanzado C1 y Avanzado C2 de las enseñanzas de idiomas de régimen especial reguladas por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y las equivalencias entre las enseñanzas de idiomas de régimen especial reguladas en diversos planes de estudios y las de este real decreto, viene a desarrollar las modificaciones en materia de enseñanzas de idiomas de régimen especial introducidas por la Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa. Entre esas modificaciones se encuentra un nuevo anclaje de los diferentes niveles y la regulación básica para la obtención de la certificación oficial de los distintos niveles de idiomas. Posteriormente, mediante [Decreto 142/2018](./D142_2018_ordenacion_curriculo_ensenanzas_certificacion_idiomas_regimen_especial.md), de 8 de octubre, se establece la ordenación y el currículo de las enseñanzas y la certificación de idiomas de régimen especial para la Comunidad Autónoma de Canarias.
 Tercero.- En el marco de este nuevo ordenamiento resulta necesario proceder a la actualización de las instrucciones de organización y funcionamiento de la enseñanza del idioma inglés a distancia para personas adultas That's English!, recogiendo las novedades normativas que afectan a esta enseñanza. A los anteriores hechos les son de aplicación los siguientes FUNDAMENTOS DE DERECHO
-Primero.- La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, de Mejora de la Calidad Educativa, establece que las Página
+Primero.- La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por la Ley Orgánica 8/2013, de 9 de diciembre, de Mejora de la Calidad Educativa, establece que las Página
 
 enseñanzas de idiomas tienen por objeto capacitar al alumnado para el uso adecuado de los diferentes idiomas, fuera de las etapas ordinarias del sistema educativo, y se organizan en los niveles siguientes: básico, intermedio y avanzado.
 Segundo.- El [Real Decreto 1041/2017](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1041_2017_exigencias_minimas_curriculo_basico_idiomas_regimen_especial.md), de 22 de diciembre, por el que se fijan las exigencias mínimas del nivel básico a efectos de certificación, se establece el currículo básico de los niveles Intermedio B1, Intermedio B2, Avanzado C1, y Avanzado C2, de las Enseñanzas de idiomas de régimen especial reguladas por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y se establecen las equivalencias entre las enseñanzas de idiomas de régimen especial reguladas en diversos planes de estudios y las de este Real Decreto.
 Tercero.- El [Real Decreto 1/2019](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1_2019_establecen_principios_basicos_comunes_evaluacion_aplicables.md), de 11 de enero, por el que se establecen los principios básicos comunes de evaluación aplicables a las pruebas de certificación oficial de los niveles Intermedio B1, Intermedio B2, Avanzado C1, y Avanzado C2 de las enseñanzas de idiomas de régimen especial.
 Cuarto.- La [Ley 13/2003](../01_marco_normativo_general_y_organico/L13_2003_educacion_formacion_permanente_personas_adultas_canarias.md), de 4 de abril, de Educación y Formación Permanente de Personas Adultas de Canarias, en la que se fijan los principios y objetivos que han de regir la Educación de Personas Adultas en Canarias, en su artículo 3.c), postula que, en el ámbito de las enseñanzas formales, se deben "desarrollar ofertas formativas específicas en función de las necesidades e intereses de las personas adultas, estableciendo currículos, programaciones y organizaciones adaptadas a su especificidad, y desarrollando métodos y contextos eficaces de enseñanza y aprendizaje". En esta misma ley, en su artículo 12.c), se establecen como prioritarias las acciones encaminadas a la formación o cualificación en idiomas.
 Quinto.- El [Decreto 142/2018](./D142_2018_ordenacion_curriculo_ensenanzas_certificacion_idiomas_regimen_especial.md), de 8 de octubre, por el que se establece la ordenación y el currículo de las enseñanzas y la certificación de idiomas de régimen especial para la Comunidad Autónoma de Canarias.
-Sexto.- La [Resolución de 26 de marzo de 2019](R26_3_2019_determina_acceso_distintos_cursos_ensenanzas_idiomas.md), por la que se determina el acceso a los distintos cursos de enseñanzas de idiomas de régimen especial en aplicación de lo establecido en la [Orden de 21 de septiembre de 2016](R26_3_2019_determina_acceso_distintos_cursos_ensenanzas_idiomas.md), de esta Consejería, que regula el reconocimiento de la acreditación de la competencia lingüística conforme al Marco Común Europeo de Referencia para las Lenguas en la Comunidad Autónoma de Canarias. Por todo lo expuesto, y de conformidad con el artículo 11 l [Decreto.
+Sexto.- La [Resolución de 26 de marzo de 2019](./R26_3_2019_determina_acceso_distintos_cursos_ensenanzas_idiomas.md), por la que se determina el acceso a los distintos cursos de enseñanzas de idiomas de régimen especial en aplicación de lo establecido en la [Orden de 21 de septiembre de 2016](./O21_9_2016_reconocimiento_acreditacion_competencia_linguistica_mcerl_canarias.md), de esta Consejería, que regula el reconocimiento de la acreditación de la competencia lingüística conforme al Marco Común Europeo de Referencia para las Lenguas en la Comunidad Autónoma de Canarias. Por todo lo expuesto, y de conformidad con el artículo 11 l Decreto.
 
-135/2016](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md), de 10 de octubre, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación y Universidades, y se asignan competencias generales y específicas a la Dirección General de Formación Profesional y Educación de Adultos,
+135/2016, de 10 de octubre, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación y Universidades, y se asignan competencias generales y específicas a la Dirección General de Formación Profesional y Educación de Adultos,
 RESUELVO:
 Primero.- Dictar instrucciones, que figuran como anexo a la presente resolución, para la organización y el funcionamiento de los niveles básico, intermedio y avanzado de la enseñanza del idioma inglés a distancia para personas adultas That's English!, a partir del curso 2020-2021. Segundo.- Ordenar la publicación de la presente Resolución en el Boletín Oficial de Canarias, así como en la web de la Consejería de Educación, Universidades, Cultura y Deportes para su general conocimiento.
 Tercero.- Facultar a los equipos directivos de los centros de educación a distancia (CEAD) y los centros de educación de personas adultas (CEPA), para que arbitren el procedimiento más adecuado con el fin de que la presente resolución sea conocida y difundida entre los distintos sectores de la comunidad educativa.
@@ -373,44 +356,42 @@ Nivel Curso Diciembre Enero-febrero Mayo-junio Septiembre Básico A2 1.º Básic
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**Resolucion BOC 48**](./R26_3_2019_determina_acceso_distintos_cursos_ensenanzas_idiomas.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
-- **Fundamentado en**: [**BOE-A-2019-317**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1_2019_establecen_principios_basicos_comunes_evaluacion_aplicables.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **Decreto BOC 135/2016**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **Resolucion BOC 48**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2016-3229**
+- **Fundamentado en**: **BOE-A-2019-317**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**Resolucion BOC 48**](./R26_3_2019_determina_acceso_distintos_cursos_ensenanzas_idiomas.md)
-- [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
-- [**BOE-A-2019-317**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1_2019_establecen_principios_basicos_comunes_evaluacion_aplicables.md)
-- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **LO2_2006 Ley Organica de Educacion**
+- **Resolucion BOC 48**
+- **BOE-A-2016-3229**
+- **BOE-A-2019-317**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
+- **Decreto BOC 135/2016**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
+### Relaciones Directas
 - **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Desarrolla**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
 - **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 3, Art. 12, Art. 11)
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 3, Art. 12, Art. 11)
-- **Desarrolla**: [**BOE-A-2019-317**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1_2019_establecen_principios_basicos_comunes_evaluacion_aplicables.md) (Art. 3, Art. 12, Art. 11)
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 3, Art. 12, Art. 11)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 62)
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 62)
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 62)
+- **Desarrolla**: [**BOE-A-2019-317**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1_2019_establecen_principios_basicos_comunes_evaluacion_aplicables.md)
+- **Cita**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - **Fundamentado en**: [**Resolucion BOC 48**](./R26_3_2019_determina_acceso_distintos_cursos_ensenanzas_idiomas.md)
@@ -420,4 +401,24 @@ Nivel Curso Diciembre Enero-febrero Mayo-junio Septiembre Básico A2 1.º Básic
 - **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Cita a**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**Resolucion BOC 48**](./R26_3_2019_determina_acceso_distintos_cursos_ensenanzas_idiomas.md)
+- **Articulos**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- **Articulos**: [**BOE-A-2019-317**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1_2019_establecen_principios_basicos_comunes_evaluacion_aplicables.md)
+- **Articulos**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
+
+### Fundamentos de Derecho
+- [**L13_2003 Educacion de Personas Adultas de Canarias**](../01_marco_normativo_general_y_organico/L13_2003_educacion_formacion_permanente_personas_adultas_canarias.md)
+- [**D142_2018 Ordenacion y Curriculo de Idiomas de Regimen Especial**](./D142_2018_ordenacion_curriculo_ensenanzas_certificacion_idiomas_regimen_especial.md)
+- [**O21_9_2016 Reconocimiento Acreditacion Competencia Linguistica MCERL Canarias**](./O21_9_2016_reconocimiento_acreditacion_competencia_linguistica_mcerl_canarias.md)
+- [**Resolucion BOC 48**](./R26_3_2019_determina_acceso_distintos_cursos_ensenanzas_idiomas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**RD1041_2017 Curriculo Basico de Idiomas de Regimen Especial**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1041_2017_exigencias_minimas_curriculo_basico_idiomas_regimen_especial.md)
+- [**BOE-A-2019-317**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1_2019_establecen_principios_basicos_comunes_evaluacion_aplicables.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

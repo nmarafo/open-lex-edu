@@ -35,12 +35,10 @@ tags:
 relaciones:
   modifica:
   - norma_id: norm-mad-d-61-2022
-  - norma_id: norm-mad-d-65-2022
-  - norma_id: norm-mad-d-64-2022
   fundamentado_en:
   - norma_id: norm-es-lo-2-2006
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-d-52-2021
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-mad-l1-2022
@@ -48,7 +46,6 @@ fundamentos_derecho:
 - norma_id: norm-mad-d64-2022
 - norma_id: norm-mad-d65-2022
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 - norma_id: norm-es-2007-6115
@@ -68,7 +65,7 @@ de Gobierno, por el que se establecen para la Comunidad de Madrid la ordena-
 ción y el currículo de la Educación Secundaria Obligatoria, y el [Decreto 64/2022](./D64_2022_ordenacion_curriculo_bachillerato_madrid.md),
 de 20 de julio, del Consejo de Gobierno, por el que se establecen para la Comu-
 nidad de Madrid la ordenación y el currículo del Bachillerato.
-Tras la aprobación de la modificación de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de
+Tras la aprobación de la modificación de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de
 Educación (en adelante LOE) derivada de la Ley Orgánica 3/2020, de 29 de diciembre (en
 lo sucesivo LOMLOE), y de los reales decretos por los que se ordena y establecen las en-
 señanzas mínimas de los currículos de las etapas Educación Primaria, Educación Secunda-
@@ -326,3 +323,26 @@ EMILIO VICIANA DURO
 La Presidenta,
 ISABEL DÍAZ AYUSO
 (03/9.387/24)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Modifica**: [**D61_2022 Ordenacion y Curriculo Educacion Primaria Madrid**](./D61_2022_ordenacion_curriculo_educacion_primaria_madrid.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D52_2021 Procedimiento Elaboracion Disposiciones Normativas en Madrid**](../01_marco_normativo_general_y_organico/D52_2021_procedimiento_elaboracion_disposiciones_normativas_madrid.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [Ley 1/2022, de 10 de febrero, Maestra de Libertad de Elección Educativa de la Comunidad...](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md)
+- [**D61_2022 Ordenacion y Curriculo Educacion Primaria Madrid**](./D61_2022_ordenacion_curriculo_educacion_primaria_madrid.md)
+- [Decreto 64/2022, de 20 de julio, por el que se establece la ordenación y el currículo d...](./D64_2022_ordenacion_curriculo_bachillerato_madrid.md)
+- [Decreto 65/2022, de 20 de julio, por el que se establece la ordenación y el currículo d...](./D65_2022_ordenacion_curriculo_educacion_secundaria_obligatoria_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**BOE-A-2007-6115**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+- [**BOE-A-2013-12632**](../../../estatal/07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
+

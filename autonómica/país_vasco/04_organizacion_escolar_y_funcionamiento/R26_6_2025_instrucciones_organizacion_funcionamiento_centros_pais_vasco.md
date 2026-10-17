@@ -1,44 +1,46 @@
 ---
 id: norm-pva-r-2025-06-26-instrucciones-organizacion-centros
-codigo_sintetizado: "R26_06_2025 Instrucciones Organizacion Funcionamiento Centros Pais Vasco"
-titulo: "Resolución de 26 de junio de 2025, de la Viceconsejera de Educación, por la que se dictan instrucciones sobre la organización y el funcionamiento de los centros docentes públicos de Educación Infantil, Primaria, Secundaria Obligatoria y Bachillerato de la Comunidad Autónoma del País Vasco para el curso escolar 2025-2026."
-jurisdiccion: "País Vasco"
-ambito: "Autonómico"
-organo_emisor: "Departamento de Educación"
-tipo_disposicion: "Resolución"
-numero_disposicion: "s/n"
-fecha_disposicion: "2025-06-26"
-fecha_publicacion: "2025-07-03"
-boletin: "BOPV"
-numero_boletin: "128"
-estado: "Vigente"
-redaccion: "oficial"
-fuente_oficial: "https://www.euskadi.eus/bopv2/datos/2025/07/2503120a.pdf"
-
+codigo_sintetizado: R26_06_2025 Instrucciones Organizacion Funcionamiento Centros
+  Pais Vasco
+titulo: Resolución de 26 de junio de 2025, de la Viceconsejera de Educación, por la
+  que se dictan instrucciones sobre la organización y el funcionamiento de los centros
+  docentes públicos de Educación Infantil, Primaria, Secundaria Obligatoria y Bachillerato
+  de la Comunidad Autónoma del País Vasco para el curso escolar 2025-2026.
+jurisdiccion: País Vasco
+ambito: Autonómico
+organo_emisor: Departamento de Educación
+tipo_disposicion: Resolución
+numero_disposicion: s/n
+fecha_disposicion: '2025-06-26'
+fecha_publicacion: '2025-07-03'
+boletin: BOPV
+numero_boletin: '128'
+estado: Derogada
+redaccion: oficial
+fuente_oficial: https://www.euskadi.eus/bopv2/datos/2025/07/2503120a.pdf
 clasificacion:
-  categoria_canonica: "04_organizacion_escolar_y_funcionamiento"
-  subcategoria: "Organización y funcionamiento"
-
+  categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+  subcategoria: Organización y funcionamiento
 tags:
-  - organizacion-escolar
-  - funcionamiento-centros
-  - inicio-de-curso
-  - pais-vasco
-
+- organizacion-escolar
+- funcionamiento-centros
+- inicio-de-curso
+- pais-vasco
 relaciones:
-  desarrolla:
-    - norma_id: "norm-pva-o-2024-05-31-calendario-escolar"
-    - norma_id: "norm-pva-o-2008-07-23-jornada-horario-infantil-primaria"
   fundamentado_en:
-    - norma_id: "norm-pva-l-17-2023"
-    - norma_id: "norm-es-lo-2-2006"
+  - norma_id: norm-es-lo-2-2006
+  derogada_por:
+  - norm-pva-r21-7-2026-ip
+  - norm-pva-r21-7-2026-sec
+fundamentos_derecho:
+- norma_id: norm-pva-l17-2023
 ---
 
 # Resolución de 26 de junio de 2025, de la Viceconsejera de Educación, por la que se dictan instrucciones sobre la organización y el funcionamiento de los centros docentes públicos de Educación Infantil, Primaria, Secundaria Obligatoria y Bachillerato de la Comunidad Autónoma del País Vasco para el curso escolar 2025-2026.
 
 ## Preámbulo
 
-La Ley 17/2023, de 21 de diciembre, de Educación del País Vasco, establece el nuevo marco orientador del Servicio Vasco de Educación, profundizando en la autonomía de los centros docentes, la equidad, el plurilingüismo centrado en el euskera y la inclusión social y educativa. Al iniciarse cada curso académico resulta preceptivo fijar las instrucciones comunes que regulen el funcionamiento organizativo, administrativo y pedagógico de los centros docentes sostenidos con fondos públicos.
+La [Ley 17/2023](../01_marco_normativo_general_y_organico/L17_2023_educacion_pais_vasco.md), de 21 de diciembre, de Educación del País Vasco, establece el nuevo marco orientador del Servicio Vasco de Educación, profundizando en la autonomía de los centros docentes, la equidad, el plurilingüismo centrado en el euskera y la inclusión social y educativa. Al iniciarse cada curso académico resulta preceptivo fijar las instrucciones comunes que regulen el funcionamiento organizativo, administrativo y pedagógico de los centros docentes sostenidos con fondos públicos.
 
 Estas instrucciones ordenan la dedicación horaria del personal docente, la elaboración de la Programación General Anual (PGA), el calendario de evaluación y los criterios pedagógicos que guiarán la vida de los centros durante el curso escolar 2025-2026.
 
@@ -68,3 +70,13 @@ Por cuanto antecede, se resuelve:
 ## Disposición final única. Efectos
 
 La presente resolución surtirá efectos a partir del 1 de septiembre de 2025.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**L 17/2023**](../01_marco_normativo_general_y_organico/L17_2023_educacion_pais_vasco.md)

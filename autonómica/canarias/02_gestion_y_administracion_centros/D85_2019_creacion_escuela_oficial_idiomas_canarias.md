@@ -1,7 +1,8 @@
 ---
 id: norm-can-d-85-2019
 codigo_sintetizado: Decreto Creación EOI Canarias 2019
-titulo: Decreto 85/2019, de 22 de mayo, por el que se crea la Escuela Oficial de Idiomas de Santa Lucía y se modifica la red de centros.
+titulo: Decreto 85/2019, de 22 de mayo, por el que se crea la Escuela Oficial de Idiomas
+  de Santa Lucía y se modifica la red de centros.
 jurisdiccion: Canarias
 ambito: Autonómico
 organo_emisor: Consejería de Educación del Gobierno de Canarias
@@ -20,8 +21,14 @@ tags:
 - creacion-centros
 anexos_extraidos_pdf: true
 ocr_procesado: true
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-can-d-135-2016
+- norma_id: norm-can-d-81-2010
+- norma_id: norm-can-l-6-2014
 ---
-
 # Decreto 85/2019, de 22 de mayo, por el que se crea la Escuela Oficial de Idiomas de Santa Lucía y se modifica la red de centros.
 
 ## Preámbulo
@@ -33,7 +40,7 @@ III. Otras Resoluciones
 Consejería de Educación y Universidades
 2789 DECRETO 85/2019, de 22 de mayo, por el que se crea la Escuela Oficial de Idiomas 
 a Distancia de Canarias. 
-De conformidad con lo establecido en el artículo 108.4 y 5 de la Ley Orgánica 2/2006, 
+De conformidad con lo establecido en el artículo 108.4 y 5 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), 
 de 3 de mayo, de Educación (en adelante, LOE), la prestación del servicio público de la 
 educación se realizará a través de los centros públicos y privados concertados, los cuales 
 orientarán su actividad a la consecución de los principios y fines de la educación establecidos 
@@ -63,7 +70,7 @@ integrar en las escuelas oficiales de idiomas las enseñanzas de idiomas a dista
 su artículo 69.3 que corresponde a las Administraciones educativas organizar la oferta 
 pública de educación a distancia con el fin de dar una respuesta adecuada a la formación 
 permanente de las personas adultas.
-En tal sentido, la Ley 6/2014, de 25 de julio, Canaria de Educación no Universitaria, 
+En tal sentido, la [Ley 6/2014](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md), de 25 de julio, Canaria de Educación no Universitaria, 
 regula el sistema educativo canario y su evaluación, que garantiza, entre otros la prestación 
 de un servicio público esencial y prevé que la Consejería competente en materia de educación 
 programará la oferta educativa de las enseñanzas que en la legislación vigente se declaran 
@@ -85,7 +92,7 @@ educación y la movilidad.
 Por otro lado, es sabido que la condición de Canarias como territorio ultraperiférico 
 y fragmentado acarrea factores de desigualdad en todos los ámbitos y dificulta el acceso 
 a determinados bienes y servicios. Consciente de esta realidad y de la necesidad de 
-sobreponerse a estas limitaciones, la Ley 6/2014, de 25 de julio, Canaria de Educación no 
+sobreponerse a estas limitaciones, la [Ley 6/2014](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md), de 25 de julio, Canaria de Educación no 
 Universitaria, propone un sistema educativo flexible y abierto a las diferentes necesidades y 
 exigencias que la población y el territorio requieren y que se oriente hacia la mejora continua 
 y el aprendizaje permanente. Así, la citada norma introduce diversos artículos sobre el 
@@ -103,14 +110,14 @@ territorio canario a través de un centro que actúe y llegue a todo el Archipi�
 respuesta a las necesidades de aprendizaje de idiomas de amplios sectores de la población 
 canaria, que, por diversos motivos, no pueden seguir las enseñanzas de idiomas ofertadas en 
 modalidad presencial y semipresencial.
-De acuerdo con lo dispuesto en el artículo 17 de la Ley Orgánica 8/1985, de 3 de julio, 
+De acuerdo con lo dispuesto en el artículo 17 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, 
 reguladora del Derecho a la Educación, compete al Gobierno de Canarias la creación de 
 centros docentes públicos, correspondiendo al titular de la Consejería competente en materia 
 de educación, efectuar la oportuna propuesta, de conformidad con lo dispuesto en el artículo 
 6.d) del Reglamento Orgánico de la Consejería de Educación y Universidades, aprobado 
-por el Decreto 135/2016, de 10 de octubre, y el artículo 2 del Reglamento Orgánico de 
+por el [Decreto 135/2016](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md), de 10 de octubre, y el artículo 2 del Reglamento Orgánico de 
 los centros docentes públicos no universitarios de la Comunidad Autónoma de Canarias, 
-aprobado por el Decreto 81/2010, de 8 de julio.
+aprobado por el [Decreto 81/2010](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md), de 8 de julio.
 En su virtud, a propuesta de la Consejera de Educación y Universidades y previa 
 deliberación del Gobierno en su reunión del día 22 de mayo de 2019,
 https://sede.gobcan.es/boc
@@ -144,3 +151,15 @@ Fernando Clavijo Batlle.
 LA CONSEJERA DE EDUCACIÓN 
 Y UNIVERSIDADES,
  Soledad Monzón Cabrera.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
+- [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+

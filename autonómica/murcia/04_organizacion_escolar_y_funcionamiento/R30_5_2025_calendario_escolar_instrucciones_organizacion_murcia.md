@@ -1,36 +1,37 @@
 ---
 id: norm-mur-r-2025-05-30-calendario-instrucciones-curso
-codigo_sintetizado: "R30_05_2025 Calendario Escolar Instrucciones Organizacion Murcia"
-titulo: "Resolución de 30 de mayo de 2025, de la Dirección General de Centros Educativos e Infraestructuras, por la que se establece el período lectivo del curso escolar 2025-2026 y las instrucciones complementarias de funcionamiento en la Comunidad Autónoma de la Región de Murcia."
-jurisdiccion: "Región de Murcia"
-ambito: "Autonómico"
-organo_emisor: "Dirección General de Centros Educativos e Infraestructuras"
-tipo_disposicion: "Resolución"
-numero_disposicion: "s/n"
-fecha_disposicion: "2025-05-30"
-fecha_publicacion: "2025-06-06"
-boletin: "BORM"
-numero_boletin: "130"
-estado: "Vigente"
-redaccion: "oficial"
-fuente_oficial: "https://www.borm.es/#/home/anuncio/30-05-2025/3201"
-
+codigo_sintetizado: R30_05_2025 Calendario Escolar Instrucciones Organizacion Murcia
+titulo: Resolución de 30 de mayo de 2025, de la Dirección General de Centros Educativos
+  e Infraestructuras, por la que se establece el período lectivo del curso escolar
+  2025-2026 y las instrucciones complementarias de funcionamiento en la Comunidad
+  Autónoma de la Región de Murcia.
+jurisdiccion: Región de Murcia
+ambito: Autonómico
+organo_emisor: Dirección General de Centros Educativos e Infraestructuras
+tipo_disposicion: Resolución
+numero_disposicion: s/n
+fecha_disposicion: '2025-05-30'
+fecha_publicacion: '2025-06-06'
+boletin: BORM
+numero_boletin: '130'
+estado: Derogada
+redaccion: oficial
+fuente_oficial: https://www.borm.es/#/home/anuncio/30-05-2025/3201
 clasificacion:
-  categoria_canonica: "04_organizacion_escolar_y_funcionamiento"
-  subcategoria: "Calendario y organización"
-
+  categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+  subcategoria: Calendario y organización
 tags:
-  - calendario-escolar
-  - instrucciones-curso
-  - centros-educativos
-  - organizacion-escolar
-  - region-de-murcia
-
+- calendario-escolar
+- instrucciones-curso
+- centros-educativos
+- organizacion-escolar
+- region-de-murcia
 relaciones:
-  desarrolla:
-    - norma_id: "norm-mur-o-2023-02-15-calendario-horario-jornada"
   fundamentado_en:
-    - norma_id: "norm-es-lo-2-2006"
+  - norma_id: norm-es-lo-2-2006
+  derogada_por:
+  - norm-mur-r8-6-2026
+fundamentos_derecho: []
 ---
 
 # Resolución de 30 de mayo de 2025, de la Dirección General de Centros Educativos e Infraestructuras, por la que se establece el período lectivo del curso escolar 2025-2026 y las instrucciones complementarias de funcionamiento en la Comunidad Autónoma de la Región de Murcia.
@@ -67,3 +68,10 @@ La presente resolución establece las fechas de inicio, finalización y período
 ## Disposición final única. Eficacia
 
 La presente resolución surtirá efectos a partir del día siguiente al de su publicación en el Boletín Oficial de la Región de Murcia (BORM).
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)

@@ -36,50 +36,12 @@ relaciones:
   - norma_id: norm-es-2016-3229
     disposiciones_destino:
     - D. Final quinta
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - Art. 3
-    articulos_destino:
-    - Art. 17
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - Art. 3
-    articulos_destino:
-    - Art. 17
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - Art. 3
-    articulos_destino:
-    - Art. 17
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - Art. 5
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - Art. 5
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - Art. 5
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - D. Derogatoria única. Derogación normativa.
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - D. Derogatoria única. Derogación normativa.
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - D. Derogatoria única. Derogación normativa.
   cita:
   - norma_id: norm-es-l-39-2015
     articulos_origen:
     - Art. 6
     articulos_destino:
     - Art. 16
-  - norma_id: norm-es-l-39-2015
-    articulos_origen:
-    - Art. 6
-    articulos_destino:
-    - Art. 68
   - norma_id: norm-es-l-40-2015
     articulos_origen:
     - Art. 8
@@ -88,21 +50,7 @@ relaciones:
     seccion_destino: Sección 3
     articulos_destino:
     - Art. 22
-  - norma_id: norm-es-l-39-2015
-    articulos_origen:
-    - Art. 13
-    articulos_destino:
-    - Art. 3
-    - Art. 8
-    - Art. 123
-    - Art. 124
   fundamentado_en:
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final primera. Título competencial.
-    articulos_destino:
-    - Art. 149
-    - Art. 27
   - norma_id: norm-es-2010-12201
   - norma_id: norm-es-2016-3229
   - norma_id: norm-es-2021-20113
@@ -112,16 +60,14 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-lo-2-2006
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-l-40-2015
   - norma_id: norm-es-2016-3229
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2016-3229
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
@@ -138,7 +84,7 @@ Con carácter previo, el Ministerio de Educación, Cultura y Deporte y las Comun
 
 En el año 2010 se aprobó la Orden EDU/2058/2010, de 13 de julio que ha regulado desde entonces los Premios Nacionales de Bachillerato con el objetivo de incentivar y reconocer el esfuerzo y la dedicación de los alumnos que cursen estos estudios con una trayectoria académica cualificada.
 
-La introducción, más recientemente, de las modificaciones del currículo, la organización, los objetivos y programas del Bachillerato conforme al calendario establecido en la disposición final quinta de la [Ley Orgánica 8/2013](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la mejora de la calidad educativa, obligan ahora a modificar la regulación de los Premios Nacionales, por cuanto la estructura de las materias que se estudian en el primer y segundo cursos de Bachillerato ha cambiado sustancialmente y, por tanto, resulta necesario definir la plasmación de dichos cambios en las pruebas que se vayan a realizar a partir de este momento.
+La introducción, más recientemente, de las modificaciones del currículo, la organización, los objetivos y programas del Bachillerato conforme al calendario establecido en la disposición final quinta de la Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa, obligan ahora a modificar la regulación de los Premios Nacionales, por cuanto la estructura de las materias que se estudian en el primer y segundo cursos de Bachillerato ha cambiado sustancialmente y, por tanto, resulta necesario definir la plasmación de dichos cambios en las pruebas que se vayan a realizar a partir de este momento.
 
 Al mismo tiempo, se modifica el procedimiento anteriormente establecido de participación en los Premios Nacionales, en el sentido de que no se fija límite en el número de Premios Extraordinarios que puedan conceder las Administraciones educativas en su ámbito competencial, aunque se mantiene el número de posibles candidatos a los Premios Nacionales en atención al número de alumnos matriculados en cada una de dichas Administraciones educativas.
 
@@ -270,15 +216,46 @@ Madrid, 4 de mayo de 2018.–El Ministro de Educación, Cultura y Deporte, Íñi
 
 ### Relaciones Directas
 
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2016-3229**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamentado en**: **L40_2015 Regimen Juridico del Sector Publico**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+
+### Fundamentos de Derecho
+
+- **LO2_2006 Ley Organica de Educacion**
+- **L39_2015 Procedimiento Administrativo Comun**
+- **L40_2015 Regimen Juridico del Sector Publico**
+- **BOE-A-2016-3229**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](./LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Modifica**: [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- **Cita**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Cita**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
 - **Fundamentado en**: [**BOE-A-2010-12201**](./LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
 - **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentos derecho**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Articulos**: [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- **Articulos**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](./LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 
 ### Fundamentos de Derecho
-
 - [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
@@ -286,32 +263,3 @@ Madrid, 4 de mayo de 2018.–El Ministro de Educación, Cultura y Deporte, Íñi
 - [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - [**BOE-A-2010-12201**](./LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 
----
-
-## Relaciones Normativas y Fundamentos de Derecho
-
-### Estructura y Concordancias Granulares
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 89)
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 89)
-- **Modifica**: [**BOE-A-2010-12201**](./LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 89)
-- **Modifica**: [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md) (D. Final quinta)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 17) desde *(Art. 3)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 17) desde *(Art. 3)*
-- **Modifica**: [**BOE-A-2010-12201**](./LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 17) desde *(Art. 3)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Art. 5)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Art. 5)*
-- **Modifica**: [**BOE-A-2010-12201**](./LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Art. 5)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(D. Derogatoria única. Derogación normativa.)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(D. Derogatoria única. Derogación normativa.)*
-- **Modifica**: [**BOE-A-2010-12201**](./LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(D. Derogatoria única. Derogación normativa.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, Art. 27) desde *(D. Final primera. Título competencial.)*
-- **Fundamentado en**: [**BOE-A-2010-12201**](./LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 16) desde *(Art. 6)*
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 68) desde *(Art. 6)*
-- **Cita a**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Título PRELIMINAR, Capítulo II, Sección 3, Art. 22) desde *(Art. 8)*
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 3, Art. 8, Art. 123, Art. 124) desde *(Art. 13)*

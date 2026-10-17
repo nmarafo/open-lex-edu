@@ -26,8 +26,9 @@ tags:
 - primer_ciclo_infantil
 - escuelas_infantiles
 - madrid
+relaciones: {}
+fundamentos_derecho: []
 ---
-
 # Resolución de 11 de febrero de 2026, del Director General de Educación Infantil, Primaria y Especial, por la que se anuncia la fecha, hora y lugar para la celebración del sorteo público previsto para resolver posibles casos de empate en los procesos de admisión de alumnos en centros sostenidos con fondos públicos de la Comunidad de Madrid para el curso 2026-2027
 
 ## Preámbulo
@@ -53,7 +54,7 @@ sorteo el 8 de abril de 2026 de forma pública y en lugar y horario previamente 
 A fin de facilitar el desarrollo del citado sorteo público,
 RESUELVO:
 
-#### Artículo . Primero
+Primero
 
 El sorteo, que tendrá carácter único y común para ambos procesos de admisión, tendrá
 lugar en la sala de reuniones ubicada en la planta baja de la Consejería de Educación, Cien-

@@ -1,43 +1,44 @@
 ---
 id: norm-nav-r-2026-08-26-fase-practicas
-codigo_sintetizado: "R26_08_2026 Regulacion Fase Practicas Cuerpos Docentes Navarra"
-titulo: "Resolución 450/2026, de 26 de agosto, de la Directora del Servicio de Selección y Provisión de Personal Docente, por la que se regula la fase de prácticas de las personas aspirantes seleccionadas en los procedimientos selectivos de ingreso al cuerpo de maestros y cuerpos de secundaria en la Comunidad Foral de Navarra."
-jurisdiccion: "Comunidad Foral de Navarra"
-ambito: "Autonómico"
-organo_emisor: "Departamento de Educación"
-tipo_disposicion: "Resolución"
-numero_disposicion: "450/2026"
-fecha_disposicion: "2026-08-26"
-fecha_publicacion: "2026-09-02"
-boletin: "BON"
-numero_boletin: "178"
-estado: "Vigente"
-redaccion: "oficial"
-fuente_oficial: "https://bon.navarra.es/es/anuncio/-/texto/2026/178/22"
-
+codigo_sintetizado: R26_08_2026 Regulacion Fase Practicas Cuerpos Docentes Navarra
+titulo: Resolución 450/2026, de 26 de agosto, de la Directora del Servicio de Selección
+  y Provisión de Personal Docente, por la que se regula la fase de prácticas de las
+  personas aspirantes seleccionadas en los procedimientos selectivos de ingreso al
+  cuerpo de maestros y cuerpos de secundaria en la Comunidad Foral de Navarra.
+jurisdiccion: Comunidad Foral de Navarra
+ambito: Autonómico
+organo_emisor: Departamento de Educación
+tipo_disposicion: Resolución
+numero_disposicion: 450/2026
+fecha_disposicion: '2026-08-26'
+fecha_publicacion: '2026-09-02'
+boletin: BON
+numero_boletin: '178'
+estado: Vigente
+redaccion: oficial
+fuente_oficial: https://bon.navarra.es/es/anuncio/-/texto/2026/178/22
 clasificacion:
-  categoria_canonica: "08_personal_docente"
-  subcategoria: "Selección e ingreso"
-
+  categoria_canonica: 08_personal_docente
+  subcategoria: Selección e ingreso
 tags:
-  - fase-de-practicas
-  - oposiciones
-  - profesorado
-  - evaluacion-docente
-  - comunidad-foral-de-navarra
-
+- fase-de-practicas
+- oposiciones
+- profesorado
+- evaluacion-docente
+- comunidad-foral-de-navarra
 relaciones:
   desarrolla:
-    - norma_id: "norm-es-rd-276-2007"
+  - norma_id: norm-es-rd-276-2007
   fundamentado_en:
-    - norma_id: "norm-es-lo-2-2006"
+  - norma_id: norm-es-lo-2-2006
+fundamentos_derecho:
+- norma_id: norm-es-rd-276-2007
 ---
-
 # Resolución 450/2026, de 26 de agosto, de la Directora del Servicio de Selección y Provisión de Personal Docente, por la que se regula la fase de prácticas de las personas aspirantes seleccionadas en los procedimientos selectivos de ingreso al cuerpo de maestros y cuerpos de secundaria en la Comunidad Foral de Navarra.
 
 ## Preámbulo
 
-Concluidas las fases de concurso-oposición de los procedimientos selectivos convocados por el Departamento de Educación del Gobierno de Navarra, es preceptivo regular el desarrollo de la fase de prácticas de los aspirantes seleccionados, conforme al Real Decreto 276/2007, de 23 de febrero.
+Concluidas las fases de concurso-oposición de los procedimientos selectivos convocados por el Departamento de Educación del Gobierno de Navarra, es preceptivo regular el desarrollo de la fase de prácticas de los aspirantes seleccionados, conforme al [Real Decreto 276/2007](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md), de 23 de febrero.
 
 La fase de prácticas constituye una etapa fundamental para comprobar la idoneidad y capacitación didáctica de los aspirantes en los centros docentes públicos navarros.
 
@@ -69,3 +70,15 @@ Las personas seleccionadas serán nombradas funcionarias en prácticas mediante 
 ## Disposición final única. Aplicación
 
 La presente resolución surtirá efectos a partir del día siguiente al de su publicación en el Boletín Oficial de Navarra (BON).
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+

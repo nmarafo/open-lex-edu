@@ -23,9 +23,8 @@ tags:
 - comision-absentismo
 relaciones:
   fundamentado_en:
-  - norm-can-d-174-2018
-  - norm-can-l-6-2014
-  - norm-es-lo-2-2006
+  - norma_id: norm-can-l-6-2014
+  - norma_id: norm-es-lo-2-2006
 fuente_pdf_oficial: https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/_galerias/descargas/normativa-internas/resolucion_absentismo_abandono_escolar_temprano_19.pdf
 fundamentos_derecho:
 - norma_id: norm-can-d-135-2016
@@ -37,6 +36,8 @@ fundamentos_derecho:
 - norma_id: norm-es-l-40-2015
 - norma_id: norm-es-1985-5392
 - norma_id: norm-es-lo-3-2018
+- norma_id: norm-can-o-20-6-2017
+- norma_id: norm-can-o-27-8-2018
 ---
 # Resolución n.º 2/2019, de 23 de enero, del Viceconsejero de Educación y Universidades, por la que se dictan instrucciones sobre prevención, intervención y seguimiento del absentismo escolar y del abandono escolar temprano en los centros educativos de la Comunidad Autónoma de Canarias.
 
@@ -94,9 +95,9 @@ de asistencia del alumnado.
 Sexto.-  Respecto de la Enseñanza de Educación de Personas Adultas, debe recordarse la preexistencia 
 de un marco regulador acerca de la prevención del abandono escolar y del absentismo que vienen  
 aplicando los Centros de Educación a Distancia y los Centros de Educación de Personas Adultas,  
-respectivamente, conformado por la Orden de 27 de agosto de 2018, por la que se establecen las normas 
+respectivamente, conformado por la [Orden de 27 de agosto de 2018](../04_organizacion_escolar_y_funcionamiento/O27_8_2018_normas_organizacion_funcionamiento_centros_educacion_distancia_canarias.md), por la que se establecen las normas 
 de organización y funcionamiento de los centros de educación a distancia en el ámbito de la Comunidad 
-Autónoma de Canarias  (BOC nº171, de 4 de septiembre) y la  Orden de 20 de junio de 2017, de la  
+Autónoma de Canarias  (BOC nº171, de 4 de septiembre) y la  [Orden de 20 de junio de 2017](../04_organizacion_escolar_y_funcionamiento/O20_6_2017_normas_organizacion_funcionamiento_centros_educacion_personas_adultas.md), de la  
 Consejería de Educación y Universidades, por la que se establecen las normas de organización y  
 funcionamiento de los Centros de Educación de Personas Adultas en la Comunidad Autónoma de  
 Canarias (BOC nº122, de 27 de junio).
@@ -319,7 +320,7 @@ QUE  SE  DICTAN  INSTRUCCIONES  SOBRE  PREVENCIÓN,  INTERVENCIÓN  Y
 SEGUIMIENTO  DEL  ABSENTISMO  ESCOLAR  Y  DEL  ABANDONO  ESCOLAR 
 TEMPRANO EN LOS CENTROS EDUCATIVOS DE LA COMUNIDAD AUTÓNOMA DE 
 CANARIAS.
-Educación de Personas Adultas de conformidad con lo previsto en la Orden de 27 de agosto de 2018,  
+Educación de Personas Adultas de conformidad con lo previsto en la [Orden de 27 de agosto de 2018](../04_organizacion_escolar_y_funcionamiento/O27_8_2018_normas_organizacion_funcionamiento_centros_educacion_distancia_canarias.md),  
 por la que se establecen las normas de organización y funcionamiento de los centros de educación a  
 distancia en el ámbito de la Comunidad Autónoma de Canarias, aplicando las presentes instrucciones en 
 aquellos aspectos que no dispongan de previsión expresa, siempre que resulten compatibles con su  
@@ -327,7 +328,7 @@ naturaleza.
 2) Educación de personas adultas en los Centros de Educación de Personas Adultas (CEPA). Los 
 Centros de Educación de Personas Adultas realizarán un control de absentismo respecto de la Enseñanza 
 de Educación de Personas Adultas  y adoptarán medidas en evitación del abandono de acuerdo con la  
-Orden de 20 de junio de 2017, de la Consejería de Educación y Universidades, por la que se establecen 
+[Orden de 20 de junio de 2017](../04_organizacion_escolar_y_funcionamiento/O20_6_2017_normas_organizacion_funcionamiento_centros_educacion_personas_adultas.md), de la Consejería de Educación y Universidades, por la que se establecen 
 las normas de organización y funcionamiento de los Centros de Educación de Personas Adultas en la  
 Comunidad Autónoma de Canarias, aplicando las presentes instrucciones en aquellos aspectos que no  
 contengan regulación específica, y que resulten compatibles con su naturaleza.
@@ -347,3 +348,25 @@ Las presentes instrucciones tendrán efectos desde la fecha de su publicación e
 Consejería de Educación y Universidades.
 DAVID PEREZ-DIONIS CHINEA - VICECONSEJERO EDUCACIÓN Y UNIVERSIDADES Fecha: 23/01/2019 - 09:59:33
 autenticidad de esta copia, mediante el número de documento electrónico siguiente:
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
+- [**L1_1997 Ley de Atencion Integral a los Menores de Canarias**](../01_marco_normativo_general_y_organico/L1_1997_atencion_integral_menores.md)
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- [**D174_2018 Reglamento Absentismo Escolar y Abandono Temprano Canarias**](./D174_2018_reglamento_prevencion_intervencion_seguimiento_absentismo_abandono_escolar_canarias.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**BOE-A-1985-5392**](../../../estatal/02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**O20/06/2017**](../04_organizacion_escolar_y_funcionamiento/O20_6_2017_normas_organizacion_funcionamiento_centros_educacion_personas_adultas.md)
+- [**O27/08/2018**](../04_organizacion_escolar_y_funcionamiento/O27_8_2018_normas_organizacion_funcionamiento_centros_educacion_distancia_canarias.md)
+

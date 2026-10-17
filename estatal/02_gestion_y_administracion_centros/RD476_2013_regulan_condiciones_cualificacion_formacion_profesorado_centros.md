@@ -47,21 +47,6 @@ relaciones:
   - norma_id: norm-es-2010-12201
     articulos_origen:
     - Art. 1
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - Art. 8
-    articulos_destino:
-    - Art. 18
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - Art. 8
-    articulos_destino:
-    - Art. 18
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - Art. 8
-    articulos_destino:
-    - Art. 18
   - norma_id: norm-es-rd-276-2007
     articulos_origen:
     - Art. 8
@@ -72,15 +57,6 @@ relaciones:
     - Art. 8
     articulos_destino:
     - Art. 18
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - D. Adicional cuarta. Enseñanza de Lengua Extranjera en Educación Primaria por.
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - D. Adicional cuarta. Enseñanza de Lengua Extranjera en Educación Primaria por.
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - D. Adicional cuarta. Enseñanza de Lengua Extranjera en Educación Primaria por.
   fundamentado_en:
   - norma_id: norm-es-lo-2-2006
     articulos_origen:
@@ -106,12 +82,6 @@ relaciones:
     articulos_destino:
     - Art. 54
     - Art. 7
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final primera. Título competencial y carácter básico.
-    articulos_destino:
-    - Art. 149
-    - Art. 27
   - norma_id: norm-es-2007-5478
   - norma_id: norm-es-ce-1978
   - norma_id: norm-es-rd-132-2010
@@ -121,7 +91,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-lo-2-2006
   articulos:
-  - norma_id: '27'
   - norma_id: norm-es-2001-7022
   - norma_id: norm-es-rd-132-2010
   - norma_id: norm-es-2021-20113
@@ -129,7 +98,6 @@ relaciones:
   - norma_id: norm-es-2007-5478
   - norma_id: norm-es-rd-276-2007
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2001-7022
 - norma_id: norm-es-2021-20113
@@ -147,7 +115,7 @@ DISPONGO:
 
 #### Artículo 1. Objeto del real decreto.
 
-El presente real decreto tiene por objeto regular las condiciones de cualificación y formación que deben poseer los Maestros de los centros privados de Educación Infantil y de Educación Primaria, para impartir las enseñanzas establecidas en la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+El presente real decreto tiene por objeto regular las condiciones de cualificación y formación que deben poseer los Maestros de los centros privados de Educación Infantil y de Educación Primaria, para impartir las enseñanzas establecidas en la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 #### Artículo 2. Educación Infantil.
 
@@ -177,7 +145,7 @@ título de Maestro especialista en Música, Educación Física o Lengua Extranje
 
 2. Los Maestros a los que se refiere el apartado anterior que carezcan de la mención cualificadora, requisitos o especialidad indicada, podrán impartir las enseñanzas de Música, de Educación Física o de Lengua Extranjera en centros docentes privados de Educación Primaria, siempre que estén en posesión de alguno de los siguientes requisitos:
 a) Enseñanzas de Música:
-1.º Título Superior de Música relativo a las enseñanzas artísticas superiores a que se refiere el artículo 54 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación. 2.º Licenciado en Musicología o en Historia y Ciencia de la Música. 3.º Título Superior de Música de la [Ley Orgánica 1/1990](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, o titulaciones declaradas equivalentes a efectos de docencia. 4.º Título Profesional de Música de la [Ley Orgánica 1/1990](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, o de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo. 5.º Diploma elemental o haber cursado las enseñanzas de Solfeo y Teoría de la Música, Conjunto Coral e Instrumento correspondientes al grado elemental conforme al Decreto 2618/1966, de 10 de septiembre. 6.º Haber superado los cursos de la especialidad de Música, según lo establecido en el artículo 7 l presente real decreto.
+1.º Título Superior de Música relativo a las enseñanzas artísticas superiores a que se refiere el artículo 54 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. 2.º Licenciado en Musicología o en Historia y Ciencia de la Música. 3.º Título Superior de Música de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, o titulaciones declaradas equivalentes a efectos de docencia. 4.º Título Profesional de Música de la Ley Orgánica 1/1990, de 3 de octubre, o de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo. 5.º Diploma elemental o haber cursado las enseñanzas de Solfeo y Teoría de la Música, Conjunto Coral e Instrumento correspondientes al grado elemental conforme al Decreto 2618/1966, de 10 de septiembre. 6.º Haber superado los cursos de la especialidad de Música, según lo establecido en el artículo 7 l presente real decreto.
 
 7.º Haber superado la fase de oposición de la especialidad de Música según lo establecido en el artículo 8 de este real decreto.
 b) Enseñanzas de Educación Física:
@@ -210,7 +178,7 @@ Este requisito se entenderá cumplido al haber superado los cursos de especialid
 
 #### Artículo 8. Requisito de haber superado la fase de oposición de la especialidad correspondiente.
 
-Dicho requisito se refiere a la superación de la fase de oposición de la especialidad correspondiente, a la que hacen referencia los artículos 18 y siguientes del Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, aprobado por el [Real Decreto 276/2007](../08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md), de 23 de febrero, y será de aplicación a partir de la fecha de entrada en vigor del presente real decreto.
+Dicho requisito se refiere a la superación de la fase de oposición de la especialidad correspondiente, a la que hacen referencia los artículos 18 y siguientes del Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, aprobado por el [Real Decreto 276/2007](../08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md), de 23 de febrero, y será de aplicación a partir de la fecha de entrada en vigor del presente real decreto.
 
 #### Disposición adicional primera. Prórroga de la actividad docente.
 
@@ -228,7 +196,7 @@ en Educación Primaria. Las Administraciones educativas regularán los requisito
 
 Profesorado de Educación Secundaria. El profesorado que reúna los requisitos para impartir docencia de lenguas extranjeras en la Educación Secundaria Obligatoria o Bachillerato podrá excepcionalmente y por un tiempo limitado, impartir enseñanzas de las lenguas extranjeras respectivas en la etapa de Educación Primaria, por extensión y analogía con lo dispuesto en la disposición adicional
 
-#### Séptima. de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+#### Séptima. de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
 
 A estos efectos, las Administraciones educativas deberán fijar en su ámbito de gestión, el tiempo máximo durante el que este profesorado podrá impartir docencia en Educación Primaria.
 
@@ -260,25 +228,34 @@ El presente real decreto entrará en vigor el día siguiente al de su publicaci�
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 54, Art. 7) desde *(Art. 5)*
-- **Fundamentado en**: [**BOE-A-2001-7022**](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) (Art. 54, Art. 7) desde *(Art. 5)*
-- **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 54, Art. 7) desde *(Art. 5)*
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 54, Art. 7) desde *(Art. 5)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, Art. 27) desde *(D. Final primera. Título competencial y carácter básico.)*
+### Relaciones Directas
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- **Cita**: [**BOE-A-2007-5478**](../08_personal_docente/RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**BOE-A-2001-7022**](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**BOE-A-2007-5478**](../08_personal_docente/RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
 - **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
 - **Fundamentado en**: [**RD132_2010 Requisitos Minimos de Centros Docentes**](./RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
 - **Fundamentado en**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Art. 1)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Art. 1)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Art. 1)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 18) desde *(Art. 8)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 18) desde *(Art. 8)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 18) desde *(Art. 8)*
-- **Cita a**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md) (Art. 18) desde *(Art. 8)*
-- **Cita a**: [**BOE-A-2007-5478**](../08_personal_docente/RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md) (Art. 18) desde *(Art. 8)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(D. Adicional cuarta. Enseñanza de Lengua Extranjera en Educación Primaria por.)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(D. Adicional cuarta. Enseñanza de Lengua Extranjera en Educación Primaria por.)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(D. Adicional cuarta. Enseñanza de Lengua Extranjera en Educación Primaria por.)*
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentos derecho**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**BOE-A-2001-7022**](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Articulos**: [**RD132_2010 Requisitos Minimos de Centros Docentes**](./RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
+- **Articulos**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**BOE-A-2007-5478**](../08_personal_docente/RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
+- **Articulos**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2001-7022**](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- [**BOE-A-2007-5478**](../08_personal_docente/RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
+

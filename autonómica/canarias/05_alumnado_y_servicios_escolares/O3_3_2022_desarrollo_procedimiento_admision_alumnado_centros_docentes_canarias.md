@@ -31,18 +31,17 @@ tags:
 - canarias
 relaciones:
   desarrolla:
-  - norm-can-d-9-2022
+  - norma_id: norm-can-d-9-2022
   fundamentado_en:
-  - norm-can-d-9-2022
-  - norm-es-lo-2-2006
-  - norm-can-l-6-2014
+  - norma_id: norm-can-d-9-2022
+  - norma_id: norm-es-lo-2-2006
+  - norma_id: norm-can-l-6-2014
 fundamentos_derecho:
 - norma_id: norm-can-l-6-2014
 - norma_id: norm-can-d-9-2022
-- norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-es-l-39-2015
 ---
-# Orden de 3 de marzo de 2022, por la que se desarrolla el [Decreto 9/2022](./D9_2022_regula_admision_alumnado_centros_docentes_publicos.md), de 20 de enero, que regula la admisión del alumnado en centros docentes que oferten enseñanzas no universitarias sostenidas con fondos públicos en la Comunidad Autónoma de Canarias.
+# Orden de 3 de marzo de 2022, por la que se desarrolla el Decreto 9/2022, de 20 de enero, que regula la admisión del alumnado en centros docentes que oferten enseñanzas no universitarias sostenidas con fondos públicos en la Comunidad Autónoma de Canarias.
 
 ## Preámbulo
 
@@ -85,7 +84,7 @@ Común de las Administraciones Públicas, siendo el instrumento más adecuado pa
 cumplimiento de sus fines, puesto que se hace necesario un desarrollo normativo del citado 
 [Decreto 9/2022](./D9_2022_regula_admision_alumnado_centros_docentes_publicos.md), de 20 de enero.
 Por todo ello, y de acuerdo con las competencias que me atribuye el artículo 32.c) de la 
-[Ley 1/1983](../../madrid/01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md), de 14 de abril, del Gobierno y de la Administración Pública de la Comunidad 
+Ley 1/1983, de 14 de abril, del Gobierno y de la Administración Pública de la Comunidad 
 Autónoma de Canarias, y el artículo 6 del Reglamento Orgánico de la Consejería de 
 Educación, Universidades, Cultura y Deportes, aprobado por el Decreto 7/2021, de 18 de 
 
@@ -501,7 +500,14 @@ Manuela de Armas Rodríguez.
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**Decreto 9/2022 Admisión del Alumnado en Canarias**](D9_2022_regula_admision_alumnado_centros_docentes_publicos.md)
-- **Fundamentado en**: [**LO2_2006 Ley Orgánica de Educación**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**Ley 6/2014, de 25 de julio, Canaria de Educación no Universitaria**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+### Relaciones Directas
+- **Desarrolla**: [**D9_2022 Admision del Alumnado en Canarias**](./D9_2022_regula_admision_alumnado_centros_docentes_publicos.md)
+- **Fundamentado en**: [**D9_2022 Admision del Alumnado en Canarias**](./D9_2022_regula_admision_alumnado_centros_docentes_publicos.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+
+### Fundamentos de Derecho
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**D9_2022 Admision del Alumnado en Canarias**](./D9_2022_regula_admision_alumnado_centros_docentes_publicos.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+

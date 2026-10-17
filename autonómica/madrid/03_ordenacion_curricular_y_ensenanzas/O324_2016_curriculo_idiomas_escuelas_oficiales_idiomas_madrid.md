@@ -27,11 +27,11 @@ tags:
 - profesorado
 - madrid
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-mad-l12-1999-creacion-consejo-escolar-comunidad-madrid
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-mad-l12-1999-creacion-consejo-escolar-comunidad-madrid
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+relaciones: {}
 ---
 # Orden 324/2016, de 12 de febrero, del Consejero de Educación, Juventud y Deporte, por la que se establece la organización, implantación y currículo de los cursos de idiomas de nivel C1 y se regula, con carácter experimental, la prueba de certificación de los mismos
 
@@ -44,7 +44,7 @@ ORDEN 324/2016, de 12 de febrero, del Consejero de Educación, Juventud y
 Deporte, por la que se establece la organización, implantación y currículo de los
 cursos de idiomas de nivel C1 y se regula, con carácter experimental, la prueba
 de certificación de los mismos.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, modificada por la Ley Orgáni-
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por la Ley Orgáni-
 ca 8/2013, de 9 de diciembre, para la mejora de la calidad educativa, establece en su artícu-
 lo 60.4 que, de acuerdo con lo que establezcan las Administraciones Educativas, las Escue-
 las Oficiales de Idiomas podrán impartir cursos para la actualización de conocimientos de
@@ -65,7 +65,7 @@ cionamiento de competencias en idiomas, incluyendo los niveles C1 y C2, acredita
 mente algunas destrezas.
 Además, la Orden 3661/2007, de 6 de julio, de la Consejera de Educación, por la que
 se regula para la Comunidad de Madrid la implantación y la organización de las enseñan-
-zas de idiomas de régimen especial derivadas de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de
+zas de idiomas de régimen especial derivadas de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de
 Educación, establece en el punto 7 de su artículo décimo que la Dirección General compe-
 tente regulará las acreditaciones y certificaciones a las que conduzcan los cursos para el per-
 feccionamiento de la competencia en idiomas.
@@ -102,7 +102,7 @@ buidas en el Decreto 198/2015, de 4 de agosto, del Consejo de Gobierno, por el q
 tablece la estructura orgánica de la Consejería de Educación, Juventud y Deporte,
 DISPONGO:
 
-#### Artículo . #### Artículo . #### Capítulo I
+#### Capítulo I
 
 Organización, implantación y currículo de los cursos de idiomas de nivel C1
 
@@ -148,7 +148,7 @@ sejo de Gobierno, por el que se establece el currículo del nivel avanzado de la
 de las Escuelas Oficiales de Idiomas de la Comunidad de Madrid, o el certificado de aptitud
 referido como equivalente en el Anexo III del Real Decreto 1629/2006, de 29 de diciembre,
 por el que se fijan los aspectos básicos del currículo de las enseñanzas de idiomas de régi-
-men especial reguladas por la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+men especial reguladas por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 2.
 Asimismo, se podrá acceder mediante una prueba que garantice el nivel de com-
 petencia comunicativa del alumno para la realización del curso. El departamento didáctico
@@ -415,7 +415,7 @@ demnización por las actividades realizadas.
 En lo referente a la obtención de los datos personales de los aspirantes y a la seguridad
 y confidencialidad de estos, se estará a lo dispuesto en la legislación vigente en materia de
 protección de datos de carácter personal y, en todo caso, a lo establecido en la disposición
-adicional vigésima tercera de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+adicional vigésima tercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 #### Disposición FINAL PRIMERA. Calendario de aplicación
 
@@ -1204,3 +1204,14 @@ Fdo.:
 (3) APTO, NO APTO (Consignar en negrita y mayúsculas).
 (4) Lugar y fecha de realización
 (03/5.893/16)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**Ley De Creacion Del Consejo Escolar De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L12_1999_creacion_consejo_escolar_comunidad_madrid.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

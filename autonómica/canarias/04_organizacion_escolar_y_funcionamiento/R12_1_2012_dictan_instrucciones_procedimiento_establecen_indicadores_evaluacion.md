@@ -71,15 +71,6 @@ relaciones:
     - Art. 21
     disposiciones_destino:
     - D. Final Primera
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final única. La presente Resolución entrará en vigor al día siguiente de
-      su publicación en el Boletín Oficial de Canarias.
-    titulo_destino: Título II
-    capitulo_destino: Capítulo II
-    articulos_destino:
-    - Art. 28
-    - Art. 29
   fundamentado_en:
   - norma_id: norm-can-d-212-1991
     articulos_destino:
@@ -97,14 +88,6 @@ relaciones:
     - Art. 19
     disposiciones_destino:
     - D. Transitoria Primera
-  - norma_id: norm-can-d-212-1991
-    articulos_origen:
-    - D. Final única. La presente Resolución entrará en vigor al día siguiente de
-      su publicación en el Boletín Oficial de Canarias.
-    articulos_destino:
-    - Art. 24
-    - Art. 114
-    - Art. 115
   - norma_id: norm-can-d-106-2009
   - norma_id: norm-can-l-6-2014
   - norma_id: norm-es-2010-12201
@@ -145,7 +128,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-can-d-106-2009
   - norma_id: norm-es-2021-20113
@@ -155,20 +137,20 @@ fuente_juriscan: http://www.gobiernodecanarias.org/juriscan/ficha.jsp?id=66772
 fundamentos_derecho:
 - norma_id: norm-can-d-212-1991
 - norma_id: norm-can-d-106-2009
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+- norma_id: norm-can-o-23-12-2009
 ---
 # Resolución de 12 de enero de 2012, por la que se dictan instrucciones de procedimiento y se establecen los indicadores para la evaluación de la función directiva desempeñada por las directoras y directores al finalizar el mandato en los centros públicos de enseñanzas no universitarias de la Comunidad Autónoma de Canarias (BOC n.º 15, de 23 de enero).
 
 ## Preámbulo
 
-Consejería de Educación, Universidades y Sostenibilidad 333 Dirección General de Personal.- Resolución de 12 de enero de 2012, por la que se dictan instrucciones de procedimiento y se establecen los indicadores para la evaluación de la función directiva desempeñada por las directoras y directores al finalizar el mandato en los centros públicos de enseñanzas no universitarias de la Comunidad Autónoma de Canarias. Como desarrollo de la Orden de 23 de diciembre de 2009, de la anteriormente denominada Consejería de Educación, Universidades, Cultura y Deportes por la que se determinan los procedimientos para la selección, evaluación y renovación de los nombramientos de las direcciones de los centros docentes públicos de enseñanzas no universitarias de la Comunidad Autónoma de Canarias (BOC nº 2, de 5.1.10), se hace necesario desarrollar un nuevo procedimiento de evaluación de la función directiva que garantice los principios de celeridad y eficacia y se ajuste en sus plazos a los calendarios de trabajo de los centros docentes a fin de garantizar la optimización de recursos. A la vista de ello, se considera necesario dictar una nueva resolución de desarrollo para la evaluación de la función directiva, teniendo en cuenta los siguientes, ANTECEDENTES DE HECHO Único.- La Orden de 23 de diciembre de 2009, de la anteriormente denominada Consejería de Educación, Universidades, Cultura y Deportes por la que se determinan los procedimientos para la selección, evaluación y renovación de los nombramientos de las direcciones de los centros docentes públicos de enseñanzas no universitarias de la Comunidad Autónoma de Canarias (BOC nº 2, de 5.1.10) desarrolla en su capítulo II la evaluación y renovación de los nombramientos de directores y directoras, indicando en el artículo 18.2 que la Dirección General de Personal hará públicos los indicadores que constituyan la referencia de los procesos de evaluación, y en su artículo 19, establece la composición y funciones de la Comisión de Evaluación de la función directiva, indicando como funciones de esta Comisión la aplicación de los criterios y puntuación establecidos en el anexo II de la Orden considerando el informe del Inspector o Inspectora de referencia, así como la documentación aportada por el Consejo Escolar, por el candidato o candidata y, en su caso, por otros centros directivos de la Consejería competente en materia de educación. Alos anteriores antecedentes les son de aplicación los siguientes, FUNDAMENTOS DE DERECHO
+Consejería de Educación, Universidades y Sostenibilidad 333 Dirección General de Personal.- Resolución de 12 de enero de 2012, por la que se dictan instrucciones de procedimiento y se establecen los indicadores para la evaluación de la función directiva desempeñada por las directoras y directores al finalizar el mandato en los centros públicos de enseñanzas no universitarias de la Comunidad Autónoma de Canarias. Como desarrollo de la [Orden de 23 de diciembre de 2009](./O23_12_2009_procedimientos_seleccion_nombramiento_evaluacion_directores_centros_publicos.md), de la anteriormente denominada Consejería de Educación, Universidades, Cultura y Deportes por la que se determinan los procedimientos para la selección, evaluación y renovación de los nombramientos de las direcciones de los centros docentes públicos de enseñanzas no universitarias de la Comunidad Autónoma de Canarias (BOC nº 2, de 5.1.10), se hace necesario desarrollar un nuevo procedimiento de evaluación de la función directiva que garantice los principios de celeridad y eficacia y se ajuste en sus plazos a los calendarios de trabajo de los centros docentes a fin de garantizar la optimización de recursos. A la vista de ello, se considera necesario dictar una nueva resolución de desarrollo para la evaluación de la función directiva, teniendo en cuenta los siguientes, ANTECEDENTES DE HECHO Único.- La [Orden de 23 de diciembre de 2009](./O23_12_2009_procedimientos_seleccion_nombramiento_evaluacion_directores_centros_publicos.md), de la anteriormente denominada Consejería de Educación, Universidades, Cultura y Deportes por la que se determinan los procedimientos para la selección, evaluación y renovación de los nombramientos de las direcciones de los centros docentes públicos de enseñanzas no universitarias de la Comunidad Autónoma de Canarias (BOC nº 2, de 5.1.10) desarrolla en su capítulo II la evaluación y renovación de los nombramientos de directores y directoras, indicando en el artículo 18.2 que la Dirección General de Personal hará públicos los indicadores que constituyan la referencia de los procesos de evaluación, y en su artículo 19, establece la composición y funciones de la Comisión de Evaluación de la función directiva, indicando como funciones de esta Comisión la aplicación de los criterios y puntuación establecidos en el anexo II de la Orden considerando el informe del Inspector o Inspectora de referencia, así como la documentación aportada por el Consejo Escolar, por el candidato o candidata y, en su caso, por otros centros directivos de la Consejería competente en materia de educación. Alos anteriores antecedentes les son de aplicación los siguientes, FUNDAMENTOS DE DERECHO
 Primero.- La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (BOE nº 106, de 4.5.06), en cuanto sea de aplicación, en especial el Título V, Capítulo IV, que regula el marco general de la dirección de los centros públicos.
-Segundo.- El [Decreto 106/2009](D106_2009_regula_funcion_directiva_centros_docentes_publicos.md), de 28 de julio, por el que se regula la función directiva en los centros docentes públicos no universitarios dependientes de la Comunidad Autónoma de Canarias (BOC nº 155, de 11.8.09) que desarrolla el artículo 139 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), y establece en su Capítulo V las bases para el reconocimiento y evaluación de la función directiva, indicando en su artículo 26.3 que la evaluación del desempeño de la función directiva se realizará por una Comisión de Evaluación constituida al efecto, por la Consejería competente en materia educativa teniendo en cuenta los informes que en cada caso aporte la Inspección Educativa, oído el Consejo Escolar del centro correspondiente, y los titulares de los centros directivos de la Consejería competente en materia educativa, cuando proceda. Asimismo, el citado Decreto dispone que deberán publicarse los indicadores que constituyan la referencia del proceso de evaluación de la función directiva, añadiendo que deberán considerarse, como mínimo, los criterios expuestos en dicha norma.
+Segundo.- El [Decreto 106/2009](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md), de 28 de julio, por el que se regula la función directiva en los centros docentes públicos no universitarios dependientes de la Comunidad Autónoma de Canarias (BOC nº 155, de 11.8.09) que desarrolla el artículo 139 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), y establece en su Capítulo V las bases para el reconocimiento y evaluación de la función directiva, indicando en su artículo 26.3 que la evaluación del desempeño de la función directiva se realizará por una Comisión de Evaluación constituida al efecto, por la Consejería competente en materia educativa teniendo en cuenta los informes que en cada caso aporte la Inspección Educativa, oído el Consejo Escolar del centro correspondiente, y los titulares de los centros directivos de la Consejería competente en materia educativa, cuando proceda. Asimismo, el citado Decreto dispone que deberán publicarse los indicadores que constituyan la referencia del proceso de evaluación de la función directiva, añadiendo que deberán considerarse, como mínimo, los criterios expuestos en dicha norma.
 Tercero.- La Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común (BOE nº 285, de 27.11.92), en su redacción actual, en cuanto sea de aplicación.
-Cuarto.- La Orden de 23 de diciembre de 2009, de la anteriormente denominada Consejería de Educación, Universidades, Cultura y Deportes, por la que se determinan los procedimientos para la selección, evaluación y renovación de los nombramientos de las direcciones de los centros docentes públicos de enseñanzas no universitarias de la Comunidad Autónoma de Canarias (BOC nº 2, de 5.1.10) en cuanto sea de aplicación, en especial en su Disposición Final Primera establece que corresponde a esta Dirección General de Personal el desarrollo e interpretación de la Orden.
+Cuarto.- La [Orden de 23 de diciembre de 2009](./O23_12_2009_procedimientos_seleccion_nombramiento_evaluacion_directores_centros_publicos.md), de la anteriormente denominada Consejería de Educación, Universidades, Cultura y Deportes, por la que se determinan los procedimientos para la selección, evaluación y renovación de los nombramientos de las direcciones de los centros docentes públicos de enseñanzas no universitarias de la Comunidad Autónoma de Canarias (BOC nº 2, de 5.1.10) en cuanto sea de aplicación, en especial en su Disposición Final Primera establece que corresponde a esta Dirección General de Personal el desarrollo e interpretación de la Orden.
 Quinto.- Las presentes Instrucciones se dictan de acuerdo con la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, que establece en su artículo 21 que los órganos administrativos podrán dirigir las actividades de sus órganos jerárquicamente dependientes mediante instrucciones y órdenes de servicio. Cuando una disposición específica así lo establezca o se estime conveniente por razón de los destinatarios o de los efectos que pue
 
 dan producirse, las instrucciones y órdenes de servicio se publicarán en el periódico oficial que corresponda.
@@ -199,7 +181,7 @@ de evaluación publicados como anexos a la presente Resolución, a los que ha de
 
 No será de aplicación el procedimiento de evaluación previsto en la presente Resolución:
 
-**2.1.** A los directores y directoras nombrados por procedimiento extraordinario, a los que la citada Orden de 23 de diciembre de 2009, en su Disposición Adicional Segunda, apartado 3, excluye del ámbito de la evaluación.
+**2.1.** A los directores y directoras nombrados por procedimiento extraordinario, a los que la citada [Orden de 23 de diciembre de 2009](./O23_12_2009_procedimientos_seleccion_nombramiento_evaluacion_directores_centros_publicos.md), en su Disposición Adicional Segunda, apartado 3, excluye del ámbito de la evaluación.
 
 **2.2.** Alos directores y directoras que ejercieron mandatos por nombramiento ordinario y que finalizaron el mandato antes de la entrada en vigor del [Decreto 106/2009](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md), para los cuales el informe de evaluación, se realizará por la Inspección educativa, de acuerdo con la normativa vigente en su momento.
 
@@ -219,7 +201,7 @@ e indicadores expuestos en el anexo II de la presente Resolución. La Memoria te
 
 brá interponer recurso de alzada ante la Dirección General de Personal en el plazo de un mes a contar desde el día siguiente a su publicación, de conformidad con lo dispuesto en el artículo 24.1 del [Decreto 212/1991](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md), de 11 de septiembre, de organización de los Departamentos de la Administración Autonómica de Canarias (BOC nº 122, de 16.9.91) y en los artículos 114 y 115 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común (BOE nº 285, de 27.11.92).
 
-**3.4.** Comisión de Evaluación. La Dirección General de Personal, una vez finalizado el plazo de presentación de la Memoria, publicará la Resolución nombrando a los integrantes de la Comisión de Evaluación regulada en el Capítulo II de la Orden de 23 de diciembre de 2009, citada. La Comisión se regirá en su actuación a lo establecido en dicha norma y en la presente Resolución.
+**3.4.** Comisión de Evaluación. La Dirección General de Personal, una vez finalizado el plazo de presentación de la Memoria, publicará la Resolución nombrando a los integrantes de la Comisión de Evaluación regulada en el Capítulo II de la [Orden de 23 de diciembre de 2009](./O23_12_2009_procedimientos_seleccion_nombramiento_evaluacion_directores_centros_publicos.md), citada. La Comisión se regirá en su actuación a lo establecido en dicha norma y en la presente Resolución.
 
 **3.4.1.** Composición.
 a) **Presidente.** El titular de la Dirección General de Personal o persona en quien delegue.
@@ -264,7 +246,7 @@ d) Informes aportados, en su caso, por otros órganos de la Consejería de Educa
 
 **5.2.** La Comisión de Evaluación a la vista de la documentación aportada, calificará a cada participante como "apto" o "no apto". Se entenderá que una directora o un director es calificado como "apto" si ha obtenido una puntuación mínima de 50 puntos.
 
-**5.3.** De acuerdo con lo establecido en el artículo 20, apartado 2.b) de la Orden de 23 de diciembre de 2009, la Comisión de Evaluación elevará a esta Dirección General de Personal, con anterioridad al 1 de mayo del curso escolar en el que se haya hecho efectiva la presentación de la Memoria por parte de los directores y directoras, la relación definitiva de los que hayan obtenido resultado positivo por haber sido declarados "aptos" y la relación definitiva de los "no aptos".
+**5.3.** De acuerdo con lo establecido en el artículo 20, apartado 2.b) de la [Orden de 23 de diciembre de 2009](./O23_12_2009_procedimientos_seleccion_nombramiento_evaluacion_directores_centros_publicos.md), la Comisión de Evaluación elevará a esta Dirección General de Personal, con anterioridad al 1 de mayo del curso escolar en el que se haya hecho efectiva la presentación de la Memoria por parte de los directores y directoras, la relación definitiva de los que hayan obtenido resultado positivo por haber sido declarados "aptos" y la relación definitiva de los "no aptos".
 
 6. Publicación de la Evaluación de la función directiva. La Dirección General de Personal publicará, mediante Resolución, el resultado de la evaluación de la función directiva en los tablones de anuncios de las Direcciones Territoriales e Insulares, así como en el sitio Web de la Consejería (http://www.gobiernodecanarias.org/educacion/), considerándose con esta publicación efectuada la correspondiente notificación a los interesados conforme a lo dispuesto en el artículo 59.6.b) de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común. Contra dicha Resolución, que pone fin a la vía administrativa, los aspirantes podrán interponer en el plazo de un mes, recurso potestativo de reposición ante la Dirección General de Personal o directamente recurso contencioso-administrativo ante el Juzgado de lo Contencioso-Administrativo que corresponda de la Comunidad Autónoma de Canarias, en el plazo de dos meses, sin perjuicio de cualquier otro que pudiera interponerse. Dichos plazos comenzarán a contar a partir del día siguiente al de su publicación. En el caso de presentarse recurso de reposición no se podrá interponer recurso contencioso-administrativo hasta que se resuelva expresamente el de reposición o se produzca la desestimación presunta del mismo.
 
@@ -410,40 +392,34 @@ MEMORIA DEL DESEMPEÑO DEL CARGO DE DIRECCIÓN I. DATOS PERSONALES.
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **D106_2009 Funcion Directiva en Centros Docentes Publicos**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamentado en**: **L40_2015 Regimen Juridico del Sector Publico**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
-- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **LO2_2006 Ley Organica de Educacion**
+- **D106_2009 Funcion Directiva en Centros Docentes Publicos**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md) (Título V, Capítulo II, Art. 18, Art. 19, Art. 139, Art. 26, Art. 21, D. Final Primera)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título V, Capítulo II, Art. 18, Art. 19, Art. 139, Art. 26, Art. 21, D. Final Primera)
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título V, Capítulo II, Art. 18, Art. 19, Art. 139, Art. 26, Art. 21, D. Final Primera)
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título V, Capítulo II, Art. 18, Art. 19, Art. 139, Art. 26, Art. 21, D. Final Primera)
-- **Desarrolla**: `norm-es-c-1978` (Título II, Capítulo II, Art. 28, Art. 29) desde *(D. Final única. La presente Resolución entrará en vigor al día siguiente de su publicación en el Boletín Oficial de Canarias.)*
-- **Modifica**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md) (D. Adicional Primera) desde *(D. Final única. La presente Resolución entrará en vigor al día siguiente de su publicación en el Boletín Oficial de Canarias.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Adicional Primera) desde *(D. Final única. La presente Resolución entrará en vigor al día siguiente de su publicación en el Boletín Oficial de Canarias.)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Adicional Primera) desde *(D. Final única. La presente Resolución entrará en vigor al día siguiente de su publicación en el Boletín Oficial de Canarias.)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Adicional Primera) desde *(D. Final única. La presente Resolución entrará en vigor al día siguiente de su publicación en el Boletín Oficial de Canarias.)*
-- **Fundamentado en**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) (Art. 60, Art. 1, Art. 13, Art. 19, D. Transitoria Primera)
-- **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 60, Art. 1, Art. 13, Art. 19, D. Transitoria Primera)
-- **Fundamentado en**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) (Art. 24, Art. 114, Art. 115) desde *(D. Final única. La presente Resolución entrará en vigor al día siguiente de su publicación en el Boletín Oficial de Canarias.)*
+### Relaciones Directas
+- **Desarrolla**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Fundamentado en**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
 - **Fundamentado en**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
@@ -451,4 +427,22 @@ MEMORIA DEL DESEMPEÑO DEL CARGO DE DIRECCIÓN I. DATOS PERSONALES.
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- **Cita a**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md) desde *(D. Final única. La presente Resolución entrará en vigor al día siguiente de su publicación en el Boletín Oficial de Canarias.)*
+- **Cita**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
+- **Modifica**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
+- **Articulos**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+
+### Fundamentos de Derecho
+- [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**O23/12/2009**](./O23_12_2009_procedimientos_seleccion_nombramiento_evaluacion_directores_centros_publicos.md)
+

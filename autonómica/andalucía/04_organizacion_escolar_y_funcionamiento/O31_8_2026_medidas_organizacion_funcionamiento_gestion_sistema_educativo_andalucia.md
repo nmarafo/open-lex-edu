@@ -11,7 +11,7 @@ organo_emisor: Consejería de Educación de la Junta de Andalucía
 tipo_disposicion: Orden
 numero_disposicion: 31/08/2026
 fecha_disposicion: 2026-08-31
-fecha_publicacion: 2026-08-31
+fecha_publicacion: &id001 2026-08-31
 boletin: BOJA
 numero_boletin: 168 Complementario 3
 estado: Vigente
@@ -32,7 +32,6 @@ relaciones:
   - norma_id: norm-and-d-483-2026
   fundamentado_en:
   - norma_id: norm-es-lo-2-2006
-  - norma_id: norm-and-l-17-2007
 fundamentos_derecho:
 - norma_id: norm-and-d-194-2026
 - norma_id: norm-and-l12-2007-promocion-igualdad-genero-andalucia
@@ -58,18 +57,21 @@ fundamentos_derecho:
 - norma_id: norm-and-d-21-2020
 - norma_id: norm-and-o-20-2-2020
 - norma_id: norm-and-o20-6-2011-promocion-convivencia-mediacion-escolar-andalucia
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-l-19-2013
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-lo-8-1985
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2009-3424
 - norma_id: norm-es-2010-12201
+categoria: 04_organizacion_escolar_y_funcionamiento
+fecha_promulgacion: *id001
+comunidad_autonoma: Andalucía
 ---
- Número 168 C3 - Lunes, 31 de agosto de 2026
+
+Número 168 C3 - Lunes, 31 de agosto de 2026
 página 11426/1
 BOJABOJA
 1. Disposiciones generales
@@ -84,8 +86,8 @@ I
 La legislación educativa ha experimentado múltiples modificaciones desde la 
 promulgación de la Ley General de Educación de 1970, aprobada con anterioridad a 
 la sanción de la Constitución Española de 1978, hasta la entrada en vigor de la última 
-reforma de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, introducida por la Ley 
-Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 
+reforma de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, introducida por la Ley 
+Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 
 3 de mayo, de Educación.
 El artículo 52.1 del Estatuto de Autonomía para Andalucía establece que corresponde 
 a la Comunidad Autónoma en materia de enseñanza no universitaria, en relación con 
@@ -102,13 +104,13 @@ corresponde al Estado dictar las normas básicas para el desarrollo del artícul
 texto constitucional, a fin de garantizar el cumplimiento de las obligaciones de los poderes 
 públicos en esta materia.
 Desde que se publicó la Ley General de Educación de 1970 hasta la última 
-modificación de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, además de cambios relativos a la 
+modificación de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, además de cambios relativos a la 
 propia estructura de la enseñanza y etapas que conforman el sistema educativo, también 
 se han introducido importantes novedades en la organización, funcionamiento y gobierno 
 de los centros, profundizándose en los conceptos de participación de la comunidad 
 educativa y de autonomía pedagógica, organizativa y de gestión.
 Actualmente, se ha de tener en cuenta tanto lo dispuesto en la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), 
-de 3 de julio, reguladora del Derecho a la Educación, como la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 
+de 3 de julio, reguladora del Derecho a la Educación, como la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 
 de mayo, de Educación.
 En el ámbito de la Comunidad Autónoma la [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de diciembre, de 
 Educación de Andalucía, prevé en su artículo 5 como uno de sus objetivos «garantizar 
@@ -449,14 +451,14 @@ los centros docentes deberán promover de forma efectiva la simplificación admi
 en el ámbito de sus respectivas competencias, de modo que el ejercicio de las funciones 
 encomendadas a los distintos miembros de la comunidad educativa implique la menor 
 carga administrativa posible dentro del marco de la autonomía reconocida en el artículo 
-120 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, y de la normativa reguladora 
+120 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y de la normativa reguladora 
 de cada procedimiento.
 CAPÍTULO II
 De la organización y funcionamiento de los centros y de las enseñanzas que en ellos se imparten
 SECCIÓN 1.ª DE LA ORGANIZACIÓN Y FUNCIONAMIENTO DE LOS CENTROS DE EDUCACIÓN INFANTIL 
 Y PRIMARIA Y DE LA ORDENACIÓN DE SUS ENSEÑANZAS
 
-## Artículo 4. Modificación de la [Orden de 20 de agosto de 2010](./O20_8_2010_instrucciones_organizacion_funcionamiento_ceip_andalucia.md), por la que se regula 
+## Artículo 4. Modificación de la Orden de 20 de agosto de 2010, por la que se regula 
 
 la organización y el funcionamiento de las escuelas infantiles de segundo ciclo, de los 
 colegios de educación primaria, de los colegios de educación infantil y primaria y de los 
@@ -613,7 +615,7 @@ relación de maestros y maestras de vigilancia por grupo de alumnado a que se re
 Cinco. Se modifica el artículo 18, relativo al profesorado de apoyo y refuerzo 
 educativo, suprimiéndose su apartado 2.
 
-## Artículo 5. Modificación de la [Orden de 30 de mayo de 2023](../03_ordenacion_curricular_y_ensenanzas/O30_5_2023_desarrollo_curriculo_evaluacion_bachillerato_andalucia.md), por la que se desarrolla 
+## Artículo 5. Modificación de la Orden de 30 de mayo de 2023, por la que se desarrolla 
 
 el currículo correspondiente a la etapa de Educación Primaria en la Comunidad 
 Autónoma de Andalucía, se regulan determinados aspectos de la atención a la diversidad 
@@ -695,7 +697,7 @@ en el informe de evaluación psicopedagógica, a excepción de las recogidas en 
 SECCIÓN 2.ª DE LA ORGANIZACIÓN Y FUNCIONAMIENTO DE LOS INSTITUTOS DE ENSEÑANZA 
 SECUNDARIA Y DE LA ORDENACIÓN DE SUS ENSEÑANZAS
 
-## Artículo 6. Modificación de la [Orden de 20 de agosto de 2010](./O20_8_2010_instrucciones_organizacion_funcionamiento_ceip_andalucia.md), por la que se regula la 
+## Artículo 6. Modificación de la Orden de 20 de agosto de 2010, por la que se regula la 
 
 organización y el funcionamiento de los Institutos de Educación Secundaria, así como el 
 horario de los centros, del alumnado y del profesorado.
@@ -880,7 +882,7 @@ cuerpos de catedráticos.»
 página 11426/16
 BOJABOJA
 
-## Artículo 7. Modificación de la [Orden de 30 de mayo de 2023](../03_ordenacion_curricular_y_ensenanzas/O30_5_2023_desarrollo_curriculo_evaluacion_bachillerato_andalucia.md), por la que se desarrolla 
+## Artículo 7. Modificación de la Orden de 30 de mayo de 2023, por la que se desarrolla 
 
 el currículo correspondiente a la etapa de Educación Secundaria Obligatoria en la 
 Comunidad Autónoma de Andalucía, se regulan determinados aspectos de la atención a 
@@ -1024,7 +1026,7 @@ de manera consensuada entre los centros implicados, siempre que las condiciones
 organizativas lo permitan y, tratándose de alumnado menor de edad, con el consentimiento 
 expreso de sus representantes legales.»
 
-## Artículo 8. Modificación de la [Orden de 30 de mayo de 2023](../03_ordenacion_curricular_y_ensenanzas/O30_5_2023_desarrollo_curriculo_evaluacion_bachillerato_andalucia.md), por la que se desarrolla 
+## Artículo 8. Modificación de la Orden de 30 de mayo de 2023, por la que se desarrolla 
 
 el currículo correspondiente a la etapa de Bachillerato en la Comunidad Autónoma de 
 Andalucía, se regulan determinados aspectos de la atención a la diversidad y a las 
@@ -1163,7 +1165,7 @@ expreso de sus representantes legales.»
 SECCIÓN 3.ª DE LA ORGANIZACIÓN Y FUNCIONAMIENTO DE LAS ESCUELAS DE ARTE Y LA ORDENACIÓN 
 DE SUS ENSEÑANZAS
 
-## Artículo 9. Modificación de la [Orden de 19 de marzo de 2012](./O19_3_2012_organizacion_funcionamiento_conservatorios_musica_andalucia.md), por la que se regula 
+## Artículo 9. Modificación de la Orden de 19 de marzo de 2012, por la que se regula 
 
 la organización y el funcionamiento de las Escuelas de Arte, así como el horario de los 
 centros, del alumnado y del profesorado.
@@ -1464,7 +1466,7 @@ todo caso.»
 SECCIÓN 4.ª DE LA ORGANIZACIÓN Y FUNCIONAMIENTO DE LAS ESCUELAS SUPERIORES DE ARTE 
 Y LA ORDENACIÓN DE SUS ENSEÑANZAS
 
-## Artículo 12. Modificación de la [Orden de 19 de octubre de 2020](../03_ordenacion_curricular_y_ensenanzas/O19_10_2020_ordenacion_evaluacion_reconocimiento_creditos_ensenanzas_artisticas_superiores_andalucia.md), por la que se 
+## Artículo 12. Modificación de la Orden de 19 de octubre de 2020, por la que se 
 
 establece la ordenación de la evaluación del proceso de aprendizaje del alumnado de las 
 enseñanzas artísticas superiores y se regula el sistema de reconocimiento y transferencia 
@@ -1499,7 +1501,7 @@ materia de ordenación de estas enseñanzas conforme a lo establecido en los art
 SECCIÓN 5.ª DE LA ORGANIZACIÓN Y FUNCIONAMIENTO DE LOS CONSERVATORIOS ELEMENTALES 
 Y PROFESIONALES DE MÚSICA Y DE LA ORDENACIÓN DE SUS ENSEÑANZAS
 
-## Artículo 13. Modificación de la [Orden de 19 de marzo de 2012](./O19_3_2012_organizacion_funcionamiento_conservatorios_musica_andalucia.md), por la que se 
+## Artículo 13. Modificación de la Orden de 19 de marzo de 2012, por la que se 
 
 regula la organización y el funcionamiento de los conservatorios elementales y de los 
 conservatorios profesionales de música, así como el horario de los centros, del alumnado 
@@ -1717,7 +1719,7 @@ ordenación para modificar los anexos de la presente orden, mediante resolución
 SECCIÓN 6.ª DE LA ORGANIZACIÓN Y FUNCIONAMIENTO DE LOS CONSERVATORIOS PROFESIONALES 
 DE DANZA Y DE LA ORDENACIÓN DE SUS ENSEÑANZAS
 
-## Artículo 15. Modificación de la [Orden de 19 de marzo de 2012](./O19_3_2012_organizacion_funcionamiento_conservatorios_musica_andalucia.md), por la que se regula la 
+## Artículo 15. Modificación de la Orden de 19 de marzo de 2012, por la que se regula la 
 
 organización y el funcionamiento de los conservatorios profesionales de danza, así como 
 el horario de los centros, del alumnado y del profesorado.
@@ -2225,7 +2227,7 @@ encomienden, sin que ello implique reducción del horario semanal de permanencia
 residencia, establecido en treinta horas.»
 SECCIÓN 9.ª DE LAS ENSEÑANZAS DEPORTIVAS DE RÉGIMEN ESPECIAL
 
-## Artículo 20. Modificación de la [Orden de 26 de agosto de 2013](../03_ordenacion_curricular_y_ensenanzas/O26_8_2013_ordenacion_evaluacion_ensenanzas_deportivas_andalucia.md), por la que se 
+## Artículo 20. Modificación de la Orden de 26 de agosto de 2013, por la que se 
 
 establece la ordenación de la evaluación del proceso de aprendizaje del alumnado de las 
 enseñanzas deportivas de régimen especial en Andalucía.
@@ -2346,7 +2348,7 @@ CAPÍTULO IV
 Procedimiento de admisión
 SECCIÓN 1.ª DE LA ADMISIÓN DE LAS ENSEÑANZAS DE RÉGIMEN GENERAL
 
-## Artículo 22. Modificación de la [Orden de 20 de febrero de 2020](../05_alumnado_y_servicios_escolares/O20_2_2020_procedimiento_admision_alumnado_centros_docentes_andalucia.md), por la que se 
+## Artículo 22. Modificación de la Orden de 20 de febrero de 2020, por la que se 
 
 desarrolla el procedimiento de admisión del alumnado en los centros docentes públicos y 
 privados concertados para cursar las enseñanzas de segundo ciclo de educación infantil, 
@@ -2436,7 +2438,7 @@ de permanencia en la enseñanza para la que se ha solicitado anulación de matr�
 En ningún caso, dicha anulación dará derecho a la devolución de los precios públicos 
 abonados.»
 
-## Artículo 24. Modificación de la [Orden de 9 de febrero de 2022](../03_ordenacion_curricular_y_ensenanzas/O9_2_2022_admision_pruebas_acceso_ensenanzas_artisticas_superiores_andalucia.md), por la que se regulan 
+## Artículo 24. Modificación de la Orden de 9 de febrero de 2022, por la que se regulan 
 
 en la Comunidad Autónoma de Andalucía el acceso, los criterios, los procedimientos 
 de admisión y matriculación del alumnado de enseñanzas artísticas superiores en los 
@@ -2532,7 +2534,7 @@ segunda:
 Se faculta a la persona titular de la Dirección General competente en materia de 
 convivencia para modificar los anexos de la presente orden, mediante resolución que 
 
-## Artículo 27. Modificación de la [Orden de 20 de junio de 2011](../07_convivencia_bienestar_y_protocolos/O20_6_2011_promocion_convivencia_mediacion_escolar_andalucia.md), por la que se adoptan 
+## Artículo 27. Modificación de la Orden de 20 de junio de 2011, por la que se adoptan 
 
 medidas para la promoción de la convivencia en los centros docentes sostenidos con 
 fondos públicos y se regula el derecho de las familias a participar en el proceso educativo 
@@ -3353,3 +3355,46 @@ e) No están previstas cesiones de datos, salvo a posibles encargados de tratami
 derivadas de obligación legal.  
 La información adicional detallada se encuentra disponible en la siguiente dirección electrónica:  
 https://juntadeandalucia.es/protecciondedatos/detalle/166708.html
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**D483_2026 Medidas Mejora Funcionamiento Sistema Educativo y Actividad Docente Andalucia**](./D483_2026_medidas_mejora_funcionamiento_sistema_educativo_actividad_docente_andalucia.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**D194_2026 Estructura Organica Consejeria Educacion Andalucia**](../01_marco_normativo_general_y_organico/D194_2026_estructura_organica_consejeria_educacion_andalucia.md)
+- [Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía.](../01_marco_normativo_general_y_organico/L12_2007_promocion_igualdad_genero_andalucia.md)
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [**D152_2020 Acceso Funcion Directiva Equipos Directivos Centros Docentes Andalucia**](../02_gestion_y_administracion_centros/D152_2020_acceso_funcion_directiva_equipos_directivos_centros_docentes_andalucia.md)
+- [**O9_11_2020 Acceso Evaluacion Formacion Equipos Directivos Andalucia**](../02_gestion_y_administracion_centros/O9_11_2020_acceso_evaluacion_formacion_equipos_directivos_andalucia.md)
+- [Decreto 101/2023, de 9 de mayo, por el que se establece la ordenación y el currículo de...](../03_ordenacion_curricular_y_ensenanzas/D101_2023_ordenacion_curriculo_educacion_primaria_andalucia.md)
+- [**O19_10_2020 Ordenacion Evaluacion Reconocimiento Creditos Ensenanzas Artisticas Superiores Andalucia**](../03_ordenacion_curricular_y_ensenanzas/O19_10_2020_ordenacion_evaluacion_reconocimiento_creditos_ensenanzas_artisticas_superiores_andalucia.md)
+- [Orden de 26 de agosto de 2013, por la que se establece la ordenación de la evaluación d...](../03_ordenacion_curricular_y_ensenanzas/O26_8_2013_ordenacion_evaluacion_ensenanzas_deportivas_andalucia.md)
+- [**O30_5_2023 Desarrollo Curriculo Evaluacion Bachillerato Andalucia**](../03_ordenacion_curricular_y_ensenanzas/O30_5_2023_desarrollo_curriculo_evaluacion_bachillerato_andalucia.md)
+- [**O30_5_2023 Desarrollo Curriculo Evaluacion Eso Andalucia**](../03_ordenacion_curricular_y_ensenanzas/O30_5_2023_desarrollo_curriculo_evaluacion_eso_andalucia.md)
+- [**O30_5_2023 Desarrollo Curriculo Evaluacion Infantil Andalucia**](../03_ordenacion_curricular_y_ensenanzas/O30_5_2023_desarrollo_curriculo_evaluacion_infantil_andalucia.md)
+- [**O30_5_2023 Desarrollo Curriculo Evaluacion Primaria Andalucia**](../03_ordenacion_curricular_y_ensenanzas/O30_5_2023_desarrollo_curriculo_evaluacion_primaria_andalucia.md)
+- [**O9_2_2022 Admision Pruebas Acceso Ensenanzas Artisticas Superiores Andalucia**](../03_ordenacion_curricular_y_ensenanzas/O9_2_2022_admision_pruebas_acceso_ensenanzas_artisticas_superiores_andalucia.md)
+- [Decreto 15/2012, de 7 de febrero, por el que se aprueba el Reglamento Orgánico de las E...](./D15_2012_reglamento_organico_escuelas_oficiales_idiomas_andalucia.md)
+- [Decreto 301/2009, de 14 de julio, por el que se regula el calendario y la jornada escol...](./D301_2009_regulacion_calendario_jornada_escolar_andalucia.md)
+- [Decreto 360/2011, de 7 de diciembre, por el que se aprueba el Reglamento Orgánico de la...](./D360_2011_reglamento_organico_escuelas_arte_andalucia.md)
+- [Decreto 361/2011, de 7 de diciembre, por el que se aprueba el Reglamento Orgánico de lo...](./D361_2011_reglamento_organico_conservatorios_musica_danza_andalucia.md)
+- [Decreto 54/2012, de 6 de marzo, por el que se aprueba el Reglamento Orgánico de las Res...](./D54_2012_reglamento_organico_residencias_escolares_andalucia.md)
+- [**O19_3_2012 Organizacion Funcionamiento Conservatorios Musica Andalucia**](./O19_3_2012_organizacion_funcionamiento_conservatorios_musica_andalucia.md)
+- [**O20_8_2010 Instrucciones Organizacion Funcionamiento CEIP Andalucia**](./O20_8_2010_instrucciones_organizacion_funcionamiento_ceip_andalucia.md)
+- [**D21_2020 Criterios Admision Alumnado Centros Andalucia**](../05_alumnado_y_servicios_escolares/D21_2020_criterios_admision_alumnado_centros_docentes_andalucia.md)
+- [**O20_2_2020 Procedimiento Admision Alumnado Centros Docentes Andalucia**](../05_alumnado_y_servicios_escolares/O20_2_2020_procedimiento_admision_alumnado_centros_docentes_andalucia.md)
+- [Orden de 20 de junio de 2011, por la que se adoptan medidas para la promoción de la con...](../07_convivencia_bienestar_y_protocolos/O20_6_2011_promocion_convivencia_mediacion_escolar_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L19_2013 Transparencia y Buen Gobierno**](../../../estatal/01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2009-3424**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD242_2009_establecen_convalidaciones_entre_ensenanzas_profesionales_musica.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

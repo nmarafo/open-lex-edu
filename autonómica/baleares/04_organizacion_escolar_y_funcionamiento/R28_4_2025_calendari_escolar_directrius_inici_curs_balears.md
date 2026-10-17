@@ -1,7 +1,10 @@
 ---
 id: norm-bal-r28-4-2025
-codigo_sintetizado: R28_04_2025 Calendari escolar i directrius d'inici de curs a les Illes Balears
-titulo: Resolució de 28 d'abril de 2025, del conseller d'Educació i Universitats, per la qual s'estableix el calendari escolar i les directrius per a l'inici de curs en els centres docents no universitaris de les Illes Balears
+codigo_sintetizado: R28_04_2025 Calendari escolar i directrius d'inici de curs a les
+  Illes Balears
+titulo: Resolució de 28 d'abril de 2025, del conseller d'Educació i Universitats,
+  per la qual s'estableix el calendari escolar i les directrius per a l'inici de curs
+  en els centres docents no universitaris de les Illes Balears
 jurisdiccion: Baleares
 ambito: Autonómico
 organo_emisor: Conselleria d'Educació i Universitats
@@ -26,8 +29,8 @@ tags:
 relaciones:
   fundamentado_en:
   - norma_id: norm-bal-l1-2022
+fundamentos_derecho: []
 ---
-
 # Resolució de 28 d'abril de 2025, del conseller d'Educació i Universitats, per la qual s'estableix el calendari escolar i les directrius per a l'inici de curs en els centres docents no universitaris de les Illes Balears
 
 ## Preàmbul
@@ -90,3 +93,11 @@ El Departament d'Inspecció Educativa supervisarà la implantació efectiva del 
 ## Disposició final única. Efectes
 
 Aquesta resolució produirà efectes a partir de l'endemà de la seva publicació en el Butlletí Oficial de les Illes Balears (BOIB).
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**L 1/2022**](../01_marco_normativo_general_y_organico/L1_2022_educacion_illes_balears.md)
+

@@ -14,7 +14,7 @@ fecha_publicacion: '2023-06-20'
 boletin: BOCM
 estado: Vigente
 redaccion: original
-fuente_oficial: https://www.bocm.es/boletin/CM_Orden_BOCM/2011/12/09/BOCM-20111209-1.PDF
+fuente_oficial: https://www.bocm.es/boletin/CM_Orden_BOCM/2023/06/16/BOCM-20230616-14.PDF
 fuente_pdf_oficial: https://www.bocm.es/boletin/CM_Orden_BOCM/2011/12/09/BOCM-20111209-1.PDF
 clasificacion:
   categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
@@ -34,14 +34,13 @@ relaciones:
   - norma_id: norm-es-l-39-2015
   - norma_id: norm-mad-d-29-2013
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-d-52-2021
 - norma_id: norm-mad-d64-2022
 - norma_id: norm-mad-d-29-2013
 - norma_id: norm-mad-d23-2023
 - norma_id: norm-mad-d32-2019
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-lo-8-1985
 - norma_id: norm-es-2016-3229
@@ -59,10 +58,10 @@ Vicepresidencia, Consejería de Educación y Universidades
 ORDEN 2067/2023, de 11 de junio, de la Vicepresidencia, Consejería de Educa-
 ción y Universidades, por la que se regulan determinados aspectos de organización,
 funcionamiento y evaluación en el Bachillerato.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, establece el marco normativo
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece el marco normativo
 en el que se sustenta la organización y la evaluación del Bachillerato. Como desarrollo de
 las modificaciones establecidas por la Ley Orgánica 3/2020, de 29 de diciembre, por la que
-se modifica la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, se promulgó el Real De-
+se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, se promulgó el Real De-
 creto 243/2022, de 5 de abril, por el que se establecen la ordenación y las enseñanzas míni-
 mas del Bachillerato, en el que se concreta el marco legislativo relativo, entre otros aspec-
 tos, a la evaluación y organización del Bachillerato, así como a la atención a las diferencias
@@ -360,7 +359,7 @@ dentro del grupo de referencia en régimen ordinario
 1.
 Los grupos de referencia tendrán una ratio máxima de treinta y cinco alumnos, sin
 perjuicio de los supuestos de incremento de ratio que pudieran producirse en aplicación de
-lo dispuesto en el artículo 87.2 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+lo dispuesto en el artículo 87.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 2.
 En los centros sostenidos con fondos públicos, los grupos de materias específicas de
 modalidad se conformarán con un mínimo de quince alumnos. Excepcionalmente, el director
@@ -1111,7 +1110,7 @@ ta para la expedición del título de Bachiller.
 El título de Bachiller será único y se expedirá con expresión de la modalidad cur-
 sada y de la nota media obtenida, sin perjuicio de lo previsto en la disposición adicional sép-
 tima de la presente Orden. Este título facultará para acceder a las distintas enseñanzas que
-constituyen la educación superior establecidas en el artículo 3.5 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md),
+constituyen la educación superior establecidas en el artículo 3.5 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
 de 3 de mayo, de Educación.
 
 #### Artículo 26. Obtención del título de Bachiller desde otras enseñanzas
@@ -1466,7 +1465,7 @@ BOCM
 4.
 Los padres o tutores legales tendrán derecho de acceso a la información sobre la
 concreción del currículo desarrollada por el centro a través del proyecto educativo del mis-
-mo que, de conformidad con lo dispuesto en el artículo 121.3 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md),
+mo que, de conformidad con lo dispuesto en el artículo 121.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
 de 3 de mayo, deberá hacerse público con objeto de facilitar su conocimiento por el conjun-
 to de la comunidad educativa.
 5.
@@ -1857,7 +1856,7 @@ su caso, podrán ejercer en aquellos aspectos en que sea de aplicación la auton
 da en el artículo veinticinco de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Dere-
 cho a la Educación.
 
-#### Disposición ADICIONAL OCTAVA. Alumnado que haya cursado enseñanzas derivadas de la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md),
+#### Disposición ADICIONAL OCTAVA. Alumnado que haya cursado enseñanzas derivadas de la Ley Orgánica 8/2013,
 
 de 9 de diciembre, y continúe sus estudios de Bachillerato con las enseñanzas
 derivadas de la Ley Orgánica 3/2020, de 29 de diciembre
@@ -1876,7 +1875,7 @@ Para la recuperación de las materias no superadas en Bachillerato se tomará co
 referencia el currículo derivado de la Ley Orgánica 3/2020, de 29 de diciembre.
 4.
 Los alumnos con materias pendientes de superar de cursos anteriores que hayan
-sido cursadas conforme a la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 29 de diciembre, serán evaluados de
+sido cursadas conforme a la Ley Orgánica 8/2013, de 29 de diciembre, serán evaluados de
 las mismas, si continúan formando parte de la organización del curso correspondiente a la
 ordenación derivada de la Ley Orgánica 3/2020, de 29 de diciembre, o bien, si las materias
 
@@ -2085,3 +2084,30 @@ Un curso de una asignatura de contenido análogo.
 Se considerarán asignaturas de contenido análogo siempre que estén debidamente autorizadas y presenten una coincidencia de al menos el
 setenta y cinco por ciento de sus contenidos con la materia de Bachillerato para la que se solicita la convalidación.
 (03/10.342/23)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Cita**: [**BOE-A-1984-17387**](../../../estatal/01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Fundamentado en**: [**D29_2013 Libertad Eleccion Centro Escolar Madrid**](../05_alumnado_y_servicios_escolares/D29_2013_libertad_eleccion_centro_escolar_madrid.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D52_2021 Procedimiento Elaboracion Disposiciones Normativas en Madrid**](../01_marco_normativo_general_y_organico/D52_2021_procedimiento_elaboracion_disposiciones_normativas_madrid.md)
+- [Decreto 64/2022, de 20 de julio, por el que se establece la ordenación y el currículo d...](./D64_2022_ordenacion_curriculo_bachillerato_madrid.md)
+- [**D29_2013 Libertad Eleccion Centro Escolar Madrid**](../05_alumnado_y_servicios_escolares/D29_2013_libertad_eleccion_centro_escolar_madrid.md)
+- [Decreto 23/2023, de 22 de marzo, por el que se regula la atención a las diferencias ind...](../06_atencion_diversidad_y_orientacion/D23_2023_atencion_diferencias_individuales_alumnos_madrid.md)
+- [Decreto 32/2019, de 9 de abril, por el que se establece el marco regulador de la conviv...](../07_convivencia_bienestar_y_protocolos/D32_2019_marco_regulador_convivencia_centros_docentes_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

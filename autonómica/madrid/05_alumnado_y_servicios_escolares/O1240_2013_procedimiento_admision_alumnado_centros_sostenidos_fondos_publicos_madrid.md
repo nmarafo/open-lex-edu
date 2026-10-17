@@ -32,11 +32,10 @@ relaciones:
   - norma_id: norm-es-l-39-2015
   - norma_id: norm-mad-d-29-2013
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-l12-1999-creacion-consejo-escolar-comunidad-madrid
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-mad-d-29-2013
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 ---
@@ -73,7 +72,7 @@ En su virtud, de conformidad con las atribuciones que me confiere el ordenamient
 vigente,
 DISPONGO:
 
-#### Artículo . #### Artículo . #### Capítulo I
+#### Capítulo I
 
 Disposiciones generales
 
@@ -399,7 +398,7 @@ ficas de aprendizaje o historia escolar así lo requieran. En caso de que la fam
 de acogida tenga ya escolarizado algún hijo en el mismo centro escolar solicitado
 para el alumno acogido, se le asignará a este la puntuación que le corresponda por
 el presente apartado, con el fin de facilitar su escolarización.
-En cumplimiento de lo establecido en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de
+En cumplimiento de lo establecido en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de
 Educación, los centros públicos adscritos a efectos de escolarización serán consi-
 derados como centro único a efectos de baremación para el proceso de admisión.
 b)
@@ -619,3 +618,22 @@ Madrid, a 17 de abril de 2013.
 La Consejera de Educación, Juventud y Deporte,
 LUCÍA FIGAR DE LACALLE
 (03/12.778/13)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Fundamentado en**: [**D29_2013 Libertad Eleccion Centro Escolar Madrid**](./D29_2013_libertad_eleccion_centro_escolar_madrid.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**Ley De Creacion Del Consejo Escolar De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L12_1999_creacion_consejo_escolar_comunidad_madrid.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [**D29_2013 Libertad Eleccion Centro Escolar Madrid**](./D29_2013_libertad_eleccion_centro_escolar_madrid.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

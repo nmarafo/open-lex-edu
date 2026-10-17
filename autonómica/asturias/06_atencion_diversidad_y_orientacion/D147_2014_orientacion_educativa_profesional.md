@@ -23,18 +23,10 @@ tags:
 - orientación profesional
 - inclusión
 - Asturias
-relaciones:
-  desarrolla:
-  - norma_id: norm-es-lo2-2006
-    titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-    descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos
-      de la etapa
+relaciones: {}
 fundamentos_derecho:
-- norma_id: norm-es-lo2-2006
-  titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-  descripcion: Marco orgánico estatal de las enseñanzas mínimas
+- norma_id: norm-es-lo-2-2006
 ---
-
 # Decreto 147/2014, de 23 de diciembre, por el que se regula la orientación educativa y profesional en el Principado de Asturias
 
 ## Preámbulo
@@ -47,11 +39,11 @@ Véase Res [PRINCIPADO DE ASTURIAS] 11 mayo 2015, de la Consejería de Educació
 
 El Estatuto de Autonomía del Principado de Asturias atribuye a la Comunidad Autónoma, en su artículo 18, según redacción dada al mismo por la Ley Orgánica 1/1994, de 24 de marzo , la competencia del desarrollo legislativo y ejecución de la enseñanza en toda su extensión, niveles y grados, modalidades y especialidades, de acuerdo con lo dispuesto en el artículo 27 de la Constitución Española y las leyes orgánicas que lo desarrollen, y sin perjuicio de las facultades que atribuye al Estado el artículo 149.1.30 de la Constitución Española y de la alta inspección para su cumplimiento y garantía.
 
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación , modificada por la Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa , diseña un modelo acorde con los valores constitucionales, basado en el respeto a los derechos y libertades en él reconocidos e inspirado en principios tales como la calidad de la educación, la garantía en la igualdad de derechos y oportunidades, la equidad, la no discriminación, la inclusión educativa o la flexibilidad para adecuar la educación a la diversidad de aptitudes, intereses, expectativas y necesidades del alumnado, entre otros.
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación , modificada por la Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa , diseña un modelo acorde con los valores constitucionales, basado en el respeto a los derechos y libertades en él reconocidos e inspirado en principios tales como la calidad de la educación, la garantía en la igualdad de derechos y oportunidades, la equidad, la no discriminación, la inclusión educativa o la flexibilidad para adecuar la educación a la diversidad de aptitudes, intereses, expectativas y necesidades del alumnado, entre otros.
 
-Las referencias en la Ley Orgánica 2/2006, de 3 de mayo , a la orientación educativa y profesional son constantes, configurándose no sólo como principio inspirador del sistema educativo español, sino también como un recurso necesario que las administraciones educativas han de proveer y que ha de ser objeto de atención prioritaria por parte de éstas. De modo que la orientación educativa, psicopedagógica y profesional ha de considerarse un derecho básico y fundamental del alumnado y de sus familias, un recurso al servicio de la mejora de los aprendizajes y del apoyo al profesorado y, en general, al conjunto del sistema.
+Las referencias en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , a la orientación educativa y profesional son constantes, configurándose no sólo como principio inspirador del sistema educativo español, sino también como un recurso necesario que las administraciones educativas han de proveer y que ha de ser objeto de atención prioritaria por parte de éstas. De modo que la orientación educativa, psicopedagógica y profesional ha de considerarse un derecho básico y fundamental del alumnado y de sus familias, un recurso al servicio de la mejora de los aprendizajes y del apoyo al profesorado y, en general, al conjunto del sistema.
 
-El presente decreto, atendiendo a la obligación de proveer de los medios oportunos para garantizar la implantación de la orientación educativa, psicopedagógica y profesional establecida en el artículo 157.1.h) de la citada Ley Orgánica 2/2006, de 3 de mayo , tiene por objeto definir y regular el modelo de orientación educativa y profesional, que incluye la orientación psicopedagógica, en el Principado de Asturias, con la finalidad de propiciar una educación integral en conocimientos, destrezas y valores, según se establece en el artículo 1, letra f) de la citada norma. Supone, además, la superación de la dispersión normativa existente en su regulación dentro del Principado de Asturias y de los efectos derivados de la Orden EDU/849/2010, de 18 de marzo , por la que se regula la ordenación de la educación del alumnado con necesidad de apoyo educativo y se regulan los servicios de orientación educativa en el ámbito de gestión del Ministerio de Educación, en las ciudades de Ceuta y Melilla, que derogó la mayor parte de la normativa estatal en la materia.
+El presente decreto, atendiendo a la obligación de proveer de los medios oportunos para garantizar la implantación de la orientación educativa, psicopedagógica y profesional establecida en el artículo 157.1.h) de la citada [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , tiene por objeto definir y regular el modelo de orientación educativa y profesional, que incluye la orientación psicopedagógica, en el Principado de Asturias, con la finalidad de propiciar una educación integral en conocimientos, destrezas y valores, según se establece en el artículo 1, letra f) de la citada norma. Supone, además, la superación de la dispersión normativa existente en su regulación dentro del Principado de Asturias y de los efectos derivados de la Orden EDU/849/2010, de 18 de marzo , por la que se regula la ordenación de la educación del alumnado con necesidad de apoyo educativo y se regulan los servicios de orientación educativa en el ámbito de gestión del Ministerio de Educación, en las ciudades de Ceuta y Melilla, que derogó la mayor parte de la normativa estatal en la materia.
 
 La regulación contenida en este decreto parte del hecho de que, aun siendo la orientación educativa inherente a la función docente, determinadas tareas exigen un grado de especialización que justifica la existencia de unos servicios integrados por profesorado de la especialidad de orientación educativa. Además, el ejercicio de las diferentes funciones propias de la orientación hace necesario que estos servicios cuenten con profesionales diversos, dependiendo de las enseñanzas que ofrezcan los centros y de las necesidades educativas del alumnado, que han de actuar de manera coordinada, desarrollando su trabajo en ámbitos diferentes asumidos colegiadamente.
 
@@ -59,7 +51,7 @@ Asimismo, la presente disposición asume que la orientación educativa y profesi
 
 El modelo de orientación que se propone se caracteriza en primer lugar, por ser un modelo preferentemente «interno», es decir, un modelo de «orientación en centros» en el que la orientación educativa en todas las etapas se realiza desde los propios centros de manera coordinada. En este modelo, la finalidad de los servicios especializados de orientación educativa y profesional, no es otra que contribuir desde sus funciones específicas, junto con el resto de profesionales que intervienen en la acción educativa, a que todo el alumnado concluya su educación con éxito, de manera que haya podido optimizar sus competencias y se encuentre con los suficientes recursos y estrategias para abordar objetivos y retos posteriores. Al tiempo, se busca contribuir al bienestar emocional y físico del alumnado, y a una educación integral que permita el desarrollo de todas sus capacidades y potencialidades personales.
 
-Además, se refuerza en el modelo el papel de las familias, que aparece reconocido de manera expresa en el apartado h) bis del artículo 1 de la Ley Orgánica 2/2006, de 3 de mayo , introducido por la Ley Orgánica 8/2013, de 9 de diciembre , de modo que los progenitores y tutores legales tienen el derecho y el deber de colaborar con los servicios y recursos de orientación en beneficio de los menores a su cargo.
+Además, se refuerza en el modelo el papel de las familias, que aparece reconocido de manera expresa en el apartado h) bis del artículo 1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , introducido por la Ley Orgánica 8/2013, de 9 de diciembre , de modo que los progenitores y tutores legales tienen el derecho y el deber de colaborar con los servicios y recursos de orientación en beneficio de los menores a su cargo.
 
 En segundo lugar, la orientación se organiza en tres niveles de intervención en función del grado de especialización en orientación educativa y profesional de los profesionales que intervienen. El primer nivel, comprende la atención directa al alumnado realizada por todo el profesorado del centro; el segundo nivel, se ocupa de la atención al alumnado realizada por los profesionales de las unidades, departamentos y equipos de orientación; y el tercer nivel, comprende la atención realizada por los profesionales del equipo regional para la atención al alumnado con necesidad específica de apoyo educativo de cualquier etapa educativa.
 
@@ -87,7 +79,7 @@ El presente decreto tiene por objeto definir y fijar las bases del modelo de ori
 
 Este decreto será de aplicación en los centros docentes no universitarios sostenidos con fondos públicos del ámbito territorial de la Comunidad Autónoma Principado de Asturias, a excepción de aquellos que impartan enseñanzas de idiomas, artísticas y deportivas, consideradas como de régimen especial en el
 
-artículo 3.6 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 3.6 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 .
 
@@ -457,7 +449,7 @@ Cada departamento de orientación contará con un jefe o una jefa, designado por
 
 Sin perjuicio de lo establecido en la
 
-disposición adicional octava de la Ley Orgánica 2/2006, de 3 de mayo
+disposición adicional octava de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , la jefatura del departamento de orientación será desempeñada, con carácter general, por un funcionario docente de carrera, de la especialidad de orientación educativa.
 
@@ -1144,3 +1136,11 @@ Disposición final primera Habilitación normativa Se faculta a la persona titul
 Disposición final segunda Entrada en vigor El presente decreto entrará en vigor a los veinte días de su publicación en el Boletín Oficial del Principado de Asturias.
 
 Anexo Equipos de Orientación Educativa Organización territorial por sectores Equipos Ubicación de la sede Ámbito de actuación por concejos Oviedo Oviedo Oviedo, Llanera, Proaza, Quirós, Ribera de Arriba, Teverga, Santo Adriano, Riosa y Morcín Grado Grado Belmonte de Miranda, Candamo, Grado, Las Regueras, Salas, Somiedo, Yermes y Tameza Siero - Infiesto Lugones Bimenes, Cabranes, Siero, Sariego, Nava, Piloña, Noreña Avilés Avilés Avilés, Corvera de Asturias, Cudillero, Gozón, Muros de Nalón, Pravia, Soto del Barco, Castrillón, Illas Gijón Gijón Gijón, Caravia, Carreño, Colunga, Villaviciosa Nalón Sama Caso, Langreo, Laviana, San Martín del Rey Aurelio, Sobrescobio Caudal Mieres Mieres, Aller , Lena Suroccidente Cangas del Narcea Cangas del Narcea, Allande, Degaña, Tineo, Ibias Noroccidente Vegadeo- Jarrio Vegadeo, Boal, Castropol, Coaña, El Franco, Illano, Navia, Santa Eulalia de Oscos, San Martín de Oscos, Tapia de Casariego, Grandas de Salime, Taramundi, Valdés, Villayón, Pesoz, San Tirso de Abres, Villanueva de Oscos Oriente Llanes Llanes, Cabrales, Cangas de Onís, Onís, Parres , Peñamellera Alta ,Peñamellera Baja, Ribadedeva, Ribadesella, Ponga, Amieva
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+

@@ -17,6 +17,11 @@ fuente_pdf_oficial: http://www.juntadeandalucia.es/boja/2006/215/d1.pdf
 clasificacion:
   categoria_canonica: 01_marco_normativo_general_y_organico
   subcategoria: Marco normativo general
+relaciones: {}
+fundamentos_derecho: []
+categoria: 01_marco_normativo_general_y_organico
+fecha_promulgacion: '2024-01-01'
+comunidad_autonoma: Andalucía
 ---
 
 # Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.

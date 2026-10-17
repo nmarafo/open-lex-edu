@@ -189,3 +189,18 @@ EMILIO VICIANA DURO
 La Presidenta,
 ISABEL DÍAZ AYUSO
 (03/6.391/24)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Modifica**: [**D248_2023 Estructura Organica Consejeria Educacion Ciencia Universidades Madrid**](./D248_2023_estructura_organica_consejeria_educacion_ciencia_universidades_madrid.md)
+
+### Fundamentos de Derecho
+- [**D248_2023 Estructura Organica Consejeria Educacion Ciencia Universidades Madrid**](./D248_2023_estructura_organica_consejeria_educacion_ciencia_universidades_madrid.md)
+- [**D52_2021 Procedimiento Elaboracion Disposiciones Normativas en Madrid**](./D52_2021_procedimiento_elaboracion_disposiciones_normativas_madrid.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](./L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [**Reglamento Organico De La Inspeccion Educativa De La Comunidad De Madrid**](../04_organizacion_escolar_y_funcionamiento/D61_2019_organizacion_estructura_funcionamiento_inspeccion_educativa_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+

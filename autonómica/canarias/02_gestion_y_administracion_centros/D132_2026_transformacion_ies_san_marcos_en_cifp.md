@@ -30,7 +30,6 @@ tags:
 relaciones:
   fundamentado_en:
   - norma_id: norm-can-l-6-2014
-  - norma_id: norm-can-d-224-2017
   - norma_id: norm-es-lo-3-2022
 fundamentos_derecho:
 - norma_id: norm-can-l-6-2014
@@ -39,9 +38,8 @@ fundamentos_derecho:
 - norma_id: norm-can-d-224-2017-roc-cifp
 - norma_id: norm-can-d-81-2010
 - norma_id: norm-can-o-2013-10-09
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-can-res-134
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-can-res-134
 - norma_id: norm-es-lo-8-1985
 - norma_id: norm-es-lo-3-2022
 - norma_id: norm-es-2021-20113
@@ -84,13 +82,13 @@ específica de apoyo educativo, como garantía de la equidad y calidad de la ens
 Asimismo, las Administraciones educativas deberán tener en cuenta las consignaciones 
 presupuestarias existentes y el principio de economía y eficiencia en el uso de los recursos 
 públicos.
-El artículo 78.2.b) de la [Ley Orgánica 3/2022](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de ordenación e 
+El artículo 78.2.b) de la [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de ordenación e 
 integración de la Formación Profesional, contempla que, previa autorización administrativa 
 e inscripción registral, podrán impartir ofertas de formación profesional los centros 
 integrados de formación profesional, destacando en su artículo 79.6 que se impulsará la 
 especialización de los centros de formación profesional, la creación de centros integrados 
 y la generación de redes de especialización inteligente entre ellos.
-En concordancia con lo anterior, el artículo 197.5 del [Real Decreto 659/2023](../03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de 
+En concordancia con lo anterior, el artículo 197.5 del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de 
 julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, prevé 
 boc-a-2026-179-3175
 que las administraciones competentes impulsarán la especialización de los centros del 
@@ -122,7 +120,7 @@ CIFP) en Icod de los Vinos, por transformación del Instituto de Educación Secu
 (IES) “San Marcos”, sito en el municipio de Icod de los Vinos, en la isla Tenerife.
 El CIFP en Icod de los Vinos surge como respuesta a las necesidades del norte de la 
 isla de Tenerife para reforzar la oferta formativa en el marco del Sistema de Formación 
-Profesional que propugna la precitada [Ley Orgánica 3/2022](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, evitando los 
+Profesional que propugna la precitada [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, evitando los 
 desplazamientos del alumnado de esta zona hacia el área metropolitana de la isla. En el 
 caso del municipio de Icod de los Vinos, esta previsión se refiere al alumnado que reside en 
 esta ciudad, complementando y reforzando la oferta del Sistema de Formación Profesional 
@@ -212,7 +210,7 @@ establecido en el artículo 14, apartados 1 y 2, de la Orden de 2 de agosto de 2
 Consejería de Educación, Universidades, Cultura y Deportes, por la que se determinan los 
 puestos de trabajo docentes de carácter singular, sus condiciones y requisitos y se establecen 
 las normas aplicables a los concursos de traslados que se convoquen para funcionarias y 
-funcionarios de los Cuerpos docentes a que se refiere la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de 
+funcionarios de los Cuerpos docentes a que se refiere la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de 
 mayo, de Educación, así como a la ordenación del personal docente, en el ámbito de la 
 Comunidad Autónoma de Canarias. La modificación de los destinos del personal laboral 
 docente se hará conforme a la legislación laboral vigente que resulte de su aplicación.
@@ -246,3 +244,27 @@ Fernando Clavijo Batlle.
 EL CONSEJERO DE EDUCACIÓN, FORMACIÓN 
 PROFESIONAL, ACTIVIDAD FÍSICA Y DEPORTES, 
 Hipólito Alejandro Suárez Nuez.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Fundamentado en**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+
+### Fundamentos de Derecho
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**D112_2011 Centros Integrados de Formacion Profesional CIFP**](./D112_2011_regulan_centros_integrados_formacion_profesional_canarias.md)
+- [**Resolucion BOC 25**](../03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- [**D224_2017 ROC Centros Integrados de Formacion Profesional CIFP Canarias**](../04_organizacion_escolar_y_funcionamiento/D224_2017_reglamento_organizacion_funcionamiento_centros_integrados_fp_canarias.md)
+- [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

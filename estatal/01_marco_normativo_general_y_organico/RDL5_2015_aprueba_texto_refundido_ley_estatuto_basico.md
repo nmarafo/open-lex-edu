@@ -30,7 +30,6 @@ tags:
 - trebep
 relaciones:
   cita:
-  - norma_id: norm-es-rdleg-5-2015
   - norma_id: norm-es-2012-9364
     capitulo_origen: Capítulo IV. Derecho a la negociación colectiva, representación
       y participación institucional. Derecho de
@@ -38,61 +37,12 @@ relaciones:
     - D. Derogatoria única. Derogación normativa.
     articulos_destino:
     - Art. 13
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título III
-    capitulo_origen: Capítulo IV. Derecho a la negociación colectiva, representación
-      y participación institucional. Derecho de reunión.
-    articulos_origen:
-    - Art. 33
-    articulos_destino:
-    - Art. 6
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título III
-    capitulo_origen: Capítulo IV. Derecho a la negociación colectiva, representación
-      y participación institucional. Derecho de reunión.
-    articulos_origen:
-    - Art. 35
-    articulos_destino:
-    - Art. 35
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título III
-    capitulo_origen: Capítulo V. Derecho a la jornada de trabajo, permisos y vacaciones.
-    articulos_origen:
-    - Art. 48
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título III
-    capitulo_origen: Capítulo VI. Deberes de los empleados públicos. Código de Conducta.
-    articulos_origen:
-    - Art. 52
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título III
-    capitulo_origen: Capítulo VI. Deberes de los empleados públicos. Código de Conducta.
-    articulos_origen:
-    - Art. 53
   - norma_id: norm-es-2013-12632
     titulo_origen: Título IV
     capitulo_origen: Capítulo I. Acceso al empleo público y adquisición de la relación
       de servicio.
     articulos_origen:
     - Art. 59
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo I. Acceso al empleo público y adquisición de la relación
-      de servicio.
-    articulos_origen:
-    - Art. 62
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título VII
-    articulos_origen:
-    - Art. 95
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Adicional segunda. Aplicación de las disposiciones de este Estatuto a las.
-    articulos_destino:
-    - Art. 149
-    disposiciones_destino:
-    - D. Adicional primera
   - norma_id: norm-es-l-40-2015
     titulo_origen: Título VIII
     articulos_origen:
@@ -100,19 +50,10 @@ relaciones:
     articulos_destino:
     - Art. 109
     - Art. 110
-  - norma_id: norm-es-l-40-2015
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Transitoria séptima. Referencia a los Organismos Reguladores.
   - norma_id: norm-es-1985-5392
     titulo_origen: Título VIII
     articulos_origen:
     - Art. 7
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título VIII
-    capitulo_origen: Capítulo III. del título VII.
-    articulos_origen:
-    - D. Final segunda.
   modifica:
   - norma_id: norm-es-l-53-1984
     capitulo_origen: Capítulo IV. Derecho a la negociación colectiva, representación
@@ -122,14 +63,6 @@ relaciones:
       del.
     disposiciones_destino:
     - D. Final tercera
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo IV. Derecho a la negociación colectiva, representación
-      y participación institucional. Derecho de
-    articulos_origen:
-    - D. Final tercera. Modificación de la Ley 53/1984, de 26 de diciembre, de incompatibilidades
-      del.
-    disposiciones_destino:
-    - D. Derogatoria única
   - norma_id: norm-es-2015-8470
     capitulo_origen: Capítulo IV. Derecho a la negociación colectiva, representación
       y participación institucional. Derecho de
@@ -137,26 +70,7 @@ relaciones:
     - D. Derogatoria única. Derogación normativa.
     disposiciones_destino:
     - D. Final cuarta
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título III
-    capitulo_origen: Capítulo IV. Derecho a la negociación colectiva, representación
-      y participación institucional. Derecho de reunión.
-    articulos_origen:
-    - Art. 35
-  - norma_id: norm-es-l-53-1984
-    titulo_origen: Título VIII
-    capitulo_origen: Capítulo III. del título VII.
-    articulos_origen:
-    - D. Final tercera. Modificación de la Ley 53/1984, de 26 de diciembre, de.
-    disposiciones_destino:
-    - D. Final tercera
   fundamentado_en:
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título VI
-    articulos_origen:
-    - Art. 87
-    articulos_destino:
-    - Art. 93
   - norma_id: norm-es-1985-5392
     titulo_origen: Título VIII
     articulos_origen:
@@ -166,22 +80,6 @@ relaciones:
     - Art. 92 bis
     disposiciones_destino:
     - D. Adicional primera
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Adicional segunda. Aplicación de las disposiciones de este Estatuto a las.
-    articulos_destino:
-    - Art. 149
-    - Art. 92 bis
-    disposiciones_destino:
-    - D. Adicional primera
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título VIII
-    capitulo_origen: Capítulo III. del título VII.
-    articulos_origen:
-    - D. Final primera. Habilitación competencial.
-    articulos_destino:
-    - Art. 149
   - norma_id: norm-es-1984-17387
   - norma_id: norm-es-2012-9364
   - norma_id: norm-es-2013-12632
@@ -223,31 +121,9 @@ relaciones:
   - norma_id: norm-es-lo-3-2018
   - norma_id: norm-es-rd-1364-2010
   - norma_id: norm-es-rd-276-2007
-  - norma_id: norm-can-res-boc-1994-083-144
-  - norma_id: norm-can-convenio-3-laboral
-  - norma_id: norm-can-res-boc-2007-036-147
-  - norma_id: norm-can-res-boc-1998-140-142
-  - norma_id: norm-can-res-boc-2002-147-141
-  - norma_id: norm-can-res-boc-2005-080-146
-  - norma_id: norm-can-res-boc-2007-009-143
-  - norma_id: norm-can-res-boc-1996-057-140
-  - norma_id: norm-mad-o-123-2015
-  - norma_id: norm-and-o-18-6-2020
-  desarrollado_por:
-  - norma_id: norm-can-res-boc-1994-083-144
-  - norma_id: norm-can-convenio-3-laboral
-  - norma_id: norm-can-res-boc-2007-036-147
-  - norma_id: norm-can-res-boc-1998-140-142
-  - norma_id: norm-can-res-boc-2002-147-141
-  - norma_id: norm-can-res-boc-2005-080-146
-  - norma_id: norm-can-res-boc-2007-009-143
-  - norma_id: norm-can-res-boc-1996-057-140
-  - norma_id: norm-mad-o-123-2015
-  - norma_id: norm-and-o-18-6-2020
   fundamentos_derecho:
   - norma_id: norm-es-ce-1978
   articulos:
-  - norma_id: '103'
   - norma_id: norm-es-1984-17387
   - norma_id: norm-es-2015-8470
   - norma_id: norm-es-l-40-2015
@@ -319,7 +195,7 @@ Disposición adicional decimoséptima.. Medidas dirigidas al control de la tempo
 
 #### Disposición final segunda.
 
-#### Disposición final tercera. Modificación de la [Ley 53/1984](./L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md), de 26 de diciembre, de incompatibilidades del.
+#### Disposición final tercera. Modificación de la Ley 53/1984, de 26 de diciembre, de incompatibilidades del.
 
 de la Constitución Española, autoriza al Gobierno para aprobar, en el. plazo de doce meses a partir de la entrada en vigor de esta ley, un texto refundido en el que se integren, debidamente regularizadas, aclaradas y armonizadas, la Ley 7/2007, de 12 de abril, del Estatuto Básico del Empleado Público, y las disposiciones en materia de régimen jurídico del empleo público contenidas en normas con rango de ley que la hayan modificado, y las que, afectando a su ámbito material, puedan, en su caso, promulgarse antes de la aprobación por Consejo de Ministros de los textos refundidos que procedan y así se haya previsto en las mismas. Asimismo, el artículo dos de la citada ley, prevé que los reales decretos legislativos que se dicten de acuerdo con la presente ley incluirán la derogación expresa de las normas que hayan sido objeto de refundición así como de aquellas disposiciones reglamentarias dictadas en aplicación y desarrollo de las mismas que resulten incompatibles con la refundición efectuada. De acuerdo con la citada habilitación se ha procedido a elaborar el texto refundido, siguiendo los criterios que a continuación se exponen. En primer lugar, se ha procedido a integrar en un texto único todas las modificaciones introducidas en la Ley 7/2007, de 12 de abril, a través de diversas leyes que bien han dado una nueva redacción a determinados preceptos, bien, han introducido nuevas disposiciones. En segundo lugar, y de acuerdo con la delegación conferida, se han incluido en el texto las disposiciones en materia de régimen jurídico del empleo público contenidas en normas con rango de ley que la hayan modificado, entendiendo por tales únicamente aquellas normas con rango de ley, y carácter de legislación básica, que de manera indiscutible afectan al ámbito material de la Ley 7/2007, de 12 de abril, y que no tengan un mero carácter coyuntural o temporal, sino que han sido aprobadas con vocación de permanencia. Por otra parte, el principio de seguridad jurídica ha guiado toda la elaboración de este texto refundido. En este sentido, en todo momento se ha perseguido el objetivo unificador que encarna esta clase de textos refundidos, lo que se ha realizado a través de la actualización, aclaración y armonización de las distintas leyes que lo conforman, dando lugar a un nuevo texto, completo y sistemático. Asimismo, se entiende que esta tendencia unificadora no puede ser óbice para que se incluyan en el texto refundido, debidamente integradas, todas aquellas normas que son necesarias para evitar que se produzca un vacío legal, como ocurre con la regulación relativa a los títulos universitarios oficiales correspondientes a la anterior ordenación exigibles para el ingreso en las Administraciones Públicas; o aquellas que, si bien podrían tener un carácter temporal, aun no se han consumado al no haberse cumplido la condición prevista para ello, condición que en la mayoría de los supuestos supone la aprobación de las correspondientes leyes de desarrollo, como es el caso de alguna de las normas incluidas en la disposición derogatoria única de la Ley 7/2007, de 12 de abril, cuya derogación se preveía que se produciría, como se señalaba, cuando entrasen en vigor las leyes de desarrollo, leyes que en la mayoría de los casos aún no se han aprobado. Por último, y como fruto de la integración operada, se ha procedido a ajustar la numeración de las disposiciones como consecuencia de las distintas derogaciones que ya se habían producido con anterioridad. En su virtud, a propuesta del Ministro de Hacienda y Administraciones Públicas, de acuerdo con el Consejo de Estado y previa deliberación del Consejo de Ministros en su reunión del día 30 de octubre de 2015,
 DISPONGO:
@@ -343,7 +219,7 @@ Quedan derogadas todas las disposiciones de igual o inferior rango que se oponga
 
 6. El artículo 7, el artículo 8, apartados uno y dos, el artículo 11 y el.
 
-artículo 13, apartado 1, del Real Decreto-[ley 20/2012](../08_personal_docente/RD20_2012_real_decreto_ley_medidas_garantizar_estabilidad.md), de 13 de julio, de medidas para garantizar la estabilidad presupuestaria y de fomento de la competitividad.
+artículo 13, apartado 1, del Real Decreto-ley 20/2012, de 13 de julio, de medidas para garantizar la estabilidad presupuestaria y de fomento de la competitividad.
 
 7. La disposición adicional cuarta de la Ley Orgánica 9/2013, de 20 de diciembre, de control de la deuda comercial en el sector publico.
 
@@ -1656,7 +1532,7 @@ Las disposiciones de este Estatuto se dictan al amparo del artículo 149.1.18.ª
 
 Las previsiones de esta ley son de aplicación a todas las comunidades autónomas respetando en todo caso las posiciones singulares en materia de sistema institucional y las competencias exclusivas y compartidas en materia de función pública y de autoorganización que les atribuyen los respectivos Estatutos de Autonomía, en el marco de la Constitución.
 
-#### Disposición final tercera. Modificación de la [Ley 53/1984](./L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md), de 26 de diciembre, de.
+#### Disposición final tercera. Modificación de la Ley 53/1984, de 26 de diciembre, de.
 
 incompatibilidades del personal al servicio de las Administraciones Públicas. Se modifica el apartado 1 del artículo 16, que queda redactado de la siguiente forma:
 «No podrá autorizarse o reconocerse compatibilidad al personal funcionario, al personal eventual y al personal laboral cuando las retribuciones complementarias que tengan derecho a percibir del apartado b) del artículo 24 l.
@@ -1677,17 +1553,14 @@ Función Pública que se dicten en desarrollo de este Estatuto. La disposición 
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Modifica**: [**L53_1984 Incompatibilidades del Personal Publico**](./L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) (D. Final tercera) desde *(Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de, D. Final tercera. Modificación de la [Ley 53/1984](./L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md), de 26 de diciembre, de incompatibilidades del.)*
-- **Modifica**: `norm-es-c-1978` (D. Derogatoria única) desde *(Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de, D. Final tercera. Modificación de la [Ley 53/1984](./L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md), de 26 de diciembre, de incompatibilidades del.)*
-- **Modifica**: [**BOE-A-2015-8470**](./L26_2015_modificacion_sistema_proteccion_infancia_adolescencia.md) (D. Final cuarta) desde *(Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de, D. Derogatoria única. Derogación normativa.)*
-- **Modifica**: `norm-es-c-1978` desde *(Título III, Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión., Art. 35)*
-- **Modifica**: [**L53_1984 Incompatibilidades del Personal Publico**](./L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) (D. Final tercera) desde *(Título VIII, Capítulo III. del título VII., D. Final tercera. Modificación de la [Ley 53/1984](./L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md), de 26 de diciembre, de.)*
-- **Deroga**: [**BOE-A-1984-17387**](./L30_1984_medidas_reforma_funcion_publica.md) (Art. 1, Art. 2, Art. 3, Art. 4, Art. 5, D. Final cuarta) desde *(Título VIII, D. Derogatoria única.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 93) desde *(Título VI, Art. 87)*
-- **Fundamentado en**: [**BOE-A-1985-5392**](../02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md) (Art. 149, Art. 92 bis, D. Adicional primera) desde *(Título VIII, D. Adicional segunda. Aplicación de las disposiciones de este Estatuto a las.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, Art. 92 bis, D. Adicional primera) desde *(Título VIII, D. Adicional segunda. Aplicación de las disposiciones de este Estatuto a las.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149) desde *(Título VIII, Capítulo III. del título VII., D. Final primera. Habilitación competencial.)*
+### Relaciones Directas
+- **Cita**: [**BOE-A-2012-9364**](../08_personal_docente/RD20_2012_real_decreto_ley_medidas_garantizar_estabilidad.md)
+- **Cita**: [**BOE-A-2013-12632**](../07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
+- **Cita**: [**L40_2015 Regimen Juridico del Sector Publico**](./L40_2015_regimen_juridico_sector_publico.md)
+- **Cita**: [**BOE-A-1985-5392**](../02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md)
+- **Modifica**: [**L53_1984 Incompatibilidades del Personal Publico**](./L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md)
+- **Modifica**: [**BOE-A-2015-8470**](./L26_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
+- **Fundamentado en**: [**BOE-A-1985-5392**](../02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md)
 - **Fundamentado en**: [**BOE-A-1984-17387**](./L30_1984_medidas_reforma_funcion_publica.md)
 - **Fundamentado en**: [**BOE-A-2012-9364**](../08_personal_docente/RD20_2012_real_decreto_ley_medidas_garantizar_estabilidad.md)
 - **Fundamentado en**: [**BOE-A-2013-12632**](../07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
@@ -1695,6 +1568,7 @@ Función Pública que se dicten en desarrollo de este Estatuto. La disposición 
 - **Fundamentado en**: [**CE_1978 Constitucion Espanola**](./DOC1_constitucion_espanola.md)
 - **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](./L40_2015_regimen_juridico_sector_publico.md)
 - **Fundamentado en**: [**L53_1984 Incompatibilidades del Personal Publico**](./L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md)
+- **Deroga**: [**BOE-A-1984-17387**](./L30_1984_medidas_reforma_funcion_publica.md)
 - **Fundamento de**: [**BOE-A-1979-29491**](../08_personal_docente/DOC1_instrumento_ratificacion_acuerdo_entre_estado_espanol.md)
 - **Fundamento de**: [**BOE-A-1985-7820**](../08_personal_docente/RD598_1985_incompatibilidades_personal_servicio_administracion_estado_seguridad.md)
 - **Fundamento de**: [**BOE-A-1993-23257**](../08_personal_docente/RD850_1993_aprueban_temarios_han_regir_procedimientos_ingreso.md)
@@ -1715,28 +1589,21 @@ Función Pública que se dicten en desarrollo de este Estatuto. La disposición 
 - **Fundamento de**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
 - **Fundamento de**: [**RD1364_2010 Regulacion del Concurso de Traslados Docente**](../08_personal_docente/RD1364_2010_regula_concurso_traslados_ambito_estatal_entre.md)
 - **Fundamento de**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
-- **Fundamento de**: `norm-can-res-boc-1994-083-144`
-- **Fundamento de**: `norm-can-convenio-3-laboral`
-- **Fundamento de**: `norm-can-res-boc-2007-036-147`
-- **Fundamento de**: `norm-can-res-boc-1998-140-142`
-- **Fundamento de**: `norm-can-res-boc-2002-147-141`
-- **Fundamento de**: `norm-can-res-boc-2005-080-146`
-- **Fundamento de**: `norm-can-res-boc-2007-009-143`
-- **Fundamento de**: `norm-can-res-boc-1996-057-140`
-- **Fundamento de**: `norm-mad-o-123-2015`
-- **Fundamento de**: `norm-and-o-18-6-2020`
-- **Cita a**: `norm-es-rdleg-5-2015`
-- **Cita a**: [**BOE-A-2012-9364**](../08_personal_docente/RD20_2012_real_decreto_ley_medidas_garantizar_estabilidad.md) (Art. 13) desde *(Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de, D. Derogatoria única. Derogación normativa.)*
-- **Cita a**: `norm-es-c-1978` (Art. 6) desde *(Título III, Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión., Art. 33)*
-- **Cita a**: `norm-es-c-1978` (Art. 35) desde *(Título III, Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión., Art. 35)*
-- **Cita a**: `norm-es-c-1978` desde *(Título III, Capítulo V. Derecho a la jornada de trabajo, permisos y vacaciones., Art. 48)*
-- **Cita a**: `norm-es-c-1978` desde *(Título III, Capítulo VI. Deberes de los empleados públicos. Código de Conducta., Art. 52)*
-- **Cita a**: `norm-es-c-1978` desde *(Título III, Capítulo VI. Deberes de los empleados públicos. Código de Conducta., Art. 53)*
-- **Cita a**: [**BOE-A-2013-12632**](../07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md) desde *(Título IV, Capítulo I. Acceso al empleo público y adquisición de la relación de servicio., Art. 59)*
-- **Cita a**: `norm-es-c-1978` desde *(Título IV, Capítulo I. Acceso al empleo público y adquisición de la relación de servicio., Art. 62)*
-- **Cita a**: `norm-es-c-1978` desde *(Título VII, Art. 95)*
-- **Cita a**: `norm-es-c-1978` (Art. 149, D. Adicional primera) desde *(Título VIII, D. Adicional segunda. Aplicación de las disposiciones de este Estatuto a las.)*
-- **Cita a**: [**L40_2015 Regimen Juridico del Sector Publico**](./L40_2015_regimen_juridico_sector_publico.md) (Art. 109, Art. 110) desde *(Título VIII, D. Adicional cuarta. Aplicación de este Estatuto a las autoridades administrativas.)*
-- **Cita a**: [**L40_2015 Regimen Juridico del Sector Publico**](./L40_2015_regimen_juridico_sector_publico.md) desde *(Título VIII, D. Transitoria séptima. Referencia a los Organismos Reguladores.)*
-- **Cita a**: [**BOE-A-1985-5392**](../02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md) desde *(Título VIII, Art. 7)*
-- **Cita a**: `norm-es-c-1978` desde *(Título VIII, Capítulo III. del título VII., D. Final segunda.)*
+- **Fundamentos derecho**: [**CE_1978 Constitucion Espanola**](./DOC1_constitucion_espanola.md)
+- **Articulos**: [**BOE-A-1984-17387**](./L30_1984_medidas_reforma_funcion_publica.md)
+- **Articulos**: [**BOE-A-2015-8470**](./L26_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
+- **Articulos**: [**L40_2015 Regimen Juridico del Sector Publico**](./L40_2015_regimen_juridico_sector_publico.md)
+- **Articulos**: [**L53_1984 Incompatibilidades del Personal Publico**](./L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md)
+- **Articulos**: [**BOE-A-1985-5392**](../02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md)
+- **Articulos**: [**BOE-A-2013-12632**](../07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
+- **Articulos**: [**BOE-A-2012-9364**](../08_personal_docente/RD20_2012_real_decreto_ley_medidas_garantizar_estabilidad.md)
+
+### Fundamentos de Derecho
+- [**BOE-A-2015-8470**](./L26_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
+- [**BOE-A-1984-17387**](./L30_1984_medidas_reforma_funcion_publica.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](./L40_2015_regimen_juridico_sector_publico.md)
+- [**L53_1984 Incompatibilidades del Personal Publico**](./L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md)
+- [**BOE-A-1985-5392**](../02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md)
+- [**BOE-A-2013-12632**](../07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
+- [**BOE-A-2012-9364**](../08_personal_docente/RD20_2012_real_decreto_ley_medidas_garantizar_estabilidad.md)
+

@@ -24,29 +24,27 @@ tags:
 - currículo
 - LOMLOE
 - Educación Secundaria Obligatoria y Bachillerato
-relaciones:
-  desarrolla:
-  - norma_id: norm-es-lo2-2006
-    titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-    descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos
-      de la etapa
+relaciones: {}
 fundamentos_derecho:
-- norma_id: norm-es-lo2-2006
-  titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-  descripcion: Marco orgánico estatal de las enseñanzas mínimas
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-es-rd-217-2022
+- norma_id: norm-es-rd-243-2022
+- norma_id: norm-ctb-o-40-2022
 ---
-
 # Decreto 73/2022, de 27 de julio, por el que se establece el currículo de la Educación Secundaria Obligatoria y del Bachillerato en la Comunidad Autónoma de Cantabria
 
 Véase la Orden EDU/41/2022 de 8 de agosto por la que se regulan los programas de diversificación curricular en los centros que imparten Educación Secundaria Obligatoria en la Comunidad Autónoma de Cantabria («B.O.C.» 12 agosto). LE0000736066_20220813
 
-Véase la Orden EDU/40/2022, de 8 de agosto, por la que se dictan instrucciones para la implantación de la Educación Secundaria Obligatoria en la Comunidad Autónoma de Cantabria («B.O.C.» 12 agosto). LE0000736064_20220813
+Véase la [Orden EDU/40/2022](./O40_2022_instrucciones_implantacion_educacion_secundaria_obligatoria_cantabria.md), de 8 de agosto, por la que se dictan instrucciones para la implantación de la Educación Secundaria Obligatoria en la Comunidad Autónoma de Cantabria («B.O.C.» 12 agosto). LE0000736064_20220813
 
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE) en la redacción dada por la Ley Orgánica 3/2020, de 29 de diciembre , por la que se modifica la ley Orgánica 2/2006, de 3 de mayo, de Educación , define, en su artículo 6.1, el currículo, como el conjunto de objetivos, competencias, contenidos, métodos pedagógicos y criterios de evaluación de cada una de las enseñanzas reguladas en la presente ley.
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE) en la redacción dada por la Ley Orgánica 3/2020, de 29 de diciembre , por la que se modifica la [ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación , define, en su artículo 6.1, el currículo, como el conjunto de objetivos, competencias, contenidos, métodos pedagógicos y criterios de evaluación de cada una de las enseñanzas reguladas en la presente ley.
 
 El apartado 3 de dicho artículo establece que, con el fin de asegurar una formación común y garantizar la validez de los títulos correspondientes, el Gobierno, previa consulta a las Comunidades Autónomas, fijará en relación con los objetivos, competencias, contenidos y criterios de evaluación, los aspectos básicos del currículo que constituyen las enseñanzas mínimas.
 
-El Real Decreto 217/2022, de 29 de marzo , establece la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria, y el Real Decreto 243/2022, de 5 de abril , se establece la ordenación y las enseñanzas mínimas del Bachillerato, fijan los aspectos básicos del currículo en las etapas educativas.
+El [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo , establece la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria, y el [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril , se establece la ordenación y las enseñanzas mínimas del Bachillerato, fijan los aspectos básicos del currículo en las etapas educativas.
 
 El artículo 6.5 de la LOE dispone que las Administraciones Educativas establecerán el currículo de las distintas enseñanzas reguladas en la ley, del que formarán parte los aspectos básicos señalados en los apartados anteriores.
 
@@ -74,7 +72,7 @@ De manera excepcional se prevé que el alumnado de esta etapa educativa pueda pr
 
 Este decreto concreta y fija, para la Comunidad Autónoma de Cantabria, los elementos que constituyen el nuevo currículo, como son las competencias específicas, los criterios de evaluación y los saberes básicos en las materias de las etapas de Educación Secundaria Obligatoria y Bachillerato, a partir de los Reales Decretos 217/2022, de 29 de marzo , y 243/2022, de 5 de abril , por los que se establecen la ordenación y las enseñanzas mínimas, respectivamente, de las etapas de Educación Secundaria Obligatoria y Bachillerato.
 
-El presente decreto se ha elaborado atendiendo a los principios de buena regulación contenidos en el artículo 129 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas y en el artículo 46 de la Ley 5/2018, de 22 de noviembre , de Régimen Jurídico del Gobierno, de la Administración y del Sector Público Institucional de la Comunidad Autónoma de Cantabria.
+El presente decreto se ha elaborado atendiendo a los principios de buena regulación contenidos en el artículo 129 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas y en el artículo 46 de la Ley 5/2018, de 22 de noviembre , de Régimen Jurídico del Gobierno, de la Administración y del Sector Público Institucional de la Comunidad Autónoma de Cantabria.
 
 En consecuencia, a propuesta de la consejera de Educación y Formación Profesional con el dictamen del Consejo Escolar de Cantabria, y previa deliberación del Consejo de Gobierno en su reunión del día 27 de julio de 2022.
 
@@ -92,7 +90,7 @@ El presente decreto tiene por objeto establecer el currículo de la Educación S
 
 De acuerdo con lo establecido en el
 
-artículo 6.1 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 6.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , se entiende por currículo el conjunto de objetivos, competencias, contenidos, métodos pedagógicos y criterios de evaluación de cada una de las enseñanzas.
 
@@ -132,7 +130,7 @@ La Consejería competente en materia de Educación establecerá el currículo de
 
 Los centros docentes concretarán y adaptarán los currículos establecidos en el presente decreto, concreción que formará parte del proyecto educativo al que se refiere el
 
-artículo 121.1 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 121.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , y los adaptarán a las características del alumnado y a su realidad socioeducativa.
 
@@ -212,7 +210,7 @@ Conocer y valorar el patrimonio histórico, natural y cultural, y las tradicione
 
 Las competencias clave del currículo establecidas en Educación Secundaria Obligatoria, de acuerdo con el
 
-Real Decreto 217/2022, de 29 de marzo
+[Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo
 
 , a efectos de este decreto, son las siguientes:
 
@@ -254,7 +252,7 @@ El Perfil de salida del alumnado al término de la enseñanza básica fija las c
 
 Cada una de las competencias clave y el Perfil de salida del alumnado al término de la enseñanza básica vienen recogidas en el Anexo I del
 
-Real Decreto 217/2022, de 29 de marzo
+[Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo
 
 .
 
@@ -268,7 +266,7 @@ Las competencias específicas para la etapa, su relación con los descriptores d
 
 Las agrupaciones por ámbitos que se establezcan al amparo de lo dispuesto en los artículos 5.4 y 8.6 del
 
-Real Decreto 217/2022, de 29 de marzo
+[Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo
 
 , deberán respetar las competencias específicas, los criterios de evaluación y los saberes básicos de las materias que se integren en estos.
 
@@ -350,7 +348,7 @@ La Educación Secundaria Obligatoria comprende cuatro cursos académicos y se or
 
 Los cuatro cursos de la etapa de Educación Secundaria Obligatoria se seguirán ordinariamente entre los doce y los dieciséis años de edad. Con carácter general y sin perjuicio de lo dispuesto en el
 
-artículo 28.5 de la Ley Orgánica 2/2006, de 3 de mayo
+artículo 28.5 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , el alumnado tendrá derecho a permanecer en régimen ordinario cursando esta etapa hasta los dieciocho años de edad, cumplidos en el año en que finalice el curso.
 
@@ -364,7 +362,7 @@ El cuarto curso tendrá carácter orientador, tanto para los estudios postobliga
 
 De conformidad con el
 
-artículo 8 del Real Decreto 217/2022, de 29 de marzo
+artículo 8 del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo
 
 , las materias de los cursos primero a tercero de la etapa, serán las siguientes:
 
@@ -534,7 +532,7 @@ En cada uno de los cursos, el alumnado deberá elegir, además, una materia opta
 
 Las materias que deberá cursar todo el alumnado de cuarto curso, de conformidad con el
 
-artículo 9 del Real Decreto 217/2022, de 29 de marzo
+artículo 9 del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo
 
 , serán las siguientes:
 
@@ -672,7 +670,7 @@ Se establecerán las medidas más adecuadas para que las condiciones de realizac
 
 Al finalizar cada uno de los cursos dentro de la etapa, y como consecuencia del proceso de evaluación, el equipo docente, de forma colegiada, tomará las decisiones correspondientes sobre la promoción del alumnado atendiendo a la consecución de los objetivos de la Educación Secundaria Obligatoria, al grado de adquisición de las competencias establecidas y a la valoración de las medidas que favorezcan el progreso del alumno o alumna, de acuerdo con lo previsto en el
 
-artículo16 del Real Decreto 217/2022, de 29 de marzo
+artículo16 del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo
 
 .
 
@@ -700,7 +698,7 @@ En los programas de diversificación curricular, las decisiones sobre la permane
 
 De forma excepcional se podrá permanecer un año más en el cuarto curso, aunque se haya agotado el máximo de permanencia, siempre que el equipo docente considere que esta medida favorece la adquisición de las competencias clave establecidas para la etapa. En este caso se podrá prolongar un año el límite de edad al que se refiere el
 
-artículo 5.1 del Real Decreto 217/2022, de 29 de marzo
+artículo 5.1 del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo
 
 .
 
@@ -718,7 +716,7 @@ Los centros docentes, de acuerdo con los resultados obtenidos por su alumnado y 
 
 En el segundo curso de la Educación Secundaria Obligatoria todos los centros realizarán una evaluación de diagnóstico de las competencias adquiridas por su alumnado. Esta evaluación, que será responsabilidad de la Consejería competente en materia de Educación, tendrá carácter informativo, formativo y orientador para los centros, para el profesorado, para el alumnado y sus familias o tutores legales y para el conjunto de la comunidad educativa. Las evaluaciones, de carácter censal, tendrán como marco de referencia el establecido en el
 
-artículo 144.1 de la Ley Orgánica 2/2006, de 3 de mayo
+artículo 144.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 .
 
@@ -738,7 +736,7 @@ Los documentos oficiales de evaluación se regirán por lo establecido en los
 
 artículos 30 a
 
-34 del Real Decreto 217/2022, de 29 de marzo
+34 del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo
 
 .
 
@@ -750,7 +748,7 @@ Los documentos oficiales de evaluación deberán recoger siempre la referencia a
 
 La Consejería competente en materia de Educación establecerá los procedimientos oportunos para garantizar la autenticidad de los documentos oficiales de evaluación, la integridad de los datos recogidos en los mismos y su supervisión y custodia, así como su conservación y traslado en caso de supresión o extinción del centro conforme a lo establecido en el
 
-artículo 35 del Real Decreto 217/2022, de 29 de marzo
+artículo 35 del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo
 
 .
 
@@ -776,7 +774,7 @@ La atención al alumnado con necesidad específica de apoyo educativo se realiza
 
 artículos 20 a
 
-23 del Real Decreto 217/2022, de 29 de marzo
+23 del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo
 
 .
 
@@ -806,7 +804,7 @@ Se podrán establecer programas de enriquecimiento curricular y programas de amp
 
 Las medidas de atención a la diversidad que adopte cada centro formarán parte de su proyecto educativo, de conformidad con lo que establece el
 
-artículo 121.2 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 121.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 .
 
@@ -822,7 +820,7 @@ Decreto 78/2019, de 24 de mayo
 
 , de ordenación de la atención a la diversidad en los centros públicos y privados concertados que imparten enseñanzas no universitarias en la Comunidad Autónoma de Cantabria, sin perjuicio de lo dispuesto en la
 
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 .
 
@@ -832,7 +830,7 @@ Ley Orgánica 2/2006, de 3 de mayo, de Educación
 
 De conformidad con el
 
-artículo 24 del Real Decreto 217/2022, de 29 de marzo
+artículo 24 del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo
 
 , los programas de diversificación curricular estarán orientados a la consecución del título de Graduado en Educación Secundaria Obligatoria por parte de quienes presenten dificultades relevantes de aprendizaje tras haber recibido, en su caso, medidas de apoyo en el primero o segundo curso de esta etapa, o a quienes esta medida de atención a la diversidad les sea favorable para la obtención del título.
 
@@ -856,7 +854,7 @@ Asimismo podrá ser propuesto para su incorporación el alumnado que finalice te
 
 Excepcionalmente, podrá ser propuesto para su incorporación el alumnado que, al finalizar cuarto curso, no esté en condiciones de obtener el título de Graduado en Educación Secundaria Obligatoria, si el equipo docente considera que esta medida le permitirá obtener dicho título sin exceder los límites de permanencia previstos en los artículos 5.1 y 16.7 del
 
-Real Decreto 217/2022, de 29 de marzo
+[Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo
 
 .
 
@@ -876,7 +874,7 @@ El ámbito lingüístico y social incluirá, al menos, los aspectos básicos del
 
 El alumnado que al finalizar el programa no esté en condiciones de obtener el título de Graduado en Educación Secundaria Obligatoria y cumpla los requisitos de edad establecidos en el
 
-artículo 5.1 del Real Decreto 217/2022, de 29 de marzo
+artículo 5.1 del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo
 
 podrá permanecer un año más en el programa.
 
@@ -964,7 +962,7 @@ En la Educación Secundaria Obligatoria, la acción tutorial acompañará el pro
 
 El profesor o la profesora que desempeñe la tutoría coordinará la intervención educativa del conjunto del profesorado y mantendrá una relación permanente con la familia, a fin de facilitar el ejercicio de los derechos reconocidos en el
 
-artículo 4.1.d) y g) de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación
+artículo 4.1.d) y g) de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación
 
 .
 
@@ -980,7 +978,7 @@ Asimismo, la orientación educativa será reforzada, con el objeto de que el alu
 
 Al finalizar el segundo curso, de conformidad con el
 
-artículo 18.3 del Real Decreto 217/2022, de 29 de marzo
+artículo 18.3 del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo
 
 , se entregará a los padres, madres o tutores legales de cada alumno o alumna un consejo orientador, que se incorporará al expediente académico del alumno. Dicho consejo incluirá un informe sobre el grado de logro de los objetivos y de adquisición de las competencias correspondientes, así como una propuesta a padres, madres, tutoras o tutores legales o, en su caso, al alumno o alumna de la opción más adecuada para continuar su formación, que podrá incluir la incorporación a un programa de diversificación curricular o excepcionalmente a un Ciclo Formativo de Grado Básico.
 
@@ -1000,7 +998,7 @@ La Consejería competente en materia de Educación establecerá las característ
 
 De acuerdo con lo establecido en el
 
-artículo 17 del Real Decreto 217/2022, de 29 de marzo
+artículo 17 del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo
 
 , obtendrá el título de Graduado en Educación Secundaria Obligatoria el alumnado que, al terminar la Educación Secundaria Obligatoria, haya adquirido, a juicio del equipo docente, las competencias clave establecidas en el Perfil de salida y alcanzado los objetivos de la etapa, sin perjuicio de lo establecido en el artículo 20.2 de dicho Real Decreto.
 
@@ -1020,7 +1018,7 @@ En cualquier caso, el alumnado recibirá, al concluir su escolarización en la E
 
 Quienes, una vez finalizado el proceso de evaluación de cuarto curso de Educación Secundaria Obligatoria, no hayan obtenido el título, y hayan superado los límites de edad establecidos en el
 
-artículo 5.1 del Real Decreto 217/2022, de 29 de marzo
+artículo 5.1 del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo
 
 , teniendo en cuenta asimismo la prolongación excepcional de la permanencia en la etapa que prevé dicha norma en el artículo 16.7, podrán hacerlo en los dos cursos siguientes a través de la realización de pruebas o actividades personalizadas extraordinarias de las materias que no hayan superado, de acuerdo con el currículo establecido en este decreto y con la organización que disponga la Consejería competente en materia de Educación.
 
@@ -1116,7 +1114,7 @@ Profundizar en el conocimiento del patrimonio histórico, artístico, cultural y
 
 Las competencias clave del currículo de la etapa son las que se establecen en el
 
-artículo 16 del Real Decreto 243/2022, de 5 de abril
+artículo 16 del [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril
 
 .
 
@@ -1124,7 +1122,7 @@ artículo 16 del Real Decreto 243/2022, de 5 de abril
 
 Cada una de las competencias clave, así como los descriptores operativos del grado de adquisición de las mismas previsto al finalizar la etapa se definen en el Anexo I del
 
-Real Decreto 243/2022, de 5 de abril
+[Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril
 
 .
 
@@ -1178,7 +1176,7 @@ El Bachillerato forma parte de las enseñanzas que conforman la educación secun
 
 De acuerdo con lo establecido en el
 
-artículo 8 del Real Decreto 243/2022, de 5 de abril
+artículo 8 del [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril
 
 , el Bachillerato se desarrolla en las modalidades siguientes:
 
@@ -1472,7 +1470,7 @@ Los centros educativos podrán hacer propuestas de otras materias optativas prop
 
 El alumnado podrá prolongar en un año el tiempo máximo de permanencia establecido, con carácter general para la etapa, en el artículo 27.1 siempre que se encuentre en alguna de las circunstancias recogidas en el
 
-artículo 15.2 del Real Decreto 243/2022, de 5 de abril
+artículo 15.2 del [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril
 
 .
 
@@ -1480,11 +1478,11 @@ artículo 15.2 del Real Decreto 243/2022, de 5 de abril
 
 De conformidad con en el
 
-artículo 32.3 de la Ley Orgánica 2/2006, de 3 de mayo
+artículo 32.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , la Consejería competente en materia de Educación, dispondrá las medidas para que sea posible la realización del Bachillerato en tres años académicos, en régimen ordinario, en los términos que dispone el
 
-artículo 15 del Real Decreto 243/2022,de 5 de abril
+artículo 15 del [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md),de 5 de abril
 
 y determinará la distribución de las materias que lo componen, garantizando la planificación de materias entre las que existe prelación conforme a lo dispuesto en el Anexo II-C.
 
@@ -1576,7 +1574,7 @@ Los documentos oficiales de evaluación de Bachillerato se regirán por lo estab
 
 artículos 29 a
 
-34 del Real Decreto 243/2022, de 5 de abril
+34 del [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril
 
 .
 
@@ -1592,7 +1590,7 @@ Los documentos oficiales de evaluación deberán recoger siempre la referencia a
 
 La atención al alumnado de Bachillerato con necesidad específica de apoyo educativo se realizará de acuerdo con lo establecido en el
 
-artículo 25 del Real Decreto 243/2022, de 5 de abril
+artículo 25 del [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril
 
 .
 
@@ -1628,7 +1626,7 @@ En el primer curso de la etapa se dedicará una hora lectiva semanal a la tutor�
 
 El profesor o profesora que desempeñe la tutoría coordinará la intervención educativa del conjunto del profesorado y mantendrá una relación permanente con la familia, a fin de facilitar el ejercicio de los derechos reconocidos en el
 
-artículo 4.1.d) y g) de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación
+artículo 4.1.d) y g) de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación
 
 .
 
@@ -1656,7 +1654,7 @@ Asimismo, la orientación educativa será desarrollada de modo que el alumnado a
 
 Para obtener el título de Bachiller, según lo establecido en el
 
-artículo 22 del Real Decreto 243/2022, de 5 de abril
+artículo 22 del [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril
 
 , será necesaria la evaluación positiva en todas las materias de los dos cursos de Bachillerato.
 
@@ -1688,7 +1686,7 @@ El título de Bachiller será único y se expedirá con expresión de la modalid
 
 El título de Bachiller facultará para acceder a las distintas enseñanzas que constituyen la educación superior establecidas en el
 
-artículo 3.5 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 3.5 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 .
 
@@ -1710,7 +1708,7 @@ También podrán obtener el título de Bachiller en la modalidad de Artes quiene
 
 La nota que figurará en el título de Bachiller de este alumnado se deducirá de la ponderación que se establece en el
 
-artículo 23 del Real Decreto 243/2022, de 5 de abril
+artículo 23 del [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril
 
 .
 
@@ -1756,7 +1754,7 @@ El calendario escolar de los centros sostenidos con fondos públicos, que concre
 
 Al establecer el currículo de la Educación Secundaria Obligatoria y de Bachillerato, la Consejería competente en materia de Educación facilitará a los centros el ejercicio de su autonomía pedagógica, de organización y de gestión, en los términos recogidos en la
 
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 y en las normas que la desarrollan y favorecerá el trabajo en equipo del profesorado, estimulando, además, en Bachillerato, su actividad investigadora a partir de la práctica docente.
 
@@ -1932,7 +1930,7 @@ Cuando el alumnado sea menor de edad, los padres, madres, tutores o tutoras lega
 
 Tendrán, además, derecho a conocer las decisiones relativas a su evaluación y promoción, así como al acceso a la parte de los documentos oficiales de evaluación referida al alumno o alumna y a las pruebas y documentos de las evaluaciones que se le realicen, sin perjuicio del respeto a las garantías establecidas en la
 
-Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
+[Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
 
 y demás normativa aplicable en materia de protección de datos de carácter personal.
 
@@ -1950,7 +1948,7 @@ La Consejería competente en materia de Educación establecerá las condiciones 
 
 Los centros que impartan una parte de las materias del currículo en lenguas extranjeras aplicarán, en todo caso, los criterios para la admisión del alumnado establecidos en la
 
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 . Entre tales criterios no se incluirán requisitos lingüísticos.
 
@@ -1960,7 +1958,7 @@ Ley Orgánica 2/2006, de 3 de mayo
 
 Los libros de texto y demás materiales curriculares se atendrán a lo que establece la
 
-Disposición adicional cuarta de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+Disposición adicional cuarta de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 .
 
@@ -1974,11 +1972,11 @@ Los centros educativos promoverán la organización de sistemas de recogida, reu
 
 ## DISPOSICIONES ADICIONALES
 
-Primera Educación de personas adultas 1. Las personas adultas que quieran adquirir las competencias y los conocimientos correspondientes a la Educación Secundaria Obligatoria o al Bachillerato contarán con una oferta específica adaptada a sus condiciones y necesidades que se regirá por los principios de movilidad y transparencia, y podrá desarrollarse a través de la enseñanza presencial y también mediante la educación a distancia. 2. Estas enseñanzas serán impartidas en los Centros de Educación de Personas Adultas o en centros docentes ordinarios debidamente autorizados por la Consejería competente en materia de Educación. 3. La Consejería competente en materia de Educación podrá establecer currículos específicos para la educación de personas adultas que conduzcan a la obtención de los títulos de Graduado en Educación Secundaria Obligatoria y Bachiller. 4. Con el fin de adaptar la oferta del Bachillerato al principio de flexibilidad que rige la educación de personas adultas, en la oferta que realice la Consejería competente en materia de Educación para dichas personas adultas no será de aplicación lo dispuesto en los apartados 2 y 3 del artículo 36 y el artículo 37.1. 5. La Consejería competente en materia de Educación determinará la forma en que se realicen las evaluaciones finales para la obtención del título de Graduado en Educación Secundaria Obligatoria, en los centros educativos públicos o privados autorizados para impartir enseñanza a distancia de personas adultas. 6. La Consejería competente en materia de Educación, en el ámbito de sus competencias, organizará periódicamente pruebas para que las personas mayores de dieciocho años puedan obtener directamente el título de Graduado en Educación Secundaria Obligatoria, siempre que hayan alcanzado las competencias básicas y los objetivos de la etapa. 7. De acuerdo con lo dispuesto en el artículo 69.4 de la Ley Orgánica 2/2006, de 3 de mayo , la Consejería competente en materia de Educación organizará periódicamente pruebas para que las personas mayores de veinte años puedan obtener directamente el título de Bachiller de acuerdo con las condiciones y características que establezca el Gobierno por vía reglamentaria.
+Primera Educación de personas adultas 1. Las personas adultas que quieran adquirir las competencias y los conocimientos correspondientes a la Educación Secundaria Obligatoria o al Bachillerato contarán con una oferta específica adaptada a sus condiciones y necesidades que se regirá por los principios de movilidad y transparencia, y podrá desarrollarse a través de la enseñanza presencial y también mediante la educación a distancia. 2. Estas enseñanzas serán impartidas en los Centros de Educación de Personas Adultas o en centros docentes ordinarios debidamente autorizados por la Consejería competente en materia de Educación. 3. La Consejería competente en materia de Educación podrá establecer currículos específicos para la educación de personas adultas que conduzcan a la obtención de los títulos de Graduado en Educación Secundaria Obligatoria y Bachiller. 4. Con el fin de adaptar la oferta del Bachillerato al principio de flexibilidad que rige la educación de personas adultas, en la oferta que realice la Consejería competente en materia de Educación para dichas personas adultas no será de aplicación lo dispuesto en los apartados 2 y 3 del artículo 36 y el artículo 37.1. 5. La Consejería competente en materia de Educación determinará la forma en que se realicen las evaluaciones finales para la obtención del título de Graduado en Educación Secundaria Obligatoria, en los centros educativos públicos o privados autorizados para impartir enseñanza a distancia de personas adultas. 6. La Consejería competente en materia de Educación, en el ámbito de sus competencias, organizará periódicamente pruebas para que las personas mayores de dieciocho años puedan obtener directamente el título de Graduado en Educación Secundaria Obligatoria, siempre que hayan alcanzado las competencias básicas y los objetivos de la etapa. 7. De acuerdo con lo dispuesto en el artículo 69.4 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , la Consejería competente en materia de Educación organizará periódicamente pruebas para que las personas mayores de veinte años puedan obtener directamente el título de Bachiller de acuerdo con las condiciones y características que establezca el Gobierno por vía reglamentaria.
 
-Segunda Obtención de nuevas modalidades de Bachillerato Quienes hayan obtenido el título de Bachiller, podrán obtener cualquiera de las otras modalidades mediante la superación de las materias de modalidad de primer y segundo curso que, conforme a lo previsto en el Real Decreto 243/2022, de 5 de abril , se requieren para la modalidad elegida.
+Segunda Obtención de nuevas modalidades de Bachillerato Quienes hayan obtenido el título de Bachiller, podrán obtener cualquiera de las otras modalidades mediante la superación de las materias de modalidad de primer y segundo curso que, conforme a lo previsto en el [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril , se requieren para la modalidad elegida.
 
-Tercera Enseñanzas de religión 1. Las enseñanzas de religión se incluirán en la Educación Secundaria Obligatoria y Bachillerato, de conformidad con la disposición adicional segunda de la Ley Orgánica 2/2006, de 3 de mayo y de acuerdo con lo establecido en este decreto. La materia de religión será de oferta obligatoria para los centros educativos en ambas etapas. 2. La Consejería competente en materia de Educación garantizará que, al inicio de curso, los alumnos mayores de edad y los padres, madres o tutores o tutoras del alumnado menor de edad puedan manifestar su voluntad de recibir o no enseñanzas de religión. 3. En la etapa de la Educación Secundaria Obligatoria, los centros docentes dispondrán las medidas organizativas para que los alumnos y las alumnas cuyos padres, madres, tutores o tutoras no hayan optado por que cursen enseñanzas de religión reciban la debida atención educativa. Esta atención se planificará y programará por los centros de modo que se dirijan al desarrollo de los elementos transversales de las competencias a través de la realización de proyectos significativos y relevantes y de la resolución colaborativa de problemas, reforzando la autoestima, la autonomía, la reflexión y la responsabilidad. En todo caso las actividades propuestas irán dirigidas a reforzar los aspectos más transversales del currículo, favoreciendo la interdisciplinariedad y la conexión entre los diferentes saberes. Las actividades a las que se refiere este apartado en ningún caso comportarán el aprendizaje de contenidos curriculares asociados al conocimiento del hecho religioso ni a cualquiera materia de la etapa. 4. La evaluación de la enseñanza de la religión se realizará en los mismos términos y con los mismos efectos que la de las otras materias de la Educación Secundaria Obligatoria y Bachillerato. 5. Con el fin de garantizar el principio de igualdad y la libre concurrencia, las calificaciones que se hubieran obtenido en la evaluación de las enseñanzas de religión no se computarán en la obtención de la nota media a efectos de acceso a otros estudios, o a efectos de admisión de alumnado cuando hubiera que acudir a ella para realizar una selección entre las personas solicitantes. Tampoco se computarán estas calificaciones en las convocatorias para la obtención de becas y ayudas al estudio en que deban entrar en concurrencia los expedientes académicos.
+Tercera Enseñanzas de religión 1. Las enseñanzas de religión se incluirán en la Educación Secundaria Obligatoria y Bachillerato, de conformidad con la disposición adicional segunda de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo y de acuerdo con lo establecido en este decreto. La materia de religión será de oferta obligatoria para los centros educativos en ambas etapas. 2. La Consejería competente en materia de Educación garantizará que, al inicio de curso, los alumnos mayores de edad y los padres, madres o tutores o tutoras del alumnado menor de edad puedan manifestar su voluntad de recibir o no enseñanzas de religión. 3. En la etapa de la Educación Secundaria Obligatoria, los centros docentes dispondrán las medidas organizativas para que los alumnos y las alumnas cuyos padres, madres, tutores o tutoras no hayan optado por que cursen enseñanzas de religión reciban la debida atención educativa. Esta atención se planificará y programará por los centros de modo que se dirijan al desarrollo de los elementos transversales de las competencias a través de la realización de proyectos significativos y relevantes y de la resolución colaborativa de problemas, reforzando la autoestima, la autonomía, la reflexión y la responsabilidad. En todo caso las actividades propuestas irán dirigidas a reforzar los aspectos más transversales del currículo, favoreciendo la interdisciplinariedad y la conexión entre los diferentes saberes. Las actividades a las que se refiere este apartado en ningún caso comportarán el aprendizaje de contenidos curriculares asociados al conocimiento del hecho religioso ni a cualquiera materia de la etapa. 4. La evaluación de la enseñanza de la religión se realizará en los mismos términos y con los mismos efectos que la de las otras materias de la Educación Secundaria Obligatoria y Bachillerato. 5. Con el fin de garantizar el principio de igualdad y la libre concurrencia, las calificaciones que se hubieran obtenido en la evaluación de las enseñanzas de religión no se computarán en la obtención de la nota media a efectos de acceso a otros estudios, o a efectos de admisión de alumnado cuando hubiera que acudir a ella para realizar una selección entre las personas solicitantes. Tampoco se computarán estas calificaciones en las convocatorias para la obtención de becas y ayudas al estudio en que deban entrar en concurrencia los expedientes académicos.
 
 Cuarta Colaboración entre instituciones La Consejería competente en materia de Educación potenciará la colaboración entre las instituciones que tengan atribuidas competencias en materia de atención a las personas con discapacidad.
 
@@ -1990,7 +1988,7 @@ Sexta Impartición de modalidades de Bachillerato Los centros que durante el cur
 
 Primera Implantación del nuevo currículo El alumnado matriculado en el año académico 2021-2022 en primer y tercer curso de Educación Secundaria Obligatoria y en primer curso de Bachillerato que, a la finalización del mismo, no esté en condiciones de promocionar al curso siguiente, deberá incorporarse a la nueva ordenación prevista en este decreto.
 
-Segunda Normativa aplicable 1. Durante el año académico 2022-2023, en los cursos primero y tercero de Educación Secundaria Obligatoria y en el primer curso de Bachillerato, será de aplicación el Real Decreto 217/2022, de 29 de marzo y el Real Decreto 243/2022 de 5 de abril , respectivamente, así como lo dispuesto en este decreto. 2. Durante el año académico 2022-2023 en los cursos segundo y cuarto de la Educación Secundaria Obligatoria y en el segundo curso de Bachillerato, será de aplicación el Real Decreto 1105/2014, de 26 de diciembre , por el que se establece el currículo básico de la Educación Secundaria Obligatoria y del Bachillerato y el Decreto 38/2015, de 22 de mayo , que establece el currículo de la Educación Secundaria Obligatoria y del Bachillerato en la Comunidad Autónoma de Cantabria.
+Segunda Normativa aplicable 1. Durante el año académico 2022-2023, en los cursos primero y tercero de Educación Secundaria Obligatoria y en el primer curso de Bachillerato, será de aplicación el [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo y el [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md) de 5 de abril , respectivamente, así como lo dispuesto en este decreto. 2. Durante el año académico 2022-2023 en los cursos segundo y cuarto de la Educación Secundaria Obligatoria y en el segundo curso de Bachillerato, será de aplicación el Real Decreto 1105/2014, de 26 de diciembre , por el que se establece el currículo básico de la Educación Secundaria Obligatoria y del Bachillerato y el Decreto 38/2015, de 22 de mayo , que establece el currículo de la Educación Secundaria Obligatoria y del Bachillerato en la Comunidad Autónoma de Cantabria.
 
 ## DISPOSICIÓN DEROGATORIA
 
@@ -2015,3 +2013,17 @@ ANEXO  II-A MATERIAS DE BACHILLERATO
 ANEXO  II–B SITUACIONES DE APRENDIZAJE EN BACHILLERATO
 
 ANEXO  II-C CONTINUIDAD ENTRE MATERIAS DE BACHILLERATO
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
+- [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
+- [**Orden EDU/40/2022**](./O40_2022_instrucciones_implantacion_educacion_secundaria_obligatoria_cantabria.md)
+

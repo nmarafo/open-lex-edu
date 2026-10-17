@@ -33,26 +33,29 @@ relaciones:
   fundamentado_en:
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-rd-2377-1985
-  - norma_id: norm-and-l-17-2007
 fundamentos_derecho:
 - norma_id: norm-and-d-164-2024
 - norma_id: norm-and-l12-2007-promocion-igualdad-genero-andalucia
 - norma_id: norm-and-l6-2006-gobierno-comunidad-autonoma-andalucia
 - norma_id: norm-and-l9-2007-administracion-junta-andalucia-laja
 - norma_id: norm-and-o-2-12-2022
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-8-1985
 - norma_id: norm-es-rd-2377-1985
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+categoria: 02_gestion_y_administracion_centros
+fecha_promulgacion: '2025-01-08'
+comunidad_autonoma: Andalucía
+fuente_pdf_oficial: http://www.juntadeandalucia.es/boja/2024/527/1
 ---
+
 # Orden de 26 de diciembre de 2024, por la que se establecen las normas de las convocatorias para acogerse al régimen de conciertos educativos en las enseñanzas de Educación Infantil, Educación Especial, Educación Secundaria Obligatoria, Bachillerato y Formación Profesional, para los cursos escolares 2025/2026 a 2028/2029.
 
 ## Preámbulo
-El artículo 116.3 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, dispone que corresponde al Gobierno establecer los aspectos básicos a los que deben someterse los conciertos, estando regulados dichos aspectos por el Reglamento de Normas Básicas sobre Conciertos Educativos, aprobado por el [Real Decreto 2377/1985](../../../estatal/02_gestion_y_administracion_centros/RD2377_1985_aprueba_reglamento_normas_basicas_conciertos_educativos.md), de 18 de diciembre.
+El artículo 116.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, dispone que corresponde al Gobierno establecer los aspectos básicos a los que deben someterse los conciertos, estando regulados dichos aspectos por el Reglamento de Normas Básicas sobre Conciertos Educativos, aprobado por el [Real Decreto 2377/1985](../../../estatal/02_gestion_y_administracion_centros/RD2377_1985_aprueba_reglamento_normas_basicas_conciertos_educativos.md), de 18 de diciembre.
 Por otro lado, el artículo 116.4 de dicha Ley Orgánica establece que corresponde a las Comunidades Autónomas dictar las normas necesarias para el desarrollo del régimen de conciertos educativos, de acuerdo con lo previsto en dicho artículo y en el marco de lo dispuesto en los artículos 108 y 109 de la misma ley.
 Asimismo, la disposición adicional octava del citado Reglamento de Normas Básicas sobre Conciertos Educativos autoriza a las Comunidades Autónomas a ajustar los plazos previstos en el Capítulo I de su Título III.
 En el ámbito de la Comunidad Autónoma de Andalucía, la Orden de 16 de diciembre de 2020, por la que se establecen las normas que regirán las convocatorias para acogerse al régimen de conciertos educativos en las enseñanzas de Educación Infantil, Educación Especial, Educación Secundaria Obligatoria, Bachillerato y Formación Profesional, desde el año académico 2021/22 hasta el año académico 2024/25, establece una duración de los conciertos educativos de cuatro años, excepto los relativos a Educación Primaria, cuya vigencia será de seis años.
@@ -76,32 +79,32 @@ La presente orden tiene por objeto establecer las normas que regirán las convoc
 2. No obstante, también se podrá solicitar concierto educativo para las unidades que se encuentren en trámite de autorización con anterioridad al inicio del plazo de presentación de solicitudes previsto en el artículo 16.2 de la presente orden. En este supuesto, la concesión del concierto educativo para dichas unidades estará condicionada a la efectiva obtención de la autorización de la enseñanza para la que se solicita el concierto antes del inicio del curso académico.
 
 #### Artículo 3. Duración de los conciertos educativos.
-1. En aplicación del artículo 116.3 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, los conciertos educativos que se acuerden en cumplimiento de esta orden tendrán una duración de cuatro años académicos, finalizando al concluir el año escolar 2028/29, sin perjuicio de aquellos que, en aplicación del apartado 2 de la disposición adicional primera del Reglamento de Normas Básicas sobre Conciertos Educativos, tengan la duración de un año como consecuencia de la prórroga del concierto por subsistir las necesidades de escolarización que motivaron la suscripción del mismo.
+1. En aplicación del artículo 116.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, los conciertos educativos que se acuerden en cumplimiento de esta orden tendrán una duración de cuatro años académicos, finalizando al concluir el año escolar 2028/29, sin perjuicio de aquellos que, en aplicación del apartado 2 de la disposición adicional primera del Reglamento de Normas Básicas sobre Conciertos Educativos, tengan la duración de un año como consecuencia de la prórroga del concierto por subsistir las necesidades de escolarización que motivaron la suscripción del mismo.
 2. Los conciertos educativos que se suscriban o modifiquen en los años escolares siguientes al 2025/26 finalizarán, igualmente, al acabar el año escolar 2028/29.
 
 #### Artículo 4. Régimen de los conciertos educativos.
 1. Los conciertos de Educación Infantil segundo ciclo, Educación Secundaria Obligatoria, Educación Especial y Formación Profesional de Grado Básico tendrán carácter general.
-2. En aplicación de lo dispuesto en el artículo 116.7 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, los conciertos de Bachillerato y Formación Profesional de Grado Medio y de Grado Superior tendrán carácter singular.
+2. En aplicación de lo dispuesto en el artículo 116.7 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, los conciertos de Bachillerato y Formación Profesional de Grado Medio y de Grado Superior tendrán carácter singular.
 
 #### Artículo 5. Renovación del concierto educativo.
 1. Los centros acogidos al régimen de conciertos educativos cuya vigencia finalice en el año escolar 2024/25 y deseen continuar en el mismo, deberán solicitar la renovación del concierto durante el mes de enero del año 2025.
 2. De conformidad con lo dispuesto en el artículo 43.1 del Reglamento de Normas Básicas sobre Conciertos Educativos, los conciertos se renovarán siempre que el centro siga cumpliendo los requisitos que determinaron su aprobación, no se haya incurrido en las causas de no renovación previstas en el artículo 62.3 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, y existan consignaciones presupuestarias disponibles.
 3. A aquellos centros de Educación Secundaria Obligatoria o Bachillerato que tengan adscritos, respectivamente, otros de Educación Primaria o de Educación Secundaria Obligatoria, se les renovará el concierto educativo para un número de unidades de Educación Secundaria Obligatoria o de Bachillerato que garantice la escolarización en dichas etapas educativas del alumnado de Educación Primaria o Educación Secundaria Obligatoria de los centros afectados por dichas adscripciones.
-4. En la renovación de los conciertos de Bachillerato y de ciclos formativos de Formación Profesional de Grado Medio y de Grado Superior se tendrá en cuenta que, de conformidad con lo dispuesto en la disposición transitoria décima de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, los centros privados que tuvieran concertadas las enseñanzas postobligatorias a la entrada en vigor de dicha Ley Orgánica, mantendrán el concierto para las enseñanzas equivalentes.
+4. En la renovación de los conciertos de Bachillerato y de ciclos formativos de Formación Profesional de Grado Medio y de Grado Superior se tendrá en cuenta que, de conformidad con lo dispuesto en la disposición transitoria décima de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, los centros privados que tuvieran concertadas las enseñanzas postobligatorias a la entrada en vigor de dicha Ley Orgánica, mantendrán el concierto para las enseñanzas equivalentes.
 
 #### Artículo 6. Suscripción por primera vez y modificación del concierto educativo.
 1. Anualmente los centros docentes privados que deseen acogerse por primera vez al régimen de conciertos educativos o que deseen modificar el que ya tienen suscrito, deberán presentar su solicitud en el plazo y forma establecido en los artículos 16 y 17 de la presente orden.
 2. Las modificaciones del concierto educativo a que se refiere la presente Orden atenderán, exclusivamente, a variaciones del número de unidades, por incremento o disminución de las mismas.
 
 #### Artículo 7. Criterios generales para acogerse o modificar el concierto educativo.
-Podrán suscribir o modificar el concierto educativo aquellos centros docentes privados que satisfagan necesidades de escolarización, en las condiciones previstas en el artículo 116.1 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo. Entre los centros que cumplan el requisito anterior tendrán preferencia para acogerse al régimen de conciertos aquellos a los que se refiere el apartado 2 de dicho artículo.
+Podrán suscribir o modificar el concierto educativo aquellos centros docentes privados que satisfagan necesidades de escolarización, en las condiciones previstas en el artículo 116.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo. Entre los centros que cumplan el requisito anterior tendrán preferencia para acogerse al régimen de conciertos aquellos a los que se refiere el apartado 2 de dicho artículo.
 
 #### Artículo 8. Criterios específicos de prioridad para acogerse o modificar el concierto de Educación Especial.
 En la concertación de las unidades de Educación Especial se atenderá al número de alumnos y alumnas con necesidades educativas especiales escolarizados en el centro, al grado y tipología de sus capacidades personales, de acuerdo con los correspondientes dictámenes emitidos por los Equipos de Orientación Educativa, y a los recursos con los que cuente el mismo.
 En el marco de lo dispuesto en la disposición adicional tercera del Reglamento de Normas Básicas sobre Conciertos Educativos, tendrán preferencia los centros que dispongan de un proyecto educativo en el que se recoja el plan de actuación para atender al alumnado que presente necesidades educativas especiales. En dicho plan de actuación se recogerá el personal complementario que el centro va a contratar al amparo de la dotación económica aportada por la unidad concertada. Asimismo, se tendrán en cuenta los recursos que para este alumnado existen en la zona en la que se ubique el centro, priorizando aquellas solicitudes que atiendan necesidades de escolarización con déficit de oferta en dicha zona.
 
 #### Artículo 9. Criterios específicos de prioridad para acogerse o modificar el concierto de Formación Profesional de Grado Básico.
-1. De conformidad con lo dispuesto en el artículo 116.6 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, la Consejería competente en materia de educación podrá concertar, con carácter preferente, los ciclos de Formación Profesional de Grado Básico que, conforme a lo previsto en dicha Ley Orgánica, los centros privados concertados impartan a su alumnado. A tales efectos se priorizarán las solicitudes de los centros que cumplan el mayor número, y en el mismo orden, de las siguientes condiciones:
+1. De conformidad con lo dispuesto en el artículo 116.6 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, la Consejería competente en materia de educación podrá concertar, con carácter preferente, los ciclos de Formación Profesional de Grado Básico que, conforme a lo previsto en dicha Ley Orgánica, los centros privados concertados impartan a su alumnado. A tales efectos se priorizarán las solicitudes de los centros que cumplan el mayor número, y en el mismo orden, de las siguientes condiciones:
 a) Tener concertada la Educación Secundaria Obligatoria.
 b) Tener concertados ciclos formativos de Grado Medio de la misma familia profesional.
 c) Impartir la Formación Profesional de Grado Básico en horario de mañana.
@@ -186,7 +189,7 @@ b) Las que se presenten por medios distintos a los recogidos en el artículo 16.
 #### Artículo 20. Informe de las Delegaciones Territoriales.
 1. Las personas titulares de las Delegaciones Territoriales competentes en materia de educación, vista la evaluación de las solicitudes y memorias realizada por la Comisión Provincial de Conciertos Educativos, informarán, con anterioridad al 16 de febrero de cada año, sobre los siguientes aspectos:
 a) En el caso de renovación del concierto educativo se verificará que el centro sigue cumpliendo los requisitos que determinaron su aprobación y no ha incurrido en las causas de no renovación previstas en el artículo 62.3 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio.
-b) En los casos de acceso o modificación del concierto educativo se estudiará si el centro solicitante satisface necesidades de escolarización, en el marco de lo dispuesto en los artículos 108 y 109 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo. Asimismo, se considerarán los criterios de preferencia a los que se refiere el artículo 116.2 de dicha Ley Orgánica y los criterios generales y específicos para cada enseñanza recogidos en la presente orden.
+b) En los casos de acceso o modificación del concierto educativo se estudiará si el centro solicitante satisface necesidades de escolarización, en el marco de lo dispuesto en los artículos 108 y 109 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo. Asimismo, se considerarán los criterios de preferencia a los que se refiere el artículo 116.2 de dicha Ley Orgánica y los criterios generales y específicos para cada enseñanza recogidos en la presente orden.
 c) En ambos casos se podrán incluir, igualmente, cuantos datos juzguen de interés para una adecuada valoración de la solicitud.
 2. Si se trata de centros privados autorizados después de la implantación del régimen de conciertos y no acogidos al mismo con anterioridad, las personas titulares de las Delegaciones Territoriales competentes en materia de educación informarán sobre el cumplimiento de lo dispuesto en el artículo 29 del Reglamento de Normas Básicas sobre Conciertos Educativos.
 3. Las Delegaciones Territoriales competentes en materia de educación pondrán a disposición de la Dirección General competente en materia de gestión de conciertos educativos, antes del 17 de febrero de cada año, las solicitudes y la documentación relativa a las mismas, así como la evaluación de la Comisión Provincial de Conciertos Educativos y el informe que hayan elaborado.
@@ -222,7 +225,7 @@ Los conciertos educativos de Educación Primaria se regirán por lo dispuesto en
 2. La asignación a los centros seleccionados, mediante resolución de la correspondiente convocatoria, de recursos que impliquen gasto, se articulará mediante dotación horaria para el profesorado y/o incremento del importe de la partida de otros gastos, en los términos establecidos en la Resolución que ponga fin al procedimiento.
 
 ### Disposición adicional tercera. Concierto de unidades de apoyo a la integración para desarrollar Planes de compensación educativa.
-1. Con objeto de hacer efectivo lo dispuesto en el artículo 116.2 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, aquellos centros concertados que, por atender a poblaciones escolares de condiciones económicas desfavorables, desarrollen Planes de compensación educativa aprobados por la Dirección General con competencias en materia de atención a la diversidad, suscribirán unidades de concierto educativo de Educación Básica Especial de Apoyo a la Integración, que serán financiadas con arreglo al módulo económico establecido para las unidades de Educación Especial, Educación Básica/Primaria de Psíquicos.
+1. Con objeto de hacer efectivo lo dispuesto en el artículo 116.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, aquellos centros concertados que, por atender a poblaciones escolares de condiciones económicas desfavorables, desarrollen Planes de compensación educativa aprobados por la Dirección General con competencias en materia de atención a la diversidad, suscribirán unidades de concierto educativo de Educación Básica Especial de Apoyo a la Integración, que serán financiadas con arreglo al módulo económico establecido para las unidades de Educación Especial, Educación Básica/Primaria de Psíquicos.
 2. La concertación de estas unidades se resolverá mediante orden de la persona titular de la Consejería con competencias en materia de educación, a propuesta de la Dirección General con competencias en materia de gestión de conciertos educativos. Dicha Orden será objeto de publicación en el
 
 ### Disposición adicional cuarta. Habilitación para modificar los anexos.
@@ -238,7 +241,7 @@ a) Orden de 15 de octubre de 2009, por la que se hacen públicos los modelos de 
 b) Orden de 15 de octubre de 2014, por la que se hace público el modelo de documento administrativo en el que se formalizarán los conciertos educativos para la formación profesional básica con centros docentes privados
 3. Asimismo, quedan derogadas cuantas disposiciones de igual o inferior rango se opongan a lo dispuesto en la presente orden.
 
-### Disposición final primera. Modificación de la [Orden de 2 de diciembre de 2022](./O2_12_2022_normas_convocatorias_conciertos_educativos_primaria_andalucia.md), por la que se establecen las normas de las convocatorias para acogerse al régimen de conciertos educativos en la enseñanza de Educación Primaria, desde el curso académico 2023/24 hasta el curso académico 2028/29.
+### Disposición final primera. Modificación de la Orden de 2 de diciembre de 2022, por la que se establecen las normas de las convocatorias para acogerse al régimen de conciertos educativos en la enseñanza de Educación Primaria, desde el curso académico 2023/24 hasta el curso académico 2028/29.
 El artículo 9.1. de la [Orden de 2 de diciembre de 2022](./O2_12_2022_normas_convocatorias_conciertos_educativos_primaria_andalucia.md), por la que se establecen las normas de las convocatorias para acogerse al régimen de conciertos educativos en la enseñanza de Educación Primaria, desde el curso académico 2023/24 hasta el curso académico 2028/29, queda redactado de la siguiente manera:
 «Las solicitudes para participar en las convocatorias anuales para la suscripción y modificación de los conciertos de educación primaria, así como la renovación de los mismos, dirigidas a la persona titular de la Consejería competente en materia de educación, se formularán de forma exclusivamente electrónica, de acuerdo con el modelo que se acompaña como anexo a la Orden de 26 de diciembre de 2024, por la que se establecen las normas que regirán las convocatorias para acogerse al régimen de conciertos educativos en las enseñanzas de Educación Infantil, Educación Especial, Educación Secundaria Obligatoria, Bachillerato y Formación Profesional, desde el año académico 2025/26 hasta el año académico 2028/29, y se tramitarán conforme al procedimiento y plazos previstos en la Sección 2.ª del Capítulo II de la misma».
 
@@ -249,3 +252,24 @@ MARÍA DEL CARMEN CASTILLO MENA
 Consejera de Desarrollo Educativo  y Formación Profesional
 Disposición siguiente
 
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**RD2377_1985 Reglamento de Conciertos Educativos**](../../../estatal/02_gestion_y_administracion_centros/RD2377_1985_aprueba_reglamento_normas_basicas_conciertos_educativos.md)
+
+### Fundamentos de Derecho
+- [**D164_2024 Estructura Organica Consejeria Desarrollo Educativo Andalucia**](../01_marco_normativo_general_y_organico/D164_2024_estructura_organica_consejeria_desarrollo_educativo_andalucia.md)
+- [Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía.](../01_marco_normativo_general_y_organico/L12_2007_promocion_igualdad_genero_andalucia.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md)
+- [**O2_12_2022 Normas Convocatorias Conciertos Educativos Primaria Andalucia**](./O2_12_2022_normas_convocatorias_conciertos_educativos_primaria_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**RD2377_1985 Reglamento de Conciertos Educativos**](../../../estatal/02_gestion_y_administracion_centros/RD2377_1985_aprueba_reglamento_normas_basicas_conciertos_educativos.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

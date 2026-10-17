@@ -27,12 +27,16 @@ fundamentos_derecho:
 - norma_id: norm-and-d327-2010
 - norma_id: norm-and-d328-2010
 - norma_id: norm-and-d19-2007
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-5-2000
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+relaciones: {}
+categoria: 07_convivencia_bienestar_y_protocolos
+fecha_promulgacion: '2011-07-07'
+comunidad_autonoma: Andalucía
 ---
+
 # Orden de 20 de junio de 2011, por la que se adoptan medidas para la promoción de la convivencia en los centros docentes sostenidos con fondos públicos y se regula el derecho de las familias a participar en el proceso educativo de sus hijos e hijas.
 
 ## Preámbulo
@@ -42,7 +46,7 @@ adoptan medidas para la promoción de la convivencia
 en los centros docentes sostenidos con fondos públicos 
 y se regula el derecho de las familias a participar en el 
 proceso educativo de sus hijos e hijas.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, 
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, 
 establece como un fin del sistema educativo la educación en 
 el ejercicio de la tolerancia y de la libertad dentro de los princi-
 pios democráticos de convivencia, así como en la prevención 
@@ -2627,3 +2631,19 @@ FIRMA: el / la representante legal de la entidad:
 Fdo.:
 FIRMA: el director/a del centro:
 Fdo.:
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [Decreto 285/2010, de 11 de mayo, por el que se regula el Sistema de Información Séneca ...](../02_gestion_y_administracion_centros/D285_2010_regulacion_sistema_informacion_seneca_andalucia.md)
+- [Decreto 327/2010, de 13 de julio, por el que se aprueba el Reglamento Orgánico de los I...](../04_organizacion_escolar_y_funcionamiento/D327_2010_reglamento_organico_institutos_educacion_secundaria_andalucia.md)
+- [Decreto 328/2010, de 13 de julio, por el que se aprueba el Reglamento Orgánico de las e...](../04_organizacion_escolar_y_funcionamiento/D328_2010_reglamento_organico_escuelas_infantiles_colegios_primaria_andalucia.md)
+- [Decreto 19/2007, de 23 de enero, por el que se adoptan medidas para la promoción de la ...](./D19_2007_promocion_cultura_paz_mejora_convivencia_centros_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO5_2000 Responsabilidad Penal de los Menores**](../../../estatal/01_marco_normativo_general_y_organico/LO5_2000_reguladora_responsabilidad_penal_menores.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

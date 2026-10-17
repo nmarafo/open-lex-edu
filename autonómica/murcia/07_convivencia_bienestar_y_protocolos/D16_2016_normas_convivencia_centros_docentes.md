@@ -25,11 +25,14 @@ tags:
 - normas de conducta
 - murcia
 relaciones:
-  desarrolla:
-  - norma_id: norm-es-lo-2-2006
-  fundamentado_en:
-  - norma_id: norm-mur-l-1-2013
+  {}
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-mur-l-1-2013
 ---
+
+# Decreto 16/2016, de 9 de marzo, por el que se establecen las normas de convivencia en los centros docentes no universitarios sostenidos con fondos públicos de la Comunidad Autónoma de la Región de Murcia.
 
 ## Preámbulo
 
@@ -37,11 +40,11 @@ Decreto 16/2016, de 9 de marzo, por el que se establecen las normas de convivenc
 
 La convivencia escolar constituye un pilar fundamental para una educación de calidad y, en este sentido, los centros de enseñanza constituyen uno de los escenarios en que se vinculan los estudiantes con la sociedad y, por ello, se pueden considerar un modelo esencial para el aprendizaje de la convivencia, la necesidad del cumplimiento de las leyes y normas, la formación ciudadana y el ejercicio de valores fundamentales tales como el respeto, la tolerancia, la autonomía, la responsabilidad, la no violencia, la solidaridad, el sentido de la justicia y la valoración del esfuerzo. Valores que deben estar presentes en las relaciones interpersonales entre todos los miembros de la comunidad educativa y contribuir a la construcción de una sociedad mejor. Solo desde este ideal de una educación de calidad, recogido el apartado I del preámbulo de la Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa , se podrá hacer efectivo el mandato del artículo 27.2 de la Constitución Española : «La educación tendrá por objeto el pleno desarrollo de la personalidad humana en el respeto a los principios democráticos de convivencia y a los derechos y libertades fundamentales».
 
-La citada ley establece que uno de los principios en los que se inspira el sistema educativo español es entender la educación como una herramienta para la prevención de conflictos y la resolución pacífica de los mismos, así como para desarrollar la no violencia en todos los ámbitos de la vida personal, familiar y social, y en especial en el del acoso escolar. Igualmente modifica el artículo 124 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación , disponiendo que el plan de convivencia recogerá todas las actividades que se programen con el fin de fomentar un buen clima de convivencia dentro del centro escolar, la concreción de los derechos y deberes de los alumnos y las medidas correctoras aplicables en caso de incumplimiento, que tendrán un carácter educativo y recuperador y deberán garantizar el respeto a los derechos del resto de los alumnos y alumnas. Asimismo, dicho artículo reconoce la consideración de «autoridad pública» de los profesores y la presunción de veracidad «iuris tantum», o salvo prueba en contrario, de los hechos constatados por los mismos en los procedimientos de adopción de medidas correctoras, ya reconocidos en nuestra Comunidad Autónoma por la Ley 1/2013, de 15 de febrero , de Autoridad Docente de la Región de Murcia; y además establece que las medidas correctoras por la comisión de faltas leves serán inmediatamente ejecutivas. Por otra parte, ya no se habla en este artículo de Reglamento de Régimen Interior, sino de Normas de convivencia y conducta, introduciendo una denominación más acorde con la integración de las mismas dentro del plan de convivencia.
+La citada ley establece que uno de los principios en los que se inspira el sistema educativo español es entender la educación como una herramienta para la prevención de conflictos y la resolución pacífica de los mismos, así como para desarrollar la no violencia en todos los ámbitos de la vida personal, familiar y social, y en especial en el del acoso escolar. Igualmente modifica el artículo 124 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación , disponiendo que el plan de convivencia recogerá todas las actividades que se programen con el fin de fomentar un buen clima de convivencia dentro del centro escolar, la concreción de los derechos y deberes de los alumnos y las medidas correctoras aplicables en caso de incumplimiento, que tendrán un carácter educativo y recuperador y deberán garantizar el respeto a los derechos del resto de los alumnos y alumnas. Asimismo, dicho artículo reconoce la consideración de «autoridad pública» de los profesores y la presunción de veracidad «iuris tantum», o salvo prueba en contrario, de los hechos constatados por los mismos en los procedimientos de adopción de medidas correctoras, ya reconocidos en nuestra Comunidad Autónoma por la [Ley 1/2013](../08_personal_docente/L1_2013_autoridad_docente_region_murcia.md), de 15 de febrero , de Autoridad Docente de la Región de Murcia; y además establece que las medidas correctoras por la comisión de faltas leves serán inmediatamente ejecutivas. Por otra parte, ya no se habla en este artículo de Reglamento de Régimen Interior, sino de Normas de convivencia y conducta, introduciendo una denominación más acorde con la integración de las mismas dentro del plan de convivencia.
 
 El Decreto 115/2005, de 21 de octubre , por el que se establecen las normas de convivencia en los centros docentes sostenidos con fondos públicos que imparten enseñanza??s escolares, y la posterior publicación normativa que desarrolla el mismo, han constituido durante casi una década el marco jurídico para promover y favorecer la aplicación de los planes de convivencia en los centros. Para dar respuesta a las nuevas demandas y problemas socioeducativos de la población escolar murciana, como el uso inadecuado de las nuevas tecnologías y de Internet, resulta necesaria la elaboración de un nuevo decreto que contemple estas nuevas situaciones y que permita, de acuerdo con lo establecido en la Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa , la resolución de los problemas de convivencia desde la prevención y la resolución pacífica de los mismos, y sobre todo, mediante la aplicación de los procedimientos de adopción de medidas correctoras de una manera ágil y eficaz, cuando los mecanismos de resolución pacífica de conflictos no permitan solucionarlos.
 
-El presente decreto se estructura en cuatro títulos, cuatro disposiciones adicionales, dos disposiciones transitorias, una disposición derogatoria y una disposición final única. El título preliminar define el objeto y ámbito de aplicación. En el título I se definen los principios generales; el contenido del plan de convivencia y la distribución de competencias para favorecer la convivencia; los derechos y deberes de alumnos y profesores y la protección a las víctimas de acoso, maltrato y agresiones. El título II regula el ámbito de las conductas a corregir y los principios generales de las medidas aplicables, dedicando el capítulo segundo a los procedimientos preventivos y de resolución pacífica de conflictos, que ya se están aplicando con éxito por muchos centros educativos de nuestra Región, como la mediación escolar, las aulas de convivencia y los contratos y acuerdos de convivencia. En el título III se regula la tipificación de las faltas y las medidas correctoras, así como el procedimiento de aplicación, clasificando las conductas contrarias a las normas de convivencia en tres niveles: faltas leves, graves y muy graves. Acorde con el principio de inmediata ejecutividad de las faltas leves regulado por el artículo 124 de la Ley Orgánica 2/2006, de 3 de mayo , en la redacción dada al mismo por la Ley Orgánica 8/2013, de 9 de diciembre , y con el reconocimiento de la presunción de veracidad de los hechos constatados por los profesores, se establece un procedimiento de aplicación directa en el caso de faltas leves contra las normas de convivencia; un sencillo procedimiento basado en el informe del profesor que haya presenciado los hechos calificados como faltas graves o muy graves contra las normas de convivencia, reservándose la instrucción de un expediente contradictorio para las faltas graves o muy graves cuando los hechos no se puedan constatar con el informe de un profesor. Con la misma finalidad y en concordancia con la regulación en otras Comunidades Autónomas, se establece un rápido procedimiento de reclamación ante el consejo escolar del centro, en el plazo de dos días lectivos, en el caso de faltas graves y muy graves, abriéndose la posibilidad de recurrir en alzada únicamente contra las medidas correctoras de cambio o expulsión del centro.
+El presente decreto se estructura en cuatro títulos, cuatro disposiciones adicionales, dos disposiciones transitorias, una disposición derogatoria y una disposición final única. El título preliminar define el objeto y ámbito de aplicación. En el título I se definen los principios generales; el contenido del plan de convivencia y la distribución de competencias para favorecer la convivencia; los derechos y deberes de alumnos y profesores y la protección a las víctimas de acoso, maltrato y agresiones. El título II regula el ámbito de las conductas a corregir y los principios generales de las medidas aplicables, dedicando el capítulo segundo a los procedimientos preventivos y de resolución pacífica de conflictos, que ya se están aplicando con éxito por muchos centros educativos de nuestra Región, como la mediación escolar, las aulas de convivencia y los contratos y acuerdos de convivencia. En el título III se regula la tipificación de las faltas y las medidas correctoras, así como el procedimiento de aplicación, clasificando las conductas contrarias a las normas de convivencia en tres niveles: faltas leves, graves y muy graves. Acorde con el principio de inmediata ejecutividad de las faltas leves regulado por el artículo 124 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , en la redacción dada al mismo por la Ley Orgánica 8/2013, de 9 de diciembre , y con el reconocimiento de la presunción de veracidad de los hechos constatados por los profesores, se establece un procedimiento de aplicación directa en el caso de faltas leves contra las normas de convivencia; un sencillo procedimiento basado en el informe del profesor que haya presenciado los hechos calificados como faltas graves o muy graves contra las normas de convivencia, reservándose la instrucción de un expediente contradictorio para las faltas graves o muy graves cuando los hechos no se puedan constatar con el informe de un profesor. Con la misma finalidad y en concordancia con la regulación en otras Comunidades Autónomas, se establece un rápido procedimiento de reclamación ante el consejo escolar del centro, en el plazo de dos días lectivos, en el caso de faltas graves y muy graves, abriéndose la posibilidad de recurrir en alzada únicamente contra las medidas correctoras de cambio o expulsión del centro.
 
 Las disposiciones adicionales se refieren a las adaptaciones a determinados centros educativos y premios. Las disposiciones restantes establecen un periodo transitorio de adaptación de los planes de convivencia y reglamentos de régimen interior de los centros y el régimen de los expedientes de aplicación de medidas correctoras; la derogación normativa y la entrada en vigor del presente decreto.
 
@@ -93,7 +96,7 @@ Véase Res [REGIÓN DE MURCIA] de 15 de abril de 2016, de la Dirección General 
 
 Conforme a lo establecido en el
 
-artículo 124.1 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 124.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , los centros deberán elaborar un plan de convivencia.
 
@@ -163,7 +166,7 @@ Los centros, dentro de su autonomía y en el marco de la legislación vigente, p
 
 Los centros educativos, conforme a lo establecido en el
 
-artículo 120 de la Ley Orgánica 2/2006, de 3 de mayo
+artículo 120 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , dispondrán de autonomía para elaborar y aplicar sus propias normas de organización y funcionamiento así como la organización de los espacios y el uso de sus instalaciones y servicios en el marco de la legislación vigente.
 
@@ -193,7 +196,7 @@ artículo 3 del Decreto 276/2007, de 3 de agosto
 
 El director, en el ejercicio de las competencias que le confiere el
 
-artículo 132 de la Ley Orgánica 2/2006, de 3 de mayo
+artículo 132 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , favorecerá la convivencia en el centro; garantizará la mediación en la resolución de los conflictos, que se aplicará cuando la considere la vía más adecuada, e impondrá las medidas correctoras que correspondan al alumnado, en cumplimiento de la normativa vigente, sin perjuicio de las competencias atribuidas al consejo escolar en el artículo 127 de la citada ley.
 
@@ -229,7 +232,7 @@ El jefe de estudios, por delegación del director y bajo su supervisión podrá,
 
 El claustro de profesores, de conformidad con lo dispuesto en el
 
-artículo 129 de la Ley Orgánica 2/2006, de 3 de mayo
+artículo 129 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , tendrá conocimiento de la resolución de conflictos y la imposición de medidas correctoras, y velará por que estas se atengan a la normativa vigente. Asimismo, podrá proponer medidas e iniciativas que favorezcan la convivencia en el centro.
 
@@ -265,7 +268,7 @@ Los profesores técnicos de servicios a la comunidad realizarán, en aquellos ce
 
 El consejo escolar del centro, al amparo de lo dispuesto en el
 
-artículo 127 de la Ley Orgánica 2/2006, de 3 de mayo
+artículo 127 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , tendrá las siguientes competencias:
 
@@ -277,7 +280,7 @@ b)
 
 Proponer medidas e iniciativas que favorezcan la convivencia en el centro, la igualdad entre hombres y mujeres, la igualdad de trato y la no discriminación por las causas a que se refiere el
 
-artículo 84.3 de la Ley Orgánica 2/2006, de 3 de mayo
+artículo 84.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , la resolución pacífica de conflictos, y la prevención de la violencia de género.
 
@@ -305,7 +308,7 @@ El Coordinador de Convivencia, en colaboración con el jefe de estudios, canaliz
 
 Conforme a lo dispuesto en el
 
-artículo 4.2 de la Ley Orgánica 8/1985, de 3 de julio
+artículo 4.2 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio
 
 , reguladora del Derecho a la Educación, a los padres o representantes legales de los alumnos, como primeros y principales responsables de la educación de sus hijos o representados, les corresponde:
 
@@ -343,7 +346,7 @@ Fomentar el respeto por todos los componentes de la comunidad educativa.
 
 Todos los alumnos disfrutarán de los derechos básicos recogidos en el
 
-artículo 6.3 de la Ley Orgánica 8/1985, de 3 de julio
+artículo 6.3 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio
 
 , sin más distinciones que las derivadas de su edad y del nivel que estén cursando, conforme a las normas de convivencia y conducta establecidas por el centro. Los centros favorecerán igualmente el ejercicio del derecho de asociación de los alumnos y facilitarán el derecho de reunión de los mismos reconocidos por los artículos 7 y 8 de la citada ley.
 
@@ -357,7 +360,7 @@ Cuando no se respeten los derechos de los alumnos o cuando cualquier miembro de 
 
 Conforme a lo dispuesto en el
 
-artículo 6.4 de la Ley Orgánica 8/1985, de 3 de julio
+artículo 6.4 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio
 
 , son deberes básicos de los alumnos:
 
@@ -403,7 +406,7 @@ Todos los alumnos están obligados a respetar al profesor en el ejercicio de sus
 
 Todos los docentes de la Región de Murcia gozarán de los derechos que les atribuye el
 
-artículo 4 de la Ley 1/2013, de 15 de febrero
+artículo 4 de la [Ley 1/2013](../08_personal_docente/L1_2013_autoridad_docente_region_murcia.md), de 15 de febrero
 
 , de Autoridad Docente de la Región de Murcia, en el desempeño de sus funciones.
 
@@ -411,7 +414,7 @@ artículo 4 de la Ley 1/2013, de 15 de febrero
 
 De conformidad con lo dispuesto en el
 
-artículo 124.3 de la Ley Orgánica 2/2006, de 3 de mayo
+artículo 124.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , los miembros del equipo directivo y los profesores y profesoras serán considerados autoridad pública. En los procedimientos de adopción de medidas correctoras, los hechos constatados por profesores, profesoras y miembros del equipo directivo de los centros docentes tendrán valor probatorio y disfrutarán de presunción de veracidad «iuris tantum» o salvo prueba en contrario, sin perjuicio de las pruebas que, en defensa de los respectivos derechos o intereses, puedan señalar o aportar los propios alumnos y alumnas.
 
@@ -457,7 +460,7 @@ Se podrá solicitar la ayuda e intervención de los servicios municipales, regio
 
 Al amparo de lo dispuesto en la
 
-disposición adicional vigésima de la Ley Orgánica 2/2006, de 3 de mayo
+disposición adicional vigésima de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , la administración regional facilitará que los centros educativos puedan prestar especial atención a los alumnos víctimas del terrorismo para que éstos reciban la ayuda necesaria para realizar adecuadamente sus estudios.
 
@@ -465,7 +468,7 @@ disposición adicional vigésima de la Ley Orgánica 2/2006, de 3 de mayo
 
 Al amparo de lo dispuesto en la
 
-disposición adicional vigésimo primera de la Ley Orgánica 2/2006, de 3 de mayo
+disposición adicional vigésimo primera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , la administración regional asegurará la escolarización inmediata de las alumnas o alumnos que se vean afectados por cambios de centro derivados de actos de violencia de género o acoso escolar. Igualmente, facilitará que los centros educativos presten especial atención a dichos alumnos.
 
@@ -483,7 +486,7 @@ Se corregirán, de acuerdo con lo dispuesto en este decreto, los actos contrario
 
 Las medidas correctoras que se apliquen a un alumno por el incumplimiento de las normas de convivencia, conforme a lo dispuesto en el
 
-artículo 124 de la Ley Orgánica 2/2006, de 3 de mayo
+artículo 124 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , deberán tener un carácter educativo y recuperador, garantizarán el respeto a los derechos del resto de los alumnos y procurarán la mejora en las relaciones de todos los miembros de la comunidad educativa.
 
@@ -529,7 +532,7 @@ Cualquier medida educativa correctora que se imponga a un alumno ante la comisi�
 
 De conformidad con lo establecido en el
 
-artículo 9.1 de la Ley 1/2013, de 15 de febrero
+artículo 9.1 de la [Ley 1/2013](../08_personal_docente/L1_2013_autoridad_docente_region_murcia.md), de 15 de febrero
 
 , el alumno que, de forma individual o colectiva, cause, de forma intencionada o por negligencia, daños a las instalaciones, equipamientos o cualquier otro material del centro educativo, así como a los bienes de los miembros de la comunidad educativa, quedará obligado a reparar el daño causado o hacerse cargo del coste económico de su reparación o restablecimiento. Asimismo, deberá restituir los bienes sustraídos o reparar económicamente el valor de éstos.
 
@@ -553,7 +556,7 @@ En las normas de conducta y convivencia se podrán fijar aquellos supuestos exce
 
 Al amparo de lo establecido en el
 
-artículo 9.2 de la citada Ley 1/2013, de 15 de febrero
+artículo 9.2 de la citada [Ley 1/2013](../08_personal_docente/L1_2013_autoridad_docente_region_murcia.md), de 15 de febrero
 
 , en los casos de agresión física o moral al personal del centro causada por el alumno, se deberá reparar el daño moral causado mediante la petición de excusas y el reconocimiento de la responsabilidad de los actos, sin perjuicio de la responsabilidad civil en que haya podido incurrir. La petición de excusas y el reconocimiento de la responsabilidad de los actos por parte del agresor o su inexistencia serán consideradas como circunstancias paliativas o acentuantes, actuando en todo caso como un elemento de modulación de la responsabilidad del agresor.
 
@@ -577,7 +580,7 @@ Cuando se detecte una situación de absentismo escolar en un menor, en edad de e
 
 Conforme con lo dispuesto en el
 
-artículo 8 de la Ley Orgánica 8/1985, de 3 de julio
+artículo 8 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio
 
 , las decisiones colectivas de inasistencia a clase adoptadas por los alumnos, a partir del tercer curso de la Educación Secundaria Obligatoria, no tendrán la consideración de faltas de conducta, ni conllevarán medida correctora alguna, cuando éstas hayan sido el resultado del ejercicio del derecho de reunión y sean comunicadas previamente a la dirección del centro.
 
@@ -589,7 +592,7 @@ artículo 8 de la Ley Orgánica 8/1985, de 3 de julio
 
 Los centros educativos, en el ejercicio de la autonomía que les confiere el
 
-artículo 120.4 de la Ley Orgánica 2/2006, de 3 de mayo
+artículo 120.4 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , podrán adoptar, para evitar o impedir la comisión de conductas contrarias a las normas de convivencia, las medidas educativas de carácter preventivo que consideren oportunas. Estas medidas irán dirigidas a:
 
@@ -631,7 +634,7 @@ Los directores, así como los docentes en quienes ellos deleguen o tengan compet
 
 Conforme a lo dispuesto en el
 
-artículo 121.5 de la Ley Orgánica 2/2006, de 3 de mayo
+artículo 121.5 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , los centros promoverán compromisos educativos entre las familias o representantes legales y el propio centro en los que se consignen las actividades que padres, profesores y alumnos se comprometen a desarrollar para mejorar el rendimiento académico del alumno.
 
@@ -663,7 +666,7 @@ En estas aulas se favorecerá un proceso de modificación de conducta y de refle
 
 De conformidad con lo dispuesto en el
 
-artículo 132.f) de la Ley Orgánica 2/2006, de 3 de mayo
+artículo 132.f) de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , el director del centro favorecerá la convivencia en el centro y garantizará la mediación en la resolución de conflictos. La mediación escolar se utilizará como estrategia educativa para solucionar los conflictos entre las personas que integran la comunidad escolar, ya sea de forma exclusiva o complementaria con otras medidas que puedan adoptarse en cumplimiento de la legislación vigente. El director decidirá en qué casos resulta conveniente el uso de los procesos de mediación.
 
@@ -819,7 +822,7 @@ Realización, fuera del horario lectivo y durante un máximo de cinco días, de 
 
 Conforme a lo dispuesto en el
 
-artículo 132 f) de la Ley Orgánica 2/2006, de 3 de mayo
+artículo 132 f) de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , las faltas leves contra las normas de convivencia serán corregidas por el director que, de acuerdo con lo dispuesto en las normas de convivencia y conducta del centro, podrá delegar en las personas que se indican a continuación:
 
@@ -841,7 +844,7 @@ El jefe de estudios, tras oír al alumno y su profesor o tutor, para la imposici
 
 Las decisiones de adoptar medidas correctoras por la comisión de faltas leves contra las normas de convivencia, conforme a lo dispuesto en el
 
-artículo 124.2 de la Ley Orgánica 2/2006, de 3 de mayo
+artículo 124.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , serán inmediatamente ejecutivas.
 
@@ -959,7 +962,7 @@ Suspensión del derecho de asistencia al centro durante un periodo comprendido e
 
 El director impondrá las medidas correctoras previstas en el apartado anterior, amparado en la competencia que le atribuye el
 
-artículo 132.f) de la Ley Orgánica 2/2006, de 3 de mayo
+artículo 132.f) de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , pudiendo delegar en el jefe de estudios la imposición de las medidas correctoras previstas en las letras a), b), c) y d) del mismo.
 
@@ -1039,7 +1042,7 @@ Expulsión del centro.
 
 De conformidad con lo establecido en el
 
-artículo 124.2, tercer párrafo de la Ley Orgánica 2/2006, de 3 de mayo
+artículo 124.2, tercer párrafo de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , la conducta tipificada en el artículo 34, letra e) llevará asociada, como medida correctora la expulsión, temporal o definitiva, del centro.
 
@@ -1137,7 +1140,7 @@ Contra las decisiones por las que se impongan medidas correctoras por faltas lev
 
 Contra las resoluciones por las que se impongan medidas correctoras por faltas graves y muy graves contra las normas de convivencia, el alumno, o sus padres o representantes legales, podrán presentar reclamación en el plazo de dos días lectivos, a partir del siguiente en que se produjo la notificación, ante el consejo escolar del centro. El consejo escolar, a la vista de los informes incorporados al expediente durante su instrucción y de las alegaciones contenidas en la reclamación presentada, podrá revisar la decisión adoptada y proponer, en su caso, las medidas oportunas, conforme a lo que establece el
 
-artículo 127 de la Ley Orgánica 2/2006, de 3 de mayo
+artículo 127 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 .
 
@@ -1325,7 +1328,7 @@ artículo 29 de la citada Ley 30/1992
 
 ## DISPOSICIONES ADICIONALES
 
-Disposición adicional primera Aplicación en centros privados concertados 1. En los centros docentes privados concertados, la aplicación de aquellos preceptos relativos a las competencias de los órganos colegiados y unipersonales se adaptará a lo dispuesto en los artículos 54 y siguientes de la Ley Orgánica 8/1985, de 3 de julio , Reguladora del Derecho a la Educación, respetando las competencias del titular con los límites que establece la Ley Orgánica 2/2006, de 3 de mayo .
+Disposición adicional primera Aplicación en centros privados concertados 1. En los centros docentes privados concertados, la aplicación de aquellos preceptos relativos a las competencias de los órganos colegiados y unipersonales se adaptará a lo dispuesto en los artículos 54 y siguientes de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio , Reguladora del Derecho a la Educación, respetando las competencias del titular con los límites que establece la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo .
 
 Disposición adicional segunda Adaptación a determinados centros educativos y enseñanzas 1. Lo dispuesto en este decreto se aplicará en los centros de Educación Infantil, Educación Primaria, y Educación Especial con las adaptaciones precisas a las características y edad de los alumnos y a la normativa específica de estos centros. 2. Igualmente se aplicará este decreto, con las adaptaciones que se regulen en las normas de convivencia y conducta del centro, a las escuelas oficiales de idiomas, centros de educación de personas adultas, de estudios nocturnos, a los centros docentes que solamente impartan ciclos formativos de grado superior, o estudios superiores de enseñanzas artísticas o niveles superiores de enseñanzas deportivas, así como a todos los casos en que los alumnos sean mayores de edad.
 
@@ -1344,3 +1347,16 @@ Disposición derogatoria única Derogación normativa Quedan derogados el Decret
 D 115/2005 de 21 Oct. CA Murcia (normas de convivencia en los centros docentes sostenidos con fondos públicos que imparten enseñanzas escolares) Orden Educación y Cultura 20 Feb. 2006 CA Murcia (medidas relativas a la mejora de la convivencia escolar en los centros docentes sostenidos con fondos públicos que imparten enseñanzas escolares)
 
 Disposición final única Entrada en vigor El presente decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial de la Región de Murcia».
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L1_2013 Autoridad Docente Region de Murcia**](../08_personal_docente/L1_2013_autoridad_docente_region_murcia.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**L1_2013 Autoridad Docente Region de Murcia**](../08_personal_docente/L1_2013_autoridad_docente_region_murcia.md)

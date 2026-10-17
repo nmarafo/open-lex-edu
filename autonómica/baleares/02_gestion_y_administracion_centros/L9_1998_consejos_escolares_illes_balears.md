@@ -22,8 +22,10 @@ tags:
 - participación educativa
 - órganos colegiados
 - illes balears
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-lo-8-1985
 ---
-
 ## Preámbulo
 
 Ley 9/1998, de 14 de diciembre, de Consejos Escolares de las Illes Balears.
@@ -40,7 +42,7 @@ La Constitución Española en el artículo 9.2 atribuye a los poderes públicos 
 
 Por otra parte, la Constitución, en el artículo 27.5, establece que: «Los poderes públicos garantizan el derecho de todos a la educación mediante una programación general de la enseñanza, con participación efectiva de todos los sectores afectados y la creación de centros docentes». Por su parte, el Estatuto de Autonomía de las Islas Baleares en el artículo 15 reconoce a las Illes Balears el derecho a desarrollar legislativamente y ejecutar la enseñanza en toda su extensión, niveles, grados y modalidades, en concordancia con la Constitución y la legislación de ámbito estatal al respecto. También el Estatuto en el artículo 14 establece la competencia exclusiva de las Illes Balears para la enseñanza de la lengua catalana, propia de las Illes Balears.
 
-Asimismo, la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación, establece en el artículo 34 que «En cada Comunidad Autónoma existirá un Consejo Escolar para su ámbito territorial, cuya composición y funciones serán regulados por una Ley de la Asamblea de la Comunidad Autónoma correspondiente que, a efectos de la programación de la enseñanza, garantizará en todo caso la adecuada participación de los sectores afectados». De igual forma el artículo 35 de esta Ley Orgánica determina la capacidad de los poderes públicos para establecer consejos escolares de ámbitos territoriales diferentes al anterior y regular su funcionamiento.
+Asimismo, la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, establece en el artículo 34 que «En cada Comunidad Autónoma existirá un Consejo Escolar para su ámbito territorial, cuya composición y funciones serán regulados por una Ley de la Asamblea de la Comunidad Autónoma correspondiente que, a efectos de la programación de la enseñanza, garantizará en todo caso la adecuada participación de los sectores afectados». De igual forma el artículo 35 de esta Ley Orgánica determina la capacidad de los poderes públicos para establecer consejos escolares de ámbitos territoriales diferentes al anterior y regular su funcionamiento.
 
 En todos estos preceptos legales encuentra su base la presente Ley, cuyo objetivo es la instrumentación de unos órganos colegiados a través de los cuales se haga efectiva la participación necesaria de los sectores sociales en la programación de la enseñanza en las Illes Balears.
 
@@ -349,3 +351,11 @@ Consejero de Educación,        Presidente
 Cultura y Deportes
 
 (Publicada en el «Butlletí Oficial de les Illes Balears» número 161, de 19 de diciembre de 1998)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+

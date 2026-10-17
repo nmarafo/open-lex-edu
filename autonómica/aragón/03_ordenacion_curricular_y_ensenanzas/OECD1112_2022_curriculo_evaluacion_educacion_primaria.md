@@ -24,29 +24,28 @@ tags:
 - currículo
 - LOMLOE
 - Educación Primaria
-relaciones:
-  desarrolla:
-  - norma_id: norm-es-lo2-2006
-    titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-    descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos
-      de la etapa
+relaciones: {}
 fundamentos_derecho:
-- norma_id: norm-es-lo2-2006
-  titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-  descripcion: Marco orgánico estatal de las enseñanzas mínimas
+- norma_id: norm-es-2014-2222
+- norma_id: norm-es-2021-18812
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-1-2004
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-es-rd-157-2022
 ---
-
 # Orden ECD/1112/2022, de 18 de julio, por la que se aprueban el currículo y las características de la evaluación de la Educación Primaria y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón
 
 El Estatuto de Autonomía de Aragón , aprobado mediante la Ley Orgánica 5/2007, de 20 de abril, establece, en su artículo 73, que corresponde a la Comunidad Autónoma la competencia compartida en enseñanza en toda su extensión, niveles y grados, modalidades y especialidades, que, en todo caso, incluye la ordenación del sector de la enseñanza y de la actividad docente y educativa, su programación, inspección y evaluación, de acuerdo con lo dispuesto en el artículo 27 de la Constitución y leyes orgánicas que lo desarrollen.
 
-La Ley Orgánica 3/2020, de 29 de diciembre , por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación , aborda una renovación del sistema educativo. Se introducen en la anterior redacción de la norma importantes cambios, muchos de ellos derivados, tal y como indica la propia ley en su preámbulo, de la conveniencia de revisar las medidas previstas en el texto original con objeto de adaptar el sistema educativo a los retos y desafíos del siglo XXI de acuerdo con los objetivos fijados por la Unión Europea y la UNESCO para la década 2020-2030. El título preliminar del nuevo texto de la Ley Orgánica 2/2006, de 3 de mayo, de Educación , incluye, entre los principios y fines de la educación, el cumplimiento efectivo de los derechos de la infancia según lo establecido en la Convención sobre los Derechos del Niño de Naciones Unidas, la inclusión educativa y la aplicación de los principios del Diseño Universal para el Aprendizaje. En el marco general de esta renovación la nueva redacción de la norma modifica, en concreto, la ordenación de la Educación Primaria.
+La Ley Orgánica 3/2020, de 29 de diciembre , por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación , aborda una renovación del sistema educativo. Se introducen en la anterior redacción de la norma importantes cambios, muchos de ellos derivados, tal y como indica la propia ley en su preámbulo, de la conveniencia de revisar las medidas previstas en el texto original con objeto de adaptar el sistema educativo a los retos y desafíos del siglo XXI de acuerdo con los objetivos fijados por la Unión Europea y la UNESCO para la década 2020-2030. El título preliminar del nuevo texto de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación , incluye, entre los principios y fines de la educación, el cumplimiento efectivo de los derechos de la infancia según lo establecido en la Convención sobre los Derechos del Niño de Naciones Unidas, la inclusión educativa y la aplicación de los principios del Diseño Universal para el Aprendizaje. En el marco general de esta renovación la nueva redacción de la norma modifica, en concreto, la ordenación de la Educación Primaria.
 
-El Real Decreto 157/2022, de 1 de marzo , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria, desarrolla las modificaciones anteriormente señaladas. En la norma, la Educación Primaria, que tiene carácter obligatorio y gratuito, se estructura en seis cursos académicos que se agrupan en tres ciclos de dos cursos cada uno. El Real Decreto define los objetivos, fines y principios generales y pedagógicos del conjunto de la etapa, así como las competencias clave cuyo desarrollo debe ser el referente último de los procesos de enseñanza para lo que se incluye un Perfil de salida al final de la etapa de la Educación Primaria y de la educación básica definiendo una serie de descriptores operativos del grado de desarrollo de dichas competencias clave. Para reforzar el carácter competencial de la educación, se definen nuevos elementos curriculares como las competencias específicas de cada área de conocimiento que conectan el aprendizaje realizado en cada área con los descriptores operativos del Perfil de salida asociados a las competencias específicas. El citado Real Decreto tiene carácter básico y según el calendario de implantación contemplado en la disposición final tercera su contenido se implantará en los cursos primero, tercero y quinto a partir del curso académico 2022-2023 y en los cursos segundo, cuarto y sexto a partir del curso académico 2023-2024.
+El [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria, desarrolla las modificaciones anteriormente señaladas. En la norma, la Educación Primaria, que tiene carácter obligatorio y gratuito, se estructura en seis cursos académicos que se agrupan en tres ciclos de dos cursos cada uno. El Real Decreto define los objetivos, fines y principios generales y pedagógicos del conjunto de la etapa, así como las competencias clave cuyo desarrollo debe ser el referente último de los procesos de enseñanza para lo que se incluye un Perfil de salida al final de la etapa de la Educación Primaria y de la educación básica definiendo una serie de descriptores operativos del grado de desarrollo de dichas competencias clave. Para reforzar el carácter competencial de la educación, se definen nuevos elementos curriculares como las competencias específicas de cada área de conocimiento que conectan el aprendizaje realizado en cada área con los descriptores operativos del Perfil de salida asociados a las competencias específicas. El citado Real Decreto tiene carácter básico y según el calendario de implantación contemplado en la disposición final tercera su contenido se implantará en los cursos primero, tercero y quinto a partir del curso académico 2022-2023 y en los cursos segundo, cuarto y sexto a partir del curso académico 2023-2024.
 
-La disposición derogatoria única del Real Decreto 157/2022, de 1 de marzo , contempla la derogación del Real Decreto 126/2014, de 28 de febrero , por el que se establece el currículo básico de la Educación Primaria, y del capítulo II del Real Decreto 984/2021, de 16 de noviembre , por el que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional, así como de todas aquellas de igual o inferior rango. Dicha disposición afecta a la normativa curricular vigente en la etapa de Educación Primaria, es decir, a la Orden de 16 de junio de 2014, de la Consejera de Educación, Universidad, Cultura y Deporte, por la que se aprueba el currículo de la Educación Primaria y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón; a la Orden de 21 de diciembre de 2015, de la Consejera de Educación, Cultura y Deporte, por la que se regula la evaluación en Educación Primaria en los centros docentes de la Comunidad Autónoma de Aragón y se modifican la Orden de 16 de junio de 2014 , por la que se aprueba el currículo de la Educación Primaria y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón, y la Orden de 26 de junio de 2014 , por la que se aprueban las Instrucciones que regulan la organización y el funcionamiento de los Colegios Públicos de Educación Infantil y Primaria y de los Colegios Públicos de Educación Especial de la Comunidad Autónoma de Aragón, y a la Orden ECD/850/2016, de 29 de julio , por la que se modifica la Orden de 16 de junio de 2014, de la Consejera de Educación, Universidad, Cultura y Deporte, por la que se aprueba el currículo de la Educación Primaria y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón.
+La disposición derogatoria única del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo , contempla la derogación del [Real Decreto 126/2014](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD126_2014_establece_curriculo_basico_educacion_primaria.md), de 28 de febrero , por el que se establece el currículo básico de la Educación Primaria, y del capítulo II del [Real Decreto 984/2021](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md), de 16 de noviembre , por el que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional, así como de todas aquellas de igual o inferior rango. Dicha disposición afecta a la normativa curricular vigente en la etapa de Educación Primaria, es decir, a la Orden de 16 de junio de 2014, de la Consejera de Educación, Universidad, Cultura y Deporte, por la que se aprueba el currículo de la Educación Primaria y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón; a la Orden de 21 de diciembre de 2015, de la Consejera de Educación, Cultura y Deporte, por la que se regula la evaluación en Educación Primaria en los centros docentes de la Comunidad Autónoma de Aragón y se modifican la Orden de 16 de junio de 2014 , por la que se aprueba el currículo de la Educación Primaria y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón, y la Orden de 26 de junio de 2014 , por la que se aprueban las Instrucciones que regulan la organización y el funcionamiento de los Colegios Públicos de Educación Infantil y Primaria y de los Colegios Públicos de Educación Especial de la Comunidad Autónoma de Aragón, y a la Orden ECD/850/2016, de 29 de julio , por la que se modifica la Orden de 16 de junio de 2014, de la Consejera de Educación, Universidad, Cultura y Deporte, por la que se aprueba el currículo de la Educación Primaria y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón.
 
-En cumplimiento de nuestro Estatuto de Autonomía y en aplicación del ámbito de competencias autonómico, esta Orden desarrolla el nuevo marco normativo de la Comunidad Autónoma de Aragón relativo a la ordenación curricular y la evaluación de la etapa de Educación Primaria para adecuarse al citado Real Decreto 157/2022, de 1 de marzo . Debido al calendario de implantación del Real Decreto 157/2022, de 1 de marzo , este nuevo marco normativo se implantará en los cursos primero, tercero y quinto a partir del curso académico 2022-2023, siendo de aplicación la normativa autonómica referida en el párrafo anterior para los cursos segundo, cuarto y sexto en dicho curso académico.
+En cumplimiento de nuestro Estatuto de Autonomía y en aplicación del ámbito de competencias autonómico, esta Orden desarrolla el nuevo marco normativo de la Comunidad Autónoma de Aragón relativo a la ordenación curricular y la evaluación de la etapa de Educación Primaria para adecuarse al citado [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo . Debido al calendario de implantación del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo , este nuevo marco normativo se implantará en los cursos primero, tercero y quinto a partir del curso académico 2022-2023, siendo de aplicación la normativa autonómica referida en el párrafo anterior para los cursos segundo, cuarto y sexto en dicho curso académico.
 
 Esta Orden desarrolla los objetivos, fines y principios generales de la ordenación académica en esta etapa educativa, así como los principios pedagógicos básicos que deben regir la práctica educativa. Además, se contextualiza el desarrollo normativo a la realidad de la Comunidad Autónoma de Aragón, incluyendo en el currículo la aproximación al conocimiento de su territorio, de su patrimonio, del entorno natural y sociocultural, de las costumbres y tradiciones propias de Aragón y de las lenguas y modalidades lingüísticas propias de la Comunidad Autónoma de Aragón.
 
@@ -56,7 +55,7 @@ En virtud de los principios de buena regulación normativa, esta Orden simplific
 
 Por último, los centros educativos desarrollarán su autonomía pedagógica a través de la elaboración, aprobación, aplicación, seguimiento y evaluación de los documentos institucionales que configuran su propuesta educativa. Como parte de su autonomía, se potenciarán las lenguas y modalidades lingüísticas propias de la Comunidad Autónoma de Aragón a través de enseñanzas o proyectos lingüísticos. Así mismo, en el contexto global mundial, adquiere una especial relevancia el desarrollo de las competencias comunicativas en lenguas extranjeras, por lo que se promoverá el inicio del aprendizaje de una segunda lengua extranjera y se promoverá la participación en proyectos de bilingüismo.
 
-Para la elaboración y tramitación de la presente Orden han sido tenidos en cuenta los principios de buena regulación previstos en el artículo 129 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas , y en el artículo 39 del texto refundido de Ley del Presidente o Presidenta y del Gobierno de Aragón, aprobado mediante Decreto Legislativo 1/2022, de 6 de abril , del Gobierno de Aragón. En particular se ha atendido a los principios de necesidad, eficacia y proporcionalidad, dado que la iniciativa normativa está justificada por la razón de interés general que se persigue y además se constituye como instrumento adecuado, conforme a la normativa expuesta, para la implantación de las medidas educativas que pretende, repercutiendo finalmente en beneficio del alumnado y de la comunidad educativa, atendiendo por tanto al principio de eficacia. En el mismo sentido se cumple el principio de eficiencia ya que no se incurre en cargas administrativas y se produce un uso adecuado de los medios puestos a disposición de la Administración de la Comunidad Autónoma de Aragón, efectuando una adecuada racionalización de los recursos públicos disponibles. Al principio de transparencia se da igualmente cumplimiento conforme a lo dispuesto en la Ley 8/2015, de 25 de marzo, de Transparencia de la Actividad Pública y Participación Ciudadana de Aragón , habiéndose dado la correspondiente publicidad a los documentos que han sido emitidos en cada una de las fases del procedimiento de elaboración normativa. Asimismo, la norma se enmarca en el ordenamiento jurídico vigente, atendiendo así a la necesaria seguridad jurídica que debe darse en toda aprobación normativa, y su contenido responde a una redacción clara y concisa, utilizando a su vez un lenguaje integrador y no sexista. Finalmente, se ha dado cumplimiento a lo señalado en el artículo 19.2 de la Ley 7 /2018, de 28 de junio, de igualdad de oportunidades entre mujeres y hombres en Aragón.
+Para la elaboración y tramitación de la presente Orden han sido tenidos en cuenta los principios de buena regulación previstos en el artículo 129 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas , y en el artículo 39 del texto refundido de Ley del Presidente o Presidenta y del Gobierno de Aragón, aprobado mediante Decreto Legislativo 1/2022, de 6 de abril , del Gobierno de Aragón. En particular se ha atendido a los principios de necesidad, eficacia y proporcionalidad, dado que la iniciativa normativa está justificada por la razón de interés general que se persigue y además se constituye como instrumento adecuado, conforme a la normativa expuesta, para la implantación de las medidas educativas que pretende, repercutiendo finalmente en beneficio del alumnado y de la comunidad educativa, atendiendo por tanto al principio de eficacia. En el mismo sentido se cumple el principio de eficiencia ya que no se incurre en cargas administrativas y se produce un uso adecuado de los medios puestos a disposición de la Administración de la Comunidad Autónoma de Aragón, efectuando una adecuada racionalización de los recursos públicos disponibles. Al principio de transparencia se da igualmente cumplimiento conforme a lo dispuesto en la Ley 8/2015, de 25 de marzo, de Transparencia de la Actividad Pública y Participación Ciudadana de Aragón , habiéndose dado la correspondiente publicidad a los documentos que han sido emitidos en cada una de las fases del procedimiento de elaboración normativa. Asimismo, la norma se enmarca en el ordenamiento jurídico vigente, atendiendo así a la necesaria seguridad jurídica que debe darse en toda aprobación normativa, y su contenido responde a una redacción clara y concisa, utilizando a su vez un lenguaje integrador y no sexista. Finalmente, se ha dado cumplimiento a lo señalado en el artículo 19.2 de la Ley 7 /2018, de 28 de junio, de igualdad de oportunidades entre mujeres y hombres en Aragón.
 
 Durante el proceso elaboración de esta norma se han realizado los trámites de información pública y audiencia a los interesados. Ha emitido informe la Secretaría General Técnica del Departamento de Educación, Cultura y Deporte, el Consejo Escolar de Aragón y la Dirección General de Servicios Jurídicos del Gobierno de Aragón.
 
@@ -78,7 +77,7 @@ Esta Orden será de aplicación en todos los centros docentes en los que se impa
 
 El currículo de las diferentes áreas de conocimiento, que se inserta como anexo II a esta Orden, constituye el desarrollo de lo dispuesto en el
 
-Real Decreto 157/2022, de 1 de marzo
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 
 , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria.
 
@@ -384,7 +383,7 @@ El juego, como herramienta didáctica que promueve el desarrollo cognitivo, afec
 
 En los centros educativos de la Comunidad Autónoma de Aragón, de acuerdo con lo que establece el
 
-artículo 8 del Real Decreto 157/2022, de 1 de marzo
+artículo 8 del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 
 , se impartirán las siguientes áreas de conocimiento de Educación Primaria:
 
@@ -440,7 +439,7 @@ Los centros que tienen autorizados itinerarios o programas bilingües o plurilin
 
 Teniendo en cuenta el principio de autonomía pedagógica, lo establecido en el
 
-artículo 8.6 del Real Decreto 157/2022, de 1 de marzo
+artículo 8.6 del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 
 , y de acuerdo a la distribución horaria recogida en el anexo III, los centros podrán adaptar el currículo a su propio contexto y las necesidades de su alumnado, organizando las áreas de conocimiento en ámbitos. En caso de que se establezcan ámbitos, el currículo de los mismos incluirá las competencias específicas, los criterios de evaluación y los saberes básicos de las áreas de conocimiento que los conforman.
 
@@ -450,7 +449,7 @@ artículo 8.6 del Real Decreto 157/2022, de 1 de marzo
 
 De acuerdo con lo dispuesto en el
 
-Real Decreto 157/2022, de 1 de marzo
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 
 , a efectos de esta Orden, las competencias clave del currículo son las siguientes:
 
@@ -524,7 +523,7 @@ Por último, las orientaciones para el diseño de situaciones de aprendizaje con
 
 En el anexo III de esta Orden se incorpora el horario escolar para cada una de las áreas de conocimiento en los distintos cursos de la etapa, de conformidad con lo dispuesto en el
 
-artículo 12 del Real Decreto 157/2022, de 1 de marzo
+artículo 12 del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 
 . La determinación del horario debe entenderse como el tiempo necesario para el trabajo en cada una de las áreas de conocimiento, sin menoscabo del carácter global e integrador de la etapa.
 
@@ -674,7 +673,7 @@ La medida de permanencia durante un año más en un curso se podrá adoptar una 
 
 De conformidad con lo establecido en el
 
-artículo 4.2 e) de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación
+artículo 4.2 e) de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación
 
 , los padres, las madres o representantes legales deberán conocer las decisiones relativas a la evaluación y promoción de sus hijos e hijas, o tutelados y tuteladas, y colaborar en las medidas de apoyo que adopten los centros para facilitar su progreso educativo.
 
@@ -708,7 +707,7 @@ La evaluación de los procesos de enseñanza y de la práctica docente se integr
 
 En el cuarto curso de Educación Primaria, todos los centros realizarán una evaluación de diagnóstico de las competencias adquiridas por su alumnado. Esta evaluación tendrá carácter informativo, formativo y orientador para los centros, para el profesorado, para el alumnado y sus padres, madres o representantes legales y para el conjunto de la comunidad educativa. Esta evaluación, de carácter censal, tendrá como marco de referencia el establecido de acuerdo con el
 
-artículo 144.1 de la Ley Orgánica 2/2006, de 3 de mayo
+artículo 144.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 .
 
@@ -738,7 +737,7 @@ Con el fin de garantizar el derecho que asiste al alumnado a que su rendimiento 
 
 Los representantes legales tendrán, además, derecho a conocer las decisiones relativas a su evaluación y promoción, así como al acceso a los documentos oficiales de su evaluación. Además, con fines estrictamente formativos y de orientación de los aprendizajes, podrán tener acceso a vista y copia de las pruebas de evaluación realizadas por el alumnado, una vez hayan sido corregidas, siempre y cuando la petición esté justificada dentro del proceso de evaluación del alumnado. Para que esta información tenga un carácter formativo, la corrección de dichas pruebas, además de la calificación, deberá incluir aquellas indicaciones que permitan al alumnado apreciar los errores cometidos, sin perjuicio del respeto a las garantías establecidas en la
 
-Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
+[Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
 
 , y demás normativa aplicable en materia de protección de datos de carácter personal.
 
@@ -798,7 +797,7 @@ Contra la resolución de la dirección del Servicio Provincial, los padres, las 
 
 Conforme al
 
-artículo 25 del Real Decreto 157/2022, de 1 de marzo
+artículo 25 del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 
 , los documentos oficiales de evaluación en la Educación Primaria serán los siguientes:
 
@@ -828,7 +827,7 @@ Informe final de etapa (anexo XI).
 
 De ellos, se consideran documentos básicos para garantizar la movilidad del alumnado en todo el territorio nacional, el historial académico y el informe personal por traslado, de acuerdo con lo establecido en el
 
-artículo 25.2 del Real Decreto 157/2022, de 1 de marzo
+artículo 25.2 del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 
 .
 
@@ -870,11 +869,11 @@ Los documentos oficiales de evaluación en la Educación Primaria serán sellado
 
 Los documentos oficiales de evaluación y sus procedimientos de validación descritos en los apartados anteriores podrán ser sustituidos por sus equivalentes realizados por medios electrónicos, informáticos o telemáticos, siempre que queden garantizadas su autenticidad, integridad y conservación, y se cumplan las garantías y los requisitos establecidos por la
 
-Ley Orgánica 3/2018, de 5 de diciembre
+[Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre
 
 , por la
 
-Ley 39/2015, de 1 de octubre
+[Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre
 
 , y por la normativa que las desarrolla, de acuerdo con lo que establezca el Departamento competente en materia de educación no universitaria.
 
@@ -882,7 +881,7 @@ Ley 39/2015, de 1 de octubre
 
 En lo referente a la obtención de los datos personales del alumnado, a la cesión de los mismos de unos centros a otros y a la seguridad y confidencialidad de estos, se estará a lo dispuesto en la legislación vigente en materia de protección de datos de carácter personal y, en todo caso, a lo establecido en la
 
-disposición adicional vigésima tercera de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+disposición adicional vigésima tercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 .
 
@@ -1110,7 +1109,7 @@ En la Educación Primaria, la orientación y la acción tutorial acompañarán e
 
 Desde la tutoría se coordinará la intervención educativa del conjunto del profesorado y se mantendrá una relación permanente con las madres, con los padres, con los y las representantes legales, a fin de facilitar el ejercicio de los derechos reconocidos en el
 
-artículo 4.1.d) y g) de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación
+artículo 4.1.d) y g) de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación
 
 .
 
@@ -1350,7 +1349,7 @@ Los equipos didácticos de curso o, en su caso, el órgano de coordinación did�
 
 Los materiales curriculares y libros de texto adoptados deberán reflejar y fomentar el respeto a los principios, valores, libertades, derechos y deberes constitucionales, así como los principios y valores establecidos en la
 
-Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género
+[Ley Orgánica 1/2004](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género
 
 .
 
@@ -1372,7 +1371,7 @@ Disposición adicional tercera Centros de Educación Especial Los centros y las 
 
 Disposición adicional cuarta Centros autorizados con proyectos específicos Los centros educativos que tienen autorizados, a la entrada en vigor de esta Orden, proyectos específicos que requieran adaptaciones horarias, se acogerán a la distribución horaria prevista en el anexo III, siempre que cuenten con una autorización expresa del Servicio Provincial correspondiente, previo informe favorable de la Inspección de educación.
 
-Disposición adicional quinta Enseñanzas de religión 1. Las enseñanzas de religión se incluirán en la Educación Primaria de acuerdo con lo establecido en la disposición adicional segunda de la Ley Orgánica 2/2006, de 3 de mayo . 2. Los centros garantizarán que, al inicio del curso, las madres, los padres, los y las representantes legales de los alumnos y las alumnas puedan manifestar su voluntad de que estos reciban o no enseñanzas de religión. 3. Los centros docentes dispondrán las medidas organizativas para que los alumnos y las alumnas cuyas madres, padres o representantes legales no hayan optado por que cursen enseñanzas de religión reciban la debida atención educativa. Esta atención se planificará y programará por los centros, incluyéndola en el Proyecto Curricular de Etapa, de modo que se dirijan al desarrollo de las competencias clave a través de la realización de proyectos significativos para el alumnado y de la resolución colaborativa de problemas, reforzando la autoestima, la autonomía, la reflexión y la responsabilidad. En todo caso, las actividades propuestas irán dirigidas a reforzar los aspectos más transversales del currículo, favoreciendo la interdisciplinariedad y la conexión entre los diferentes saberes. Las actividades a las que se refiere este apartado en ningún caso comportarán el aprendizaje de contenidos curriculares asociados al conocimiento del hecho religioso ni a cualquier área de conocimiento de la etapa. 4. La determinación del currículo de la enseñanza de religión católica y de las diferentes confesiones religiosas con las que el Estado ha suscrito acuerdos de cooperación en materia educativa será competencia, respectivamente, de la jerarquía eclesiástica y de las correspondientes autoridades religiosas. 5. La evaluación de las enseñanzas de religión o de atención educativa se realizará en los mismos términos y con los mismos efectos que la de las otras áreas de conocimiento de la Educación Primaria 6. Con el fin de garantizar el principio de igualdad y la libre concurrencia entre todo el alumnado, las calificaciones que se hubieran obtenido en la evaluación de las enseñanzas de religión o de atención educativa no se computarán en las convocatorias en las que deban entrar en concurrencia los expedientes académicos.
+Disposición adicional quinta Enseñanzas de religión 1. Las enseñanzas de religión se incluirán en la Educación Primaria de acuerdo con lo establecido en la disposición adicional segunda de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo . 2. Los centros garantizarán que, al inicio del curso, las madres, los padres, los y las representantes legales de los alumnos y las alumnas puedan manifestar su voluntad de que estos reciban o no enseñanzas de religión. 3. Los centros docentes dispondrán las medidas organizativas para que los alumnos y las alumnas cuyas madres, padres o representantes legales no hayan optado por que cursen enseñanzas de religión reciban la debida atención educativa. Esta atención se planificará y programará por los centros, incluyéndola en el Proyecto Curricular de Etapa, de modo que se dirijan al desarrollo de las competencias clave a través de la realización de proyectos significativos para el alumnado y de la resolución colaborativa de problemas, reforzando la autoestima, la autonomía, la reflexión y la responsabilidad. En todo caso, las actividades propuestas irán dirigidas a reforzar los aspectos más transversales del currículo, favoreciendo la interdisciplinariedad y la conexión entre los diferentes saberes. Las actividades a las que se refiere este apartado en ningún caso comportarán el aprendizaje de contenidos curriculares asociados al conocimiento del hecho religioso ni a cualquier área de conocimiento de la etapa. 4. La determinación del currículo de la enseñanza de religión católica y de las diferentes confesiones religiosas con las que el Estado ha suscrito acuerdos de cooperación en materia educativa será competencia, respectivamente, de la jerarquía eclesiástica y de las correspondientes autoridades religiosas. 5. La evaluación de las enseñanzas de religión o de atención educativa se realizará en los mismos términos y con los mismos efectos que la de las otras áreas de conocimiento de la Educación Primaria 6. Con el fin de garantizar el principio de igualdad y la libre concurrencia entre todo el alumnado, las calificaciones que se hubieran obtenido en la evaluación de las enseñanzas de religión o de atención educativa no se computarán en las convocatorias en las que deban entrar en concurrencia los expedientes académicos.
 
 ## DISPOSICIONES TRANSITORIAS
 
@@ -1411,3 +1410,18 @@ ANEXO  IX CERTIFICACIÓN POR TRASLADO
 ANEXO  X INFORME FINAL DE CICLO
 
 ANEXO  XI INFORME FINAL DE ETAPA
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-2014-2222**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD126_2014_establece_curriculo_basico_educacion_primaria.md)
+- [**BOE-A-2021-18812**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**RD157_2022 Ensenanzas Minimas de Educacion Primaria**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
+

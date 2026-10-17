@@ -36,33 +36,6 @@ relaciones:
   - norma_id: norm-es-2016-3229
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - Art. 36
-    articulos_destino:
-    - Art. 38
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - Art. 36
-    articulos_destino:
-    - Art. 38
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - Art. 36
-    articulos_destino:
-    - Art. 38
-  - norma_id: norm-es-lo-3-2020
-    articulos_origen:
-    - Art. 36
-    articulos_destino:
-    - Art. 38
-  - norma_id: norm-es-lo-3-2020
-    articulos_origen:
-    - Art. 36
-    articulos_destino:
-    - Art. 38
-    disposiciones_destino:
-    - D. Final quinta
   cita:
   - norma_id: norm-es-lo-2-2006
     articulos_origen:
@@ -112,14 +85,12 @@ relaciones:
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-lo-2-2006
   articulos:
-  - norma_id: '120'
   - norma_id: norm-es-2010-4130
   - norma_id: norm-es-2014-6008
   - norma_id: norm-es-2016-3229
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2016-3229
 - norma_id: norm-es-2021-20113
@@ -135,7 +106,7 @@ ANEJO
 
 Resolución de 8 de febrero de 2023, conjunta de la Secretaría de Estado de Educación y la Secretaría General de Universidades, por la que se establecen las adaptaciones de la evaluación de Bachillerato para el acceso a la Universidad a las necesidades y situación de los centros españoles situados en el exterior del territorio nacional, los programas educativos en el exterior, los programas internacionales, el alumnado procedente de sistemas educativos extranjeros y las enseñanzas a distancia, en el curso 2022-2023
 
-La [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en la redacción introducida por la [Ley Orgánica 8/2013](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la mejora de la calidad educativa, estableció, en su
+La [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en la redacción introducida por la Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa, estableció, en su
 
 #### Artículo 36. bis,.
 
@@ -143,9 +114,9 @@ la realización de una evaluación individualizada al finalizar la etapa de Bach
 
 En su desarrollo, se dictó el Real Decreto 310/2016, de 29 de julio, por el que se regulan las evaluaciones finales de Educación Secundaria Obligatoria y de Bachillerato, en el que se establece que, mediante orden ministerial, el Ministerio de Educación, Cultura y Deporte determinaría las características, el diseño y el contenido de las pruebas de la citada evaluación, así como los procedimientos de revisión de las calificaciones obtenidas.
 
-Posteriormente, el Real Decreto-ley 5/2016, de 9 de diciembre, de medidas urgentes para la ampliación del calendario de implantación de la [Ley Orgánica 8/2013](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la mejora de la calidad educativa, en su artículo 1, modificó la disposición final quinta de esta ley orgánica, disponiendo en la nueva redacción de su apartado 3 que, hasta la entrada en vigor de la normativa resultante del Pacto de Estado Social y Político por la Educación, la evaluación de Bachillerato regulada por el artículo 36 bis de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, no será necesaria para obtener el título de Bachiller y se realizará exclusivamente para el alumnado que quiera acceder a las enseñanzas universitarias oficiales de Grado.
+Posteriormente, el Real Decreto-ley 5/2016, de 9 de diciembre, de medidas urgentes para la ampliación del calendario de implantación de la Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa, en su artículo 1, modificó la disposición final quinta de esta ley orgánica, disponiendo en la nueva redacción de su apartado 3 que, hasta la entrada en vigor de la normativa resultante del Pacto de Estado Social y Político por la Educación, la evaluación de Bachillerato regulada por el artículo 36 bis de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, no será necesaria para obtener el título de Bachiller y se realizará exclusivamente para el alumnado que quiera acceder a las enseñanzas universitarias oficiales de Grado.
 
-La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, ha introducido un renovado ordenamiento legal, modificando un buen número de artículos del texto anterior. Entre otros muchos aspectos, la nueva redacción elimina la evaluación final de Bachillerato y, en el artículo 38, establece, con respecto al acceso a los estudios universitarios, la necesidad de superar una prueba de acceso que será tenida en cuenta junto con las calificaciones obtenidas en Bachillerato y cuyas características básicas serán establecidas por el Gobierno, previa consulta a las Comunidades Autónomas, en el seno de la Conferencia Sectorial de Educación y de la Conferencia General de Política Universitaria, con informe previo del Consejo de Universidades y del Consejo Escolar del Estado.
+La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, ha introducido un renovado ordenamiento legal, modificando un buen número de artículos del texto anterior. Entre otros muchos aspectos, la nueva redacción elimina la evaluación final de Bachillerato y, en el artículo 38, establece, con respecto al acceso a los estudios universitarios, la necesidad de superar una prueba de acceso que será tenida en cuenta junto con las calificaciones obtenidas en Bachillerato y cuyas características básicas serán establecidas por el Gobierno, previa consulta a las Comunidades Autónomas, en el seno de la Conferencia Sectorial de Educación y de la Conferencia General de Política Universitaria, con informe previo del Consejo de Universidades y del Consejo Escolar del Estado.
 
 Sin perjuicio de lo anterior, la disposición final quinta, apartado 7, de la Ley Orgánica 3/2020, de 29 de diciembre, que fija el calendario de implantación de la nueva ordenación, señala que las modificaciones introducidas en el artículo 38 se.
 
@@ -191,9 +162,9 @@ A estos efectos las Administraciones educativas deberán remitir a las universid
 
 #### Quinto. Enseñanzas de Bachillerato Europeo.
 
-1. Los alumnos y alumnas que estén en posesión del título de Bachillerato Europeo podrán acceder a la Universidad española, en aplicación de lo convenido en el Estatuto de las Escuelas Europeas, hecho en Luxemburgo el 21 de junio de 1994. 2. A efectos de admisión a las enseñanzas universitarias oficiales de Grado, de conformidad con el artículo 10 l [Real.
+1. Los alumnos y alumnas que estén en posesión del título de Bachillerato Europeo podrán acceder a la Universidad española, en aplicación de lo convenido en el Estatuto de las Escuelas Europeas, hecho en Luxemburgo el 21 de junio de 1994. 2. A efectos de admisión a las enseñanzas universitarias oficiales de Grado, de conformidad con el artículo 10 l Real.
 
-Decreto 412/2014](../03_ordenacion_curricular_y_ensenanzas/RD412_2014_establece_normativa_basica_procedimientos_admision_ensenanzas.md), de 6 de junio, por el que se establece la normativa básica de los procedimientos de admisión a las enseñanzas universitarias oficiales de Grado, las universidades podrán utilizar como criterio de valoración la conversión a escala española de las calificaciones de aquellas materias equivalentes a las del Bachillerato español obtenidas en las pruebas externas del Bachillerato europeo.
+Decreto 412/2014, de 6 de junio, por el que se establece la normativa básica de los procedimientos de admisión a las enseñanzas universitarias oficiales de Grado, las universidades podrán utilizar como criterio de valoración la conversión a escala española de las calificaciones de aquellas materias equivalentes a las del Bachillerato español obtenidas en las pruebas externas del Bachillerato europeo.
 
 #### Sexto. Estudiantes que se encuentren en posesión del Diploma de Bachillerato Internacional y los procedentes de los sistemas educativos de la Unión Europea y de otros países con convenio de reciprocidad en la materia.
 
@@ -289,46 +260,55 @@ Humanidades y Ciencias Sociales.
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2010-4130**](../03_ordenacion_curricular_y_ensenanzas/RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md)
-- **Fundamentado en**: [**BOE-A-2014-6008**](../03_ordenacion_curricular_y_ensenanzas/RD412_2014_establece_normativa_basica_procedimientos_admision_ensenanzas.md)
-- **Fundamentado en**: [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2010-4130**
+- **Fundamentado en**: **BOE-A-2014-6008**
+- **Fundamentado en**: **BOE-A-2016-3229**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**D81_2010 Reglamento Organico de Centros (ROC)**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
-- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**BOE-A-2010-4130**](../03_ordenacion_curricular_y_ensenanzas/RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md)
-- [**BOE-A-2014-6008**](../03_ordenacion_curricular_y_ensenanzas/RD412_2014_establece_normativa_basica_procedimientos_admision_ensenanzas.md)
-- [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
-- [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **D81_2010 Reglamento Organico de Centros (ROC)**
+- **LO2_2006 Ley Organica de Educacion**
+- **BOE-A-2010-4130**
+- **BOE-A-2014-6008**
+- **BOE-A-2016-3229**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
+### Relaciones Directas
 - **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Modifica**: [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
 - **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 38) desde *(Art. 36)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 38) desde *(Art. 36)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 38) desde *(Art. 36)*
-- **Modifica**: `norm-es-lo-3-2020` (Art. 38) desde *(Art. 36)*
-- **Modifica**: `norm-es-lo-3-2020` (Art. 38, D. Final quinta) desde *(Art. 36)*
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- **Cita**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**BOE-A-2010-4130**](../03_ordenacion_curricular_y_ensenanzas/RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md)
+- **Cita**: [**BOE-A-2014-6008**](../03_ordenacion_curricular_y_ensenanzas/RD412_2014_establece_normativa_basica_procedimientos_admision_ensenanzas.md)
 - **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**BOE-A-2010-4130**](../03_ordenacion_curricular_y_ensenanzas/RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md)
 - **Fundamentado en**: [**BOE-A-2014-6008**](../03_ordenacion_curricular_y_ensenanzas/RD412_2014_establece_normativa_basica_procedimientos_admision_ensenanzas.md)
 - **Fundamentado en**: [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
 - **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 1, Art. 36 bis, D. Final quinta) desde *(Art. 36)*
-- **Cita a**: [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md) (Art. 1, Art. 36 bis, D. Final quinta) desde *(Art. 36)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 1, Art. 36 bis, D. Final quinta) desde *(Art. 36)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 1, Art. 36 bis, D. Final quinta) desde *(Art. 36)*
-- **Cita a**: [**BOE-A-2010-4130**](../03_ordenacion_curricular_y_ensenanzas/RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md) (Art. 7) desde *(Art. 36)*
-- **Cita a**: [**BOE-A-2014-6008**](../03_ordenacion_curricular_y_ensenanzas/RD412_2014_establece_normativa_basica_procedimientos_admision_ensenanzas.md) desde *(Art. 36)*
+- **Articulos**: [**BOE-A-2010-4130**](../03_ordenacion_curricular_y_ensenanzas/RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md)
+- **Articulos**: [**BOE-A-2014-6008**](../03_ordenacion_curricular_y_ensenanzas/RD412_2014_establece_normativa_basica_procedimientos_admision_ensenanzas.md)
+- **Articulos**: [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- **Articulos**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-4130**](../03_ordenacion_curricular_y_ensenanzas/RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md)
+- [**BOE-A-2014-6008**](../03_ordenacion_curricular_y_ensenanzas/RD412_2014_establece_normativa_basica_procedimientos_admision_ensenanzas.md)
+- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

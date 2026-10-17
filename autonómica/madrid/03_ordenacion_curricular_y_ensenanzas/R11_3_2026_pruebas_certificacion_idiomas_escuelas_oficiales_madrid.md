@@ -35,8 +35,9 @@ fundamentos_derecho:
 - norma_id: norm-mad-r11-3-2026-evaluacion-conocimientos-competencias-centros-madrid
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-3-2018
+relaciones: {}
 ---
-# [Resolución de 11 de marzo de 2026](./R11_3_2026_evaluacion_conocimientos_competencias_centros_madrid.md), de la Dirección General de Educación Secundaria, Formación Profesional y Régimen Especial, sobre el procedimiento de admisión y matrícula de alumnos libres en las pruebas de certificación en las Escuelas Oficiales de Idiomas de la Comunidad de Madrid para el año 2026
+# Resolución de 11 de marzo de 2026, de la Dirección General de Educación Secundaria, Formación Profesional y Régimen Especial, sobre el procedimiento de admisión y matrícula de alumnos libres en las pruebas de certificación en las Escuelas Oficiales de Idiomas de la Comunidad de Madrid para el año 2026
 
 ## Preámbulo
 
@@ -74,7 +75,7 @@ del Consejo de Gobierno, por el que se establece la estructura orgánica de la C
 Educación, Ciencia y Universidades,
 RESUELVO:
 
-#### Artículo . Primero
+Primero
 
 Objeto
 Es objeto de esta resolución realizar una convocatoria de pruebas de certificación de
@@ -413,3 +414,18 @@ Nivel Intermedio (B2) Portugués
 29 de mayo
 15:45 hrs
 (03/4.039/26)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**D248_2023 Estructura Organica Consejeria Educacion Ciencia Universidades Madrid**](../01_marco_normativo_general_y_organico/D248_2023_estructura_organica_consejeria_educacion_ciencia_universidades_madrid.md)
+- [**D28_2024 Modificacion Estructura Organica Consejeria Educacion**](../01_marco_normativo_general_y_organico/D28_2024_modificacion_estructura_organica_consejeria_educacion_ciencia_universidades_madrid.md)
+- [**D106 2018 Ordenacion Ensenanzas Idiomas Regimen Especial Madrid**](./D106_2018_ordenacion_ensenanzas_idiomas_regimen_especial_madrid.md)
+- [**Admision Y Matricula Escuelas Oficiales De Idiomas Madrid**](./O1587_2022_admision_matricula_escuelas_oficiales_idiomas_madrid.md)
+- [**O2414 2019 Organizacion Funcionamiento Evaluacion Ensenanzas Idiomas Eoi Madrid**](./O2414_2019_organizacion_funcionamiento_evaluacion_ensenanzas_idiomas_eoi_madrid.md)
+- [**R11 3 2026 Evaluacion Conocimientos Competencias Centros Madrid**](./R11_3_2026_evaluacion_conocimientos_competencias_centros_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+

@@ -29,8 +29,11 @@ tags:
 relaciones:
   desarrolla:
   - norma_id: norm-es-lo-2-2006
+fundamentos_derecho:
+- norma_id: norm-es-lo-1-2004
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-8-1985
 ---
-
 ## Preámbulo
 
 II. DISPOSICIONES GENERALES
@@ -45,11 +48,11 @@ La convivencia escolar adecuada es un requisito para un proceso educativo de cal
 
 La existencia de conflictos en el ámbito escolar provoca una especial preocupación en la comunidad educativa y en la sociedad en general, y exige una respuesta adecuada por parte de los poderes públicos. Esta preocupación viene a reafirmar la profunda convicción de que la educación en un sistema democrático debe inculcar a los alumnos que el desarrollo de los derechos propios debe ir acompañado ineludiblemente del cumplimiento de los deberes hacia los demás.
 
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación, configura la convivencia escolar como un principio y como un fin del sistema educativo, al recoger, como elementos que lo inspiran, la prevención del conflicto y su resolución pacífica. En este sentido modifica y precisa, entre otras, la Ley Orgánica 8/1985, de 3 de julio, reguladora del derecho a la educación, en lo que respecta a los derechos y deberes del alumnado, regula los órganos de gobierno, coordinación y dirección de los centros educativos y sus competencias en el marco del régimen disciplinario, asumiendo las medidas de sensibilización e intervención, en el ámbito educativo, que se regularon por la Ley Orgánica 1/2004, de 28 de diciembre, de medidas de protección integral contra la violencia de género, en cuanto al respeto a los derechos y libertades fundamentales y a la igualdad efectiva entre hombres y mujeres, estableciendo que los consejos escolares cuenten entre sus competencias con la posibilidad de proponer medidas que favorezcan esta igualdad. En dicha Ley también se recoge la voluntad de potenciar la resolución pacífica de conflictos que en otros ámbitos del derecho y de la convivencia social se han desarrollado de forma efectiva mediante los procesos de mediación.
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, configura la convivencia escolar como un principio y como un fin del sistema educativo, al recoger, como elementos que lo inspiran, la prevención del conflicto y su resolución pacífica. En este sentido modifica y precisa, entre otras, la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del derecho a la educación, en lo que respecta a los derechos y deberes del alumnado, regula los órganos de gobierno, coordinación y dirección de los centros educativos y sus competencias en el marco del régimen disciplinario, asumiendo las medidas de sensibilización e intervención, en el ámbito educativo, que se regularon por la [Ley Orgánica 1/2004](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre, de medidas de protección integral contra la violencia de género, en cuanto al respeto a los derechos y libertades fundamentales y a la igualdad efectiva entre hombres y mujeres, estableciendo que los consejos escolares cuenten entre sus competencias con la posibilidad de proponer medidas que favorezcan esta igualdad. En dicha Ley también se recoge la voluntad de potenciar la resolución pacífica de conflictos que en otros ámbitos del derecho y de la convivencia social se han desarrollado de forma efectiva mediante los procesos de mediación.
 
 En este marco legal, el presente Decreto establece la regulación propia de la Comunidad de Castilla y León en esta materia, tratando de adaptarse a una realidad escolar que ha superado las respuestas ofrecidas por el Real Decreto 732/1995, de 5 de mayo, sobre los derechos, deberes y normas de convivencia de los alumnos de centros sostenidos con fondos públicos, norma hasta ahora aplicable en nuestra Comunidad Autónoma.
 
-Sobre la base de los derechos y deberes que se reconocen a los alumnos, se afirma la responsabilidad que corresponde a toda la comunidad educativa en la mejora de la convivencia escolar, de conformidad con lo establecido en la Ley Orgánica 2/2006, de 3 de mayo, de Educación, cuando en su preámbulo señala que es preciso tener en cuenta que la responsabilidad del alumno en el éxito escolar no debe recaer exclusivamente sobre él mismo, individualmente considerado, sino sobre sus familias, profesorado, centros docentes, administración educativa y, en definitiva, sobre la sociedad en su conjunto, responsable última del funcionamiento y la calidad del sistema educativo.
+Sobre la base de los derechos y deberes que se reconocen a los alumnos, se afirma la responsabilidad que corresponde a toda la comunidad educativa en la mejora de la convivencia escolar, de conformidad con lo establecido en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, cuando en su preámbulo señala que es preciso tener en cuenta que la responsabilidad del alumno en el éxito escolar no debe recaer exclusivamente sobre él mismo, individualmente considerado, sino sobre sus familias, profesorado, centros docentes, administración educativa y, en definitiva, sobre la sociedad en su conjunto, responsable última del funcionamiento y la calidad del sistema educativo.
 
 Así, un eje fundamental de esta norma es la necesidad de  implicación de las familias en el proceso educativo, que aparece recogida a lo largo de todo el texto, y que se concreta no solo en el ejercicio de sus derechos y en el cumplimiento de sus obligaciones, sino en su participación en medidas novedosas de corrección de conductas perturbadoras de la convivencia.  Al lado de la mediación escolar, que se contempla como medida de corrección voluntaria para la solución de conflictos entre partes, se regulan los procesos de acuerdo reeducativo, donde los padres o tutores legales toman un protagonismo fundamental. Además, estos dos tipos de medidas no sólo pueden utilizarse como reacción ante una conducta perturbadora, sino como estrategia para prevenir conflictos, reflejando de esta forma otro de los principios que informan este Decreto, el de prevención.
 
@@ -243,7 +246,7 @@ A los padres o tutores legales, como primeros responsables de la educación de s
 
 ### Artículo 16.– Derechos de los padres o tutores legales.
 
-1. Los padres o tutores legales, en relación con la educación de sus hijos o pupilos, tienen los derechos reconocidos en el artículo 4.1 de la Ley Orgánica 8/1985, de 3 de julio, reguladora del derecho a la educación.
+1. Los padres o tutores legales, en relación con la educación de sus hijos o pupilos, tienen los derechos reconocidos en el artículo 4.1 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del derecho a la educación.
 
 2. La administración educativa garantizará el ejercicio de los derechos reconocidos en el apartado anterior. Con especial atención, y de acuerdo con los principios informadores de este Decreto, garantizará el derecho de los padres o tutores legales a:
 
@@ -255,7 +258,7 @@ c)	Participar en la organización, funcionamiento, gobierno y evaluación del ce
 
 ### Artículo 17.– Deberes de los padres o tutores legales.
 
-1. Los padres o tutores legales, como primeros responsables de la educación de sus hijos o pupilos, tienen las obligaciones establecidas en el artículo 4.2 de la Ley Orgánica 8/1985, de 3 de julio.
+1. Los padres o tutores legales, como primeros responsables de la educación de sus hijos o pupilos, tienen las obligaciones establecidas en el artículo 4.2 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio.
 
 2. La administración educativa velará por el cumplimiento de los deberes indicados en el apartado anterior. Con especial atención, y de acuerdo con los principios informadores de este Decreto, velará por el cumplimiento de los siguientes deberes de los padres o tutores legales:
 
@@ -275,7 +278,7 @@ Distribución de competencias
 
 ### Artículo 18.– Competencia.
 
-1. De conformidad con lo dispuesto en el título V de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, corresponden al consejo escolar, al claustro de profesores y a la dirección del centro las funciones y competencias referentes a la convivencia escolar.
+1. De conformidad con lo dispuesto en el título V de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, corresponden al consejo escolar, al claustro de profesores y a la dirección del centro las funciones y competencias referentes a la convivencia escolar.
 
 2. Los coordinadores de convivencia, los tutores de los grupos de alumnos y los profesores sin atribuciones de coordinación específica, deben intervenir de manera concreta, tanto a través de sus funciones propias y de los contenidos curriculares como de las estrategias metodológicas pertinentes, en el refuerzo de los derechos y deberes explicitados en este Decreto y en la consecución de un clima escolar adecuado para el desarrollo de la actividad educativa en el aula y en el centro.
 
@@ -451,7 +454,7 @@ b)	Medidas posteriores: una vez desarrolladas las actuaciones inmediatas, y en f
 
 9. El reglamento de régimen interior del centro establecerá los cauces oportunos para favorecer y facilitar la implicación de los padres o tutores legales del alumno en las actuaciones correctoras previstas en este Decreto.
 
-10. El director del centro, de acuerdo con las normas establecidas en reglamento de régimen interior, comprobará si, a partir del tercer curso de la educación secundaria obligatoria, la inasistencia a clase de los alumnos, por decisión colectiva, se ajusta a lo dispuesto en el artículo 8 de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación. Así mismo, adoptará las medidas necesarias para que esta situación no repercuta en el rendimiento académico de los alumnos y garantizará el derecho de aquellos que no deseen secundar las decisiones sobre la asistencia a clase a permanecer en el centro debidamente atendidos.
+10. El director del centro, de acuerdo con las normas establecidas en reglamento de régimen interior, comprobará si, a partir del tercer curso de la educación secundaria obligatoria, la inasistencia a clase de los alumnos, por decisión colectiva, se ajusta a lo dispuesto en el artículo 8 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación. Así mismo, adoptará las medidas necesarias para que esta situación no repercuta en el rendimiento académico de los alumnos y garantizará el derecho de aquellos que no deseen secundar las decisiones sobre la asistencia a clase a permanecer en el centro debidamente atendidos.
 
 ### Artículo 31.– Ámbito de las conductas a corregir.
 
@@ -501,7 +504,7 @@ f)	La publicidad o jactancia de conductas perturbadoras de la convivencia a trav
 
 ### Artículo 34.– Coordinación interinstitucional.
 
-1. De acuerdo con la disposición adicional vigésimo tercera de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, para una mayor precisión y eficacia de las actuaciones correctoras, los centros podrán recabar los informes que se estimen necesarios acerca de las circunstancias personales, familiares o sociales del alumno a los padres o tutores legales o, en su caso, a las instituciones públicas competentes.
+1. De acuerdo con la disposición adicional vigésimo tercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, para una mayor precisión y eficacia de las actuaciones correctoras, los centros podrán recabar los informes que se estimen necesarios acerca de las circunstancias personales, familiares o sociales del alumno a los padres o tutores legales o, en su caso, a las instituciones públicas competentes.
 
 2. En aquellos supuestos en los que, una vez llevada a cabo la corrección oportuna, el alumno siga presentando reiteradamente conductas perturbadoras para la convivencia en el centro, éste dará traslado, previa comunicación a los padres o tutores legales en el caso de menores de edad, a las instituciones públicas del ámbito sanitario, social o de otro tipo, de la necesidad de adoptar medidas dirigidas a modificar aquellas circunstancias personales, familiares o sociales del alumno que puedan ser determinantes de la aparición y persistencia de dichas conductas.
 
@@ -771,7 +774,7 @@ e)	Especificación de la competencia del director para resolver.
 
 3. La resolución se notificará al alumno y, en su caso, a sus padres o representantes legales y al miembro de la comunidad educativa que instó la iniciación del expediente, en un plazo máximo de veinte días lectivos desde la fecha de inicio del procedimiento.
 
-4. Esta resolución, de conformidad con lo dispuesto en el artículo 127.f) de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, será comunicada al claustro y al consejo escolar del centro quien, a instancia de padres o tutores, podrá revisar la decisión adoptada y proponer, en su caso, las medidas oportunas, en el plazo máximo de cinco días lectivos. Si el instructor del expediente forma parte del consejo escolar del centro deberá abstenerse de intervenir.
+4. Esta resolución, de conformidad con lo dispuesto en el artículo 127.f) de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, será comunicada al claustro y al consejo escolar del centro quien, a instancia de padres o tutores, podrá revisar la decisión adoptada y proponer, en su caso, las medidas oportunas, en el plazo máximo de cinco días lectivos. Si el instructor del expediente forma parte del consejo escolar del centro deberá abstenerse de intervenir.
 
 5. Contra la resolución se podrá presentar recurso de alzada ante la Dirección Provincial de Educación correspondiente en los términos previstos en los artículos 114 y siguientes de la Ley 30/1992, de 26 de noviembre.
 
@@ -822,3 +825,16 @@ Fdo.: Juan Vicente Herrera Campo
 El Consejero de Educación,
 
 Fdo.: Fco. Javier Álvarez Guisasola
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+

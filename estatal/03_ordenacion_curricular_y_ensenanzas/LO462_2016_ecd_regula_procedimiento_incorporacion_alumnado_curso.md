@@ -39,73 +39,7 @@ relaciones:
   - norma_id: norm-es-2010-12201
     disposiciones_destino:
     - D. Final quinta
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - Art. 2
-    articulos_destino:
-    - Art. 68
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - Art. 2
-    articulos_destino:
-    - Art. 68
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - Art. 2
-    articulos_destino:
-    - Art. 68
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - Art. 3
-    articulos_destino:
-    - Art. 69
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - Art. 3
-    articulos_destino:
-    - Art. 69
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - Art. 3
-    articulos_destino:
-    - Art. 69
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - D. Final segunda. Entrada en vigor.
-    disposiciones_destino:
-    - D. Final quinta
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - D. Final segunda. Entrada en vigor.
-    disposiciones_destino:
-    - D. Final quinta
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - D. Final segunda. Entrada en vigor.
-    disposiciones_destino:
-    - D. Final quinta
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - D. Final segunda. Entrada en vigor.
-    articulos_destino:
-    - Art. 24
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - D. Final segunda. Entrada en vigor.
-    articulos_destino:
-    - Art. 24
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - D. Final segunda. Entrada en vigor.
-    articulos_destino:
-    - Art. 24
   fundamentado_en:
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final primera. Título competencial.
-    articulos_destino:
-    - Art. 149
-    - Art. 27
   - norma_id: norm-es-2010-12201
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-ce-1978
@@ -129,12 +63,9 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-ce-1978
   articulos:
-  - norma_id: '1'
-  - norma_id: '2'
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
@@ -309,67 +240,54 @@ Tecnologías de la Información y la Comunicación I.
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamento de**: [**BOE-A-2014-2222**](./RD126_2014_establece_curriculo_basico_educacion_primaria.md)
-- **Fundamento de**: [**BOE-A-2014-5591**](./RD356_2014_establecen_siete_titulos_formacion_profesional_basica.md)
-- **Fundamento de**: [**BOE-A-2014-6008**](./RD412_2014_establece_normativa_basica_procedimientos_admision_ensenanzas.md)
-- **Fundamento de**: [**BOE-A-2015-738**](./Osn_ecd_describen_relaciones_entre_competencias_contenidos.md)
-- **Fundamento de**: [**BOE-A-2015-8043**](../02_gestion_y_administracion_centros/RD665_2015_desarrollan_determinadas_disposiciones_relativas_ejercicio_docencia.md)
-- **Fundamento de**: [**BOE-A-2015-8470**](../01_marco_normativo_general_y_organico/L26_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
-- **Fundamento de**: [**BOE-A-2015-8702**](../05_alumnado_y_servicios_escolares/Osn_ecd_crean_regulan_premios_nacionales_rendimiento.md)
-- **Fundamento de**: [**BOE-A-2015-9462**](./RD774_2015_establecen_seis_titulos_formacion_profesional_basica.md)
-- **Fundamento de**: [**BOE-A-2018-4480**](../02_gestion_y_administracion_centros/R23_3_2018_secretaria_estado_educacion_formacion_profesional_universidades.md)
-- **Fundamento de**: [**BOE-A-2018-6348**](../05_alumnado_y_servicios_escolares/Osn_ecd_regulan_premios_nacionales_bachillerato.md)
-- **Fundamento de**: [**BOE-A-2022-15953**](./Osn_efp_modifica_orden_edu_regula_curriculo.md)
-- **Fundamento de**: [**BOE-A-2023-3846**](../02_gestion_y_administracion_centros/R13_2_2023_subsecretaria_publica_resolucion_conjunta_secretaria_estado.md)
-- **Fundamento de**: [**BOE-A-2023-9553**](../08_personal_docente/RD286_2023_regula_asignacion_materias_educacion_secundaria_obligatoria.md)
-- **Fundamento de**: [**BOE-A-2024-11613**](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md)
-- **Fundamento de**: [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](./RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
-- **Fundamento de**: [**Resolucion BOC 63**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R7_4_2025_dictan_instrucciones_planificacion_realizacion_gestion_ambito.md)
-- **Fundamento de**: [**Resolucion BOC 56**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R27_2_2018_determinan_caracteristicas_pruebas_obtencion_certificado_nivel.md)
-- **Fundamento de**: [**D25_2018 Regulacion de la Atencion a la Diversidad en Canarias**](../../autonómica/canarias/06_atencion_diversidad_y_orientacion/D25_2018_regula_atencion_diversidad_ambito_ensenanzas_no.md)
-- **Fundamento de**: [**Resolucion BOC 52**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R18_11_2019_dictan_instrucciones_evaluacion_pruebas_certificacion_ensenanzas.md)
-- **Fundamento de**: [**Resolucion BOC 78**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R18_2_2015_dispone_publicacion_reglamento_acceso_universidad_laguna.md)
-- **Fundamento de**: [**Resolucion BOC 126**](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/R21_6_2018_dictan_instrucciones_organizacion_funcionamiento_dirigidas_centros.md)
-- **Fundamento de**: [**Resolucion BOC 48**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R26_3_2019_determina_acceso_distintos_cursos_ensenanzas_idiomas.md)
-- **Fundamento de**: [**Resolucion BOC 123**](../../autonómica/canarias/06_atencion_diversidad_y_orientacion/R28_5_2015_ordena_publicacion_convenio_colaboracion_entre_universidades.md)
-- **Fundamento de**: [**Resolucion BOC 82**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R5_11_2020_dictan_instrucciones_organizacion_funcionamiento_niveles_basico.md)
-- **Fundamento de**: [**Resolucion BOC 62**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R14_4_2026_dictan_instrucciones_planificacion_realizacion_gestion_ambito.md)
-- **Fundamento de**: [**Resolucion BOC 122**](../../autonómica/canarias/06_atencion_diversidad_y_orientacion/R8_2_2018_ordena_publicacion_convenio_colaboracion_entre.md)
-- **Fundamento de**: [**Resolucion BOC 14**](../../autonómica/canarias/02_gestion_y_administracion_centros/R27_10_2021_ordena_publicacion_convenio_marco_cooperacion_entre.md)
-- **Fundamento de**: [**Resolucion BOC 49**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R10_4_2026_convocan_pruebas_certificacion_ensenanzas_idiomas_regimen.md)
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **CE_1978 Constitucion Espanola**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamento de**: **BOE-A-2014-2222**
+- **Fundamento de**: **BOE-A-2014-5591**
+- **Fundamento de**: **BOE-A-2014-6008**
+- **Fundamento de**: **BOE-A-2015-738**
+- **Fundamento de**: **BOE-A-2015-8043**
+- **Fundamento de**: **BOE-A-2015-8470**
+- **Fundamento de**: **BOE-A-2015-8702**
+- **Fundamento de**: **BOE-A-2015-9462**
+- **Fundamento de**: **BOE-A-2018-4480**
+- **Fundamento de**: **BOE-A-2018-6348**
+- **Fundamento de**: **BOE-A-2022-15953**
+- **Fundamento de**: **BOE-A-2023-3846**
+- **Fundamento de**: **BOE-A-2023-9553**
+- **Fundamento de**: **BOE-A-2024-11613**
+- **Fundamento de**: **RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**
+- **Fundamento de**: **Resolucion BOC 63**
+- **Fundamento de**: **Resolucion BOC 56**
+- **Fundamento de**: **D25_2018 Regulacion de la Atencion a la Diversidad en Canarias**
+- **Fundamento de**: **Resolucion BOC 52**
+- **Fundamento de**: **Resolucion BOC 78**
+- **Fundamento de**: **Resolucion BOC 126**
+- **Fundamento de**: **Resolucion BOC 48**
+- **Fundamento de**: **Resolucion BOC 123**
+- **Fundamento de**: **Resolucion BOC 82**
+- **Fundamento de**: **Resolucion BOC 62**
+- **Fundamento de**: **Resolucion BOC 122**
+- **Fundamento de**: **Resolucion BOC 14**
+- **Fundamento de**: **Resolucion BOC 49**
 
 ### Fundamentos de Derecho
 
-- [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **CE_1978 Constitucion Espanola**
+- **LO2_2006 Ley Organica de Educacion**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Final quinta)
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Final quinta)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Final quinta)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 68) desde *(Art. 2)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 68) desde *(Art. 2)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 68) desde *(Art. 2)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 69) desde *(Art. 3)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 69) desde *(Art. 3)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 69) desde *(Art. 3)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Final quinta) desde *(D. Final segunda. Entrada en vigor.)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Final quinta) desde *(D. Final segunda. Entrada en vigor.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Final quinta) desde *(D. Final segunda. Entrada en vigor.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 24) desde *(D. Final segunda. Entrada en vigor.)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 24) desde *(D. Final segunda. Entrada en vigor.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 24) desde *(D. Final segunda. Entrada en vigor.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, Art. 27) desde *(D. Final primera. Título competencial.)*
+### Relaciones Directas
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
@@ -389,3 +307,12 @@ Tecnologías de la Información y la Comunicación I.
 - **Fundamento de**: [**BOE-A-2023-9553**](../08_personal_docente/RD286_2023_regula_asignacion_materias_educacion_secundaria_obligatoria.md)
 - **Fundamento de**: [**BOE-A-2024-11613**](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md)
 - **Fundamento de**: [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](./RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
+- **Fundamentos derecho**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Articulos**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

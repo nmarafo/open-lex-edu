@@ -1,39 +1,39 @@
 ---
 id: norm-cat-r-2025-09-01-coordinacio-benestar-lopivi
-codigo_sintetizado: "R1_09_2025 Instruccions Coordinacio Benestar Proteccio Alumnat Catalunya"
-titulo: "Resolució d'1 de setembre de 2025, de la Direcció General d'Atenció a la Família i Comunitat Educativa, per la qual es dicten instruccions relatives a la figura de la coordinació de coeducació, convivència i benestar de l'alumnat als centres educatius de Catalunya (LOPIVI)."
-jurisdiccion: "Cataluña"
-ambito: "Autonómico"
-organo_emisor: "Departament d'Educació"
-tipo_disposicion: "Resolución"
-numero_disposicion: "s/n"
-fecha_disposicion: "2025-09-01"
-fecha_publicacion: "2025-09-08"
-boletin: "DOGC"
-numero_boletin: "9488"
-estado: "Vigente"
-redaccion: "oficial"
-fuente_oficial: "https://portaldogc.gencat.cat/utilsEZA/dogc/2025/9488/25247012.pdf"
-
+codigo_sintetizado: R1_09_2025 Instruccions Coordinacio Benestar Proteccio Alumnat
+  Catalunya
+titulo: Resolució d'1 de setembre de 2025, de la Direcció General d'Atenció a la Família
+  i Comunitat Educativa, per la qual es dicten instruccions relatives a la figura
+  de la coordinació de coeducació, convivència i benestar de l'alumnat als centres
+  educatius de Catalunya (LOPIVI).
+jurisdiccion: Cataluña
+ambito: Autonómico
+organo_emisor: Departament d'Educació
+tipo_disposicion: Resolución
+numero_disposicion: s/n
+fecha_disposicion: '2025-09-01'
+fecha_publicacion: '2025-09-08'
+boletin: DOGC
+numero_boletin: '9488'
+estado: Vigente
+redaccion: oficial
+fuente_oficial: https://portaldogc.gencat.cat/utilsEZA/dogc/2025/9488/25247012.pdf
 clasificacion:
-  categoria_canonica: "07_convivencia_bienestar_y_protocolos"
-  subcategoria: "Bienestar y protección del menor"
-
+  categoria_canonica: 07_convivencia_bienestar_y_protocolos
+  subcategoria: Bienestar y protección del menor
 tags:
-  - lopivi
-  - coeducacio
-  - benestar-escolar
-  - convivencia
-  - catalunya
-
+- lopivi
+- coeducacio
+- benestar-escolar
+- convivencia
+- catalunya
 relaciones:
   desarrolla:
-    - norma_id: "norm-es-lo-8-2021"
+  - norma_id: norm-es-lo-8-2021
   fundamentado_en:
-    - norma_id: "norm-cat-l12-2009"
-    - norma_id: "norm-cat-o8-2023"
+  - norma_id: norm-cat-l12-2009
+fundamentos_derecho: []
 ---
-
 # Resolució d'1 de setembre de 2025, de la Direcció General d'Atenció a la Família i Comunitat Educativa, per la qual es dicten instruccions relatives a la figura de la coordinació de coeducació, convivència i benestar de l'alumnat als centres educatius de Catalunya (LOPIVI).
 
 ## Preàmbul
@@ -66,3 +66,12 @@ Els centres assignaran a la persona coordinadora la dedicació complementària n
 ## Disposició final única. Vigència
 
 La present resolució serà aplicable durant el curs escolar 2025-2026 a partir de la seua publicació al DOGV/DOGC.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- **Fundamentado en**: [**L 12/2009**](../01_marco_normativo_general_y_organico/L12_2009_educacion_cataluna.md)
+

@@ -27,15 +27,19 @@ fundamentos_derecho:
 - norma_id: norm-and-l9-2007-administracion-junta-andalucia-laja
 - norma_id: norm-and-o-26-12-2024
 - norma_id: norm-and-o-2-12-2022
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-8-1985
 - norma_id: norm-es-rd-2377-1985
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+relaciones: {}
+categoria: 02_gestion_y_administracion_centros
+fecha_promulgacion: '2025-12-12'
+comunidad_autonoma: Andalucía
 ---
+
 # Resolución de 3 de diciembre de 2025, de la Dirección General de Planificación, Centros y Enseñanza Concertada, por la que se convoca el procedimiento para la suscripción o modificación de los conciertos educativos en las enseñanzas de Educación Infantil, Educación Primaria, Educación Especial, Educación Secundaria Obligatoria, Formación Profesional y Bachillerato en Andalucía para el curso escolar 2026/2027.
 
 ## Preámbulo
@@ -48,7 +52,7 @@ la suscripción o modificación de los conciertos educativos en las enseñanzas
 de Educación Infantil, Educación Primaria, Educación Especial, Educación 
 Secundaria Obligatoria, Formación Profesional y Bachillerato en Andalucía para 
 el curso escolar 2026/2027.
-El artículo 116.3 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, dispone 
+El artículo 116.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, dispone 
 que corresponde al Gobierno establecer los aspectos básicos a los que deben someterse 
 los conciertos, estando regulados dichos aspectos por el Reglamento de Normas Básicas 
 sobre Conciertos Educativos, aprobado por el [Real Decreto 2377/1985](../../../estatal/02_gestion_y_administracion_centros/RD2377_1985_aprueba_reglamento_normas_basicas_conciertos_educativos.md), de 18 de diciembre.
@@ -107,7 +111,7 @@ Segundo. Régimen Jurídico.
 El procedimiento para la suscripción o modificación de los conciertos educativos a los 
 que se refiere esta resolución, además de por lo previsto en la misma, se regirá por:
 1. La [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación.
-2. La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+2. La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 3. El [Real Decreto 2377/1985](../../../estatal/02_gestion_y_administracion_centros/RD2377_1985_aprueba_reglamento_normas_basicas_conciertos_educativos.md), de 18 de diciembre, por el que se aprueba el Reglamento 
 de Normas Básicas sobre Conciertos Educativos.
 4. La [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de diciembre, de Educación de Andalucía.
@@ -239,3 +243,21 @@ de 1 octubre, del Procedimiento Administrativo Común de las Administraciones P�
 y el artículo 115 de la [Ley 9/2007](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md), de 22 de octubre, de la Administración de la Junta de 
 Andalucía.
 Sevilla, 3 de diciembre de 2025.- El Director General, Rafael Salas Machuca.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**D164_2024 Estructura Organica Consejeria Desarrollo Educativo Andalucia**](../01_marco_normativo_general_y_organico/D164_2024_estructura_organica_consejeria_desarrollo_educativo_andalucia.md)
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md)
+- [**O26_12_2024 Normas Convocatorias Conciertos Educativos Andalucia**](./O26_12_2024_normas_convocatorias_conciertos_educativos_andalucia.md)
+- [**O2_12_2022 Normas Convocatorias Conciertos Educativos Primaria Andalucia**](./O2_12_2022_normas_convocatorias_conciertos_educativos_primaria_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**RD2377_1985 Reglamento de Conciertos Educativos**](../../../estatal/02_gestion_y_administracion_centros/RD2377_1985_aprueba_reglamento_normas_basicas_conciertos_educativos.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

@@ -1,7 +1,11 @@
 ---
 id: norm-clm-r27-8-2026
-codigo_sintetizado: R27_08_2026 Regulacion fase de practicas cuerpos docentes Castilla-La Mancha
-titulo: Resolución de 27 de agosto de 2026, de la Dirección General de Recursos Humanos, por la que se regula la fase de prácticas de las personas aspirantes seleccionadas en los procedimientos selectivos para ingreso en los cuerpos docentes de Castilla-La Mancha
+codigo_sintetizado: R27_08_2026 Regulacion fase de practicas cuerpos docentes Castilla-La
+  Mancha
+titulo: Resolución de 27 de agosto de 2026, de la Dirección General de Recursos Humanos,
+  por la que se regula la fase de prácticas de las personas aspirantes seleccionadas
+  en los procedimientos selectivos para ingreso en los cuerpos docentes de Castilla-La
+  Mancha
 jurisdiccion: Castilla-La Mancha
 ambito: Autonómico
 organo_emisor: Dirección General de Recursos Humanos
@@ -27,13 +31,15 @@ tags:
 relaciones:
   fundamentado_en:
   - norma_id: norm-es-rd-276-2007
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-rd-276-2007
 ---
-
 # Resolución de 27 de agosto de 2026, de la Dirección General de Recursos Humanos, por la que se regula la fase de prácticas de las personas aspirantes seleccionadas en los procedimientos selectivos para ingreso en los cuerpos docentes de Castilla-La Mancha
 
 ## Preámbulo
 
-El Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la Ley Orgánica 2/2006, de 3 de mayo, de Educación, aprobado por el Real Decreto 276/2007, de 23 de febrero, preceptúa en su artículo 29 que los procesos selectivos de ingreso en la función pública docente incluirán una fase de prácticas tutelada que formará parte integrante de los mismos.
+El Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, aprobado por el [Real Decreto 276/2007](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md), de 23 de febrero, preceptúa en su artículo 29 que los procesos selectivos de ingreso en la función pública docente incluirán una fase de prácticas tutelada que formará parte integrante de los mismos.
 
 Habiéndose publicado la relación de personas aspirantes que han superado las fases de oposición y concurso de los procedimientos selectivos de ingreso a los cuerpos docentes convocados en la Comunidad Autónoma de Castilla-La Mancha, procede nombrarlas personal funcionario en prácticas y regular el régimen de la fase tutelada de docencia.
 
@@ -96,3 +102,15 @@ Aprobadas definitivamente las actas de calificación, la Dirección General de R
 ## Disposición final única. Entrada en vigor
 
 Esta resolución entrará en vigor el día siguiente al de su publicación en el Diario Oficial de Castilla-La Mancha.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+

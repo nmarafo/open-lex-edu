@@ -41,13 +41,16 @@ fundamentos_derecho:
 - norma_id: norm-and-l6-2006-gobierno-comunidad-autonoma-andalucia
 - norma_id: norm-and-l9-2007-administracion-junta-andalucia-laja
 - norma_id: norm-and-d285-2010-regulacion-sistema-informacion-seneca-andalucia
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+categoria: 03_ordenacion_curricular_y_ensenanzas
+fecha_promulgacion: '2020-11-03'
+comunidad_autonoma: Andalucía
 ---
+
 # Orden de 19 de octubre de 2020, por la que se establece la ordenación de la evaluación del proceso de aprendizaje del alumnado de las enseñanzas artísticas superiores y se regula el sistema de reconocimiento y transferencia de créditos de estas enseñanzas.
 
 ## Preámbulo
@@ -56,17 +59,17 @@ Orden de 19 de octubre de 2020, por la que se establece la ordenación de
 la evaluación del proceso de aprendizaje del alumnado de las enseñanzas 
 artísticas superiores y se regula el sistema de reconocimiento y transferencia de 
 créditos de estas enseñanzas.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, establece en la sección tercera 
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece en la sección tercera 
 del Capítulo VI las enseñanzas artísticas superiores que agrupan los estudios superiores 
 de música y danza, las enseñanzas de arte dramático, las enseñanzas de conservación y 
 restauración de bienes culturales y los estudios superiores de artes plásticas y diseño. 
 El Real Decreto 1614/2009, de 26 de octubre, por el que se establece la ordenación 
-de las enseñanzas artísticas superiores reguladas por la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de 
+de las enseñanzas artísticas superiores reguladas por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de 
 mayo, de Educación, estipula ciertas disposiciones relativas al sistema de calificaciones 
 y al reconocimiento y transferencia de créditos. Algunos de estos aspectos han sido 
 objeto de revisión en el Real Decreto 21/2015, de 23 de enero, por el que se modifica el 
 Real Decreto 1614/2009, de 26 de octubre, por el que se establece la ordenación de las 
-enseñanzas artísticas superiores reguladas por la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, 
+enseñanzas artísticas superiores reguladas por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, 
 de Educación.
 Los Reales Decretos 630, 631, 632, 633, 634 y 635, de 14 de mayo de 2010, por 
 los que se regula el contenido básico, respectivamente, de las enseñanzas artísticas 
@@ -187,7 +190,7 @@ Danza, de Diseño y de Música, así como el sistema de reconocimiento y transfe
 créditos de estas enseñanzas.
 2. Conforme al artículo 4.1 del Real Decreto 1614/2009, de 26 de octubre, por el que 
 se establece la ordenación de las enseñanzas artísticas superiores reguladas por la 
-[Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, el haber académico que representa 
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, el haber académico que representa 
 el cumplimiento de los objetivos previstos en los planes de estudios conducentes a la 
 obtención de títulos oficiales de enseñanzas artísticas superiores se medirá en créditos 
 ECTS. En esta unidad de medida se integran las enseñanzas teóricas y prácticas, así 
@@ -1060,7 +1063,7 @@ de la titulación; información adicional; certificación del suplemento e infor
 sistema nacional de educación superior.
 5. De conformidad con el artículo 8 del Real Decreto 1850/2009, de 4 de diciembre, 
 sobre expedición de títulos académicos y profesionales correspondientes a las 
-enseñanzas establecidas por la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, una 
+enseñanzas establecidas por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, una 
 vez expedido un Suplemento Europeo al Título, en el caso de superarse otros itinerarios 
 del mismo título y especialidad, la información correspondiente a las enseñanzas de 
 cada nuevo itinerario superado se incorporará al Suplemento mediante la adición de un 
@@ -1285,7 +1288,20 @@ Consejero de Educación y Deporte
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)**](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
-- **Desarrolla**: [**LO2_2006 Ley Orgánica de Educación**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 
+### Fundamentos de Derecho
+- [Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía.](../01_marco_normativo_general_y_organico/L12_2007_promocion_igualdad_genero_andalucia.md)
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md)
+- [Decreto 285/2010, de 11 de mayo, por el que se regula el Sistema de Información Séneca ...](../02_gestion_y_administracion_centros/D285_2010_regulacion_sistema_informacion_seneca_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

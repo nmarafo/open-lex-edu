@@ -29,9 +29,9 @@ tags:
 - andalucia
 relaciones:
   fundamentado_en:
-  - norm-and-d-21-2020
-  - norm-and-o-20-2-2020
-  - norm-es-lo-2-2006
+  - norma_id: norm-and-d-21-2020
+  - norma_id: norm-and-o-20-2-2020
+  - norma_id: norm-es-lo-2-2006
 fundamentos_derecho:
 - norma_id: norm-and-l17-2007
 - norma_id: norm-and-o17-4-2008-pruebas-acceso-artes-plasticas-diseno-andalucia
@@ -40,13 +40,16 @@ fundamentos_derecho:
 - norma_id: norm-and-o-20-2-2020
 - norma_id: norm-and-r27-1-2026-ratios-procedimiento-admision-alumnado-infantil-andalucia-2026-2027
 - norma_id: norm-and-d147-2002-atencion-educativa-alumnado-necesidades-educativas-especiales-andalucia
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-rd-2377-1985
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 - norma_id: norm-es-2007-10487
+categoria: 05_alumnado_y_servicios_escolares
+fecha_promulgacion: '2026-02-23'
+comunidad_autonoma: Andalucía
 ---
+
 # Instrucciones de 23 de febrero de 2026, de la Viceconsejería, sobre los procedimientos de admisión y matriculación del alumnado en los centros docentes sostenidos con fondos públicos para el curso escolar 2026/27.
 
 ## Preámbulo
@@ -389,7 +392,7 @@ II. ESCOLARIZACIÓN DEL ALUMNADO CON NECESIDADES EDUCATIVAS ESPECIALES.
 Decimosegunda. Escolarización del alumnado con necesidades educativas especiales en centros 
 docentes públicos y privados concertados.
 1. La escolarización del alumnado que presente necesidades educativas especiales, en los 
-términos establecidos en el artículo 73 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, y el 
+términos establecidos en el artículo 73 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y el 
 artículo 113.2 de la [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de diciembre, de Educación de Andalucía, se resolverá, de 
 acuerdo con lo establecido en la normativa vigente que le sea de aplicación, en función de las plazas 
 escolares vacantes, de las características de cada alumno o alumna, de la especialización de los centros 
@@ -455,10 +458,10 @@ del dictamen sobre la modalidad de escolarización adoptada y elaborará otro ac
 cuenta el resultado de la evaluación continua, la revisión conjunta de cada caso por dicho Equipo y el 
 informe del profesorado que lo ha atendido en el último curso.
 7. De acuerdo con el [Decreto 147/2002](../06_atencion_diversidad_y_orientacion/D147_2002_atencion_educativa_alumnado_necesidades_educativas_especiales_andalucia.md), de 14 de mayo, el alumnado con necesidades 
-educativas especiales, a que se refiere el artículo 73 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, y el 
+educativas especiales, a que se refiere el artículo 73 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, y el 
 artículo 113.2 de la [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de diciembre, podrá escolarizarse en los centros docentes de 
 educación primaria hasta los catorce años de edad.
-8. De acuerdo con el artículo 74.1 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, la escolarización del 
+8. De acuerdo con el artículo 74.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, la escolarización del 
 alumnado con necesidades educativas especiales en los centros docentes específicos de educación 
 especial y cursando la enseñanza básica en la modalidad de aula específica de educación especial en 
 los centros docentes ordinarios, podrá extenderse hasta los veintiún años. A tales efectos se entenderá 
@@ -1549,7 +1552,7 @@ Parlamento Europeo y del Consejo de 27 de abril de 2016, relativo a la protecci�
 en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos y por el que 
 se deroga la Directiva 95/46/CE (Reglamento General de Protección de Datos), en la Ley Orgánica 
 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, y en 
-la disposición adicional vigesimotercera de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+la disposición adicional vigesimotercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 Trigesimoséptima. Interpretación.
 Se autoriza a los órganos directivos dependientes de esta Consejería a interpretar el contenido 
 de las presentes instrucciones en el ámbito de sus respectivas competencias.
@@ -1578,7 +1581,21 @@ PÁG. 32/32
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**Decreto 21/2020 Criterios y Procedimiento Admisión Alumnado Andalucía**](D21_2020_criterios_admision_alumnado_centros_docentes_andalucia.md)
-- **Fundamentado en**: [**[Orden de 20 de febrero de 2020](./O20_2_2020_procedimiento_admision_alumnado_centros_docentes_andalucia.md) Procedimiento Admisión Alumnado Andalucía**](O20_2_2020_procedimiento_admision_alumnado_centros_docentes_andalucia.md)
-- **Fundamentado en**: [**LO2_2006 Ley Orgánica de Educación**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+### Relaciones Directas
+- **Fundamentado en**: [**D21_2020 Criterios Admision Alumnado Centros Andalucia**](./D21_2020_criterios_admision_alumnado_centros_docentes_andalucia.md)
+- **Fundamentado en**: [**O20_2_2020 Procedimiento Admision Alumnado Centros Docentes Andalucia**](./O20_2_2020_procedimiento_admision_alumnado_centros_docentes_andalucia.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Orden de 17 de abril de 2008, por la que se regulan la convocatoria, estructura y organ...](../03_ordenacion_curricular_y_ensenanzas/O17_4_2008_pruebas_acceso_artes_plasticas_diseno_andalucia.md)
+- [Orden de 28 de junio de 2011, por la que se regula la enseñanza bilingüe en los centros...](../03_ordenacion_curricular_y_ensenanzas/O28_6_2011_regulacion_ensenanza_bilingue_andalucia.md)
+- [**D21_2020 Criterios Admision Alumnado Centros Andalucia**](./D21_2020_criterios_admision_alumnado_centros_docentes_andalucia.md)
+- [**O20_2_2020 Procedimiento Admision Alumnado Centros Docentes Andalucia**](./O20_2_2020_procedimiento_admision_alumnado_centros_docentes_andalucia.md)
+- [Resolución de 27 de enero de 2026, de la Dirección General de Planificación, Centros y ...](./R27_1_2026_ratios_procedimiento_admision_alumnado_infantil_andalucia_2026_2027.md)
+- [DECRETO 147/2002, de 14 de mayo, por el que se establece la ordenación de la atención e...](../06_atencion_diversidad_y_orientacion/D147_2002_atencion_educativa_alumnado_necesidades_educativas_especiales_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**RD2377_1985 Reglamento de Conciertos Educativos**](../../../estatal/02_gestion_y_administracion_centros/RD2377_1985_aprueba_reglamento_normas_basicas_conciertos_educativos.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**BOE-A-2007-10487**](../../../estatal/05_alumnado_y_servicios_escolares/RD596_2007_establece_ordenacion_general_ensenanzas_profesionales_artes.md)

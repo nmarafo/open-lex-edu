@@ -1,39 +1,39 @@
 ---
 id: norm-val-r-2025-09-01-coordinacio-benestar-lopivi
-codigo_sintetizado: "R1_09_2025 Instruccions Coordinacio Benestar Proteccio Alumnat"
-titulo: "Resolució d'1 de setembre de 2025, de la Direcció General d'Inclusió Educativa, per la qual es dicten instruccions per a la designació i funcions de la persona coordinadora de benestar i protecció de l'alumnat en compliment de la Llei Orgànica 8/2021 (LOPIVI) a la Comunitat Valenciana."
-jurisdiccion: "Comunitat Valenciana"
-ambito: "Autonómico"
-organo_emisor: "Direcció General d'Inclusió Educativa"
-tipo_disposicion: "Resolución"
-numero_disposicion: "s/n"
-fecha_disposicion: "2025-09-01"
-fecha_publicacion: "2025-09-05"
-boletin: "DOGV"
-numero_boletin: "10190"
-estado: "Vigente"
-redaccion: "oficial"
-fuente_oficial: "https://dogv.gva.es/es/resultat-dogv?signatura=2025/10190"
-
+codigo_sintetizado: R1_09_2025 Instruccions Coordinacio Benestar Proteccio Alumnat
+titulo: Resolució d'1 de setembre de 2025, de la Direcció General d'Inclusió Educativa,
+  per la qual es dicten instruccions per a la designació i funcions de la persona
+  coordinadora de benestar i protecció de l'alumnat en compliment de la Llei Orgànica
+  8/2021 (LOPIVI) a la Comunitat Valenciana.
+jurisdiccion: Comunitat Valenciana
+ambito: Autonómico
+organo_emisor: Direcció General d'Inclusió Educativa
+tipo_disposicion: Resolución
+numero_disposicion: s/n
+fecha_disposicion: '2025-09-01'
+fecha_publicacion: '2025-09-05'
+boletin: DOGV
+numero_boletin: '10190'
+estado: Vigente
+redaccion: oficial
+fuente_oficial: https://dogv.gva.es/es/resultat-dogv?signatura=2025/10190
 clasificacion:
-  categoria_canonica: "07_convivencia_bienestar_y_protocolos"
-  subcategoria: "Bienestar y protección del menor"
-
+  categoria_canonica: 07_convivencia_bienestar_y_protocolos
+  subcategoria: Bienestar y protección del menor
 tags:
-  - lopivi
-  - benestar-escolar
-  - proteccio-alumnat
-  - protocols-convivencia
-  - comunitat-valenciana
-
+- lopivi
+- benestar-escolar
+- proteccio-alumnat
+- protocols-convivencia
+- comunitat-valenciana
 relaciones:
   desarrolla:
-    - norma_id: "norm-es-lo-8-2021"
+  - norma_id: norm-es-lo-8-2021
   fundamentado_en:
-    - norma_id: "norm-val-d-104-2018"
-    - norma_id: "norm-val-d-72-2021"
+  - norma_id: norm-val-d-104-2018
+  - norma_id: norm-val-d-72-2021
+fundamentos_derecho: []
 ---
-
 # Resolució d'1 de setembre de 2025, de la Direcció General d'Inclusió Educativa, per la qual es dicten instruccions per a la designació i funcions de la persona coordinadora de benestar i protecció de l'alumnat en compliment de la Llei Orgànica 8/2021 (LOPIVI) a la Comunitat Valenciana.
 
 ## Preàmbul
@@ -68,3 +68,13 @@ Els centres docents assignaran, dins de la distribució d'hores complementàries
 ## Disposició final única. Entrada en vigor
 
 Aquesta resolució entrarà en vigor l'endemà de la seua publicació al Diari Oficial de la Generalitat Valenciana.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- **Fundamentado en**: [**D104_2018 Principios Equidad Inclusion Sistema Educativo**](../06_atencion_diversidad_y_orientacion/D104_2018_principios_equidad_inclusion_sistema_educativo.md)
+- **Fundamentado en**: [**D72_2021 Organizacion Orientacion Educativa Profesional**](../06_atencion_diversidad_y_orientacion/D72_2021_organizacion_orientacion_educativa_profesional.md)
+

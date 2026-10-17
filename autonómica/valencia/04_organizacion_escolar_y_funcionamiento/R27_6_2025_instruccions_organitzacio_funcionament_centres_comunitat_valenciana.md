@@ -1,38 +1,42 @@
 ---
 id: norm-val-r-2025-06-27-instruccions-organitzacio-centres
-codigo_sintetizado: "R27_06_2025 Instruccions Organitzacio Funcionament Centres"
-titulo: "Resolució de 27 de juny de 2025, de la Secretaria Autonòmica d'Educació, per la qual es dicten instruccions per a l'organització i el funcionament dels centres docents que imparteixen ensenyaments d'Educació Infantil, Primària, Secundària Obligatòria i Batxillerat per al curs escolar 2025-2026 a la Comunitat Valenciana."
-jurisdiccion: "Comunitat Valenciana"
-ambito: "Autonómico"
-organo_emisor: "Secretaria Autonòmica d'Educació"
-tipo_disposicion: "Resolución"
-numero_disposicion: "s/n"
-fecha_disposicion: "2025-06-27"
-fecha_publicacion: "2025-07-02"
-boletin: "DOGV"
-numero_boletin: "10145"
-estado: "Vigente"
-redaccion: "oficial"
-fuente_oficial: "https://dogv.gva.es/es/resultat-dogv?signatura=2025/10145"
-
+codigo_sintetizado: R27_06_2025 Instruccions Organitzacio Funcionament Centres
+titulo: Resolució de 27 de juny de 2025, de la Secretaria Autonòmica d'Educació, per
+  la qual es dicten instruccions per a l'organització i el funcionament dels centres
+  docents que imparteixen ensenyaments d'Educació Infantil, Primària, Secundària Obligatòria
+  i Batxillerat per al curs escolar 2025-2026 a la Comunitat Valenciana.
+jurisdiccion: Comunitat Valenciana
+ambito: Autonómico
+organo_emisor: Secretaria Autonòmica d'Educació
+tipo_disposicion: Resolución
+numero_disposicion: s/n
+fecha_disposicion: '2025-06-27'
+fecha_publicacion: '2025-07-02'
+boletin: DOGV
+numero_boletin: '10145'
+estado: Derogada
+redaccion: oficial
+fuente_oficial: https://dogv.gva.es/es/resultat-dogv?signatura=2025/10145
 clasificacion:
-  categoria_canonica: "04_organizacion_escolar_y_funcionamiento"
-  subcategoria: "Organización y funcionamiento"
-
+  categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+  subcategoria: Organización y funcionamiento
 tags:
-  - organizacion-escolar
-  - funcionamiento-centros
-  - inicio-de-curso
-  - horarios-y-calendario
-  - comunitat-valenciana
-
+- organizacion-escolar
+- funcionamiento-centros
+- inicio-de-curso
+- horarios-y-calendario
+- comunitat-valenciana
 relaciones:
   desarrolla:
-    - norma_id: "norm-val-d-252-2019"
-    - norma_id: "norm-val-d-253-2019"
+  - norma_id: norm-val-d-252-2019
+  - norma_id: norm-val-d-253-2019
   fundamentado_en:
-    - norma_id: "norm-es-lo-2-2006"
-    - norma_id: "norm-val-l-1-2024"
+  - norma_id: norm-es-lo-2-2006
+  - norma_id: norm-val-l-1-2024
+  derogada_por:
+  - norm-val-r15-7-2026-ip
+  - norm-val-r15-7-2026-sec
+fundamentos_derecho: []
 ---
 
 # Resolució de 27 de juny de 2025, de la Secretaria Autonòmica d'Educació, per la qual es dicten instruccions per a l'organització i el funcionament dels centres docents que imparteixen ensenyaments d'Educació Infantil, Primària, Secundària Obligatòria i Batxillerat per al curs escolar 2025-2026 a la Comunitat Valenciana.
@@ -79,3 +83,13 @@ La Inspecció d'Educació supervisarà el compliment estricte de la present reso
 ## Disposició final única. Efectes
 
 La present resolució produirà efectes a partir de l'1 de setembre de 2025 per a tot el curs escolar 2025-2026.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**D252_2019 Organizacion Funcionamiento Secundaria Bachillerato FP**](../02_gestion_y_administracion_centros/D252_2019_organizacion_funcionamiento_centros_secundaria_bachillerato_fp.md)
+- **Desarrolla**: [**D253_2019 Organizacion Funcionamiento Infantil Primaria**](../02_gestion_y_administracion_centros/D253_2019_organizacion_funcionamiento_centros_infantil_primaria.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L1_2024 Libertad Educativa**](../01_marco_normativo_general_y_organico/L1_2024_libertad_educativa.md)

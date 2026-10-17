@@ -26,7 +26,12 @@ fundamentos_derecho:
 - norma_id: norm-and-d-220-2013
 - norma_id: norm-and-d327-2010
 - norma_id: norm-and-d328-2010
+relaciones: {}
+categoria: 02_gestion_y_administracion_centros
+fecha_promulgacion: '2018-04-26'
+comunidad_autonoma: Andalucía
 ---
+
 # Resolución de 23 de abril de 2018, de la Agencia Andaluza de Evaluación Educativa, por la que se establecen los indicadores homologados para la autoevaluación de Escuelas Infantiles (2.º ciclo), Colegios de Educación Primaria, Colegios de Educación Infantil y Primaria, Institutos de Educación Secundaria, Centros Integrados de Formación Profesional y Centros Específicos de Educación Especial.
 
 ## Preámbulo
@@ -3412,3 +3417,13 @@ evaluación positiva.
 ci= ai x 100 / bi
 Media de los ci
 00134675
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [**D220_2013 Marco General Evaluacion Sistema Educativo Andalucia**](./D220_2013_marco_general_evaluacion_sistema_educativo_andalucia.md)
+- [Decreto 327/2010, de 13 de julio, por el que se aprueba el Reglamento Orgánico de los I...](../04_organizacion_escolar_y_funcionamiento/D327_2010_reglamento_organico_institutos_educacion_secundaria_andalucia.md)
+- [Decreto 328/2010, de 13 de julio, por el que se aprueba el Reglamento Orgánico de las e...](../04_organizacion_escolar_y_funcionamiento/D328_2010_reglamento_organico_escuelas_infantiles_colegios_primaria_andalucia.md)

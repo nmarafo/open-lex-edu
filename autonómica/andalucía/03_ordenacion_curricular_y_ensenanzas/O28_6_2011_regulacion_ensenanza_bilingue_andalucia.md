@@ -37,12 +37,16 @@ fundamentos_derecho:
 - norma_id: norm-and-d328-2010
 - norma_id: norm-and-d-40-2011
 - norma_id: norm-and-d302-2010-ordenacion-funcion-publica-docente-seleccion-provision-andalucia
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-4130
 - norma_id: norm-es-2010-12201
+categoria: 03_ordenacion_curricular_y_ensenanzas
+fecha_promulgacion: '2011-07-12'
+comunidad_autonoma: Andalucía
+fuente_pdf_oficial: http://www.juntadeandalucia.es/boja/2011/135/1
 ---
+
 # Orden de 28 de junio de 2011, por la que se regula la enseñanza bilingüe en los centros docentes de la Comunidad Autónoma de Andalucía.
 
 ## Preámbulo
@@ -342,7 +346,7 @@ bilingües o plurilingües, de acuerdo con el Anexo I o II, según
 corresponda.
 Artículo 11. Funciones específicas del profesorado.
 1. Sin perjuicio de lo establecido en el artículo 91 de la 
-[Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, y demás 
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y demás 
 normativa de aplicación, el profesorado de la lengua caste-
 llana, en adelante L1, de la L2 y, en su caso, de la L3, realizará 
 las siguientes funciones:
@@ -358,7 +362,7 @@ jeras.
 d) Promover el uso del Portfolio Europeo de las Lenguas 
 de conformidad con lo establecido en el artículo 9.3.b).
 2. Sin perjuicio de lo establecido en el artículo 91 de la 
-[Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, y demás 
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y demás 
 normativa de aplicación, el profesorado que imparte las áreas, 
 materias o módulos profesionales no lingüísticos en la L2 rea-
 lizará las siguientes funciones:
@@ -1386,3 +1390,25 @@ $/(0É1
 $/(0É1
  7e&1,&$6<352&(',0,(1726'(,0$*(1<621,'2$/(0É137)3
 $/(0É1
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+
+### Fundamentos de Derecho
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [**D151_1997 Registro de Centros Docentes Andalucia**](../02_gestion_y_administracion_centros/D151_1997_crea_regula_registro_centros_docentes_andalucia.md)
+- [Decreto 285/2010, de 11 de mayo, por el que se regula el Sistema de Información Séneca ...](../02_gestion_y_administracion_centros/D285_2010_regulacion_sistema_informacion_seneca_andalucia.md)
+- [Decreto 327/2010, de 13 de julio, por el que se aprueba el Reglamento Orgánico de los I...](../04_organizacion_escolar_y_funcionamiento/D327_2010_reglamento_organico_institutos_educacion_secundaria_andalucia.md)
+- [Decreto 328/2010, de 13 de julio, por el que se aprueba el Reglamento Orgánico de las e...](../04_organizacion_escolar_y_funcionamiento/D328_2010_reglamento_organico_escuelas_infantiles_colegios_primaria_andalucia.md)
+- [**D40_2011 Criterios Procedimiento Admision Alumnado Centros Docentes Andalucia**](../05_alumnado_y_servicios_escolares/D40_2011_criterios_procedimiento_admision_alumnado_centros_docentes_andalucia.md)
+- [Decreto 302/2010, de 1 de junio, por el que se ordena la función pública docente y se r...](../08_personal_docente/D302_2010_ordenacion_funcion_publica_docente_seleccion_provision_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-4130**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

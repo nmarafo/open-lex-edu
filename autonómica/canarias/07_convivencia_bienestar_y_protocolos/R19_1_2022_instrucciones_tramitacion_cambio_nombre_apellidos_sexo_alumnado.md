@@ -24,8 +24,8 @@ tags:
 - derechos-del-menor
 relaciones:
   fundamentado_en:
-  - norm-can-l-2-2021
-  - norm-es-lo-2-2006
+  - norma_id: norm-can-l-2-2021
+  - norma_id: norm-es-lo-2-2006
 fuente_pdf_oficial: https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/_galerias/descargas/normativa-internas/resolucion-5-instrucciones-cambio-de-nombre-alumnado-veud.pdf
 fundamentos_derecho:
 - norma_id: norm-can-d-212-1991
@@ -200,3 +200,16 @@ MARIA DOLORES RODRIGUEZ GONZALEZ - VICECONSEJERO/A Fecha: 18/01/2022 - 14:44:04
 En la dirección https://sede.gobiernodecanarias.org/sede/verifica_doc?codigo_nde=
 puede ser comprobada la autenticidad de esta copia, mediante el número de
 documento electrónico siguiente:
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**L2/2021**](./L2_2021_igualdad_social_no_discriminacion_identidad_expresion_genero_canarias.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+

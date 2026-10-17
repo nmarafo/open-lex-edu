@@ -1,7 +1,8 @@
 ---
 id: norm-cat-d155-2010
 codigo_sintetizado: D155/2010
-titulo: Decret 155/2010, de 2 de novembre, de la direcció dels centres educatius públics i del personal directiu professional docent
+titulo: Decret 155/2010, de 2 de novembre, de la direcció dels centres educatius públics
+  i del personal directiu professional docent
 jurisdiccion: Cataluña
 ambito: Autonómico
 organo_emisor: Departament d'Educació
@@ -23,15 +24,9 @@ tags:
 - funcio-directiva
 - autonomia-centres
 - Catalunya
-relaciones:
-  fundamentado_en:
-  - norma_id: norm-est-lo-2-2006
-    tipo: Ley Orgánica
-    numero: 2/2006
-    titulo: Ley Orgánica 2/2006, de 3 de mayo, de Educación
-  desarrolla: []
+relaciones: {}
+fundamentos_derecho: []
 ---
-
 # Decret 155/2010, de 2 de novembre, de la direcció dels centres educatius públics i del personal directiu professional docent
 
 ## Preàmbul

@@ -25,9 +25,9 @@ tags:
 - protocolos-educativos
 relaciones:
   fundamentado_en:
-  - norm-es-l-31-1995
-  - norm-can-l-6-2014
-  - norm-es-lo-2-2006
+  - norma_id: norm-es-l-31-1995
+  - norma_id: norm-can-l-6-2014
+  - norma_id: norm-es-lo-2-2006
 fuente_pdf_oficial: https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/_galerias/descargas/otros/20260520_protocolo_actuacion_altas_temperaturas_abril_2026.pdf
 fundamentos_derecho:
 - norma_id: norm-can-l-6-2014
@@ -1048,3 +1048,17 @@ Firmado: ___________________________
 ____
 (*) https://www.gobiernodecanarias.org/educacion/web/alumnado-familias/protocolos/protocolo-altas-temperaturas/ 
 Mayo, 2026     Protocolo de actuación en el ámbito educativo ante situaciones de altas temperaturas  Pág. 30
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](../../../estatal/02_gestion_y_administracion_centros/L31_1995_prevencion_riesgos_laborales.md)
+- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+

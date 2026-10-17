@@ -35,29 +35,12 @@ relaciones:
     - Art. 5
     disposiciones_destino:
     - D. Final primera
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - Art. 6
-    articulos_destino:
-    - Art. 6
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - Art. 11
-    articulos_destino:
-    - Art. 8
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - Art. 15
-    articulos_destino:
-    - Art. 15
   desarrolla:
   - norma_id: norm-es-lo-8-1985
   fundamentado_en:
   - norma_id: norm-es-ce-1978
   fundamentos_derecho:
   - norma_id: norm-es-lo-8-1985
-  articulos:
-  - norma_id: '27'
 fundamentos_derecho:
 - norma_id: norm-es-lo-8-1985
 ---
@@ -181,23 +164,25 @@ JOSÉ MARÍA MARAVALL HERRERO
 
 ### Relaciones Directas
 
-- **Desarrolla**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
-- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **Desarrollado por**: [**D234_1996 Regulacion de AMPAS y Federaciones en Canarias**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/D234_1996_regulan_asociaciones_madres_padres_alumnos_federaciones.md)
+- **Desarrolla**: **LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**
+- **Fundamentado en**: **CE_1978 Constitucion Espanola**
+- **Desarrollado por**: **D234_1996 Regulacion de AMPAS y Federaciones en Canarias**
 
 ### Fundamentos de Derecho
 
-- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
-- [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**
+- **CE_1978 Constitucion Espanola**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
+### Relaciones Directas
+- **Cita**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
 - **Desarrolla**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
 - **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 5, D. Final primera)
-- **Cita a**: `norm-es-c-1978` (Art. 6) desde *(Art. 6)*
-- **Cita a**: `norm-es-c-1978` (Art. 8) desde *(Art. 11)*
-- **Cita a**: `norm-es-c-1978` (Art. 15) desde *(Art. 15)*
+- **Fundamentos derecho**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+
+### Fundamentos de Derecho
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+

@@ -23,7 +23,6 @@ tags:
 - profesorado
 relaciones:
   desarrolla:
-  - norma_id: norm-es-c-1978
   - norma_id: norm-es-lo-2-2006
     titulo_destino: Título V
     articulos_destino:
@@ -35,11 +34,6 @@ relaciones:
     - Art. 23
     - Art. 27
   - norma_id: norm-es-2010-12201
-    titulo_destino: Título V
-    articulos_destino:
-    - Art. 23
-    - Art. 27
-  - norma_id: norm-es-c-1978
     titulo_destino: Título V
     articulos_destino:
     - Art. 23
@@ -72,15 +66,6 @@ relaciones:
     articulos_destino:
     - Art. 3
     - Art. 14
-  - norma_id: norm-can-res-boc-2024-230-25
-    articulos_origen:
-    - Art. 203
-  - norma_id: norm-es-2005-21534
-    articulos_origen:
-    - Art. 203
-  - norma_id: norm-es-rd-659-2023
-    articulos_origen:
-    - Art. 203
   fundamentado_en:
   - norma_id: norm-can-l-14-1990
     articulos_origen:
@@ -104,9 +89,6 @@ relaciones:
   - norma_id: norm-can-d-84-2024
     articulos_origen:
     - Art. 203
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - Art. 203
   - norma_id: norm-es-2005-21534
     articulos_origen:
     - Art. 203
@@ -123,7 +105,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-can-d-84-2024
   - norma_id: norm-can-l-14-1990
   - norma_id: norm-can-lo-1-2018
@@ -146,15 +127,15 @@ fundamentos_derecho:
 - norma_id: norm-can-o-2016-05-12
 - norma_id: norm-can-res-boc-2024-230-25
 - norma_id: norm-can-d-224-2017-roc-cifp
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-can-res-134
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-3-2022
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2005-21534
 - norma_id: norm-es-rd-659-2023
 - norma_id: norm-es-2010-12201
+- norma_id: norm-can-d-2-2025
 ---
 # Resolución de 29 de julio de 2025, de la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial por la que se dictan instrucciones y se establece el calendario para la renovación parcial o la nueva constitución de los Consejos Sociales en los centros integrados de formación profesional, de la Comunidad Autónoma de Canarias, a celebrar en el curso escolar 2025/2026 (BOC núm. 158, de 11 de agosto).
 
@@ -166,19 +147,19 @@ Segundo.- Entre otras funciones asignadas al Consejo Social de los centros integ
 Primero.- El derecho a la participación ciudadana en los asuntos públicos, que se contempla de forma genérica en el artículo 23, apartado 1, de la Constitución Española, se concreta en el ámbito educativo en el artículo 27, apartado 5, cuando se indica que "los poderes públicos garantizarán el derecho de todos a la educación mediante una programación general de la enseñanza, con la participación efectiva de todos los sectores afectados"; y en el artículo 27, apartado 7, cuando prevé que "el profesorado, los padres y, en su caso, el alumnado intervendrán en el control y la gestión de los centros sostenidos por la Administración con fondos públicos, en los términos que la Ley establezca".
 Segundo.- El Título V de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, está dedicado a la participación, la autonomía y el gobierno de los centros; reconociendo que la participación es un valor básico para la formación de ciudadanos autónomos, libres, responsables y comprometidos con los principios y valores de la Constitución y estableciendo que las Administraciones educativas garantizarán la participación activa de la comunidad educativa en las cuestiones relevantes de la organización, el gobierno, el funcionamiento y la evaluación de los centros.
 
-Tercero.- La [Ley Orgánica 3/2022](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de ordenación e integración de la Formación Profesional, establece para los centros integrados sostenidos con fondos públicos que impartan, al menos, ofertas de grados D y E, el establecimiento como órgano colegiado de un Consejo Social.
+Tercero.- La [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de ordenación e integración de la Formación Profesional, establece para los centros integrados sostenidos con fondos públicos que impartan, al menos, ofertas de grados D y E, el establecimiento como órgano colegiado de un Consejo Social.
 Cuarto.- La [Ley Orgánica 1/2018](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md), de 5 de noviembre, de reforma del Estatuto de Autonomía de Canarias, establece que los miembros de la comunidad educativa tienen derecho a participar en los asuntos escolares y universitarios en los términos establecidos por las leyes.
 Quinto.- La [Ley 6/2014](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md), de 25 de julio, Canaria de Educación no Universitaria, reconoce la relevancia de la participación de la comunidad educativa en la vida escolar, por cuanto que entre los principios rectores que regirán el sistema educativo canario está el de facilitar la participación social como elemento de calidad del propio sistema, como se regula en su artículo 3, apartado a).
 Sexto.- El [Real Decreto 1558/2005](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1558_2005_regulan_requisitos_basicos_centros_integrados_formacion.md), de 23 de diciembre, por el que se regulan los requisitos básicos de los Centros integrados de formación profesional, en su redacción actual, establece en su artículo 14.1 que "El Consejo Social es el órgano de participación de la sociedad en los centros integrados de formación profesional".
-Séptimo.- El [Real Decreto 659/2023](R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, en su redacción actual, especifica en su
+Séptimo.- El [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, en su redacción actual, especifica en su
 
 #### Artículo 203. que "El.
 
 Consejo Social es el órgano de participación del entorno económico y. productivo en los centros especializados del Sistema de Formación Profesional".
 Octavo.- El [Decreto 224/2017](../04_organizacion_escolar_y_funcionamiento/D224_2017_reglamento_organizacion_funcionamiento_centros_integrados_fp_canarias.md), de 13 de noviembre, por el que se aprueba el Reglamento de organización y funcionamiento de los centros integrados de formación profesional en la Comunidad Autónoma de Canarias.
-Noveno.- El Decreto 151/2024, de 16 de septiembre, por el que se crea el Centro Integrado de Formación Profesional en el municipio de Adeje, isla de Tenerife, y el Decreto 2/2025, de 29 de enero, por el que se transforma el Instituto de Educación Secundaria (IES) "Profesor Antonio Cabrera Pérez" en un Centro Integrado de Formación Profesional CIFP) en Telde, isla de Gran Canaria. Así mismo, el futuro Decreto de creación de los CIFP en Valverde (El Hierro), en San Sebastián de La Gomera (La Gomera), en Morro Jable (Fuerteventura) y en Guía (Gran Canaria). Por ello, en virtud de las competencias atribuidas en el artículo 29, apartado 1, letra a), de la [Ley 14/1990](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md), de 26 de julio, de Régimen Jurídico de las Administraciones Públicas de Canarias, y en el artículo 20 l.
+Noveno.- El Decreto 151/2024, de 16 de septiembre, por el que se crea el Centro Integrado de Formación Profesional en el municipio de Adeje, isla de Tenerife, y el [Decreto 2/2025](../02_gestion_y_administracion_centros/D2_2025_transformacion_ies_en_cifp_canarias.md), de 29 de enero, por el que se transforma el Instituto de Educación Secundaria (IES) "Profesor Antonio Cabrera Pérez" en un Centro Integrado de Formación Profesional CIFP) en Telde, isla de Gran Canaria. Así mismo, el futuro Decreto de creación de los CIFP en Valverde (El Hierro), en San Sebastián de La Gomera (La Gomera), en Morro Jable (Fuerteventura) y en Guía (Gran Canaria). Por ello, en virtud de las competencias atribuidas en el artículo 29, apartado 1, letra a), de la [Ley 14/1990](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md), de 26 de julio, de Régimen Jurídico de las Administraciones Públicas de Canarias, y en el artículo 20 l.
 
-Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, aprobado por [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md), de 10 de junio,
+Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, aprobado por [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md), de 10 de junio,
 RESUELVO:
 Primero.- Dictar y aprobar las instrucciones y el calendario para la constitución y/o renovación parcial de los Consejos Sociales en los centros integrados de formación profesional, dependientes de la Comunidad Autónoma de Canarias, a celebrar en el curso escolar 2025/2026, de acuerdo a lo establecido en los Anexo I y II que forman parte de esta Resolución.
 
@@ -195,7 +176,7 @@ La presente Resolución tiene por objeto aprobar las instrucciones y el calendar
 
 #### Segunda. Funciones del Consejo Social.
 
-Las funciones del Consejo Social dispuestas en el [Real Decreto 1558/2005](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1558_2005_regulan_requisitos_basicos_centros_integrados_formacion.md), de 23 de diciembre, por el que se regulan los requisitos básicos de los Centros integrados de formación profesional, se han visto ampliadas con el desarrollo del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, estableciéndose las siguientes:
+Las funciones del Consejo Social dispuestas en el [Real Decreto 1558/2005](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1558_2005_regulan_requisitos_basicos_centros_integrados_formacion.md), de 23 de diciembre, por el que se regulan los requisitos básicos de los Centros integrados de formación profesional, se han visto ampliadas con el desarrollo del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, estableciéndose las siguientes:
 
 a) Establecer las directrices para elaborar el proyecto funcional de centro que incluirá lo relativo a ofertas de formación, orientación profesional y acreditación de competencias profesionales, aprobar dicho proyecto, y realizar durante su vigencia las propuestas de mejora del mismo, el cual seguirá el plan de actuación plurianual recogido en el artículo 10, apartado 1, del [Real Decreto 1558/2005](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1558_2005_regulan_requisitos_basicos_centros_integrados_formacion.md), de 23 de diciembre, y el artículo 10 l.
 
@@ -219,9 +200,9 @@ El proceso para la elección de las personas representantes de las distintas agr
 
 1. El Consejo Social de los centros integrados de formación profesional tendrá la composición que se establece en el [Decreto 224/2017](../04_organizacion_escolar_y_funcionamiento/D224_2017_reglamento_organizacion_funcionamiento_centros_integrados_fp_canarias.md), de 13 de noviembre, por el que se aprueba el Reglamento de organización y funcionamiento de los centros integrados de formación profesional en la Comunidad Autónoma de Canarias.
 
-2. De acuerdo con el artículo 203 l [Real.
+2. De acuerdo con el artículo 203 l Real.
 
-Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), el Consejo Social contará con un mínimo de 6 y un máximo de 12 miembros, procurando el principio de presencia equilibrada de mujeres y hombres.
+Decreto 659/2023, el Consejo Social contará con un mínimo de 6 y un máximo de 12 miembros, procurando el principio de presencia equilibrada de mujeres y hombres.
 
 3. De acuerdo con el artículo 11 l.
 
@@ -446,58 +427,53 @@ Hasta el 12 de diciembre
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- **Fundamentado en**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
-- **Fundamentado en**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
-- **Fundamentado en**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
-- **Fundamentado en**: [**BOE-A-2005-21534**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1558_2005_regulan_requisitos_basicos_centros_integrados_formacion.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
-- **Fundamentado en**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **Fundamentado en**: **L14_1990 Regimen Juridico Administraciones Canarias**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **LO1_2018 Estatuto de Autonomia de Canarias**
+- **Fundamentado en**: **Resolucion BOC 134**
+- **Fundamentado en**: **Resolucion BOC 25**
+- **Fundamentado en**: **BOE-A-2005-21534**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **LO3_2022 Ley de Ordenacion e Integracion de la FP**
+- **Fundamentado en**: **RD659_2023 Ordenacion General de la Formacion Profesional**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
-- [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
-- [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
-- [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
-- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**BOE-A-2005-21534**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1558_2005_regulan_requisitos_basicos_centros_integrados_formacion.md)
-- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
-- [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **L14_1990 Regimen Juridico Administraciones Canarias**
+- **LO1_2018 Estatuto de Autonomia de Canarias**
+- **Resolucion BOC 25**
+- **Resolucion BOC 134**
+- **L39_2015 Procedimiento Administrativo Comun**
+- **LO2_2006 Ley Organica de Educacion**
+- **BOE-A-2005-21534**
+- **BOE-A-2021-20113**
+- **LO3_2022 Ley de Ordenacion e Integracion de la FP**
+- **RD659_2023 Ordenacion General de la Formacion Profesional**
+- **BOE-A-2010-12201**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: `norm-es-c-1978`
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título V, Art. 23, Art. 27)
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título V, Art. 23, Art. 27)
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título V, Art. 23, Art. 27)
-- **Desarrolla**: `norm-es-c-1978` (Título V, Art. 23, Art. 27)
-- **Desarrolla**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md) (Art. 3, Art. 14)
-- **Desarrolla**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md) (Art. 3, Art. 14)
-- **Desarrolla**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 3, Art. 14)
-- **Desarrolla**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md) (Art. 3, Art. 14)
-- **Desarrolla**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md) (Art. 3, Art. 14)
-- **Desarrolla**: [**BOE-A-2005-21534**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1558_2005_regulan_requisitos_basicos_centros_integrados_formacion.md) (Art. 3, Art. 14)
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 3, Art. 14)
-- **Desarrolla**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) desde *(Art. 203)*
-- **Desarrolla**: [**BOE-A-2005-21534**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1558_2005_regulan_requisitos_basicos_centros_integrados_formacion.md) desde *(Art. 203)*
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) desde *(Art. 203)*
-- **Fundamentado en**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md) (Art. 29, Art. 20) desde *(Art. 203)*
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Desarrolla**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Desarrolla**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- **Desarrolla**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- **Desarrolla**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
+- **Desarrolla**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- **Desarrolla**: [**BOE-A-2005-21534**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1558_2005_regulan_requisitos_basicos_centros_integrados_formacion.md)
+- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- **Fundamentado en**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
 - **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - **Fundamentado en**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
@@ -510,7 +486,39 @@ Hasta el 12 de diciembre
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
 - **Fundamentado en**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- **En concordancia con**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 121, Art. 122, Art. 30) desde *(Art. 203)*
-- **Cita a**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) desde *(Art. 203)*
-- **Cita a**: `norm-es-c-1978` desde *(Art. 203)*
-- **Cita a**: [**BOE-A-2005-21534**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1558_2005_regulan_requisitos_basicos_centros_integrados_formacion.md) (Art. 10) desde *(Art. 203)*
+- **Cita**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Cita**: [**BOE-A-2005-21534**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1558_2005_regulan_requisitos_basicos_centros_integrados_formacion.md)
+- **Concordancia**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Articulos**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- **Articulos**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- **Articulos**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- **Articulos**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
+- **Articulos**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**BOE-A-2005-21534**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1558_2005_regulan_requisitos_basicos_centros_integrados_formacion.md)
+- **Articulos**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- **Articulos**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- **Articulos**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+
+### Fundamentos de Derecho
+- [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- [**D112_2011 Centros Integrados de Formacion Profesional CIFP**](../02_gestion_y_administracion_centros/D112_2011_regulan_centros_integrados_formacion_profesional_canarias.md)
+- [**Orden Consejos Escolares 2016**](../02_gestion_y_administracion_centros/O12_5_2016_regulan_composicion_procedimiento_constitucion_renovacion_consejos_escolares.md)
+- [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- [**D224_2017 ROC Centros Integrados de Formacion Profesional CIFP Canarias**](../04_organizacion_escolar_y_funcionamiento/D224_2017_reglamento_organizacion_funcionamiento_centros_integrados_fp_canarias.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2005-21534**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1558_2005_regulan_requisitos_basicos_centros_integrados_formacion.md)
+- [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**D2/2025**](../02_gestion_y_administracion_centros/D2_2025_transformacion_ies_en_cifp_canarias.md)
+

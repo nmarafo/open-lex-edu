@@ -1,7 +1,10 @@
 ---
 id: norm-ctb-r29-11-2021
-codigo_sintetizado: R29_11_2021 Plan de Actuacion del Servicio de Inspeccion de Educacion de Cantabria
-titulo: Resolución de 29 de noviembre de 2021, de la Dirección General de Innovación e Inspección Educativa, por la que se aprueba el Plan de Actuación del Servicio de Inspección de Educación de Cantabria
+codigo_sintetizado: R29_11_2021 Plan de Actuacion del Servicio de Inspeccion de Educacion
+  de Cantabria
+titulo: Resolución de 29 de noviembre de 2021, de la Dirección General de Innovación
+  e Inspección Educativa, por la que se aprueba el Plan de Actuación del Servicio
+  de Inspección de Educación de Cantabria
 jurisdiccion: Cantabria
 ambito: Autonómico
 organo_emisor: Dirección General de Innovación e Inspección Educativa
@@ -26,15 +29,17 @@ tags:
 relaciones:
   fundamentado_en:
   - norma_id: norm-ctb-d24-2010
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-ctb-d98-2005
 ---
-
 # Resolución de 29 de noviembre de 2021, de la Dirección General de Innovación e Inspección Educativa, por la que se aprueba el Plan de Actuación del Servicio de Inspección de Educación de Cantabria
 
 ## Preámbulo
 
 La función de la Inspección de Educación se configura como un elemento clave para la garantía de los derechos de la comunidad educativa, la supervisión de la legalidad y el impulso de la calidad y la equidad en el sistema educativo de la Comunidad Autónoma de Cantabria.
 
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE), modificada por la Ley Orgánica 3/2020, de 29 de diciembre (LOMLOE), encomienda a las Administraciones educativas la ordenación de los planes de actuación de los servicios de inspección, garantizando el asesoramiento a los equipos directivos y la evaluación del funcionamiento de centros y programas.
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE), modificada por la Ley Orgánica 3/2020, de 29 de diciembre (LOMLOE), encomienda a las Administraciones educativas la ordenación de los planes de actuación de los servicios de inspección, garantizando el asesoramiento a los equipos directivos y la evaluación del funcionamiento de centros y programas.
 
 En Cantabria, la Dirección General competente aprueba periódicamente el Plan de Actuación de la Inspección de Educación, el cual establece los objetivos prioritarios, las líneas operativas de trabajo en equipo y los criterios para las visitas escolares periódicas.
 
@@ -63,7 +68,7 @@ Durante la vigencia del presente Plan, los inspectores e inspectoras de educaci�
    - Asesoramiento en la ordenación académica de la nueva Formación Profesional.
 
 2. **Atención a la diversidad y convivencia escolar**:
-   - Supervisión de la aplicación de la normativa de inclusión y del Decreto 98/2005 sobre atención a la diversidad en Cantabria.
+   - Supervisión de la aplicación de la normativa de inclusión y del [Decreto 98/2005](../06_atencion_diversidad_y_orientacion/D98_2005_ordenacion_atencion_diversidad_educacion_especial.md) sobre atención a la diversidad en Cantabria.
    - Supervisión del funcionamiento de la figura del coordinador o coordinadora de bienestar y protección del alumnado en el marco de la LOPIVI.
    - Control y asesoramiento en la activación de los protocolos de acoso escolar, ciberacoso y conductas autolesivas.
 
@@ -88,3 +93,15 @@ Al finalizar cada curso académico, el Servicio de Inspección elaborará una Me
 ## Disposición final única. Efectos
 
 La presente resolución producirá efectos a partir de su publicación en el Boletín Oficial de Cantabria (BOC).
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**D24/2010**](../02_gestion_y_administracion_centros/D24_2010_reglamento_organico_centros_secundaria_bachillerato_fp.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D98/2005**](../06_atencion_diversidad_y_orientacion/D98_2005_ordenacion_atencion_diversidad_educacion_especial.md)
+

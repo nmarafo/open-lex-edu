@@ -31,6 +31,7 @@ fundamentos_derecho:
 - norma_id: norm-mad-o3944-2024-regulacion-pruebas-libres-titulo-graduado-eso-mayores-madrid
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-3-2018
+relaciones: {}
 ---
 # Resolución de 7 de noviembre de 2025, de la Dirección General de Educación Secundaria, Formación Profesional y Régimen Especial, por la que se convocan para el año 2026 las pruebas para la obtención del título de Graduado en Educación Secundaria Obligatoria, destinadas a personas mayores de dieciocho años, en la Comunidad de Madrid
 
@@ -488,3 +489,13 @@ CIAL DE LA COMUNIDAD DE MADRID.
 Madrid, a 7 de noviembre de 2025.—La Directora General de Educación Secundaria,
 Formación Profesional y Régimen Especial, María Luz Rodríguez de Llera Tejeda.
 (03/18.670/25)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**Regulacion Pruebas Libres Titulo Graduado Eso Mayores Dieciocho Anos Madrid**](./O3944_2024_regulacion_pruebas_libres_titulo_graduado_eso_mayores_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+

@@ -44,21 +44,6 @@ relaciones:
     capitulo_destino: Capítulo VI
     articulos_destino:
     - Art. 3
-  - norma_id: norm-es-lo-2-2006
-    seccion_origen: Sección Tercera. , estableciendo los principios generales, los
-      aspectos fundamentales sobre
-    articulos_origen:
-    - D. Final primera. , apartado uno, autoriza a las Direcciones Generales competentes.
-  - norma_id: norm-es-2021-20113
-    seccion_origen: Sección Tercera. , estableciendo los principios generales, los
-      aspectos fundamentales sobre
-    articulos_origen:
-    - D. Final primera. , apartado uno, autoriza a las Direcciones Generales competentes.
-  - norma_id: norm-es-2010-12201
-    seccion_origen: Sección Tercera. , estableciendo los principios generales, los
-      aspectos fundamentales sobre
-    articulos_origen:
-    - D. Final primera. , apartado uno, autoriza a las Direcciones Generales competentes.
   desarrolla:
   - norma_id: norm-es-lo-2-2006
     seccion_origen: Sección Tercera. , estableciendo los principios generales, los
@@ -86,7 +71,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
@@ -95,7 +79,6 @@ relaciones:
 fuente_pdf_oficial: https://sede.gobiernodecanarias.org/boc/boc-a-2017-036-808.pdf
 fundamentos_derecho:
 - norma_id: norm-can-res-juriscan-74499-67
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2016-3229
 - norma_id: norm-es-2021-20113
@@ -105,10 +88,10 @@ fundamentos_derecho:
 
 ## Preámbulo
 
-Primero.- La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de la Calidad Educativa, en el artículo 3.2, integra las enseñanzas artísticas dentro de la oferta del sistema educativo, y en el Título I, Capítulo VI, Sección Tercera, establece y regula las Enseñanzas Artísticas Superiores, entre las que se encuentran las de Arte Dramático, Diseño y Música, que forman parte de las enseñanzas de régimen especial.
+Primero.- La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por la Ley Orgánica 8/2013, de 9 de diciembre, para la Mejora de la Calidad Educativa, en el artículo 3.2, integra las enseñanzas artísticas dentro de la oferta del sistema educativo, y en el Título I, Capítulo VI, Sección Tercera, establece y regula las Enseñanzas Artísticas Superiores, entre las que se encuentran las de Arte Dramático, Diseño y Música, que forman parte de las enseñanzas de régimen especial.
 Segundo.- El Real Decreto 1614/2009, de 26 de octubre, por el que se establece la ordenación de las Enseñanzas Artísticas Superiores reguladas por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificado por el Real Decreto 21/2015, de 23 de enero, fijó el marco general de estas enseñanzas, de conformidad con las líneas y directrices establecidas para el Espacio Europeo de Educación Superior. Con posterioridad, mediante los Reales Decretos 630/2010, 631/2010 y 633/2010, todos ellos de 14 de mayo, fue regulado el contenido básico de las Enseñanzas Artísticas Superiores de Grado en Arte Dramático, de Grado en Música y de Grado en Diseño, respectivamente, establecidas en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 Tercero.- En el ámbito de la Comunidad Autónoma de Canarias, mediante la Orden de 14 de marzo de 2014, por la que se modifica parcialmente la Orden de 29 de abril de 2011, que aprueba, con carácter experimental, la implantación de los Estudios Oficiales de Grado en Música, Arte Dramático y Diseño en el ámbito de la Comunidad Autónoma de Canarias, se culminó el proceso de implantación experimental de dichos estudios, procediendo, por tanto, dictar instrucciones sobre el proceso de evaluación, con el fin de que los centros dispongan de un instrumento que facilite la valoración del proceso de aprendizaje del alumnado. FUNDAMENTOS DE DERECHO
-Primero.- La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de la Calidad Educativa (BOE nº 295, de 10 de diciembre), regula las Enseñanzas Artísticas Superiores en su Título I, Capítulo VI,
+Primero.- La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por la Ley Orgánica 8/2013, de 9 de diciembre, para la Mejora de la Calidad Educativa (BOE nº 295, de 10 de diciembre), regula las Enseñanzas Artísticas Superiores en su Título I, Capítulo VI,
 
 #### Sección Tercera. , estableciendo los principios generales, los aspectos fundamentales sobre
 
@@ -118,7 +101,7 @@ Segundo.- El Real Decreto 1614/2009, de 26 de octubre, por el que se establece l
 Tercero.- Los Reales Decretos 630/2010, 631/2010 y 633/2010, todos ellos de 14 de mayo, por los que se regula el contenido básico de las Enseñanzas Artísticas Superiores de Grado en Arte Dramático, de Grado en Música y de Grado en Diseño, respectivamente, establecidas en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (BOE nº 137, de 5 de junio).
 Cuarto.- El Real Decreto 1027/2011, de 15 de julio, por el que se establece el Marco Español de Cualificaciones para la Educación Superior (BOE nº 185, de 3 de agosto), en su redacción dada por el Real Decreto 22/2015, de 23 de enero, por el que se establecen los requisitos de expedición del Suplemento Europeo a los títulos regulados en el Real Decreto 1393/2007, de 29 de octubre, y se modifica el citado Real Decreto 1027/2011, de 15 de julio, BOE nº 33, de 7 de febrero), fija la correspondencia de los cuatro niveles del Marco Español de Cualificaciones con los niveles del Marco Europeo de Cualificaciones.
 Quinto.- El Real Decreto 96/2014, de 14 de febrero, por el que se modifican los Reales Decretos 1027/2011, de 15 de julio, por el que se establece el Marco Español de Cualificaciones para la Educación Superior (MECES), y 1393/2007, de 29 de octubre, por el que se establece la ordenación de las enseñanzas universitarias oficiales (BOE nº 55, de 5 de marzo).
-Sexto.- El Real Decreto 1850/2009, de 4 de diciembre, sobre expedición de títulos académicos y profesionales correspondientes a las enseñanzas establecidas por la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación (BOE nº 307, de 22 diciembre), modificado por el Real Decreto 197/2015, de 23 de marzo (BOE nº 88, de 13 de abril).
+Sexto.- El Real Decreto 1850/2009, de 4 de diciembre, sobre expedición de títulos académicos y profesionales correspondientes a las enseñanzas establecidas por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (BOE nº 307, de 22 diciembre), modificado por el Real Decreto 197/2015, de 23 de marzo (BOE nº 88, de 13 de abril).
 Séptimo.- La Orden de 14 de marzo de 2014, por la que se modifica parcialmente la Orden de 29 de abril de 2011, que aprueba, con carácter experimental, la implantación de los Estudios Oficiales de Grado en Música, Arte Dramático y Diseño en el ámbito de la Comunidad Autónoma de Canarias y se culmina el proceso de implantación experimental de dichos estudios (BOC nº 66, de 3 de abril).
 Octavo.- La Resolución de la Dirección General de Formación Profesional y Educación de Adultos, de 2 de noviembre de 2016, por la que se dictan instrucciones para la realización del Trabajo fin de estudios correspondiente a las Enseñanzas Artísticas Superiores en la Comunidad Autónoma de Canarias (BOC nº 220, de 14 de noviembre).
 Noveno.- La Resolución de la Dirección General de Formación Profesional y Educación de Adultos, de 20 de abril de 2016, por la que se dictan instrucciones para la realización de las
@@ -128,9 +111,9 @@ Décimo.- La Resolución de la Dirección General de Formación Profesional y Ed
 
 #### Disposición final primera. , apartado uno, autoriza a las Direcciones Generales competentes.
 
-en sus respectivas materias a dictar las resoluciones necesarias para la ejecución y desarrollo de lo establecido en la citada orden. En atención a lo anteriormente indicado, de conformidad con lo dispuesto en el artículo 11 l [Decreto.
+en sus respectivas materias a dictar las resoluciones necesarias para la ejecución y desarrollo de lo establecido en la citada orden. En atención a lo anteriormente indicado, de conformidad con lo dispuesto en el artículo 11 l Decreto.
 
-135/2016](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md), de 10 de octubre, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación y Universidades (BOC nº 203, de 19 de octubre), y el Decreto 305/2015, de 30 de julio, de nombramiento del Director General de Formación Profesional y Educación de Adultos (BOC nº 149, de 3 de agosto),
+135/2016, de 10 de octubre, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación y Universidades (BOC nº 203, de 19 de octubre), y el Decreto 305/2015, de 30 de julio, de nombramiento del Director General de Formación Profesional y Educación de Adultos (BOC nº 149, de 3 de agosto),
 RESUELVO:
 Dictar las instrucciones, que se detallan a continuación, relativas al proceso de evaluación en las Enseñanzas Artísticas Superiores en el ámbito de la Comunidad Autónoma de Canarias y ordenar su publicación en el Boletín Oficial de Canarias para general conocimiento. Las presentes instrucciones entrarán en vigor el día siguiente al de su publicación.
 
@@ -163,7 +146,7 @@ c) Los criterios de calificación, que incluirán la ponderación de las activid
 
 8. La evaluación y calificación del trabajo fin de estudios requerirá haber aprobado la totalidad de las asignaturas que integran el correspondiente plan de estudios y, en relación a su evaluación, se estará a lo establecido en la Resolución de 2 de noviembre de 2016, por la que se dictan instrucciones para la realización del Trabajo fin de estudios correspondiente a las Enseñanzas Artísticas Superiores en la Comunidad Autónoma de Canarias.
 
-9. Con respecto a la evaluación de las prácticas externas, se estará a lo establecido en la [Resolución de 20 de abril de 2016](R20_4_2016_dictan_instrucciones_realizacion_practicas_externas_estudiantes.md), por la que se dictan instrucciones para la realización de las Prácticas externas de los estudiantes de Enseñanzas Artísticas Superiores en la Comunidad Autónoma de Canarias.
+9. Con respecto a la evaluación de las prácticas externas, se estará a lo establecido en la [Resolución de 20 de abril de 2016](./R20_4_2016_dictan_instrucciones_realizacion_practicas_externas_estudiantes.md), por la que se dictan instrucciones para la realización de las Prácticas externas de los estudiantes de Enseñanzas Artísticas Superiores en la Comunidad Autónoma de Canarias.
 
 #### Cuarta. Desarrollo de la evaluación.
 
@@ -308,7 +291,7 @@ b) Para la evaluación de los trabajos de fin de estudios, se estará a lo estab
 
 3. La obtención y tratamiento de los datos personales del estudiante, y en particular los contenidos en los documentos oficiales a los que se refiere la presente resolución, su cesión de unos centros a otros y la adopción de medidas que garanticen la seguridad y confidencialidad de dichos datos, se someten a lo dispuesto en la legislación vigente en materia de protección de datos de carácter personal y en la Disposición adicional vigésimo
 
-#### Tercera. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
+#### Tercera. de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
 
 #### Decimocuarta. Titulación.
 
@@ -337,39 +320,37 @@ Título Superior de Música.
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**Resolucion BOC 67**](./R20_4_2016_dictan_instrucciones_realizacion_practicas_externas_estudiantes.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **Decreto BOC 135/2016**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **Resolucion BOC 67**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- [**Resolucion BOC 67**](./R20_4_2016_dictan_instrucciones_realizacion_practicas_externas_estudiantes.md)
-- [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **LO2_2006 Ley Organica de Educacion**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
+- **Resolucion BOC 67**
+- **Decreto BOC 135/2016**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
+### Relaciones Directas
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título I, Capítulo VI, Art. 3)
-- **Modifica**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md) (Título I, Capítulo VI, Art. 3)
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título I, Capítulo VI, Art. 3)
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título I, Capítulo VI, Art. 3)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(D. Final primera. , apartado uno, autoriza a las Direcciones Generales competentes.)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(D. Final primera. , apartado uno, autoriza a las Direcciones Generales competentes.)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(D. Final primera. , apartado uno, autoriza a las Direcciones Generales competentes.)*
+- **Cita**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
 - **Fundamentado en**: [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - **Fundamentado en**: [**Resolucion BOC 67**](./R20_4_2016_dictan_instrucciones_realizacion_practicas_externas_estudiantes.md)
@@ -377,4 +358,17 @@ Título Superior de Música.
 - **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Cita a**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) desde *(D. Final primera. , apartado uno, autoriza a las Direcciones Generales competentes.)*
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**Resolucion BOC 67**](./R20_4_2016_dictan_instrucciones_realizacion_practicas_externas_estudiantes.md)
+- **Articulos**: [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
+
+### Fundamentos de Derecho
+- [**Resolucion BOC 67**](./R20_4_2016_dictan_instrucciones_realizacion_practicas_externas_estudiantes.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

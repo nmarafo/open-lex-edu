@@ -108,7 +108,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-can-d-84-2024
   - norma_id: norm-can-lo-1-2018
   - norma_id: norm-can-res-boc-2024-230-25
@@ -147,12 +146,12 @@ fundamentos_derecho:
 - norma_id: norm-es-rd-659-2023
 - norma_id: norm-es-2025-2039
 ---
-# [Resolución de 25 de febrero de 2026](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados.md), por la que se establece la distribución horaria y estructura modular de los Grados C (Certificados Profesionales) y sus correspondientes Grados B (Certificados de Competencia), de niveles 2 y 3, de las familias profesionales de Edificación y Obra Civil; Electricidad y Electrónica; Energía y Agua; e Industrias Extractivas, en el ámbito de la Comunidad Autónoma de Canarias.
+# Resolución de 25 de febrero de 2026, por la que se establece la distribución horaria y estructura modular de los Grados C (Certificados Profesionales) y sus correspondientes Grados B (Certificados de Competencia), de niveles 2 y 3, de las familias profesionales de Edificación y Obra Civil; Electricidad y Electrónica; Energía y Agua; e Industrias Extractivas, en el ámbito de la Comunidad Autónoma de Canarias.
 
 ## Preámbulo
 
-Consejería de Educación, Formación Profesional, Actividad Física y Deportes 736 Viceconsejería de Formación Profesional y Cualificaciones Profesionales.- [Resolución de 25 de febrero de 2026](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados.md), por la que se establece la distribución horaria y estructura modular de los Grados C (Certificados Profesionales) y sus correspondientes Grados B (Certificados de Competencia), de niveles 2 y 3, de las familias profesionales de Edificación y Obra Civil; Electricidad y Electrónica; Energía y Agua; e Industrias Extractivas, en el ámbito de la Comunidad Autónoma de Canarias. La [Ley Orgánica 3/2022](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de ordenación e integración de la Formación Profesional, establece en su artículo 5.1 y en los apartados a) y b) de su artículo 5.3 que el Sistema de Formación Profesional se configura como un conjunto articulado de actuaciones orientadas a la identificación de las competencias profesionales demandadas por el mercado laboral, a la garantía de una oferta formativa adecuada, a la adquisición de la correspondiente formación o, en su caso, al reconocimiento de dichas competencias, así como a la prestación de un servicio de orientación y acompañamiento profesional que permita el diseño de itinerarios formativos individuales y colectivos. Dicho sistema se organiza conforme a un modelo basado en itinerarios formativos que facilitan la progresión en la formación, estructurado en una doble escala: cinco Grados ascendentes (A, B, C, D y
-E) y tres niveles de competencia profesional (1, 2 y 3), de acuerdo con el Catálogo Nacional de Estándares de Competencias Profesionales. Por su parte, el [Real Decreto 659/2023](R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, regula en su artículo 4 la organización de las distintas ofertas formativas que integran dicho sistema, estableciendo el marco general para su implantación y desarrollo por las administraciones competentes. En este contexto normativo, y con el fin de garantizar una implantación homogénea, coherente y adaptada a las necesidades del tejido productivo y de los centros del Sistema de Formación Profesional de la Comunidad Autónoma de Canarias, resulta necesario concretar la distribución horaria y la estructura modular de los Grados C y de sus correspondientes Grados B, como paso previo al dictado de las instrucciones necesarias para su efectiva puesta en funcionamiento. A tal efecto y de conformidad con los siguientes ANTECEDENTES DE HECHO
+Consejería de Educación, Formación Profesional, Actividad Física y Deportes 736 Viceconsejería de Formación Profesional y Cualificaciones Profesionales.- [Resolución de 25 de febrero de 2026](./R25_2_2026_niveles_ciclos_formativos_grado_medio_ciclos.md), por la que se establece la distribución horaria y estructura modular de los Grados C (Certificados Profesionales) y sus correspondientes Grados B (Certificados de Competencia), de niveles 2 y 3, de las familias profesionales de Edificación y Obra Civil; Electricidad y Electrónica; Energía y Agua; e Industrias Extractivas, en el ámbito de la Comunidad Autónoma de Canarias. La [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de ordenación e integración de la Formación Profesional, establece en su artículo 5.1 y en los apartados a) y b) de su artículo 5.3 que el Sistema de Formación Profesional se configura como un conjunto articulado de actuaciones orientadas a la identificación de las competencias profesionales demandadas por el mercado laboral, a la garantía de una oferta formativa adecuada, a la adquisición de la correspondiente formación o, en su caso, al reconocimiento de dichas competencias, así como a la prestación de un servicio de orientación y acompañamiento profesional que permita el diseño de itinerarios formativos individuales y colectivos. Dicho sistema se organiza conforme a un modelo basado en itinerarios formativos que facilitan la progresión en la formación, estructurado en una doble escala: cinco Grados ascendentes (A, B, C, D y
+E) y tres niveles de competencia profesional (1, 2 y 3), de acuerdo con el Catálogo Nacional de Estándares de Competencias Profesionales. Por su parte, el [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, regula en su artículo 4 la organización de las distintas ofertas formativas que integran dicho sistema, estableciendo el marco general para su implantación y desarrollo por las administraciones competentes. En este contexto normativo, y con el fin de garantizar una implantación homogénea, coherente y adaptada a las necesidades del tejido productivo y de los centros del Sistema de Formación Profesional de la Comunidad Autónoma de Canarias, resulta necesario concretar la distribución horaria y la estructura modular de los Grados C y de sus correspondientes Grados B, como paso previo al dictado de las instrucciones necesarias para su efectiva puesta en funcionamiento. A tal efecto y de conformidad con los siguientes ANTECEDENTES DE HECHO
 Primero.- El 15 de abril de 2025 se publicó el Real Decreto 210/2025, de 18 de marzo, por el que se regulan aspectos específicos de los Grados A, B y C de Formación Profesional para las familias profesionales de Edificación y Obra Civil; Electricidad y Electrónica; Energía y Agua; e Industrias Extractivas.
 Segundo.- El artículo 25.1 del citado Real Decreto dispone que las administraciones competentes deberán determinar la duración de los Grados A, B y C vinculados a Grados D de los que tuvieran desarrollo autonómico, estableciendo la misma duración horaria para
 
@@ -165,9 +164,9 @@ Tercero.- El Real Decreto 210/2025, de 18 de marzo, por el que se regulan aspect
 Cuarto.- El [Real Decreto 69/2025](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD69_2025_desarrollan_elementos_integrantes_instrumentos_gestion_sistema.md), de 4 de febrero, por el que se desarrollan los elementos integrantes y los instrumentos de gestión del Sistema Nacional de Formación Profesional, y se modifica el Real Decreto 375/1999, de 5 de marzo, por el que se crea el Instituto Nacional de las Cualificaciones, establece en su artículo 12, relativo a la naturaleza del Catálogo Nacional de Ofertas de Formación Profesional, el marco estructural de dichas ofertas.
 
 En particular, el apartado 2 dispone la organización de las ofertas del Sistema de Formación Profesional como dimensión vertical definitoria, estructurada de forma escalonada en una serie ascendente de Grados. Esta ordenación es descriptiva de la amplitud de cada oferta formativa diseñada a partir del estándar de competencias profesionales de mayor nivel del Catálogo Nacional de Estándares de Competencias Profesionales. Así mismo, en el punto 5 del citado artículo establece que todas las ofertas de Formación Profesional tendrán carácter acreditable y acumulable, permitiendo progresar en itinerarios de formación conducentes a otros de mayor grado.
-Quinto.- El [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md), de 10 de junio, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, atribuye a la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial las competencias generales y específicas en materia de ordenación, implantación y desarrollo de las enseñanzas de formación profesional en el ámbito de la Comunidad Autónoma de Canarias.
-Sexto.- Mediante [Resolución de 30 de octubre de 2024](R30_10_2024_dictan_instrucciones_orientaciones_implantacion_desarrollo_grados.md), de la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial, se dictaron instrucciones y orientaciones para la implantación y desarrollo de los Grados D y E, a partir del curso escolar 2024/2025, estableciéndose, asimismo, la distribución horaria y modular de dichos currículos en el ámbito autonómico de la Comunidad Autónoma de Canarias.
-Séptimo.- Con fecha 27 de enero de 2026, se aprobó la Resolución de la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial, por la que se amplía y modifica la [Resolución de 30 de octubre de 2024](./R30_10_2024_dictan_instrucciones_orientaciones_implantacion_desarrollo_grados.md), que dicta instrucciones y orientaciones para la implantación y desarrollo de los Grados de Formación D y E, a partir del curso escolar 2024/2025, y establece la distribución horaria y modular de los currículos, en el ámbito de la Comunidad Autónoma de Canarias. En atención a lo anteriormente indicado, en ejercicio de las competencias atribuidas a la Viceconsejería de Formación Profesional y Cualificaciones Profesionales en el artículo 9 , apartado 2, del [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md), de 10 de junio, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, y el desempeño de las funciones previstas en los artículos 11 y 20.1 del [Decreto 212/1991](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md), de 11 de septiembre, de organización de los Departamentos de la Administración Autonómica de Canarias,
+Quinto.- El [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md), de 10 de junio, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, atribuye a la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial las competencias generales y específicas en materia de ordenación, implantación y desarrollo de las enseñanzas de formación profesional en el ámbito de la Comunidad Autónoma de Canarias.
+Sexto.- Mediante [Resolución de 30 de octubre de 2024](./R30_10_2024_dictan_instrucciones_orientaciones_implantacion_desarrollo_grados.md), de la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial, se dictaron instrucciones y orientaciones para la implantación y desarrollo de los Grados D y E, a partir del curso escolar 2024/2025, estableciéndose, asimismo, la distribución horaria y modular de dichos currículos en el ámbito autonómico de la Comunidad Autónoma de Canarias.
+Séptimo.- Con fecha 27 de enero de 2026, se aprobó la Resolución de la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial, por la que se amplía y modifica la [Resolución de 30 de octubre de 2024](./R30_10_2024_dictan_instrucciones_orientaciones_implantacion_desarrollo_grados.md), que dicta instrucciones y orientaciones para la implantación y desarrollo de los Grados de Formación D y E, a partir del curso escolar 2024/2025, y establece la distribución horaria y modular de los currículos, en el ámbito de la Comunidad Autónoma de Canarias. En atención a lo anteriormente indicado, en ejercicio de las competencias atribuidas a la Viceconsejería de Formación Profesional y Cualificaciones Profesionales en el artículo 9 , apartado 2, del [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md), de 10 de junio, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, y el desempeño de las funciones previstas en los artículos 11 y 20.1 del [Decreto 212/1991](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md), de 11 de septiembre, de organización de los Departamentos de la Administración Autonómica de Canarias,
 RESUELVO:
 Primero.- Aprobar la distribución horaria y la estructura modular de los Grados C (Certificados Profesionales) y sus correspondientes Grados B (Certificados de Competencia) de niveles 2 y 3 de la familia profesional de Edificación y Obra Civil, en los términos recogidos en el Anexo I de la presente Resolución.
 Segundo.- Aprobar la distribución horaria y la estructura modular de los Grados C (Certificados Profesionales) y sus correspondientes Grados B (Certificados de Competencia) de niveles 2 y 3 de la familia profesional de Electricidad y Electrónica, en los términos recogidos en el Anexo II de la presente Resolución.
@@ -379,71 +378,71 @@ Certificado profesional: Sondeos y trabajos geotécnicos.
 
 ### Relaciones Directas
 
-- **Desarrolla**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
-- **Fundamentado en**: [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
-- **Fundamentado en**: [**Resolucion BOC 32**](./R25_2_2026_niveles_ciclos_formativos_grado_medio_ciclos.md)
-- **Fundamentado en**: [**Resolucion BOC 33**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados.md)
-- **Fundamentado en**: [**Resolucion BOC 34**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_2.md)
-- **Fundamentado en**: [**Resolucion BOC 35**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_3.md)
-- **Fundamentado en**: [**Resolucion BOC 36**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_4.md)
-- **Fundamentado en**: [**Resolucion BOC 38**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_6.md)
-- **Fundamentado en**: [**Resolucion BOC 39**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_7.md)
-- **Fundamentado en**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
-- **Fundamentado en**: [**Resolucion BOC 44**](./R30_10_2024_dictan_instrucciones_orientaciones_implantacion_desarrollo_grados.md)
-- **Fundamentado en**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
-- **Fundamentado en**: [**BOE-A-2025-2039**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD69_2025_desarrollan_elementos_integrantes_instrumentos_gestion_sistema.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamento de**: [**Resolucion BOC 32**](./R25_2_2026_niveles_ciclos_formativos_grado_medio_ciclos.md)
-- **Fundamento de**: [**Resolucion BOC 33**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados.md)
-- **Fundamento de**: [**Resolucion BOC 34**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_2.md)
-- **Fundamento de**: [**Resolucion BOC 35**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_3.md)
-- **Fundamento de**: [**Resolucion BOC 36**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_4.md)
-- **Fundamento de**: [**Resolucion BOC 38**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_6.md)
-- **Fundamento de**: [**Resolucion BOC 39**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_7.md)
+- **Desarrolla**: **LO3_2022 Ley de Ordenacion e Integracion de la FP**
+- **Desarrolla**: **RD659_2023 Ordenacion General de la Formacion Profesional**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **Decreto BOC 212/1991**
+- **Fundamentado en**: **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **LO1_2018 Estatuto de Autonomia de Canarias**
+- **Fundamentado en**: **Resolucion BOC 32**
+- **Fundamentado en**: **Resolucion BOC 33**
+- **Fundamentado en**: **Resolucion BOC 34**
+- **Fundamentado en**: **Resolucion BOC 35**
+- **Fundamentado en**: **Resolucion BOC 36**
+- **Fundamentado en**: **Resolucion BOC 38**
+- **Fundamentado en**: **Resolucion BOC 39**
+- **Fundamentado en**: **Resolucion BOC 134**
+- **Fundamentado en**: **Resolucion BOC 44**
+- **Fundamentado en**: **Resolucion BOC 25**
+- **Fundamentado en**: **BOE-A-2025-2039**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamento de**: **Resolucion BOC 32**
+- **Fundamento de**: **Resolucion BOC 33**
+- **Fundamento de**: **Resolucion BOC 34**
+- **Fundamento de**: **Resolucion BOC 35**
+- **Fundamento de**: **Resolucion BOC 36**
+- **Fundamento de**: **Resolucion BOC 38**
+- **Fundamento de**: **Resolucion BOC 39**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
-- [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
-- [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
-- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- [**BOE-A-2025-2039**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD69_2025_desarrollan_elementos_integrantes_instrumentos_gestion_sistema.md)
-- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
-- [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- [**Resolucion BOC 33**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados.md)
-- [**Resolucion BOC 34**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_2.md)
-- [**Resolucion BOC 35**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_3.md)
-- [**Resolucion BOC 36**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_4.md)
-- [**Resolucion BOC 38**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_6.md)
-- [**Resolucion BOC 39**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_7.md)
-- [**Resolucion BOC 32**](./R25_2_2026_niveles_ciclos_formativos_grado_medio_ciclos.md)
-- [**Resolucion BOC 44**](./R30_10_2024_dictan_instrucciones_orientaciones_implantacion_desarrollo_grados.md)
-- [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **LO1_2018 Estatuto de Autonomia de Canarias**
+- **Resolucion BOC 25**
+- **Resolucion BOC 134**
+- **L39_2015 Procedimiento Administrativo Comun**
+- **BOE-A-2025-2039**
+- **LO3_2022 Ley de Ordenacion e Integracion de la FP**
+- **RD659_2023 Ordenacion General de la Formacion Profesional**
+- **Resolucion BOC 33**
+- **Resolucion BOC 34**
+- **Resolucion BOC 35**
+- **Resolucion BOC 36**
+- **Resolucion BOC 38**
+- **Resolucion BOC 39**
+- **Resolucion BOC 32**
+- **Resolucion BOC 44**
+- **Decreto BOC 212/1991**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 5, Art. 4, Art. 25)
-- **Desarrolla**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md) (Art. 5, Art. 4, Art. 25)
-- **Desarrolla**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md) (Art. 5, Art. 4, Art. 25)
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 5, Art. 4, Art. 25)
-- **Desarrolla**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md) (Art. 25, Art. 133, Art. 33, Art. 12)
-- **Desarrolla**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md) (Art. 25, Art. 133, Art. 33, Art. 12)
-- **Desarrolla**: [**BOE-A-2025-2039**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD69_2025_desarrollan_elementos_integrantes_instrumentos_gestion_sistema.md) (Art. 25, Art. 133, Art. 33, Art. 12)
+### Relaciones Directas
+- **Desarrolla**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- **Desarrolla**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
+- **Desarrolla**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- **Desarrolla**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Desarrolla**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- **Desarrolla**: [**BOE-A-2025-2039**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD69_2025_desarrollan_elementos_integrantes_instrumentos_gestion_sistema.md)
 - **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Modifica**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) (Art. 9, Art. 11, Art. 20)
-- **Modifica**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 9, Art. 11, Art. 20)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 121, Art. 122)
+- **Modifica**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- **Modifica**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - **Fundamentado en**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
 - **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
@@ -467,3 +466,42 @@ Certificado profesional: Sondeos y trabajos geotécnicos.
 - **Fundamento de**: [**Resolucion BOC 36**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_4.md)
 - **Fundamento de**: [**Resolucion BOC 38**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_6.md)
 - **Fundamento de**: [**Resolucion BOC 39**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_7.md)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Articulos**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- **Articulos**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- **Articulos**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
+- **Articulos**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Articulos**: [**BOE-A-2025-2039**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD69_2025_desarrollan_elementos_integrantes_instrumentos_gestion_sistema.md)
+- **Articulos**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- **Articulos**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- **Articulos**: [**Resolucion BOC 33**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados.md)
+- **Articulos**: [**Resolucion BOC 34**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_2.md)
+- **Articulos**: [**Resolucion BOC 35**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_3.md)
+- **Articulos**: [**Resolucion BOC 36**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_4.md)
+- **Articulos**: [**Resolucion BOC 38**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_6.md)
+- **Articulos**: [**Resolucion BOC 39**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_7.md)
+- **Articulos**: [**Resolucion BOC 32**](./R25_2_2026_niveles_ciclos_formativos_grado_medio_ciclos.md)
+- **Articulos**: [**Resolucion BOC 44**](./R30_10_2024_dictan_instrucciones_orientaciones_implantacion_desarrollo_grados.md)
+- **Articulos**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+
+### Fundamentos de Derecho
+- [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- [**Resolucion BOC 33**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados.md)
+- [**Resolucion BOC 34**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_2.md)
+- [**Resolucion BOC 35**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_3.md)
+- [**Resolucion BOC 36**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_4.md)
+- [**Resolucion BOC 38**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_6.md)
+- [**Resolucion BOC 39**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_7.md)
+- [**Resolucion BOC 32**](./R25_2_2026_niveles_ciclos_formativos_grado_medio_ciclos.md)
+- [**Resolucion BOC 44**](./R30_10_2024_dictan_instrucciones_orientaciones_implantacion_desarrollo_grados.md)
+- [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- [**BOE-A-2025-2039**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD69_2025_desarrollan_elementos_integrantes_instrumentos_gestion_sistema.md)
+

@@ -48,14 +48,6 @@ relaciones:
     - Art. 29
     disposiciones_destino:
     - D. Derogatoria y
-  - norma_id: norm-es-c-1978
-    seccion_origen: 'Sección 1. 1.20.1:'
-    articulos_destino:
-    - Art. 104
-    - Art. 27
-    - Art. 29
-    disposiciones_destino:
-    - D. Derogatoria y
   - norma_id: norm-es-ce-1978
   modifica:
   - norma_id: norm-es-lo-2-2006
@@ -70,41 +62,12 @@ relaciones:
     titulo_origen: Título I
     articulos_origen:
     - Art. 2
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I. Protección jurídica del profesor.
-    articulos_origen:
-    - Art. 8
-    articulos_destino:
-    - Art. 8
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I. Protección jurídica del profesor.
-    articulos_origen:
-    - Art. 8
-    articulos_destino:
-    - Art. 8
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I. Protección jurídica del profesor.
-    articulos_origen:
-    - Art. 8
-    articulos_destino:
-    - Art. 8
-  cita:
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título I
-    articulos_origen:
-    - Art. 3
-    articulos_destino:
-    - Art. 27
   fundamentado_en:
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-l-39-2015
   - norma_id: norm-es-l-40-2015
   - norma_id: norm-mad-d-29-2013
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
@@ -139,7 +102,7 @@ Hago saber que la Asamblea de Madrid ha aprobado la siguiente Ley, que yo, en no
 
 PREÁMBULO
 
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación señala en su artículo 104.1 que las Administraciones educativas están obligadas a velar para que el profesorado reciba el trato, la consideración y el respeto acordes con la importancia social de la tarea que tiene encomendada por la sociedad. En el punto 2 de ese mismo artículo, se establece que las Administraciones educativas prestarán una atención prioritaria a la mejora de las condiciones en que el profesorado realiza su trabajo y al estímulo de una creciente consideración y reconocimiento social de la función docente.
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación señala en su artículo 104.1 que las Administraciones educativas están obligadas a velar para que el profesorado reciba el trato, la consideración y el respeto acordes con la importancia social de la tarea que tiene encomendada por la sociedad. En el punto 2 de ese mismo artículo, se establece que las Administraciones educativas prestarán una atención prioritaria a la mejora de las condiciones en que el profesorado realiza su trabajo y al estímulo de una creciente consideración y reconocimiento social de la función docente.
 
 La filosofía de las leyes que han regido la educación en España desde la aprobación de la LOGSE y los cambios sociales acaecidos en las dos últimas décadas han traído consigo una crisis preocupante del conjunto de las instituciones educativas y del papel del profesor. Por un lado, la transmisión de conocimientos y saberes ha perdido su preeminencia como finalidad de la educación, enfrentando a los profesores a nuevas tareas alejadas de su misión esencial y de su auténtica vocación. Por otro lado, se han ido trasladando a los docentes responsabilidades que han de corresponder a la familia antes que a la propia institución escolar.
 
@@ -181,7 +144,7 @@ Subir
 
 #### Artículo 2. Ámbito de aplicación.
 
-La presente ley será de aplicación en los centros educativos de la Comunidad de Madrid, debidamente autorizados, que impartan alguna de las enseñanzas previstas en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+La presente ley será de aplicación en los centros educativos de la Comunidad de Madrid, debidamente autorizados, que impartan alguna de las enseñanzas previstas en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 Subir
 
@@ -267,7 +230,7 @@ Subir
 
 #### Artículo 8. Deber de colaboración.
 
-De acuerdo con la disposición adicional vigésima tercera de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, los centros podrán recabar de los padres o representantes legales, o en su caso de las instituciones públicas competentes, la colaboración necesaria para la aplicación de las normas que garanticen la convivencia en los centros educativos en relación con la información sobre las circunstancias personales, familiares o sociales que concurran en los alumnos.
+De acuerdo con la disposición adicional vigésima tercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, los centros podrán recabar de los padres o representantes legales, o en su caso de las instituciones públicas competentes, la colaboración necesaria para la aplicación de las normas que garanticen la convivencia en los centros educativos en relación con la información sobre las circunstancias personales, familiares o sociales que concurran en los alumnos.
 
 Subir
 
@@ -368,3 +331,26 @@ Por tanto, ordeno a todos los ciudadanos a los que sea de aplicación esta Ley q
 Madrid, 15 de junio de 2010.–La Presidenta de la Comunidad de Madrid, Esperanza Aguirre Gil de Biedma.
 
 Subir
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Desarrolla**: [**CE_1978 Constitucion Espanola**](../../../estatal/01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Fundamentado en**: [**D29_2013 Libertad Eleccion Centro Escolar Madrid**](../05_alumnado_y_servicios_escolares/D29_2013_libertad_eleccion_centro_escolar_madrid.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

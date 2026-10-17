@@ -1,39 +1,38 @@
 ---
 id: norm-val-r-2025-09-17-pla-general-inspeccio
-codigo_sintetizado: "R17_09_2025 Pla General Actuacio Inspeccio Educacio"
-titulo: "Resolució de 17 de setembre de 2025, de la Direcció General de Centres Docents, per la qual s'aprova el Pla General d'Actuació de la Inspecció d'Educació per al curs 2025-2026 a la Comunitat Valenciana."
-jurisdiccion: "Comunitat Valenciana"
-ambito: "Autonómico"
-organo_emisor: "Direcció General de Centres Docents"
-tipo_disposicion: "Resolución"
-numero_disposicion: "s/n"
-fecha_disposicion: "2025-09-17"
-fecha_publicacion: "2025-09-23"
-boletin: "DOGV"
-numero_boletin: "10203"
-estado: "Vigente"
-redaccion: "oficial"
-fuente_oficial: "https://dogv.gva.es/es/resultat-dogv?signatura=2025/10203"
-
+codigo_sintetizado: R17_09_2025 Pla General Actuacio Inspeccio Educacio
+titulo: Resolució de 17 de setembre de 2025, de la Direcció General de Centres Docents,
+  per la qual s'aprova el Pla General d'Actuació de la Inspecció d'Educació per al
+  curs 2025-2026 a la Comunitat Valenciana.
+jurisdiccion: Comunitat Valenciana
+ambito: Autonómico
+organo_emisor: Direcció General de Centres Docents
+tipo_disposicion: Resolución
+numero_disposicion: s/n
+fecha_disposicion: '2025-09-17'
+fecha_publicacion: '2025-09-23'
+boletin: DOGV
+numero_boletin: '10203'
+estado: Vigente
+redaccion: oficial
+fuente_oficial: https://dogv.gva.es/es/resultat-dogv?signatura=2025/10203
 clasificacion:
-  categoria_canonica: "04_organizacion_escolar_y_funcionamiento"
-  subcategoria: "Inspección educativa"
-
+  categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+  subcategoria: Inspección educativa
 tags:
-  - inspeccion-educativa
-  - pga-inspeccion
-  - supervision
-  - avaluacio-docent
-  - comunitat-valenciana
-
+- inspeccion-educativa
+- pga-inspeccion
+- supervision
+- avaluacio-docent
+- comunitat-valenciana
 relaciones:
   desarrolla:
-    - norma_id: "norm-es-lo-2-2006"
+  - norma_id: norm-es-lo-2-2006
   fundamentado_en:
-    - norma_id: "norm-val-d-252-2019"
-    - norma_id: "norm-val-d-253-2019"
+  - norma_id: norm-val-d-252-2019
+  - norma_id: norm-val-d-253-2019
+fundamentos_derecho: []
 ---
-
 # Resolució de 17 de setembre de 2025, de la Direcció General de Centres Docents, per la qual s'aprova el Pla General d'Actuació de la Inspecció d'Educació per al curs 2025-2026 a la Comunitat Valenciana.
 
 ## Preàmbul
@@ -65,3 +64,13 @@ La Inspecció d'Educació centrarà les seues intervencions ordinàries i espec�
 ## Disposició final única. Difusió i aplicabilitat
 
 La present resolució es publicarà en el Diari Oficial de la Generalitat Valenciana (DOGV) i entrarà en vigor el mateix dia de la seua publicació.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**D252_2019 Organizacion Funcionamiento Secundaria Bachillerato FP**](../02_gestion_y_administracion_centros/D252_2019_organizacion_funcionamiento_centros_secundaria_bachillerato_fp.md)
+- **Fundamentado en**: [**D253_2019 Organizacion Funcionamiento Infantil Primaria**](../02_gestion_y_administracion_centros/D253_2019_organizacion_funcionamiento_centros_infantil_primaria.md)
+

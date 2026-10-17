@@ -27,17 +27,18 @@ tags:
 - supervision_docente
 - madrid
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-l12-1999-creacion-consejo-escolar-comunidad-madrid
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-mad-d61-2019-organizacion-estructura-funcionamiento-inspeccion-educativa-madrid
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-rdl-5-2015
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+- norma_id: norm-mad-d120-2017
+relaciones: {}
 ---
-# Orden 732/2021, de 24 de marzo, de la Consejería de Educación y Juventud, por la que se desarrolla el [Decreto 61/2019](./D61_2019_organizacion_estructura_funcionamiento_inspeccion_educativa_madrid.md), de 9 de julio, del Consejo de Gobierno, por el que se regula la organización, estructura y funcionamiento de la Inspección Educativa de la Comunidad de Madrid
+# Orden 732/2021, de 24 de marzo, de la Consejería de Educación y Juventud, por la que se desarrolla el Decreto 61/2019, de 9 de julio, del Consejo de Gobierno, por el que se regula la organización, estructura y funcionamiento de la Inspección Educativa de la Comunidad de Madrid
 
 ## Preámbulo
 
@@ -481,7 +482,7 @@ Inspección Educativa.
 El plazo para la elevación de un informe solicitado por un órgano competente de
 la Administración educativa será con carácter general de diez días, según se establece en el
 
-#### Artículo 80. 2 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común,
+#### Artículo 80. 2 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común,
 
 BOCM-20210407-20
 BOCM
@@ -955,7 +956,7 @@ tuación de la Inspección Educativa.
 
 #### Artículo 37. Perfil profesional del inspector de educación
 
-Según se establece en el artículo 154.2 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de
+Según se establece en el artículo 154.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de
 Educación, el perfil profesional del inspector de educación se entenderá en función de la
 experiencia profesional y de la formación.
 
@@ -1105,7 +1106,7 @@ La Subdirección General de Inspección Educativa está adscrita jerárquicament
 la Viceconsejería de Organización Educativa o al órgano que en cada momento sea compe-
 tente en materia de inspección educativa y tendrá, además de las funciones recogidas en el
 
-#### Artículo 8. del [Decreto 61/2019](./D61_2019_organizacion_estructura_funcionamiento_inspeccion_educativa_madrid.md), las siguientes:
+#### Artículo 8. del Decreto 61/2019, las siguientes:
 
 a)
 Efectuar el seguimiento y la coordinación de las actuaciones de las Inspecciones
@@ -1363,7 +1364,7 @@ c)
 En los casos en que las necesidades del servicio así lo aconsejen, los centros de Edu-
 cación Especial, los Equipos de Orientación Educativa y Psicopedagógica, y aque-
 llos centros en los que se impartan únicamente las enseñanzas de personas adultas
-o de régimen especial definidas en el artículo 3.6 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3
+o de régimen especial definidas en el artículo 3.6 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3
 de mayo, de Educación, podrán conformar lotes específicos, aun cuando pertenez-
 can a distritos diferentes.
 d)
@@ -1606,7 +1607,7 @@ que tengan derecho.
 2.
 Las actividades integradas en los planes de formación y de actualización profesio-
 nal de los inspectores de educación, de acuerdo con la Disposición Adicional Primera del
-Decreto 120/2017, de 3 de octubre, del Consejo de Gobierno, por el que se regula la forma-
+[Decreto 120/2017](../08_personal_docente/D120_2017_formacion_permanente_dedicacion_innovacion_personal_docente_madrid.md), de 3 de octubre, del Consejo de Gobierno, por el que se regula la forma-
 ción permanente, la dedicación y la innovación del personal docente no universitario de la
 
 BOCM-20210407-20
@@ -1779,3 +1780,19 @@ Madrid, a 24 de marzo de 2021.
 El Consejero de Educación y Juventud,
 ENRIQUE OSSORIO CRESPO
 (03/11.038/21)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**Ley De Creacion Del Consejo Escolar De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L12_1999_creacion_consejo_escolar_comunidad_madrid.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [**Reglamento Organico De La Inspeccion Educativa De La Comunidad De Madrid**](./D61_2019_organizacion_estructura_funcionamiento_inspeccion_educativa_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**D120_2017 Formacion Permanente Dedicacion e Innovacion del Personal Docente Madrid**](../08_personal_docente/D120_2017_formacion_permanente_dedicacion_innovacion_personal_docente_madrid.md)
+

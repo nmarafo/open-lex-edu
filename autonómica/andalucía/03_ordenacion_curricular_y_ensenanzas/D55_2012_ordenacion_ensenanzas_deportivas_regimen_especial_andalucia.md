@@ -34,13 +34,16 @@ relaciones:
 fundamentos_derecho:
 - norma_id: norm-and-l12-2007-promocion-igualdad-genero-andalucia
 - norma_id: norm-and-l17-2007
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2007-19326
 - norma_id: norm-es-2002-4371
 - norma_id: norm-es-2010-12201
+categoria: 03_ordenacion_curricular_y_ensenanzas
+fecha_promulgacion: '2012-03-20'
+comunidad_autonoma: Andalucía
 ---
+
 # Decreto 55/2012, de 6 de marzo, por el que se establece la ordenación general de las enseñanzas deportivas de régimen especial en Andalucía.
 
 ## Preámbulo
@@ -57,7 +60,7 @@ de la Constitución, a tenor del cual corresponde al Estado dic-
 tar las normas básicas para el desarrollo del artículo 27 del 
 texto constitucional, a fin de garantizar el cumplimiento de las 
 obligaciones de los poderes públicos en esta materia.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, 
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, 
 en su artículo 3.6, establece que las enseñanzas deportivas 
 tendrán la consideración de enseñanzas de régimen especial. 
 Asimismo, dispone en su artículo 6.2 que el Gobierno fijará, 
@@ -75,7 +78,7 @@ lo VIII del Título II de dicha ley.
 El [Real Decreto 1363/2007](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, por el que 
 se establece la ordenación general de las enseñanzas deporti-
 vas de régimen especial, desarrolla el Capítulo VIII del Título I 
-de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, antes mencionada. 
+de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, antes mencionada. 
 Mediante este desarrollo, se otorga a estas enseñanzas un 
 tratamiento análogo al resto de las enseñanzas del sistema 
 educativo, garantizando los niveles de calidad y homogenei-
@@ -222,7 +225,7 @@ de enseñanza deportiva que componen el currículo de cada
 título serán regulados por Orden de la persona titular de la 
 Consejería competente en materia de educación.
 2. El currículo se establecerá de acuerdo con el artícu-
-lo 6 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, con el Real 
+lo 6 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, con el Real 
 Decreto 1363/2007, de 24 de octubre, por el que se establece 
 la ordenación general de las enseñanzas deportivas de régi-
 men especial, y con la normativa básica estatal que regule el 
@@ -264,9 +267,9 @@ Organización de las enseñanzas y de la oferta
 #### Artículo 7. Organización de las enseñanzas.
 1. Las enseñanzas deportivas se estructurarán en dos 
 grados: grado medio y grado superior, a tenor de lo dispuesto 
-en el artículo 64.1 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+en el artículo 64.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 2. De acuerdo con lo dispuesto en el artículo 3 de la ci-
-tada [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, las enseñanzas 
+tada [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, las enseñanzas 
 deportivas de grado medio y de grado superior forman parte 
 de la educación secundaria postobligatoria y de la educación 
 superior, respectivamente.
@@ -643,7 +646,7 @@ modalidad deportiva.
 de rendimiento de Andalucía o equivalentes a las enseñanzas 
 deportivas. 
 1. De acuerdo con lo previsto en los artículos 67 y 85 de 
-la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, en el artículo 53 de 
+la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, en el artículo 53 de 
 la Ley 10/1990, de 15 de octubre, del Deporte, y en el Real 
 Decreto 971/2007, de 13 de julio, sobre deportistas de alto ni-
 vel y de alto rendimiento, así como en los artículos 34 y 35 de 
@@ -985,7 +988,7 @@ por lo establecido en los artículos 31 y 32 del Real Decreto
 de Educación y Ciencia, de 23 de junio de 2003, por la que 
 se establecen las pruebas de madurez correspondientes a las 
 formaciones deportivas del periodo transitorio, reguladas por 
-el [Real Decreto 1913/1997](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre, por el que se 
+el Real Decreto 1913/1997, de 19 de diciembre, por el que se 
 configuran como enseñanzas de régimen especial las condu-
 centes a la obtención de titulaciones de técnicos deportivos, 
 se aprueban las directrices generales de los títulos y de las co-
@@ -993,13 +996,13 @@ rrespondientes enseñanzas mínimas, para las personas aspi-
 rantes que no cumplan los requisitos académicos establecidos 
 para el acceso, o norma que la sustituya.
 ### Disposición transitoria segunda. Vigencia de las enseñan-
-zas establecidas al amparo del [Real Decreto 1913/1997](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 
+zas establecidas al amparo del Real Decreto 1913/1997, de 
 19 de diciembre.
 Hasta que se creen los nuevos títulos y enseñanzas en las 
 modalidades y especialidades de atletismo, baloncesto, balon-
 mano, deportes de montaña y escalada, deportes de invierno 
 y fútbol, que fueron establecidos al amparo de lo recogido en 
-el [Real Decreto 1913/1997](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre, se estará a lo 
+el Real Decreto 1913/1997, de 19 de diciembre, se estará a lo 
 dispuesto en los Reales Decretos que crearon los respectivos 
 títulos y enseñanzas mínimas, en los Decretos que estable-
 cieron los currículos, los requisitos y las pruebas de acceso a 
@@ -1078,7 +1081,17 @@ Presidente de la Junta de Andalucía
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)**](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
-- **Desarrolla**: [**LO2_2006 Ley Orgánica de Educación**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 
+### Fundamentos de Derecho
+- [Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía.](../01_marco_normativo_general_y_organico/L12_2007_promocion_igualdad_genero_andalucia.md)
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2007-19326**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md)
+- [**BOE-A-2002-4371**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

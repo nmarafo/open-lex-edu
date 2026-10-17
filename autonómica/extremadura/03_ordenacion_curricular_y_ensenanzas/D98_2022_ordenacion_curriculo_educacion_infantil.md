@@ -23,18 +23,13 @@ tags:
 - currículo
 - LOMLOE
 - Educación Infantil
-relaciones:
-  desarrolla:
-  - norma_id: norm-es-lo2-2006
-    titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-    descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos
-      de la etapa
+relaciones: {}
 fundamentos_derecho:
-- norma_id: norm-es-lo2-2006
-  titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-  descripcion: Marco orgánico estatal de las enseñanzas mínimas
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-rd-95-2022
+- norma_id: norm-ext-d-128-2021
+- norma_id: norm-ext-l-4-2011
 ---
-
 # Decreto 98/2022, de 20 de julio, por el que se establecen la ordenación y el currículo de la Educación Infantil para la Comunidad Autónoma de Extremadura
 
 DECRETO 98/2022, DE 20 DE JULIO, POR EL QUE SE ESTABLECEN LA
@@ -122,7 +117,7 @@ garantizar la validez de los títulos correspondientes, atribuye al Gobierno, pr
 consulta a las Comunidades Autónomas, la competencia para fijar los aspectos básicos
 del currículo, que constituyen las enseñanzas mínimas.
 En consecuencia, se fija por el Gobierno la ordenación y enseñanzas mínimas
-correspondientes a la Educación Infantil mediante el Real Decreto 95/2022, de 1 de
+correspondientes a la Educación Infantil mediante el [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1 de
 febrero, por el que se establece la ordenación y las enseñanzas mínimas de la
 Educación Infantil.
 En este nuevo marco normativo, la Educación Infantil es entendida como una etapa
@@ -130,7 +125,7 @@ educativa única, con identidad propia, organizada en dos ciclos que responden a
 a una misma intencionalidad educativa. Partiendo de esta visión de conjunto, y
 recogiendo el mandato del artículo 14.7, que por primera vez encomienda al Gobierno,
 en colaboración con las Comunidades Autónomas, la definición de los contenidos
-educativos del currículo del primer ciclo, el Real Decreto 95/2022, de 1 de febrero,
+educativos del currículo del primer ciclo, el [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1 de febrero,
 define, en primer lugar, los objetivos, fines y principios generales y pedagógicos del
 conjunto de la etapa, así como las competencias clave cuyo desarrollo deberá iniciarse
 desde el comienzo mismo de la escolarización. Además, se recogen para cada área las
@@ -141,7 +136,7 @@ Corresponde a la Comunidad Autónoma establecer el currículo correspondiente pa
 lo que se promulga el presente decreto. Finalmente, corresponderá a los propios centros
 desarrollar y completar, en su caso, el currículo de las diferentes etapas y ciclos en el
 uso de su autonomía.
-El presente decreto, y de conformidad con la Ley 4/2011, de 7 de marzo, de educación
+El presente decreto, y de conformidad con la [Ley 4/2011](../01_marco_normativo_general_y_organico/L4_2011_educacion_extremadura.md), de 7 de marzo, de educación
 de Extremadura, concreta y fija para nuestra comunidad los elementos constitutivos del
 nuevo currículo (competencias específicas, saberes básicos, criterios de evaluación).
 En el currículo de cada área de la etapa, establecido en el anexo II, además de este
@@ -240,7 +235,7 @@ DISPONGO:
 
 1. El objeto del presente decreto es establecer el currículo y la ordenación para la etapa
 de Educación Infantil, de acuerdo con lo dispuesto en el artículo 6 de la Ley Orgánica
-2/2006, de 3 de mayo, de Educación y el Real Decreto 95/2022, de 1 de febrero, por el
+2/2006, de 3 de mayo, de Educación y el [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1 de febrero, por el
 que se establece la ordenación y las enseñanzas mínimas de la Educación Infantil.
 2. Este decreto será de aplicación en todos los centros docentes que impartan
 enseñanzas de Educación Infantil en la Comunidad Autónoma de Extremadura.
@@ -624,8 +619,8 @@ establezca la Consejería competente en materia de educación.
 ## Disposición adicional primera. Enseñanzas de religión.
 
 1. Las enseñanzas de religión se incluirán en la Educación Infantil de acuerdo con lo
-establecido en la disposición adicional segunda de la Ley Orgánica 2/2006, de 3 de
-mayo, de Educación y la disposición adicional primera del Real Decreto 95/2022, de 1
+establecido en la disposición adicional segunda de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de
+mayo, de Educación y la disposición adicional primera del [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1
 de febrero, por el que se establece la ordenación y las enseñanzas mínimas de la
 Educación Infantil.
 2. La Consejería competente en materia de educación establecerá el procedimiento que
@@ -661,7 +656,7 @@ se procurará que a lo largo de la etapa el alumnado desarrolle de manera equili
 su competencia en las distintas lenguas.
 2. Los centros sostenidos con fondos públicos que impartan una parte de las áreas del
 currículo en lenguas extranjeras aplicarán, en todo caso, los criterios para la admisión
-del alumnado establecidos en el Decreto 128/2021, de 17 de noviembre, por el que se
+del alumnado establecidos en el [Decreto 128/2021](../05_alumnado_y_servicios_escolares/D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17 de noviembre, por el que se
 regula la admisión del alumnado de Educación Infantil, Educación Primaria, Educación
 Secundaria Obligatoria y Bachillerato en centros docentes sostenidos con fondos
 públicos en la Comunidad Autónoma de Extremadura.
@@ -671,7 +666,7 @@ públicos en la Comunidad Autónoma de Extremadura.
 currículo de Educación Infantil para la Comunidad Autónoma de Extremadura, la Orden
 de 16 de mayo de 2008, por la que se establecen determinados aspectos relativos a la
 ordenación e implantación de las enseñanzas de Educación Infantil, reguladas por la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación Infantil y la Orden de 27 de febrero
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación Infantil y la Orden de 27 de febrero
 de 2009, por la que se regula la evaluación del alumnado en la Educación Infantil.
 2. Asimismo, quedan derogadas las disposiciones de igual o inferior rango en cuanto se
 opongan a lo establecido en el presente decreto.
@@ -701,7 +696,7 @@ La etapa de Educación Infantil supone el inicio del proceso de adquisición de 
 competencias clave para el aprendizaje permanente que aparecen recogidas en la
 Recomendación del Consejo de la Unión Europea de 22 de mayo de 2018. El real
 decreto, estas competencias clave han sido adaptadas al contexto escolar, así como a
-los principios y fines del sistema educativo establecidos en la Ley Orgánica 2/2006, de
+los principios y fines del sistema educativo establecidos en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de
 3 de mayo, de Educación. Dichas competencias son las siguientes:
 – Competencia en comunicación lingüística.
 – Competencia plurilingüe.
@@ -736,7 +731,7 @@ sus tres dimensiones –la cognitiva o conocimientos, la instrumental o destreza
 actitudinal o actitudes– se integran en acciones concretas para resolver de manera
 eficaz una tarea significativa y contextualizada orientada al desarrollo integral de niños
 y niñas, respondiendo así al objetivo establecido para la etapa en la Ley Orgánica
-3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de
+3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de
 mayo, de Educación.
 
 Con este mismo objetivo, entre las competencias se han incorporado destrezas
@@ -4174,3 +4169,14 @@ producciones del alumnado. Además, la evaluación de la enseñanza permite la m
 de los procesos educativos a partir de la reflexión individual y colaborativa de los
 profesionales de la educación en relación con el diseño, el desarrollo y los resultados
 del aprendizaje.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**RD95_2022 Ensenanzas Minimas de Educacion Infantil**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md)
+- [**D128_2021 Admision del Alumnado**](../05_alumnado_y_servicios_escolares/D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md)
+- [**L4_2011 Ley de Educacion de Extremadura**](../01_marco_normativo_general_y_organico/L4_2011_educacion_extremadura.md)
+

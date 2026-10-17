@@ -31,28 +31,31 @@ tags:
 - andalucia
 relaciones:
   fundamentado_en:
-  - norm-es-lo-1-2004
-  - norm-es-lo-2-2006
-  - norm-and-l17-2007
-  - norm-es-lo-8-2021
+  - norma_id: norm-es-lo-1-2004
+  - norma_id: norm-es-lo-2-2006
+  - norma_id: norm-and-l17-2007
+  - norma_id: norm-es-lo-8-2021
 fundamentos_derecho:
 - norma_id: norm-and-d-194-2026
 - norma_id: norm-and-l17-2007
 - norma_id: norm-and-res-2026-09-01-mas-equidad
 - norma_id: norm-and-res-2026-09-01-bienestar-emocional
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-es-l-40-2015
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-l-40-2015
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+categoria: 07_convivencia_bienestar_y_protocolos
+fecha_promulgacion: '2026-09-01'
+comunidad_autonoma: Andalucía
 ---
-# [Resolución de 1 de septiembre de 2026](../06_atencion_diversidad_y_orientacion/R1_9_2026_organizacion_funcionamiento_programa_mas_equidad_2026_2027.md) de la Dirección General de Inclusión, Convivencia y Participación Educativa de convocatoria para la realización de medidas y actuaciones para la prevención de la violencia de género en el ámbito educativo durante el curso 2026/2027.
+
+# Resolución de 1 de septiembre de 2026 de la Dirección General de Inclusión, Convivencia y Participación Educativa de convocatoria para la realización de medidas y actuaciones para la prevención de la violencia de género en el ámbito educativo durante el curso 2026/2027.
 
 ## Preámbulo
 
 h
-[RESOLUCIÓN DE 1 DE SEPTIEMBRE DE 2026](../06_atencion_diversidad_y_orientacion/R1_9_2026_organizacion_funcionamiento_programa_mas_equidad_2026_2027.md) DE LA DIRECCIÓN GENERAL DE INCLUSIÓN, CONVIVENCIA Y 
+[RESOLUCIÓN DE 1 DE SEPTIEMBRE DE 2026](./R1_9_2026_organizacion_funcionamiento_programa_bienestar_emocional_2026_2027.md) DE LA DIRECCIÓN GENERAL DE INCLUSIÓN, CONVIVENCIA Y 
 PARTICIPACIÓN EDUCATIVA DE CONVOCATORIA PARA LA REALIZACIÓN DE MEDIDAS Y ACTUACIONES PARA 
 LA PREVENCIÓN DE LA VIOLENCIA DE GÉNERO EN EL ÁMBITO EDUCATIVO DURANTE EL CURSO 2026/2027.
 La violencia de género es uno de los problemas más graves y complejos que afronta nuestra sociedad. Es un 
@@ -74,7 +77,7 @@ en su entorno y en su día a día, la que debe implicarse para lograr su erradic
 papel clave e indispensable que desempeñan los centros docentes, por ser contextos privilegiados para 
 fomentar valores igualitarios, libres de prejuicios y de estereotipos sexistas y para proporcionar modelos de 
 relación desde la igualdad, el respeto y el rechazo a cualquier tipo de violencia.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, establece en su artículo 1, como uno de los principios de 
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece en su artículo 1, como uno de los principios de 
 la educación, “el desarrollo de los valores en la escuela que fomenten la igualdad efectiva entre hombres y 
 mujeres, así como la prevención de la violencia de género”.
 La [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de diciembre, de Educación de Andalucía recoge, entre sus principios, la promoción de 
@@ -422,8 +425,19 @@ PÁG. 6/6
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**LO1_2004 Medidas de Protección Integral contra la Violencia de Género**](../../../estatal/01_marco_normativo_general_y_organico/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
-- **Fundamentado en**: [**LO2_2006 Ley Orgánica de Educación**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)**](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
-- **Fundamentado en**: [**LO8_2021 Protección Integral a la Infancia y Adolescencia frente a la Violencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_violencia.md)
+### Relaciones Directas
+- **Fundamentado en**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- **Fundamentado en**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+
+### Fundamentos de Derecho
+- [**D194_2026 Estructura Organica Consejeria Educacion Andalucia**](../01_marco_normativo_general_y_organico/D194_2026_estructura_organica_consejeria_educacion_andalucia.md)
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [**R1_9_2026 Organizacion Funcionamiento Programa Mas Equidad Andalucia 2026-2027**](../06_atencion_diversidad_y_orientacion/R1_9_2026_organizacion_funcionamiento_programa_mas_equidad_2026_2027.md)
+- [**R1_9_2026 Organizacion Funcionamiento Programa Bienestar Emocional Andalucia 2026-2027**](./R1_9_2026_organizacion_funcionamiento_programa_bienestar_emocional_2026_2027.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

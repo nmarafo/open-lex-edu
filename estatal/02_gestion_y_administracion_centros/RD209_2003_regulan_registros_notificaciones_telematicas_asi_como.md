@@ -25,9 +25,6 @@ tags:
 relaciones:
   cita:
   - norma_id: norm-es-1999-23750
-  - norma_id: norm-es-1999-23750
-    articulos_origen:
-    - Art. 2
   fundamentado_en:
   - norma_id: norm-es-1999-23750
     articulos_origen:
@@ -36,7 +33,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-l-39-2015
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-1999-23750
 fundamentos_derecho:
 - norma_id: norm-es-1999-23750
@@ -57,7 +53,7 @@ Para alcanzar los objetivos de las modificaciones anteriormente señaladas, resu
 
 En este sentido, resulta fundamental tener en cuenta las ventajas que desde el punto de vista de la gestión administrativa representa la presentación telemática de las solicitudes y demás documentación exigible. Ello permitiría agilizar los trámites administrativos y reducir los plazos de resolución y notificación.
 
-Es importante resaltar que el uso de los medios y técnicas telemáticas se hará de acuerdo con lo dispuesto en la [Ley Orgánica 15/1999](LO15_1999_proteccion_datos_caracter_personal.md), de 13 de diciembre, de Protección de Datos de Carácter Personal. Por otro lado, se ha buscado en todo momento la garantía de la autenticidad, integridad, confidencialidad, disponibilidad y conservación de los documentos regulados en el presente real decreto.
+Es importante resaltar que el uso de los medios y técnicas telemáticas se hará de acuerdo con lo dispuesto en la [Ley Orgánica 15/1999](./LO15_1999_proteccion_datos_caracter_personal.md), de 13 de diciembre, de Protección de Datos de Carácter Personal. Por otro lado, se ha buscado en todo momento la garantía de la autenticidad, integridad, confidencialidad, disponibilidad y conservación de los documentos regulados en el presente real decreto.
 
 El real decreto se estructura en tres artículos, tres disposiciones adicionales, una disposición transitoria, una disposición derogatoria y dos disposiciones finales.
 
@@ -307,20 +303,25 @@ MARIANO RAJOY BREY
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-1999-23750**](./LO15_1999_proteccion_datos_caracter_personal.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Fundamentado en**: **BOE-A-1999-23750**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
 
 ### Fundamentos de Derecho
 
-- [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- [**BOE-A-1999-23750**](./LO15_1999_proteccion_datos_caracter_personal.md)
+- **L39_2015 Procedimiento Administrativo Comun**
+- **BOE-A-1999-23750**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**BOE-A-1999-23750**](./LO15_1999_proteccion_datos_caracter_personal.md) desde *(Art. 1)*
+### Relaciones Directas
+- **Cita**: [**BOE-A-1999-23750**](./LO15_1999_proteccion_datos_caracter_personal.md)
+- **Fundamentado en**: [**BOE-A-1999-23750**](./LO15_1999_proteccion_datos_caracter_personal.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Cita a**: [**BOE-A-1999-23750**](./LO15_1999_proteccion_datos_caracter_personal.md)
-- **Cita a**: [**BOE-A-1999-23750**](./LO15_1999_proteccion_datos_caracter_personal.md) desde *(Art. 2)*
+- **Fundamentos derecho**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Articulos**: [**BOE-A-1999-23750**](./LO15_1999_proteccion_datos_caracter_personal.md)
+
+### Fundamentos de Derecho
+- [**BOE-A-1999-23750**](./LO15_1999_proteccion_datos_caracter_personal.md)
+

@@ -40,402 +40,7 @@ relaciones:
   - norma_id: norm-es-2010-12201
     articulos_destino:
     - Art. 3
-  - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-2002-12018
-  - norma_id: norm-es-2021-20113
-  - norma_id: norm-es-2010-12201
-  - norma_id: norm-es-lo-2-2006
-    capitulo_destino: Capítulo VIII
-  - norma_id: norm-es-2021-20113
-    capitulo_destino: Capítulo VIII
-  - norma_id: norm-es-2002-4371
-    capitulo_destino: Capítulo VIII
-  - norma_id: norm-es-2010-12201
-    capitulo_destino: Capítulo VIII
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo I. Finalidad, objetivos y principios de las enseñanzas
-      deportivas artículo 1 Finalidad. Conforme a lo previsto en el artículo 63.1
-      de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, de Educación, las enseñanzas deportivas tienen como finalidad
-      preparar a los alumnos para la actividad profesional en el sistema deportivo
-      en relación con una modalidad o especialidad deportiva, y facilitar la adaptación
-      de los técnicos formados a la evolución del mundo laboral y deportivo y a la
-      ciudadanía activa.
-    capitulo_destino: Capítulo I
-    articulos_destino:
-    - Art. 1
-    - Art. 63
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo I. Finalidad, objetivos y principios de las enseñanzas
-      deportivas artículo 1 Finalidad. Conforme a lo previsto en el artículo 63.1
-      de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, de Educación, las enseñanzas deportivas tienen como finalidad
-      preparar a los alumnos para la actividad profesional en el sistema deportivo
-      en relación con una modalidad o especialidad deportiva, y facilitar la adaptación
-      de los técnicos formados a la evolución del mundo laboral y deportivo y a la
-      ciudadanía activa.
-    capitulo_destino: Capítulo I
-    articulos_destino:
-    - Art. 1
-    - Art. 63
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo I. Finalidad, objetivos y principios de las enseñanzas
-      deportivas artículo 1 Finalidad. Conforme a lo previsto en el artículo 63.1
-      de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, de Educación, las enseñanzas deportivas tienen como finalidad
-      preparar a los alumnos para la actividad profesional en el sistema deportivo
-      en relación con una modalidad o especialidad deportiva, y facilitar la adaptación
-      de los técnicos formados a la evolución del mundo laboral y deportivo y a la
-      ciudadanía activa.
-    capitulo_destino: Capítulo I
-    articulos_destino:
-    - Art. 1
-    - Art. 63
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo I. Finalidad, objetivos y principios de las enseñanzas
-      deportivas artículo 1 Finalidad. Conforme a lo previsto en el artículo 63.1
-      de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, de Educación, las enseñanzas deportivas tienen como finalidad
-      preparar a los alumnos para la actividad profesional en el sistema deportivo
-      en relación con una modalidad o especialidad deportiva, y facilitar la adaptación
-      de los técnicos formados a la evolución del mundo laboral y deportivo y a la
-      ciudadanía activa.
-    articulos_origen:
-    - Art. 2
-    articulos_destino:
-    - Art. 63
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo I. Finalidad, objetivos y principios de las enseñanzas
-      deportivas artículo 1 Finalidad. Conforme a lo previsto en el artículo 63.1
-      de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, de Educación, las enseñanzas deportivas tienen como finalidad
-      preparar a los alumnos para la actividad profesional en el sistema deportivo
-      en relación con una modalidad o especialidad deportiva, y facilitar la adaptación
-      de los técnicos formados a la evolución del mundo laboral y deportivo y a la
-      ciudadanía activa.
-    articulos_origen:
-    - Art. 2
-    articulos_destino:
-    - Art. 63
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo I. Finalidad, objetivos y principios de las enseñanzas
-      deportivas artículo 1 Finalidad. Conforme a lo previsto en el artículo 63.1
-      de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, de Educación, las enseñanzas deportivas tienen como finalidad
-      preparar a los alumnos para la actividad profesional en el sistema deportivo
-      en relación con una modalidad o especialidad deportiva, y facilitar la adaptación
-      de los técnicos formados a la evolución del mundo laboral y deportivo y a la
-      ciudadanía activa.
-    articulos_origen:
-    - Art. 2
-    articulos_destino:
-    - Art. 63
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo I. Finalidad, objetivos y principios de las enseñanzas
-      deportivas artículo 1 Finalidad. Conforme a lo previsto en el artículo 63.1
-      de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, de Educación, las enseñanzas deportivas tienen como finalidad
-      preparar a los alumnos para la actividad profesional en el sistema deportivo
-      en relación con una modalidad o especialidad deportiva, y facilitar la adaptación
-      de los técnicos formados a la evolución del mundo laboral y deportivo y a la
-      ciudadanía activa.
-    articulos_origen:
-    - Art. 3
-    articulos_destino:
-    - Art. 3
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo I. Finalidad, objetivos y principios de las enseñanzas
-      deportivas artículo 1 Finalidad. Conforme a lo previsto en el artículo 63.1
-      de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, de Educación, las enseñanzas deportivas tienen como finalidad
-      preparar a los alumnos para la actividad profesional en el sistema deportivo
-      en relación con una modalidad o especialidad deportiva, y facilitar la adaptación
-      de los técnicos formados a la evolución del mundo laboral y deportivo y a la
-      ciudadanía activa.
-    articulos_origen:
-    - Art. 3
-    articulos_destino:
-    - Art. 3
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo I. Finalidad, objetivos y principios de las enseñanzas
-      deportivas artículo 1 Finalidad. Conforme a lo previsto en el artículo 63.1
-      de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, de Educación, las enseñanzas deportivas tienen como finalidad
-      preparar a los alumnos para la actividad profesional en el sistema deportivo
-      en relación con una modalidad o especialidad deportiva, y facilitar la adaptación
-      de los técnicos formados a la evolución del mundo laboral y deportivo y a la
-      ciudadanía activa.
-    articulos_origen:
-    - Art. 3
-    articulos_destino:
-    - Art. 3
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo I. Finalidad, objetivos y principios de las enseñanzas
-      deportivas artículo 1 Finalidad. Conforme a lo previsto en el artículo 63.1
-      de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, de Educación, las enseñanzas deportivas tienen como finalidad
-      preparar a los alumnos para la actividad profesional en el sistema deportivo
-      en relación con una modalidad o especialidad deportiva, y facilitar la adaptación
-      de los técnicos formados a la evolución del mundo laboral y deportivo y a la
-      ciudadanía activa.
-    articulos_origen:
-    - Art. 3
-    articulos_destino:
-    - Art. 64
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo I. Finalidad, objetivos y principios de las enseñanzas
-      deportivas artículo 1 Finalidad. Conforme a lo previsto en el artículo 63.1
-      de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, de Educación, las enseñanzas deportivas tienen como finalidad
-      preparar a los alumnos para la actividad profesional en el sistema deportivo
-      en relación con una modalidad o especialidad deportiva, y facilitar la adaptación
-      de los técnicos formados a la evolución del mundo laboral y deportivo y a la
-      ciudadanía activa.
-    articulos_origen:
-    - Art. 3
-    articulos_destino:
-    - Art. 64
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo I. Finalidad, objetivos y principios de las enseñanzas
-      deportivas artículo 1 Finalidad. Conforme a lo previsto en el artículo 63.1
-      de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, de Educación, las enseñanzas deportivas tienen como finalidad
-      preparar a los alumnos para la actividad profesional en el sistema deportivo
-      en relación con una modalidad o especialidad deportiva, y facilitar la adaptación
-      de los técnicos formados a la evolución del mundo laboral y deportivo y a la
-      ciudadanía activa.
-    articulos_origen:
-    - Art. 3
-    articulos_destino:
-    - Art. 64
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo II. Ordenación de las enseñanzas deportivas.
-    articulos_origen:
-    - Art. 4
-    articulos_destino:
-    - Art. 64
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo II. Ordenación de las enseñanzas deportivas.
-    articulos_origen:
-    - Art. 4
-    articulos_destino:
-    - Art. 64
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo II. Ordenación de las enseñanzas deportivas.
-    articulos_origen:
-    - Art. 4
-    articulos_destino:
-    - Art. 64
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo II. Ordenación de las enseñanzas deportivas.
-    articulos_origen:
-    - Art. 4
-    articulos_destino:
-    - Art. 3
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo II. Ordenación de las enseñanzas deportivas.
-    articulos_origen:
-    - Art. 4
-    articulos_destino:
-    - Art. 3
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo II. Ordenación de las enseñanzas deportivas.
-    articulos_origen:
-    - Art. 4
-    articulos_destino:
-    - Art. 3
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo II. Ordenación de las enseñanzas deportivas.
-    articulos_origen:
-    - Art. 5
-    articulos_destino:
-    - Art. 63
-    - Art. 8
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo II. Ordenación de las enseñanzas deportivas.
-    articulos_origen:
-    - Art. 5
-    articulos_destino:
-    - Art. 63
-    - Art. 8
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo II. Ordenación de las enseñanzas deportivas.
-    articulos_origen:
-    - Art. 5
-    articulos_destino:
-    - Art. 63
-    - Art. 8
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo V. El currículo.
-    articulos_origen:
-    - Art. 16
-    articulos_destino:
-    - Art. 63
-    - Art. 6
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo V. El currículo.
-    articulos_origen:
-    - Art. 16
-    articulos_destino:
-    - Art. 63
-    - Art. 6
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo V. El currículo.
-    articulos_origen:
-    - Art. 16
-    articulos_destino:
-    - Art. 63
-    - Art. 6
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo V. El currículo.
-    articulos_origen:
-    - Art. 16
-    articulos_destino:
-    - Art. 6
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo V. El currículo.
-    articulos_origen:
-    - Art. 16
-    articulos_destino:
-    - Art. 6
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo V. El currículo.
-    articulos_origen:
-    - Art. 16
-    articulos_destino:
-    - Art. 6
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo VII. Oferta de las enseñanzas deportivas.
-    articulos_origen:
-    - Art. 28
-    disposiciones_destino:
-    - D. Adicional cuarta
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo VII. Oferta de las enseñanzas deportivas.
-    articulos_origen:
-    - Art. 28
-    disposiciones_destino:
-    - D. Adicional cuarta
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo VII. Oferta de las enseñanzas deportivas.
-    articulos_origen:
-    - Art. 28
-    disposiciones_destino:
-    - D. Adicional cuarta
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo VIII. Acceso, promoción y admisión.
-    articulos_origen:
-    - Art. 33
-    articulos_destino:
-    - Art. 67
-    - Art. 85
-    - Art. 53
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo VIII. Acceso, promoción y admisión.
-    articulos_origen:
-    - Art. 33
-    articulos_destino:
-    - Art. 67
-    - Art. 85
-    - Art. 53
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo VIII. Acceso, promoción y admisión.
-    articulos_origen:
-    - Art. 33
-    articulos_destino:
-    - Art. 67
-    - Art. 85
-    - Art. 53
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo IX. Correspondencias, convalidaciones y exenciones.
-    articulos_origen:
-    - Art. 38
-    articulos_destino:
-    - Art. 65
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo IX. Correspondencias, convalidaciones y exenciones.
-    articulos_origen:
-    - Art. 38
-    articulos_destino:
-    - Art. 65
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo IX. Correspondencias, convalidaciones y exenciones.
-    articulos_origen:
-    - Art. 38
-    articulos_destino:
-    - Art. 65
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo X. De los centros y del profesorado.
-    articulos_origen:
-    - Art. 49
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo X. De los centros y del profesorado.
-    articulos_origen:
-    - Art. 49
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo X. De los centros y del profesorado.
-    articulos_origen:
-    - Art. 49
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo X. De los centros y del profesorado.
-    articulos_origen:
-    - Art. 49
-    articulos_destino:
-    - Art. 100
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo X. De los centros y del profesorado.
-    articulos_origen:
-    - Art. 49
-    articulos_destino:
-    - Art. 100
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo X. De los centros y del profesorado.
-    articulos_origen:
-    - Art. 49
-    articulos_destino:
-    - Art. 100
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo X. De los centros y del profesorado.
-    articulos_origen:
-    - D. Adicional cuarta. Equivalencia de los títulos establecidos con anterioridad
-      a la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, de Educación.
-    disposiciones_destino:
-    - D. Adicional cuarta
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo X. De los centros y del profesorado.
-    articulos_origen:
-    - D. Adicional cuarta. Equivalencia de los títulos establecidos con anterioridad
-      a la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, de Educación.
-    disposiciones_destino:
-    - D. Adicional cuarta
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo X. De los centros y del profesorado.
-    articulos_origen:
-    - D. Adicional cuarta. Equivalencia de los títulos establecidos con anterioridad
-      a la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, de Educación.
-    disposiciones_destino:
-    - D. Adicional cuarta
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo X. De los centros y del profesorado.
-    articulos_origen:
-    - D. Adicional cuarta. Equivalencia de los títulos establecidos con anterioridad
-      a la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, de Educación.
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo X. De los centros y del profesorado.
-    articulos_origen:
-    - D. Adicional cuarta. Equivalencia de los títulos establecidos con anterioridad
-      a la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, de Educación.
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo X. De los centros y del profesorado.
-    articulos_origen:
-    - D. Adicional cuarta. Equivalencia de los títulos establecidos con anterioridad
-      a la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, de Educación.
   - norma_id: norm-es-2000-5990
     capitulo_origen: Capítulo X. De los centros y del profesorado.
     articulos_origen:
@@ -444,12 +49,6 @@ relaciones:
       de 3 de marzo.
     disposiciones_destino:
     - D. Final segunda
-  - norma_id: norm-es-2000-5990
-    capitulo_origen: Capítulo X. De los centros y del profesorado.
-    articulos_origen:
-    - D. Final segunda. Modificación de determinados aspectos que se regulan en el
-      [Real Decreto 320/2000](RD320_2000_establecen_titulos_tecnico_deportivo_tecnico_deportivo.md),
-      de 3 de marzo.
   fundamentado_en:
   - norma_id: norm-es-2002-4371
   - norma_id: norm-es-2002-12018
@@ -458,55 +57,7 @@ relaciones:
     - Art. 40
     articulos_destino:
     - Art. 8
-  - norma_id: norm-es-2002-4371
-    capitulo_origen: Capítulo X. De los centros y del profesorado.
-    articulos_origen:
-    - D. Adicional sexta. Efectos de las formaciones anteriores convocadas por los
-      órganos competentes de las Comunidades Autónomas.
-    disposiciones_destino:
-    - D. Transitoria primera
-  - norma_id: norm-es-2002-12018
-    capitulo_origen: Capítulo X. De los centros y del profesorado.
-    articulos_origen:
-    - D. Adicional decimotercera. Procedimiento de evaluación y acreditación de unidades
-      de competencia adquiridas por la experiencia laboral y aprendizajes no formales.
-    articulos_destino:
-    - Art. 8
-  - norma_id: norm-es-2002-4371
-    capitulo_origen: Capítulo X. De los centros y del profesorado.
-    articulos_origen:
-    - D. Transitoria segunda. Vigencia de las enseñanzas establecidas al amparo del
-      [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md),
-      de 19 de diciembre.
-    disposiciones_destino:
-    - D. Transitoria segunda
-  - norma_id: norm-es-2002-4371
-    capitulo_origen: Capítulo X. De los centros y del profesorado.
-    articulos_origen:
-    - D. Transitoria segunda. Vigencia de las enseñanzas establecidas al amparo del
-      [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md),
-      de 19 de diciembre.
-  - norma_id: norm-es-2002-4371
-    capitulo_origen: Capítulo X. De los centros y del profesorado.
-    articulos_origen:
-    - D. Transitoria tercera. Vigencia de las normas de desarrollo de las enseñanzas
-      deportivas establecidas al amparo del [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md),
-      de 19 de diciembre.
-    disposiciones_destino:
-    - D. Transitoria tercera
   - norma_id: norm-es-lo-8-1985
-    capitulo_origen: Capítulo X. De los centros y del profesorado.
-    articulos_origen:
-    - D. Final tercera. Modificación de determinados aspectos que se regulan en el
-      Real Decreto 318/2000, de 3 de marzo.
-    articulos_destino:
-    - Art. 24
-    - Art. 35
-    - Art. 45
-    - Art. 149
-    disposiciones_destino:
-    - D. Adicional primera
-  - norma_id: norm-es-c-1978
     capitulo_origen: Capítulo X. De los centros y del profesorado.
     articulos_origen:
     - D. Final tercera. Modificación de determinados aspectos que se regulan en el
@@ -537,12 +88,6 @@ relaciones:
     - Art. 3
     articulos_destino:
     - Art. 8
-  - norma_id: norm-es-2002-12018
-    capitulo_origen: Capítulo X. De los centros y del profesorado.
-    articulos_origen:
-    - Art. 45
-    articulos_destino:
-    - Art. 11
   cita:
   - norma_id: norm-es-2002-4371
     capitulo_origen: Capítulo X. De los centros y del profesorado.
@@ -550,22 +95,10 @@ relaciones:
     - D. Adicional quinta. Efectos de las formaciones de entrenadores deportivos.
     disposiciones_destino:
     - D. Transitoria primera
-  - norma_id: norm-es-2002-4371
-    capitulo_origen: Capítulo X. De los centros y del profesorado.
-    articulos_origen:
-    - D. Adicional séptima. Efectos de las enseñanzas anteriores, cursadas en centros
-      docentes militares y de la guardia civil.
-    disposiciones_destino:
-    - D. Transitoria primera
   - norma_id: norm-es-2001-7022
     capitulo_origen: Capítulo X. De los centros y del profesorado.
     articulos_origen:
     - D. Adicional octava. Formaciones deportivas que no conducen a títulos oficiales.
-  - norma_id: norm-es-2001-7022
-    capitulo_origen: Capítulo X. De los centros y del profesorado.
-    articulos_origen:
-    - D. Adicional duodécima. Otras titulaciones equivalentes a efectos de acceso
-      y tramitación de expedientes de equiparación de formaciones y enseñanzas.
   deroga:
   - norma_id: norm-es-2002-4371
     capitulo_origen: Capítulo X. De los centros y del profesorado.
@@ -580,8 +113,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-lo-2-2006
   articulos:
-  - norma_id: '1'
-  - norma_id: '2'
   - norma_id: norm-es-2001-7022
   - norma_id: norm-es-lo-8-1985
   - norma_id: norm-es-2000-5990
@@ -590,7 +121,6 @@ relaciones:
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2001-7022
 - norma_id: norm-es-lo-8-1985
@@ -604,15 +134,15 @@ fundamentos_derecho:
 
 ## Preámbulo
 
-La Ley 10/1990, de 15 de octubre, del Deporte, encomendó al Gobierno la regulación de las enseñanzas de los técnicos deportivos según las exigencias marcadas por los distintos niveles educativos. En cumplimiento de dicho mandato se dictó el Real Decreto 594/1994, de 8 de abril, sobre enseñanzas y títulos de los técnicos deportivos. La [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, posibilitó en su artículo 3.4 el establecimiento de nuevas enseñanzas de régimen especial. De acuerdo con dicho precepto se dictó el [Real Decreto 1913/1997](RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre, por el que se configuran como enseñanzas de régimen especial las conducentes a la obtención de titulaciones de técnicos deportivos, se aprueban las directrices generales de los títulos y de las correspondientes enseñanzas mínimas, norma que vino a corregir las limitaciones que establecía el Real Decreto 594/1994 en el desarrollo de los técnicos deportivos. La consideración de las enseñanzas deportivas como enseñanzas de régimen especial se recogió también en la Ley Orgánica 10/2002, de 23 de diciembre, de Calidad de la Educación. Su imbricación en el sistema educativo se define fundamentalmente en la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, que da a estas enseñanzas un tratamiento similar al de las demás enseñanzas que ofrece el sistema educativo.
+La Ley 10/1990, de 15 de octubre, del Deporte, encomendó al Gobierno la regulación de las enseñanzas de los técnicos deportivos según las exigencias marcadas por los distintos niveles educativos. En cumplimiento de dicho mandato se dictó el Real Decreto 594/1994, de 8 de abril, sobre enseñanzas y títulos de los técnicos deportivos. La Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, posibilitó en su artículo 3.4 el establecimiento de nuevas enseñanzas de régimen especial. De acuerdo con dicho precepto se dictó el Real Decreto 1913/1997, de 19 de diciembre, por el que se configuran como enseñanzas de régimen especial las conducentes a la obtención de titulaciones de técnicos deportivos, se aprueban las directrices generales de los títulos y de las correspondientes enseñanzas mínimas, norma que vino a corregir las limitaciones que establecía el Real Decreto 594/1994 en el desarrollo de los técnicos deportivos. La consideración de las enseñanzas deportivas como enseñanzas de régimen especial se recogió también en la Ley Orgánica 10/2002, de 23 de diciembre, de Calidad de la Educación. Su imbricación en el sistema educativo se define fundamentalmente en la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, que da a estas enseñanzas un tratamiento similar al de las demás enseñanzas que ofrece el sistema educativo.
 
-La [Ley Orgánica 5/2002](LO5_2002_cualificaciones_formacion_profesional.md), de 19 de junio, de las Cualificaciones y de la Formación Profesional, establece el Sistema Nacional de Cualificaciones y Formación Profesional como marco de las acciones formativas dirigidas a responder a las demandas del sector productivo. La actividad física y el deporte es un sector relevante a efectos económicos, posee un gran dinamismo, capacidad de crecimiento y ofrece una gran diversidad de servicios, entre ellos el deportivo. Este crecimiento hace indispensable la profesionalización de los recursos humanos, junto con un incremento de las competencias exigidas a los técnicos. Algunas modalidades de las enseñanzas deportivas tienen características que permiten relacionarlas con el concepto genérico de formación profesional, sin que por ello se deba renunciar a su condición de oferta específica dirigida al sistema deportivo y diferenciada de la oferta que, dentro de la formación profesional del sistema educativo, realiza la familia profesional de Actividades Físicas y Deportivas para el resto del sector. Por ello, la citada [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación establece la posibilidad de que las enseñanzas deportivas se refieran al Catálogo Nacional de Cualificaciones Profesionales.
+La [Ley Orgánica 5/2002](./LO5_2002_cualificaciones_formacion_profesional.md), de 19 de junio, de las Cualificaciones y de la Formación Profesional, establece el Sistema Nacional de Cualificaciones y Formación Profesional como marco de las acciones formativas dirigidas a responder a las demandas del sector productivo. La actividad física y el deporte es un sector relevante a efectos económicos, posee un gran dinamismo, capacidad de crecimiento y ofrece una gran diversidad de servicios, entre ellos el deportivo. Este crecimiento hace indispensable la profesionalización de los recursos humanos, junto con un incremento de las competencias exigidas a los técnicos. Algunas modalidades de las enseñanzas deportivas tienen características que permiten relacionarlas con el concepto genérico de formación profesional, sin que por ello se deba renunciar a su condición de oferta específica dirigida al sistema deportivo y diferenciada de la oferta que, dentro de la formación profesional del sistema educativo, realiza la familia profesional de Actividades Físicas y Deportivas para el resto del sector. Por ello, la citada [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación establece la posibilidad de que las enseñanzas deportivas se refieran al Catálogo Nacional de Cualificaciones Profesionales.
 
 El modelo organizativo del deporte en España se organiza a partir de los órganos de las Comunidades Autónomas competentes en materia de deportes y del propio Consejo Superior de Deportes, apoyándose en la estructura formada por los clubes y asociaciones deportivas, agrupadas en federaciones de ámbito territorial y nacional, alrededor de la práctica competitiva de una o varias modalidades o especialidades deportivas, sin que ello descarte la práctica recreativa. Existe una clara intervención desde la Administración en esta estructura a través de los programas de promoción y tecnificación deportiva, y de los dirigidos a la alta competición. Dentro de esta estructura, y durante el proceso de iniciación deportiva y especialización técnica dirigido hacia el alto rendimiento del deportista, el técnico deportivo es una de las figuras clave. El técnico asume, en cada una de las etapas, la función de dirigir el proceso y colabora en implementar los medios necesarios para conseguir los objetivos que se plantean, tanto formativos como de rendimiento.
 
 La Ley 10/1990, de 15 de octubre, del Deporte, establece en su artículo 33 las funciones de las federaciones deportivas españolas, entre las que figuran la de colaborar con la Administración del Estado y la de las Comunidades Autónomas en la formación de técnicos deportivos, así como diseñar, elaborar y ejecutar, en colaboración con las federaciones de ámbito autonómico, los planes de preparación de los deportistas de alto nivel en su respectiva modalidad deportiva. Esta doble responsabilidad, unida al carácter que tienen las federaciones deportivas de máximos demandantes de los técnicos de alto nivel y al hecho de que dichas federaciones son las titulares o responsables de los entornos de práctica (equipos nacionales, etc.) utilizados para la formación de los mismos, hace necesaria la participación de las federaciones deportivas españolas en la formación de los técnicos deportivos.
 
-La [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, dispone en su Capítulo VIII que el Gobierno, previa consulta a las Comunidades Autónomas, establecerá las titulaciones correspondientes a los estudios de enseñanzas deportivas, los aspectos básicos del currículo y los requisitos mínimos de los centros. La ley regula las enseñanzas deportivas, que se organizan tomando como base las modalidades y especialidades deportivas reconocidas por el Consejo Superior de Deportes, y que tienen como finalidad preparar a los alumnos para la actividad profesional en relación con una modalidad o especialidad deportiva, así como facilitar su adaptación a la evolución del mundo laboral y deportivo y a la ciudadanía activa. Esta ley supone un compromiso decidido por la mejora de la calidad de las enseñanzas deportivas y su adecuación a la realidad del sistema deportivo español. La ley determina el carácter secuencial de estas enseñanzas, las vincula a la práctica deportiva activa al abrir la posibilidad del exigir la superación de una prueba de carácter técnico o la acreditación de un mérito deportivo, y favorece la vinculación al resto de enseñanzas, incluida la universitaria. Todo ello supone el reconocimiento de la estructura de las enseñanzas deportivas establecida en el [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre. Asimismo, fomenta una mayor flexibilidad del sistema e impulsa el aprendizaje a lo largo de la vida ofreciendo posibilidades a las personas jóvenes y adultas de combinar el estudio y la formación con la actividad laboral o con otras actividades.
+La [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, dispone en su Capítulo VIII que el Gobierno, previa consulta a las Comunidades Autónomas, establecerá las titulaciones correspondientes a los estudios de enseñanzas deportivas, los aspectos básicos del currículo y los requisitos mínimos de los centros. La ley regula las enseñanzas deportivas, que se organizan tomando como base las modalidades y especialidades deportivas reconocidas por el Consejo Superior de Deportes, y que tienen como finalidad preparar a los alumnos para la actividad profesional en relación con una modalidad o especialidad deportiva, así como facilitar su adaptación a la evolución del mundo laboral y deportivo y a la ciudadanía activa. Esta ley supone un compromiso decidido por la mejora de la calidad de las enseñanzas deportivas y su adecuación a la realidad del sistema deportivo español. La ley determina el carácter secuencial de estas enseñanzas, las vincula a la práctica deportiva activa al abrir la posibilidad del exigir la superación de una prueba de carácter técnico o la acreditación de un mérito deportivo, y favorece la vinculación al resto de enseñanzas, incluida la universitaria. Todo ello supone el reconocimiento de la estructura de las enseñanzas deportivas establecida en el Real Decreto 1913/1997, de 19 de diciembre. Asimismo, fomenta una mayor flexibilidad del sistema e impulsa el aprendizaje a lo largo de la vida ofreciendo posibilidades a las personas jóvenes y adultas de combinar el estudio y la formación con la actividad laboral o con otras actividades.
 
 Este real decreto establece la ordenación de las enseñanzas conducentes a los títulos de Técnico deportivo y de Técnico deportivo superior. Las enseñanzas se organizan en ciclos jerarquizados, tomando como base las modalidades y especialidades deportivas reconocidas por el Consejo Superior de Deportes. A su vez se organizan en módulos y bloques de formación deportiva. La superación del ciclo anterior es requisito para el acceso al siguiente, permitiendo la asimilación y consolidación progresiva del conocimiento en situaciones reales de entrenamiento o competición.
 
@@ -632,7 +162,7 @@ Las disposiciones adicionales quinta, sexta y séptima regulan los criterios y c
 
 La disposición transitoria primera ordena la formación de los entrenadores hasta que se desarrollen las enseñanzas oficiales de su modalidad o especialidad deportiva, contando con la participación de los órganos competentes de deportes de las Comunidades Autónomas y de las federaciones deportivas correspondientes, y previendo su correspondencia formativa con la formación oficial.
 
-Las enseñanzas deportivas establecidas al amparo de lo dispuesto en el [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre, se seguirán impartiendo conforme a lo previsto en sus respectivos reales decretos y les serán de aplicación determinadas medidas dirigidas a flexibilizar la oferta y facilitar la incorporación de los deportistas de alto rendimiento y otros colectivos propios de la modalidad correspondiente.
+Las enseñanzas deportivas establecidas al amparo de lo dispuesto en el Real Decreto 1913/1997, de 19 de diciembre, se seguirán impartiendo conforme a lo previsto en sus respectivos reales decretos y les serán de aplicación determinadas medidas dirigidas a flexibilizar la oferta y facilitar la incorporación de los deportistas de alto rendimiento y otros colectivos propios de la modalidad correspondiente.
 
 Finalmente, este real decreto desarrolla, en el ámbito de las enseñanzas deportivas, las previsiones contenidas en la Ley 51/2003, de 2 de diciembre de igualdad de oportunidades, no discriminación y accesibilidad universal de las personas con discapacidad.
 
@@ -642,7 +172,7 @@ En su virtud, a propuesta de la Ministra de Educación y Ciencia, de acuerdo con
 
 **DISPONGO:**
 
-## Capítulo I. Finalidad, objetivos y principios de las enseñanzas deportivas artículo 1 Finalidad. Conforme a lo previsto en el artículo 63.1 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, las enseñanzas deportivas tienen como finalidad preparar a los alumnos para la actividad profesional en el sistema deportivo en relación con una modalidad o especialidad deportiva, y facilitar la adaptación de los técnicos formados a la evolución del mundo laboral y deportivo y a la ciudadanía activa.
+## Capítulo I. Finalidad, objetivos y principios de las enseñanzas deportivas artículo 1 Finalidad. Conforme a lo previsto en el artículo 63.1 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, las enseñanzas deportivas tienen como finalidad preparar a los alumnos para la actividad profesional en el sistema deportivo en relación con una modalidad o especialidad deportiva, y facilitar la adaptación de los técnicos formados a la evolución del mundo laboral y deportivo y a la ciudadanía activa.
 
 #### Artículo 2. Objetivos de las enseñanzas deportivas.
 
@@ -1194,7 +724,7 @@ Además, en su caso, el tribunal podrá adaptar los requisitos y pruebas de acce
 
 objetivos que para el ciclo y grado de cada título se establezcan en la norma que apruebe el referido título y sus enseñanzas mínimas.
 
-#### Disposición adicional cuarta. Equivalencia de los títulos establecidos con anterioridad a la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
+#### Disposición adicional cuarta. Equivalencia de los títulos establecidos con anterioridad a la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
 
 Los títulos de Técnico deportivo y Técnico deportivo superior establecidos con anterioridad a la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, serán equivalentes a todos los efectos a los correspondientes de grado medio y grado superior de las enseñanzas establecidas por la citada Ley Orgánica, 2/2006, de 3 de mayo, de Educación.
 
@@ -1206,13 +736,13 @@ Podrán ser objeto de reconocimiento las formaciones, diplomas y certificados de
 
 a) Que las formaciones hayan sido promovidas y los diplomas o certificados expedidos por los órganos competentes de las Comunidades Autónomas o por las Federaciones deportivas, en el ejercicio de las competencias reconocidas en sus estatutos y reglamentos.
 
-b) Que las formaciones hayan sido promovidas hasta el día 15 de julio de 1999, fecha en la que entró en vigor la Orden de 5 de julio de 1999, por la que se completan los aspectos curriculares y los requisitos generales de las formaciones en materia deportiva a las que se refiere la disposición transitoria primera del [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre.
+b) Que las formaciones hayan sido promovidas hasta el día 15 de julio de 1999, fecha en la que entró en vigor la Orden de 5 de julio de 1999, por la que se completan los aspectos curriculares y los requisitos generales de las formaciones en materia deportiva a las que se refiere la disposición transitoria primera del Real Decreto 1913/1997, de 19 de diciembre.
 
 c) Que se refieran exclusivamente a las modalidades y especialidades deportivas que estuvieran reconocidas por el Consejo Superior de Deportes, de acuerdo con el artículo 8, b) de la Ley 10/1990, del Deporte.
 
 Las entidades a las que se refiere el apartado a) acreditarán ante el Consejo Superior de Deportes las formaciones promovidas y los certificados y diplomas expedidos, de acuerdo con lo previsto en la norma que establezca el título y enseñanzas mínimas y en la Orden de 30 de julio de 1999, por la que se regula el procedimiento para el reconocimiento de entrenadores deportivos a los que se refieren el artículo 42 y la.
 
-disposición transitoria primera del [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre, o norma que la sustituya.
+disposición transitoria primera del Real Decreto 1913/1997, de 19 de diciembre, o norma que la sustituya.
 
 2. Las propuestas de homologación, convalidación y equivalencia se adoptarán sobre la base de los siguientes criterios:
 
@@ -1234,9 +764,9 @@ f) **En los casos de homologación será necesario acreditar.** El título acad�
 
 g) En los casos de convalidación, se requerirá el título académico y edad requerida para el acceso al correspondiente título, de acuerdo con lo dispuesto en el artículo 29. 3. Para la tramitación y resolución de los expedientes individuales se tendrá en cuenta lo siguiente:
 
-b) La tramitación de los expedientes se ajustará al procedimiento que dispone la Orden ECD/189/2004, de 21 de enero, por la que se regula el procedimiento de tramitación de los expedientes de homologación, convalidación y equivalencia a efectos profesionales, de las formaciones de entrenadores deportivos, por las enseñanzas deportivas de régimen especial, a los efectos de lo previsto en el artículo 42 l [Real.
+b) La tramitación de los expedientes se ajustará al procedimiento que dispone la Orden ECD/189/2004, de 21 de enero, por la que se regula el procedimiento de tramitación de los expedientes de homologación, convalidación y equivalencia a efectos profesionales, de las formaciones de entrenadores deportivos, por las enseñanzas deportivas de régimen especial, a los efectos de lo previsto en el artículo 42 l Real.
 
-Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre, o norma que la sustituya.
+Decreto 1913/1997, de 19 de diciembre, o norma que la sustituya.
 
 c) Corresponderá a la unidad competente del Consejo Superior de Deportes formular la propuesta de resolución.
 
@@ -1244,7 +774,7 @@ d) La resolución de los expedientes corresponderá al Ministro de Educación y 
 
 #### Disposición adicional sexta. Efectos de las formaciones anteriores convocadas por los órganos competentes de las Comunidades Autónomas.
 
-1. Podrán ser objeto de convalidación las formaciones relacionadas con materias del bloque común que hayan sido promovidas por los órganos competentes en materia de deporte de las Comunidades Autónomas en virtud de lo previsto en sus estatutos y reglamentos, siempre que se hayan llevado a cabo antes del 15 de julio de 1999, fecha en la que entró en vigor la Orden de 5 de julio de 1999, por la que se completan los aspectos curriculares y los requisitos generales de las formaciones en materia deportiva a las que se refiere la disposición transitoria primera del [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre.
+1. Podrán ser objeto de convalidación las formaciones relacionadas con materias del bloque común que hayan sido promovidas por los órganos competentes en materia de deporte de las Comunidades Autónomas en virtud de lo previsto en sus estatutos y reglamentos, siempre que se hayan llevado a cabo antes del 15 de julio de 1999, fecha en la que entró en vigor la Orden de 5 de julio de 1999, por la que se completan los aspectos curriculares y los requisitos generales de las formaciones en materia deportiva a las que se refiere la disposición transitoria primera del Real Decreto 1913/1997, de 19 de diciembre.
 
 2. Las Comunidades Autónomas a las que se refiere el punto anterior acreditarán la formación ante el Consejo Superior de Deportes, dentro de un plazo de sesenta días naturales contados desde el día siguiente al de entrada en vigor de este real decreto.
 
@@ -1256,7 +786,7 @@ d) La resolución de los expedientes corresponderá al Ministro de Educación y 
 
 1. La formación llevada a cabo en centros docentes militares y de la guardia civil podrá ser objeto de homologación, convalidación y equivalencia a efectos profesionales, siempre que reúna los siguientes requisitos:
 
-a) Que las formaciones hayan sido promovidas hasta el día 15 de julio de 1999, fecha en la que entró en vigor la Orden de 5 de julio de 1999, por la que se completan los aspectos curriculares y los requisitos generales de la formación en materia deportiva a la que se refiere la disposición transitoria primera del [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre.
+a) Que las formaciones hayan sido promovidas hasta el día 15 de julio de 1999, fecha en la que entró en vigor la Orden de 5 de julio de 1999, por la que se completan los aspectos curriculares y los requisitos generales de la formación en materia deportiva a la que se refiere la disposición transitoria primera del Real Decreto 1913/1997, de 19 de diciembre.
 
 b) Que se refieran exclusivamente a las modalidades y especialidades deportivas que estuvieran reconocidas por el Consejo Superior de Deportes, de acuerdo con el artículo 8, b) de la Ley 10/1990, del Deporte.
 
@@ -1274,7 +804,7 @@ En el caso de las títulos ya establecidos, de las modalidades o especialidades 
 
 2. Dichas formaciones no podrán utilizar ninguna de las denominaciones establecidas para los certificados, ciclos, grados o títulos oficiales que se regulan en este real decreto, ni las correspondientes a las denominaciones de los centros, ni cualesquiera otras que pudieran inducir a error o confusión con aquellas.
 
-3. Los materiales de los soportes, los formatos y los tamaños que utilicen para expedir sus diplomas o certificados se diferenciarán netamente de los establecidos para los títulos oficiales en el Anexo III del Real Decreto 733/1995, de 5 de mayo, sobre expedición de títulos académicos y profesionales correspondientes a las enseñanzas establecidas por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo.
+3. Los materiales de los soportes, los formatos y los tamaños que utilicen para expedir sus diplomas o certificados se diferenciarán netamente de los establecidos para los títulos oficiales en el Anexo III del Real Decreto 733/1995, de 5 de mayo, sobre expedición de títulos académicos y profesionales correspondientes a las enseñanzas establecidas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo.
 
 4. En lugar destacado de la publicidad que emitan deberá figurar una referencia clara al carácter no oficial de los estudios que se imparten y de los diplomas o certificados que, a su término, se expiden.
 
@@ -1320,7 +850,7 @@ k) Todos los títulos y situaciones que se detallan en el punto 2 de esta dispos
 
 2. Para el acceso a las enseñanzas del grado superior o para la iniciación de los expedientes de equiparación de las formaciones y enseñanzas de dicho grado previstas en este real decreto, se podrá acreditar alguna de las siguientes condiciones:
 
-a) El título de Bachiller establecido por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación general del Sistema Educativo.
+a) El título de Bachiller establecido por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación general del Sistema Educativo.
 
 b) La superación de la prueba de acceso sustitutoria del requisito del título de Bachiller para el acceso a las enseñanzas deportivas de grado superior.
 
@@ -1372,9 +902,9 @@ c) La superación de la formación del bloque común, del bloque específico y d
 
 2. A tal fin, el citado Ministerio regulará el procedimiento oportuno, previa consulta con los órganos competentes de las Comunidades Autónomas en materia de educación y en materia de deportes.
 
-#### Disposición transitoria segunda. Vigencia de las enseñanzas establecidas al amparo del [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre.
+#### Disposición transitoria segunda. Vigencia de las enseñanzas establecidas al amparo del Real Decreto 1913/1997, de 19 de diciembre.
 
-1. Hasta que se creen los nuevos títulos y enseñanzas en las modalidades y especialidades de atletismo, baloncesto, balonmano, deportes de montaña y escalada, deportes de invierno y fútbol, que fueron establecidas al amparo de lo dispuesto en el [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre, se impartirán conforme a lo previsto en los reales decretos que crearon los respectivos títulos y enseñanzas mínimas, excepto en los aspectos que a continuación se detallan, que seguirán los criterios que se determina en los puntos siguientes.
+1. Hasta que se creen los nuevos títulos y enseñanzas en las modalidades y especialidades de atletismo, baloncesto, balonmano, deportes de montaña y escalada, deportes de invierno y fútbol, que fueron establecidas al amparo de lo dispuesto en el Real Decreto 1913/1997, de 19 de diciembre, se impartirán conforme a lo previsto en los reales decretos que crearon los respectivos títulos y enseñanzas mínimas, excepto en los aspectos que a continuación se detallan, que seguirán los criterios que se determina en los puntos siguientes.
 
 2. Quedarán exentos de las pruebas específicas de acceso a las enseñanzas:
 
@@ -1404,7 +934,7 @@ b) La aplicación de las medidas sobre reserva de plazas que se establecen en la
 
 c) Centros con las medidas y requisitos previstos en el capítulo X.
 
-#### Disposición transitoria tercera. Vigencia de las normas de desarrollo de las enseñanzas deportivas establecidas al amparo del [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre.
+#### Disposición transitoria tercera. Vigencia de las normas de desarrollo de las enseñanzas deportivas establecidas al amparo del Real Decreto 1913/1997, de 19 de diciembre.
 
 1. En tanto el Ministerio de Educación y Ciencia no regule lo establecido en la disposición transitoria primera, continuará vigente la Orden ECD/3310/2002, de 16 de diciembre (BOE de 30 de diciembre), excepto en los aspectos que a continuación se detallan:
 
@@ -1444,7 +974,7 @@ e) La Orden ECI/3224/2004, de 21 de septiembre, (BOE de 8 de octubre), que estab
 
 #### Disposición derogatoria primera.
 
-1. Queda derogado el [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre, por el que se configuran como enseñanzas de régimen especial las conducentes a la obtención de las titulaciones de técnicos deportivos, se aprueban las directrices generales de los títulos y de las correspondientes enseñanzas mínimas, sin perjuicio de lo que se establece en las disposiciones transitorias segunda y tercera de este real decreto.
+1. Queda derogado el Real Decreto 1913/1997, de 19 de diciembre, por el que se configuran como enseñanzas de régimen especial las conducentes a la obtención de las titulaciones de técnicos deportivos, se aprueban las directrices generales de los títulos y de las correspondientes enseñanzas mínimas, sin perjuicio de lo que se establece en las disposiciones transitorias segunda y tercera de este real decreto.
 
 2. Quedan asimismo derogadas todas aquellas disposiciones de igual o inferior rango que se opongan o contradigan lo dispuesto en este real decreto.
 
@@ -1452,7 +982,7 @@ e) La Orden ECI/3224/2004, de 21 de septiembre, (BOE de 8 de octubre), que estab
 
 El Ministerio de Educación y Ciencia regulará aquellos aspectos necesarios para garantizar la movilidad de los alumnos.
 
-#### Disposición final segunda. Modificación de determinados aspectos que se regulan en el [Real Decreto 320/2000](RD320_2000_establecen_titulos_tecnico_deportivo_tecnico_deportivo.md), de 3 de marzo.
+#### Disposición final segunda. Modificación de determinados aspectos que se regulan en el Real Decreto 320/2000, de 3 de marzo.
 
 Se modifica el punto 7 del anexo II del [Real Decreto 320/2000](./RD320_2000_establecen_titulos_tecnico_deportivo_tecnico_deportivo.md), de 3 de marzo, por el que se establecen los títulos de Técnico deportivo y Técnico deportivo superior en las especialidades de Fútbol y Fútbol Sala, se aprueban las correspondientes enseñanzas mínimas y se regulan las pruebas y los requisitos de acceso a estas enseñanzas, que queda redactado como sigue:
 
@@ -1486,126 +1016,80 @@ MERCEDES CABRERA CALVO-SOTELO
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-2000-5990**](./RD320_2000_establecen_titulos_tecnico_deportivo_tecnico_deportivo.md)
-- **Fundamentado en**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- **Fundamentado en**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
-- **Fundamentado en**: [**BOE-A-2002-4371**](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
-- **Fundamento de**: [**BOE-A-2010-13564**](./RD935_2010_establecen_titulos_tecnico_deportivo_vela_aparejo.md)
-- **Fundamento de**: [**BOE-A-2011-12632**](./RD878_2011_establece_titulo_tecnico_deportivo_salvamento_socorrismo.md)
-- **Fundamento de**: [**BOE-A-2011-15628**](../08_personal_docente/Osn_edu_establece_formacion_equivalente_formacion_pedagogica.md)
-- **Fundamento de**: [**BOE-A-2011-2615**](./Osn_edu_establece_procedimiento_reconocimiento_formaciones_entrenadores.md)
-- **Fundamento de**: [**BOE-A-2013-10219**](./RD669_2013_establece_titulo_tecnico_deportivo_atletismo_fijan.md)
-- **Fundamento de**: [**Resolucion BOC 108**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R24_2_2025_dictan_instrucciones_proceso_admision_alumnado_ciclos.md)
-- **Fundamento de**: [**Resolucion BOC 75**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R4_2_2017_dictan_instrucciones_proceso_evaluacion_ensenanzas_deportivas.md)
-- **Fundamento de**: [**Resolucion BOC 103**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R13_2_2026_dictan_instrucciones_proceso_admision_alumnado_ciclos.md)
-- **Fundamento de**: [**Resolucion BOC 74**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R10_7_2019_dictan_instrucciones_relativas_procedimiento_reconocimiento_correspondencias.md)
+- **Fundamentado en**: **BOE-A-2000-5990**
+- **Fundamentado en**: **BOE-A-2001-7022**
+- **Fundamentado en**: **BOE-A-2002-12018**
+- **Fundamentado en**: **BOE-A-2002-4371**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**
+- **Fundamento de**: **BOE-A-2010-13564**
+- **Fundamento de**: **BOE-A-2011-12632**
+- **Fundamento de**: **BOE-A-2011-15628**
+- **Fundamento de**: **BOE-A-2011-2615**
+- **Fundamento de**: **BOE-A-2013-10219**
+- **Fundamento de**: **Resolucion BOC 108**
+- **Fundamento de**: **Resolucion BOC 75**
+- **Fundamento de**: **Resolucion BOC 103**
+- **Fundamento de**: **Resolucion BOC 74**
 
 ### Fundamentos de Derecho
 
-- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
-- [**BOE-A-2000-5990**](./RD320_2000_establecen_titulos_tecnico_deportivo_tecnico_deportivo.md)
-- [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
-- [**BOE-A-2002-4371**](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md)
-- [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **LO2_2006 Ley Organica de Educacion**
+- **BOE-A-2001-7022**
+- **LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**
+- **BOE-A-2000-5990**
+- **BOE-A-2002-12018**
+- **BOE-A-2002-4371**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md) (Art. 8) desde *(Capítulo I. Finalidad, objetivos y principios de las enseñanzas deportivas artículo 1 Finalidad. Conforme a lo previsto en el artículo 63.1 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, las enseñanzas deportivas tienen como finalidad preparar a los alumnos para la actividad profesional en el sistema deportivo en relación con una modalidad o especialidad deportiva, y facilitar la adaptación de los técnicos formados a la evolución del mundo laboral y deportivo y a la ciudadanía activa., Art. 3)*
-- **Desarrolla**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md) (Art. 11) desde *(Capítulo X. De los centros y del profesorado., Art. 45)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 3)
-- **Modifica**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) (Art. 3)
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 3)
-- **Modifica**: [**BOE-A-2002-4371**](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md) (Art. 3)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 3)
+### Relaciones Directas
 - **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Modifica**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
+- **Modifica**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
 - **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2002-4371**](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md)
 - **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Capítulo VIII)
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Capítulo VIII)
-- **Modifica**: [**BOE-A-2002-4371**](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md) (Capítulo VIII)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Capítulo VIII)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Capítulo I, Art. 1, Art. 63) desde *(Capítulo I. Finalidad, objetivos y principios de las enseñanzas deportivas artículo 1 Finalidad. Conforme a lo previsto en el artículo 63.1 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, las enseñanzas deportivas tienen como finalidad preparar a los alumnos para la actividad profesional en el sistema deportivo en relación con una modalidad o especialidad deportiva, y facilitar la adaptación de los técnicos formados a la evolución del mundo laboral y deportivo y a la ciudadanía activa.)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Capítulo I, Art. 1, Art. 63) desde *(Capítulo I. Finalidad, objetivos y principios de las enseñanzas deportivas artículo 1 Finalidad. Conforme a lo previsto en el artículo 63.1 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, las enseñanzas deportivas tienen como finalidad preparar a los alumnos para la actividad profesional en el sistema deportivo en relación con una modalidad o especialidad deportiva, y facilitar la adaptación de los técnicos formados a la evolución del mundo laboral y deportivo y a la ciudadanía activa.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Capítulo I, Art. 1, Art. 63) desde *(Capítulo I. Finalidad, objetivos y principios de las enseñanzas deportivas artículo 1 Finalidad. Conforme a lo previsto en el artículo 63.1 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, las enseñanzas deportivas tienen como finalidad preparar a los alumnos para la actividad profesional en el sistema deportivo en relación con una modalidad o especialidad deportiva, y facilitar la adaptación de los técnicos formados a la evolución del mundo laboral y deportivo y a la ciudadanía activa.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 63) desde *(Capítulo I. Finalidad, objetivos y principios de las enseñanzas deportivas artículo 1 Finalidad. Conforme a lo previsto en el artículo 63.1 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, las enseñanzas deportivas tienen como finalidad preparar a los alumnos para la actividad profesional en el sistema deportivo en relación con una modalidad o especialidad deportiva, y facilitar la adaptación de los técnicos formados a la evolución del mundo laboral y deportivo y a la ciudadanía activa., Art. 2)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 63) desde *(Capítulo I. Finalidad, objetivos y principios de las enseñanzas deportivas artículo 1 Finalidad. Conforme a lo previsto en el artículo 63.1 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, las enseñanzas deportivas tienen como finalidad preparar a los alumnos para la actividad profesional en el sistema deportivo en relación con una modalidad o especialidad deportiva, y facilitar la adaptación de los técnicos formados a la evolución del mundo laboral y deportivo y a la ciudadanía activa., Art. 2)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 63) desde *(Capítulo I. Finalidad, objetivos y principios de las enseñanzas deportivas artículo 1 Finalidad. Conforme a lo previsto en el artículo 63.1 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, las enseñanzas deportivas tienen como finalidad preparar a los alumnos para la actividad profesional en el sistema deportivo en relación con una modalidad o especialidad deportiva, y facilitar la adaptación de los técnicos formados a la evolución del mundo laboral y deportivo y a la ciudadanía activa., Art. 2)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 3) desde *(Capítulo I. Finalidad, objetivos y principios de las enseñanzas deportivas artículo 1 Finalidad. Conforme a lo previsto en el artículo 63.1 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, las enseñanzas deportivas tienen como finalidad preparar a los alumnos para la actividad profesional en el sistema deportivo en relación con una modalidad o especialidad deportiva, y facilitar la adaptación de los técnicos formados a la evolución del mundo laboral y deportivo y a la ciudadanía activa., Art. 3)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 3) desde *(Capítulo I. Finalidad, objetivos y principios de las enseñanzas deportivas artículo 1 Finalidad. Conforme a lo previsto en el artículo 63.1 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, las enseñanzas deportivas tienen como finalidad preparar a los alumnos para la actividad profesional en el sistema deportivo en relación con una modalidad o especialidad deportiva, y facilitar la adaptación de los técnicos formados a la evolución del mundo laboral y deportivo y a la ciudadanía activa., Art. 3)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 3) desde *(Capítulo I. Finalidad, objetivos y principios de las enseñanzas deportivas artículo 1 Finalidad. Conforme a lo previsto en el artículo 63.1 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, las enseñanzas deportivas tienen como finalidad preparar a los alumnos para la actividad profesional en el sistema deportivo en relación con una modalidad o especialidad deportiva, y facilitar la adaptación de los técnicos formados a la evolución del mundo laboral y deportivo y a la ciudadanía activa., Art. 3)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 64) desde *(Capítulo I. Finalidad, objetivos y principios de las enseñanzas deportivas artículo 1 Finalidad. Conforme a lo previsto en el artículo 63.1 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, las enseñanzas deportivas tienen como finalidad preparar a los alumnos para la actividad profesional en el sistema deportivo en relación con una modalidad o especialidad deportiva, y facilitar la adaptación de los técnicos formados a la evolución del mundo laboral y deportivo y a la ciudadanía activa., Art. 3)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 64) desde *(Capítulo I. Finalidad, objetivos y principios de las enseñanzas deportivas artículo 1 Finalidad. Conforme a lo previsto en el artículo 63.1 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, las enseñanzas deportivas tienen como finalidad preparar a los alumnos para la actividad profesional en el sistema deportivo en relación con una modalidad o especialidad deportiva, y facilitar la adaptación de los técnicos formados a la evolución del mundo laboral y deportivo y a la ciudadanía activa., Art. 3)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 64) desde *(Capítulo I. Finalidad, objetivos y principios de las enseñanzas deportivas artículo 1 Finalidad. Conforme a lo previsto en el artículo 63.1 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, las enseñanzas deportivas tienen como finalidad preparar a los alumnos para la actividad profesional en el sistema deportivo en relación con una modalidad o especialidad deportiva, y facilitar la adaptación de los técnicos formados a la evolución del mundo laboral y deportivo y a la ciudadanía activa., Art. 3)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 64) desde *(Capítulo II. Ordenación de las enseñanzas deportivas., Art. 4)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 64) desde *(Capítulo II. Ordenación de las enseñanzas deportivas., Art. 4)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 64) desde *(Capítulo II. Ordenación de las enseñanzas deportivas., Art. 4)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 3) desde *(Capítulo II. Ordenación de las enseñanzas deportivas., Art. 4)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 3) desde *(Capítulo II. Ordenación de las enseñanzas deportivas., Art. 4)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 3) desde *(Capítulo II. Ordenación de las enseñanzas deportivas., Art. 4)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 63, Art. 8) desde *(Capítulo II. Ordenación de las enseñanzas deportivas., Art. 5)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 63, Art. 8) desde *(Capítulo II. Ordenación de las enseñanzas deportivas., Art. 5)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 63, Art. 8) desde *(Capítulo II. Ordenación de las enseñanzas deportivas., Art. 5)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 63, Art. 6) desde *(Capítulo V. El currículo., Art. 16)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 63, Art. 6) desde *(Capítulo V. El currículo., Art. 16)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 63, Art. 6) desde *(Capítulo V. El currículo., Art. 16)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 6) desde *(Capítulo V. El currículo., Art. 16)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 6) desde *(Capítulo V. El currículo., Art. 16)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 6) desde *(Capítulo V. El currículo., Art. 16)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Adicional cuarta) desde *(Capítulo VII. Oferta de las enseñanzas deportivas., Art. 28)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Adicional cuarta) desde *(Capítulo VII. Oferta de las enseñanzas deportivas., Art. 28)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Adicional cuarta) desde *(Capítulo VII. Oferta de las enseñanzas deportivas., Art. 28)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 67, Art. 85, Art. 53) desde *(Capítulo VIII. Acceso, promoción y admisión., Art. 33)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 67, Art. 85, Art. 53) desde *(Capítulo VIII. Acceso, promoción y admisión., Art. 33)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 67, Art. 85, Art. 53) desde *(Capítulo VIII. Acceso, promoción y admisión., Art. 33)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 65) desde *(Capítulo IX. Correspondencias, convalidaciones y exenciones., Art. 38)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 65) desde *(Capítulo IX. Correspondencias, convalidaciones y exenciones., Art. 38)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 65) desde *(Capítulo IX. Correspondencias, convalidaciones y exenciones., Art. 38)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo X. De los centros y del profesorado., Art. 49)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo X. De los centros y del profesorado., Art. 49)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo X. De los centros y del profesorado., Art. 49)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 100) desde *(Capítulo X. De los centros y del profesorado., Art. 49)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 100) desde *(Capítulo X. De los centros y del profesorado., Art. 49)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 100) desde *(Capítulo X. De los centros y del profesorado., Art. 49)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Adicional cuarta) desde *(Capítulo X. De los centros y del profesorado., D. Adicional cuarta. Equivalencia de los títulos establecidos con anterioridad a la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Adicional cuarta) desde *(Capítulo X. De los centros y del profesorado., D. Adicional cuarta. Equivalencia de los títulos establecidos con anterioridad a la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Adicional cuarta) desde *(Capítulo X. De los centros y del profesorado., D. Adicional cuarta. Equivalencia de los títulos establecidos con anterioridad a la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo X. De los centros y del profesorado., D. Adicional cuarta. Equivalencia de los títulos establecidos con anterioridad a la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo X. De los centros y del profesorado., D. Adicional cuarta. Equivalencia de los títulos establecidos con anterioridad a la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo X. De los centros y del profesorado., D. Adicional cuarta. Equivalencia de los títulos establecidos con anterioridad a la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.)*
-- **Modifica**: [**BOE-A-2000-5990**](./RD320_2000_establecen_titulos_tecnico_deportivo_tecnico_deportivo.md) (D. Final segunda) desde *(Capítulo X. De los centros y del profesorado., D. Final segunda. Modificación de determinados aspectos que se regulan en el [Real Decreto 320/2000](RD320_2000_establecen_titulos_tecnico_deportivo_tecnico_deportivo.md), de 3 de marzo.)*
-- **Modifica**: [**BOE-A-2000-5990**](./RD320_2000_establecen_titulos_tecnico_deportivo_tecnico_deportivo.md) desde *(Capítulo X. De los centros y del profesorado., D. Final segunda. Modificación de determinados aspectos que se regulan en el [Real Decreto 320/2000](RD320_2000_establecen_titulos_tecnico_deportivo_tecnico_deportivo.md), de 3 de marzo.)*
-- **Deroga**: [**BOE-A-2002-4371**](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md) desde *(Capítulo X. De los centros y del profesorado., D. Derogatoria primera.)*
+- **Modifica**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
+- **Modifica**: [**BOE-A-2000-5990**](./RD320_2000_establecen_titulos_tecnico_deportivo_tecnico_deportivo.md)
 - **Fundamentado en**: [**BOE-A-2002-4371**](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md)
-- **Fundamentado en**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md) (Art. 8) desde *(Capítulo IX. Correspondencias, convalidaciones y exenciones., Art. 40)*
-- **Fundamentado en**: [**BOE-A-2002-4371**](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md) (D. Transitoria primera) desde *(Capítulo X. De los centros y del profesorado., D. Adicional sexta. Efectos de las formaciones anteriores convocadas por los órganos competentes de las Comunidades Autónomas.)*
-- **Fundamentado en**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md) (Art. 8) desde *(Capítulo X. De los centros y del profesorado., D. Adicional decimotercera. Procedimiento de evaluación y acreditación de unidades de competencia adquiridas por la experiencia laboral y aprendizajes no formales.)*
-- **Fundamentado en**: [**BOE-A-2002-4371**](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md) (D. Transitoria segunda) desde *(Capítulo X. De los centros y del profesorado., D. Transitoria segunda. Vigencia de las enseñanzas establecidas al amparo del [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre.)*
-- **Fundamentado en**: [**BOE-A-2002-4371**](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md) desde *(Capítulo X. De los centros y del profesorado., D. Transitoria segunda. Vigencia de las enseñanzas establecidas al amparo del [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre.)*
-- **Fundamentado en**: [**BOE-A-2002-4371**](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md) (D. Transitoria tercera) desde *(Capítulo X. De los centros y del profesorado., D. Transitoria tercera. Vigencia de las normas de desarrollo de las enseñanzas deportivas establecidas al amparo del [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre.)*
-- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 24, Art. 35, Art. 45, Art. 149, D. Adicional primera) desde *(Capítulo X. De los centros y del profesorado., D. Final tercera. Modificación de determinados aspectos que se regulan en el Real Decreto 318/2000, de 3 de marzo.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 24, Art. 35, Art. 45, Art. 149, D. Adicional primera) desde *(Capítulo X. De los centros y del profesorado., D. Final tercera. Modificación de determinados aspectos que se regulan en el Real Decreto 318/2000, de 3 de marzo.)*
+- **Fundamentado en**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
+- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
 - **Fundamentado en**: [**BOE-A-2000-5990**](./RD320_2000_establecen_titulos_tecnico_deportivo_tecnico_deportivo.md)
 - **Fundamentado en**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
 - **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
+- **Cita**: [**BOE-A-2002-4371**](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md)
+- **Cita**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Deroga**: [**BOE-A-2002-4371**](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md)
 - **Fundamento de**: [**BOE-A-2010-13564**](./RD935_2010_establecen_titulos_tecnico_deportivo_vela_aparejo.md)
 - **Fundamento de**: [**BOE-A-2011-12632**](./RD878_2011_establece_titulo_tecnico_deportivo_salvamento_socorrismo.md)
 - **Fundamento de**: [**BOE-A-2011-15628**](../08_personal_docente/Osn_edu_establece_formacion_equivalente_formacion_pedagogica.md)
 - **Fundamento de**: [**BOE-A-2011-2615**](./Osn_edu_establece_procedimiento_reconocimiento_formaciones_entrenadores.md)
 - **Fundamento de**: [**BOE-A-2013-10219**](./RD669_2013_establece_titulo_tecnico_deportivo_atletismo_fijan.md)
-- **Cita a**: [**BOE-A-2002-4371**](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md) (D. Transitoria primera) desde *(Capítulo X. De los centros y del profesorado., D. Adicional quinta. Efectos de las formaciones de entrenadores deportivos.)*
-- **Cita a**: [**BOE-A-2002-4371**](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md) (D. Transitoria primera) desde *(Capítulo X. De los centros y del profesorado., D. Adicional séptima. Efectos de las enseñanzas anteriores, cursadas en centros docentes militares y de la guardia civil.)*
-- **Cita a**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) desde *(Capítulo X. De los centros y del profesorado., D. Adicional octava. Formaciones deportivas que no conducen a títulos oficiales.)*
-- **Cita a**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) desde *(Capítulo X. De los centros y del profesorado., D. Adicional duodécima. Otras titulaciones equivalentes a efectos de acceso y tramitación de expedientes de equiparación de formaciones y enseñanzas.)*
+- **Fundamentos derecho**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Articulos**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Articulos**: [**BOE-A-2000-5990**](./RD320_2000_establecen_titulos_tecnico_deportivo_tecnico_deportivo.md)
+- **Articulos**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
+- **Articulos**: [**BOE-A-2002-4371**](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md)
+- **Articulos**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
+- [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2000-5990**](./RD320_2000_establecen_titulos_tecnico_deportivo_tecnico_deportivo.md)
+- [**BOE-A-2002-4371**](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md)
+- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

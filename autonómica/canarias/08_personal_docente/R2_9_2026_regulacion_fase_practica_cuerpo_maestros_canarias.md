@@ -30,12 +30,10 @@ tags:
 - curso 2026-2027
 relaciones:
   fundamenta_en:
-  - norm-est-rd-276-2007
-  - norm-can-l-6-2014
+  - norma_id: norm-can-l-6-2014
 fundamentos_derecho:
 - norma_id: norm-can-d-212-1991
 - norma_id: norm-can-d-84-2024
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
@@ -64,7 +62,7 @@ A los anteriores hechos les son de aplicación los siguientes
 FUNDAMENTOS DE DERECHO
 Primero.- El [Real Decreto 276/2007](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md), de 23 de febrero, por el que se aprueba el Reglamento de  
 ingreso, accesos y adquisición de nuevas especialidades en los Cuerpos docentes a que se refiere la  
-[Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, y se regula el régimen transitorio de ingreso a  
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y se regula el régimen transitorio de ingreso a  
 que se refiere la Disposición Transitoria Decimoséptima de la citada Ley.
 Concretamente, los artículos 30 y 31 hacen referencia a la regulación y evaluación de la fase de  
 prácticas en los procedimientos selectivos de ingreso y acceso a los diferentes Cuerpos docentes no  
@@ -116,7 +114,7 @@ Las personas seleccionadas tendrán que realizar un período de prácticas tutel
 tres meses y medio de servicios efectivos con plenitud de funciones docentes en el centro  
 educativo de destino adjudicado a lo largo del curso 2026-2027.
 Las  personas  nombradas  funcionarias  en  prácticas  deberán  realizar  las  funciones 
-encomendadas en el artículo 91 de la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación,  
+encomendadas en el artículo 91 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación,  
 modificado por el artículo único 55 ter en los apartados a) y g) por la Ley Orgánica 3/2020, 
 de 29 de diciembre, que, en todo caso, comprenderán el desarrollo de actividades en  
 relación con la programación del aula y la evaluación del alumnado, la tutorización de los  
@@ -342,3 +340,20 @@ MONICA RAMIREZ BARBOSA - DIRECTOR/A GENERAL DE PERSONAL Fecha: 01/09/2026 - 14:3
 Este documento ha sido registrado electrónicamente:
 RESOLUCION - Nº: 5581 / 2026 - Tomo: 1 - Libro: 289 - Fecha: 02/09/2026 08:20:51 Fecha: 02/09/2026 - 08:20:51
  0k1dftTgaF3dilDBxY4Ssgvo9d3MaoTT7
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamenta en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+
+### Fundamentos de Derecho
+- [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- [**BOE-A-2007-5478**](../../../estatal/08_personal_docente/RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
+

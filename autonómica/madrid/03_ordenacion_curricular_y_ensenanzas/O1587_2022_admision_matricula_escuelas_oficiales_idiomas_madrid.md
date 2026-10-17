@@ -28,17 +28,17 @@ tags:
 - idiomas
 - madrid
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-d-52-2021
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-mad-d106-2018-ordenacion-ensenanzas-idiomas-regimen-especial-madrid
 - norma_id: norm-mad-o2414-2019-organizacion-funcionamiento-evaluacion-ensenanzas-idiomas-eoi-madrid
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-rd-1041-2017
 - norma_id: norm-es-2010-12201
+relaciones: {}
 ---
 # Orden 1587/2022, de 8 de junio, de la Consejería de Educación, Universidades, Ciencia y Portavocía, por la que se regula el procedimiento de admisión y matrícula del alumnado oficial y libre en las escuelas oficiales de idiomas de la Comunidad de Madrid
 
@@ -51,7 +51,7 @@ ORDEN 1587/2022, de 8 de junio, de la Consejería de Educación, Universida-
 des, Ciencia y Portavocía, por la que se regula el procedimiento de admisión y
 matrícula del alumnado oficial y libre en las escuelas oficiales de idiomas de la
 Comunidad de Madrid.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, establece en su artículo 59,
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece en su artículo 59,
 apartado 1, que las enseñanzas de idiomas tienen por objeto capacitar al alumnado para el
 uso adecuado de los distintos idiomas, fuera de las etapas ordinarias del sistema educativo,
 y organiza los niveles en básico, intermedio y avanzado, estableciendo la correspondencia
@@ -64,7 +64,7 @@ distinto del cursado en la educación secundaria obligatoria.
 El [Real Decreto 1041/2017](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1041_2017_exigencias_minimas_curriculo_basico_idiomas_regimen_especial.md), de 22 de diciembre, por el que se fijan las exigencias mí-
 nimas del nivel básico a efectos de certificación, se establece el currículo básico de los ni-
 veles Intermedio B1, Intermedio B2, Avanzado C1, y Avanzado C2, de las Enseñanzas de
-Idiomas de régimen especial reguladas por la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Edu-
+Idiomas de régimen especial reguladas por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Edu-
 cación, y se establecen las equivalencias entre las enseñanzas de idiomas de régimen espe-
 cial reguladas en diversos planes de estudios y las de este real decreto, dispone en su artícu-
 lo 2, titulado “Acceso a las Enseñanzas de Idiomas”, que “las Administraciones educativas
@@ -406,7 +406,7 @@ a)
 Preferentemente, de forma telemática, a través de la Secretaría Virtual del sistema
 de gestión educativa o, en su defecto, en los registros electrónicos previstos en el
 
-#### Artículo 16. 4.a) de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre. Para la presentación telemáti-
+#### Artículo 16. 4.a) de la Ley 39/2015, de 1 de octubre. Para la presentación telemáti-
 
 ca de solicitudes será necesario disponer de uno de los certificados electrónicos re-
 conocidos o cualificados de firma electrónica que sean operativos en la Comuni-
@@ -609,7 +609,7 @@ a)
 Preferentemente, de forma telemática, a través de la Secretaría Virtual del sistema
 de gestión educativa o, en su defecto, en los registros electrónicos previstos en el
 
-#### Artículo 16. 4.a) de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre. Para la presentación telemáti-
+#### Artículo 16. 4.a) de la Ley 39/2015, de 1 de octubre. Para la presentación telemáti-
 
 ca de solicitudes será necesario disponer de uno de los certificados electrónicos re-
 conocidos o cualificados de firma electrónica que sean operativos en la Comuni-
@@ -723,3 +723,20 @@ El Consejero de Educación, Universidades, Ciencia
 y Portavoz del Gobierno,
 ENRIQUE OSSORIO CRESPO
 (03/12.211/22)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D52_2021 Procedimiento Elaboracion Disposiciones Normativas en Madrid**](../01_marco_normativo_general_y_organico/D52_2021_procedimiento_elaboracion_disposiciones_normativas_madrid.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [**D106 2018 Ordenacion Ensenanzas Idiomas Regimen Especial Madrid**](./D106_2018_ordenacion_ensenanzas_idiomas_regimen_especial_madrid.md)
+- [**O2414 2019 Organizacion Funcionamiento Evaluacion Ensenanzas Idiomas Eoi Madrid**](./O2414_2019_organizacion_funcionamiento_evaluacion_ensenanzas_idiomas_eoi_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**RD1041_2017 Curriculo Basico de Idiomas de Regimen Especial**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1041_2017_exigencias_minimas_curriculo_basico_idiomas_regimen_especial.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

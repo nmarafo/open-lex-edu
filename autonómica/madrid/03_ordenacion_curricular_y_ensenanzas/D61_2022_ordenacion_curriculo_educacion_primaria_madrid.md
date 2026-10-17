@@ -66,27 +66,16 @@ relaciones:
     - Art. 137
     disposiciones_destino:
     - D. Final primera
-  - norma_id: norm-es-c-1978
-    titulo_destino: Título V
-    capitulo_destino: Capítulo IV
-    articulos_destino:
-    - Art. 109
-    - Art. 17
-    - Art. 2
-    - Art. 137
-    disposiciones_destino:
-    - D. Final primera
   - norma_id: norm-mad-d-29-2013
   - norma_id: norm-es-l-39-2015
   desarrolla:
   - norma_id: norm-es-lo-2-2006
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-d-52-2021
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-mad-l1-2022
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-rd-157-2022
@@ -103,8 +92,8 @@ Vicepresidencia, Consejería de Educación y Universidades
 DECRETO 61/2022, de 13 de julio, del Consejo de Gobierno, por el que se esta-
 blece para la Comunidad de Madrid la ordenación y el currículo de la etapa de
 Educación Primaria.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, tras su modificación por la Ley
-Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, tras su modificación por la Ley
+Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3
 de mayo, de Educación, define el currículo como el conjunto de objetivos, competencias,
 contenidos, métodos pedagógicos y criterios de evaluación de cada una de las enseñanzas.
 El capítulo III del título preliminar, referido al currículo y a la distribución de competen-
@@ -179,7 +168,7 @@ ciones normativas de carácter general de la Comunidad de Madrid.
 Conforme a los principios de necesidad y eficacia, esta norma responde al interés ge-
 neral de ordenar, de acuerdo a lo dispuesto en el [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo, el
 currículo de la etapa de Educación Primaria en la Comunidad de Madrid, siendo el instru-
-mento más eficaz para dar respuesta al artículo 6.5 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de
+mento más eficaz para dar respuesta al artículo 6.5 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de
 mayo, y su desarrollo posterior según indica el artículo 11.3 del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de
 1 de marzo, en los que se determina que las administraciones educativas establecerán el
 currículo de la Educación Primaria. Se identifican, además, de forma clara, los fines perse-
@@ -247,7 +236,7 @@ ceso educativo del alumnado.
 
 #### Artículo 4. Elementos curriculares
 
-El artículo 6.1 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, establece que
+El artículo 6.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece que
 el currículo lo conforman el conjunto de objetivos, competencias, contenidos, métodos pe-
 dagógicos y criterios de evaluación de cada una de las enseñanzas. El artículo 2 del Real
 Decreto 157/2022, de 1 de marzo, define objetivos, competencias clave, competencias es-
@@ -416,7 +405,7 @@ programaciones didácticas de cada curso.
 1.
 De conformidad con el [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo, las enseñanzas de
 religión se incluirán en la Educación Primaria de acuerdo con lo establecido en la disposi-
-ción adicional segunda de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+ción adicional segunda de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 2.
 Al inicio de la etapa, los padres o tutores legales podrán manifestar la voluntad de
 que sus hijos reciban o no enseñanzas de religión. Dicha decisión será susceptible de ser
@@ -892,7 +881,7 @@ BOCM
 
 1.
 Los centros dispondrán de autonomía pedagógica, de organización y de gestión,
-en los términos recogidos en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, en las normas que la
+en los términos recogidos en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, en las normas que la
 desarrollan, así como en lo dispuesto en este Decreto y en su normativa de desarrollo.
 2.
 Los centros decidirán su oferta formativa y fijarán la concreción del currículo. En
@@ -970,7 +959,7 @@ No obstante lo anterior, los estándares de aprendizaje evaluables que figuran e
 los Anexos del citado Decreto 89/2014, de 24 de julio, tendrán carácter orientativo para los
 cursos segundo, cuarto y sexto durante el curso escolar 2022-2023.
 
-#### Disposición TRANSITORIA SEGUNDA. Aplicabilidad del [Real Decreto 984/2021](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md), de 16 de noviembre,
+#### Disposición TRANSITORIA SEGUNDA. Aplicabilidad del Real Decreto 984/2021, de 16 de noviembre,
 
 por el que se regulan la evaluación y la promoción en la Educación Primaria,
 así como la evaluación, la promoción y la titulación en la Educación Secundaria
@@ -7264,3 +7253,29 @@ Religión
 1,5
 1,5
 (03/14.735/22)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Fundamentado en**: [**D29_2013 Libertad Eleccion Centro Escolar Madrid**](../05_alumnado_y_servicios_escolares/D29_2013_libertad_eleccion_centro_escolar_madrid.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D52_2021 Procedimiento Elaboracion Disposiciones Normativas en Madrid**](../01_marco_normativo_general_y_organico/D52_2021_procedimiento_elaboracion_disposiciones_normativas_madrid.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [Ley 1/2022, de 10 de febrero, Maestra de Libertad de Elección Educativa de la Comunidad...](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**RD157_2022 Ensenanzas Minimas de Educacion Primaria**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
+- [**BOE-A-2021-18812**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

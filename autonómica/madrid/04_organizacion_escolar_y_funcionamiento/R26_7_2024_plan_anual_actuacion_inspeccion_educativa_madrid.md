@@ -13,7 +13,7 @@ fecha_disposicion: '2024-08-21'
 fecha_publicacion: '2024-08-21'
 boletin: BOCM
 numero_boletin: '199'
-estado: Vigente
+estado: Derogada
 redaccion: original
 fuente_oficial: https://www.bocm.es/boletin/CM_Orden_BOCM/2024/08/21/BOCM-20240821-7.PDF
 clasificacion:
@@ -25,7 +25,7 @@ tags:
 - actuacion_inspectora
 - madrid
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-d248-2023
 - norma_id: norm-mad-l1-2022
 - norma_id: norm-mad-d61-2019-organizacion-estructura-funcionamiento-inspeccion-educativa-madrid
@@ -33,9 +33,13 @@ fundamentos_derecho:
 - norma_id: norm-mad-d32-2019
 - norma_id: norm-mad-o6-2023
 - norma_id: norm-mad-r4-10-2022-instrucciones-protocolo-actuacion-acoso-escolar-centros-docentes-madrid
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+- norma_id: norm-mad-d120-2017
+- norma_id: norm-mad-d60-2020
+relaciones:
+  derogada_por:
+  - norma_id: norm-mad-r30-7-2026-plan-anual-actuacion-inspeccion-educativa-madrid-2026-2027
 ---
 # Resolución de 26 de julio de 2024, de la Viceconsejería de Política y Organización Educativa, por la que se aprueba el Plan Anual de Actuación de la Inspección Educativa para el curso 2024-2025
 
@@ -153,7 +157,7 @@ rritoriales.
 1.
 Legislación aplicable
 1.1.
-[Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 1.2.
 [Ley 1/2022](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md), de 10 de febrero, Maestra de Libertad de Elección Educativa de la
 Comunidad de Madrid.
@@ -555,7 +559,7 @@ tad y responsabilidad.
 ral Anual y Memoria.
 — Supervisar los resultados académicos, con especial atención a los referidos en el
 
-#### Artículo 5. 1.h. de la [Ley 1/2022](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md), de 10 de febrero, así como comprobar su difusión
+#### Artículo 5. 1.h. de la Ley 1/2022, de 10 de febrero, así como comprobar su difusión
 
 entre los miembros de la comunidad educativa.
 — Elaborar un informe con propuestas de mejora para los centros y con recomenda-
@@ -640,7 +644,7 @@ Actuaciones de atención preferente.
 Las actuaciones de atención preferente responden a los objetivos y a las líneas priori-
 tarias de la consejería con competencias en materia de educación, según se establece en el
 
-#### Artículo 22. de la [Orden 732/2021](./O732_2021_desarrollo_decreto_inspeccion_educativa_madrid.md), de 24 de marzo. Su planificación corresponde a la Sub-
+#### Artículo 22. de la Orden 732/2021, de 24 de marzo. Su planificación corresponde a la Sub-
 
 dirección General de Inspección Educativa.
 
@@ -655,7 +659,7 @@ manos”.
 — Supervisión de la ordenación académica de los centros de Formación Profesional
 derivada de la aplicación del Real Decreto 659/2022, de 18 de julio, por el que se
 desarrolla la ordenación del Sistema de Formación Profesional de la Ley Orgáni-
-ca 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3
+ca 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3
 de mayo, de Educación.
 4.3.1.
 Actuación de atención preferente de supervisión de la fase de prácticas del
@@ -758,7 +762,7 @@ Consejo de Gobierno, tiene conferidas las funciones de planificación y desarrol
 das dirigidas a favorecer la convivencia en los centros docentes, así como la coordinación
 de los diferentes servicios y unidades que intervienen en los conflictos de convivencia esco-
 lar y en las situaciones de acoso escolar.
-El Decreto 60/2020, de 29 de julio, del Consejo de Gobierno, por el que se modifica el
+El [Decreto 60/2020](../07_convivencia_bienestar_y_protocolos/D60_2020_modificacion_decreto_marco_regulador_convivencia_centros_docentes_madrid.md), de 29 de julio, del Consejo de Gobierno, por el que se modifica el
 [Decreto 32/2019](../07_convivencia_bienestar_y_protocolos/D32_2019_marco_regulador_convivencia_centros_docentes_madrid.md), de 9 de abril, del Consejo de Gobierno, por el que se establece el Marco
 
 BOCM
@@ -951,7 +955,7 @@ pectores de educación. El artículo 53 de la [Orden 732/2021](./O732_2021_desar
 formación permanente de los inspectores de educación estará orientada a la adquisición y
 profundización en los conocimientos y técnicas relativas a sus funciones, capacidades y ac-
 tuaciones.
-El Decreto 120/2017, de 3 de octubre, del Consejo de Gobierno, por el que se regula
+El [Decreto 120/2017](../08_personal_docente/D120_2017_formacion_permanente_dedicacion_innovacion_personal_docente_madrid.md), de 3 de octubre, del Consejo de Gobierno, por el que se regula
 la formación permanente, la dedicación y la innovación del personal docente no universi-
 tario de la Comunidad de Madrid recoge en su disposición adicional primera, que las acti-
 vidades integradas en los planes de formación y de actualización profesional de los inspec-
@@ -1080,7 +1084,7 @@ Y ORGANIZACIÓN EDUCATIVA PARA LA EVALUACIÓN
 DE LA FUNCIÓN DIRECTIVA DE LOS DIRECTORES DE CENTROS
 PÚBLICOS NO UNIVERSITARIOS DE LA COMUNIDAD DE MADRID
 EN EL CURSO 2024-2025
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, modificada por la Ley Orgáni-
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por la Ley Orgáni-
 ca 3/2020, de 29 de diciembre, dentro del Título V dedica el capítulo IV a la Dirección de
 los centros públicos. Acerca de la evaluación de los directores se prevé específicamente en
 el artículo 139.3 que los directores serán evaluados al final de su mandato y aquellos que
@@ -1119,7 +1123,7 @@ Segunda
 Competencia, finalidades y efectos
 1.
 La competencia para evaluar la función directiva corresponde a la Inspección Edu-
-cativa, de acuerdo con lo establecido en el artículo 146.2 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de
+cativa, de acuerdo con lo establecido en el artículo 146.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de
 mayo, de Educación.
 2.
 La evaluación del ejercicio de la dirección persigue la mejora de la gobernanza de
@@ -1248,7 +1252,7 @@ Para obtener la valoración positiva será necesaria la valoración favorable en
 y cada uno de los ámbitos. En caso de que la valoración no sea positiva, deberá motivarse
 y, si de la misma se dedujera un posible incumplimiento grave de las funciones del cargo
 del director, se procederá a incoar expediente contradictorio en los términos establecidos en
-el artículo 138 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+el artículo 138 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 4.
 El resultado provisional de la evaluación será trasladado al interesado para que, en
 un plazo de diez días hábiles, pueda alegar y presentar los documentos y justificaciones per-
@@ -1258,3 +1262,25 @@ tación, notificándose el resultado definitivo de la evaluación.
 La Dirección de Área Territorial remitirá el resultado de la evaluación a la Dirección
 General de Recursos Humanos, a los efectos oportunos.
 (03/13.099/24)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Derogada por**: [Resolución de 30 de julio de 2026, de la Viceconsejería de Política y Organización Educ...](./R30_7_2026_plan_anual_actuacion_inspeccion_educativa_madrid_2026_2027.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D248_2023 Estructura Organica Consejeria Educacion Ciencia Universidades Madrid**](../01_marco_normativo_general_y_organico/D248_2023_estructura_organica_consejeria_educacion_ciencia_universidades_madrid.md)
+- [Ley 1/2022, de 10 de febrero, Maestra de Libertad de Elección Educativa de la Comunidad...](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md)
+- [**Reglamento Organico De La Inspeccion Educativa De La Comunidad De Madrid**](./D61_2019_organizacion_estructura_funcionamiento_inspeccion_educativa_madrid.md)
+- [**Desarrollo De La Organizacion Y Funcionamiento De La Inspeccion Educativa Madrid**](./O732_2021_desarrollo_decreto_inspeccion_educativa_madrid.md)
+- [Decreto 32/2019, de 9 de abril, por el que se establece el marco regulador de la conviv...](../07_convivencia_bienestar_y_protocolos/D32_2019_marco_regulador_convivencia_centros_docentes_madrid.md)
+- [**O6_2023 Creacion Unidad Convivencia Acoso Escolar Madrid**](../07_convivencia_bienestar_y_protocolos/O6_2023_creacion_unidad_convivencia_contra_acoso_escolar_madrid.md)
+- [**R4 10 2022 Instrucciones Protocolo Actuacion Acoso Escolar Centros Docentes Madrid**](../07_convivencia_bienestar_y_protocolos/R4_10_2022_instrucciones_protocolo_actuacion_acoso_escolar_centros_docentes_madrid.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**D120_2017 Formacion Permanente Dedicacion e Innovacion del Personal Docente Madrid**](../08_personal_docente/D120_2017_formacion_permanente_dedicacion_innovacion_personal_docente_madrid.md)
+- [**D60_2020 Modificacion del Decreto 32_2019 de Convivencia Escolar Madrid**](../07_convivencia_bienestar_y_protocolos/D60_2020_modificacion_decreto_marco_regulador_convivencia_centros_docentes_madrid.md)
+

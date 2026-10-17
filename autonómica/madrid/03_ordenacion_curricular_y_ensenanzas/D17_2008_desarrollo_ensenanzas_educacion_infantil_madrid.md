@@ -12,7 +12,7 @@ fecha_disposicion: '2008-03-06'
 fecha_publicacion: '2008-03-12'
 boletin: BOCM
 numero_boletin: '61'
-estado: Vigente
+estado: Derogada
 redaccion: original
 fuente_oficial: https://www.bocm.es/boletin/CM_Orden_BOCM/2008/03/12/2008-03-12_06032008_0001.pdf
 clasificacion:
@@ -25,14 +25,16 @@ tags:
 - segundo_ciclo_infantil
 - madrid
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-mad-d18-2008-requisitos-minimos-centros-primer-ciclo-educacion-infantil-madrid
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-1999-23750
 - norma_id: norm-es-lo-8-1985
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+relaciones:
+  derogada_por:
+  - norma_id: norm-mad-d-36-2022
 ---
 # Decreto 17/2008, de 6 de marzo, del Consejo de Gobierno, por el que se desarrollan, para la Comunidad de Madrid, las enseñanzas de la Educación Infantil
 
@@ -42,7 +44,7 @@ fundamentos_derecho:
 DECRETO 17/2008, de 6 de marzo, del Consejo de Go-
 bierno, por el que se desarrollan para la Comunidad de
 Madrid las enseñanzas de la Educación Infantil.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación (LOE, en
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE, en
 adelante), en su artículo 6.2, establece que el Gobierno fijará los as-
 pectos básicos del currículo, que constituyen las enseñanzas míni-
 mas, con el fin de asegurar una formación común y garantizar la va-
@@ -343,7 +345,7 @@ centro que así lo tenga establecido en su proyecto educativo.
 1.
 La enseñanza de la religión se ajustará a lo dispuesto en la
 
-#### Disposición adicional segunda. de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de
+#### Disposición adicional segunda. de la Ley Orgánica 2/2006, de 3 de
 
 mayo, de Educación.
 2.
@@ -431,14 +433,14 @@ y demás materiales educativos que hayan de usarse en los centros
 estará sujeta al hecho de que aquellos se adapten a los contenidos
 educativos y al currículo normativamente dispuestos en el presente
 Decreto, todo ello de acuerdo con lo establecido en la disposición
-adicional cuarta de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Edu-
+adicional cuarta de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Edu-
 cación.
 4.
 La Administración educativa de la Comunidad de Madrid
 ejercerá, a través del Servicio de la Inspección Educativa, la compe-
 tencia supervisora sobre los libros de texto y demás materiales di-
 dácticos, de acuerdo con lo establecido en el apartado 3 de la dispo-
-sición adicional cuarta de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md).
+sición adicional cuarta de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md).
 5.
 Los centros, en el ejercicio de su autonomía, podrán adoptar
 experimentaciones, planes de trabajo o determinadas formas de orga-
@@ -454,7 +456,7 @@ gundo ciclo establecido en el Anexo I del presente Decreto, concre-
 ción que formará parte de la propuesta pedagógica que se incluirá en
 el proyecto educativo del centro, de acuerdo con lo dispuesto en el
 
-#### Artículo 14. 2 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md).
+#### Artículo 14. 2 de la Ley Orgánica 2/2006.
 
 2.
 La propuesta pedagógica en Educación Infantil incluirá la
@@ -1636,7 +1638,7 @@ Consejería de Educación
 Gobierno, por el que se establecen los requisitos mínimos
 de los centros que imparten primer ciclo de Educación In-
 fantil en el ámbito de la Comunidad de Madrid.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, establece
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece
 la Educación Infantil como la primera etapa del sistema educativo,
 distinguiendo dos ciclos, el primero hasta los tres años de edad y el
 segundo desde los tres a los seis años de edad.
@@ -1657,7 +1659,7 @@ Madrid, en su ámbito territorial, regule las titulaciones que deben
 poseer dichos profesionales.
 El Real Decreto 806/2006, de 30 de junio, por el que se establece
 el calendario de aplicación de la nueva ordenación del sistema edu-
-cativo, establecido en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de
+cativo, establecido en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de
 Educación, regula en su artículo 4 que antes de la fecha de implan-
 tación del primer ciclo de la Educación Infantil y, en todo caso, an-
 tes del 31 de diciembre del año 2007, se establecerán los requisitos
@@ -1957,7 +1959,7 @@ tres años a partir de la entrada en vigor de este Decreto para obtener
 dicha autorización, según lo establecido en la disposición adicional
 cuarta del Real Decreto 806/2006, de 30 de junio, por el que se es-
 tablece el calendario de aplicación de la nueva ordenación del siste-
-ma educativo, establecido por la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de
+ma educativo, establecido por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de
 mayo, de Educación.
 
 #### Disposición DEROGATORIA ÚNICA. Derogación normativa
@@ -2475,7 +2477,7 @@ Junta de Méritos y el informe favorable emitido por la Dirección
 General de Gestión de Recursos Humanos,
 RESUELVO:
 
-#### Artículo . Primero
+Primero
 
 Declarar asignado el puesto de trabajo a la funcionaria que se ex-
 presa en el Anexo.
@@ -2557,7 +2559,7 @@ cionario de administración y servicios de la Administración General
 de la Comunidad de Madrid y sus organismos autónomos,
 RESUELVO:
 
-#### Artículo . Primero
+Primero
 
 Designar a las personas que se relacionan en el Anexo Único de
 la presente Resolución miembros de la Comisión del Organismo
@@ -2679,7 +2681,7 @@ Vistas las disposiciones citadas y las demás normas de general y
 pertinente aplicación,
 RESUELVO:
 
-#### Artículo . Que los titulares de carnés que realizaron el curso de capacitación
+Que los titulares de carnés que realizaron el curso de capacitación
 
 con anterioridad al 1 de enero del 2006, fecha de iniciación de los
 cursos impartidos en base a los temarios modificados por la Orden
@@ -2847,7 +2849,7 @@ de la Comunidad de Madrid.
 En su virtud
 DISPONGO:
 
-#### Artículo . Artículo único
+Artículo único
 
 Aprobar los criterios y prioridades de actuación en materia de ins-
 pección de Sanidad dentro de la Comunidad de Madrid para el
@@ -3240,7 +3242,7 @@ De acuerdo con la propuesta de la Dirección General de Agricul-
 tura y Desarrollo Rural,
 DISPONGO:
 
-#### Artículo . Primero
+Primero
 
 Desafectar del dominio público pecuario los terrenos pertene-
 cientes a la vía pecuaria “Cañada de la Alameda y Rejas” en el tra-
@@ -6644,3 +6646,20 @@ PD, la subdirectora provincial de Prestaciones, María Jesús Zapate-
 ro Ponte.
 (D. G.—522)
 (02/10/08)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Derogada por**: [**D36_2022 Ordenacion y Curriculo Educacion Infantil Madrid**](./D36_2022_ordenacion_curriculo_educacion_infantil_madrid.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [**Requisitos Minimos Centros Primer Ciclo Educacion Infantil Madrid**](../02_gestion_y_administracion_centros/D18_2008_requisitos_minimos_centros_primer_ciclo_educacion_infantil_madrid.md)
+- [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

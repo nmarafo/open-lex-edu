@@ -39,7 +39,11 @@ fundamentos_derecho:
 - norma_id: norm-and-d285-2010-regulacion-sistema-informacion-seneca-andalucia
 - norma_id: norm-and-d301-2009
 - norma_id: norm-and-361-2011
+categoria: 04_organizacion_escolar_y_funcionamiento
+fecha_promulgacion: '2012-03-28'
+comunidad_autonoma: Andalucía
 ---
+
 # Orden de 19 de marzo de 2012, por la que se regula la organización y el funcionamiento de los conservatorios elementales y de los conservatorios profesionales de música, así como el horario de los centros, del alumnado y del profesorado.
 
 ## Preámbulo
@@ -860,7 +864,15 @@ competente en materia de educación.
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)**](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
-- **Desarrolla**: [**LO2_2006 Ley Orgánica de Educación**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 
+### Fundamentos de Derecho
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [Decreto 285/2010, de 11 de mayo, por el que se regula el Sistema de Información Séneca ...](../02_gestion_y_administracion_centros/D285_2010_regulacion_sistema_informacion_seneca_andalucia.md)
+- [Decreto 301/2009, de 14 de julio, por el que se regula el calendario y la jornada escol...](./D301_2009_regulacion_calendario_jornada_escolar_andalucia.md)
+- [Decreto 361/2011, de 7 de diciembre, por el que se aprueba el Reglamento Orgánico de lo...](./D361_2011_reglamento_organico_conservatorios_musica_danza_andalucia.md)

@@ -31,31 +31,30 @@ tags:
 - canarias
 relaciones:
   desarrolla:
-  - norm-es-lo-2-2006
+  - norma_id: norm-es-lo-2-2006
   fundamentado_en:
-  - norm-es-lo-2-2006
-  - norm-can-l-6-2014
-  - norm-es-l-39-2015
+  - norma_id: norm-es-lo-2-2006
+  - norma_id: norm-can-l-6-2014
+  - norma_id: norm-es-l-39-2015
 fundamentos_derecho:
 - norma_id: norm-can-l-6-2014
 - norma_id: norm-can-lo-1-2018
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-can-o-2022-03-03-desarrollo-admision
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-lo-8-1985
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 ---
-# [Decreto 9/2022](./O3_3_2022_desarrollo_procedimiento_admision_alumnado_centros_docentes_canarias.md), de 20 de enero, por el que se regula la admisión del alumnado en los centros docentes que oferten enseñanzas no universitarias sostenidas con fondos públicos en la Comunidad Autónoma de Canarias.
+# Decreto 9/2022, de 20 de enero, por el que se regula la admisión del alumnado en los centros docentes que oferten enseñanzas no universitarias sostenidas con fondos públicos en la Comunidad Autónoma de Canarias.
 
 ## Preámbulo
 
 Viernes 28 de enero de 2022
 I. Disposiciones generales
 Consejería de Educación, Universidades, Cultura y Deportes
-[DECRETO 9/2022](./O3_3_2022_desarrollo_procedimiento_admision_alumnado_centros_docentes_canarias.md), de 20 de enero, por el que se regula la admisión del alumnado 
+DECRETO 9/2022, de 20 de enero, por el que se regula la admisión del alumnado 
 en centros docentes que oferten enseñanzas no universitarias sostenidas con fondos 
 públicos en la Comunidad Autónoma de Canarias.
 PREÁMBULO
@@ -82,7 +81,7 @@ públicos y privados concertados, de tal forma que se garantice el derecho a la 
 y el acceso en condiciones de igualdad y que, en todo caso, se atenderá a una adecuada y 
 equilibrada distribución entre los centros escolares de alumnado con necesidad específica 
 de apoyo educativo.
-Por su parte, la [Ley Orgánica 2/2006](./O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación modificada por la 
+Por su parte, la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación modificada por la 
 Ley Orgánica 3/2020, de 29 de diciembre, establece que las Administraciones educativas 
 regularán la admisión de alumnos y alumnas en centros públicos y privados concertados 
 de tal forma que garantice el derecho a la educación, el acceso en condiciones de igualdad 
@@ -108,7 +107,7 @@ privados concertados de la Comunidad Autónoma de Canarias, y la Orden de 27 de
 de 2007, de la Consejería de Educación, Cultura y Deportes, por la que se desarrolla el 
 procedimiento de admisión del alumnado en las enseñanzas no universitarias en los centros 
 docentes públicos y privados concertados de la Comunidad Autónoma de Canarias.
-La última modificación de la [Ley Orgánica 2/2006](./O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, supone un profundo 
+La última modificación de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, supone un profundo 
 cambio en materia de admisión, tanto en los principios básicos que definen el procedimiento 
 de admisión, como en cuestiones concretas de dicho procedimiento. Así, se establecen 
 nuevos criterios de admisión a aplicar cuando no existan plazas suficientes, como el 
@@ -544,7 +543,7 @@ relativo a la protección de las personas físicas en lo que respecta al tratami
 personales y a la libre circulación de estos datos y por el que se deroga la Directiva 95/46/CE 
 (Reglamento General de Protección de Datos), en la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, 
 de Protección de Datos Personales y garantía de los derechos digitales, y en la Disposición 
-adicional vigesimotercera de la [Ley Orgánica 2/2006](./O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, o normas que las sustituyan.
+adicional vigesimotercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, o normas que las sustituyan.
 Disposición adicional cuarta.- Incumplimiento de normas.
 1. La dirección del centro público para el que se solicita plaza deberá velar porque 
 el procedimiento de admisión se realice según lo establecido en el presente Decreto y en 
@@ -606,8 +605,20 @@ Manuela de Armas Rodríguez.
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO2_2006 Ley Orgánica de Educación**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**Ley 6/2014, de 25 de julio, Canaria de Educación no Universitaria**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**LO2_2006 Ley Orgánica de Educación**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**Ley 39/2015 del Procedimiento Administrativo Común**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+
+### Fundamentos de Derecho
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**O3_3_2022 Desarrollo Admision Alumnado Canarias**](./O3_3_2022_desarrollo_procedimiento_admision_alumnado_centros_docentes_canarias.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

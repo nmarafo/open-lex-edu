@@ -24,34 +24,16 @@ tags:
 relaciones:
   cita:
   - norma_id: norm-es-2002-12018
-  - norma_id: norm-es-2002-12018
-    articulos_destino:
-    - Art. 11
   - norma_id: norm-es-l-53-1984
     articulos_origen:
     - Art. 15
     articulos_destino:
     - Art. 3
-  - norma_id: norm-es-2002-12018
-    articulos_origen:
-    - Art. 17
-    articulos_destino:
-    - Art. 8
   desarrolla:
   - norma_id: norm-es-2002-12018
     articulos_destino:
     - Art. 11
     - Art. 10
-  - norma_id: norm-es-2002-12018
-    articulos_origen:
-    - Art. 1
-    articulos_destino:
-    - Art. 11
-  - norma_id: norm-es-2002-12018
-    articulos_origen:
-    - Art. 6
-    articulos_destino:
-    - Art. 8
   concordancia:
   - norma_id: norm-es-2002-12018
     articulos_origen:
@@ -64,24 +46,6 @@ relaciones:
     - Art. 12
     articulos_destino:
     - Art. 11
-  - norma_id: norm-es-2002-12018
-    articulos_origen:
-    - D. Final primera. Título competencial.
-    articulos_destino:
-    - Art. 149
-    - Art. 11
-    disposiciones_destino:
-    - D. Final primera
-    - D. Final tercera
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final primera. Título competencial.
-    articulos_destino:
-    - Art. 149
-    - Art. 11
-    disposiciones_destino:
-    - D. Final primera
-    - D. Final tercera
   - norma_id: norm-es-l-53-1984
   - norma_id: norm-es-lo-2-2006
   fundamento_de:
@@ -89,7 +53,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-lo-2-2006
   articulos:
-  - norma_id: '22'
   - norma_id: norm-es-l-53-1984
   - norma_id: norm-es-2002-12018
 fundamentos_derecho:
@@ -100,7 +63,7 @@ fundamentos_derecho:
 
 ## Preámbulo
 
-La [Ley Orgánica 5/2002](LO5_2002_cualificaciones_formacion_profesional.md), de 19 de junio, de las Cualificaciones y de la Formación Profesional, tiene por objeto «la ordenación de un sistema integral de formación profesional, cualificaciones y acreditación, que responda con eficacia y transparencia a las demandas sociales y económicas a través de las diversas modalidades formativas».
+La [Ley Orgánica 5/2002](./LO5_2002_cualificaciones_formacion_profesional.md), de 19 de junio, de las Cualificaciones y de la Formación Profesional, tiene por objeto «la ordenación de un sistema integral de formación profesional, cualificaciones y acreditación, que responda con eficacia y transparencia a las demandas sociales y económicas a través de las diversas modalidades formativas».
 
 El artículo 11.1 de la [Ley Orgánica 5/2002](./LO5_2002_cualificaciones_formacion_profesional.md) habilita al Gobierno para establecer los requisitos básicos que deben reunir los centros que impartirán ofertas de formación profesional conducentes a la obtención de títulos de formación profesional y certificados de profesionalidad. Asimismo, el artículo 11.4 prevé la denominación de Centros integrados para aquellos centros de formación profesional que se caractericen por impartir todas las ofertas formativas a las que se refiere el artículo 10.1 de la misma. El objetivo de los Centros integrados es desarrollar acciones formativas derivadas de la integración de las ofertas de formación profesional, dirigidas a la población demandante, jóvenes, trabajadores en activo ocupados y desempleados, que faciliten el aprendizaje a lo largo de la vida.
 
@@ -368,35 +331,37 @@ MARÍA TERESA FERNÁNDEZ DE LA VEGA SANZ
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
-- **Fundamentado en**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamento de**: [**RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**](../02_gestion_y_administracion_centros/RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md)
-- **Fundamento de**: [**Resolucion BOC 43**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R29_7_2025_comunidad_autonoma_canarias_celebrar_curso_escolar.md)
+- **Fundamentado en**: **BOE-A-2002-12018**
+- **Fundamentado en**: **L53_1984 Incompatibilidades del Personal Publico**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamento de**: **RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**
+- **Fundamento de**: **Resolucion BOC 43**
 
 ### Fundamentos de Derecho
 
-- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**L6_2014 Ley Canaria de Educacion**](../../autonómica/canarias/01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md)
-- [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
+- **LO2_2006 Ley Organica de Educacion**
+- **L6_2014 Ley Canaria de Educacion**
+- **L53_1984 Incompatibilidades del Personal Publico**
+- **BOE-A-2002-12018**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md) (Art. 11, Art. 10)
-- **Desarrolla**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md) (Art. 11) desde *(Art. 1)*
-- **Desarrolla**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md) (Art. 8) desde *(Art. 6)*
-- **Fundamentado en**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md) (Art. 11) desde *(Art. 12)*
-- **Fundamentado en**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md) (Art. 149, Art. 11, D. Final primera, D. Final tercera) desde *(D. Final primera. Título competencial.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, Art. 11, D. Final primera, D. Final tercera) desde *(D. Final primera. Título competencial.)*
+### Relaciones Directas
+- **Cita**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
+- **Cita**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md)
+- **Desarrolla**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
+- **Concordancia**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
+- **Fundamentado en**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
 - **Fundamentado en**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamento de**: [**RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**](../02_gestion_y_administracion_centros/RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md)
-- **En concordancia con**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md) (Art. 11) desde *(Art. 2)*
-- **Cita a**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
-- **Cita a**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md) (Art. 11)
-- **Cita a**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) (Art. 3) desde *(Art. 15)*
-- **Cita a**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md) (Art. 8) desde *(Art. 17)*
+- **Fundamentos derecho**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md)
+- **Articulos**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
+
+### Fundamentos de Derecho
+- [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md)
+- [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
+

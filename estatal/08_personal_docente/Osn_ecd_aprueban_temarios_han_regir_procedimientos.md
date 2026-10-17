@@ -29,26 +29,12 @@ relaciones:
   - norma_id: norm-es-2001-7022
     disposiciones_destino:
     - D. Adicional decimocuarta
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final segunda. Entrada en vigor.
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final segunda. Entrada en vigor.
-    titulo_destino: Título I
   fundamentado_en:
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final primera. Ámbito de aplicación.
-    articulos_destino:
-    - Art. 149
-    - Art. 19
   - norma_id: norm-es-2001-7022
   - norma_id: norm-es-ce-1978
   fundamentos_derecho:
   - norma_id: norm-es-ce-1978
   articulos:
-  - norma_id: '27'
   - norma_id: norm-es-2001-7022
 fundamentos_derecho:
 - norma_id: norm-es-2001-7022
@@ -57,7 +43,7 @@ fundamentos_derecho:
 
 ## Preámbulo
 
-La disposición adicional decimocuarta de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, dispone que el Gobierno, previa consulta a las Comunidades Autónomas, determinará las especialidades de Profesores de Artes Plásticas y Diseño y de Maestros de Taller de Artes Plásticas y Diseño a las que deben adscribirse los funcionarios docentes de dichos cuerpos. Esta previsión se ha cumplido, con la entrada en vigor del Real Decreto 1284/2002, de 5 de diciembre, por el que se establecen las especialidades de los Cuerpos de Profesores de Artes Plásticas y Diseño y Maestros de Taller de Artes Plásticas y Diseño, se adscriben a ellas los profesores de dichos cuerpos y se determinan los módulos, asignaturas y materias que deberán impartir.
+La disposición adicional decimocuarta de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, dispone que el Gobierno, previa consulta a las Comunidades Autónomas, determinará las especialidades de Profesores de Artes Plásticas y Diseño y de Maestros de Taller de Artes Plásticas y Diseño a las que deben adscribirse los funcionarios docentes de dichos cuerpos. Esta previsión se ha cumplido, con la entrada en vigor del Real Decreto 1284/2002, de 5 de diciembre, por el que se establecen las especialidades de los Cuerpos de Profesores de Artes Plásticas y Diseño y Maestros de Taller de Artes Plásticas y Diseño, se adscriben a ellas los profesores de dichos cuerpos y se determinan los módulos, asignaturas y materias que deberán impartir.
 
 Por todo ello y conforme a lo dispuesto en la disposición adicional undécima de la Ley Orgánica 10/2002, de 23 de diciembre, de Calidad de la Educación, y al artículo 19 l.
 
@@ -6207,22 +6193,25 @@ Especialidad: Técnicas Textiles
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Fundamentado en**: **BOE-A-2001-7022**
+- **Fundamentado en**: **CE_1978 Constitucion Espanola**
 
 ### Fundamentos de Derecho
 
-- [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **CE_1978 Constitucion Espanola**
+- **BOE-A-2001-7022**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, Art. 19) desde *(D. Final primera. Ámbito de aplicación.)*
+### Relaciones Directas
+- **Cita**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
 - **Fundamentado en**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
 - **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **Cita a**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) (D. Adicional decimocuarta)
-- **Cita a**: `norm-es-c-1978` desde *(D. Final segunda. Entrada en vigor.)*
-- **Cita a**: `norm-es-c-1978` (Título I) desde *(D. Final segunda. Entrada en vigor.)*
+- **Fundamentos derecho**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Articulos**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+
+### Fundamentos de Derecho
+- [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+

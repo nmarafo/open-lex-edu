@@ -25,17 +25,14 @@ tags:
 - atencion_a_la_diversidad
 - sectorizacion_orientacion
 - comunidad_de_madrid
-relaciones:
-  fundamenta:
-  - norma_id: norm-mad-o-2026-08-22-desdoblamiento-eoep-navalcarnero-sectorizacion-madrid-sur
+relaciones: {}
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-d-52-2021
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-mad-l1-2022
 - norma_id: norm-mad-d23-2023
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
@@ -48,7 +45,7 @@ Consejería de Educación, Ciencia y Universidades
 13 ORDEN 2743/2023, de 26 de julio, de la Consejería de Educación, Ciencia y Uni-
 versidades, por la que se establece la organización y funcionamiento de los equi-
 pos de orientación educativa y psicopedagógica en la Comunidad de Madrid.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, modificada por la Ley Orgáni-
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por la Ley Orgáni-
 ca 3/2020, de 29 de diciembre, en su artículo 157.1.h), establece que corresponde a las Ad-
 ministraciones educativas proveer los recursos necesarios para garantizar la existencia de
 servicios o profesionales especializados en la orientación educativa, psicopedagógica y
@@ -707,3 +704,19 @@ Madrid, a 26 de julio de 2023.
 El Consejero de Educación, Ciencia y Universidades,
 EMILIO VICIANA DURO
 (03/13.639/23)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D52_2021 Procedimiento Elaboracion Disposiciones Normativas en Madrid**](../01_marco_normativo_general_y_organico/D52_2021_procedimiento_elaboracion_disposiciones_normativas_madrid.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [Ley 1/2022, de 10 de febrero, Maestra de Libertad de Elección Educativa de la Comunidad...](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md)
+- [Decreto 23/2023, de 22 de marzo, por el que se regula la atención a las diferencias ind...](./D23_2023_atencion_diferencias_individuales_alumnos_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

@@ -11,7 +11,7 @@ organo_emisor: Consejería de Educación de la Junta de Andalucía
 tipo_disposicion: Decreto
 numero_disposicion: 483/2026
 fecha_disposicion: 2026-08-31
-fecha_publicacion: 2026-08-31
+fecha_publicacion: &id001 2026-08-31
 boletin: BOJA
 numero_boletin: 168 Complementario 3
 estado: Vigente
@@ -29,12 +29,9 @@ tags:
 - andalucia
 relaciones:
   modifica:
-  - norma_id: norm-and-d-301-2009
-  - norma_id: norm-and-d-93-2013
   - norma_id: norm-and-d-152-2020
   fundamentado_en:
   - norma_id: norm-es-lo-2-2006
-  - norma_id: norm-and-l-17-2007
 fundamentos_derecho:
 - norma_id: norm-and-l12-2007-promocion-igualdad-genero-andalucia
 - norma_id: norm-and-l17-2007
@@ -49,17 +46,20 @@ fundamentos_derecho:
 - norma_id: norm-and-54-2012
 - norma_id: norm-and-d-21-2020
 - norma_id: norm-and-d93-2013-regulacion-formacion-profesorado-sistema-andaluz-andalucia
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-l-19-2013
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-8-1985
 - norma_id: norm-es-2024-11613
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+categoria: 04_organizacion_escolar_y_funcionamiento
+fecha_promulgacion: *id001
+comunidad_autonoma: Andalucía
 ---
- Número 168 C3 - Lunes, 31 de agosto de 2026
+
+Número 168 C3 - Lunes, 31 de agosto de 2026
 página 11413/1
 BOJABOJA
 1. Disposiciones generales
@@ -71,8 +71,8 @@ I
 La legislación educativa ha experimentado múltiples modificaciones desde la 
 promulgación de la Ley General de Educación de 1970, aprobada con anterioridad a 
 la sanción de la Constitución Española de 1978, hasta la entrada en vigor de la última 
-reforma de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, introducida por la Ley 
-Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 
+reforma de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, introducida por la Ley 
+Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 
 3 de mayo, de Educación. 
 El artículo 52.1 del Estatuto de Autonomía para Andalucía establece que corresponde 
 a la Comunidad Autónoma en materia de enseñanza no universitaria, en relación con 
@@ -90,13 +90,13 @@ corresponde al Estado dictar las normas básicas para el desarrollo del artícul
 texto constitucional, a fin de garantizar el cumplimiento de las obligaciones de los poderes 
 públicos en esta materia.
 Desde que se publicó la Ley General de Educación de 1970 hasta la última 
-modificación de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, además de cambios relativos a la 
+modificación de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, además de cambios relativos a la 
 propia estructura de la enseñanza y etapas que conforman el sistema educativo, también 
 se han introducido importantes novedades en la organización, funcionamiento y gobierno 
 de los centros, profundizándose en los conceptos de participación de la comunidad 
 educativa y de autonomía pedagógica, organizativa y de gestión.
 Actualmente, se ha de tener en cuenta tanto lo dispuesto en la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), 
-de 3 de julio, reguladora del Derecho a la Educación, como la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 
+de 3 de julio, reguladora del Derecho a la Educación, como la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 
 de mayo, de Educación.
 En el ámbito de la Comunidad Autónoma la [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de diciembre, de 
 Educación de Andalucía, prevé en su artículo 5 como uno de sus objetivos «garantizar 
@@ -348,7 +348,7 @@ Todos los centros docentes deberán promover de forma efectiva la simplificació
 administrativa en el ámbito de sus respectivas competencias, de modo que el ejercicio de 
 las funciones encomendadas a los distintos miembros de la comunidad educativa implique 
 la menor carga administrativa posible dentro del marco de la autonomía reconocida en el 
-artículo 120 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, y de la normativa 
+artículo 120 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y de la normativa 
 reguladora de cada procedimiento.
 CAPÍTULO II
 De la organización y funcionamiento de los centros y de las enseñanzas que en ellos  
@@ -356,7 +356,7 @@ se imparten
 SECCIÓN 1.ª DE LA ORGANIZACIÓN Y FUNCIONAMIENTO DE LOS CENTROS DE EDUCACIÓN 
 INFANTIL Y PRIMARIA Y DE LA ORDENACIÓN DE SUS ENSEÑANZAS
 
-## Artículo 4. Modificación del [Decreto 328/2010](./D328_2010_reglamento_organico_escuelas_infantiles_colegios_primaria_andalucia.md), de 13 julio, por el que se aprueba el 
+## Artículo 4. Modificación del Decreto 328/2010, de 13 julio, por el que se aprueba el 
 
 Reglamento Orgánico de las escuelas infantiles de segundo ciclo, de los colegios de 
 educación primaria, de los colegios de educación infantil y primaria, y de los centros 
@@ -563,7 +563,7 @@ en materia de educación.»
 SECCIÓN 2.ª DE LA ORGANIZACIÓN Y FUNCIONAMIENTO DE LOS INSTITUTOS DE ENSEÑANZA 
 SECUNDARIA Y DE LA ORDENACIÓN DE SUS ENSEÑANZAS
 
-## Artículo 5. Modificación del [Decreto 327/2010](./D327_2010_reglamento_organico_institutos_educacion_secundaria_andalucia.md), de 13 de julio, por el que aprueba el 
+## Artículo 5. Modificación del Decreto 327/2010, de 13 de julio, por el que aprueba el 
 
 Reglamento Orgánico de los Institutos de Enseñanza Secundaria.
 El [Decreto 327/2010](./D327_2010_reglamento_organico_institutos_educacion_secundaria_andalucia.md), de 13 de julio, por el que se aprueba el Reglamento Orgánico de 
@@ -886,7 +886,7 @@ Pedagógica y ante cualquier otra instancia de la Administración educativa.»
 SECCIÓN 3.ª DE LA ORGANIZACIÓN Y FUNCIONAMIENTO DE LAS ESCUELAS DE ARTE  
 Y LA ORDENACIÓN DE SUS ENSEÑANZAS
 
-## Artículo 6. Modificación del [Decreto 360/2011](./D360_2011_reglamento_organico_escuelas_arte_andalucia.md), de 7 de diciembre, por el que se 
+## Artículo 6. Modificación del Decreto 360/2011, de 7 de diciembre, por el que se 
 
 aprueba el Reglamento Orgánico de las Escuelas de Arte.
 El [Decreto 360/2011](./D360_2011_reglamento_organico_escuelas_arte_andalucia.md), de 7 de diciembre, por el que se aprueba el Reglamento 
@@ -1405,7 +1405,7 @@ BOJABOJA
 SECCIÓN 5.ª DE LA ORGANIZACIÓN Y FUNCIONAMIENTO DE LOS CONSERVATORIOS ELEMENTALES 
 Y PROFESIONALES DE MÚSICA Y DE LA ORDENACIÓN DE SUS ENSEÑANZAS
 
-## Artículo 8. Modificación del [Decreto 361/2011](./D361_2011_reglamento_organico_conservatorios_musica_danza_andalucia.md), de 7 de diciembre, por el que se aprueba 
+## Artículo 8. Modificación del Decreto 361/2011, de 7 de diciembre, por el que se aprueba 
 
 el Reglamento Orgánico de los Conservatorios Elementales y de los Conservatorios 
 Profesionales de Música.
@@ -1953,7 +1953,7 @@ BOJABOJA
 SECCIÓN 7.ª DE LA ORGANIZACIÓN Y FUNCIONAMIENTO DE LAS ESCUELAS OFICIALES  
 DE IDIOMAS Y DE LA ORDENACIÓN DE SUS ENSEÑANZAS
 
-## Artículo 12. Modificación del [Decreto 15/2012](./D15_2012_reglamento_organico_escuelas_oficiales_idiomas_andalucia.md), de 7 de febrero, por el que se aprueba 
+## Artículo 12. Modificación del Decreto 15/2012, de 7 de febrero, por el que se aprueba 
 
 el Reglamento Orgánico de las Escuelas Oficiales de Idiomas en la Comunidad Autónoma 
 de Andalucía.
@@ -2165,7 +2165,7 @@ redactado en los siguientes términos:
 horas y treinta minutos, excepto en los casos establecidos reglamentariamente.»
 SECCIÓN 8.ª DE LAS RESIDENCIAS ESCOLARES
 
-## Artículo 14. Modificación del [Decreto 54/2012](./D54_2012_reglamento_organico_residencias_escolares_andalucia.md), de 6 de marzo, por el que se aprueba el 
+## Artículo 14. Modificación del Decreto 54/2012, de 6 de marzo, por el que se aprueba el 
 
 Reglamento Orgánico de las Residencias Escolares de la Comunidad Autónoma de Andalucía.
 El [Decreto 54/2012](./D54_2012_reglamento_organico_residencias_escolares_andalucia.md), de 6 de marzo, por el que se aprueba el Reglamento Orgánico de 
@@ -2229,7 +2229,7 @@ BOJABOJA
 CAPÍTULO III
 Dirección de centros docentes
 
-## Artículo 15. Modificación del [Decreto 152/2020](../02_gestion_y_administracion_centros/D152_2020_acceso_funcion_directiva_equipos_directivos_centros_docentes_andalucia.md), de 15 de septiembre, por el que se 
+## Artículo 15. Modificación del Decreto 152/2020, de 15 de septiembre, por el que se 
 
 regula el acceso a la función directiva y la formación, evaluación y reconocimiento de 
 los directores, las directoras y los equipos directivos de los centros docentes públicos no 
@@ -2281,7 +2281,7 @@ BOJABOJA
 CAPÍTULO IV
 Calendario escolar
 
-## Artículo 16. Modificación del [Decreto 301/2009](./D301_2009_regulacion_calendario_jornada_escolar_andalucia.md), de 14 de julio, por el que se regula el 
+## Artículo 16. Modificación del Decreto 301/2009, de 14 de julio, por el que se regula el 
 
 calendario y la jornada escolar en los centros docentes, a excepción de los universitarios.
 El [Decreto 301/2009](./D301_2009_regulacion_calendario_jornada_escolar_andalucia.md), de 14 de julio, por el que se regula el calendario y la jornada 
@@ -2368,7 +2368,7 @@ lectivas ordinarias encaminadas al refuerzo o ampliación de contenidos.»
 CAPÍTULO V
 Procedimiento de admisión 
 
-## Artículo 17. Modificación del [Decreto 21/2020](../05_alumnado_y_servicios_escolares/D21_2020_criterios_admision_alumnado_centros_docentes_andalucia.md), de 17 de febrero, por el que se regulan 
+## Artículo 17. Modificación del Decreto 21/2020, de 17 de febrero, por el que se regulan 
 
 los criterios y el procedimiento de admisión del alumnado en los centros docentes públicos 
 y privados concertados para cursar las enseñanzas de segundo ciclo de educación 
@@ -2389,7 +2389,7 @@ BOJABOJA
 CAPÍTULO VI
 Formación y centros de formación del profesorado
 
-## Artículo 18. Modificación del [Decreto 93/2013](../08_personal_docente/D93_2013_regulacion_formacion_profesorado_sistema_andaluz_andalucia.md), de 27 de agosto, por el que se regula la 
+## Artículo 18. Modificación del Decreto 93/2013, de 27 de agosto, por el que se regula la 
 
 formación inicial y permanente del profesorado en la Comunidad Autónoma de Andalucía, 
 así como el Sistema Andaluz de Formación Permanente del Profesorado.
@@ -2511,7 +2511,7 @@ de expedientes disciplinarios, a procesos de selección de directores y director
 solicitud de permisos, licencias y reducciones de jornada, así como para las notificaciones 
 en caso de ausencias no justificadas o con motivo de huelga.
 Las personas que aspiren a ingresar o acceder a los cuerpos de la función pública 
-docente mencionados en la disposición adicional séptima de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 
+docente mencionados en la disposición adicional séptima de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 
 de mayo, de Educación; aquellas que participen en los concursos de traslados del personal 
 funcionario de carrera de dichos cuerpos; el personal funcionario de carrera en centros y 
 servicios educativos de la Administración educativa andaluza que aspire a la concesión de 
@@ -2609,3 +2609,34 @@ JUAN MANUEL MORENO BONILLA
 Presidente de la Junta de Andalucía
 MARÍA DEL CARMEN CASTILLO MENA
 Consejera de Educación
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Modifica**: [**D152_2020 Acceso Funcion Directiva Equipos Directivos Centros Docentes Andalucia**](../02_gestion_y_administracion_centros/D152_2020_acceso_funcion_directiva_equipos_directivos_centros_docentes_andalucia.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía.](../01_marco_normativo_general_y_organico/L12_2007_promocion_igualdad_genero_andalucia.md)
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [**D152_2020 Acceso Funcion Directiva Equipos Directivos Centros Docentes Andalucia**](../02_gestion_y_administracion_centros/D152_2020_acceso_funcion_directiva_equipos_directivos_centros_docentes_andalucia.md)
+- [Decreto 15/2012, de 7 de febrero, por el que se aprueba el Reglamento Orgánico de las E...](./D15_2012_reglamento_organico_escuelas_oficiales_idiomas_andalucia.md)
+- [Decreto 301/2009, de 14 de julio, por el que se regula el calendario y la jornada escol...](./D301_2009_regulacion_calendario_jornada_escolar_andalucia.md)
+- [Decreto 327/2010, de 13 de julio, por el que se aprueba el Reglamento Orgánico de los I...](./D327_2010_reglamento_organico_institutos_educacion_secundaria_andalucia.md)
+- [Decreto 328/2010, de 13 de julio, por el que se aprueba el Reglamento Orgánico de las e...](./D328_2010_reglamento_organico_escuelas_infantiles_colegios_primaria_andalucia.md)
+- [Decreto 360/2011, de 7 de diciembre, por el que se aprueba el Reglamento Orgánico de la...](./D360_2011_reglamento_organico_escuelas_arte_andalucia.md)
+- [Decreto 361/2011, de 7 de diciembre, por el que se aprueba el Reglamento Orgánico de lo...](./D361_2011_reglamento_organico_conservatorios_musica_danza_andalucia.md)
+- [Decreto 54/2012, de 6 de marzo, por el que se aprueba el Reglamento Orgánico de las Res...](./D54_2012_reglamento_organico_residencias_escolares_andalucia.md)
+- [**D21_2020 Criterios Admision Alumnado Centros Andalucia**](../05_alumnado_y_servicios_escolares/D21_2020_criterios_admision_alumnado_centros_docentes_andalucia.md)
+- [Decreto 93/2013, de 27 de agosto, por el que se regula la formación inicial y permanent...](../08_personal_docente/D93_2013_regulacion_formacion_profesorado_sistema_andaluz_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L19_2013 Transparencia y Buen Gobierno**](../../../estatal/01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**BOE-A-2024-11613**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

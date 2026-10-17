@@ -1,7 +1,8 @@
 ---
 id: norm-cat-d279-2006
 codigo_sintetizado: D279/2006
-titulo: Decret 279/2006, de 4 de juliol, sobre drets i deures de l'alumnat i regulació de la convivència en els centres educatius no universitaris de Catalunya
+titulo: Decret 279/2006, de 4 de juliol, sobre drets i deures de l'alumnat i regulació
+  de la convivència en els centres educatius no universitaris de Catalunya
 jurisdiccion: Cataluña
 ambito: Autonómico
 organo_emisor: Departament d'Educació i Universitats
@@ -23,15 +24,9 @@ tags:
 - mediacio-escolar
 - regim-disciplinari
 - Catalunya
-relaciones:
-  fundamentado_en:
-  - norma_id: norm-est-lo-2-2006
-    tipo: Ley Orgánica
-    numero: 2/2006
-    titulo: Ley Orgánica 2/2006, de 3 de mayo, de Educación
-  desarrolla: []
+relaciones: {}
+fundamentos_derecho: []
 ---
-
 # Decret 279/2006, de 4 de juliol, sobre drets i deures de l'alumnat i regulació de la convivència en els centres educatius no universitaris de Catalunya
 
 ## Preàmbul

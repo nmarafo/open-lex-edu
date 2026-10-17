@@ -17,7 +17,7 @@ fecha_disposicion: '2022-12-16'
 fecha_publicacion: '2022-12-16'
 boletin: BOCM
 numero_boletin: '299'
-estado: Vigente
+estado: Derogada
 redaccion: original
 fuente_oficial: https://www.bocm.es/boletin/CM_Orden_BOCM/2022/12/16/BOCM-20221216-32.PDF
 clasificacion:
@@ -29,14 +29,16 @@ tags:
 - ordenacion_acceso
 - madrid
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-d-187-2021
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2001-7022
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+relaciones:
+  derogada_por:
+  - norma_id: norm-mad-d21-2025
 ---
 # Resolución de 30 de noviembre de 2022, de la Dirección General de Educación Secundaria, Formación Profesional y Régimen Especial, por la que se convocan en la Comunidad de Madrid en el curso académico 2022-2023 las pruebas de acceso a ciclos formativos de formación profesional y a las enseñanzas profesionales de artes plásticas y diseño, así como la prueba sustitutiva de los requisitos académicos establecidos para el acceso a las enseñanzas deportivas de régimen especial y a las formaciones deportivas en período transitorio
 
@@ -1359,9 +1361,9 @@ BOCM
 a los ciclos formativos de grado superior.
 b)
 Ciclos formativos de grado superior de las enseñanzas de formación profesional:
-— Estar en posesión del Título de Bachiller establecido en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md),
+— Estar en posesión del Título de Bachiller establecido en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
 de 3 de mayo.
-— Estar en posesión del Título de Bachiller establecido en la [Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md),
+— Estar en posesión del Título de Bachiller establecido en la Ley Orgánica 1/1990,
 de 3 de octubre, de Ordenación General del Sistema Educativo.
 — Estar en posesión del título de Bachiller expedido tras cursar el antiguo Bachi-
 llerato Unificado y Polivalente.
@@ -1404,9 +1406,9 @@ micos con alguno de los anteriores.
 a los ciclos formativos de grado superior.
 d)
 Ciclos formativos de grado superior de las enseñanzas de artes plásticas y diseño:
-— Estar en posesión del Título de Bachiller determinado en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md),
+— Estar en posesión del Título de Bachiller determinado en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
 de 3 de mayo.
-— Estar en posesión del Título de Bachiller establecido en la [Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md),
+— Estar en posesión del Título de Bachiller establecido en la Ley Orgánica 1/1990,
 de 3 de octubre, de Ordenación General del Sistema Educativo.
 — Estar en posesión del Título de Graduado en Artes Aplicadas y Oficios Artís-
 ticos correspondiente al plan de estudios de 1963 o del plan experimental.
@@ -1449,9 +1451,9 @@ f)
 Ciclos de grado superior de las enseñanzas deportivas: estar en posesión del título
 de Técnico Deportivo, en la modalidad o especialidad deportiva que se determine
 por vía reglamentaria, y poseer, al menos, uno de los siguientes requisitos:
-— Estar en posesión del Título de Bachiller establecido en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md),
+— Estar en posesión del Título de Bachiller establecido en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
 de 3 de mayo.
-— Estar en posesión del Título de Bachiller establecido en la [Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md),
+— Estar en posesión del Título de Bachiller establecido en la Ley Orgánica 1/1990,
 de 3 de octubre, de Ordenación General del Sistema Educativo.
 — Estar en posesión del título de Bachiller expedido tras cursar el antiguo Bachi-
 llerato Unificado y Polivalente.
@@ -1747,7 +1749,7 @@ En cumplimiento de lo establecido por el Reglamento (UE) 2016/679, de Protecció
 las siguientes finalidades:
 - Solicitud de inscripción en las pruebas de acceso a ciclos formativos de grado medio
 3. ¿Cuál es la legitimación en la cual se basa la licitud del tratamiento?
-[Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación,
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación,
 RGPD 6.1 e) el tratamiento es necesario para el cumplimiento de una misión realizada en interés público o en el ejercicio de poderes
 públicos conferidos al responsable del tratamiento.
 4. ¿Cómo ejercer sus derechos? ¿Cuáles son sus derechos cuando nos facilita sus datos?
@@ -2116,7 +2118,7 @@ En cumplimiento de lo establecido por el Reglamento (UE) 2016/679, de Protecció
 para las siguientes finalidades:
 - Solicitud de inscripción en las pruebas de acceso a ciclos formativos de grado superior
 3. ¿Cuál es la legitimación en la cual se basa la licitud del tratamiento?
-[Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación,
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación,
 RGPD 6.1 e) el tratamiento es necesario para el cumplimiento de una misión realizada en interés público o en el ejercicio de poderes
 públicos conferidos al responsable del tratamiento.
 4. ¿Cómo ejercer sus derechos? ¿Cuáles son sus derechos cuando nos facilita sus datos?
@@ -2519,9 +2521,9 @@ OPCIÓN DE LA PRUEBA DE
 ACCESO A CICLOS FORMATIVOS
 DE GRADO SUPERIOR
 FAMILIAS PROFESIONALES
-[Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 (LOE)
-[Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de
+Ley Orgánica 1/1990, de 3 de
 octubre, de Ordenación
 General del Sistema
 Educativo.
@@ -2847,7 +2849,7 @@ En cumplimiento de lo establecido por el Reglamento (UE) 2016/679, de Protecció
 serán tratados para las siguientes finalidades:
 - Solicitud de cambio de opción
 3. ¿Cuál es la legitimación en la cual se basa la licitud del tratamiento?
-[Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación,
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación,
 RGPD 6.1 e) el tratamiento es necesario para el cumplimiento de una misión realizada en interés público o en el
 ejercicio de poderes públicos conferidos al responsable del tratamiento.
 4. ¿Cómo ejercer sus derechos? ¿Cuáles son sus derechos cuando nos facilita sus datos?
@@ -2886,3 +2888,20 @@ protección de datos en la web de la Agencia Española de Protección de Datos h
 información sobre el Registro de Actividades de Tratamiento del Responsable antes señalado en el siguiente enlace:
 www.comunidad.madrid/protecciondedatos
 (01/23.639/22)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Derogada por**: [**D21_2025 Ordenacion y Organizacion del Sistema de Formacion Profesional Madrid**](./D21_2025_ordenacion_organizacion_sistema_formacion_profesional_madrid.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D187/2021**](./D187_2021_pruebas_acceso_ciclos_formativos_fp_artes_plasticas_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

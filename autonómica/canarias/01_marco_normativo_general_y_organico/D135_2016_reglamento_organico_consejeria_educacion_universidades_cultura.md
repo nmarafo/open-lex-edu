@@ -10,7 +10,7 @@ organo_emisor: Presidencia del Gobierno
 tipo_disposicion: Decreto
 numero_disposicion: 135/2016
 fecha_disposicion: '2016-10-10'
-estado: Vigente
+estado: Derogada
 redaccion: original
 fuente_oficial: https://www.gobiernodecanarias.org/boc/2016/203/001.html
 fuente_pdf_oficial: https://sede.gobiernodecanarias.org/boc/boc-a-2016-203-3763.pdf
@@ -30,15 +30,6 @@ tags:
 relaciones:
   cita:
   - norma_id: norm-can-d-84-2024
-  - norma_id: norm-can-d-84-2024
-    articulos_destino:
-    - Art. 9
-    disposiciones_destino:
-    - D. Adicional segunda
-    - D. Final segunda
-  - norma_id: norm-can-d-84-2024
-    articulos_origen:
-    - D. Final segunda. Entrada en vigor.
   - norma_id: norm-can-l-14-1990
     capitulo_origen: Capítulo II. Consejero O consejera.
     articulos_origen:
@@ -51,58 +42,7 @@ relaciones:
     seccion_origen: Sección 1.ª. Viceconsejería de Educación y Universidades.
     articulos_origen:
     - Art. 8
-  - norma_id: norm-can-d-212-1991
-    capitulo_origen: Capítulo III. Órganos superiores de la consejería.
-    seccion_origen: Sección 2.ª. Secretaría General Técnica.
-    articulos_origen:
-    - Art. 9
-  - norma_id: norm-can-d-212-1991
-    capitulo_origen: Capítulo III. Órganos superiores de la consejería.
-    seccion_origen: Sección 3.ª. Dirección General de Centros e Infraestructura Educativa.
-    articulos_origen:
-    - Art. 10
-  - norma_id: norm-can-d-212-1991
-    capitulo_origen: Capítulo III. Órganos superiores de la consejería.
-    seccion_origen: Sección 4.ª. Dirección General de Formación Profesional y Educación
-      de Adultos.
-    articulos_origen:
-    - Art. 11
-  - norma_id: norm-can-d-212-1991
-    capitulo_origen: Capítulo III. Órganos superiores de la consejería.
-    seccion_origen: Sección 5.ª. Dirección General de Personal.
-    articulos_origen:
-    - Art. 12
-  - norma_id: norm-can-d-212-1991
-    capitulo_origen: Capítulo III. Órganos superiores de la consejería.
-    seccion_origen: Sección 6.ª. Dirección General de Ordenación, Innovación y Promoción
-      Educativa.
-    articulos_origen:
-    - Art. 13
-  - norma_id: norm-can-d-212-1991
-    capitulo_origen: Capítulo III. Órganos superiores de la consejería.
-    seccion_origen: Sección 7.ª. Dirección General de Universidades.
-    articulos_origen:
-    - Art. 14
-  - norma_id: norm-can-d-212-1991
-    capitulo_origen: Capítulo IV. DIRECCIONES TERRITORIALES DE EDUCACIÓN artículo
-      15 Carácter. Las Direcciones Territoriales dependen orgánicamente de la Secretaría
-      General Técnica y, funcionalmente, de la propia Secretaría General Técnica y
-      de las Direcciones Generales del Departamento en el ámbito de sus respectivas
-      competencias.
-    articulos_origen:
-    - Art. 17
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo VII. Órganos colegiados.
-    articulos_origen:
-    - Art. 20
   - norma_id: norm-es-l-40-2015
-    capitulo_origen: Capítulo VII. Órganos colegiados.
-    articulos_origen:
-    - Art. 20
-    articulos_destino:
-    - Art. 17
-    - Art. 18
-  - norma_id: norm-es-c-1978
     capitulo_origen: Capítulo VII. Órganos colegiados.
     articulos_origen:
     - Art. 20
@@ -150,13 +90,13 @@ relaciones:
   - norma_id: norm-can-res-juriscan-75818-136
   fundamentos_derecho:
   - norma_id: norm-can-l-14-1990
-  - norma_id: norm-can-l-1-1983
   - norma_id: norm-can-d-212-1991
 fundamentos_derecho:
 - norma_id: norm-can-d-212-1991
 - norma_id: norm-can-l-14-1990
-- norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-es-l-40-2015
+- norma_id: norm-can-d-113-2013
+derogada_por: Decreto 84/2024, de 10 de junio (norm-can-d-84-2024)
 ---
 # Decreto 135/2016, de 10 de octubre, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Universidades, Cultura y Deportes (BOC n.º 203, de 19 de octubre).
 
@@ -233,7 +173,7 @@ La Agencia Canaria de Calidad Universitaria y Evaluación Educativa está adscri
 
 #### Artículo 5. Competencias de carácter general.
 
-1. El Consejero o Consejera de Educación y Universidades, como Jefe del Departamento y superior jerárquico de los órganos del mismo, tiene las atribuciones enumeradas en el artículo 29 1 de la [Ley 14/1990](./L14_1990_regimen_juridico_administraciones_publicas_canarias.md), de 26 de julio, de Régimen Jurídico de las Administraciones. Públicas de Canarias, correspondiéndole, además, como miembro del Gobierno, las funciones recogidas en el artículo 32 de la [Ley 1/1983](../../madrid/01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md), de 14 de abril, del Gobierno y de la Administración Pública de la Comunidad Autónoma de Canarias, así como las que se recogen en este Reglamento Orgánico y en las demás disposiciones vigentes.
+1. El Consejero o Consejera de Educación y Universidades, como Jefe del Departamento y superior jerárquico de los órganos del mismo, tiene las atribuciones enumeradas en el artículo 29 1 de la [Ley 14/1990](./L14_1990_regimen_juridico_administraciones_publicas_canarias.md), de 26 de julio, de Régimen Jurídico de las Administraciones. Públicas de Canarias, correspondiéndole, además, como miembro del Gobierno, las funciones recogidas en el artículo 32 de la Ley 1/1983, de 14 de abril, del Gobierno y de la Administración Pública de la Comunidad Autónoma de Canarias, así como las que se recogen en este Reglamento Orgánico y en las demás disposiciones vigentes.
 
 2. Asimismo, le corresponden las competencias siguientes:
 a) La resolución de los procedimientos de responsabilidad patrimonial en el ámbito funcional de la Consejería.
@@ -421,7 +361,7 @@ c) Conceder comisiones de servicio y declarar adscripciones provisionales al per
 d) Resolver la concesión de comisiones de servicio y adscripciones provisionales del personal docente no universitario para puestos de las relaciones de puestos de trabajo sin perjuicio de lo previsto en el artículo 9.2.e).
 e) Resolver las atribuciones temporales de funciones de personal docente no universitario para programas, puestos especializados de apoyo o asesoramiento técnico educativo.
 f) Conceder licencias por estudios al personal docente no universitario en centros públicos, previos los informes oportunos.
-g) Conceder licencias y permisos al personal docente no universitario, excepto las previstas en la Disposición adicional primera del Decreto 113/2013, de 15 de noviembre, de evaluación médica del personal del sector público de la Comunidad Autónoma de Canarias.
+g) Conceder licencias y permisos al personal docente no universitario, excepto las previstas en la Disposición adicional primera del [Decreto 113/2013](../08_personal_docente/D113_2013_evaluacion_medica_personal_sector_publico_canarias.md), de 15 de noviembre, de evaluación médica del personal del sector público de la Comunidad Autónoma de Canarias.
 h) Planificar y elaborar las plantillas de personal docente no universitario en centros públicos.
 i) Iniciar y resolver procedimientos para la provisión de puestos de trabajo docentes no universitarios en centros públicos vacantes con carácter provisional.
 j) Iniciar y resolver procedimientos para la provisión de puestos de trabajo docentes no universitarios en centros públicos con carácter definitivo.
@@ -607,11 +547,15 @@ La Comisión Canaria de Formación del Profesorado no universitario es un órgan
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
+### Relaciones Directas
+- **Cita**: [**D84_2024 ROC Consejeria de Educacion Canarias**](./D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Cita**: [**L14_1990 Regimen Juridico Administraciones Canarias**](./L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- **Cita**: [**Decreto BOC 212/1991**](./D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- **Cita**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Deroga**: [**D84_2024 ROC Consejeria de Educacion Canarias**](./D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
 - **Desarrolla**: [**L6_2014 Ley Canaria de Educacion**](./L6_2014_canaria_educacion_no_universitaria.md)
 - **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Desarrolla**: [**CE_1978 Constitucion Espanola**](../../../estatal/01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **Deroga**: [**D84_2024 ROC Consejeria de Educacion Canarias**](./D84_2024_reglamento_organico_consejeria_educacion_canarias.md) desde *(D. Derogatoria única. Derogación normativa.)*
 - **Fundamentado en**: [**Decreto BOC 212/1991**](./D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
 - **Fundamentado en**: [**L14_1990 Regimen Juridico Administraciones Canarias**](./L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
@@ -641,18 +585,12 @@ La Comisión Canaria de Formación del Profesorado no universitario es un órgan
 - **Fundamento de**: [**Resolucion BOC 24**](../02_gestion_y_administracion_centros/R13_3_2015_dictan_instrucciones_oferta_educativa_recursos_escuelas.md)
 - **Fundamento de**: [**Resolucion BOC 3**](./R12_2_2021_delega_direcciones_territoriales_educacion_determinada_competencia.md)
 - **Fundamento de**: [**Resolucion BOC 136**](../08_personal_docente/R25_5_2017_regula_programa_mejora_estabilidad_claustros_docentes.md)
-- **Cita a**: [**D84_2024 ROC Consejeria de Educacion Canarias**](./D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
-- **Cita a**: [**D84_2024 ROC Consejeria de Educacion Canarias**](./D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 9, D. Adicional segunda, D. Final segunda)
-- **Cita a**: [**D84_2024 ROC Consejeria de Educacion Canarias**](./D84_2024_reglamento_organico_consejeria_educacion_canarias.md) desde *(D. Final segunda. Entrada en vigor.)*
-- **Cita a**: [**L14_1990 Regimen Juridico Administraciones Canarias**](./L14_1990_regimen_juridico_administraciones_publicas_canarias.md) (Art. 29, Art. 32) desde *(Capítulo II. Consejero O consejera., Art. 5)*
-- **Cita a**: [**Decreto BOC 212/1991**](./D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) desde *(Capítulo III. Órganos superiores de la consejería., Art. 8)*
-- **Cita a**: [**Decreto BOC 212/1991**](./D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) desde *(Capítulo III. Órganos superiores de la consejería., Art. 9)*
-- **Cita a**: [**Decreto BOC 212/1991**](./D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) desde *(Capítulo III. Órganos superiores de la consejería., Art. 10)*
-- **Cita a**: [**Decreto BOC 212/1991**](./D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) desde *(Capítulo III. Órganos superiores de la consejería., Art. 11)*
-- **Cita a**: [**Decreto BOC 212/1991**](./D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) desde *(Capítulo III. Órganos superiores de la consejería., Art. 12)*
-- **Cita a**: [**Decreto BOC 212/1991**](./D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) desde *(Capítulo III. Órganos superiores de la consejería., Art. 13)*
-- **Cita a**: [**Decreto BOC 212/1991**](./D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) desde *(Capítulo III. Órganos superiores de la consejería., Art. 14)*
-- **Cita a**: [**Decreto BOC 212/1991**](./D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) desde *(Capítulo IV. DIRECCIONES TERRITORIALES DE EDUCACIÓN artículo 15 Carácter. Las Direcciones Territoriales dependen orgánicamente de la Secretaría General Técnica y, funcionalmente, de la propia Secretaría General Técnica y de las Direcciones Generales del Departamento en el ámbito de sus respectivas competencias., Art. 17)*
-- **Cita a**: `norm-es-c-1978` desde *(Capítulo VII. Órganos colegiados., Art. 20)*
-- **Cita a**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Art. 17, Art. 18) desde *(Capítulo VII. Órganos colegiados., Art. 20)*
-- **Cita a**: `norm-es-c-1978` (Art. 17, Art. 18) desde *(Capítulo VII. Órganos colegiados., Art. 20)*
+- **Fundamentos derecho**: [**L14_1990 Regimen Juridico Administraciones Canarias**](./L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- **Fundamentos derecho**: [**Decreto BOC 212/1991**](./D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+
+### Fundamentos de Derecho
+- [**Decreto BOC 212/1991**](./D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- [**L14_1990 Regimen Juridico Administraciones Canarias**](./L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**D113/2013**](../08_personal_docente/D113_2013_evaluacion_medica_personal_sector_publico_canarias.md)
+

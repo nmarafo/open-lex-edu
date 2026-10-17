@@ -27,13 +27,17 @@ fundamentos_derecho:
 - norma_id: norm-and-l6-2006-gobierno-comunidad-autonoma-andalucia
 - norma_id: norm-and-l9-2007-administracion-junta-andalucia-laja
 - norma_id: norm-and-d93-2013-regulacion-formacion-profesorado-sistema-andaluz-andalucia
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+relaciones: {}
+categoria: 08_personal_docente
+fecha_promulgacion: '2026-02-27'
+comunidad_autonoma: Andalucía
 ---
+
 # Resolución de 20 de febrero de 2026, de la Dirección General de Innovación y Formación del Profesorado, por la que se convoca procedimiento para la obtención de la acreditación del nivel C1 de competencia digital docente para el personal docente no universitario de los centros educativos sostenidos con fondos públicos de la Comunidad Autónoma de Andalucía.
 
 ## Preámbulo
@@ -95,7 +99,7 @@ Segundo. Personas destinatarias.
 Podrá participar en esta convocatoria todo el personal no universitario que se 
 encuentre en alguno de los siguientes supuestos:
 a) Ser personal funcionario de alguno de los cuerpos docentes a los que se refiere la 
-disposición adicional séptima de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, 
+disposición adicional séptima de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, 
 dependiente de la Administración educativa de la Junta de Andalucía, y que se encuentre 
 en cualquiera de las siguientes situaciones administrativas: 
 1. Servicio activo.
@@ -415,3 +419,19 @@ Al menos una.
 Certificación o acreditación expedida por el organismo 
 correspondiente que incluya una breve descripción de 
 éstas.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**D164_2024 Estructura Organica Consejeria Desarrollo Educativo Andalucia**](../01_marco_normativo_general_y_organico/D164_2024_estructura_organica_consejeria_desarrollo_educativo_andalucia.md)
+- [Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía.](../01_marco_normativo_general_y_organico/L12_2007_promocion_igualdad_genero_andalucia.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md)
+- [Decreto 93/2013, de 27 de agosto, por el que se regula la formación inicial y permanent...](./D93_2013_regulacion_formacion_profesorado_sistema_andaluz_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

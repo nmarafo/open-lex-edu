@@ -27,24 +27,6 @@ tags:
 relaciones:
   cita:
   - norma_id: norm-es-2001-7022
-  - norma_id: norm-es-2001-7022
-    articulos_origen:
-    - D. Transitoria segunda.
-    disposiciones_destino:
-    - D. Adicional cuarta
-  - norma_id: norm-es-2001-7022
-    articulos_origen:
-    - D. Transitoria tercera.
-    disposiciones_destino:
-    - D. Adicional cuarta
-  - norma_id: norm-es-2001-7022
-    articulos_origen:
-    - D. Transitoria cuarta.
-    disposiciones_destino:
-    - D. Adicional quinta
-  - norma_id: norm-es-2001-7022
-    articulos_origen:
-    - D. Transitoria sexta.
   fundamentado_en:
   - norma_id: norm-es-1993-23257
     articulos_origen:
@@ -70,7 +52,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-rd-276-2007
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-2001-7022
   - norma_id: norm-es-lo-8-1985
   - norma_id: norm-es-1993-23257
@@ -83,7 +64,7 @@ fundamentos_derecho:
 
 ## Preámbulo
 
-La [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, en su disposición adicional décima, crea los Cuerpos de Profesores de Enseñanza Secundaria y Profesores Técnicos de Formación Profesional y determina que el primero de estos Cuerpos desempeñará sus funciones en la educación secundaria obligatoria, bachillerato y formación profesional y el segundo lo hará en la formación profesional específica y, en las condiciones que se establezcan, en la educación secundaria obligatoria y en el bachillerato.
+La Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, en su disposición adicional décima, crea los Cuerpos de Profesores de Enseñanza Secundaria y Profesores Técnicos de Formación Profesional y determina que el primero de estos Cuerpos desempeñará sus funciones en la educación secundaria obligatoria, bachillerato y formación profesional y el segundo lo hará en la formación profesional específica y, en las condiciones que se establezcan, en la educación secundaria obligatoria y en el bachillerato.
 
 Esta misma disposición, en su apartado 8, establece que el Gobierno, previa consulta con las Comunidades Autónomas, determinará las especialidades a las que deben ser adscritos los profesores a que se refiere como consecuencia tanto de las integraciones de Cuerpos previstos en la misma como de las necesidades derivadas de la nueva ordenación académica, especificando que esta adscripción incluirá las áreas y materias que deberán impartir teniendo en cuenta las especialidades de las que los profesores sean titulares.
 
@@ -135,7 +116,7 @@ Los profesores de las especialidades «Educadores» del Cuerpo de Profesores de 
 
 Real Decreto 1701/1991, de 29 de noviembre, queda redactado de la manera siguiente:
 
-«Artículo 4. 1. Los funcionarios de los Cuerpos de Profesores de Enseñanza Secundaria y Profesores Técnicos de Formación Profesional que hayan adquirido nuevas especialidades, al amparo de lo dispuesto en el [Real Decreto 850/1993](RD850_1993_aprueban_temarios_han_regir_procedimientos_ingreso.md), de 4 de junio, tendrán preferencia, por una sola vez, con ocasión de vacante, para ser adscritos a plazas de la nueva especialidad adquirida en el centro, donde tuvieran destino definitivo.
+«Artículo 4. 1. Los funcionarios de los Cuerpos de Profesores de Enseñanza Secundaria y Profesores Técnicos de Formación Profesional que hayan adquirido nuevas especialidades, al amparo de lo dispuesto en el Real Decreto 850/1993, de 4 de junio, tendrán preferencia, por una sola vez, con ocasión de vacante, para ser adscritos a plazas de la nueva especialidad adquirida en el centro, donde tuvieran destino definitivo.
 
 2. No obstante lo dispuesto en el apartado anterior, los profesores desplazados del puesto de trabajo en el que tengan destino definitivo por declaración expresa de supresión del mismo o, en las condiciones que se establezcan por cada Administración educativa, por insuficiencia de horario, gozarán mientras se mantenga esta circunstancia de derecho preferente ante cualquier otro aspirante para obtener cualquier otro puesto en el mismo centro siempre que reúnan los requisitos exigidos para su desempeño.
 
@@ -189,15 +170,15 @@ Mientras subsista la antigua ordenación académica de la formación profesional
 
 #### Disposición transitoria segunda.
 
-En las condiciones y con los requisitos que cada Administración educativa determine y hasta que finalice el calendario del proceso de implantación del sistema educativo establecido por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, los funcionarios de los Cuerpos de Profesores de Enseñanza Secundaria y Profesores Técnicos de Formación Profesional que estén en posesión del título de Ingeniero, Arquitecto, Doctor o Licenciado en Ciencias Físicas, o en Ciencias Químicas, o en Ciencias, Ingeniero Técnico, Arquitecto Técnico, Licenciado de la Marina Civil o Diplomado de la Marina Civil, podrán optar por una sola vez a plazas de la especialidad de Tecnología dentro del ámbito de gestión de la misma Administración educativa, a través de los procedimientos de provisión de puestos que se convoquen. Dichos profesores tendrán preferencia, sin perjuicio de lo dispuesto en la disposición adicional cuarta del presente Real Decreto, para ser adscritos a esas plazas en el caso de tener ya destino definitivo en el centro al que corresponda la vacante.
+En las condiciones y con los requisitos que cada Administración educativa determine y hasta que finalice el calendario del proceso de implantación del sistema educativo establecido por la Ley Orgánica 1/1990, de 3 de octubre, los funcionarios de los Cuerpos de Profesores de Enseñanza Secundaria y Profesores Técnicos de Formación Profesional que estén en posesión del título de Ingeniero, Arquitecto, Doctor o Licenciado en Ciencias Físicas, o en Ciencias Químicas, o en Ciencias, Ingeniero Técnico, Arquitecto Técnico, Licenciado de la Marina Civil o Diplomado de la Marina Civil, podrán optar por una sola vez a plazas de la especialidad de Tecnología dentro del ámbito de gestión de la misma Administración educativa, a través de los procedimientos de provisión de puestos que se convoquen. Dichos profesores tendrán preferencia, sin perjuicio de lo dispuesto en la disposición adicional cuarta del presente Real Decreto, para ser adscritos a esas plazas en el caso de tener ya destino definitivo en el centro al que corresponda la vacante.
 
 #### Disposición transitoria tercera.
 
-En las condiciones y con los requisitos que cada Administración educativa determine y hasta que finalice el calendario del proceso de implantación del sistema educativo establecido por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, los funcionarios del Cuerpo de Profesores de Enseñanza Secundaria que estén en posesión del título de Doctor o Licenciado en Psicología, Filosofía y Ciencias de la Educación (especialidades: Psicología o Ciencias de la Educación) o Filosofía y Letras (especialidad: Pedagogía o Psicología) o que hayan sido diplomados en las Escuelas Universitarias de Psicología hasta 1974, podrán optar por una sola vez a plazas de la especialidad de Psicología y Pedagogía dentro del ámbito de gestión de la misma Administración educativa, a través de los procedimientos de provisión de puestos que se convoquen. Dichos profesores tendrán preferencia, sin perjuicio de lo dispuesto en la disposición adicional cuarta del presente Real Decreto, para ser adscritos a esas plazas en el caso de tener ya destino definitivo en el centro al que corresponda la vacante.
+En las condiciones y con los requisitos que cada Administración educativa determine y hasta que finalice el calendario del proceso de implantación del sistema educativo establecido por la Ley Orgánica 1/1990, de 3 de octubre, los funcionarios del Cuerpo de Profesores de Enseñanza Secundaria que estén en posesión del título de Doctor o Licenciado en Psicología, Filosofía y Ciencias de la Educación (especialidades: Psicología o Ciencias de la Educación) o Filosofía y Letras (especialidad: Pedagogía o Psicología) o que hayan sido diplomados en las Escuelas Universitarias de Psicología hasta 1974, podrán optar por una sola vez a plazas de la especialidad de Psicología y Pedagogía dentro del ámbito de gestión de la misma Administración educativa, a través de los procedimientos de provisión de puestos que se convoquen. Dichos profesores tendrán preferencia, sin perjuicio de lo dispuesto en la disposición adicional cuarta del presente Real Decreto, para ser adscritos a esas plazas en el caso de tener ya destino definitivo en el centro al que corresponda la vacante.
 
 #### Disposición transitoria cuarta.
 
-Igualmente, hasta que finalice el calendario del proceso de implantación del sistema educativo establecido por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de abril, a los funcionarios del Cuerpo de Profesores de Enseñanza Secundaria y del Cuerpo de Profesores Técnicos de Formación Profesional con destino definitivo podrá reconocérseles preferencia en los términos que cada Administración educativa establezca, sin perjuicio de lo dispuesto en la disposición adicional quinta del presente Real Decreto, para ser adscritos a las plazas a las que hace referencia la citada disposición adicional quinta.
+Igualmente, hasta que finalice el calendario del proceso de implantación del sistema educativo establecido por la Ley Orgánica 1/1990, de 3 de abril, a los funcionarios del Cuerpo de Profesores de Enseñanza Secundaria y del Cuerpo de Profesores Técnicos de Formación Profesional con destino definitivo podrá reconocérseles preferencia en los términos que cada Administración educativa establezca, sin perjuicio de lo dispuesto en la disposición adicional quinta del presente Real Decreto, para ser adscritos a las plazas a las que hace referencia la citada disposición adicional quinta.
 
 #### Disposición transitoria quinta. Sin perjuicio de lo establecido en el artículo 5 y en.
 
@@ -205,7 +186,7 @@ la disposición adicional tercera de este Real Decreto, hasta la finalización d
 
 #### Disposición transitoria sexta.
 
-Las Administraciones educativas competentes podrán determinar, en sus ámbitos respectivos, las condiciones para que funcionarios pertenecientes a otras especialidades de los Cuerpos de Profesores de Enseñanza Secundaria y de Profesores Técnicos de Formación Profesional puedan concursar a las plazas correspondientes a la especialidad de Formación y Orientación Laboral, existentes en el centro donde estén destinados, durante la etapa transitoria de implantación del sistema educativo establecido por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre.
+Las Administraciones educativas competentes podrán determinar, en sus ámbitos respectivos, las condiciones para que funcionarios pertenecientes a otras especialidades de los Cuerpos de Profesores de Enseñanza Secundaria y de Profesores Técnicos de Formación Profesional puedan concursar a las plazas correspondientes a la especialidad de Formación y Orientación Laboral, existentes en el centro donde estén destinados, durante la etapa transitoria de implantación del sistema educativo establecido por la Ley Orgánica 1/1990, de 3 de octubre.
 
 #### Disposición derogatoria única.
 
@@ -213,7 +194,7 @@ Quedan derogadas cuantas disposiciones de igual o inferior rango se opongan a lo
 
 #### Disposición final primera.
 
-1. El presente Real Decreto, que se dicta en virtud de la habilitación que confiere al Gobierno la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, en sus disposiciones adicionales novena, apartado 1, y décima, apartado 8, y en uso de la competencia estatal para la ordenación general del sistema educativo recogida expresamente en la disposición adicional primera 2, a) de la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, tiene carácter de norma básica.
+1. El presente Real Decreto, que se dicta en virtud de la habilitación que confiere al Gobierno la Ley Orgánica 1/1990, de 3 de octubre, en sus disposiciones adicionales novena, apartado 1, y décima, apartado 8, y en uso de la competencia estatal para la ordenación general del sistema educativo recogida expresamente en la disposición adicional primera 2, a) de la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, tiene carácter de norma básica.
 
 2. El Ministro de Educación y Ciencia y las autoridades correspondientes de las Comunidades Autónomas podrán dictar, en el ámbito de sus respectivas competencias, las normas que sean precisas para la aplicación y desarrollo de este Real Decreto.
 
@@ -5387,6 +5368,29 @@ Ingeniero Técnico Agrícola.
 
 ### Relaciones Directas
 
+- **Fundamentado en**: **BOE-A-1993-23257**
+- **Fundamentado en**: **BOE-A-2001-7022**
+- **Fundamentado en**: **LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**
+- **Fundamentado en**: **RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**
+- **Fundamentado en**: **RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**
+- **Fundamento de**: **BOE-A-1996-3102**
+- **Fundamento de**: **BOE-A-1998-10720**
+- **Fundamento de**: **RD1364_2010 Regulacion del Concurso de Traslados Docente**
+
+### Fundamentos de Derecho
+
+- **RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**
+- **RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**
+- **BOE-A-2001-7022**
+- **LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**
+- **BOE-A-1993-23257**
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Cita**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
 - **Fundamentado en**: [**BOE-A-1993-23257**](./RD850_1993_aprueban_temarios_han_regir_procedimientos_ingreso.md)
 - **Fundamentado en**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
 - **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
@@ -5395,30 +5399,13 @@ Ingeniero Técnico Agrícola.
 - **Fundamento de**: [**BOE-A-1996-3102**](./O1_2_1996_aprueban_temarios_han_regir_procedimientos_ingreso.md)
 - **Fundamento de**: [**BOE-A-1998-10720**](./RD777_1998_desarrollan_determinados_aspectos_ordenacion_formacion_profesional.md)
 - **Fundamento de**: [**RD1364_2010 Regulacion del Concurso de Traslados Docente**](./RD1364_2010_regula_concurso_traslados_ambito_estatal_entre.md)
+- **Fundamentos derecho**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](./RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- **Articulos**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Articulos**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Articulos**: [**BOE-A-1993-23257**](./RD850_1993_aprueban_temarios_han_regir_procedimientos_ingreso.md)
 
 ### Fundamentos de Derecho
-
-- [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](./RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
-- [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
 - [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
 - [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
 - [**BOE-A-1993-23257**](./RD850_1993_aprueban_temarios_han_regir_procedimientos_ingreso.md)
 
----
-
-## Relaciones Normativas y Fundamentos de Derecho
-
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**BOE-A-1993-23257**](./RD850_1993_aprueban_temarios_han_regir_procedimientos_ingreso.md) (Art. 4) desde *(D. Adicional cuarta. El artículo 4 l.)*
-- **Fundamentado en**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) (D. Adicional primera) desde *(D. Final primera.)*
-- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (D. Adicional primera) desde *(D. Final primera.)*
-- **Fundamentado en**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](./RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
-- **Fundamentado en**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
-- **Fundamento de**: [**BOE-A-1996-3102**](./O1_2_1996_aprueban_temarios_han_regir_procedimientos_ingreso.md)
-- **Fundamento de**: [**BOE-A-1998-10720**](./RD777_1998_desarrollan_determinados_aspectos_ordenacion_formacion_profesional.md)
-- **Fundamento de**: [**RD1364_2010 Regulacion del Concurso de Traslados Docente**](./RD1364_2010_regula_concurso_traslados_ambito_estatal_entre.md)
-- **Cita a**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- **Cita a**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) (D. Adicional cuarta) desde *(D. Transitoria segunda.)*
-- **Cita a**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) (D. Adicional cuarta) desde *(D. Transitoria tercera.)*
-- **Cita a**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) (D. Adicional quinta) desde *(D. Transitoria cuarta.)*
-- **Cita a**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) desde *(D. Transitoria sexta.)*

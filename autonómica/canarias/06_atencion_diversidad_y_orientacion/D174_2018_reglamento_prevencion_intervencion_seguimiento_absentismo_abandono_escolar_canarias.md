@@ -29,21 +29,19 @@ tags:
 - canarias
 relaciones:
   desarrolla:
-  - norm-can-l-6-2014
+  - norma_id: norm-can-l-6-2014
   fundamentado_en:
-  - norm-es-lo-2-2006
-  - norm-can-l-6-2014
-  - norm-can-d-114-2011
+  - norma_id: norm-es-lo-2-2006
+  - norma_id: norm-can-l-6-2014
+  - norma_id: norm-can-d-114-2011
 fundamentos_derecho:
 - norma_id: norm-can-l-1-1997
 - norma_id: norm-can-l-6-2014
 - norma_id: norm-can-d-81-2010
 - norma_id: norm-can-o-2013-10-09
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-can-d-114-2011
-- norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
-- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-can-d-114-2011
+- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 ---
@@ -72,7 +70,7 @@ Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación, prevé 
 a las familias adoptar las medidas necesarias o solicitar la ayuda correspondiente en caso 
 de dificultad, para que sus hijos e hijas cursen la educación básica y asistan regularmente 
 a clase. 
-Por su parte, el artículo 80 de la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, 
+Por su parte, el artículo 80 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, 
 establece que las Administraciones públicas deben desarrollar acciones de carácter 
 compensatorio en relación con las personas, grupos y ámbitos territoriales que se encuentren 
 en situaciones desfavorables, proveyendo, además, los recursos económicos y los apoyos 
@@ -133,7 +131,7 @@ las repercusiones y efectos del gasto público, cumpliéndose los principios de 
 presupuestaria y sostenibilidad financiera.
 En su virtud, a propuesta conjunta de las Consejeras de Empleo, Políticas Sociales y 
 Vivienda y de Educación y Universidades, de acuerdo con las competencias atribuidas por 
-el artículo 32 de la [Ley 1/1983](../../madrid/01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md), de 14 de abril, del Gobierno y de la Administración Pública 
+el artículo 32 de la Ley 1/1983, de 14 de abril, del Gobierno y de la Administración Pública 
 de la Comunidad Autónoma de Canarias, en desarrollo de la [Ley 6/2014](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md), de 25 de julio, 
 Canaria de Educación no Universitaria, previo informe del Consejo Escolar de Canarias y 
 de acuerdo con el dictamen del Consejo Consultivo de Canarias, y previa deliberación del 
@@ -736,7 +734,20 @@ Otras causas predeterminadas por el centro educativo.
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**Ley 6/2014, de 25 de julio, Canaria de Educación no Universitaria**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**LO2_2006 Ley Orgánica de Educación**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**Decreto 114/2011 Convivencia Escolar en Canarias**](../07_convivencia_bienestar_y_protocolos/D114_2011_regulacion_convivencia_escolar_canarias.md)
+### Relaciones Directas
+- **Desarrolla**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Fundamentado en**: [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
+
+### Fundamentos de Derecho
+- [**L1_1997 Ley de Atencion Integral a los Menores de Canarias**](../01_marco_normativo_general_y_organico/L1_1997_atencion_integral_menores.md)
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

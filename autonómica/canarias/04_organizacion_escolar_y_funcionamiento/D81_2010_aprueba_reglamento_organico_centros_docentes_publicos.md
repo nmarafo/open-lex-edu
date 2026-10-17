@@ -57,63 +57,7 @@ relaciones:
     - D. Adicional cuarta. Administrador o.
     disposiciones_destino:
     - D. Adicional segunda
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título I
-    articulos_origen:
-    - Art. 5
-  - norma_id: norm-can-d-106-2009
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I. ÓRGANOS DE GOBIERNO artículo 10 El equipo directivo
-      y los órganos. colegiados. Los centros docentes tendrán los siguientes órganos
-      de gobierno:.
-  - norma_id: norm-can-d-106-2009
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I. ÓRGANOS DE GOBIERNO artículo 10 El equipo directivo
-      y los órganos. colegiados. Los centros docentes tendrán los siguientes órganos
-      de gobierno:.
-    articulos_origen:
-    - Art. 12
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I. ÓRGANOS DE GOBIERNO artículo 10 El equipo directivo
-      y los órganos. colegiados. Los centros docentes tendrán los siguientes órganos
-      de gobierno:.
-    articulos_origen:
-    - Art. 12
-  - norma_id: norm-can-d-106-2009
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I. ÓRGANOS DE GOBIERNO artículo 10 El equipo directivo
-      y los órganos. colegiados. Los centros docentes tendrán los siguientes órganos
-      de gobierno:.
-    articulos_origen:
-    - Art. 15
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I. ÓRGANOS DE GOBIERNO artículo 10 El equipo directivo
-      y los órganos. colegiados. Los centros docentes tendrán los siguientes órganos
-      de gobierno:.
-    articulos_origen:
-    - Art. 17
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I. ÓRGANOS DE GOBIERNO artículo 10 El equipo directivo
-      y los órganos. colegiados. Los centros docentes tendrán los siguientes órganos
-      de gobierno:.
-    articulos_origen:
-    - Art. 22
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    capitulo_origen: Capítulo II. Órganos de coordinación y orientación docente.
-    articulos_origen:
-    - Art. 30
   desarrolla:
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I. ÓRGANOS DE GOBIERNO artículo 10 El equipo directivo
-      y los órganos. colegiados. Los centros docentes tendrán los siguientes órganos
-      de gobierno:.
-    articulos_origen:
-    - Art. 16
   - norma_id: norm-es-lo-2-2006
     titulo_origen: Título III
     capitulo_origen: Capítulo II. Evaluación institucional.
@@ -133,7 +77,6 @@ relaciones:
   - norma_id: norm-es-rd-132-2010
   desarrollado_por:
   - norma_id: norm-can-o-2013-10-09
-  - norma_id: norm-can-o-2023-09-28
   fundamentado_en:
   - norma_id: norm-can-d-106-2009
   - norma_id: norm-can-l-6-2014
@@ -159,7 +102,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-lo-2-2006
   articulos:
-  - norma_id: '60'
   - norma_id: norm-can-d-106-2009
   - norma_id: norm-can-o-2013-10-09
   - norma_id: norm-es-2021-20113
@@ -169,16 +111,15 @@ fundamentos_derecho:
 - norma_id: norm-can-d-106-2009
 - norma_id: norm-can-d-93-1999
 - norma_id: norm-can-o-2013-10-09
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 ---
-# [Decreto 81/2010](./O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md), de 8 de julio, por el que se aprueba el Reglamento Orgánico de los centros docentes públicos no universitarios de la Comunidad Autónoma de Canarias.
+# Decreto 81/2010, de 8 de julio, por el que se aprueba el Reglamento Orgánico de los centros docentes públicos no universitarios de la Comunidad Autónoma de Canarias.
 
 ## Preámbulo
 
-Consejería de Educación, Universidades, Cultura y Deportes se aprueba el Reglamento Orgánico de los centros docentes públicos no universitarios de la Comunidad Autónoma de Canarias. Existen tres principios fundamentales que presiden la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación. El primero, se refiere a la exigencia de proporcionar una educación de calidad a la ciudadanía en todos los niveles del sistema educativo. El segundo, se basa en la necesidad de que todos los componentes de la comunidad educativa colaboren para conseguir ese objetivo. El tercer principio, radica en un compromiso decidido con los objetivos educativos planteados por la Unión Europea para los próximos años, pues el proceso de construcción europea lleva a una convergencia de los sistemas de educación y formación, que se ha traducido en el establecimiento de unos objetivos educativos comunes. En ese contexto se encuadra la organización y funcionamiento de los centros docentes. La [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md) presta particular atención a la autonomía de los centros docentes, tanto en lo pedagógico, a través de la elaboración de sus proyectos educativos, como en lo que respecta a la gestión económica de los recursos y a la elaboración de sus normas de organización y funcionamiento. La Ley otorga mayor protagonismo a los órganos colegiados de control y gobierno de los centros, que son el Consejo Escolar, el Claustro del profesorado y los órganos de coordinación docente. En particular, el artículo 123 de dicha norma reconoce que los centros públicos que impartan enseñanzas no universitarias dispondrán de autonomía en su gestión económica de acuerdo con la normativa establecida en la dicha Ley así como en la que determine cada Administración educativa. Los centros públicos expresarán la ordenación y utilización de sus recursos, tanto materiales como humanos, a través de la elaboración de su proyecto de gestión, en los términos que regulen las Administraciones educativas. Las Administraciones educativas podrán, además, delegar en los órganos de gobierno de los centros públicos las competencias que determinen, incluidas las relativas a gestión de personal y contratos que no tengan la consideración de menores, responsabilizando de la gestión de los recursos puestos a disposición del centro a la persona titular de la dirección. Por otra parte, a la vista de la evolución de la ciencia y la tecnología y el impacto que dicha evolución tiene en el desarrollo social, es necesario que la educación prepare adecuadamente para vivir en la nueva sociedad del conocimiento y poder afrontar los retos que de ello se derivan. Por esta razón, constituye una premisa fundamental dar impulso a la utilización de las tecnologías de la información y la comunicación en el ámbito de los centros docentes y garantizar el acceso a las mismas de todos los miembros de la comunidad educativa. Además, los centros son unidades administrativas en las que se genera gestión e intercambio de información a través de procesos en los que tienen creciente protagonismo estas tecnologías. Teniendo en cuenta las consideraciones precedentes, las competencias en materia de educación se atribuyen a esta Comunidad Autónoma según se desprende del artículo 32.1 del Estatuto de Autonomía y lo establecido en la disposición final sexta de la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), se hace necesario aprobar un nuevo Reglamento que presenta, como novedad más importante, que en un solo texto se aglutina el contenido básico de los anteriores Reglamentos Orgánicos de los centros docentes, de modo que sustituye al Decreto 128/1998, de 6 de agosto, por el que se aprueba el Reglamento Orgánico de las escuelas de educación infantil y de los colegios de educación primaria, al Decreto 129/1998, de 6 de agosto, por el que se aprueba el Reglamento Orgánico de los institutos de educación secundaria y al [Decreto 93/1999](./D93_1999_regula_creacion_centros_educacion_obligatoria_aprueba_reglamento_organico.md), de 25 de mayo, por el que se regula la creación de los centros de educación obligatoria de la Comunidad Autónoma de Canarias y se aprueba su Reglamento Orgánico. Por otra parte, el presente Reglamento refuerza la finalidad de regular de manera ordenada la estructura de organización y gestión de los centros y su régimen académico, recogiendo los nuevos principios de actuación establecidos en la normativa vigente. En su virtud, a propuesta de la Consejera de Educación, Universidades, Cultura y Deportes, con el preceptivo informe del Consejo Escolar de Canarias y previa deliberación del Gobierno en su reunión del día 8 de julio de 2010,
+Consejería de Educación, Universidades, Cultura y Deportes se aprueba el Reglamento Orgánico de los centros docentes públicos no universitarios de la Comunidad Autónoma de Canarias. Existen tres principios fundamentales que presiden la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. El primero, se refiere a la exigencia de proporcionar una educación de calidad a la ciudadanía en todos los niveles del sistema educativo. El segundo, se basa en la necesidad de que todos los componentes de la comunidad educativa colaboren para conseguir ese objetivo. El tercer principio, radica en un compromiso decidido con los objetivos educativos planteados por la Unión Europea para los próximos años, pues el proceso de construcción europea lleva a una convergencia de los sistemas de educación y formación, que se ha traducido en el establecimiento de unos objetivos educativos comunes. En ese contexto se encuadra la organización y funcionamiento de los centros docentes. La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) presta particular atención a la autonomía de los centros docentes, tanto en lo pedagógico, a través de la elaboración de sus proyectos educativos, como en lo que respecta a la gestión económica de los recursos y a la elaboración de sus normas de organización y funcionamiento. La Ley otorga mayor protagonismo a los órganos colegiados de control y gobierno de los centros, que son el Consejo Escolar, el Claustro del profesorado y los órganos de coordinación docente. En particular, el artículo 123 de dicha norma reconoce que los centros públicos que impartan enseñanzas no universitarias dispondrán de autonomía en su gestión económica de acuerdo con la normativa establecida en la dicha Ley así como en la que determine cada Administración educativa. Los centros públicos expresarán la ordenación y utilización de sus recursos, tanto materiales como humanos, a través de la elaboración de su proyecto de gestión, en los términos que regulen las Administraciones educativas. Las Administraciones educativas podrán, además, delegar en los órganos de gobierno de los centros públicos las competencias que determinen, incluidas las relativas a gestión de personal y contratos que no tengan la consideración de menores, responsabilizando de la gestión de los recursos puestos a disposición del centro a la persona titular de la dirección. Por otra parte, a la vista de la evolución de la ciencia y la tecnología y el impacto que dicha evolución tiene en el desarrollo social, es necesario que la educación prepare adecuadamente para vivir en la nueva sociedad del conocimiento y poder afrontar los retos que de ello se derivan. Por esta razón, constituye una premisa fundamental dar impulso a la utilización de las tecnologías de la información y la comunicación en el ámbito de los centros docentes y garantizar el acceso a las mismas de todos los miembros de la comunidad educativa. Además, los centros son unidades administrativas en las que se genera gestión e intercambio de información a través de procesos en los que tienen creciente protagonismo estas tecnologías. Teniendo en cuenta las consideraciones precedentes, las competencias en materia de educación se atribuyen a esta Comunidad Autónoma según se desprende del artículo 32.1 del Estatuto de Autonomía y lo establecido en la disposición final sexta de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), se hace necesario aprobar un nuevo Reglamento que presenta, como novedad más importante, que en un solo texto se aglutina el contenido básico de los anteriores Reglamentos Orgánicos de los centros docentes, de modo que sustituye al Decreto 128/1998, de 6 de agosto, por el que se aprueba el Reglamento Orgánico de las escuelas de educación infantil y de los colegios de educación primaria, al Decreto 129/1998, de 6 de agosto, por el que se aprueba el Reglamento Orgánico de los institutos de educación secundaria y al [Decreto 93/1999](./D93_1999_regula_creacion_centros_educacion_obligatoria_aprueba_reglamento_organico.md), de 25 de mayo, por el que se regula la creación de los centros de educación obligatoria de la Comunidad Autónoma de Canarias y se aprueba su Reglamento Orgánico. Por otra parte, el presente Reglamento refuerza la finalidad de regular de manera ordenada la estructura de organización y gestión de los centros y su régimen académico, recogiendo los nuevos principios de actuación establecidos en la normativa vigente. En su virtud, a propuesta de la Consejera de Educación, Universidades, Cultura y Deportes, con el preceptivo informe del Consejo Escolar de Canarias y previa deliberación del Gobierno en su reunión del día 8 de julio de 2010,
 DISPONGO:
 Artículo único.- Aprobación del Reglamento Orgánico. Se aprueba el Reglamento Orgánico de los centros docentes públicos no universitarios de la Comunidad Autónoma de Canarias, correspondientes al ámbito de gestión de la Consejería competente en materia educativa y cuyo texto se inserta como anexo al presente Decreto.
 
@@ -1072,7 +1013,7 @@ i) Procedimientos que permitan valorar el ajuste entre el diseño, el desarrollo
 
 #### Artículo 45. Evaluación de diagnóstico.
 
-1. El órgano que tenga competencia en materia de evaluación y calidad educativa, desarrollará planes de evaluación de diagnóstico que permitan obtener datos representativos tanto del alumnado como de los centros, de acuerdo con lo establecido en la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación. Asimismo, la Comunidad Autónoma de Canarias podrá participar, en los términos que se establezcan, tanto en las evaluaciones estatales como en las internacionales.
+1. El órgano que tenga competencia en materia de evaluación y calidad educativa, desarrollará planes de evaluación de diagnóstico que permitan obtener datos representativos tanto del alumnado como de los centros, de acuerdo con lo establecido en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. Asimismo, la Comunidad Autónoma de Canarias podrá participar, en los términos que se establezcan, tanto en las evaluaciones estatales como en las internacionales.
 
 2. Estas evaluaciones se realizarán en las enseñanzas que se determinen e incluirán, en todo caso, las evaluaciones generales de diagnóstico previstas al finalizar el segundo ciclo de la educación primaria y el segundo curso de la educación secundaria obligatoria. Corresponde al Claustro del profesorado y al Consejo Escolar del centro conocer y analizar los resultados de estas evaluaciones y proponer acciones de mejora.
 
@@ -1192,13 +1133,18 @@ d) Reuniones mixtas formadas por miembros de la comunidad educativa.
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: `norm-es-c-1978` desde *(Título II, Capítulo I. ÓRGANOS DE GOBIERNO artículo 10 El equipo directivo y los órganos. colegiados. Los centros docentes tendrán los siguientes órganos de gobierno:., Art. 16)*
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título III, Capítulo II. Evaluación institucional., Art. 45)*
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título III, Capítulo II. Evaluación institucional., Art. 45)*
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título III, Capítulo II. Evaluación institucional., Art. 45)*
+### Relaciones Directas
+- **Cita**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](./O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Desarrolla**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - **Desarrolla**: [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
+- **Desarrollado por**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](./O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
 - **Fundamentado en**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - **Fundamentado en**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](./O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
@@ -1213,22 +1159,23 @@ d) Reuniones mixtas formadas por miembros de la comunidad educativa.
 - **Fundamento de**: [**Resolucion BOC 1**](../01_marco_normativo_general_y_organico/R30_6_2017_dictan_instrucciones_actuacion_centros_docentes_sostenidos.md)
 - **Fundamento de**: [**Resolucion BOC 126**](../07_convivencia_bienestar_y_protocolos/R21_6_2018_dictan_instrucciones_organizacion_funcionamiento_dirigidas_centros.md)
 - **Fundamento de**: [**Resolucion BOC 57**](../03_ordenacion_curricular_y_ensenanzas/R27_6_2023_resoluci_n_junio_direcci_n_general.md)
-- **Fundamento de**: [**Resolucion BOC 93**](./R3_6_2024_resoluci_n_junio.md)
+- **Fundamento de**: [**Resolucion BOC 93**](./R3_6_2024_convoca_proceso_aprueba_calendario_renovacion_consejos_escolares_2024_2025.md)
 - **Fundamento de**: [**Resolucion BOC 139**](../08_personal_docente/R24_2_2026_dictan_instrucciones_regulacion_periodo_vacacional_regimen.md)
-- **Fundamento de**: [**Resolucion BOC 92**](./R26_5_2026_resoluci_n_mayo.md)
+- **Fundamento de**: [**Resolucion BOC 92**](./R26_5_2026_convoca_proceso_aprueba_calendario_renovacion_consejos_escolares_centros_sostenidos_fondos_publicos.md)
 - **Fundamento de**: [**Resolucion BOC 87**](./R29_5_2026_dictan_instrucciones_especificas_complementarias_curso_organizacion.md)
 - **Fundamento de**: [**Resolucion BOC 121**](../06_atencion_diversidad_y_orientacion/R9_2_2011_dictan_instrucciones_procedimientos_plazos_atencion_educativa.md)
 - **Fundamento de**: [**Resolucion BOC 60**](../03_ordenacion_curricular_y_ensenanzas/R13_5_2015_innovacion_promocion_educativa_universidades_sostenibilidad_establecen.md)
-- **Cita a**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](./O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 123, Art. 32, D. Final sexta)
-- **Cita a**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 123, Art. 32, D. Final sexta)
-- **Cita a**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 123, Art. 32, D. Final sexta)
-- **Cita a**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md) (D. Adicional segunda) desde *(D. Adicional cuarta. Administrador o.)*
-- **Cita a**: `norm-es-c-1978` desde *(Título I, Art. 5)*
-- **Cita a**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md) desde *(Título II, Capítulo I. ÓRGANOS DE GOBIERNO artículo 10 El equipo directivo y los órganos. colegiados. Los centros docentes tendrán los siguientes órganos de gobierno:.)*
-- **Cita a**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md) desde *(Título II, Capítulo I. ÓRGANOS DE GOBIERNO artículo 10 El equipo directivo y los órganos. colegiados. Los centros docentes tendrán los siguientes órganos de gobierno:., Art. 12)*
-- **Cita a**: `norm-es-c-1978` desde *(Título II, Capítulo I. ÓRGANOS DE GOBIERNO artículo 10 El equipo directivo y los órganos. colegiados. Los centros docentes tendrán los siguientes órganos de gobierno:., Art. 12)*
-- **Cita a**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md) desde *(Título II, Capítulo I. ÓRGANOS DE GOBIERNO artículo 10 El equipo directivo y los órganos. colegiados. Los centros docentes tendrán los siguientes órganos de gobierno:., Art. 15)*
-- **Cita a**: `norm-es-c-1978` desde *(Título II, Capítulo I. ÓRGANOS DE GOBIERNO artículo 10 El equipo directivo y los órganos. colegiados. Los centros docentes tendrán los siguientes órganos de gobierno:., Art. 17)*
-- **Cita a**: `norm-es-c-1978` desde *(Título II, Capítulo I. ÓRGANOS DE GOBIERNO artículo 10 El equipo directivo y los órganos. colegiados. Los centros docentes tendrán los siguientes órganos de gobierno:., Art. 22)*
-- **Cita a**: `norm-es-c-1978` desde *(Título II, Capítulo II. Órganos de coordinación y orientación docente., Art. 30)*
+- **Fundamentos derecho**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
+- **Articulos**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](./O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- **Articulos**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+
+### Fundamentos de Derecho
+- [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
+- [**D93_1999 Creacion y ROC de Centros de Educacion Obligatoria CEO**](./D93_1999_regula_creacion_centros_educacion_obligatoria_aprueba_reglamento_organico.md)
+- [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](./O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

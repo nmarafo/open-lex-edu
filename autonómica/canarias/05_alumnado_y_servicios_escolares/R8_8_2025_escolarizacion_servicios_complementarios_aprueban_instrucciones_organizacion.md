@@ -58,15 +58,11 @@ relaciones:
   - norma_id: norm-es-lo-2-2006
   concordancia:
   - norma_id: norm-can-d-114-2011
-  - norma_id: norm-can-d-114-2011
-    articulos_origen:
-    - Art. 14
   cita:
   - norma_id: norm-es-l-39-2015
     articulos_destino:
     - Art. 14
     - Art. 2
-  - norma_id: norm-es-l-39-2015
   desarrolla:
   - norma_id: norm-can-d-114-2011
     articulos_origen:
@@ -75,7 +71,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-can-d-123-2023
   - norma_id: norm-can-d-84-2024
   - norma_id: norm-can-l-14-1990
@@ -94,7 +89,6 @@ fundamentos_derecho:
 - norma_id: norm-can-o-24-4-2009
 - norma_id: norm-can-o-25-2-2003
 - norma_id: norm-can-d-114-2011
-- norma_id: norm-mad-r19-3-2025-seleccion-directores-centros-docentes-publicos-madrid
 - norma_id: norm-es-l-39-2015
 ---
 # Resolución de 8 de agosto de 2025,de la Dirección General de Administración de Centros, Escolarización y Servicios Complementarios por la que se aprueban las instrucciones de organización y funcionamiento de los comedores escolares de los centros docentes públicos no universitarios para el curso escolar 2025-2026 (BOC nº 166, de 22 de agosto).
@@ -104,7 +98,7 @@ fundamentos_derecho:
 Consejería de Educación, Formación Profesional, Actividad Física y Deportes Complementarios.- Resolución de 8 de agosto de 2025, por la que se aprueban las instrucciones de organización y funcionamiento de los comedores escolares de los centros docentes públicos no universitarios para el curso escolar 2025-2026. En relación al expediente iniciado por la Dirección General de Administración de Centros, Escolarización y Servicios Complementarios de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, referente a la aprobación de las instrucciones de organización y funcionamiento de los comedores escolares de los centros docentes públicos no universitarios para el curso escolar 2025-2026, de acuerdo con los siguientes ANTECEDENTES DE HECHO
 Primero.- Con fecha 8 de mayo de 2025 se dicta la Resolución n.º 229, de la Dirección General de Administración de Centros, Escolarización y Servicios Complementarios, por la que se establece el calendario escolar, las instrucciones complementarias del procedimiento de admisión del alumnado comensal y los criterios de concesión de las subvenciones en el que se autoriza la oferta de plazas de comensales de los centros docentes públicos no universitarios para el curso escolar 2025-2026. En cumplimiento de lo preceptuado en el artículo 2 de la [Orden de 24 de abril de 2009](./O24_4_2009_procedimiento_subvenciones_comedores_escolares_canarias.md), por la que se establece el procedimiento. de obtención de plazas y se aprueban las bases de la concesión de subvenciones para comedores escolares en los centros públicos docentes no universitarios, dependientes de esta Consejería.
 Segundo.- Así mismo, la normativa de aplicación preceptúa que con carácter previo al inicio del curso escolar, debe dictarse una resolución que contenga las instrucciones de organización y funcionamiento de los comedores escolares de los centros docentes públicos no universitarios. FUNDAMENTOS JURÍDICOS
-Primero.- La [Orden de 25 de febrero de 2003](O25_2_2003_regula_organizacion_funcionamiento_comedores_escolares_centros.md), por la que se regula la organización y funcionamiento de los comedores escolares en los centros públicos docentes no universitarios dependientes de la Consejería de Educación, Cultura y Deportes y se establecen las bases de la convocatoria de plazas y ayudas con destino al alumnado comensal, recoge en su artículo 9.1 la obligación de la Dirección General de Promoción Educativa (actualmente Dirección General de Administración de Centros, Escolarización y Servicios Complementarios; en adelante, DGACESC) de dictar, al inicio de cada curso escolar, una resolución que recoja los siguientes extremos:
+Primero.- La [Orden de 25 de febrero de 2003](./O25_2_2003_regula_organizacion_funcionamiento_comedores_escolares_centros.md), por la que se regula la organización y funcionamiento de los comedores escolares en los centros públicos docentes no universitarios dependientes de la Consejería de Educación, Cultura y Deportes y se establecen las bases de la convocatoria de plazas y ayudas con destino al alumnado comensal, recoge en su artículo 9.1 la obligación de la Dirección General de Promoción Educativa (actualmente Dirección General de Administración de Centros, Escolarización y Servicios Complementarios; en adelante, DGACESC) de dictar, al inicio de cada curso escolar, una resolución que recoja los siguientes extremos:
 "a) Los días objeto de ayuda del comedor escolar, así como las fechas de comienzo y finalización del servicio.
 b) El límite de ingresos familiares a partir del cual no se puede ser beneficiario de este tipo de ayuda.
 
@@ -114,7 +108,7 @@ e) Personal laboral al servicio de cada comedor.
 f) Las personas distintas a los alumnos comensales del centro que, con carácter habitual, durante el curso escolar, podrán disfrutar del servicio de comedor escolar.
 g) Cuantas instrucciones considere convenientes para el buen funcionamiento del servicio".
 Segundo.- De acuerdo con lo previsto en el artículo 8.2 de la citada [Orden de 25 de febrero de 2003](./O25_2_2003_regula_organizacion_funcionamiento_comedores_escolares_centros.md), la resolución en la que se dicten las instrucciones de organización y funcionamiento de los comedores escolares, incluirá el certificado que, los centros que presenten modificaciones con respecto al curso anterior, deberán remitir a la Dirección General a los efectos de efectuar la planificación para el siguiente curso escolar.
-Tercero.- Según lo preceptuado en el artículo 8.1 de la reiterada [Orden de 25 de febrero de 2003](./O25_2_2003_regula_organizacion_funcionamiento_comedores_escolares_centros.md), los comedores escolares contarán con el número de plazas autorizadas por la DGACESC. En cumplimiento de lo anterior se dicta la Resolución n.º 229, de 8 de mayo de 2025, de la Dirección General de Administración de Centros, Escolarización y Servicios Complementarios, por la que se establece el calendario escolar, las instrucciones complementarias del procedimiento de admisión del alumnado comensal y los criterios de concesión de las subvenciones y por la que se autoriza la oferta de plazas de comensales de los centros docentes públicos no universitarios para el curso escolar 2025-2026. Cuarto.- Conforme a lo dispuesto en el artículo 19.1 del [Decreto 212/1991](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md), de 11 de septiembre, de organización de los Departamentos de la Administración Autonómica de Canarias, "Los directores generales, en el área de actividad que tengan encomendada, desempeñan las atribuciones que se especifiquen en el correspondiente reglamento orgánico, elaboran las propuestas de planes y programas de actuación e instruyen y formulan la propuesta de resolución en los procedimientos en que deban resolver las viceconsejerías a que estén adscritos o, en su defecto, los titulares de los Departamentos". De conformidad con lo dispuesto en el Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, aprobado por el [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md), de 10 de junio, y en línea con lo anterior, de acuerdo con lo previsto en el artículo 5 l.
+Tercero.- Según lo preceptuado en el artículo 8.1 de la reiterada [Orden de 25 de febrero de 2003](./O25_2_2003_regula_organizacion_funcionamiento_comedores_escolares_centros.md), los comedores escolares contarán con el número de plazas autorizadas por la DGACESC. En cumplimiento de lo anterior se dicta la Resolución n.º 229, de 8 de mayo de 2025, de la Dirección General de Administración de Centros, Escolarización y Servicios Complementarios, por la que se establece el calendario escolar, las instrucciones complementarias del procedimiento de admisión del alumnado comensal y los criterios de concesión de las subvenciones y por la que se autoriza la oferta de plazas de comensales de los centros docentes públicos no universitarios para el curso escolar 2025-2026. Cuarto.- Conforme a lo dispuesto en el artículo 19.1 del [Decreto 212/1991](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md), de 11 de septiembre, de organización de los Departamentos de la Administración Autonómica de Canarias, "Los directores generales, en el área de actividad que tengan encomendada, desempeñan las atribuciones que se especifiquen en el correspondiente reglamento orgánico, elaboran las propuestas de planes y programas de actuación e instruyen y formulan la propuesta de resolución en los procedimientos en que deban resolver las viceconsejerías a que estén adscritos o, en su defecto, los titulares de los Departamentos". De conformidad con lo dispuesto en el Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, aprobado por el [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md), de 10 de junio, y en línea con lo anterior, de acuerdo con lo previsto en el artículo 5 l.
 
 vigente [Decreto 123/2023](../01_marco_normativo_general_y_organico/D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md), de 17 de julio, por el que se determina la estructura orgánica y las sedes de las Consejerías del Gobierno de Canarias, así como con la Orden de 27 de mayo de 2024, por la que se delegan determinadas competencias, y en relación con lo establecido en el artículo 29, apartado 1, letra j), de la [Ley 14/1990](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md), de 26 de julio, de Régimen Jurídico de las Administraciones Públicas de Canarias, así como con la restante normativa de general aplicación, se procede a dictar la presente Resolución.
 
@@ -124,7 +118,7 @@ RESUELVO:
 
 INSTRUCCIONES DE ORGANIZACIÓN Y FUNCIONAMIENTO DE LOS COMEDORES ESCOLARES DE LOS CENTROS DOCENTES PÚBLICOS NO UNIVERSITARIOS PARA EL CURSO ESCOLAR 2025-2026. #### Primera. Días de funcionamiento del comedor y días objeto de ayuda.
 
-1. El servicio del comedor escolar coincidirá con el periodo lectivo que fije la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, mediante la Resolución de la DGACESC de aprobación del Calendario Escolar, no excediendo su puesta en marcha transcurridos tres días del inicio lectivo. Su finalización coincidirá con el último día lectivo del curso escolar. El periodo lectivo se fijó en la [Resolución de 20 de febrero de 2025](../04_organizacion_escolar_y_funcionamiento/R19_3_2025_escolarizacion_servicios_complementarios_corrige_error_resolucion.md), de la DGACESC, por la que se establece el calendario escolar y se dictan instrucciones para la organización y desarrollo de las actividades de comienzo y finalización del curso 2025-2026, y modificado por la [Resolución de 19 de marzo de 2025](../../madrid/02_gestion_y_administracion_centros/R19_3_2025_seleccion_directores_centros_docentes_publicos_madrid.md), por la que se corrige error en la citada [Resolución de 20 de febrero de 2025](../04_organizacion_escolar_y_funcionamiento/R19_3_2025_escolarizacion_servicios_complementarios_corrige_error_resolucion.md), relativa al calendario escolar y a las instrucciones para la organización y desarrollo de las actividades de comienzo y finalización del curso 2025-2026, para los centros de enseñanzas no universitarias de la Comunidad Autónoma de Canarias.
+1. El servicio del comedor escolar coincidirá con el periodo lectivo que fije la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, mediante la Resolución de la DGACESC de aprobación del Calendario Escolar, no excediendo su puesta en marcha transcurridos tres días del inicio lectivo. Su finalización coincidirá con el último día lectivo del curso escolar. El periodo lectivo se fijó en la Resolución de 20 de febrero de 2025, de la DGACESC, por la que se establece el calendario escolar y se dictan instrucciones para la organización y desarrollo de las actividades de comienzo y finalización del curso 2025-2026, y modificado por la Resolución de 19 de marzo de 2025, por la que se corrige error en la citada Resolución de 20 de febrero de 2025, relativa al calendario escolar y a las instrucciones para la organización y desarrollo de las actividades de comienzo y finalización del curso 2025-2026, para los centros de enseñanzas no universitarias de la Comunidad Autónoma de Canarias.
 
 2. Para establecer las asignaciones con destino a las subvenciones del alumnado comensal, los días objeto de subvención para el curso escolar 2025-2026 serán 175 días.
 
@@ -158,7 +152,7 @@ del procedimiento de admisión del alumnado comensal y los criterios de concesi�
 
 4. En virtud del referido certificado, y con posterioridad a la finalización del servicio, se abonará a la persona encargada del comedor la asistencia realizada mediante un ingreso en la cuenta de percepción de sus haberes.
 
-#### Quinta. Personal laboral al servicio de cada comedor, en atención al número de plazas de comensales autorizadas que se ofertan por los centros educativos correspondientes. Con arreglo a lo previsto en el artículo 9.1 de la [Orden de 25 de febrero de 2003](./O25_2_2003_regula_organizacion_funcionamiento_comedores_escolares_centros.md), por la que se regula la organización y funcionamiento de los comedores escolares en los centros públicos docentes no universitarios dependientes de la Consejería de Educación, Cultura y Deportes, al inicio de cada curso escolar, la DGACESC publicará una Resolución con el personal laboral al servicio de cada comedor.
+#### Quinta. Personal laboral al servicio de cada comedor, en atención al número de plazas de comensales autorizadas que se ofertan por los centros educativos correspondientes. Con arreglo a lo previsto en el artículo 9.1 de la Orden de 25 de febrero de 2003, por la que se regula la organización y funcionamiento de los comedores escolares en los centros públicos docentes no universitarios dependientes de la Consejería de Educación, Cultura y Deportes, al inicio de cada curso escolar, la DGACESC publicará una Resolución con el personal laboral al servicio de cada comedor.
 
 1. El personal laboral destinado al servicio del comedor en cada centro escolar, de acuerdo a la planificación realizada y el número de plazas de comensales autorizadas que se ofertan por los centros educativos correspondientes, es el que se detalla en las tablas anexas a esta Resolución.
 
@@ -438,50 +432,69 @@ TIPO DE CENTRO NOMBRE DEL CENTRO MUNICIPIO GESTIÓN PRIMARIA PROVINCIA ISLA 3801
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
-- **Fundamentado en**: [**D123/2023 Estructura Organica del Gobierno de Canarias**](../01_marco_normativo_general_y_organico/D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md)
-- **Fundamentado en**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
-- **Fundamentado en**: [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- **Fundamentado en**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**O25_2_2003 Regulacion de Comedores Escolares**](./O25_2_2003_regula_organizacion_funcionamiento_comedores_escolares_centros.md)
-- **Fundamentado en**: [**Resolucion BOC 88**](../04_organizacion_escolar_y_funcionamiento/R19_3_2025_escolarizacion_servicios_complementarios_corrige_error_resolucion.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **D114_2011 Decreto de Convivencia Escolar**
+- **Fundamentado en**: **D123/2023 Estructura Organica del Gobierno de Canarias**
+- **Fundamentado en**: **Decreto BOC 212/1991**
+- **Fundamentado en**: **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **Fundamentado en**: **L14_1990 Regimen Juridico Administraciones Canarias**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **O25_2_2003 Regulacion de Comedores Escolares**
+- **Fundamentado en**: **Resolucion BOC 88**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**D123/2023 Estructura Organica del Gobierno de Canarias**](../01_marco_normativo_general_y_organico/D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md)
-- [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
-- [**O25_2_2003 Regulacion de Comedores Escolares**](./O25_2_2003_regula_organizacion_funcionamiento_comedores_escolares_centros.md)
-- [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
-- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- [**Resolucion BOC 88**](../04_organizacion_escolar_y_funcionamiento/R19_3_2025_escolarizacion_servicios_complementarios_corrige_error_resolucion.md)
-- [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **D123/2023 Estructura Organica del Gobierno de Canarias**
+- **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **L14_1990 Regimen Juridico Administraciones Canarias**
+- **O25_2_2003 Regulacion de Comedores Escolares**
+- **D114_2011 Decreto de Convivencia Escolar**
+- **L39_2015 Procedimiento Administrativo Comun**
+- **Resolucion BOC 88**
+- **Decreto BOC 212/1991**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md) desde *(Art. 14)*
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Modifica**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) (Art. 8, Art. 19, Art. 5)
-- **Modifica**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 8, Art. 19, Art. 5)
-- **Fundamentado en**: [**D123/2023 Estructura Organica del Gobierno de Canarias**](../01_marco_normativo_general_y_organico/D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md) (Art. 29)
-- **Fundamentado en**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md) (Art. 29)
+### Relaciones Directas
+- **Modifica**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- **Modifica**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Fundamentado en**: [**D123/2023 Estructura Organica del Gobierno de Canarias**](../01_marco_normativo_general_y_organico/D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md)
+- **Fundamentado en**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
 - **Fundamentado en**: [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
 - **Fundamentado en**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
 - **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**O25_2_2003 Regulacion de Comedores Escolares**](./O25_2_2003_regula_organizacion_funcionamiento_comedores_escolares_centros.md)
+- **Fundamentado en**: [**O25_2_2003 Organizacion y Funcionamiento de Comedores Escolares en Canarias**](./O25_2_2003_regula_organizacion_funcionamiento_comedores_escolares_centros.md)
 - **Fundamentado en**: [**Resolucion BOC 88**](../04_organizacion_escolar_y_funcionamiento/R19_3_2025_escolarizacion_servicios_complementarios_corrige_error_resolucion.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **En concordancia con**: [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
-- **En concordancia con**: [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md) desde *(Art. 14)*
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 14, Art. 2)
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Concordancia**: [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
+- **Cita**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Desarrolla**: [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**D123/2023 Estructura Organica del Gobierno de Canarias**](../01_marco_normativo_general_y_organico/D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md)
+- **Articulos**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Articulos**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- **Articulos**: [**O25_2_2003 Organizacion y Funcionamiento de Comedores Escolares en Canarias**](./O25_2_2003_regula_organizacion_funcionamiento_comedores_escolares_centros.md)
+- **Articulos**: [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
+- **Articulos**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Articulos**: [**Resolucion BOC 88**](../04_organizacion_escolar_y_funcionamiento/R19_3_2025_escolarizacion_servicios_complementarios_corrige_error_resolucion.md)
+- **Articulos**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+
+### Fundamentos de Derecho
+- [**D123/2023 Estructura Organica del Gobierno de Canarias**](../01_marco_normativo_general_y_organico/D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md)
+- [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- [**Resolucion BOC 88**](../04_organizacion_escolar_y_funcionamiento/R19_3_2025_escolarizacion_servicios_complementarios_corrige_error_resolucion.md)
+- [**O24_4_2009 Procedimiento y Subvenciones de Comedores Escolares en Canarias**](./O24_4_2009_procedimiento_subvenciones_comedores_escolares_canarias.md)
+- [**O25_2_2003 Organizacion y Funcionamiento de Comedores Escolares en Canarias**](./O25_2_2003_regula_organizacion_funcionamiento_comedores_escolares_centros.md)
+- [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+

@@ -1,10 +1,10 @@
 ---
 id: norm-mad-o3346-2020-seleccion-colegios-bilingues-madrid
 codigo_sintetizado: O3346 2020 Seleccion Colegios Bilingues Madrid
-titulo: Selección colegios bilingües– Orden 3346/2020, de 21 de diciembre, del Consejero
-  de Educación y Juventud, de selección de colegios públicos de Educación Infantil
-  y Primaria de la Comunidad de Madrid en los que se llevará a cabo la implantación
-  de la enseñanza bilingüe español-inglés en Educación Primaria en el curso 2021-2022
+titulo: Orden 3346/2020, de 21 de diciembre, del Consejero de Educación y Juventud,
+  de selección de colegios públicos de Educación Infantil y Primaria de la Comunidad
+  de Madrid en los que se llevará a cabo la implantación de la enseñanza bilingüe
+  español-inglés en Educación Primaria en el curso 2021-2022
 jurisdiccion: Madrid
 ambito: Autonómico
 organo_emisor: CONSEJERÍA DE EDUCACIÓN Y JUVENTUD
@@ -27,14 +27,15 @@ tags:
 - bilinguismo
 - madrid
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+- norma_id: norm-mad-o5958-2010
+relaciones: {}
 ---
-# Selección colegios bilingües– Orden 3346/2020, de 21 de diciembre, del Consejero de Educación y Juventud, de selección de colegios públicos de Educación Infantil y Primaria de la Comunidad de Madrid en los que se llevará a cabo la implantación de la enseñanza bilingüe español-inglés en Educación Primaria en el curso 2021-2022
+# Orden 3346/2020, de 21 de diciembre, del Consejero de Educación y Juventud, de selección de colegios públicos de Educación Infantil y Primaria de la Comunidad de Madrid en los que se llevará a cabo la implantación de la enseñanza bilingüe español-inglés en Educación Primaria en el curso 2021-2022
 
 ## Preámbulo
 
@@ -45,7 +46,7 @@ ORDEN 3346/2020, de 21 de diciembre, del Consejero de Educación y Juventud,
 de selección de colegios públicos de Educación Infantil y Primaria de la Comu-
 nidad de Madrid en los que se llevará a cabo la implantación de la enseñanza
 bilingüe español-inglés en Educación Primaria en el curso 2021-2022.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de marzo, de Educación, establece en su artículo 2 la ne-
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de marzo, de Educación, establece en su artículo 2 la ne-
 cesidad de capacitar al alumnado para la comunicación en una o más lenguas extranjeras.
 En su artículo 17.f) se incluye, asimismo, entre los objetivos de la Educación Primaria la
 necesidad de adquirir la competencia comunicativa básica que permita al alumnado de esta
@@ -79,7 +80,7 @@ A tal fin, y de conformidad con el artículo 41 de la [Ley 1/1983](../01_marco_n
 Gobierno y Administración
 DISPONGO:
 
-#### Artículo . #### Artículo . Primero
+Primero
 
 Objeto y características de la convocatoria
 1.
@@ -131,7 +132,7 @@ pecialidad de Lengua extranjera: Inglés y su correspondiente habilitación ling
 tica para el desempeño de puestos bilingües (Anexo VI).
 d)
 Presentar un proyecto según las orientaciones generales descritas en el Anexo II,
-de acuerdo con lo establecido por la Orden 5958/2010, de 7 de diciembre, por la
+de acuerdo con lo establecido por la [Orden 5958/2010](../03_ordenacion_curricular_y_ensenanzas/O5958_2010_regulacion_colegios_publicos_bilingues_madrid.md), de 7 de diciembre, por la
 que se regulan los colegios públicos bilingües de la Comunidad de Madrid y con
 lo dispuesto en el apartado tres del artículo único del Decreto 17/2018, de 20 de
 marzo, del Consejo de Gobierno, por el que se modifica el Decreto 89/2014, de 24
@@ -320,7 +321,7 @@ podrá reconsiderarse si de los resultados de una evaluación posterior se despr
 no se están cumpliendo los objetivos y fines señalados en la presente convocatoria.
 Noveno
 Enseñanzas en inglés
-Con el fin de adaptar lo dispuesto en la Orden 5958/2010, de 7 de diciembre, por la
+Con el fin de adaptar lo dispuesto en la [Orden 5958/2010](../03_ordenacion_curricular_y_ensenanzas/O5958_2010_regulacion_colegios_publicos_bilingues_madrid.md), de 7 de diciembre, por la
 que se regulan los colegios públicos bilingües de la Comunidad de Madrid, a lo estableci-
 do por el Decreto 89/2014, de 24 de julio, del Consejo de Gobierno, por el que se estable-
 ce para la Comunidad de Madrid el Currículo de la Educación Primaria, modificado por el
@@ -449,7 +450,7 @@ siguientes finalidades:
 -Selección de colegios públicos de Educación Infantil y Primaria en los que se llevará a cabo la implantación del Programa Bilingüe español-inglés en
 el curso 2021-2022
 3. ¿Cuál es la legitimación en la cual se basa la licitud del tratamiento?
-Base de legitimación: [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+Base de legitimación: [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 Base jurídica: RGPD 6.1 e) el tratamiento es necesario para el cumplimiento de una misión realizada en interés público o en el ejercicio de poderes
 públicos conferidos al responsable del tratamiento.
 4. ¿Cómo ejercer sus derechos? ¿Cuáles son sus derechos cuando nos facilita sus datos?
@@ -488,7 +489,7 @@ Modelo: 1311FO2
 2. Breve justificación de la solicitud de implantación del Programa Bilingüe español-inglés en el centro educativo.
 
 3. Modelo organizativo previsto: áreas, grupos, coordinación y maestros, según el Decreto 89/2014, de 24 de julio, por el
-que se establece, para la Comunidad de Madrid, el currículo para la Educación Primaria y la Orden 5958/2010, de 7 de
+que se establece, para la Comunidad de Madrid, el currículo para la Educación Primaria y la [Orden 5958/2010](../03_ordenacion_curricular_y_ensenanzas/O5958_2010_regulacion_colegios_publicos_bilingues_madrid.md), de 7 de
 diciembre, por la que se regulan los Colegios Públicos Bilingües de la Comunidad de Madrid.
 
 4. Experiencia educativa. Acciones formativas y proyectos de centro relacionados con la implantación de enseñanzas
@@ -560,7 +561,7 @@ siguientes finalidades:
 -Selección de colegios públicos de Educación Infantil y Primaria en los que se llevará a cabo la implantación del Programa Bilingüe español-inglés en
 el curso 2021-2022
 3. ¿Cuál es la legitimación en la cual se basa la licitud del tratamiento?
-Base de legitimación: [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+Base de legitimación: [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 Base jurídica: RGPD 6.1 e) el tratamiento es necesario para el cumplimiento de una misión realizada en interés público o en el ejercicio de poderes
 públicos conferidos al responsable del tratamiento.
 4. ¿Cómo ejercer sus derechos? ¿Cuáles son sus derechos cuando nos facilita sus datos?
@@ -662,7 +663,7 @@ el curso 2021-2022
 
 3. ¿Cuál es la legitimación en la cual se basa la licitud del tratamiento?
 
-Base de legitimación: [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+Base de legitimación: [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 Base jurídica: RGPD 6.1 e) el tratamiento es necesario para el cumplimiento de una misión realizada en interés público o en el ejercicio de poderes
 públicos conferidos al responsable del tratamiento.
 
@@ -782,7 +783,7 @@ curso 2021-2022
 
 3. ¿Cuál es la legitimación en la cual se basa la licitud del tratamiento?
 
-Base de legitimación: [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+Base de legitimación: [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 Base jurídica: RGPD 6.1 e) el tratamiento es necesario para el cumplimiento de una misión realizada en interés público o en el ejercicio de poderes
 públicos conferidos al responsable del tratamiento.
 
@@ -890,7 +891,7 @@ siguientes finalidades:
 -Selección de institutos públicos de Educación Secundaria en los que se llevará a cabo la implantación del Programa Bilingüe español-inglés en el
 curso 2021-2022
 3. ¿Cuál es la legitimación en la cual se basa la licitud del tratamiento?
-Base de legitimación: [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+Base de legitimación: [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 Base jurídica: RGPD 6.1 e) el tratamiento es necesario para el cumplimiento de una misión realizada en interés público o en el ejercicio de poderes
 públicos conferidos al responsable del tratamiento.
 4. ¿Cómo ejercer sus derechos? ¿Cuáles son sus derechos cuando nos facilita sus datos?
@@ -1014,7 +1015,7 @@ el curso 2021-2022
 
 3. ¿Cuál es la legitimación en la cual se basa la licitud del tratamiento?
 
-Base de legitimación: [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+Base de legitimación: [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 Base jurídica: RGPD 6.1 e) el tratamiento es necesario para el cumplimiento de una misión realizada en interés público o en el ejercicio de poderes
 públicos conferidos al responsable del tratamiento.
 
@@ -1064,3 +1065,16 @@ Agencia Española de Protección de Datos http://www.aepd.es, así como la infor
 Responsable antes señalado en el siguiente enlace: http://www.comunidad.madrid/protecciondedatos
 
 (03/36.000/20)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**O5958_2010 Regulacion de Colegios Publicos Bilingues Madrid**](../03_ordenacion_curricular_y_ensenanzas/O5958_2010_regulacion_colegios_publicos_bilingues_madrid.md)
+

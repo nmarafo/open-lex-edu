@@ -38,40 +38,14 @@ relaciones:
     - Art. 4
     disposiciones_destino:
     - D. Adicional tercera
-  - norma_id: norm-es-2001-7022
-    capitulo_origen: Capítulo I. Sistemas de acceso, admisión y matriculación en ciclos
-      formativos.
-    articulos_origen:
-    - Art. 6
-    articulos_destino:
-    - Art. 32
   - norma_id: norm-es-1993-23257
     capitulo_origen: Capítulo V. Profesorado.
     articulos_origen:
     - D. Transitoria segunda. Aplicación de las equivalencias a efectos de docencia
       en los procedimientos selectivos para el ingreso en el Cuerpo de Profesores
       Técnicos de Formación Profesional.
-  - norma_id: norm-es-2001-7022
-    capitulo_origen: Capítulo V. Profesorado.
-    articulos_origen:
-    - D. Transitoria tercera. Oferta de plazas de especialidades a profesores funcionarios
-      según titulación.
   modifica:
   - norma_id: norm-es-1995-22212
-  - norma_id: norm-es-1995-22212
-    capitulo_origen: Capítulo V. Profesorado.
-    articulos_origen:
-    - D. Adicional octava. Modificación y ampliación del [Real Decreto 1635/1995](./RD1635_1995_adscribe_profesorado_cuerpos_profesores_ensenanza_secundaria.md).
-    disposiciones_destino:
-    - D. Adicional octava
-  - norma_id: norm-es-1995-22212
-    capitulo_origen: Capítulo V. Profesorado.
-    articulos_origen:
-    - D. Adicional octava. Modificación y ampliación del [Real Decreto 1635/1995](./RD1635_1995_adscribe_profesorado_cuerpos_profesores_ensenanza_secundaria.md).
-  - norma_id: norm-es-1995-22212
-    capitulo_origen: Capítulo V. Profesorado.
-    articulos_origen:
-    - D. Final tercera. Entrada en vigor.
   fundamentado_en:
   - norma_id: norm-es-2001-7022
     capitulo_origen: Capítulo II. Efectos académicos y profesionales de los títulos
@@ -113,7 +87,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-rd-276-2007
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-2001-7022
   - norma_id: norm-es-lo-8-1985
   - norma_id: norm-es-1993-23257
@@ -128,7 +101,7 @@ fundamentos_derecho:
 
 ## Preámbulo
 
-La [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, define en el capítulo IV del Título I la configuración de la nueva ordenación académica de la formación profesional.
+La Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, define en el capítulo IV del Título I la configuración de la nueva ordenación académica de la formación profesional.
 
 En desarrollo de este capítulo, se ha ido creando el marco legal necesario para fundamentar la estructura de los nuevos estudios de formación profesional. De acuerdo con ello, se establecieron las directrices generales sobre los títulos y las correspondientes enseñanzas mínimas de formación profesional en el Real Decreto 676/1993, de 7 de mayo, y por distintos Reales Decretos se han establecido los diferentes títulos y aprobado las correspondientes enseñanzas mínimas.
 
@@ -146,7 +119,7 @@ El presente Real Decreto constituye un avance al determinar los criterios genera
 
 El Real Decreto 1004/1991, de 14 de junio, determina los requisitos mínimos de los centros que impartan enseñanzas de régimen general no universitarias que se completa con la regulación establecida en los Reales Decretos de los títulos. La implantación anticipada de determinados ciclos formativos ha puesto de manifiesto la necesidad de adaptar los espacios a la posibilidad de disminución del número de puestos escolares por unidad educativa. Igualmente resulta conveniente unificar las denominaciones de los mismos, en aquellos casos que lo requieran.
 
-Por último, esta disposición viene a completar la ordenación que, respecto al profesorado, ha ido apareciendo en diversas normas, entre ellas el [Real Decreto 1635/1995](RD1635_1995_adscribe_profesorado_cuerpos_profesores_ensenanza_secundaria.md), de 6 de octubre, por el que se adscribe el profesorado de los Cuerpos de Profesores de Enseñanza Secundaria y de Profesores Técnicos de Formación Profesional a las especialidades propias de la formación profesional específica, y en las modificaciones incluidas en los Reales Decretos que establecen los títulos de formación profesional específica publicados con posterioridad. Al mismo tiempo, se amplía la atribución docente de los Profesores Técnicos de Formación Profesional y de Enseñanza Secundaria en determinados módulos profesionales pertenecientes a ciclos formativos de distintas familias profesionales, que inicialmente habían sido atribuidos a un profesor especialista.
+Por último, esta disposición viene a completar la ordenación que, respecto al profesorado, ha ido apareciendo en diversas normas, entre ellas el [Real Decreto 1635/1995](./RD1635_1995_adscribe_profesorado_cuerpos_profesores_ensenanza_secundaria.md), de 6 de octubre, por el que se adscribe el profesorado de los Cuerpos de Profesores de Enseñanza Secundaria y de Profesores Técnicos de Formación Profesional a las especialidades propias de la formación profesional específica, y en las modificaciones incluidas en los Reales Decretos que establecen los títulos de formación profesional específica publicados con posterioridad. Al mismo tiempo, se amplía la atribución docente de los Profesores Técnicos de Formación Profesional y de Enseñanza Secundaria en determinados módulos profesionales pertenecientes a ciclos formativos de distintas familias profesionales, que inicialmente habían sido atribuidos a un profesor especialista.
 
 Las necesidades detectadas en algunos ciclos formativos respecto a la competencia profesional requerida para impartir docencia en determinadas especialidades hace preciso ampliar las titulaciones declaradas equivalentes a efectos de docencia para el acceso al Cuerpo de Profesores Técnicos de Formación Profesional. Asimismo, conviene adaptar estas titulaciones y los estudios universitarios a los que se pueden acceder tras haber cursado los correspondientes ciclos formativos de grado superior a lo establecido en el Real Decreto 1954/1994, de 30 de septiembre, sobre homologación de títulos a los del Catálogo de Títulos Universitarios Oficiales y a las sucesivas incorporaciones realizadas al mismo.
 
@@ -194,7 +167,7 @@ b) El expediente académico del alumno en el que se valorará sucesivamente la n
 
 #### Artículo 6. Reserva de plazas para el acceso mediante prueba.
 
-Las Administraciones educativas podrán establecer el porcentaje de plazas de formación profesional de grado medio y grado superior reservadas para quienes accedan a través de la prueba establecida en el artículo 32 de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo.
+Las Administraciones educativas podrán establecer el porcentaje de plazas de formación profesional de grado medio y grado superior reservadas para quienes accedan a través de la prueba establecida en el artículo 32 de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo.
 
 #### Artículo 7. Acreditaciones en el Libro de Calificaciones de Formación Profesional.
 
@@ -216,7 +189,7 @@ El título de Técnico Especialista en la correspondiente especialidad tiene los
 
 #### Artículo 11. Acceso al bachillerato con el título de Técnico.
 
-En cumplimiento de lo dispuesto en el artículo 35.3 de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, quienes estén en posesión del título de Técnico, por haber superado la formación profesional específica de grado medio según lo dispuesto en el artículo 32.1 de la citada Ley Orgánica, tienen acceso directo a las distintas modalidades del bachillerato.
+En cumplimiento de lo dispuesto en el artículo 35.3 de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, quienes estén en posesión del título de Técnico, por haber superado la formación profesional específica de grado medio según lo dispuesto en el artículo 32.1 de la citada Ley Orgánica, tienen acceso directo a las distintas modalidades del bachillerato.
 
 ## Capítulo III. Sistemas de convalidaciones y correspondencias.
 
@@ -402,7 +375,7 @@ Las equivalencias de titulaciones académicas establecidas en los anexos II y II
 
 En los módulos profesionales de los ciclos formativos de Edificación y Obra Civil, en los que en el apartado 4.1 del anexo al Real Decreto correspondiente, se señala que en la impartición de estos módulos profesionales colaborará un Profesor Especialista, la contribución horaria del Profesor de Enseñanza Secundaria de la especialidad de Construcciones Civiles y Edificación será determinada por las Administraciones educativas.
 
-#### Disposición adicional octava. Modificación y ampliación del [Real Decreto 1635/1995](./RD1635_1995_adscribe_profesorado_cuerpos_profesores_ensenanza_secundaria.md).
+#### Disposición adicional octava. Modificación y ampliación del Real Decreto 1635/1995.
 
 Se modifica y completa el [Real Decreto 1635/1995](./RD1635_1995_adscribe_profesorado_cuerpos_profesores_ensenanza_secundaria.md), de 6 de octubre, por el que se adscribe el profesorado de los Cuerpos de Profesores de Enseñanza Secundaria y de Profesores Técnicos de Formación Profesional a las especialidades propias de la formación profesional específica, en la forma siguiente:
 
@@ -450,11 +423,11 @@ Hasta tanto no se modifique el Real Decreto 1005/1991, de 14 de junio, por el qu
 
 #### Disposición transitoria segunda. Aplicación de las equivalencias a efectos de docencia en los procedimientos selectivos para el ingreso en el Cuerpo de Profesores Técnicos de Formación Profesional.
 
-Las equivalencias a efectos de docencia recogidas en el anexo III del [Real Decreto 850/1993](RD850_1993_aprueban_temarios_han_regir_procedimientos_ingreso.md), de 4 de junio, por el que se regula el ingreso y la adquisición de especialidades en los Cuerpos de funcionarios docentes a que se refiere la Ley Orgánica de Ordenación General del Sistema Educativo, serán de aplicación en los procedimientos selectivos que efectúen las Administraciones educativas, en las tres primeras convocatorias de cada especialidad, para el ingreso en el Cuerpo de Profesores Técnicos de Formación Profesional, para aquellos aspirantes que acrediten experiencia docente de, al menos, dos años en centros educativos públicos dependientes de la Administración educativa convocante.
+Las equivalencias a efectos de docencia recogidas en el anexo III del Real Decreto 850/1993, de 4 de junio, por el que se regula el ingreso y la adquisición de especialidades en los Cuerpos de funcionarios docentes a que se refiere la Ley Orgánica de Ordenación General del Sistema Educativo, serán de aplicación en los procedimientos selectivos que efectúen las Administraciones educativas, en las tres primeras convocatorias de cada especialidad, para el ingreso en el Cuerpo de Profesores Técnicos de Formación Profesional, para aquellos aspirantes que acrediten experiencia docente de, al menos, dos años en centros educativos públicos dependientes de la Administración educativa convocante.
 
 #### Disposición transitoria tercera. Oferta de plazas de especialidades a profesores funcionarios según titulación.
 
-Hasta que finalice el calendario del proceso de implantación del sistema educativo establecido por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, en las convocatorias de provisión de vacantes correspondientes al profesorado de las especialidades propias de la formación profesional específica de los Cuerpos de Profesores de Enseñanza Secundaria y de Profesores Técnicos de Formación Profesional, las Administraciones educativas podrán ofertar determinadas plazas a funcionarios de uno o ambos cuerpos, siempre que cumplan los requisitos de titulación que se establecen en el anexo XI al presente Real Decreto o posean las titulaciones declaradas equivalentes, a efectos de docencia relacionadas en los anexos VI a) y VI b).
+Hasta que finalice el calendario del proceso de implantación del sistema educativo establecido por la Ley Orgánica 1/1990, de 3 de octubre, en las convocatorias de provisión de vacantes correspondientes al profesorado de las especialidades propias de la formación profesional específica de los Cuerpos de Profesores de Enseñanza Secundaria y de Profesores Técnicos de Formación Profesional, las Administraciones educativas podrán ofertar determinadas plazas a funcionarios de uno o ambos cuerpos, siempre que cumplan los requisitos de titulación que se establecen en el anexo XI al presente Real Decreto o posean las titulaciones declaradas equivalentes, a efectos de docencia relacionadas en los anexos VI a) y VI b).
 
 En la adjudicación de estas vacantes se respetará, en todo caso, la prioridad y obligación que para impartir los módulos profesionales correspondientes tienen los profesores titulares de las especialidades, que tendrán preferencia para ser adscritos a las plazas de su especialidad respecto a los profesores que reúnan los requisitos de titulación anteriormente citados.
 
@@ -466,7 +439,7 @@ Quedan derogados los artículos 31 y 32.1 del Real Decreto 1004/1991, de 14 de j
 
 #### Disposición final primera. Carácter básico y normas de desarrollo.
 
-1. El presente Real Decreto, que se dicta en virtud de la habilitación que confiere al Gobierno la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, en sus disposiciones adicionales novena, apartado 1, y décima, apartado 8, y en uso de la competencia estatal para la ordenación general del sistema educativo recogida expresamente en la disposición adicional primera 2, a), de la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, tiene carácter de norma básica, salvo lo establecido en los artículos 4.2, 6, 16.2, 19.2 y 19.5. 2. El Ministerio de Educación y Cultura y los órganos correspondientes de las Comunidades Autónomas podrán dictar, en el ámbito de sus respectivas competencias, las normas que sean precisas para la aplicación y desarrollo de este Real Decreto, salvo lo dispuesto en los artículos 14 y 15 que será desarrollado por los Ministerios de Educación y Cultura y de Trabajo y Asuntos Sociales, según se establece en dichos artículos.
+1. El presente Real Decreto, que se dicta en virtud de la habilitación que confiere al Gobierno la Ley Orgánica 1/1990, de 3 de octubre, en sus disposiciones adicionales novena, apartado 1, y décima, apartado 8, y en uso de la competencia estatal para la ordenación general del sistema educativo recogida expresamente en la disposición adicional primera 2, a), de la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, tiene carácter de norma básica, salvo lo establecido en los artículos 4.2, 6, 16.2, 19.2 y 19.5. 2. El Ministerio de Educación y Cultura y los órganos correspondientes de las Comunidades Autónomas podrán dictar, en el ámbito de sus respectivas competencias, las normas que sean precisas para la aplicación y desarrollo de este Real Decreto, salvo lo dispuesto en los artículos 14 y 15 que será desarrollado por los Ministerios de Educación y Cultura y de Trabajo y Asuntos Sociales, según se establece en dichos artículos.
 
 3. El Ministerio de Educación y Cultura queda autorizado para ampliar y adaptar lo establecido en el anexo X del presente Real Decreto en relación con el acceso a estudios universitarios de los Técnicos superiores, previo informe del Consejo de Universidades.
 
@@ -7458,45 +7431,52 @@ Ingeniero: Químico; Industrial; de Materiales; en Automática y Electrónica In
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-1993-23257**](./RD850_1993_aprueban_temarios_han_regir_procedimientos_ingreso.md)
-- **Fundamentado en**: [**BOE-A-1995-22212**](./RD1635_1995_adscribe_profesorado_cuerpos_profesores_ensenanza_secundaria.md)
-- **Fundamentado en**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
-- **Fundamentado en**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](./RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
-- **Fundamentado en**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
-- **Fundamento de**: [**RD1364_2010 Regulacion del Concurso de Traslados Docente**](./RD1364_2010_regula_concurso_traslados_ambito_estatal_entre.md)
-- **Fundamento de**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](./RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- **Fundamentado en**: **BOE-A-1993-23257**
+- **Fundamentado en**: **BOE-A-1995-22212**
+- **Fundamentado en**: **BOE-A-2001-7022**
+- **Fundamentado en**: **LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**
+- **Fundamentado en**: **RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**
+- **Fundamentado en**: **RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**
+- **Fundamento de**: **RD1364_2010 Regulacion del Concurso de Traslados Docente**
+- **Fundamento de**: **RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**
 
 ### Fundamentos de Derecho
 
-- [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](./RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
-- [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
-- [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
-- [**BOE-A-1993-23257**](./RD850_1993_aprueban_temarios_han_regir_procedimientos_ingreso.md)
-- [**BOE-A-1995-22212**](./RD1635_1995_adscribe_profesorado_cuerpos_profesores_ensenanza_secundaria.md)
+- **RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**
+- **RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**
+- **BOE-A-2001-7022**
+- **LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**
+- **BOE-A-1993-23257**
+- **BOE-A-1995-22212**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) (Art. 4, Art. 14, Art. 15, D. Adicional primera) desde *(Capítulo V. Profesorado., D. Final primera. Carácter básico y normas de desarrollo.)*
-- **Desarrolla**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 4, Art. 14, Art. 15, D. Adicional primera) desde *(Capítulo V. Profesorado., D. Final primera. Carácter básico y normas de desarrollo.)*
+### Relaciones Directas
+- **Cita**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Cita**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Cita**: [**BOE-A-1993-23257**](./RD850_1993_aprueban_temarios_han_regir_procedimientos_ingreso.md)
 - **Modifica**: [**BOE-A-1995-22212**](./RD1635_1995_adscribe_profesorado_cuerpos_profesores_ensenanza_secundaria.md)
-- **Modifica**: [**BOE-A-1995-22212**](./RD1635_1995_adscribe_profesorado_cuerpos_profesores_ensenanza_secundaria.md) (D. Adicional octava) desde *(Capítulo V. Profesorado., D. Adicional octava. Modificación y ampliación del [Real Decreto 1635/1995](./RD1635_1995_adscribe_profesorado_cuerpos_profesores_ensenanza_secundaria.md).)*
-- **Modifica**: [**BOE-A-1995-22212**](./RD1635_1995_adscribe_profesorado_cuerpos_profesores_ensenanza_secundaria.md) desde *(Capítulo V. Profesorado., D. Adicional octava. Modificación y ampliación del [Real Decreto 1635/1995](./RD1635_1995_adscribe_profesorado_cuerpos_profesores_ensenanza_secundaria.md).)*
-- **Modifica**: [**BOE-A-1995-22212**](./RD1635_1995_adscribe_profesorado_cuerpos_profesores_ensenanza_secundaria.md) desde *(Capítulo V. Profesorado., D. Final tercera. Entrada en vigor.)*
-- **Fundamentado en**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) (Art. 35, Art. 32) desde *(Capítulo II. Efectos académicos y profesionales de los títulos de Formación Profesional., Art. 11)*
+- **Fundamentado en**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
 - **Fundamentado en**: [**BOE-A-1993-23257**](./RD850_1993_aprueban_temarios_han_regir_procedimientos_ingreso.md)
 - **Fundamentado en**: [**BOE-A-1995-22212**](./RD1635_1995_adscribe_profesorado_cuerpos_profesores_ensenanza_secundaria.md)
 - **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
 - **Fundamentado en**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](./RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
 - **Fundamentado en**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+- **Desarrolla**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Desarrolla**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
 - **Fundamento de**: [**RD1364_2010 Regulacion del Concurso de Traslados Docente**](./RD1364_2010_regula_concurso_traslados_ambito_estatal_entre.md)
 - **Fundamento de**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](./RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
-- **Cita a**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) (Título I, Capítulo IV)
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (D. Adicional tercera) desde *(Capítulo I. Sistemas de acceso, admisión y matriculación en ciclos formativos., Art. 4)*
-- **Cita a**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) (Art. 32) desde *(Capítulo I. Sistemas de acceso, admisión y matriculación en ciclos formativos., Art. 6)*
-- **Cita a**: [**BOE-A-1993-23257**](./RD850_1993_aprueban_temarios_han_regir_procedimientos_ingreso.md) desde *(Capítulo V. Profesorado., D. Transitoria segunda. Aplicación de las equivalencias a efectos de docencia en los procedimientos selectivos para el ingreso en el Cuerpo de Profesores Técnicos de Formación Profesional.)*
-- **Cita a**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) desde *(Capítulo V. Profesorado., D. Transitoria tercera. Oferta de plazas de especialidades a profesores funcionarios según titulación.)*
+- **Fundamentos derecho**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](./RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- **Articulos**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Articulos**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Articulos**: [**BOE-A-1993-23257**](./RD850_1993_aprueban_temarios_han_regir_procedimientos_ingreso.md)
+- **Articulos**: [**BOE-A-1995-22212**](./RD1635_1995_adscribe_profesorado_cuerpos_profesores_ensenanza_secundaria.md)
+
+### Fundamentos de Derecho
+- [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**BOE-A-1995-22212**](./RD1635_1995_adscribe_profesorado_cuerpos_profesores_ensenanza_secundaria.md)
+- [**BOE-A-1993-23257**](./RD850_1993_aprueban_temarios_han_regir_procedimientos_ingreso.md)
+

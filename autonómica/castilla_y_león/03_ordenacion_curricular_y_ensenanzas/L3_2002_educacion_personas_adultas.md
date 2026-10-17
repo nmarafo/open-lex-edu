@@ -22,11 +22,9 @@ tags:
 - educacion personas adultas
 - aprendizaje a lo largo de la vida
 - castilla y leon
-relaciones:
-  fundamentado_en:
-  - norma_id: norm-es-constitucion-1978
+relaciones: {}
+fundamentos_derecho: []
 ---
-
 ## Preámbulo
 
 [Bloque 1: #preambulo]

@@ -1,7 +1,11 @@
 ---
 id: norm-ext-r1-9-2025
-codigo_sintetizado: R01_09_2025 Coordinacion de bienestar y proteccion del alumnado Extremadura
-titulo: Resolución de 1 de septiembre de 2025, de la Secretaría General de Educación y Formación Profesional, por la que se dictan instrucciones sobre la figura del coordinador o coordinadora de bienestar y protección del alumnado en los centros educativos de Extremadura
+codigo_sintetizado: R01_09_2025 Coordinacion de bienestar y proteccion del alumnado
+  Extremadura
+titulo: Resolución de 1 de septiembre de 2025, de la Secretaría General de Educación
+  y Formación Profesional, por la que se dictan instrucciones sobre la figura del
+  coordinador o coordinadora de bienestar y protección del alumnado en los centros
+  educativos de Extremadura
 jurisdiccion: Extremadura
 ambito: Autonómico
 organo_emisor: Secretaría General de Educación y Formación Profesional
@@ -29,15 +33,18 @@ relaciones:
   - norma_id: norm-es-lo-8-2021
   fundamentado_en:
   - norma_id: norm-ext-d-50-2007
+fundamentos_derecho:
+- norma_id: norm-es-lo-8-2021
+- norma_id: norm-ext-d-50-2007
+- norma_id: norm-ext-l-4-2011
 ---
-
 # Resolución de 1 de septiembre de 2025, de la Secretaría General de Educación y Formación Profesional, por la que se dictan instrucciones sobre la figura del coordinador o coordinadora de bienestar y protección del alumnado en los centros educativos de Extremadura
 
 ## Preámbulo
 
-La Ley Orgánica 8/2021, de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia (LOPIVI), establece en su artículo 35 el deber de designar en todos los centros docentes donde cursen estudios personas menores de edad a un Coordinador o Coordinadora de Bienestar y Protección del alumnado.
+La [Ley Orgánica 8/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md), de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia (LOPIVI), establece en su artículo 35 el deber de designar en todos los centros docentes donde cursen estudios personas menores de edad a un Coordinador o Coordinadora de Bienestar y Protección del alumnado.
 
-En la Comunidad Autónoma de Extremadura, el Decreto 50/2007, de 20 de marzo, por el que se regulan los derechos y deberes del alumnado y las normas de convivencia en centros escolares, y la Ley 4/2011, de 7 de marzo, de Educación de Extremadura, configuran la escuela como un espacio democrático, inclusivo y libre de discriminación y violencia.
+En la Comunidad Autónoma de Extremadura, el [Decreto 50/2007](./D50_2007_derechos_deberes_alumnado_normas_convivencia.md), de 20 de marzo, por el que se regulan los derechos y deberes del alumnado y las normas de convivencia en centros escolares, y la [Ley 4/2011](../01_marco_normativo_general_y_organico/L4_2011_educacion_extremadura.md), de 7 de marzo, de Educación de Extremadura, configuran la escuela como un espacio democrático, inclusivo y libre de discriminación y violencia.
 
 Para coordinar la implantación de esta figura en los colegios e institutos extremeños, se hace necesario fijar las instrucciones que regulen su designación, funciones, tiempo de dedicación y vías de coordinación con los equipos de orientación y los servicios sociales.
 
@@ -80,3 +87,17 @@ Todas las actuaciones que afecten a menores de edad se tramitarán con absoluta 
 ## Disposición final única. Aplicación
 
 Las presentes instrucciones surtirán efectos desde el inicio del curso escolar de su publicación.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- **Fundamentado en**: [**D50_2007 Derechos Deberes Convivencia Escolar**](./D50_2007_derechos_deberes_alumnado_normas_convivencia.md)
+
+### Fundamentos de Derecho
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- [**D50_2007 Derechos Deberes Convivencia Escolar**](./D50_2007_derechos_deberes_alumnado_normas_convivencia.md)
+- [**L4_2011 Ley de Educacion de Extremadura**](../01_marco_normativo_general_y_organico/L4_2011_educacion_extremadura.md)
+

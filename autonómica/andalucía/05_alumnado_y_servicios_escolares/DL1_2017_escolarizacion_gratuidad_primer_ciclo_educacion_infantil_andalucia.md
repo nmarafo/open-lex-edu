@@ -26,21 +26,25 @@ fundamentos_derecho:
 - norma_id: norm-and-l9-2007-administracion-junta-andalucia-laja
 - norma_id: norm-and-d149-2009-regulacion-centros-primer-ciclo-educacion-infantil-andalucia
 - norma_id: norm-and-d137-2002-apoyo-familias-andaluzas-servicios-educativos
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-l-19-2013
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-1999-23750
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+relaciones: {}
+categoria: 05_alumnado_y_servicios_escolares
+fecha_promulgacion: '2017-03-29'
+comunidad_autonoma: Andalucía
 ---
+
 # Decreto-ley 1/2017, de 28 de marzo, de medidas urgentes para favorecer la escolarización en el primer ciclo de la educación infantil en Andalucía.
 
 ## Preámbulo
 
 Decreto-ley 1/2017, de 28 de marzo, de medidas urgentes para favorecer la 
 escolarización en el primer ciclo de la educación infantil en Andalucía.
-La educación infantil, según el artículo 12.1 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de 
+La educación infantil, según el artículo 12.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de 
 Educación, y el 41.1 de la [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de diciembre, de Educación de Andalucía, 
 constituye la etapa educativa con identidad propia que atiende a niños y niñas desde el 
 nacimiento hasta los seis años de edad. Tiene carácter voluntario y su finalidad es la de 
@@ -261,7 +265,7 @@ educativos específicos de primer ciclo de educación infantil, que no sean de t
 la Junta de Andalucía, autorizados en la Comunidad Autónoma de Andalucía, de acuerdo 
 con lo recogido en el Anexo II.
 
-### Disposición adicional primera. Aplicación del [Decreto 149/2009](../02_gestion_y_administracion_centros/D149_2009_regulacion_centros_primer_ciclo_educacion_infantil_andalucia.md), de 12 de mayo, a los
+### Disposición adicional primera. Aplicación del Decreto 149/2009, de 12 de mayo, a los
 
 centros adheridos al Programa de ayuda.
 Lo establecido para los centros de convenio en el Título II y en el Capítulo I del Título III  
@@ -398,7 +402,7 @@ Depósito Legal: SE-410/1979. ISSN: 2253 - 802X
 http://www.juntadeandalucia.es/eboja
 BOJA
 
-### Disposición final tercera. Modificación del [Decreto 149/2009](../02_gestion_y_administracion_centros/D149_2009_regulacion_centros_primer_ciclo_educacion_infantil_andalucia.md), de 12 de mayo.
+### Disposición final tercera. Modificación del Decreto 149/2009, de 12 de mayo.
 
 El [Decreto 149/2009](../02_gestion_y_administracion_centros/D149_2009_regulacion_centros_primer_ciclo_educacion_infantil_andalucia.md), de 12 de mayo, queda modificado de la siguiente forma:
 Se modifica el artículo 33 con la siguiente redacción: 
@@ -1171,3 +1175,21 @@ A efectos del cálculo de las bonificaciones al precio establecido, a las que se
 los apartados anteriores, se aplicará el IPREM en cómputo anual, correspondiente a 
 catorce mensualidades, incluidas las pagas extraordinarias.
 00110907
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía.](../01_marco_normativo_general_y_organico/L12_2007_promocion_igualdad_genero_andalucia.md)
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md)
+- [Decreto 149/2009, de 12 de mayo, por el que se regulan los centros que imparten el prim...](../02_gestion_y_administracion_centros/D149_2009_regulacion_centros_primer_ciclo_educacion_infantil_andalucia.md)
+- [DECRETO 137/2002, de 30 de abril, de apoyo a las familias andaluzas.](./D137_2002_apoyo_familias_andaluzas_servicios_educativos.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L19_2013 Transparencia y Buen Gobierno**](../../../estatal/01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

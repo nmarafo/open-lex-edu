@@ -89,12 +89,6 @@ relaciones:
     - Art. 19
     disposiciones_destino:
     - D. Adicional tercera
-  - norma_id: norm-can-d-81-2010
-    capitulo_origen: Capítulo III. , en el que establece que los objetivos de estas
-      enseñanzas, su organización y
-  - norma_id: norm-can-o-2013-10-09
-    capitulo_origen: Capítulo III. , en el que establece que los objetivos de estas
-      enseñanzas, su organización y
   cita:
   - norma_id: norm-can-d-84-2024
     capitulo_origen: Capítulo III. , en el que establece que los objetivos de estas
@@ -142,7 +136,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-can-d-106-2009
   - norma_id: norm-can-d-81-2010
@@ -157,17 +150,17 @@ fundamentos_derecho:
 - norma_id: norm-can-d-106-2009
 - norma_id: norm-can-d-81-2010
 - norma_id: norm-can-o-2013-10-09
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-rd-1041-2017
 - norma_id: norm-es-2010-12201
+- norma_id: norm-can-d-85-2019
 ---
 # Resolución de 27 de junio de 2023, de la Dirección General de Formación Profesional y Educación de Adultos por la que se dictan instrucciones específicas sobre organización y funcionamiento de la Escuela Oficial de Idiomas a Distancia de Canarias. (BOC n.º 133, de 10 de julio).
 
 ## Preámbulo
 
-Primero.- Desde el curso 2017/2018 se vienen impartiendo cursos de Enseñanzas de Idiomas de Régimen Especial a distancia, través del Aulario de Idiomas a Distancia de Canarias. Desde su creación, mediante el Decreto 85/2019, de 22 de mayo, la Escuela Oficial de Idiomas a Distancia de Canarias imparte las Enseñanzas de Idiomas de Régimen Especial a distancia para la población residente en Canarias.
+Primero.- Desde el curso 2017/2018 se vienen impartiendo cursos de Enseñanzas de Idiomas de Régimen Especial a distancia, través del Aulario de Idiomas a Distancia de Canarias. Desde su creación, mediante el [Decreto 85/2019](../02_gestion_y_administracion_centros/D85_2019_creacion_escuela_oficial_idiomas_canarias.md), de 22 de mayo, la Escuela Oficial de Idiomas a Distancia de Canarias imparte las Enseñanzas de Idiomas de Régimen Especial a distancia para la población residente en Canarias.
 Segundo.- La Escuela Oficial de Idiomas a Distancia de Canarias, como centro docente público, se rige, en cuanto a su organización y funcionamiento, por la normativa común establecida para todos los centros de enseñanza dependientes de la Consejería de Educación, Universidades, Cultura y Deportes.
 Tercero.- Esta normativa común se complementa con disposiciones específicas que regulan todos aquellos aspectos singulares que son propios de estas enseñanzas de régimen especial.
 Cuarto.- En atención a las especificidades organizativas de este centro, se hace necesario contar con unas instrucciones que recojan estas indicaciones y complementen la normativa general de organización, funcionamiento y calendario atendiendo a los aspectos propios de estas enseñanzas. A los anteriores hechos les son de aplicación los siguientes FUNDAMENTOS DE DERECHO
@@ -181,9 +174,9 @@ Tercero.- El marco general de las Enseñanzas de Idiomas de Régimen Especial qu
 Cuarto.- El Decreto 1042/2018, de 8 de octubre, determina que las enseñanzas de idiomas se podrán organizar en modalidad a distancia, siendo esta modalidad impartida en la escuela oficial de idiomas encargada de la enseñanza de idiomas a distancia. Esta modalidad busca compensar las limitaciones fruto de la fragmentación y ultraperificidad del territorio canario favoreciendo que una escuela oficial de idiomas pueda llegar a todo el archipiélago para dar respuesta a la necesidad de aprendizaje de idiomas.
 Quinto.- El [Decreto 81/2010](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md), de 8 de julio, por el que se aprueba el Reglamento Orgánico de los centros docentes públicos no universitarios de la Comunidad Autónoma de Canarias, determina en su disposición adicional tercera, sobre centros de características especiales, que las escuelas oficiales de idiomas se regirán por su normativa específica y, supletoriamente, por el Reglamento aprobado por el citado Decreto.
 Sexto.- En este mismo sentido, la [Orden de 9 de octubre de 2013](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md), que desarrolla el mencionado [Decreto 81/2010](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md), de 8 de julio, dispone en el artículo 1.2, en cuanto a la organización y funcionamiento de los centros docentes públicos no universitarios, que las Escuelas oficiales de Idiomas se regirán por su normativa específica y, supletoriamente, por lo dispuesto en la citada Orden.
-Séptimo.- La Orden de 16 de julio de 2019, que modifica la citada [Orden de 9 de octubre de 2013](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md), establece la jornada semanal del profesorado en los centros en los que se impartan las enseñanzas de educación secundaria y educación superior no universitaria. En atención a lo anteriormente indicado, de conformidad con lo dispuesto en el artículo 19 l [Decreto.
+Séptimo.- La Orden de 16 de julio de 2019, que modifica la citada [Orden de 9 de octubre de 2013](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md), establece la jornada semanal del profesorado en los centros en los que se impartan las enseñanzas de educación secundaria y educación superior no universitaria. En atención a lo anteriormente indicado, de conformidad con lo dispuesto en el artículo 19 l Decreto.
 
-212/1991](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md), de 11 de septiembre, de organización de los Departamentos de la Administración de la Comunidad Autónoma de Canarias, y en el artículo 18 del Reglamento Orgánico de la Consejería de Educación, Universidades, Cultura y Deportes, aprobado por Decreto 7/2021, de 18 de febrero, se asignan competencias generales y específicas a la Dirección General de Formación Profesional y Educación de Adultos,
+212/1991, de 11 de septiembre, de organización de los Departamentos de la Administración de la Comunidad Autónoma de Canarias, y en el artículo 18 del Reglamento Orgánico de la Consejería de Educación, Universidades, Cultura y Deportes, aprobado por Decreto 7/2021, de 18 de febrero, se asignan competencias generales y específicas a la Dirección General de Formación Profesional y Educación de Adultos,
 RESUELVO:
 Primero.- Dictar las instrucciones específicas sobre organización y funcionamiento de la Escuela Oficial de Idiomas a Distancia de Canarias que figuran en el anexo de la presente Resolución.
 
@@ -288,9 +281,9 @@ d. Coordinar, junto con la dirección del centro, la organización y calendario 
 a. Elaborar y, en su caso, revisar el protocolo de asesoramiento al alumnado para realizar los procedimientos administrativos, incluyendo la formalización de la matrícula.
 b. Coordinar al personal de administración y servicios con el objetivo de mejorar la comunicación y atención telemáticas de las personas usuarias.
 
-7. Claustro del profesorado. Además de las competencias atribuidas en el artículo 21 l [Decreto.
+7. Claustro del profesorado. Además de las competencias atribuidas en el artículo 21 l Decreto.
 
-81/2010](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md), de 8 de julio, por el que se aprueba el Reglamento Orgánico de los centros docentes públicos no universitarios de la Comunidad Autónoma de Canarias, el claustro del profesorado de la Escuela Oficial de Idiomas a Distancia de Canarias asumirá las siguientes competencias:
+81/2010, de 8 de julio, por el que se aprueba el Reglamento Orgánico de los centros docentes públicos no universitarios de la Comunidad Autónoma de Canarias, el claustro del profesorado de la Escuela Oficial de Idiomas a Distancia de Canarias asumirá las siguientes competencias:
 a. Proponer y fijar criterios para el desarrollo del plan apoyo y orientación, que se recogerá en el proyecto educativo del centro y que estará especialmente diseñado para orientar al alumnado sobre la modalidad a distancia en línea, fomentando acciones formativas, orientadoras y de acompañamiento sobre aspectos técnico y pedagógicos.
 b. Fijar criterios para el desarrollo del plan de acogida del alumnado nuevo que incluya recomendaciones organizativas, de orientación académica, además de instrucciones el acceso a los espacios virtuales, entre otros aspectos.
 c. Proponer iniciativas para prevenir el abandono escolar que incidan en los mecanismos de comunicación con el alumnado, de forma que puedan mantener un ritmo de estudio adecuado y el profesorado pueda aclarar dudas y solventar problemas con suficiente celeridad.
@@ -309,7 +302,7 @@ c. Mantener actualizada la metodología didáctica y adecuarla a los diferentes 
 
 **9.2.** El profesorado que imparte enseñanzas en la modalidad a distancia debe acreditar la capacitación para ejercer la docencia utilizando los medios telemáticos y otros recursos propios de la educación no presencial. Por lo tanto, el profesorado de la Escuela Oficial de Idiomas a Distancia de Canarias deberá contar con los requisitos de formación tecnológica y pedagógica específica para atender a esta modalidad de enseñanzas.
 
-**9.3.** Sin perjuicio de las funciones establecidas en el artículo 91 de La [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, serán funciones específicas del profesorado de la Escuela Oficial de Idiomas a Distancia de Canarias las siguientes:
+**9.3.** Sin perjuicio de las funciones establecidas en el artículo 91 de La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, serán funciones específicas del profesorado de la Escuela Oficial de Idiomas a Distancia de Canarias las siguientes:
 a. Participar en la elaboración, adaptación, actualización, revisión y mejora del material didáctico coordinado por el departamento, bajo la organización y supervisión de la jefatura del mismo y la jefatura de estudios.
 b. Elaborar y poner en práctica un plan de recuperación para el alumnado con el profesorado que imparta el mismo nivel.
 c. Participar, siguiendo las directrices del equipo directivo, en la elaboración del plan de acogida del alumnado, tanto de quienes se incorporan desde el principio de curso como de quienes lo hacen una vez comenzado.
@@ -366,46 +359,50 @@ metodológicas indispensables para impartir docencia en entornos virtuales de ap
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](../04_organizacion_escolar_y_funcionamiento/D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
-- **Fundamentado en**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
-- **Fundamentado en**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamento de**: [**Resolucion BOC 55**](./R26_6_2025_dictan_instrucciones_especificas_complementarias_curso_organizacion.md)
-- **Fundamento de**: [**Resolucion BOC 87**](../04_organizacion_escolar_y_funcionamiento/R29_5_2026_dictan_instrucciones_especificas_complementarias_curso_organizacion.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **D106_2009 Funcion Directiva en Centros Docentes Publicos**
+- **Fundamentado en**: **Decreto BOC 212/1991**
+- **Fundamentado en**: **D81_2010 Reglamento Organico de Centros (ROC)**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamento de**: **Resolucion BOC 55**
+- **Fundamento de**: **Resolucion BOC 87**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](../04_organizacion_escolar_y_funcionamiento/D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
-- [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
-- [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
-- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **LO2_2006 Ley Organica de Educacion**
+- **D106_2009 Funcion Directiva en Centros Docentes Publicos**
+- **D81_2010 Reglamento Organico de Centros (ROC)**
+- **O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
+- **Decreto BOC 212/1991**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) (Art. 35, Art. 1, Art. 19, D. Adicional tercera) desde *(Capítulo III. , en el que establece que los objetivos de estas enseñanzas, su organización y)*
-- **Desarrolla**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md) (Art. 35, Art. 1, Art. 19, D. Adicional tercera) desde *(Capítulo III. , en el que establece que los objetivos de estas enseñanzas, su organización y)*
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 35, Art. 1, Art. 19, D. Adicional tercera) desde *(Capítulo III. , en el que establece que los objetivos de estas enseñanzas, su organización y)*
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 35, Art. 1, Art. 19, D. Adicional tercera) desde *(Capítulo III. , en el que establece que los objetivos de estas enseñanzas, su organización y)*
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 35, Art. 1, Art. 19, D. Adicional tercera) desde *(Capítulo III. , en el que establece que los objetivos de estas enseñanzas, su organización y)*
-- **Desarrolla**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) desde *(Capítulo III. , en el que establece que los objetivos de estas enseñanzas, su organización y)*
-- **Desarrolla**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md) desde *(Capítulo III. , en el que establece que los objetivos de estas enseñanzas, su organización y)*
-- **Modifica**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md) (Título V, Art. 60)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título V, Art. 60)
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título V, Art. 60)
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título V, Art. 60)
+### Relaciones Directas
+- **Modifica**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Desarrolla**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- **Desarrolla**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Cita**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](../04_organizacion_escolar_y_funcionamiento/D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
+- **Cita**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](../04_organizacion_escolar_y_funcionamiento/D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
 - **Fundamentado en**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
 - **Fundamentado en**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
@@ -417,9 +414,24 @@ metodológicas indispensables para impartir docencia en entornos virtuales de ap
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - **Fundamento de**: [**Resolucion BOC 55**](./R26_6_2025_dictan_instrucciones_especificas_complementarias_curso_organizacion.md)
 - **Fundamento de**: [**Resolucion BOC 87**](../04_organizacion_escolar_y_funcionamiento/R29_5_2026_dictan_instrucciones_especificas_complementarias_curso_organizacion.md)
-- **Cita a**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 18) desde *(Capítulo III. , en el que establece que los objetivos de estas enseñanzas, su organización y)*
-- **Cita a**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](../04_organizacion_escolar_y_funcionamiento/D106_2009_regula_funcion_directiva_centros_docentes_publicos.md) (Art. 6, Art. 7, Art. 8) desde *(Capítulo III. , en el que establece que los objetivos de estas enseñanzas, su organización y)*
-- **Cita a**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) desde *(Capítulo III. , en el que establece que los objetivos de estas enseñanzas, su organización y)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 91) desde *(Capítulo III. , en el que establece que los objetivos de estas enseñanzas, su organización y)*
-- **Cita a**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 91) desde *(Capítulo III. , en el que establece que los objetivos de estas enseñanzas, su organización y)*
-- **Cita a**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 91) desde *(Capítulo III. , en el que establece que los objetivos de estas enseñanzas, su organización y)*
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](../04_organizacion_escolar_y_funcionamiento/D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
+- **Articulos**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- **Articulos**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- **Articulos**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+
+### Fundamentos de Derecho
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**D142_2018 Ordenacion y Curriculo de Idiomas de Regimen Especial**](./D142_2018_ordenacion_curriculo_ensenanzas_certificacion_idiomas_regimen_especial.md)
+- [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](../04_organizacion_escolar_y_funcionamiento/D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
+- [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**RD1041_2017 Curriculo Basico de Idiomas de Regimen Especial**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1041_2017_exigencias_minimas_curriculo_basico_idiomas_regimen_especial.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**Decreto Creación EOI Canarias 2019**](../02_gestion_y_administracion_centros/D85_2019_creacion_escuela_oficial_idiomas_canarias.md)
+

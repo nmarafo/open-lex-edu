@@ -29,18 +29,19 @@ tags:
 - pruebas_evaluacion
 - madrid
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-d248-2023
 - norma_id: norm-mad-l1-2022
 - norma_id: norm-mad-d-61-2022
 - norma_id: norm-mad-d65-2022
 - norma_id: norm-mad-r11-3-2026-pruebas-certificacion-idiomas-escuelas-oficiales-madrid
 - norma_id: norm-mad-d23-2023
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+- norma_id: norm-mad-o2453-2018
+relaciones: {}
 ---
-# [Resolución de 11 de marzo de 2026](./R11_3_2026_pruebas_certificacion_idiomas_escuelas_oficiales_madrid.md), de la Viceconsejería de Política y Organización Educativa, por la que se dictan instrucciones relativas a las pruebas para la evaluación de diagnóstico de los alumnos de cuarto curso de Educación Primaria y segundo curso de Educación Secundaria Obligatoria y a las pruebas para la evaluación de fin de etapa de los alumnos de sexto curso de Educación Primaria y cuarto curso de Educación Secundaria Obligatoria en la Comunidad de Madrid para el curso escolar 2025-2026
+# Resolución de 11 de marzo de 2026, de la Viceconsejería de Política y Organización Educativa, por la que se dictan instrucciones relativas a las pruebas para la evaluación de diagnóstico de los alumnos de cuarto curso de Educación Primaria y segundo curso de Educación Secundaria Obligatoria y a las pruebas para la evaluación de fin de etapa de los alumnos de sexto curso de Educación Primaria y cuarto curso de Educación Secundaria Obligatoria en la Comunidad de Madrid para el curso escolar 2025-2026
 
 ## Preámbulo
 
@@ -53,7 +54,7 @@ Primaria y segundo curso de Educación Secundaria Obligatoria y a las pruebas
 para la evaluación de fin de etapa de los alumnos de sexto curso de Educación
 Primaria y cuarto curso de Educación Secundaria Obligatoria en la Comunidad
 de Madrid para el curso escolar 2025-2026.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, establece en su artículo 140 que la
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece en su artículo 140 que la
 evaluación del sistema educativo tendrá como finalidad contribuir a mejorar la calidad y la
 equidad de la educación, orientar las políticas educativas, aumentar la transparencia y eficacia
 del sistema educativo y ofrecer información sobre el grado de cumplimiento de los objetivos
@@ -61,13 +62,13 @@ de mejora establecidos por las Administraciones educativas. Asimismo, tiene como
 cionar información sobre el grado de consecución de los objetivos educativos españoles y
 europeos, así como del cumplimiento de los compromisos educativos contraídos en relación
 con la demanda de la sociedad española y las metas fijadas en el contexto de la Unión Europea.
-Tal y como prevén los artículos 21 y 29 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, todos los
+Tal y como prevén los artículos 21 y 29 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, todos los
 alumnos de cuarto curso de Educación Primaria y segundo curso de Educación Secundaria
 Obligatoria realizarán una evaluación de diagnóstico de las competencias adquiridas.
 Igualmente, la disposición adicional segunda de la [Ley 1/2022](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md), de 10 de febrero,
 Maestra de Libertad de Elección Educativa de la Comunidad de Madrid, dispone que la
 Consejería competente en materia de educación no universitaria, además de participar en
-las evaluaciones previstas en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, coordinadas por la
+las evaluaciones previstas en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, coordinadas por la
 Administración General del Estado, llevará a cabo aquellas evaluaciones externas que se
 consideren necesarias, dirigidas a la mejora de la calidad, de la equidad y de la excelencia
 de la educación. Por ello, la Comunidad de Madrid pretende realizar una evaluación de fin
@@ -510,7 +511,7 @@ Vigésima
 Reconocimientos
 A los docentes que participen en la corrección y grabación de las pruebas de evalua-
 ción diagnóstica y de fin de etapa, se les reconocerá su labor mediante créditos de especial
-dedicación, de acuerdo con la Orden 2453/2018, de 25 de julio, de la Consejería de Educa-
+dedicación, de acuerdo con la [Orden 2453/2018](../08_personal_docente/O2453_2018_organizacion_reconocimiento_certificacion_formacion_permanente_profesorado_madrid.md), de 25 de julio, de la Consejería de Educa-
 ción e Investigación, que regula la formación permanente, la dedicación y la innovación del
 personal docente no universitario de la Comunidad de Madrid.
 Vigésima primera
@@ -624,3 +625,20 @@ curriculares no significativas podrán disponer de este tiempo adicional siempre
 que la medida se venga aplicando de manera habitual.
 15´
 (03/3.976/26)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D248_2023 Estructura Organica Consejeria Educacion Ciencia Universidades Madrid**](../01_marco_normativo_general_y_organico/D248_2023_estructura_organica_consejeria_educacion_ciencia_universidades_madrid.md)
+- [Ley 1/2022, de 10 de febrero, Maestra de Libertad de Elección Educativa de la Comunidad...](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md)
+- [**D61_2022 Ordenacion y Curriculo Educacion Primaria Madrid**](./D61_2022_ordenacion_curriculo_educacion_primaria_madrid.md)
+- [Decreto 65/2022, de 20 de julio, por el que se establece la ordenación y el currículo d...](./D65_2022_ordenacion_curriculo_educacion_secundaria_obligatoria_madrid.md)
+- [**R11 3 2026 Pruebas Certificacion Idiomas Escuelas Oficiales Madrid**](./R11_3_2026_pruebas_certificacion_idiomas_escuelas_oficiales_madrid.md)
+- [Decreto 23/2023, de 22 de marzo, por el que se regula la atención a las diferencias ind...](../06_atencion_diversidad_y_orientacion/D23_2023_atencion_diferencias_individuales_alumnos_madrid.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**O2453_2018 Organizacion Reconocimiento y Certificacion de Formacion Permanente Docente Madrid**](../08_personal_docente/O2453_2018_organizacion_reconocimiento_certificacion_formacion_permanente_profesorado_madrid.md)
+

@@ -21,11 +21,10 @@ tags:
 - consejo escolar
 - participacion institucional
 - castilla y leon
-relaciones:
-  fundamentado_en:
-  - norma_id: norm-es-constitucion-1978
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-lo-8-1985
 ---
-
 ## Preámbulo
 
 Sea notorio a todos los ciudadanos que las Cortes de Castilla y León han aprobado y yo en nombre del Rey y de acuerdo con lo que se establece en el artículo 16.4 del Estatuto de Autonomía, promulgo y ordeno la publicación de la siguiente Ley.
@@ -36,7 +35,7 @@ La Constitución española, en su artículo 9.2, atribuye a los poderes público
 
 La Ley Orgánica 4/1983, de 25 de febrero, del Estatuto de Autonomía de Castilla y León, determina en el artículo 7.2 que corresponde a los poderes públicos de Castilla y León «facilitar la participación de todos los castellanos y leoneses en la vida política, económica, cultural y social». Por su parte, el artículo 27 bis.1 del texto estatutario atribuye a la Comunidad Autónoma la competencia de desarrollo legislativo y ejecución de la enseñanza en toda su extensión, niveles y grados, modalidades y especialidades de acuerdo con lo dispuesto en el artículo 27 de la Constitución.
 
-La Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación (L.O.D.E.) establece los mecanismos de colaboración y en su artículo 34 dispone la obligatoriedad de la creación de un Consejo Escolar en cada Comunidad Autónoma para su ámbito territorial.
+La [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación (L.O.D.E.) establece los mecanismos de colaboración y en su artículo 34 dispone la obligatoriedad de la creación de un Consejo Escolar en cada Comunidad Autónoma para su ámbito territorial.
 
 Por su parte, la citada Ley Orgánica por medio del artículo 35 faculta a los poderes públicos, en el ejercicio de sus respectivas competencias, para el establecimiento de Consejos Escolares de ámbitos territoriales distintos al anterior, así como para dictar las disposiciones necesarias sobre la organización y funcionamiento de los mismos, debiendo garantizar la adecuada participación de los sectores afectados en los respectivos Consejos.
 
@@ -228,7 +227,7 @@ El Consejo Escolar de Castilla y León podrá solicitar a la Administración edu
 
 ### Disposición adicional tercera.
 
-La Junta de Castilla y León podrá crear por Decreto Consejos Escolares de ámbito inferior al de la Comunidad Autónoma, delimitando su ámbito territorial concreto, y regular su composición, organización y funcionamiento de acuerdo con lo establecido en el artículo 35 de la Ley Orgánica 8/1985, de 3 de julio, Reguladora del Derecho a la Educación y en el artículo 4 de la Ley Orgánica  9/1995, de 20 de noviembre, de la Participación, la Evaluación y el Gobierno de los Centros docentes.
+La Junta de Castilla y León podrá crear por Decreto Consejos Escolares de ámbito inferior al de la Comunidad Autónoma, delimitando su ámbito territorial concreto, y regular su composición, organización y funcionamiento de acuerdo con lo establecido en el artículo 35 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, Reguladora del Derecho a la Educación y en el artículo 4 de la Ley Orgánica  9/1995, de 20 de noviembre, de la Participación, la Evaluación y el Gobierno de los Centros docentes.
 
 En virtud del mismo artículo 35 de la Ley 8/1985, otros poderes públicos podrán crear Consejos Escolares para su propio ámbito territorial en el ejercicio de sus respectivas competencias.
 
@@ -255,3 +254,11 @@ JUAN JOSÉ LUCAS JIMÉNEZ,
 Presidente
 
 (Publicada en el «Boletín Oficial de Castilla y León» número 59, de 29 de marzo de 1999)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+

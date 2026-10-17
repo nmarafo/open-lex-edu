@@ -1,7 +1,9 @@
 ---
 id: norm-gal-r31-7-2026
 codigo_sintetizado: R31_07_2026 Regulacion fase de practicas corpos docentes Galicia
-titulo: Resolución do 31 de xullo de 2026, da Dirección Xeral de Centros e Recursos Humanos, pola que se regula a fase de prácticas das persoas aspirantes seleccionadas nos procedementos selectivos de ingreso aos corpos docentes en Galicia
+titulo: Resolución do 31 de xullo de 2026, da Dirección Xeral de Centros e Recursos
+  Humanos, pola que se regula a fase de prácticas das persoas aspirantes seleccionadas
+  nos procedementos selectivos de ingreso aos corpos docentes en Galicia
 jurisdiccion: Galicia
 ambito: Autonómico
 organo_emisor: Dirección Xeral de Centros e Recursos Humanos
@@ -27,13 +29,14 @@ tags:
 relaciones:
   fundamentado_en:
   - norma_id: norm-es-rd-276-2007
+fundamentos_derecho:
+- norma_id: norm-es-rd-276-2007
 ---
-
 # Resolución do 31 de xullo de 2026, da Dirección Xeral de Centros e Recursos Humanos, pola que se regula a fase de prácticas das persoas aspirantes seleccionadas nos procedementos selectivos de ingreso aos corpos docentes en Galicia
 
 ## Preámbulo
 
-O artigo 29 do Real Decreto 276/2007, do 23 de febreiro, polo que se aproba o Regulamento de ingreso, accesos e adquisición de novas especialidades nos corpos docentes a que se refire a Lei Orgánica 2/2006, do 3 de maio, de Educación, dispón que os procedementos selectivos incluirán unha fase de prácticas tutelada que formará parte do proceso de selección.
+O artigo 29 do [Real Decreto 276/2007](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md), do 23 de febreiro, polo que se aproba o Regulamento de ingreso, accesos e adquisición de novas especialidades nos corpos docentes a que se refire a Lei Orgánica 2/2006, do 3 de maio, de Educación, dispón que os procedementos selectivos incluirán unha fase de prácticas tutelada que formará parte do proceso de selección.
 
 Unha vez superadas as fases de oposición e concurso das probas selectivas convocadas en Galicia, e publicadas as listas de persoas aspirantes seleccionadas, procede formalizar o seu nomeamento como persoal funcionario en prácticas e regular o desenvolvemento da docencia tutelada.
 
@@ -86,3 +89,14 @@ Aprobadas definitivamente as actas de cualificación, a Dirección Xeral de Cent
 ## Disposición derradeira única. Entrada en vigor
 
 A presente resolución entrará en vigor o día seguinte ao da súa publicación no Diario Oficial de Galicia.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+
+### Fundamentos de Derecho
+- [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+

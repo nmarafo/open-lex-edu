@@ -27,10 +27,11 @@ tags:
 relaciones:
   desarrolla:
   - norma_id: norm-es-lo-2-2006
-  fundamentado_en:
-  - norma_id: norm-es-constitucion-1978
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-5-2000
+- norma_id: norm-es-lo-8-1985
 ---
-
 ## Preámbulo
 
 Decreto Foral 47/2010, de 23 de agosto, de derechos y deberes del alumnado y de la convivencia en los centros educativos no universitarios de la Comunidad Foral de Navarra.
@@ -233,7 +234,7 @@ Preámbulo
 
 Enseñar y aprender a vivir juntos, aprender a convivir, además de constituir una finalidad esencial de la educación, es uno de los principales retos para los sistemas educativos actuales. Se trata de un aprendizaje valioso en sí mismo e imprescindible para la consolidación de una sociedad democrática, solidaria, cohesionada, crítica y pacífica.
 
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , señala entre sus fines el pleno desarrollo de la personalidad y las capacidades de los alumnos y las alumnas, la educación en el respeto de los derechos y libertades fundamentales, en la igualdad de derechos y oportunidades, así como la educación en la responsabilidad individual y en el ejercicio de la tolerancia y de la libertad dentro de los principios democráticos de convivencia.
 
@@ -261,11 +262,11 @@ En este sentido, el presente Decreto Foral es el marco adecuado para dar cabida 
 
 De conformidad con lo que establece la Disposición final primera
 
-de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación, y teniendo en cuenta lo dispuesto en el artículo 47
+de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, y teniendo en cuenta lo dispuesto en el artículo 47
 
-de la Ley Orgánica 13/1982, de 10 de agosto, de Reintegración y Amejoramiento del Régimen Foral de Navarra, corresponde al Gobierno de Navarra dictar cuantas disposiciones sean precisas para la aplicación de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación
+de la Ley Orgánica 13/1982, de 10 de agosto, de Reintegración y Amejoramiento del Régimen Foral de Navarra, corresponde al Gobierno de Navarra dictar cuantas disposiciones sean precisas para la aplicación de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación
 
-y de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+y de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 .
 
@@ -279,7 +280,7 @@ Objeto y ámbito de aplicación.
 
 1. El presente Decreto Foral tiene por objeto concretar los derechos y deberes del alumnado, regular la convivencia en los centros educativos y establecer el marco de participación de las familias en el proceso educativo de sus hijos e hijas en lo que al ámbito escolar se refiere.
 
-2. Será de aplicación en todos los centros públicos y privados concertados de la Comunidad Foral de Navarra que impartan enseñanzas no universitarias reguladas por la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+2. Será de aplicación en todos los centros públicos y privados concertados de la Comunidad Foral de Navarra que impartan enseñanzas no universitarias reguladas por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 .
 
@@ -1065,7 +1066,7 @@ Derechos de los padres, madres o representantes legales.
 
 1. Los padres y madres, o los representantes legales, en relación con la educación de sus hijos e hijas, tienen los derechos reconocidos en el artículo 4.1
 
-de la Ley Orgánica 8/1985, de 3 de julio.
+de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio.
 
 2. El Departamento de Educación garantizará el ejercicio de los derechos mencionados en el punto anterior. Con especial atención garantizará el derecho de los padres y madres o representantes legales a participar en el proceso de enseñanza y aprendizaje de sus hijos e hijas, sin perjuicio de las competencias atribuidas a la dirección del centro y al profesorado. Este derecho se concreta en:
 
@@ -1089,7 +1090,7 @@ Responsabilidades de los padres, madres o representantes legales.
 
 1. Los padres y madres, o los representantes legales, como primeros responsables de la educación de sus hijos e hijas, tienen las obligaciones establecidas en el artículo 4.2
 
-de la Ley Orgánica 8/1985, de 3 de julio.
+de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio.
 
 2. La Administración educativa de la Comunidad Foral de Navarra, y el centro educativo en lo que le corresponda, velará por el cumplimiento de las responsabilidades indicadas en el apartado anterior y con especial interés velará por el cumplimiento de las siguientes:
 
@@ -1173,7 +1174,7 @@ Responsabilidad penal.
 
 1. La dirección del centro comunicará al Ministerio Fiscal cualquier hecho que pueda ser constitutivo de infracción penal.
 
-2. Si se produce la incoación por el Ministerio Fiscal de un procedimiento previsto en la Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores
+2. Si se produce la incoación por el Ministerio Fiscal de un procedimiento previsto en la [Ley Orgánica 5/2000](../../../estatal/01_marco_normativo_general_y_organico/LO5_2000_reguladora_responsabilidad_penal_menores.md), de 12 de enero, reguladora de la responsabilidad penal de los menores
 
 , por conductas gravemente perjudiciales para la convivencia de conformidad con este Decreto Foral, se valorará la procedencia de suspender o no la tramitación del procedimiento ordinario iniciado conforme a lo establecido en el artículo 20
 
@@ -1282,3 +1283,16 @@ Accesibilidad
 Aviso legal
 
 |
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO5_2000 Responsabilidad Penal de los Menores**](../../../estatal/01_marco_normativo_general_y_organico/LO5_2000_reguladora_responsabilidad_penal_menores.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+

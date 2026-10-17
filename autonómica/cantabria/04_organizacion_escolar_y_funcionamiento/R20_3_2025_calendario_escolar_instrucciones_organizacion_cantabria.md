@@ -1,7 +1,10 @@
 ---
 id: norm-ctb-r20-3-2025
-codigo_sintetizado: R20_03_2025 Calendario escolar e instrucciones de organizacion en Cantabria
-titulo: Resolución de 20 de marzo de 2025, de la Dirección General de Centros e Infraestructuras Educativas, por la que se aprueban las instrucciones y el calendario escolar de organización y funcionamiento para centros docentes no universitarios de Cantabria
+codigo_sintetizado: R20_03_2025 Calendario escolar e instrucciones de organizacion
+  en Cantabria
+titulo: Resolución de 20 de marzo de 2025, de la Dirección General de Centros e Infraestructuras
+  Educativas, por la que se aprueban las instrucciones y el calendario escolar de
+  organización y funcionamiento para centros docentes no universitarios de Cantabria
 jurisdiccion: Cantabria
 ambito: Autonómico
 organo_emisor: Dirección General de Centros e Infraestructuras Educativas
@@ -11,7 +14,7 @@ fecha_disposicion: '2025-03-20'
 fecha_publicacion: '2025-03-28'
 boletin: BOC
 numero_boletin: '61'
-estado: Vigente
+estado: Derogada
 redaccion: original
 fuente_oficial: https://boc.cantabria.es/
 clasificacion:
@@ -26,6 +29,12 @@ tags:
 relaciones:
   fundamentado_en:
   - norma_id: norm-ctb-d24-2010
+  derogada_por:
+  - norm-ctb-o10-2026
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-ctb-d24-2010
+- norma_id: norm-ctb-d25-2010
 ---
 
 # Resolución de 20 de marzo de 2025, de la Dirección General de Centros e Infraestructuras Educativas, por la que se aprueban las instrucciones y el calendario escolar de organización y funcionamiento para centros docentes no universitarios de Cantabria
@@ -34,11 +43,11 @@ relaciones:
 
 El Estatuto de Autonomía para Cantabria atribuye a la Comunidad Autónoma la competencia exclusiva en materia de educación, sin perjuicio de lo establecido en el artículo 27 de la Constitución Española y en las leyes orgánicas estatales que lo desarrollan.
 
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE), en su disposición adicional quinta, preceptúa que el calendario escolar comprenderá un mínimo de 175 días lectivos para las enseñanzas obligatorias, correspondiendo a las Comunidades Autónomas la determinación de las fechas de inicio y cese de la actividad docente y los descansos lectivos.
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE), en su disposición adicional quinta, preceptúa que el calendario escolar comprenderá un mínimo de 175 días lectivos para las enseñanzas obligatorias, correspondiendo a las Comunidades Autónomas la determinación de las fechas de inicio y cese de la actividad docente y los descansos lectivos.
 
 En Cantabria, el modelo organizativo de calendario escolar bimestral alterna períodos lectivos con semanas de descanso docente a lo largo del curso escolar, con el fin de armonizar los ritmos biológicos de aprendizaje del alumnado y permitir una planificación pedagógica equilibrada en los centros.
 
-El Decreto 24/2010, de 31 de marzo, por el que se aprueba el Reglamento Orgánico de los centros docentes públicos de Cantabria que imparten Educación Secundaria Obligatoria, Bachillerato y Formación Profesional, y el Decreto 25/2010, de 31 de marzo, regulan la estructura y funcionamiento de los centros escolares.
+El [Decreto 24/2010](../02_gestion_y_administracion_centros/D24_2010_reglamento_organico_centros_secundaria_bachillerato_fp.md), de 31 de marzo, por el que se aprueba el Reglamento Orgánico de los centros docentes públicos de Cantabria que imparten Educación Secundaria Obligatoria, Bachillerato y Formación Profesional, y el [Decreto 25/2010](../02_gestion_y_administracion_centros/D25_2010_reglamento_organico_centros_infantil_primaria.md), de 31 de marzo, regulan la estructura y funcionamiento de los centros escolares.
 
 Por todo ello, previa consulta al Consejo Escolar de Cantabria y a la Mesa Sectorial de Personal Docente, se resuelve:
 
@@ -89,3 +98,15 @@ El Servicio de Inspección de Educación supervisará el cumplimiento estricto d
 ## Disposición final única. Entrada en vigor
 
 La presente resolución entrará en vigor el día siguiente al de su publicación en el Boletín Oficial de Cantabria (BOC).
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**D24/2010**](../02_gestion_y_administracion_centros/D24_2010_reglamento_organico_centros_secundaria_bachillerato_fp.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D24/2010**](../02_gestion_y_administracion_centros/D24_2010_reglamento_organico_centros_secundaria_bachillerato_fp.md)
+- [**D25/2010**](../02_gestion_y_administracion_centros/D25_2010_reglamento_organico_centros_infantil_primaria.md)

@@ -35,6 +35,7 @@ fundamentos_derecho:
 - norma_id: norm-mad-o2414-2019-organizacion-funcionamiento-evaluacion-ensenanzas-idiomas-eoi-madrid
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-3-2018
+relaciones: {}
 ---
 # Resolución de 12 de noviembre de 2025, de la Dirección General de Educación Secundaria, Formación Profesional y Régimen Especial, sobre el procedimiento de admisión y matrícula de alumnos libres en las pruebas de certificación de nivel C1 en el idioma inglés en las Escuelas Oficiales de Idiomas de la Comunidad de Madrid para su convocatoria de febrero 2026
 
@@ -302,3 +303,16 @@ tección de Datos Personales y garantía de los derechos digitales.
 Madrid, a 12 de noviembre de 2025.—La Directora General de Educación Secunda-
 ria, Formación Profesional y Régimen Especial, M.a Luz Rodríguez de Llera Tejeda.
 (01/18.605/25)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**D248_2023 Estructura Organica Consejeria Educacion Ciencia Universidades Madrid**](../01_marco_normativo_general_y_organico/D248_2023_estructura_organica_consejeria_educacion_ciencia_universidades_madrid.md)
+- [**D106 2018 Ordenacion Ensenanzas Idiomas Regimen Especial Madrid**](./D106_2018_ordenacion_ensenanzas_idiomas_regimen_especial_madrid.md)
+- [**Admision Y Matricula Escuelas Oficiales De Idiomas Madrid**](./O1587_2022_admision_matricula_escuelas_oficiales_idiomas_madrid.md)
+- [**O2414 2019 Organizacion Funcionamiento Evaluacion Ensenanzas Idiomas Eoi Madrid**](./O2414_2019_organizacion_funcionamiento_evaluacion_ensenanzas_idiomas_eoi_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+

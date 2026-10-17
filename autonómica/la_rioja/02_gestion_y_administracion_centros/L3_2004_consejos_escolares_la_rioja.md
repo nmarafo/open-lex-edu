@@ -25,10 +25,11 @@ tags:
 relaciones:
   desarrolla:
   - norma_id: norm-es-lo-2-2006
-  fundamentado_en:
-  - norma_id: norm-es-constitucion-1978
+fundamentos_derecho:
+- norma_id: norm-es-1999-23750
+- norma_id: norm-es-2021-11382
+- norma_id: norm-es-lo-8-1985
 ---
-
 ## Preámbulo
 
 Ley 3/2004, de 25 de junio, de Consejos Escolares de La Rioja.
@@ -49,11 +50,11 @@ En relación con el sector educativo, nuestra Norma Fundamental, en su artículo
 
 La programación general de la enseñanza es instrumento básico para optimizar el rendimiento educativo del gasto, racionalizando la oferta de puestos escolares gratuitos y condicionando la asignación racional de recursos públicos, en cuya definición se debe asegurar la participación de todos los sectores afectados.
 
-La participación de los sectores afectados en la educación, en el ámbito de la educación no universitaria, está regulado, fundamentalmente, por la Ley Orgánica 8/1985, de 3 de julio , del Derecho a la Educación, la Ley Orgánica 9/1995, de 20 de noviembre , de Participación, Evaluación y Gobierno de los Centros Docentes y la Ley Orgánica 10/2002, de 23 de diciembre , de Calidad de la Educación.
+La participación de los sectores afectados en la educación, en el ámbito de la educación no universitaria, está regulado, fundamentalmente, por la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio , del Derecho a la Educación, la Ley Orgánica 9/1995, de 20 de noviembre , de Participación, Evaluación y Gobierno de los Centros Docentes y la Ley Orgánica 10/2002, de 23 de diciembre , de Calidad de la Educación.
 
-Respecto a las formas de participación, la Ley Orgánica 8/1985, de 3 de julio , del Derecho a la Educación recoge, en su artículo 27.1, lo dispuesto en el artículo 27.5 de la Constitución especificando que «los Poderes públicos garantizarán el derecho a la educación mediante una programación general de la enseñanza, con la participación efectiva de todos los sectores afectados, que atienda adecuadamente las necesidades educativas y la creación de centros docentes» y, en los artículos siguientes, determina órganos colegiados en los que participan los sectores interesados en la educación.
+Respecto a las formas de participación, la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio , del Derecho a la Educación recoge, en su artículo 27.1, lo dispuesto en el artículo 27.5 de la Constitución especificando que «los Poderes públicos garantizarán el derecho a la educación mediante una programación general de la enseñanza, con la participación efectiva de todos los sectores afectados, que atienda adecuadamente las necesidades educativas y la creación de centros docentes» y, en los artículos siguientes, determina órganos colegiados en los que participan los sectores interesados en la educación.
 
-Por ello, la citada Ley Orgánica 8/1985, de 3 de julio , dedica, en primer lugar, los artículos 30 al 33 al Consejo Escolar del Estado al que, entre otros aspectos, define como el órgano de ámbito nacional para la participación de los sectores afectados en la programación general de la enseñanza y de asesoramiento respecto de los Proyectos de Ley o Reglamentos que hayan de ser propuestos o dictados por el Gobierno.
+Por ello, la citada [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio , dedica, en primer lugar, los artículos 30 al 33 al Consejo Escolar del Estado al que, entre otros aspectos, define como el órgano de ámbito nacional para la participación de los sectores afectados en la programación general de la enseñanza y de asesoramiento respecto de los Proyectos de Ley o Reglamentos que hayan de ser propuestos o dictados por el Gobierno.
 
 En segundo lugar, establece en su artículo 34 que en cada Comunidad Autónoma existirá un Consejo Escolar, cuya composición y funciones serán reguladas por una Ley de la Asamblea de la Comunidad Autónoma correspondiente que, a efectos de la programación de la enseñanza, garantizará en todo caso la adecuada participación de los sectores afectados.
 
@@ -65,7 +66,7 @@ Debido a todo ello y determinada la participación de la comunidad educativa en 
 
 Con posterioridad a la aprobación de la citada Ley 3/1997, de 6 de mayo , por una parte, ha cambiado el marco competencial del Estatuto de Autonomía de la Comunidad Autónoma de La Rioja en virtud de lo establecido en el Real Decreto 1826/1998, de 28 de agosto , por el que se hizo efectivo, desde el 1 de enero de 1 999, el traspaso de funciones y servicios en materia de enseñanza no universitaria de la Administración del Estado a la Comunidad Autónoma de La Rioja. Se asumieron dichas funciones y servicios adscribiéndose a la Consejería de Educación, Cultura, Juventud y Deportes por Decreto 73/1998, de 29 de diciembre.
 
-Por otra parte, el Estatuto de Autonomía de La Rioja , modificado por Ley Orgánica 2/1999, de 7 de enero (BOE 08-01), establece en el artículo 10.1 que «Corresponde a la Comunidad Autónoma la competencia de desarrollo legislativo y ejecución de la enseñanza en toda su extensión, niveles y grados, modalidades y especialidades, de acuerdo con lo dispuesto en el artículo 27 de la Constitución y Leyes Orgánicas que conforme al apartado 1 del artículo 81 de la misma lo desarrollen y sin perjuicio de las facultades que atribuye al Estado el número 30 del apartado 1 del artículo 149 y de la alta inspección para su cumplimiento y garantía». Ello supone la adquisición de las atribuciones que le facultan para desarrollar el artículo 34 de la Ley Orgánica 8/1985, de 3 de julio , reguladora del Derecho a la Educación, donde se dispone que, a fin de garantizar la participación establecida en el artículo 27.5 de la Constitución , se creará en cada Comunidad Autónoma un Consejo Escolar para su ámbito territorial.
+Por otra parte, el Estatuto de Autonomía de La Rioja , modificado por Ley Orgánica 2/1999, de 7 de enero (BOE 08-01), establece en el artículo 10.1 que «Corresponde a la Comunidad Autónoma la competencia de desarrollo legislativo y ejecución de la enseñanza en toda su extensión, niveles y grados, modalidades y especialidades, de acuerdo con lo dispuesto en el artículo 27 de la Constitución y Leyes Orgánicas que conforme al apartado 1 del artículo 81 de la misma lo desarrollen y sin perjuicio de las facultades que atribuye al Estado el número 30 del apartado 1 del artículo 149 y de la alta inspección para su cumplimiento y garantía». Ello supone la adquisición de las atribuciones que le facultan para desarrollar el artículo 34 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio , reguladora del Derecho a la Educación, donde se dispone que, a fin de garantizar la participación establecida en el artículo 27.5 de la Constitución , se creará en cada Comunidad Autónoma un Consejo Escolar para su ámbito territorial.
 
 2
 
@@ -85,7 +86,7 @@ La parte final de la presente Ley, en sus dos Disposiciones Transitorias, especi
 
 Son varias las Comunidades Autónomas, que bien por haber recibido recientemente las transferencias en materia de educación no universitaria, bien por querer adaptarse a una posterior legislación o bien, entre otros motivos, por querer resolver cuestiones de funcionamiento de sus Consejos Escolares, han modificado o desarrollado, últimamente, nueva legislación referente a los Consejos Escolares de sus respectivas Comunidades Autónomas.
 
-Asimismo, también en la Comunidad Autónoma de La Rioja se aprecia esa necesidad, que se ha manifestado en otras Comunidades, de adaptar su legislación o de desarrollar otra nueva para adecuar y hacer lo más operativos posible el Consejo Escolar de La Rioja y los otros Consejos territoriales a los que se refiere el artículo 35 de la Ley Orgánica 8/1985, de 3 de julio .
+Asimismo, también en la Comunidad Autónoma de La Rioja se aprecia esa necesidad, que se ha manifestado en otras Comunidades, de adaptar su legislación o de desarrollar otra nueva para adecuar y hacer lo más operativos posible el Consejo Escolar de La Rioja y los otros Consejos territoriales a los que se refiere el artículo 35 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio .
 
 Teniendo en cuenta todo lo anterior, la reforma que necesita nuestra Ley de Consejos Escolares es tan amplia que desde el punto de vista jurídico sería muy compleja su realización y resultaría poco práctica en su funcionamiento. En consecuencia, lo que se propone no es una reforma, sino una nueva Ley que deroga la existente.
 
@@ -119,7 +120,7 @@ c) Los Consejos Escolares de otros ámbitos territoriales.
 
 2. La consulta será preceptiva cuando en ésta u otra Ley así se establezca, y facultativa en los demás casos. En cualquier caso, los dictámenes, informes y propuestas de los Consejos Escolares no serán vinculantes.
 
-3. Para el cumplimiento de las funciones que se les asignan, los citados órganos de participación podrán solicitar de su Administración territorial la información necesaria para el cumplimiento de sus fines, en razón de sus competencias materiales y territoriales. El acceso a la referida información deberá garantizar su reserva y confidencialidad, así como respetar el derecho a la intimidad de las personas, en cumplimiento de la Ley Orgánica 15/1999 , de 1 3 de diciembre, de Protección de Datos de carácter personal.
+3. Para el cumplimiento de las funciones que se les asignan, los citados órganos de participación podrán solicitar de su Administración territorial la información necesaria para el cumplimiento de sus fines, en razón de sus competencias materiales y territoriales. El acceso a la referida información deberá garantizar su reserva y confidencialidad, así como respetar el derecho a la intimidad de las personas, en cumplimiento de la [Ley Orgánica 15/1999](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md) , de 1 3 de diciembre, de Protección de Datos de carácter personal.
 
 4. Los Consejos Escolares elaborarán y remitirán al Consejero competente en la materia una Memoria anual de sus actividades que se hará pública.
 
@@ -279,7 +280,7 @@ k) Dos personalidades de reconocido prestigio en el campo de la educación, que 
 
 l) Un representante del Comité Español de Representantes de Personas con Discapacidad de La Rioja.
 
-Se añade la letra l) por el art. 5 de la Ley 2/2021, de 29 de enero. Ref. BOE-A-2021-2766
+Se añade la letra l) por el art. 5 de la [Ley 2/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/L2_2021_igualdad_social_no_discriminacion_razon_identidad.md), de 29 de enero. Ref. BOE-A-2021-2766
 
 Última actualización, publicada el 01/02/2021, en vigor a partir del 01/02/2021.
 
@@ -410,3 +411,16 @@ La presente Ley entrará en vigor a los veinte días siguientes a su publicació
 Por tanto, ordeno a todos los ciudadanos cumplan y cooperen al cumplimiento de la presente Ley y a los Tribunales y Autoridades la hagan cumplir.
 
 Logroño, 25 de junio de 2004.‒El Presidente, Pedro Sanz Alonso.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- [**BOE-A-2021-11382**](../../../estatal/07_convivencia_bienestar_y_protocolos/L2_2021_igualdad_social_no_discriminacion_razon_identidad.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+

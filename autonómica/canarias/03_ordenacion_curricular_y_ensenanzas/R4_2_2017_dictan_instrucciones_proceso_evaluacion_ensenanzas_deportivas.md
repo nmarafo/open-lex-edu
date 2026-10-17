@@ -56,30 +56,6 @@ relaciones:
     disposiciones_destino:
     - D. Transitoria segunda
     - D. Transitoria tercera
-  - norma_id: norm-es-2007-19326
-    capitulo_origen: Capítulo VIII. del Título I desarrolla los aspectos fundamentales
-      de este tipo de enseñanzas,
-    articulos_destino:
-    - Art. 29
-  - norma_id: norm-es-2007-19326
-    capitulo_origen: Capítulo VIII. del Título I desarrolla los aspectos fundamentales
-      de este tipo de enseñanzas,
-    articulos_destino:
-    - Art. 14
-    disposiciones_destino:
-    - D. Transitoria segunda
-  - norma_id: norm-es-2002-4371
-    capitulo_origen: Capítulo VIII. del Título I desarrolla los aspectos fundamentales
-      de este tipo de enseñanzas,
-    articulos_destino:
-    - Art. 14
-    disposiciones_destino:
-    - D. Transitoria segunda
-  - norma_id: norm-es-2007-19326
-    capitulo_origen: Capítulo VIII. del Título I desarrolla los aspectos fundamentales
-      de este tipo de enseñanzas,
-    articulos_destino:
-    - Art. 13
   - norma_id: norm-can-d-135-2016
   - norma_id: norm-can-d-212-1991
   - norma_id: norm-can-d-81-2010
@@ -138,16 +114,6 @@ relaciones:
     articulos_destino:
     - Art. 3
     - Art. 11
-  - norma_id: norm-can-d-81-2010
-    capitulo_origen: Capítulo VIII. del Título I desarrolla los aspectos fundamentales
-      de este tipo de enseñanzas,
-    articulos_destino:
-    - Art. 49
-  - norma_id: norm-can-o-2013-10-09
-    capitulo_origen: Capítulo VIII. del Título I desarrolla los aspectos fundamentales
-      de este tipo de enseñanzas,
-    articulos_destino:
-    - Art. 49
   cita:
   - norma_id: norm-can-d-212-1991
     capitulo_origen: Capítulo VIII. del Título I desarrolla los aspectos fundamentales
@@ -167,7 +133,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-can-d-81-2010
   - norma_id: norm-can-o-2013-10-09
@@ -182,7 +147,6 @@ fundamentos_derecho:
 - norma_id: norm-can-d-212-1991
 - norma_id: norm-can-d-81-2010
 - norma_id: norm-can-o-2013-10-09
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2016-3229
 - norma_id: norm-es-2021-20113
@@ -194,21 +158,21 @@ fundamentos_derecho:
 
 ## Preámbulo
 
-Primero.- La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de la Calidad Educativa, en el artículo 3.2, integra las enseñanzas deportivas dentro de la oferta del sistema educativo, y en el
+Primero.- La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por la Ley Orgánica 8/2013, de 9 de diciembre, para la Mejora de la Calidad Educativa, en el artículo 3.2, integra las enseñanzas deportivas dentro de la oferta del sistema educativo, y en el
 
 ### Capítulo VIII. del Título I desarrolla los aspectos fundamentales de este tipo de enseñanzas,
 
 que forman parte de las enseñanzas de régimen especial.
-Segundo.- El [Real Decreto 1363/2007](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, por el que se establece la ordenación general de las enseñanzas deportivas de régimen especial, dedica su Capítulo IV a la evaluación, regulando los criterios generales para la evaluación del alumnado que cursa alguna de las modalidades o especialidades de las enseñanzas deportivas, y estableciendo, en su artículo 15, los documentos de evaluación y la regulación de su proceso. La Disposición transitoria segunda del mencionado texto normativo establece la vigencia de las enseñanzas deportivas en las modalidades de atletismo, baloncesto, balonmano, deportes de montaña y escalada, deportes de invierno y fútbol, esta blecidas al amparo del [Real Decreto 1913/1997](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre, que seguirán impartiéndose conforme a lo previsto en los reales decretos que crearon los respectivos títulos y enseñanzas mínimas hasta que se creen los nuevos títulos y enseñanzas, excepto en los aspectos que se detallan en la misma, en los que se seguirán los criterios que allí se determinan. Por su parte, la Disposición transitoria tercera, establece la vigencia, en tanto no se publique otra norma que la sustituya, de la Orden ECD/454/2002, de 22 de febrero, por la que se establecen los elementos básicos de los informes de evaluación de las enseñanzas que conducen a la obtención de titulaciones de técnicos deportivos reguladas por el [Real Decreto 1913/1997](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre, así como los requisitos formales derivados del proceso de evaluación que son necesarios para garantizar la movilidad de los alumnos.
+Segundo.- El [Real Decreto 1363/2007](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, por el que se establece la ordenación general de las enseñanzas deportivas de régimen especial, dedica su Capítulo IV a la evaluación, regulando los criterios generales para la evaluación del alumnado que cursa alguna de las modalidades o especialidades de las enseñanzas deportivas, y estableciendo, en su artículo 15, los documentos de evaluación y la regulación de su proceso. La Disposición transitoria segunda del mencionado texto normativo establece la vigencia de las enseñanzas deportivas en las modalidades de atletismo, baloncesto, balonmano, deportes de montaña y escalada, deportes de invierno y fútbol, esta blecidas al amparo del Real Decreto 1913/1997, de 19 de diciembre, que seguirán impartiéndose conforme a lo previsto en los reales decretos que crearon los respectivos títulos y enseñanzas mínimas hasta que se creen los nuevos títulos y enseñanzas, excepto en los aspectos que se detallan en la misma, en los que se seguirán los criterios que allí se determinan. Por su parte, la Disposición transitoria tercera, establece la vigencia, en tanto no se publique otra norma que la sustituya, de la Orden ECD/454/2002, de 22 de febrero, por la que se establecen los elementos básicos de los informes de evaluación de las enseñanzas que conducen a la obtención de titulaciones de técnicos deportivos reguladas por el Real Decreto 1913/1997, de 19 de diciembre, así como los requisitos formales derivados del proceso de evaluación que son necesarios para garantizar la movilidad de los alumnos.
 Tercero.- En el ámbito de la Comunidad Autónoma de Canarias se ha autorizado desde el año 2008 la impartición de las enseñanzas deportivas de régimen especial en distintas modalidades o especialidades, procediendo dictar instrucciones para el proceso de evaluación con el fin de que los centros dispongan de un instrumento que facilite la evaluación del proceso de aprendizaje, de acuerdo con lo objetivos curriculares de estas enseñanzas.
 
 FUNDAMENTOS DE DERECHO
 Primero.- La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (BOE nº 106, de 4 de mayo), en su redacción actual, en el artículo 3.6, que preceptúa que las enseñanzas deportivas tendrán la consideración de enseñanzas de régimen especial, y en su Capítulo VIII del Título I, que establece los principios generales de las enseñanzas deportivas así como las normas fundamentales sobre su organización.
 Segundo.- El [Real Decreto 1363/2007](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, por el que se establece la ordenación general de las enseñanzas deportivas de régimen especial (BOE nº 268, de 8 de noviembre), que regula en su Capítulo IV la evaluación.
 Tercero.- El [Decreto 81/2010](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md), de 8 de julio, por el que se aprueba el Reglamento Orgánico de los centros docentes públicos no universitarios de la Comunidad Autónoma de Canarias (BOC nº 143, de 22 de julio).
-Cuarto.- La [Orden de 9 de octubre de 2013](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md), por la que se desarrolla el [Decreto 81/2010](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md), de 8 de julio, por el que se aprueba el Reglamento Orgánico de los centros docentes públicos no universitarios de la Comunidad Autónoma de Canarias, en lo referente a su organización y funcionamiento (BOC nº 200, de 16 de octubre). En atención a lo anteriormente indicado, de conformidad con lo dispuesto en el artículo 11 l [Decreto.
+Cuarto.- La [Orden de 9 de octubre de 2013](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md), por la que se desarrolla el [Decreto 81/2010](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md), de 8 de julio, por el que se aprueba el Reglamento Orgánico de los centros docentes públicos no universitarios de la Comunidad Autónoma de Canarias, en lo referente a su organización y funcionamiento (BOC nº 200, de 16 de octubre). En atención a lo anteriormente indicado, de conformidad con lo dispuesto en el artículo 11 l Decreto.
 
-135/2016](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md), de 10 de octubre, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación y Universidades (BOC nº 203, de 19 de octubre); el Decreto 305/2015, de 30 de julio, de nombramiento del Director General de Formación Profesional y Educación de Adultos (BOC nº 149, de 3 de agosto), y el artículo 19 del [Decreto 212/1991](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md), de 11 de septiembre, de organización de los Departamentos de la Administración de la Comunidad Autónoma de Canarias (BOC nº 122, de 16 de septiembre),
+135/2016, de 10 de octubre, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación y Universidades (BOC nº 203, de 19 de octubre); el Decreto 305/2015, de 30 de julio, de nombramiento del Director General de Formación Profesional y Educación de Adultos (BOC nº 149, de 3 de agosto), y el artículo 19 del [Decreto 212/1991](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md), de 11 de septiembre, de organización de los Departamentos de la Administración de la Comunidad Autónoma de Canarias (BOC nº 122, de 16 de septiembre),
 RESUELVO:
 Dictar las instrucciones que se detallan a continuación relativas al proceso de evaluación en las enseñanzas deportivas de régimen especial en el ámbito de la Comunidad Autónoma de Canarias, y ordenar su publicación en el Boletín Oficial de Canarias para general conocimiento.
 
@@ -220,9 +184,9 @@ Dictar las instrucciones que se detallan a continuación relativas al proceso de
 
 #### Segunda. Aspectos generales de la evaluación.
 
-1. De acuerdo con los dispuesto en el artículo 13 l [Real.
+1. De acuerdo con los dispuesto en el artículo 13 l Real.
 
-Decreto 1363/2007](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, por el que se establece la ordenación general de las enseñanzas deportivas de
+Decreto 1363/2007, de 24 de octubre, por el que se establece la ordenación general de las enseñanzas deportivas de
 
 régimen especial, la evaluación del aprendizaje del alumnado será continua y se realizará por módulos de enseñanza deportiva. La evaluación tendrá un carácter eminentemente formativo y se realizará a lo largo de todo el proceso formativo del alumnado.
 
@@ -270,9 +234,9 @@ La tercera sesión de evaluación, que tendrá la consideración de evaluación 
 
 2. La formación práctica se realizará con carácter general una vez alcanzada la indicada evaluación positiva, en un solo periodo y de forma ininterrumpida, dentro del curso escolar, sin perjuicio de lo dispuesto en la instrucción cuarta, apartado 4.1, en relación al alumnado que, excepcionalmente, acceda al bloque común del ciclo final de grado medio sin haber superado la formación práctica del ciclo inicial. No obstante, teniendo en cuenta la temporalidad de ciertas actividades deportivas, la formación práctica se podrá organizar en periodos coincidentes con el desarrollo de la actividad deportiva propia del perfil profesional del título, siempre que se haya obtenido la evaluación positiva en los módulos a que se refiere el apartado 1 anterior.
 
-3. De conformidad con lo dispuesto en el artículo 11 l [Real.
+3. De conformidad con lo dispuesto en el artículo 11 l Real.
 
-Decreto 1363/2007](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, la formación práctica se desarrollará en centros deportivos o instituciones colaboradoras en situaciones reales de trabajo, previo concierto específico de colaboración para la formación en centro de trabajo suscrito con las entidades deportivas e instituciones colaboradoras. Dicha formación tiene carácter obligatorio en los ciclos de grado medio y de grado superior y se desarrollará aplicando las competencias profesionales y deportivas adquiridas en los centros educativos.
+Decreto 1363/2007, de 24 de octubre, la formación práctica se desarrollará en centros deportivos o instituciones colaboradoras en situaciones reales de trabajo, previo concierto específico de colaboración para la formación en centro de trabajo suscrito con las entidades deportivas e instituciones colaboradoras. Dicha formación tiene carácter obligatorio en los ciclos de grado medio y de grado superior y se desarrollará aplicando las competencias profesionales y deportivas adquiridas en los centros educativos.
 
 4. La evaluación, seguimiento y calificación de la formación práctica será realizada por el profesorado tutor del centro educativo, teniendo en cuenta los informes elaborados por el tutor o tutora designado por el centro profesional o deportivo.
 
@@ -291,9 +255,9 @@ d) Informe de evaluación del profesorado tutor del centro educativo.
 
 #### Sexta. Módulo de proyecto final.
 
-1. De conformidad con lo dispuesto en el artículo 12 l [Real.
+1. De conformidad con lo dispuesto en el artículo 12 l Real.
 
-Decreto 1363/2007](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, el módulo de proyecto final se presentará al finalizar el resto de los módulos comunes y específicos de enseñanza deportiva.
+Decreto 1363/2007, de 24 de octubre, el módulo de proyecto final se presentará al finalizar el resto de los módulos comunes y específicos de enseñanza deportiva.
 
 2. El alumnado presentará en la Secretaría del centro en el plazo de diez días contados desde la entrega de las calificaciones correspondientes a la segunda evaluación una propuesta sobre el contenido del proyecto final que se propone realizar, dirigida a la Dirección del centro. En los dos días siguientes a la conclusión del citado plazo, la Dirección del centro convocará al equipo docente, que valorará la aceptación de las propuestas de proyectos finales teniendo en cuenta su adecuación a alguno o algunos de los contenidos abordados en la formación y la posibilidad de realización efectiva del proyecto final en los plazos establecidos, y hará constar en acta si las propuestas de proyecto final son aceptadas o denegadas. El profesorado tutor notificará al alumnado el resultado de esta valoración a efectos de presentación del proyecto final o de una nueva propuesta.
 
@@ -310,7 +274,7 @@ La presentación y defensa del proyecto final ante el tribunal se realizará en 
 
 #### Séptima. Calificación de la evaluación.
 
-1. De conformidad con lo previsto en el artículo 14.1 del [Real Decreto 1363/2007](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, la calificación de los resultados de la evaluación de cada uno de los módulos que componen el ciclo se ajustará a la escala numérica de 1 a 10, sin decimales. Se considerarán positivas las calificaciones iguales o superiores a cinco y negativas las inferiores a cinco. El módulo de formación práctica será calificado en términos de "Apto" y "No Apto". En los ciclos de grado superior el módulo de proyecto final será calificado en términos de "Apto" o "No Apto", salvo en las modalidades y especialidades que se hayan establecido al amparo del [Real Decreto 1913/1997](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre, en las que, de acuerdo con la regulación contenida en los reales decretos que crearon los títulos y enseñanzas mínimas, y en aplicación de lo previsto en la Disposición transitoria segunda del [Real Decreto 1363/2007](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, será calificado siguiendo la escala numérica de uno a diez puntos, sin decimales, hasta que se implanten los nuevos títulos y enseñanzas. El requisito de acceso de carácter específico se calificará en su conjunto como "Apto" o "No Apto".
+1. De conformidad con lo previsto en el artículo 14.1 del [Real Decreto 1363/2007](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, la calificación de los resultados de la evaluación de cada uno de los módulos que componen el ciclo se ajustará a la escala numérica de 1 a 10, sin decimales. Se considerarán positivas las calificaciones iguales o superiores a cinco y negativas las inferiores a cinco. El módulo de formación práctica será calificado en términos de "Apto" y "No Apto". En los ciclos de grado superior el módulo de proyecto final será calificado en términos de "Apto" o "No Apto", salvo en las modalidades y especialidades que se hayan establecido al amparo del Real Decreto 1913/1997, de 19 de diciembre, en las que, de acuerdo con la regulación contenida en los reales decretos que crearon los títulos y enseñanzas mínimas, y en aplicación de lo previsto en la Disposición transitoria segunda del [Real Decreto 1363/2007](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, será calificado siguiendo la escala numérica de uno a diez puntos, sin decimales, hasta que se implanten los nuevos títulos y enseñanzas. El requisito de acceso de carácter específico se calificará en su conjunto como "Apto" o "No Apto".
 
 2. Para la superación de un ciclo de enseñanza deportiva se requerirá la evaluación positiva de todos los módulos que lo componen.
 
@@ -345,9 +309,9 @@ La solicitud de renuncia, dirigida a la Dirección del centro donde figure su ex
 
 #### Décima. Documentos de la evaluación.
 
-1. Conforme a lo dispuesto en el artículo 15 l [Real.
+1. Conforme a lo dispuesto en el artículo 15 l Real.
 
-Decreto 1363/2007](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, tienen la consideración de documentos de evaluación el expediente académico personal, las actas de evaluación, la certificación académica oficial y los informes de evaluación individualizados, teniendo carácter básico para la movilidad la certificación académica oficial y los informes de evaluación individualizados. La certificación académica oficial será fiel reflejo del expediente del alumno o alumna. Los documentos de evaluación se ajustarán a los modelos que establezca la Consejería competente en materia de educación generados por el sistema de gestión del que dispone.
+Decreto 1363/2007, de 24 de octubre, tienen la consideración de documentos de evaluación el expediente académico personal, las actas de evaluación, la certificación académica oficial y los informes de evaluación individualizados, teniendo carácter básico para la movilidad la certificación académica oficial y los informes de evaluación individualizados. La certificación académica oficial será fiel reflejo del expediente del alumno o alumna. Los documentos de evaluación se ajustarán a los modelos que establezca la Consejería competente en materia de educación generados por el sistema de gestión del que dispone.
 
 2. El alumnado que no supere en su totalidad las enseñanzas de cada uno de los ciclos de enseñanza deportiva recibirá un certificado académico oficial de los módulos superados que, además de los efectos académicos, tendrá, en su caso, el reconocimiento de las competencias profesionales adquiridas en relación con el Sistema Nacional de Cualificaciones y Formación Profesional.
 
@@ -367,55 +331,43 @@ Decreto 1363/2007](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
-- **Fundamentado en**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
-- **Fundamentado en**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
-- **Fundamentado en**: [**BOE-A-2002-4371**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md)
-- **Fundamentado en**: [**BOE-A-2007-19326**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **Decreto BOC 135/2016**
+- **Fundamentado en**: **Decreto BOC 212/1991**
+- **Fundamentado en**: **D81_2010 Reglamento Organico de Centros (ROC)**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**
+- **Fundamentado en**: **BOE-A-2002-4371**
+- **Fundamentado en**: **BOE-A-2007-19326**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
-- [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
-- [**BOE-A-2002-4371**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md)
-- [**BOE-A-2007-19326**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md)
-- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
-- [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **LO2_2006 Ley Organica de Educacion**
+- **D81_2010 Reglamento Organico de Centros (ROC)**
+- **O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**
+- **BOE-A-2002-4371**
+- **BOE-A-2007-19326**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
+- **Decreto BOC 135/2016**
+- **Decreto BOC 212/1991**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) (Título I, Capítulo VIII, Art. 3, Art. 11) desde *(Capítulo VIII. del Título I desarrolla los aspectos fundamentales de este tipo de enseñanzas,)*
-- **Desarrolla**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md) (Título I, Capítulo VIII, Art. 3, Art. 11) desde *(Capítulo VIII. del Título I desarrolla los aspectos fundamentales de este tipo de enseñanzas,)*
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título I, Capítulo VIII, Art. 3, Art. 11) desde *(Capítulo VIII. del Título I desarrolla los aspectos fundamentales de este tipo de enseñanzas,)*
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título I, Capítulo VIII, Art. 3, Art. 11) desde *(Capítulo VIII. del Título I desarrolla los aspectos fundamentales de este tipo de enseñanzas,)*
-- **Desarrolla**: [**BOE-A-2007-19326**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md) (Título I, Capítulo VIII, Art. 3, Art. 11) desde *(Capítulo VIII. del Título I desarrolla los aspectos fundamentales de este tipo de enseñanzas,)*
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título I, Capítulo VIII, Art. 3, Art. 11) desde *(Capítulo VIII. del Título I desarrolla los aspectos fundamentales de este tipo de enseñanzas,)*
-- **Desarrolla**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) (Art. 49) desde *(Capítulo VIII. del Título I desarrolla los aspectos fundamentales de este tipo de enseñanzas,)*
-- **Desarrolla**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md) (Art. 49) desde *(Capítulo VIII. del Título I desarrolla los aspectos fundamentales de este tipo de enseñanzas,)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 3)
-- **Modifica**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md) (Art. 3)
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 3)
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 3)
-- **Fundamentado en**: [**BOE-A-2007-19326**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md) (Capítulo IV, Art. 15, D. Transitoria segunda, D. Transitoria tercera) desde *(Capítulo VIII. del Título I desarrolla los aspectos fundamentales de este tipo de enseñanzas,)*
-- **Fundamentado en**: [**BOE-A-2002-4371**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md) (Capítulo IV, Art. 15, D. Transitoria segunda, D. Transitoria tercera) desde *(Capítulo VIII. del Título I desarrolla los aspectos fundamentales de este tipo de enseñanzas,)*
-- **Fundamentado en**: [**BOE-A-2007-19326**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md) (Art. 29) desde *(Capítulo VIII. del Título I desarrolla los aspectos fundamentales de este tipo de enseñanzas,)*
-- **Fundamentado en**: [**BOE-A-2007-19326**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md) (Art. 14, D. Transitoria segunda) desde *(Capítulo VIII. del Título I desarrolla los aspectos fundamentales de este tipo de enseñanzas,)*
-- **Fundamentado en**: [**BOE-A-2002-4371**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md) (Art. 14, D. Transitoria segunda) desde *(Capítulo VIII. del Título I desarrolla los aspectos fundamentales de este tipo de enseñanzas,)*
-- **Fundamentado en**: [**BOE-A-2007-19326**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md) (Art. 13) desde *(Capítulo VIII. del Título I desarrolla los aspectos fundamentales de este tipo de enseñanzas,)*
+### Relaciones Directas
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Fundamentado en**: [**BOE-A-2007-19326**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md)
+- **Fundamentado en**: [**BOE-A-2002-4371**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md)
 - **Fundamentado en**: [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
 - **Fundamentado en**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
 - **Fundamentado en**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
@@ -425,6 +377,34 @@ Decreto 1363/2007](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363
 - **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Cita a**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) (Art. 19) desde *(Capítulo VIII. del Título I desarrolla los aspectos fundamentales de este tipo de enseñanzas,)*
-- **Cita a**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 19) desde *(Capítulo VIII. del Título I desarrolla los aspectos fundamentales de este tipo de enseñanzas,)*
-- **Cita a**: [**BOE-A-2007-19326**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md) (Art. 12) desde *(Capítulo VIII. del Título I desarrolla los aspectos fundamentales de este tipo de enseñanzas,)*
+- **Desarrolla**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- **Desarrolla**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2007-19326**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- **Cita**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Cita**: [**BOE-A-2007-19326**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- **Articulos**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- **Articulos**: [**BOE-A-2002-4371**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md)
+- **Articulos**: [**BOE-A-2007-19326**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md)
+- **Articulos**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
+- **Articulos**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+
+### Fundamentos de Derecho
+- [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2007-19326**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md)
+- [**BOE-A-2002-4371**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

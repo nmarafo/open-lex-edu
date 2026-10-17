@@ -1,7 +1,10 @@
 ---
 id: norm-cyl-r28-5-2025
-codigo_sintetizado: R28_05_2025 Instrucciones organizacion y funcionamiento centros Castilla y Leon
-titulo: Resolución de 28 de mayo de 2025, de la Dirección General de Centros e Infraestructuras, por la que se dictan instrucciones para el inicio de curso y funcionamiento de los centros docentes sostenidos con fondos públicos de Castilla y León
+codigo_sintetizado: R28_05_2025 Instrucciones organizacion y funcionamiento centros
+  Castilla y Leon
+titulo: Resolución de 28 de mayo de 2025, de la Dirección General de Centros e Infraestructuras,
+  por la que se dictan instrucciones para el inicio de curso y funcionamiento de los
+  centros docentes sostenidos con fondos públicos de Castilla y León
 jurisdiccion: Castilla y León
 ambito: Autonómico
 organo_emisor: Dirección General de Centros e Infraestructuras
@@ -27,17 +30,19 @@ tags:
 relaciones:
   fundamentado_en:
   - norma_id: norm-cyl-d-14-2022
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-cyl-d-14-2022
 ---
-
 # Resolución de 28 de mayo de 2025, de la Dirección General de Centros e Infraestructuras, por la que se dictan instrucciones para el inicio de curso y funcionamiento de los centros docentes sostenidos con fondos públicos de Castilla y León
 
 ## Preámbulo
 
 El Estatuto de Autonomía de Castilla y León atribuye a la Comunidad Autónoma competencias plenas de desarrollo legislativo y ejecución de la enseñanza en toda su extensión, niveles, grados y modalidades, en el marco del artículo 27 de la Constitución y de las normas básicas estatales.
 
-El Decreto 14/2022, de 5 de mayo, por el que se establece la estructura orgánica de la Consejería de Educación, atribuye a la Dirección General de Centros e Infraestructuras la competencia para ordenar el funcionamiento general y los aspectos temporales y organizativos de los centros escolares sostenidos con fondos públicos.
+El [Decreto 14/2022](../01_marco_normativo_general_y_organico/D14_2022_estructura_organica_consejeria_educacion.md), de 5 de mayo, por el que se establece la estructura orgánica de la Consejería de Educación, atribuye a la Dirección General de Centros e Infraestructuras la competencia para ordenar el funcionamiento general y los aspectos temporales y organizativos de los centros escolares sostenidos con fondos públicos.
 
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE), y los Decretos 37/2022, 38/2022, 39/2022 y 40/2022, de ordenación curricular en Castilla y León, exigen fijar las directrices de coordinación para el inicio de cada curso académico, regulando la jornada, la elaboración de la Programación General Anual y la custodia de los expedientes del alumnado.
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE), y los Decretos 37/2022, 38/2022, 39/2022 y 40/2022, de ordenación curricular en Castilla y León, exigen fijar las directrices de coordinación para el inicio de cada curso académico, regulando la jornada, la elaboración de la Programación General Anual y la custodia de los expedientes del alumnado.
 
 Por cuanto antecede, esta Dirección General resuelve:
 
@@ -79,3 +84,15 @@ Las Áreas de Inspección Educativa de las Direcciones Provinciales supervisará
 ## Disposición final única. Efectos
 
 La presente resolución surtirá efectos a partir del día siguiente al de su publicación en el Boletín Oficial de Castilla y León (BOCYL).
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**D14_2022 Estructura Organica Consejeria Educacion**](../01_marco_normativo_general_y_organico/D14_2022_estructura_organica_consejeria_educacion.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D14_2022 Estructura Organica Consejeria Educacion**](../01_marco_normativo_general_y_organico/D14_2022_estructura_organica_consejeria_educacion.md)
+

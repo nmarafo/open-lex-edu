@@ -41,103 +41,30 @@ relaciones:
     disposiciones_destino:
     - D. Adicional quinta
     - D. Derogatoria única
-  - norma_id: norm-es-c-1978
-    titulo_destino: Título PRELIMINAR
-    capitulo_destino: Capítulo III
-    articulos_destino:
-    - Art. 31
-    - Art. 135
-    - Art. 7
-    - Art. 2
-    - Art. 14
-    - Art. 138
-    disposiciones_destino:
-    - D. Adicional quinta
-    - D. Derogatoria única
   cita:
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 2
   - norma_id: norm-es-l-19-2013
     titulo_origen: Título Preliminar
     capitulo_origen: Capítulo II. De los órganos de las Administraciones Públicas.
     seccion_origen: Sección 1. ª De los órganos administrativos
     articulos_origen:
     - Art. 6
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. De los órganos de las Administraciones Públicas.
-    seccion_origen: Sección 3. ª Órganos colegiados de las distintas administraciones
-      públicas
-    articulos_origen:
-    - Art. 16
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. De los órganos de las Administraciones Públicas.
-    seccion_origen: Sección 3. ª Órganos colegiados de las distintas administraciones
-      públicas
-    articulos_origen:
-    - Art. 17
-    articulos_destino:
-    - Art. 15
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. De los órganos de las Administraciones Públicas.
-    seccion_origen: Sección 3. ª Órganos colegiados de las distintas administraciones
-      públicas
-    articulos_origen:
-    - Art. 20
   - norma_id: norm-es-1985-5392
     titulo_origen: Título Preliminar
     capitulo_origen: Capítulo III. Principios de la potestad sancionadora.
     articulos_origen:
     - Art. 27
     titulo_destino: Título XI
-  - norma_id: norm-es-1985-5392
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo VI. De los convenios.
-    articulos_origen:
-    - Art. 48
   - norma_id: norm-es-rdl-5-2015
     titulo_origen: Título I
     capitulo_origen: Capítulo II. Los Ministerios y su estructura interna.
     articulos_origen:
     - Art. 63
-  - norma_id: norm-es-rdleg-5-2015
-    titulo_origen: Título I
-    capitulo_origen: Capítulo II. Los Ministerios y su estructura interna.
-    articulos_origen:
-    - Art. 63
-  - norma_id: norm-es-rdl-5-2015
-    titulo_origen: Título I
-    capitulo_origen: Capítulo II. Los Ministerios y su estructura interna.
-    articulos_origen:
-    - Art. 66
-  - norma_id: norm-es-rdleg-5-2015
-    titulo_origen: Título I
-    capitulo_origen: Capítulo II. Los Ministerios y su estructura interna.
-    articulos_origen:
-    - Art. 66
   - norma_id: norm-es-l-9-2017
     titulo_origen: Título II
     capitulo_origen: Capítulo II. Organización y funcionamiento del sector público
       institucional estatal.
     articulos_origen:
     - Art. 86
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    capitulo_origen: Capítulo III. De los organismos públicos estatales.
-    seccion_origen: Sección 4. ª Agencias estatales
-    articulos_origen:
-    - Art. 108 ter
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    capitulo_origen: Capítulo III. De los organismos públicos estatales.
-    seccion_origen: Sección 4. ª Agencias estatales
-    articulos_origen:
-    - Art. 108 quater
   - norma_id: norm-es-rdl-2-2015
     titulo_origen: Título II
     capitulo_origen: Capítulo III. De los organismos públicos estatales.
@@ -149,52 +76,6 @@ relaciones:
     capitulo_origen: Capítulo VI. De los consorcios.
     articulos_origen:
     - Art. 119
-  - norma_id: norm-es-1985-5392
-    titulo_origen: Título II
-    capitulo_origen: Capítulo VI. De los consorcios.
-    articulos_origen:
-    - Art. 119
-  - norma_id: norm-es-1985-5392
-    titulo_origen: Título II
-    capitulo_origen: Capítulo VI. De los consorcios.
-    articulos_origen:
-    - Art. 125
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    capitulo_origen: Capítulo VII. De las fundaciones del sector público estatal.
-    articulos_origen:
-    - Art. 128
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título III
-    capitulo_origen: Capítulo III. Relaciones de cooperación.
-    seccion_origen: Sección 2. ª Técnicas orgánicas de cooperación
-    articulos_origen:
-    - Art. 147
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título III
-    capitulo_origen: Capítulo IV. Relaciones electrónicas entre las Administraciones.
-    articulos_origen:
-    - D. Final tercera. Modificación de la Ley 50/1997, de 27 de noviembre, del.
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título III
-    capitulo_origen: Capítulo IV. Relaciones electrónicas entre las Administraciones.
-    articulos_origen:
-    - Art. 23
-    articulos_destino:
-    - Art. 82
-    - Art. 86
-  - norma_id: norm-es-l-19-2013
-    titulo_origen: Título III
-    capitulo_origen: Capítulo IV. Relaciones electrónicas entre las Administraciones.
-    articulos_origen:
-    - Art. 26
-    articulos_destino:
-    - Art. 7
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título III
-    capitulo_origen: Capítulo IV. Relaciones electrónicas entre las Administraciones.
-    articulos_origen:
-    - Art. 29
   fundamentado_en:
   - norma_id: norm-es-1985-5392
     titulo_origen: Título Preliminar
@@ -202,35 +83,6 @@ relaciones:
     articulos_origen:
     - Art. 25
     titulo_destino: Título XI
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    capitulo_origen: Capítulo V. De las sociedades mercantiles estatales.
-    articulos_origen:
-    - Art. 116
-    articulos_destino:
-    - Art. 166
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título III
-    capitulo_origen: Capítulo I. Principios generales de las relaciones interadministrativas.
-    articulos_origen:
-    - Art. 140
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título III
-    capitulo_origen: Capítulo III. Relaciones de cooperación.
-    seccion_origen: Sección 2. ª Técnicas orgánicas de cooperación
-    articulos_origen:
-    - Art. 149
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título III
-    capitulo_origen: Capítulo III. del Título II de la Ley de Régimen Jurídico del
-      Sector Público.
-    articulos_origen:
-    - D. Final novena. Modificación del Texto Refundido de la Ley de Contratos del.
-    articulos_destino:
-    - Art. 3
-    - Art. 61 bis
-    - Art. 22
-    - Art. 42
   - norma_id: norm-es-l-53-1984
     titulo_origen: Título III
     capitulo_origen: Capítulo III. del Título II de la Ley de Régimen Jurídico del
@@ -245,14 +97,6 @@ relaciones:
       Sector Público.
     articulos_origen:
     - Art. 271 ter
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título III
-    capitulo_origen: Capítulo III. del Título II de la Ley de Régimen Jurídico del
-      Sector Público.
-    articulos_origen:
-    - D. Final decimocuarta. Título competencial.
-    articulos_destino:
-    - Art. 149
   - norma_id: norm-es-1999-23750
   - norma_id: norm-es-2000-544
   - norma_id: norm-es-2013-13756
@@ -260,19 +104,6 @@ relaciones:
   - norma_id: norm-es-l-19-2013
   - norma_id: norm-es-l-39-2015
   modifica:
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    capitulo_origen: Capítulo VI. De los consorcios.
-    articulos_origen:
-    - Art. 122
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título III
-    capitulo_origen: Capítulo IV. Relaciones electrónicas entre las Administraciones.
-    articulos_origen:
-    - D. Final tercera. Modificación de la Ley 50/1997, de 27 de noviembre, del.
-    articulos_destino:
-    - Art. 94
-    - Art. 96
   - norma_id: norm-es-l-39-2015
     titulo_origen: Título III
     capitulo_origen: Capítulo IV. Relaciones electrónicas entre las Administraciones.
@@ -281,15 +112,6 @@ relaciones:
     titulo_destino: Título V
     articulos_destino:
     - Art. 22
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título III
-    capitulo_origen: Capítulo III. del Título II de la Ley de Régimen Jurídico del
-      Sector Público.
-    articulos_origen:
-    - D. Final octava. Modificación de la Ley 47/2003, de 26 de noviembre, General.
-    articulos_destino:
-    - Art. 72
-    - Art. 3
   - norma_id: norm-es-2000-544
     titulo_origen: Título III
     capitulo_origen: Capítulo III. del Título II de la Ley de Régimen Jurídico del
@@ -349,18 +171,9 @@ relaciones:
   - norma_id: norm-es-lo-8-2021
   - norma_id: norm-es-rd-659-2023
   - norma_id: norm-es-rdl-5-2015
-  - norma_id: norm-can-r-calendario-escolar-2025-2026
-  - norma_id: norm-mad-d29-2013
-  - norma_id: norm-and-d-285-2023
-  - norma_id: norm-mad-d-149-2000
-  - norma_id: norm-mad-o-190-2023
-  - norma_id: norm-mad-o-1312-2021
-  - norma_id: norm-mad-l-2-2010
-  - norma_id: norm-mad-o-6116-2025
   fundamentos_derecho:
   - norma_id: norm-es-ce-1978
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-2000-544
   - norma_id: norm-es-l-19-2013
   - norma_id: norm-es-l-53-1984
@@ -369,7 +182,6 @@ relaciones:
   - norma_id: norm-es-2013-13756
   - norma_id: norm-es-2013-12632
 fundamentos_derecho:
-- norma_id: norm-and-l2-2014-no-discriminacion-identidad-genero-transexuales-andalucia
 - norma_id: norm-es-l-19-2013
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-53-1984
@@ -394,7 +206,7 @@ La Ley comienza estableciendo, en sus disposiciones generales, los principios de
 **III**
 En relación con la Administración del Estado, el Título primero parte de la regulación contenida en la Ley 6/1997, de 14 de abril, aplicando ciertas mejoras que el tiempo ha revelado necesarias. Se establecen los órganos superiores y directivos propios de la estructura ministerial y también en el ámbito de la Administración periférica y en el exterior. En el caso de los organismos públicos, serán sus estatutos los que establezcan sus órganos directivos. La Ley regula los Ministerios y su organización interna, sobre la base de los siguientes órganos: Ministros, Secretarios de Estado, Subsecretarios, Secretarios Generales, Secretarios Generales Técnicos, Directores Generales y Subdirectores Generales. Se integran en esta Ley funciones de los Ministros que, hasta ahora, estaban dispersas en otras normas o que eran inherentes al ejercicio de ciertas funciones, como celebrar en el ámbito de su competencia, contratos y convenios; autorizar las modificaciones presupuestarias; decidir la representación del Ministerio en los órganos colegiados o grupos de trabajo; rendir la cuenta del departamento ante el Tribunal de Cuentas; y resolver los recursos administrativos presentados ante los órganos superiores y directivos del Departamento. La Ley reordena parcialmente las competencias entre los órganos superiores, Ministros y Secretarios de Estado, y directivos, Subsecretarios, Secretarios Generales, Secretarios Generales Técnicos y Directores Generales de los Ministerios, atribuyendo a ciertos órganos como propias algunas funciones que hasta ahora habitualmente se delegaban en ellos. Y con el objeto de posibilitar las medidas de mejora de gestión propuestas en el Informe CORA, se atribuye a los Subsecretarios una nueva competencia: la de adoptar e impulsar las medidas tendentes a la gestión centralizada de recursos y medios materiales en el ámbito de su Departamento. Se atribuyen también expresamente a la Subsecretaría del Ministerio de la Presidencia, en coordinación con la Secretaría General de la Presidencia del Gobierno, las competencias propias de los servicios comunes de los Departamentos en relación con el área de la Presidencia del Gobierno. Debe recordarse que, al tratarse de un ámbito ajeno a la estructura del propio departamento ministerial, esta atribución excede del real decreto en que se fije la estructura orgánica de aquél. Con el objeto de evitar la proliferación de centros encargados de la prestación de servicios administrativos en cada ente o unidad, y facilitar que los mismos se provean por órganos especializados en el ámbito del Ministerio o de forma centralizada para toda la Administración, se prevé la posibilidad de que la organización y gestión de los servicios comunes de los Ministerios y entidades dependientes pueda ser coordinada por el Ministerio de Hacienda y Administraciones Públicas u otro organismo público; o bien por la Subsecretaría de cada departamento.
 **IV**
-Sobre la base de la regulación de la Administración Periférica contenida en la Ley 6/1997, la Ley regula los órganos de la Administración General del Estado de carácter territorial, los Delegados y Subdelegados del Gobierno. Como principales novedades respecto a la regulación hasta ahora vigente, destacan las siguientes cuestiones. En cuanto a los Delegados del Gobierno, se refuerza su papel político e institucional, se les define como órganos directivos, y se dispone que su nombramiento atenderá a criterios de competencia profesional y experiencia, siendo de aplicación al desempeño de sus funciones lo establecido en el Título II de la [Ley 19/2013](./L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md), de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno. Se mejora la regulación de su suplencia, vacante o enfermedad, correspondiendo al Subdelegado del Gobierno que el Delegado designe. En caso de no haber realizado formalmente la designación, y cuando se trate de una Comunidad uniprovincial que carezca de Subdelegado, la suplencia recaerá sobre el Secretario General. Las competencias de los Delegados del Gobierno, que hasta ahora eran recogidas en diversos preceptos, pasan a estar reguladas en un único artículo, sistematizándolas en cinco categorías: competencias de dirección y coordinación; de información de la acción del Gobierno y a los ciudadanos; de coordinación y colaboración con otras Administraciones Públicas; competencias relativas al control de legalidad; y competencias relacionadas con el desarrollo de las políticas públicas. Se recoge expresamente en la Ley la competencia atribuida a los Delegados del Gobierno en la Ley 33/2003, de 3 de noviembre, de Patrimonio de las Administraciones Públicas, referente a la coordinación de los usos de los edificios de la Administración General del Estado en su ámbito de actuación, de acuerdo con las directrices establecidas por el Ministerio de Hacienda y Administraciones Públicas y la Dirección General de Patrimonio del Estado. Respecto de los Subdelegados del Gobierno, se concretan los requisitos de titulación para ser nombrado Subdelegado del Gobierno, de tal manera que ahora se indica el subgrupo funcionarial al que debe pertenecer. En cuanto a las competencias de los Subdelegados del Gobierno, y como novedad más relevante, se le atribuye la de coordinar la utilización de los medios materiales y, en particular, de los edificios administrativos en el ámbito de su provincia. Se recoge legalmente la existencia de un órgano que se ha revelado como fundamental en la gestión de las Delegaciones y Subdelegaciones, la Secretaría General, encargada de la llevanza de los servicios comunes y de la que dependerán las áreas funcionales. También se establece a nivel legal que la asistencia jurídica y el control financiero de las Delegaciones y Subdelegaciones del Gobierno serán ejercidos por la Abogacía del Estado y por la Intervención General de la Administración del Estado, respectivamente, cuestión anteriormente regulada por normativa reglamentaria. La Ley también prevé expresamente la existencia de la Comisión Interministerial de Coordinación de la Administración Periférica del Estado, cuyas atribuciones, composición y funcionamiento serán objeto de regulación reglamentaria. Por lo que se refiere a la Administración General del Estado en el exterior, se efectúa una remisión a la [Ley 2/2014](../../autonómica/andalucía/07_convivencia_bienestar_y_protocolos/L2_2014_no_discriminacion_identidad_genero_transexuales_andalucia.md), de 25 de marzo, de la Acción y del Servicio Exterior del Estado, y a su normativa de desarrollo, declarándose la aplicación supletoria de la presente Ley.
+Sobre la base de la regulación de la Administración Periférica contenida en la Ley 6/1997, la Ley regula los órganos de la Administración General del Estado de carácter territorial, los Delegados y Subdelegados del Gobierno. Como principales novedades respecto a la regulación hasta ahora vigente, destacan las siguientes cuestiones. En cuanto a los Delegados del Gobierno, se refuerza su papel político e institucional, se les define como órganos directivos, y se dispone que su nombramiento atenderá a criterios de competencia profesional y experiencia, siendo de aplicación al desempeño de sus funciones lo establecido en el Título II de la [Ley 19/2013](./L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md), de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno. Se mejora la regulación de su suplencia, vacante o enfermedad, correspondiendo al Subdelegado del Gobierno que el Delegado designe. En caso de no haber realizado formalmente la designación, y cuando se trate de una Comunidad uniprovincial que carezca de Subdelegado, la suplencia recaerá sobre el Secretario General. Las competencias de los Delegados del Gobierno, que hasta ahora eran recogidas en diversos preceptos, pasan a estar reguladas en un único artículo, sistematizándolas en cinco categorías: competencias de dirección y coordinación; de información de la acción del Gobierno y a los ciudadanos; de coordinación y colaboración con otras Administraciones Públicas; competencias relativas al control de legalidad; y competencias relacionadas con el desarrollo de las políticas públicas. Se recoge expresamente en la Ley la competencia atribuida a los Delegados del Gobierno en la Ley 33/2003, de 3 de noviembre, de Patrimonio de las Administraciones Públicas, referente a la coordinación de los usos de los edificios de la Administración General del Estado en su ámbito de actuación, de acuerdo con las directrices establecidas por el Ministerio de Hacienda y Administraciones Públicas y la Dirección General de Patrimonio del Estado. Respecto de los Subdelegados del Gobierno, se concretan los requisitos de titulación para ser nombrado Subdelegado del Gobierno, de tal manera que ahora se indica el subgrupo funcionarial al que debe pertenecer. En cuanto a las competencias de los Subdelegados del Gobierno, y como novedad más relevante, se le atribuye la de coordinar la utilización de los medios materiales y, en particular, de los edificios administrativos en el ámbito de su provincia. Se recoge legalmente la existencia de un órgano que se ha revelado como fundamental en la gestión de las Delegaciones y Subdelegaciones, la Secretaría General, encargada de la llevanza de los servicios comunes y de la que dependerán las áreas funcionales. También se establece a nivel legal que la asistencia jurídica y el control financiero de las Delegaciones y Subdelegaciones del Gobierno serán ejercidos por la Abogacía del Estado y por la Intervención General de la Administración del Estado, respectivamente, cuestión anteriormente regulada por normativa reglamentaria. La Ley también prevé expresamente la existencia de la Comisión Interministerial de Coordinación de la Administración Periférica del Estado, cuyas atribuciones, composición y funcionamiento serán objeto de regulación reglamentaria. Por lo que se refiere a la Administración General del Estado en el exterior, se efectúa una remisión a la Ley 2/2014, de 25 de marzo, de la Acción y del Servicio Exterior del Estado, y a su normativa de desarrollo, declarándose la aplicación supletoria de la presente Ley.
 **V**
 En el ámbito de la denominada Administración institucional, la Ley culmina y hace efectivas las conclusiones alcanzadas en este ámbito por la CORA y que son reflejo de la necesidad de dar cumplimiento a lo previsto en el mencionado artículo 31.2 de la Constitución, que ordena que el gasto público realice una asignación equitativa de los recursos públicos, y que su programación y ejecución respondan a los criterios de eficiencia y economía. De forma congruente con este mandato, el artículo 135 de la Constitución establece que todas las Administraciones Públicas adecuarán sus actuaciones al principio de estabilidad presupuestaria. La permanente necesidad de adaptación de la Administración Institucional se aprecia con el mero análisis de la regulación jurídica de los entes que la componen. Un panorama en el que se han aprobado de forma sucesiva diferentes leyes que desde distintas perspectivas han diseñado el marco normativo de los entes auxiliares de que el Estado dispone. En primer lugar, la regulación jurídica fundamental de los diferentes tipos de entes y organismos públicos dependientes del Estado está prevista en la Ley 6/1997, de 14 de abril, que diferencia tres tipos de entidades: Organismos Autónomos, Entidades Públicas Empresariales y Agencias Estatales, categoría que se añadió con posterioridad. Cada uno de estos organismos públicos cuenta con una normativa reguladora específica, que normalmente consta de una referencia en la ley de creación y de un desarrollo reglamentario posterior dictado al aprobar los correspondientes estatutos. No obstante, el marco aparentemente general es cuestionado por la previsión establecida en la disposición adicional décima de la Ley, 6/1997, de 14 de abril, que excluye de su aplicación a determinados entes que cuentan con previsiones legales propias, por lo que la Ley se les aplica de forma sólo supletoria. Esta excepción pone de relieve el principal obstáculo en la clarificación normativa de estos entes, que no es otro que el desplazamiento del derecho común en beneficio de un derecho especial normalmente vinculado a una percepción propia de un sector de actividad, social o corporativo, que a través de la legislación específica logra dotarse de un marco jurídico más sensible a sus necesidades. Con posterioridad a la Ley 6/1997, de 14 de abril, la descentralización funcional del Estado recuperó rápidamente su tendencia a la diversidad. En primer lugar, por la aprobación de la Ley 50/2002, de 26 de diciembre, de Fundaciones. En ella se diseña el régimen aplicable a las fundaciones constituidas mayoritariamente por entidades del sector público estatal, aplicando la técnica fundacional al ámbito de la gestión pública. Desde otra perspectiva, basada en el análisis de la actividad que realizan los diferentes entes, el ordenamiento vigente ha regulado en la Ley 47/2003, de 26 de noviembre, General Presupuestaria, la totalidad del denominado «sector público estatal», que está formado por tres sectores: Primero, el Sector Público administrativo, que está constituido por la Administración General del Estado; los organismos autónomos dependientes de la Administración General del Estado; las entidades gestoras, servicios comunes y las mutuas colaboradoras con la Seguridad Social en su función pública de colaboración en la gestión de la Seguridad Social; los órganos con dotación diferenciada en los Presupuestos Generales del Estado que, careciendo de personalidad jurídica, no están integrados en la Administración General del Estado pero forman parte del sector público estatal; las entidades estatales de derecho público y los consorcios, cuando sus actos estén sujetos directa o indirectamente al poder de decisión de un órgano del Estado, su actividad principal no consista en la producción en régimen de mercado de bienes y servicios y no se financien mayoritariamente con ingresos comerciales. Segundo, el Sector Público empresarial, que está constituido por las entidades públicas empresariales, dependientes de la Administración General del Estado, o de cualesquiera otros organismos públicos vinculados o dependientes de ella; las sociedades mercantiles estatales, definidas en la Ley 33/2003, de 3 de noviembre, de Patrimonio de las Administraciones Públicas; y las Entidades estatales de derecho público distintas de las comprendidas en el Sector Público administrativo y los consorcios no incluidos en él. Tercero, el Sector Público fundacional, constituido por las fundaciones del sector público estatal, definidas en la Ley 50/2002, de 26 de diciembre. El siguiente hito normativo fue la Ley 33/2003, de 3 de noviembre, que regula el denominado «patrimonio empresarial de la Administración General del Estado», formado por las entidades públicas empresariales, a las que se refiere el Capítulo III del Título III de la Ley 6/1997, de 14 de abril, las entidades de Derecho público cuyos ingresos provengan, al menos en un 50 por 100, de operaciones realizadas en el mercado; y las sociedades mercantiles estatales. La preocupación por la idoneidad de los entes públicos y la voluntad de abordar su reforma condujo a la aprobación de la Ley 28/2006, de 18 de julio, de Agencias Estatales para la Mejora de los Servicios Públicos, mediante la que se creó este nuevo tipo de ente. El objetivo prioritario de esta Ley fue establecer mecanismos de responsabilidad en la dirección y gestión de los nuevos organismos públicos, vinculando el sistema retributivo al logro de sus objetivos y reconociendo un mayor margen de discrecionalidad en la gestión presupuestaria. La Ley autorizó la creación de 12 Agencias, si bien hasta el momento sólo se han constituido 7 de ellas, y la Agencia Española de Medicamentos y Productos Sanitarios, autorizada en otra Ley. El objetivo de la reforma fue instaurar la Agencia como nuevo modelo de ente público, pero nació ya con una eficacia limitada. La disposición adicional quinta de la Ley autorizaba al Gobierno para transformar en Agencia los Organismos Públicos cuyos objetivos y actividades se ajustasen a su naturaleza, lo que implicaba el reconocimiento de la existencia de entidades que, por no cumplir este requisito, no precisarían transformación, y que permanecerían en su condición de Organismos Autónomos, Entidades Públicas Empresariales o entes con estatuto especial. Y, sin embargo, la disposición adicional séptima ordenaba atribuir el estatuto a todos los organismos públicos de futura creación «con carácter general». Por todo ello, no puede decirse que los objetivos de la Ley se hayan alcanzado, incluso después de más de seis años de vigencia, porque su desarrollo posterior ha sido muy limitado, y porque las medidas de control de gasto público han neutralizado la pretensión de dotar a las agencias de mayor autonomía financiera. Otras normas se han referido con mayor o menor amplitud, al ámbito y categoría del sector público. Es el caso de la Ley 30/2007, de 30 de octubre, de Contratos del Sector Público, que diferencia entre el «Sector Público» y las «Administraciones Públicas», introduciendo el concepto de «poderes adjudicadores». Distinción igualmente recogida en el posterior Real Decreto Legislativo 3/2011, de 14 de noviembre, por el que se aprueba el texto refundido de la Ley de Contratos del Sector Público. La Ley 2/2011, de 4 de marzo, de Economía Sostenible, llevó a cabo una regulación propia y especial para los seis organismos reguladores existentes en esos momentos, con especial atención a garantizar su independencia respecto de los agentes del mercado. Posteriormente la Ley 3/2013, de 4 de junio, de creación de la Comisión Nacional de los Mercados y la Competencia integró en esta supervisión hasta siete preexistentes. Incluso nos encontramos con que la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera, para evitar dudas interpretativas, se remite a la definición del «sector público» «en el ámbito comunitario». El proyecto de reforma administrativa puesto en marcha aborda la situación de los entes instrumentales en dos direcciones: medidas concretas de racionalización del sector público estatal, fundacional y empresarial, que se han materializado en sucesivos Acuerdos de Consejo de Ministros, y en otras disposiciones; y la reforma del ordenamiento aplicable a los mismos, que se materializa en la presente Ley, y de la que ya se habían dado pasos en la reciente Ley 15/2014, de 16 de septiembre, de racionalización del Sector Público y otras medidas de reforma administrativa, que modificó el régimen jurídico de los consorcios. Teniendo en cuenta todos estos antecedentes, la Ley establece, en primer lugar, dos normas básicas para todas las Administraciones Públicas. Por un lado, la obligatoriedad de inscribir la creación, transformación o extinción de cualquier entidad integrante del sector público institucional en el nuevo Inventario de Entidades del Sector Público Estatal, Autonómico y Local. Esta inscripción será requisito necesario para obtener el número de identificación fiscal definitivo de la Agencia Estatal de Administración Tributaria. Este Registro permitirá contar con información completa, fiable y pública del número y los tipos de organismos públicos y entidades existentes en cada momento. Y por otro lado, se obliga a todas las Administraciones a disponer de un sistema de supervisión continua de sus entidades dependientes, que conlleve la formulación periódica de propuestas de transformación, mantenimiento o extinción. Ya en el ámbito de la Administración General del Estado, se establece una nueva clasificación del sector público estatal para los organismos y entidades que se creen a partir de la entrada en vigor de la Ley, más clara, ordenada y simple, pues quedan reducidos a los siguientes tipos: organismos públicos, que incluyen los organismos autónomos y las entidades públicas empresariales; autoridades administrativas independientes, sociedades mercantiles estatales, consorcios, fundaciones del sector público y fondos sin personalidad jurídica. La meta es la de sistematizar el régimen hasta ahora vigente en el ámbito estatal y mejorarlo siguiendo las pautas que se explican a continuación. En primer lugar, preservando los aspectos positivos de la regulación de los distintos tipos de entes, de modo que se favorezca la programación de objetivos, el control de eficacia de los entes públicos y el mantenimiento de los estrictamente necesarios para la realización de las funciones legalmente encomendadas al sector público. En segundo lugar, suprimiendo las especialidades que, sin mucha justificación, propiciaban la excepción de la aplicación de controles administrativos que deben existir en toda actuación pública, en lo que ha venido en denominarse la «huida del derecho administrativo». La flexibilidad en la gestión ha de ser compatible con los mecanismos de control de la gestión de fondos públicos. Y, en tercer lugar, dedicando suficiente atención a la supervisión de los entes públicos y a su transformación y extinción, materias éstas que, por poco frecuentes, no habían demandado un régimen detallado en el pasado. Con ello se resuelve una de las principales carencias de la Ley de Agencias: la ausencia de una verdadera evaluación externa a la entidad, que permita juzgar si sigue siendo la forma más eficiente y eficaz posible de cumplir los objetivos que persiguió su creación y que proponga alternativas en caso de que no sea así. De este modo, se establecen dos tipos de controles de las entidades integrantes del sector público estatal. Una supervisión continua, desde su creación hasta su extinción, a cargo del Ministerio de Hacienda y Administraciones Públicas que vigilará la concurrencia de los requisitos previstos en esta Ley. Un control de eficacia, centrado en el cumplimiento de los objetivos propios de la actividad de la entidad, que será ejercido anualmente por el Departamento al que esté adscrita la entidad u organismo público, sin perjuicio del control de la gestión económico financiera que se ejerza por la Intervención General de la Administración del Estado. Este sistema, que sigue las mejores prácticas del derecho comparado, permitirá evaluar de forma continua la pervivencia de las razones que justificaron la creación de cada entidad y su sostenibilidad futura. Así se evitará tener que reiterar en el futuro el exhaustivo análisis que tuvo que ejecutar la CORA para identificar las entidades innecesarias o redundantes y que están en proceso de extinción. Se incorpora al contenido de la Ley la regulación de los medios propios y servicios técnicos de la Administración, de acuerdo con lo que en la actualidad se establece en la normativa de contratos del sector público. Como novedad, la creación de un medio propio o su declaración como tal deberá ir precedida de una justificación, por medio de una memoria de la intervención general, de que la entidad resulta sostenible y eficaz, de acuerdo con los criterios de rentabilidad económica, y que resulta una opción más eficiente que la contratación pública para disponer del servicio o suministro cuya provisión le corresponda, o que concurren otras razones excepcionales que justifican su existencia, como la seguridad pública o la urgencia en la necesidad del servicio. Asimismo, estas entidades deberán estar identificadas a través de un acrónimo «MP», para mayor seguridad jurídica. Estos requisitos se aplicarán tanto a los medios propios que se creen en el futuro como a los ya existentes, estableciéndose un plazo de seis meses para su adaptación. Bajo la denominación de «organismos públicos», la Ley regula los organismos autónomos y las entidades públicas empresariales del sector público estatal. Los organismos públicos se definen como aquéllos dependientes o vinculados a la Administración General del Estado, bien directamente, bien a través de otro organismo público, cuyas características justifican su organización en régimen de descentralización funcional o de independencia, y que son creados para la realización de actividades administrativas, sean de fomento, prestación, gestión de servicios públicos o producción de bienes de interés público susceptibles de contraprestación, así como actividades de contenido económico reservadas a las Administraciones Públicas. Tienen personalidad jurídica pública diferenciada, patrimonio y tesorería propios, así como autonomía de gestión y les corresponden las potestades administrativas precisas para el cumplimiento de sus fines salvo la potestad expropiatoria. Se establece una estructura organizativa común en el ámbito del sector público estatal, articulada en órganos de gobierno, ejecutivos y de control de eficacia, correspondiendo al Ministro de Hacienda y Administraciones Públicas la clasificación de las entidades, conforme a su naturaleza y a los criterios previstos en el Real Decreto 451/2012, de 5 de marzo, por el que se regula el régimen retributivo de los máximos responsables y directivos en el sector público empresarial y otras entidades. En general, se hace más exigente la creación de organismos públicos al someterse a los siguientes requisitos: por un lado, la elaboración de un plan de actuación con un contenido mínimo que incluye un análisis de eficiencia y las razones que fundamentan la creación; justificación de la forma jurídica propuesta; determinación de los objetivos a cumplir y los indicadores para medirlos; acreditación de la inexistencia de duplicidades, etc. Y, por otro lado, un informe preceptivo del Ministerio de Hacienda y Administraciones Públicas. De acuerdo con el criterio de racionalización anteriormente expuesto para toda la Administración General del Estado, tanto los organismos existentes en el sector público estatal como los de nueva creación aplicarán una gestión compartida de los servicios comunes, salvo que la decisión de no hacerlo se justifique en la memoria que acompañe a la norma de creación por razones de eficiencia, conforme al artículo 7 de la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera, seguridad nacional o cuando la organización y gestión compartida afecte a servicios que deban prestarse de forma autónoma en atención a la independencia del organismo. Por primera vez, se incluye para el sector público estatal un régimen de transformaciones y fusiones de organismos públicos de la misma naturaleza jurídica, bien mediante su extinción e integración en un nuevo organismo público, o bien mediante su absorción por otro ya existente. La fusión se llevará a cabo por una norma reglamentaria, aunque suponga modificación de la ley de creación. Se establece un mayor control para la transformación de organismo autónomo en sociedad mercantil estatal o en fundación del sector público, con el fin de evitar el fenómeno de la huida de los controles del derecho administrativo, para lo que se exige la elaboración de una memoria que lo justifique y un informe preceptivo de la Intervención General de la Administración del Estado. En cambio, se facilita la transformación de sociedades mercantiles estatales en organismos autónomos, que están sometidos a controles más intensos. Se regula, también en el ámbito estatal, la disolución, liquidación y extinción de organismos públicos. En este sentido, se detallan las causas de disolución, entre las que destaca la situación de desequilibrio financiero durante dos ejercicios presupuestarios consecutivos, circunstancia que no opera de modo automático, al poder corregirse mediante un plan elaborado al efecto. El proceso de disolución es ágil, al bastar un acuerdo del Consejo de Ministros. Deberá designarse un órgano administrativo o entidad del sector público institucional como liquidador, cuya responsabilidad será directamente asumida por la Administración que le designe, sin perjuicio de la posibilidad de repetir contra aquél cuando hubiera causa legal para ello. Publicado el acuerdo de disolución, la liquidación se inicia automáticamente, y tendrá lugar por cesión e integración global de todo el activo y pasivo del organismo en la Administración General del Estado, que sucederá a la entidad extinguida en todos sus derechos y obligaciones. Formalizada la liquidación se producirá la extinción automática. En cuanto a la tipología propia del sector institucional del Estado, la Ley contempla las siguientes categorías de entidades: organismos públicos, que comprende los organismos autónomos y las entidades públicas empresariales; las autoridades administrativas independientes; las sociedades mercantiles estatales; las fundaciones del sector público estatal; los consorcios; y los fondos sin personalidad jurídica. En los capítulos correspondientes a cada tipo se define su régimen jurídico, económico-financiero, presupuestario, de contratación, y de personal. Los organismos autónomos desarrollan actividades derivadas de la propia Administración Pública, en calidad de organizaciones instrumentales diferenciadas y dependientes de ésta, mientras que las entidades públicas empresariales, se cualifican por simultanear el ejercicio de potestades administrativas y de actividades prestacionales, de gestión de servicios o de producción de bienes de interés público, susceptibles de contraprestación. Las autoridades administrativas independientes, tienen atribuidas funciones de regulación o supervisión de carácter externo sobre un determinado sector o actividad económica, para cuyo desempeño deben estar dotadas de independencia funcional o una especial autonomía respecto de la Administración General del Estado, lo que deberá determinarse en una norma con rango de Ley. En atención a esta peculiar idiosincrasia, se rigen en primer término por su normativa especial, y supletoriamente, en cuanto sea compatible con su naturaleza y funciones, por la presente Ley. Se mantiene el concepto de sociedades mercantiles estatales actualmente vigente en la Ley 33/2003, de 3 de noviembre, respecto de las cuales se incluye como novedad que la responsabilidad aplicable a los miembros de sus consejos de administración designados por la Administración General del Estado será asumida directamente por la Administración designante. Todo ello, sin perjuicio de que pueda exigirse de oficio la responsabilidad del administrador por los daños y perjuicios causados cuando hubiera concurrido dolo, o culpa o negligencia graves. La Ley establece con carácter básico el régimen jurídico de los consorcios, al tratarse de un régimen que, por definición, afectará a todas las Administraciones Públicas, siguiendo la línea de las modificaciones efectuadas por la Ley 15/2014, de 16 de septiembre, de racionalización del Sector Público y otras medidas de reforma administrativa. La creación de un consorcio en el que participe la Administración General del Estado ha de estar prevista en una ley e ir precedida de la autorización del Consejo de Ministros. El consorcio se constituye mediante el correspondiente convenio, al que habrán de acompañarse los estatutos, un plan de actuación de igual contenido que el de los organismos públicos y el informe preceptivo favorable del departamento competente en la Hacienda Pública o la intervención general que corresponda. Las entidades consorciadas podrán acordar, con la mayoría que se establezca en los estatutos, o a falta de previsión estatutaria, por unanimidad, la cesión global de activos y pasivos a otra entidad jurídicamente adecuada con la finalidad de mantener la continuidad de la actividad y alcanzar los objetivos del consorcio que se liquida. Su disolución es automática mediante acuerdo del máximo órgano de gobierno del consorcio, que nombrará a un órgano o entidad como liquidador. La responsabilidad del empleado público que sea nombrado liquidador será asumida por la entidad o la Administración que lo designó, sin perjuicio de las acciones que esta pueda ejercer para, en su caso, repetir la responsabilidad que corresponda. Finalmente, cabe destacar que se avanza en el rigor presupuestario de los consorcios que estarán sujetos al régimen de presupuestación, contabilidad y control de la Administración Pública a la que estén adscritos y por tanto se integrarán o, en su caso, acompañarán a los presupuestos de la Administración de adscripción en los términos previstos en su normativa. Se establece el régimen jurídico de las fundaciones del sector público estatal, manteniendo las líneas fundamentales de la Ley 50/2002, de 26 de diciembre, de Fundaciones. La creación de las fundaciones, o la adquisición de forma sobrevenida de esta forma jurídica, se efectuará por ley. Se deberá prever la posibilidad de que en el patrimonio de las fundaciones del sector público estatal pueda existir aportación del sector privado de forma no mayoritaria. Como novedad, se establece con carácter básico el régimen de adscripción pública de las fundaciones y del protectorado. Se regulan por último en este Título los fondos carentes de personalidad jurídica del sector público estatal, figura cuya frecuente utilización demandaba el establecimiento de un régimen jurídico, y que deberán crearse por ley.
 **VI**
@@ -1314,7 +1126,7 @@ c) Esta Comisión desarrollará, en todo caso, las siguientes funciones:
 3. En cada Subdelegación del Gobierno existirá una Comisión de asistencia al Subdelegado del Gobierno presidida por él mismo e integrada por el Secretario General y los titulares de los órganos y servicios territoriales, tanto integrados como no integrados, que el Subdelegado del Gobierno considere oportuno, con las funciones señaladas en el apartado
 primero, referidas al ámbito provincial.
 
-## Capítulo IV. De la Administración General del Estado en el exterior artículo 80 El Servicio Exterior del Estado. El Servicio Exterior del Estado se rige en todo lo concerniente a su composición, organización, funciones, integración y personal por lo dispuesto en la [Ley 2/2014](../../autonómica/andalucía/07_convivencia_bienestar_y_protocolos/L2_2014_no_discriminacion_identidad_genero_transexuales_andalucia.md), de 25 de marzo, de la Acción y del Servicio Exterior del Estado y en su normativa de desarrollo y, supletoriamente, por lo dispuesto en esta Ley.
+## Capítulo IV. De la Administración General del Estado en el exterior artículo 80 El Servicio Exterior del Estado. El Servicio Exterior del Estado se rige en todo lo concerniente a su composición, organización, funciones, integración y personal por lo dispuesto en la Ley 2/2014, de 25 de marzo, de la Acción y del Servicio Exterior del Estado y en su normativa de desarrollo y, supletoriamente, por lo dispuesto en esta Ley.
 
 ## Título II
 
@@ -2976,31 +2788,30 @@ supervisión y solvencia de las entidades aseguradoras y reaseguradoras.
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**L19_2013 Transparencia y Buen Gobierno**](./L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md) (Título PRELIMINAR, Capítulo III, Art. 31, Art. 135, Art. 7, Art. 2, Art. 14, Art. 138, D. Adicional quinta, D. Derogatoria única)
-- **Desarrolla**: `norm-es-c-1978` (Título PRELIMINAR, Capítulo III, Art. 31, Art. 135, Art. 7, Art. 2, Art. 14, Art. 138, D. Adicional quinta, D. Derogatoria única)
-- **Modifica**: `norm-es-c-1978` desde *(Título II, Capítulo VI. De los consorcios., Art. 122)*
-- **Modifica**: `norm-es-c-1978` (Art. 94, Art. 96) desde *(Título III, Capítulo IV. Relaciones electrónicas entre las Administraciones., D. Final tercera. Modificación de la Ley 50/1997, de 27 de noviembre, del.)*
-- **Modifica**: [**L39_2015 Procedimiento Administrativo Comun**](./L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Título V, Art. 22) desde *(Título III, Capítulo IV. Relaciones electrónicas entre las Administraciones., D. Final tercera. Modificación de la Ley 50/1997, de 27 de noviembre, del.)*
-- **Modifica**: `norm-es-c-1978` (Art. 72, Art. 3) desde *(Título III, Capítulo III. del Título II de la Ley de Régimen Jurídico del Sector Público., D. Final octava. Modificación de la Ley 47/2003, de 26 de noviembre, General.)*
-- **Modifica**: [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md) (Art. 68, Art. 11, Art. 39, Art. 37) desde *(Título III, Capítulo III. del Título II de la Ley de Régimen Jurídico del Sector Público., D. Final décima. Modificación de la Ley 17/2012, de 27 de diciembre, de.)*
-- **Modifica**: [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md) (Art. 68, Art. 11, Art. 39, Art. 37) desde *(Título III, Capítulo III. del Título II de la Ley de Régimen Jurídico del Sector Público., D. Final décima. Modificación de la Ley 17/2012, de 27 de diciembre, de.)*
-- **Deroga**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md) desde *(Título III, Capítulo IV. Relaciones electrónicas entre las Administraciones., Art. 155)*
-- **Deroga**: [**BOE-A-1985-5392**](../02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md) (Art. 87, Art. 110) desde *(Título III, Capítulo IV. Relaciones electrónicas entre las Administraciones., D. Derogatoria única. Derogación normativa.)*
-- **Fundamentado en**: [**BOE-A-1985-5392**](../02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md) (Título XI) desde *(Título Preliminar, Capítulo III. Principios de la potestad sancionadora., Art. 25)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 166) desde *(Título II, Capítulo V. De las sociedades mercantiles estatales., Art. 116)*
-- **Fundamentado en**: `norm-es-c-1978` desde *(Título III, Capítulo I. Principios generales de las relaciones interadministrativas., Art. 140)*
-- **Fundamentado en**: `norm-es-c-1978` desde *(Título III, Capítulo III. Relaciones de cooperación., Art. 149)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 3, Art. 61 bis, Art. 22, Art. 42) desde *(Título III, Capítulo III. del Título II de la Ley de Régimen Jurídico del Sector Público., D. Final novena. Modificación del Texto Refundido de la Ley de Contratos del.)*
-- **Fundamentado en**: [**L53_1984 Incompatibilidades del Personal Publico**](./L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) (Art. 18) desde *(Título III, Capítulo III. del Título II de la Ley de Régimen Jurídico del Sector Público., D. Final novena. Modificación del Texto Refundido de la Ley de Contratos del.)*
-- **Fundamentado en**: [**BOE-A-2013-12632**](../07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md) desde *(Título III, Capítulo III. del Título II de la Ley de Régimen Jurídico del Sector Público., Art. 271 ter)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149) desde *(Título III, Capítulo III. del Título II de la Ley de Régimen Jurídico del Sector Público., D. Final decimocuarta. Título competencial.)*
+### Relaciones Directas
+- **Desarrolla**: [**L19_2013 Transparencia y Buen Gobierno**](./L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md)
+- **Cita**: [**L19_2013 Transparencia y Buen Gobierno**](./L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md)
+- **Cita**: [**BOE-A-1985-5392**](../02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md)
+- **Cita**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](./RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+- **Cita**: [**L9_2017 Contratos del Sector Publico (LCSP)**](../02_gestion_y_administracion_centros/L9_2017_contratos_sector_publico_transponen_ordenamiento_juridico.md)
+- **Cita**: [**RDL2_2015 Texto Refundido del Estatuto de los Trabajadores (ET)**](../09_personal_laboral_y_no_docente/RDL2_2015_aprueba_texto_refundido_ley_estatuto_trabajadores.md)
+- **Cita**: [**BOE-A-2013-13756**](../02_gestion_y_administracion_centros/L27_2013_racionalizacion_sostenibilidad_administracion_local.md)
+- **Fundamentado en**: [**BOE-A-1985-5392**](../02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md)
+- **Fundamentado en**: [**L53_1984 Incompatibilidades del Personal Publico**](./L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md)
+- **Fundamentado en**: [**BOE-A-2013-12632**](../07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
 - **Fundamentado en**: [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
 - **Fundamentado en**: [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
 - **Fundamentado en**: [**BOE-A-2013-13756**](../02_gestion_y_administracion_centros/L27_2013_racionalizacion_sostenibilidad_administracion_local.md)
 - **Fundamentado en**: [**CE_1978 Constitucion Espanola**](./DOC1_constitucion_espanola.md)
 - **Fundamentado en**: [**L19_2013 Transparencia y Buen Gobierno**](./L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](./L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Modifica**: [**L39_2015 Procedimiento Administrativo Comun**](./L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Modifica**: [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
+- **Modifica**: [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- **Deroga**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- **Deroga**: [**BOE-A-1985-5392**](../02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md)
+- **Concordancia**: [**BOE-A-2013-12632**](../07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
+- **Desarrollado por**: [**L39_2015 Procedimiento Administrativo Comun**](./L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - **Fundamento de**: [**BOE-A-2018-6348**](../05_alumnado_y_servicios_escolares/Osn_ecd_regulan_premios_nacionales_bachillerato.md)
 - **Fundamento de**: [**BOE-A-2021-11382**](../07_convivencia_bienestar_y_protocolos/L2_2021_igualdad_social_no_discriminacion_razon_identidad.md)
 - **Fundamento de**: [**BOE-A-2022-11589**](../07_convivencia_bienestar_y_protocolos/L15_2022_integral_igualdad_trato_no_discriminacion.md)
@@ -3012,36 +2823,26 @@ supervisión y solvencia de las entidades aseguradoras y reaseguradoras.
 - **Fundamento de**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
 - **Fundamento de**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
 - **Fundamento de**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](./RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
-- **Fundamento de**: `norm-can-r-calendario-escolar-2025-2026`
-- **Fundamento de**: `norm-mad-d29-2013`
-- **Fundamento de**: `norm-and-d-285-2023`
-- **Fundamento de**: `norm-mad-d-149-2000`
-- **Fundamento de**: `norm-mad-o-190-2023`
-- **Fundamento de**: `norm-mad-o-1312-2021`
-- **Fundamento de**: `norm-mad-l-2-2010`
-- **Fundamento de**: `norm-mad-o-6116-2025`
-- **En concordancia con**: [**BOE-A-2013-12632**](../07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md) (Art. 146) desde *(Título III, Capítulo III. del Título II de la Ley de Régimen Jurídico del Sector Público., D. Final novena. Modificación del Texto Refundido de la Ley de Contratos del.)*
-- **Cita a**: `norm-es-c-1978` desde *(Título Preliminar, Capítulo I, Art. 2)*
-- **Cita a**: [**L19_2013 Transparencia y Buen Gobierno**](./L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md) desde *(Título Preliminar, Capítulo II. De los órganos de las Administraciones Públicas., Art. 6)*
-- **Cita a**: `norm-es-c-1978` desde *(Título Preliminar, Capítulo II. De los órganos de las Administraciones Públicas., Art. 16)*
-- **Cita a**: `norm-es-c-1978` (Art. 15) desde *(Título Preliminar, Capítulo II. De los órganos de las Administraciones Públicas., Art. 17)*
-- **Cita a**: `norm-es-c-1978` desde *(Título Preliminar, Capítulo II. De los órganos de las Administraciones Públicas., Art. 20)*
-- **Cita a**: [**BOE-A-1985-5392**](../02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md) (Título XI) desde *(Título Preliminar, Capítulo III. Principios de la potestad sancionadora., Art. 27)*
-- **Cita a**: [**BOE-A-1985-5392**](../02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md) desde *(Título Preliminar, Capítulo VI. De los convenios., Art. 48)*
-- **Cita a**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](./RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md) desde *(Título I, Capítulo II. Los Ministerios y su estructura interna., Art. 63)*
-- **Cita a**: `norm-es-rdleg-5-2015` desde *(Título I, Capítulo II. Los Ministerios y su estructura interna., Art. 63)*
-- **Cita a**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](./RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md) desde *(Título I, Capítulo II. Los Ministerios y su estructura interna., Art. 66)*
-- **Cita a**: `norm-es-rdleg-5-2015` desde *(Título I, Capítulo II. Los Ministerios y su estructura interna., Art. 66)*
-- **Cita a**: [**L9_2017 Contratos del Sector Publico (LCSP)**](../02_gestion_y_administracion_centros/L9_2017_contratos_sector_publico_transponen_ordenamiento_juridico.md) desde *(Título II, Capítulo II. Organización y funcionamiento del sector público institucional estatal., Art. 86)*
-- **Cita a**: `norm-es-c-1978` desde *(Título II, Capítulo III. De los organismos públicos estatales., Art. 108 ter)*
-- **Cita a**: `norm-es-c-1978` desde *(Título II, Capítulo III. De los organismos públicos estatales., Art. 108 quater)*
-- **Cita a**: [**RDL2_2015 Texto Refundido del Estatuto de los Trabajadores (ET)**](../09_personal_laboral_y_no_docente/RDL2_2015_aprueba_texto_refundido_ley_estatuto_trabajadores.md) desde *(Título II, Capítulo III. De los organismos públicos estatales., Art. 108 quater)*
-- **Cita a**: [**BOE-A-2013-13756**](../02_gestion_y_administracion_centros/L27_2013_racionalizacion_sostenibilidad_administracion_local.md) desde *(Título II, Capítulo VI. De los consorcios., Art. 119)*
-- **Cita a**: [**BOE-A-1985-5392**](../02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md) desde *(Título II, Capítulo VI. De los consorcios., Art. 119)*
-- **Cita a**: [**BOE-A-1985-5392**](../02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md) desde *(Título II, Capítulo VI. De los consorcios., Art. 125)*
-- **Cita a**: `norm-es-c-1978` desde *(Título II, Capítulo VII. De las fundaciones del sector público estatal., Art. 128)*
-- **Cita a**: `norm-es-c-1978` desde *(Título III, Capítulo III. Relaciones de cooperación., Art. 147)*
-- **Cita a**: `norm-es-c-1978` desde *(Título III, Capítulo IV. Relaciones electrónicas entre las Administraciones., D. Final tercera. Modificación de la Ley 50/1997, de 27 de noviembre, del.)*
-- **Cita a**: `norm-es-c-1978` (Art. 82, Art. 86) desde *(Título III, Capítulo IV. Relaciones electrónicas entre las Administraciones., Art. 23)*
-- **Cita a**: [**L19_2013 Transparencia y Buen Gobierno**](./L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md) (Art. 7) desde *(Título III, Capítulo IV. Relaciones electrónicas entre las Administraciones., Art. 26)*
-- **Cita a**: `norm-es-c-1978` desde *(Título III, Capítulo IV. Relaciones electrónicas entre las Administraciones., Art. 29)*
+- **Fundamentos derecho**: [**CE_1978 Constitucion Espanola**](./DOC1_constitucion_espanola.md)
+- **Articulos**: [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
+- **Articulos**: [**L19_2013 Transparencia y Buen Gobierno**](./L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md)
+- **Articulos**: [**L53_1984 Incompatibilidades del Personal Publico**](./L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md)
+- **Articulos**: [**BOE-A-1985-5392**](../02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md)
+- **Articulos**: [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- **Articulos**: [**BOE-A-2013-13756**](../02_gestion_y_administracion_centros/L27_2013_racionalizacion_sostenibilidad_administracion_local.md)
+- **Articulos**: [**BOE-A-2013-12632**](../07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
+
+### Fundamentos de Derecho
+- [**L19_2013 Transparencia y Buen Gobierno**](./L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](./L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L53_1984 Incompatibilidades del Personal Publico**](./L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md)
+- [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
+- [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](./RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+- [**BOE-A-2013-13756**](../02_gestion_y_administracion_centros/L27_2013_racionalizacion_sostenibilidad_administracion_local.md)
+- [**BOE-A-1985-5392**](../02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md)
+- [**L9_2017 Contratos del Sector Publico (LCSP)**](../02_gestion_y_administracion_centros/L9_2017_contratos_sector_publico_transponen_ordenamiento_juridico.md)
+- [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**BOE-A-2013-12632**](../07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
+- [**RDL2_2015 Texto Refundido del Estatuto de los Trabajadores (ET)**](../09_personal_laboral_y_no_docente/RDL2_2015_aprueba_texto_refundido_ley_estatuto_trabajadores.md)
+

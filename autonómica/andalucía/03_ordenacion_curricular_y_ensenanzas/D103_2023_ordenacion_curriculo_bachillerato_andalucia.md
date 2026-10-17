@@ -1,5 +1,5 @@
 ---
-id: norm-and-d103-2023-ordenacion-curriculo-bachillerato-andalucia
+id: norm-and-d-103-2023
 titulo: Decreto 103/2023, de 9 de mayo, por el que se establece la ordenación y el
   currículo de la etapa de Bachillerato en la Comunidad Autónoma de Andalucía.
 jurisdiccion: Andalucía
@@ -26,15 +26,21 @@ fundamentos_derecho:
 - norma_id: norm-and-l9-2007-administracion-junta-andalucia-laja
 - norma_id: norm-and-d285-2010-regulacion-sistema-informacion-seneca-andalucia
 - norma_id: norm-and-d93-2013-regulacion-formacion-profesorado-sistema-andaluz-andalucia
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-rd-1834-2008
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-rd-243-2022
 - norma_id: norm-es-2010-12201
+relaciones: {}
+deroga:
+- norm-and-o-15-12-2008
+categoria: 03_ordenacion_curricular_y_ensenanzas
+fecha_promulgacion: '2023-05-15'
+comunidad_autonoma: Andalucía
 ---
+
 # Decreto 103/2023, de 9 de mayo, por el que se establece la ordenación y el currículo de la etapa de Bachillerato en la Comunidad Autónoma de Andalucía.
 
 ## Preámbulo
@@ -222,7 +228,7 @@ que impartan estas enseñanzas.
 
 ### Artículo 2. La etapa de Bachillerato en el marco del Sistema Educativo.
 
-1. Tal y como se dispone en los artículos 3.4 y 32 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de 
+1. Tal y como se dispone en los artículos 3.4 y 32 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de 
 mayo, de Educación, y en el artículo 3 del [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril, por el 
 que se establecen la ordenación y las enseñanzas mínimas de Bachillerato, la educación 
 secundaria se divide en Educación Secundaria Obligatoria y Educación Secundaria 
@@ -470,7 +476,7 @@ Acceso y ordenación de la etapa
 
 ### Artículo 8. Acceso.
 
-Conforme a lo establecido en el artículo 32.2 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de 
+Conforme a lo establecido en el artículo 32.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de 
 mayo, así como en el artículo 5.1 del [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril, podrán 
 acceder a los estudios de la etapa quienes estén en posesión del título de Graduado en 
 Educación Secundaria Obligatoria o de cualquiera de los títulos de Técnico o Técnico 
@@ -485,7 +491,7 @@ alumnado acorde con sus perspectivas e intereses de formación o permita la inco
 a la vida activa una vez finalizado el mismo. Según lo dispuesto en el artículo 3.3 del Real 
 Decreto 243/2022, de 5 de abril, la etapa se organizará en materias comunes, materias 
 de modalidad y materias optativas.
-2. Conforme a lo establecido en el artículo 34 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de 
+2. Conforme a lo establecido en el artículo 34 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de 
 mayo, las modalidades de Bachillerato que podrá ofertar la Consejería competente en 
 materia de educación y, en su caso, los centros docentes serán las siguientes:
 a) Artes.
@@ -723,7 +729,7 @@ Lengua Extranjera junto con la materia en cuestión de manera que se conforme un
 ámbito de conocimiento.
 3. Los centros docentes que impartan una parte de las materias del currículo en lenguas 
 extranjeras aplicarán, en todo caso, los criterios para la admisión del alumnado establecidos 
-en el artículo 86 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, y en la normativa específica de 
+en el artículo 86 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, y en la normativa específica de 
 aplicación en Andalucía. Entre tales criterios no se incluirán requisitos lingüísticos.
 
 ## CAPÍTULO IV
@@ -888,7 +894,7 @@ que, al tiempo de su nombramiento, se hayan designado. Adecuarán sus procedimie
 lo regulado en la Subsección 1.ª de la Sección 3.ª del Capítulo II del Título Preliminar de la 
 [Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md), de 1 de octubre, de Régimen Jurídico del Sector Público, y en el Capítulo II del 
 
-## Título IV de la [Ley 9/2007](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md), de 22 de octubre, de la Administración de la Junta de Andalucía.
+## Título IV de la Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.
 
 3. A fin de garantizar la representación equilibrada de mujeres y hombres en la 
 composición de las Comisiones Técnicas Provinciales de Reclamaciones, se actuará de 
@@ -941,7 +947,7 @@ protección de datos de carácter personal y en materia de documentos y archivos
 los mismos de unos centros a otros y a la seguridad y confidencialidad de estos, se estará 
 a lo dispuesto en la legislación vigente en materia de protección de datos de carácter 
 personal y, en todo caso, a lo establecido en la disposición adicional vigesimotercera de 
-la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 3. De conformidad con lo dispuesto en el artículo 13.1 del [Decreto 285/2010](../02_gestion_y_administracion_centros/D285_2010_regulacion_sistema_informacion_seneca_andalucia.md), de 11 de 
 mayo, por el que se regula el Sistema de Información Séneca y se establece su utilización 
 para la gestión del Sistema Educativo andaluz, los centros docentes sostenidos con 
@@ -1045,7 +1051,7 @@ Tutoría y orientación
 1. La tutoría y la orientación forman parte de la función docente. Corresponderá a los 
 centros docentes la programación, desarrollo y evaluación de la acción tutorial que será 
 recogida en el plan de orientación y acción tutorial, incluido en su Proyecto educativo, de 
-acuerdo con lo establecido en el artículo 121.2 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+acuerdo con lo establecido en el artículo 121.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 2. Según lo dispuesto en el artículo 24 del [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril, 
 en la etapa de Bachillerato, la orientación y la acción tutorial acompañarán el proceso 
 educativo individual y colectivo del alumnado. A tales efectos, se promoverán las 
@@ -1087,7 +1093,7 @@ aportaciones a las familias ni exigencias para las Administraciones educativas.
 evolución positiva desde la etapa de Educación Secundaria Obligatoria, a Bachillerato, 
 la Consejería competente en materia de educación establecerá los mecanismos para 
 favorecer la coordinación entre ambas etapas.
-5. Conforme a lo dispuesto en el artículo 110.4 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 
+5. Conforme a lo dispuesto en el artículo 110.4 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 
 de mayo, los centros docentes, como espacios abiertos a la sociedad de los que son 
 elemento nuclear, promoverán el trabajo y la coordinación con las administraciones, 
 entidades y asociaciones de su entorno inmediato, creando comunidades educativas 
@@ -1178,7 +1184,7 @@ para que las personas adultas dispongan de una oferta específica de estos estud
 organizada de acuerdo con sus características. A este respecto, la oferta educativa, 
 adaptada a las condiciones y necesidades de las personas adultas, se regirá por los 
 principios de movilidad y transparencia.
-2. De conformidad con el artículo 67.2 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, la 
+2. De conformidad con el artículo 67.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, la 
 organización y la metodología de las enseñanzas para las personas adultas se basarán 
 en el autoaprendizaje y tendrán en cuenta sus experiencias, necesidades e intereses, 
 pudiendo desarrollarse a través de la enseñanza presencial y también mediante la 
@@ -1243,7 +1249,7 @@ dicha localidad, de acuerdo con lo establecido por convenio de colaboración ent
 centros de educación a distancia de personas adultas, o a través de otras formas que 
 garanticen el correcto desarrollo de las pruebas.
 9. La Consejería competente en materia de educación, de acuerdo con lo dispuesto 
-en el artículo 69.4 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, organizará periódicamente 
+en el artículo 69.4 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, organizará periódicamente 
 pruebas para que las personas mayores de veinte años puedan obtener directamente 
 el título de Bachiller de acuerdo con las condiciones y características que establezca el 
 Gobierno por vía reglamentaria siempre que demuestren haber alcanzado los objetivos 
@@ -1307,7 +1313,7 @@ Constitución Española, recogidas en los artículos 3.4 de «Las Enseñanzas»,
 de la «Organización general del bachillerato», 35 de los «Principios pegagógicos», 36.1 y 
 36.2 de la «Evaluación y promoción», 37.1, 37.2, 37.3, 37.4 del «Título de Bachiller», 67.2 
 de la «Organización», 69.4 de las «Enseñanzas postobligatorias» y 121 del «Proyecto 
-educativo», de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+educativo», de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 2. El contenido de los artículos 2, 4, 5, 6.d), 6.e), 6.h), 8, 9.2, 9.3, 9.4, 9.5, 9.6, 12.1, 
 12.2, 12.4, 12.5, 13.1, 15.3, 15.4, 16.2, 16.3, 16.4, 17.2, 17.3, 19, 21.1, 21.2, 22.3, así como 
 de la disposición adicional primera y segunda reproduce, total o parcialmente, normas 
@@ -1359,7 +1365,7 @@ A N E X O
 COMPETENCIAS CLAVE Y PERFIL COMPETENCIAL AL TÉRMINO DE LA ETAPA 
 DE BACHILLERATO
 Con carácter general, debe entenderse que la consecución de las competencias 
-y objetivos previstos en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación para 
+y objetivos previstos en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación para 
 las distintas etapas educativas está vinculada a la adquisición y desarrollo de las 
 competencias clave recogidas tanto en el Perfil de salida al término de la enseñanza 
 básica como en el Perfil competencial al término de Bachillerato, y que son las siguientes: 
@@ -2045,3 +2051,22 @@ audiovisuales, musicales, corporales o escénicos, valorando
 tanto el proceso como el producto final y comprendiendo las 
 oportunidades personales, sociales, inclusivas y económicas 
 que ofrecen.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía.](../01_marco_normativo_general_y_organico/L12_2007_promocion_igualdad_genero_andalucia.md)
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md)
+- [Decreto 285/2010, de 11 de mayo, por el que se regula el Sistema de Información Séneca ...](../02_gestion_y_administracion_centros/D285_2010_regulacion_sistema_informacion_seneca_andalucia.md)
+- [Decreto 93/2013, de 27 de agosto, por el que se regula la formación inicial y permanent...](../08_personal_docente/D93_2013_regulacion_formacion_profesorado_sistema_andaluz_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**](../../../estatal/02_gestion_y_administracion_centros/RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

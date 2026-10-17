@@ -1,7 +1,11 @@
 ---
 id: norm-clm-r1-9-2025-bienestar
-codigo_sintetizado: R01_09_2025 Coordinacion de bienestar y proteccion del menor Castilla-La Mancha
-titulo: Resolución de 1 de septiembre de 2025, de la Dirección General de Inclusión Educativa y Programas, por la que se dictan instrucciones sobre la figura del coordinador o coordinadora de bienestar y protección del alumnado en los centros educativos de Castilla-La Mancha
+codigo_sintetizado: R01_09_2025 Coordinacion de bienestar y proteccion del menor Castilla-La
+  Mancha
+titulo: Resolución de 1 de septiembre de 2025, de la Dirección General de Inclusión
+  Educativa y Programas, por la que se dictan instrucciones sobre la figura del coordinador
+  o coordinadora de bienestar y protección del alumnado en los centros educativos
+  de Castilla-La Mancha
 jurisdiccion: Castilla-La Mancha
 ambito: Autonómico
 organo_emisor: Dirección General de Inclusión Educativa y Programas
@@ -29,17 +33,22 @@ relaciones:
   - norma_id: norm-es-lo-8-2021
   fundamentado_en:
   - norma_id: norm-clm-l-7-2010
+fundamentos_derecho:
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-es-lo-8-2021
+- norma_id: norm-clm-d-85-2018
+- norma_id: norm-clm-l-3-2012
+- norma_id: norm-clm-l-7-2010
 ---
-
 # Resolución de 1 de septiembre de 2025, de la Dirección General de Inclusión Educativa y Programas, por la que se dictan instrucciones sobre la figura del coordinador o coordinadora de bienestar y protección del alumnado en los centros educativos de Castilla-La Mancha
 
 ## Preámbulo
 
-La Ley Orgánica 8/2021, de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia (LOPIVI), consagra en su artículo 35 la obligatoriedad de que todos los centros educativos donde cursen estudios personas menores de edad dispongan de un Coordinador o Coordinadora de Bienestar y Protección del alumnado.
+La [Ley Orgánica 8/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md), de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia (LOPIVI), consagra en su artículo 35 la obligatoriedad de que todos los centros educativos donde cursen estudios personas menores de edad dispongan de un Coordinador o Coordinadora de Bienestar y Protección del alumnado.
 
-En Castilla-La Mancha, la Ley 7/2010, de 20 de julio, de Educación, y la Ley 3/2012, de 10 de mayo, de Autoridad del Profesorado, establecen el compromiso irrenunciable con la convivencia pacífica, la resolución dialogada de conflictos y la salvaguarda de la integridad física, psicológica y moral de los alumnos y alumnas.
+En Castilla-La Mancha, la [Ley 7/2010](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md), de 20 de julio, de Educación, y la [Ley 3/2012](../08_personal_docente/L3_2012_autoridad_profesorado.md), de 10 de mayo, de Autoridad del Profesorado, establecen el compromiso irrenunciable con la convivencia pacífica, la resolución dialogada de conflictos y la salvaguarda de la integridad física, psicológica y moral de los alumnos y alumnas.
 
-El Decreto 85/2018, de 20 de noviembre, por el que se regula la inclusión educativa del alumnado en Castilla-La Mancha, concibe los centros escolares como espacios de protección, equidad y respeto a los derechos humanos fundamentales.
+El [Decreto 85/2018](../06_atencion_diversidad_y_orientacion/D85_2018_inclusion_educativa_alumnado.md), de 20 de noviembre, por el que se regula la inclusión educativa del alumnado en Castilla-La Mancha, concibe los centros escolares como espacios de protección, equidad y respeto a los derechos humanos fundamentales.
 
 Resulta necesario precisar las directrices de designación, cometidos específicos, dotación horaria y mecanismos de colaboración de la figura de coordinación de bienestar con la red de orientación y los servicios sociales y sanitarios de la Junta de Comunidades.
 
@@ -77,8 +86,24 @@ f) Promover el cumplimiento de las normas de centro respecto al uso seguro, resp
 
 ## Quinta. Sigilo y protección de datos
 
-Toda actuación que afecte a la intimidad o situación de personas menores de edad se desarrollará con absoluta confidencialidad y reserva, de conformidad con lo preceptuado en la Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales.
+Toda actuación que afecte a la intimidad o situación de personas menores de edad se desarrollará con absoluta confidencialidad y reserva, de conformidad con lo preceptuado en la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de Protección de Datos Personales y garantía de los derechos digitales.
 
 ## Disposición final única. Aplicación
 
 Las presentes instrucciones serán aplicables desde el inicio del curso escolar de su publicación en los centros docentes comprendidos en su ámbito.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- **Fundamentado en**: [**L7_2010 Ley de Educacion de Castilla-La Mancha**](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md)
+
+### Fundamentos de Derecho
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- [**D85_2018 Inclusion Educativa**](../06_atencion_diversidad_y_orientacion/D85_2018_inclusion_educativa_alumnado.md)
+- [**L3_2012 Autoridad del Profesorado**](../08_personal_docente/L3_2012_autoridad_profesorado.md)
+- [**L7_2010 Ley de Educacion de Castilla-La Mancha**](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md)
+

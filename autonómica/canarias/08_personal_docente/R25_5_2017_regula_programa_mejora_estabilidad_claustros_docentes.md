@@ -33,8 +33,6 @@ relaciones:
   cita:
   - norma_id: norm-can-d-135-2016
   - norma_id: norm-can-d-84-2024
-  modifica:
-  - norma_id: norm-es-c-1978
   fundamentado_en:
   - norma_id: norm-can-d-135-2016
   - norma_id: norm-can-l-6-2014
@@ -43,13 +41,13 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-can-d-135-2016
 fuente_pdf_oficial: https://sede.gobiernodecanarias.org/boc/boc-a-2017-106-2687.pdf
 fuente_juriscan: http://www.gobiernodecanarias.org/juriscan/ficha.jsp?id=75818
 fundamentos_derecho:
 - norma_id: norm-can-d-135-2016
 - norma_id: norm-can-l-6-2014
+- norma_id: norm-can-o-22-5-2011
 ---
 # Resolución de 25 de mayo de 2017, por la que se regula el Programa de Mejora de la Estabilidad de Claustros Docentes Inestables, así como el procedimiento de provisión de sus plazas (BOC nº 106, de 5 de junio).
 
@@ -86,7 +84,7 @@ Todo el profesorado que obtenga destino en una plaza PROMECI participará obliga
 La asignación de las plazas que se incluyen en el PROMECI en ningún caso tendrán carácter de concesión de destino a los participantes, hasta su ratificación definitiva en el procedimiento anual de adjudicación de destinos provisionales. Esta asignación se llevará a cabo mediante tratamiento informatizado de las solicitudes, teniendo en cuenta el orden de derecho establecido para el siguiente curso en cada una de las listas, las peticiones realizadas por los participantes y, en su caso, la preferencia de especialidades formulada en su instancia. En el procedimiento de asignación de plazas en PROMECI, el orden será el siguiente:
 1º) El profesorado que pertenece a PROMECI en el momento de la convocatoria, con la siguiente prelación:
 - Derecho a continuar en su destino, si la plaza consta en los anexos de la convocatoria. Para poder acogerse a este derecho, deberá solicitarlo expresamente.
-- Si la plaza no consta en los anexos tendrá preferencia para obtener destino PROMECI en la misma isla. Para ejercer este derecho deberá consignar, en primer lugar, todas las plazas de los centros PROMECI de dicha isla. 2º) Los funcionarios interinos mayores de 55 años, cumplidos antes del 1 de abril del año de convocatoria y con 5 años de servicio en centros docentes públicos de Canarias, en todas las especialidades que se encuentren como integrantes de lista de empleo. 3º) Resto de participantes y aquellos docentes con destino asignado PROMECI que teniendo derecho a continuar en su destino, deseen cambiar su plaza. En este caso, podrán participar de forma voluntaria por su orden de derecho en su lista de empleo, junto con el resto de participantes. Si no obtienen destino, continuará en la plaza PROMECI que tenía asignada. En el procedimiento de asignación de plazas, el orden de prelación del profesorado que presente discapacidad, será realizado de conformidad con lo dispuesto en la Orden de 22 de mayo de 2011, por la que se determina el procedimiento de constitución, ordenación y funcionamiento de las listas de empleo para el nombramiento de personal docente interino en el ámbito educativo no universitario de la Comunidad Autónoma de Canarias (BOC nº 102, de 24.5.11), y sus modificaciones posteriores.
+- Si la plaza no consta en los anexos tendrá preferencia para obtener destino PROMECI en la misma isla. Para ejercer este derecho deberá consignar, en primer lugar, todas las plazas de los centros PROMECI de dicha isla. 2º) Los funcionarios interinos mayores de 55 años, cumplidos antes del 1 de abril del año de convocatoria y con 5 años de servicio en centros docentes públicos de Canarias, en todas las especialidades que se encuentren como integrantes de lista de empleo. 3º) Resto de participantes y aquellos docentes con destino asignado PROMECI que teniendo derecho a continuar en su destino, deseen cambiar su plaza. En este caso, podrán participar de forma voluntaria por su orden de derecho en su lista de empleo, junto con el resto de participantes. Si no obtienen destino, continuará en la plaza PROMECI que tenía asignada. En el procedimiento de asignación de plazas, el orden de prelación del profesorado que presente discapacidad, será realizado de conformidad con lo dispuesto en la [Orden de 22 de mayo de 2011](../04_organizacion_escolar_y_funcionamiento/O22_5_2011_desarrolla_organizacion_funcionamiento_inspeccion_educativa_canarias.md), por la que se determina el procedimiento de constitución, ordenación y funcionamiento de las listas de empleo para el nombramiento de personal docente interino en el ámbito educativo no universitario de la Comunidad Autónoma de Canarias (BOC nº 102, de 24.5.11), y sus modificaciones posteriores.
 
 #### Séptimo. Publicación de las plazas asignadas.
 
@@ -135,32 +133,39 @@ ISLA :FUERTEVENTURA Especialidades → 201 204 205 206 207 208 210 211 212 244 3
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Desarrolla**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
-- **Desarrolla**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **Decreto BOC 135/2016**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Desarrolla**: **RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**
+- **Desarrolla**: **RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **Decreto BOC 135/2016**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md) (Art. 60)
+### Relaciones Directas
+- **Desarrolla**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - **Desarrolla**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
 - **Desarrolla**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
 - **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Modifica**: `norm-es-c-1978`
+- **Cita**: [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
+- **Cita**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
 - **Fundamentado en**: [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - **Fundamentado en**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Cita a**: [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
-- **Cita a**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
+
+### Fundamentos de Derecho
+- [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**O22/05/2011**](../04_organizacion_escolar_y_funcionamiento/O22_5_2011_desarrolla_organizacion_funcionamiento_inspeccion_educativa_canarias.md)
+

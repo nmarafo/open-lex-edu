@@ -22,11 +22,15 @@ clasificacion:
   subcategoria: Instalaciones y condiciones ambientales
 fundamentos_derecho:
 - norma_id: norm-and-l17-2007
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+relaciones: {}
+categoria: 04_organizacion_escolar_y_funcionamiento
+fecha_promulgacion: '2020-07-20'
+comunidad_autonoma: Andalucía
 ---
+
 # Ley 1/2020, de 13 de julio, para la mejora de las condiciones térmicas y ambientales de los centros educativos andaluces mediante técnicas bioclimáticas y uso de energías renovables.
 
 ## Preámbulo
@@ -397,14 +401,14 @@ Hasta el inicio de las actuaciones de acondicionamiento de los centros educativo
 base a la presente Ley, seguirá vigente la planificación de climatización actual de la Junta 
 de Andalucía en lo que complemente y no se oponga a lo determinado en esta Ley.
 
-### Disposición final primera. Modificación de la [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de diciembre, de
+### Disposición final primera. Modificación de la Ley 17/2007, de 10 de diciembre, de
 
 Educación de Andalucía.
 Se modifica el artículo 171 de la [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de diciembre, de Educación de 
 Andalucía, que queda redactado de la siguiente forma:
 «Artículo 171. Edificios destinados a centros docentes públicos.
 1. De conformidad con lo establecido en el apartado 2 de la disposición adicional 
-decimoquinta de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, la conservación, el mantenimiento 
+decimoquinta de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, la conservación, el mantenimiento 
 y la vigilancia de los edificios destinados a centros públicos de educación infantil, de 
 educación primaria o de educación especial dependientes de la Administración educativa 
 corresponderán al municipio respectivo. Dichos edificios no podrán destinarse a otros 
@@ -417,7 +421,7 @@ financiero entre la Administración titular del centro y la Junta de Andalucía.
 incentivables por la Junta de Andalucía podrán ascender al 100% del presupuesto de la 
 actuación.
 3. De acuerdo con lo recogido en el apartado 3 de la disposición adicional decimoquinta 
-de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, cuando la Comunidad Autónoma deba 
+de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, cuando la Comunidad Autónoma deba 
 afectar, por necesidades de escolarización, edificios escolares de propiedad municipal 
 en los que se hallen ubicados centros de educación infantil, de educación primaria o de 
 educación especial, dependientes de la Administración educativa, para impartir educación 
@@ -445,3 +449,13 @@ Sevilla, 13 de julio de 2020
 JUAN MANUEL MORENO BONILLA
 Presidente de la Junta de Andalucía
 00175178
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

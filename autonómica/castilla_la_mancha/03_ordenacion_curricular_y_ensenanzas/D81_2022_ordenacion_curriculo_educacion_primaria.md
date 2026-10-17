@@ -23,39 +23,37 @@ tags:
 - currículo
 - LOMLOE
 - Educación Primaria
-relaciones:
-  desarrolla:
-  - norma_id: norm-es-lo2-2006
-    titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-    descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos
-      de la etapa
+relaciones: {}
 fundamentos_derecho:
-- norma_id: norm-es-lo2-2006
-  titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-  descripcion: Marco orgánico estatal de las enseñanzas mínimas
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-es-rd-157-2022
+- norma_id: norm-clm-l-7-2010
+- norma_id: norm-clm-o-185-2022
 ---
-
 # Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo de Educación Primaria en la comunidad autónoma de Castilla-La Mancha
 
-La Unión Europea y la Unesco establecen nuevos retos y desafíos para el siglo XXI cuyo desarrollo está previsto para la década 2020-2030. La Ley Orgánica 2/2006, de 3 de mayo, de Educación , tras su modificación por la Ley Orgánica 3/2020, de 29 de diciembre , contempla en su nueva redacción cambios derivados de este planteamiento, incluyendo, entre los principios y fines de la educación, el cumplimiento efectivo de los derechos de la infancia según lo establecido en la Convención sobre los Derechos del Niño de Naciones Unidas , la inclusión educativa y la aplicación de los principios del Diseño Universal para el Aprendizaje.
+La Unión Europea y la Unesco establecen nuevos retos y desafíos para el siglo XXI cuyo desarrollo está previsto para la década 2020-2030. La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación , tras su modificación por la Ley Orgánica 3/2020, de 29 de diciembre , contempla en su nueva redacción cambios derivados de este planteamiento, incluyendo, entre los principios y fines de la educación, el cumplimiento efectivo de los derechos de la infancia según lo establecido en la Convención sobre los Derechos del Niño de Naciones Unidas , la inclusión educativa y la aplicación de los principios del Diseño Universal para el Aprendizaje.
 
-La Educación Primaria, de acuerdo con la Ley Orgánica 2/2006, de 3 de mayo , es una etapa educativa, cuya finalidad es la de contribuir al desarrollo físico, afectivo, social, cognitivo y artístico del alumnado, así como a la educación en valores cívicos para la convivencia, en colaboración estrecha con las familias.
+La Educación Primaria, de acuerdo con la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , es una etapa educativa, cuya finalidad es la de contribuir al desarrollo físico, afectivo, social, cognitivo y artístico del alumnado, así como a la educación en valores cívicos para la convivencia, en colaboración estrecha con las familias.
 
-Una vez fijadas las enseñanzas mínimas por el Real Decreto 157/2022, de 1 de marzo , por el que se establece la ordenación y las enseñanzas mínimas de la Educación Primaria, corresponde al Consejo de Gobierno determinar el currículo que responda a los intereses, necesidades y rasgos específicos del contexto social y cultural de Castilla-La Mancha.
+Una vez fijadas las enseñanzas mínimas por el [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo , por el que se establece la ordenación y las enseñanzas mínimas de la Educación Primaria, corresponde al Consejo de Gobierno determinar el currículo que responda a los intereses, necesidades y rasgos específicos del contexto social y cultural de Castilla-La Mancha.
 
-Según indica la Ley Orgánica 2/2006, de 3 de mayo , corresponde a la consejería competente en materia de educación de Castilla-La Mancha el desarrollo del 40 por ciento del horario escolar indicando el porcentaje del mismo del que dispondrán los centros docentes, en el ejercicio de su autonomía, para desarrollar y completar el currículo. De la misma forma, deberán garantizar el desarrollo integrado de todas las competencias de la etapa y la incorporación de los contenidos de carácter transversal a todas las áreas y, en su caso, a los ámbitos configurados.
+Según indica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , corresponde a la consejería competente en materia de educación de Castilla-La Mancha el desarrollo del 40 por ciento del horario escolar indicando el porcentaje del mismo del que dispondrán los centros docentes, en el ejercicio de su autonomía, para desarrollar y completar el currículo. De la misma forma, deberán garantizar el desarrollo integrado de todas las competencias de la etapa y la incorporación de los contenidos de carácter transversal a todas las áreas y, en su caso, a los ámbitos configurados.
 
 Por otro lado, es competencia de la Junta de Comunidades de Castilla-La Mancha el desarrollo legislativo y ejecución de la enseñanza en toda su extensión, niveles, grados, modalidades y especialidades, según el artículo 37.1 del Estatuto de Autonomía aprobado por Ley Orgánica 9/1982, de 10 de agosto .
 
-Asimismo, la Ley 7/2010, de 20 de julio , de Educación, de Castilla-La Mancha regula, en su artículo 45, la composición de la enseñanza básica, que incluye las enseñanzas de Educación Primaria, junto con la Educación Secundaria Obligatoria. Igualmente, se indica que ambas son obligatorias y gratuitas, al menos desde los 6 a los 16 años. En el artículo 53, se indica que, para facilitar la transición de la Educación Primaria a la Educación Secundaria Obligatoria, se establecerán procedimientos de trabajo adecuados para que el profesorado de las distintas etapas, incluidos los responsables de la Orientación educativa y Apoyo del centro educativo, pueda programar contenidos y actuaciones de forma conjunta. Corresponde, además, a la consejería competente en materia de educación el desarrollo del currículo, que contiene los objetivos, fines y principios generales y pedagógicos del conjunto de la etapa.
+Asimismo, la [Ley 7/2010](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md), de 20 de julio , de Educación, de Castilla-La Mancha regula, en su artículo 45, la composición de la enseñanza básica, que incluye las enseñanzas de Educación Primaria, junto con la Educación Secundaria Obligatoria. Igualmente, se indica que ambas son obligatorias y gratuitas, al menos desde los 6 a los 16 años. En el artículo 53, se indica que, para facilitar la transición de la Educación Primaria a la Educación Secundaria Obligatoria, se establecerán procedimientos de trabajo adecuados para que el profesorado de las distintas etapas, incluidos los responsables de la Orientación educativa y Apoyo del centro educativo, pueda programar contenidos y actuaciones de forma conjunta. Corresponde, además, a la consejería competente en materia de educación el desarrollo del currículo, que contiene los objetivos, fines y principios generales y pedagógicos del conjunto de la etapa.
 
 El objeto de este decreto es establecer el currículo de la Educación Primaria, así como determinar la responsabilidad de los centros docentes en su desarrollo específico para cada uno de los cursos, en el ejercicio de su autonomía pedagógica. Para ello incorpora las intenciones educativas de Castilla-La Mancha, en relación con esta etapa, para que el alumnado alcance la competencia suficiente en el desarrollo de sus capacidades, entre las que se contempla afianzar su desarrollo personal y su propio bienestar.
 
-La estructura de la Educación Primaria, con la nueva redacción de la Ley Orgánica 2/2006, de 3 de mayo , se ve modificada significativamente en su ordenación y organización, ya que se recuperan los tres ciclos anteriormente existentes, reordenando las áreas con objeto de favorecer el desarrollo de las competencias del alumnado y permitiendo su organización en ámbitos. En el tercer ciclo, se añade un área de Educación en Valores Cívicos y Éticos, que ha sido completada por la consejería competente en materia de educación de Castilla-La Mancha, en cumplimiento de la disposición final quinta de la Ley 4/2018, de 8 de octubre , para una Sociedad Libre de Violencia de Género en Castilla-La Mancha, incorporando competencias específicas, criterios de evaluación y saberes básicos para unificar el área desarrollada anteriormente en la Comunidad y la nueva propuesta en el Real Decreto 157/2022, de 1 de marzo .
+La estructura de la Educación Primaria, con la nueva redacción de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , se ve modificada significativamente en su ordenación y organización, ya que se recuperan los tres ciclos anteriormente existentes, reordenando las áreas con objeto de favorecer el desarrollo de las competencias del alumnado y permitiendo su organización en ámbitos. En el tercer ciclo, se añade un área de Educación en Valores Cívicos y Éticos, que ha sido completada por la consejería competente en materia de educación de Castilla-La Mancha, en cumplimiento de la disposición final quinta de la Ley 4/2018, de 8 de octubre , para una Sociedad Libre de Violencia de Género en Castilla-La Mancha, incorporando competencias específicas, criterios de evaluación y saberes básicos para unificar el área desarrollada anteriormente en la Comunidad y la nueva propuesta en el [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo .
 
 Por otra parte, se establece que la evaluación llevada a cabo durante la etapa de Educación Primaria se basará en el grado de desarrollo de las competencias previstas. Al finalizar la etapa, los alumnos y las alumnas de Castilla-La Mancha dispondrán de un informe sobre su evolución y las competencias desarrolladas, cuyo contenido será establecido por la consejería competente en materia de educación, a fin de garantizar la transición más adecuada a la etapa de Educación Secundaria Obligatoria.
 
-El currículo sigue manteniendo el enfoque competencial que aparecía ya en el texto original de la Ley Orgánica 2/2006, de 3 de mayo , y hace hincapié en el hecho de que la formación integral del alumnado debe centrarse en el desarrollo de las competencias.
+El currículo sigue manteniendo el enfoque competencial que aparecía ya en el texto original de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , y hace hincapié en el hecho de que la formación integral del alumnado debe centrarse en el desarrollo de las competencias.
 
 La concreción, en términos competenciales, de los fines y principios de esta etapa se recoge en el Perfil de salida del alumnado al término de la enseñanza básica, que identifica las competencias clave que, necesariamente, deberán haberse adquirido y desarrollado, al finalizar la enseñanza obligatoria, así como los descriptores operativos que orientan sobre el nivel de desempeño esperado al completar la Educación Primaria. Por otro lado, se definen, para cada una de las áreas, las competencias específicas previstas para la etapa, así como los criterios de evaluación y los contenidos, enunciados en forma de saberes básicos para cada ciclo. Con carácter meramente orientativo y con el fin de facilitar al profesorado su propia práctica, se propone una definición de situación de aprendizaje y se establecen orientaciones para su diseño.
 
@@ -63,7 +61,7 @@ Los centros educativos realizarán la evaluación de diagnóstico en cuarto curs
 
 El decreto se estructura en cinco capítulos, que contienen treinta y cinco artículos, cuatro disposiciones adicionales, dos disposiciones transitorias, una derogatoria única y tres disposiciones finales. En el primer capítulo se encuentran las disposiciones generales. El currículo se desarrolla en el segundo, que incluye la definición, áreas que lo componen, competencias clave y Perfil de salida del alumnado, junto al horario escolar, la tutoría y orientación y la autonomía de los centros educativos. A continuación, el tercer capítulo desarrolla la evaluación y la promoción en el proceso educativo. Las medidas de inclusión educativa y flexibilización se encuentran en el capítulo cuarto y el quinto que incluye las medidas de apoyo al currículo. Finalmente se añaden cuatro anexos: el anexo I referido al Perfil de salida del alumnado al término de la enseñanza básica; anexo II sobre las áreas de educación primaria; el anexo III relativo a las Situaciones de aprendizaje; y anexo IV sobre el Horario.
 
-El presente decreto se adecúa a los principios de buena regulación previstos en el artículo 129 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas . En lo que se refiere a los principios de necesidad y eficacia, se trata de una norma necesaria para la regulación de las enseñanzas de Educación Primaria, conforme a la nueva redacción de la Ley Orgánica 2/2006, de 3 de mayo . De acuerdo con el principio de proporcionalidad, contiene la regulación imprescindible de la estructura de estas enseñanzas, al no existir ninguna alternativa regulatoria menos restrictiva de derechos. Conforme a los principios de seguridad jurídica y eficiencia, resulta coherente con el ordenamiento jurídico y permite una gestión más eficiente de los recursos públicos. Cumple también con el principio de transparencia, ya que identifica claramente su propósito y, durante el procedimiento de elaboración de la norma, se ha permitido la participación activa de los potenciales destinatarios, a través del trámite de audiencia e información pública.
+El presente decreto se adecúa a los principios de buena regulación previstos en el artículo 129 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas . En lo que se refiere a los principios de necesidad y eficacia, se trata de una norma necesaria para la regulación de las enseñanzas de Educación Primaria, conforme a la nueva redacción de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo . De acuerdo con el principio de proporcionalidad, contiene la regulación imprescindible de la estructura de estas enseñanzas, al no existir ninguna alternativa regulatoria menos restrictiva de derechos. Conforme a los principios de seguridad jurídica y eficiencia, resulta coherente con el ordenamiento jurídico y permite una gestión más eficiente de los recursos públicos. Cumple también con el principio de transparencia, ya que identifica claramente su propósito y, durante el procedimiento de elaboración de la norma, se ha permitido la participación activa de los potenciales destinatarios, a través del trámite de audiencia e información pública.
 
 En el procedimiento de elaboración del decreto han intervenido el Consejo Escolar de Castilla-La Mancha, mediante la emisión del preceptivo dictamen y la Mesa Sectorial de Personal Docente no universitario.
 
@@ -77,7 +75,7 @@ En su virtud, a propuesta de la Consejería de Educación, Cultura y Deportes, d
 
 Este decreto tiene como objeto establecer, ordenar y regular el currículo de la etapa de la Educación Primaria, así como las medidas de inclusión educativa de esta etapa, de acuerdo con lo establecido en la
 
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 .
 
@@ -255,11 +253,11 @@ Conocer los límites del planeta en el que viven y los medios a su alcance para 
 
 El currículo es el conjunto de objetivos, competencias, contenidos, métodos pedagógicos, y criterios de evaluación de cada una de las enseñanzas previstas en la
 
-Ley Orgánica 2/2006 de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) de 3 de mayo
 
 . De la misma forma, el currículo de Educación Primaria está configurado, según se establece en el
 
-artículo 11 del Real Decreto 157/2022 de 1 de marzo
+artículo 11 del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md) de 1 de marzo
 
 , por el conjunto de objetivos, competencias, contenidos enunciados en forma de saberes básicos, métodos pedagógicos y criterios de evaluación.
 
@@ -275,7 +273,7 @@ Declaración Universal de Derechos Humanos
 
 Este decreto establece para la Comunidad Autónoma de Castilla-La Mancha el currículo desarrollado a partir de las enseñanzas mínimas de la Educación Primaria a los que se refiere el
 
-artículo 6.3 de la Ley Orgánica 2/2006, de 3 de mayo
+artículo 6.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 . Su desarrollo incluye el 40 por ciento de los horarios escolares atribuidos a esta administración educativa.
 
@@ -429,7 +427,7 @@ En la Educación Primaria, la orientación y la acción tutorial acompañarán e
 
 Desde la tutoría se coordinará la intervención educativa del conjunto del profesorado y se mantendrá una relación permanente con las madres, los padres o tutores o tutoras legales, a fin de facilitar el ejercicio de los derechos reconocidos en el
 
-artículo 4.1.d) y g) de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación
+artículo 4.1.d) y g) de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación
 
 .
 
@@ -451,7 +449,7 @@ Cada centro educativo programará actividades que faciliten la transición del a
 
 Para desarrollar el currículo de la Educación Primaria, la consejería competente en materia de educación facilitará a los centros docentes el ejercicio de su autonomía pedagógica, de organización y de gestión en los términos recogidos en la
 
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 y en las normas que la desarrollan, y, asimismo, favorecerá el trabajo en equipo del profesorado y la actividad investigadora a partir de la práctica docente.
 
@@ -507,7 +505,7 @@ Con independencia del seguimiento realizado a lo largo del curso, el equipo doce
 
 Igualmente, se promoverá el uso generalizado de instrumentos de evaluación variados, diversos, accesibles y adaptados a las distintas situaciones de aprendizaje, que permitan la valoración objetiva de todo el alumnado.
 
-Véase Orden 185/2022, 27 septiembre, de la Consejería de Educación, Cultura y Deportes, por la que se regula la evaluación en la etapa de Educación Primaria en la comunidad autónoma de Castilla-La Mancha («D.O.C.M.» 30 septiembre).
+Véase [Orden 185/2022](./O185_2022_regulacion_evaluacion_educacion_primaria.md), 27 septiembre, de la Consejería de Educación, Cultura y Deportes, por la que se regula la evaluación en la etapa de Educación Primaria en la comunidad autónoma de Castilla-La Mancha («D.O.C.M.» 30 septiembre).
 
 LE0000738527_20221001
 
@@ -543,7 +541,7 @@ Con el fin de garantizar la continuidad del proceso de formación del alumnado, 
 
 Los centros educativos realizarán la evaluación de diagnóstico en cuarto curso de Educación Primaria. A través de ella, podrán determinar las competencias adquiridas por su alumnado. Esta evaluación, responsabilidad de la consejería competente en materia de educación, tendrá carácter informativo, formativo y orientador para los centros, para los alumnos y las alumnas, para sus madres, padres, tutores o tutoras legales y para el conjunto de la comunidad educativa. Estas evaluaciones, de carácter censal, tendrán como marco de referencia el establecido de acuerdo con el
 
-artículo 144.1 de la Ley Orgánica 2/2006, de 3 de mayo
+artículo 144.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 .
 
@@ -551,7 +549,7 @@ artículo 144.1 de la Ley Orgánica 2/2006, de 3 de mayo
 
 A partir del resultado de evaluación de las pruebas de diagnóstico, y tal como se establece en el
 
-artículo 21 de la Ley Orgánica 2/2006, de 3 de mayo
+artículo 21 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , los centros docentes elaborarán propuestas de actuación, dentro del marco de los planes de mejora referidos en el artículo 121 de la misma ley, que contribuirán a que el alumnado alcance las competencias establecidas, permitiendo adoptar medidas de mejora de la calidad y de la equidad en la educación y que permitan orientar la práctica docente.
 
@@ -569,7 +567,7 @@ El historial académico y, en su caso, el informe personal por traslado se consi
 
 La consejería competente en materia de educación establecerá las características de los informes finales de ciclo y etapa a los que se refieren los apartados 4 y 5 del
 
-artículo 15, del Real Decreto 157/2022, de 1 de marzo
+artículo 15, del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 
 .
 
@@ -643,7 +641,7 @@ La consejería competente en materia de educación establecerá los procedimient
 
 En lo referente a la obtención de los datos personales del alumnado, a la cesión de los mismos de unos centros a otros y a la seguridad y confidencialidad de estos, se respetará lo dispuesto en la legislación vigente en materia de protección de datos de carácter personal y, en todo caso, a lo establecido en la
 
-disposición adicional vigésimo tercera de la Ley Orgánica 2/2006, de 3 de mayo
+disposición adicional vigésimo tercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 .
 
@@ -651,11 +649,11 @@ disposición adicional vigésimo tercera de la Ley Orgánica 2/2006, de 3 de may
 
 Los documentos oficiales de evaluación y sus procedimientos de validación, descritos en los apartados anteriores, podrán ser sustituidos preferentemente por sus equivalentes realizados por medios electrónicos, informáticos o telemáticos siempre que queden garantizadas su autenticidad, integridad, conservación y se cumplan las garantías y los requisitos establecidos por: la
 
-Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y Garantía de los Derechos Digitales
+[Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos Personales y Garantía de los Derechos Digitales
 
 , por la
 
-Ley 39/2015, de 1 de octubre
+[Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre
 
 , y por la normativa que las desarrolla.
 
@@ -671,7 +669,7 @@ Real Decreto 4/2010, de 8 de enero
 
 Los datos contenidos en los documentos oficiales de evaluación del expediente electrónico del alumno o alumna descritos en la presente disposición estarán de acuerdo con lo previsto en el artículo 111.bis y en el apartado 4 de la
 
-disposición adicional vigesimotercera de la Ley Orgánica 2/2006, de 3 de mayo
+disposición adicional vigesimotercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , para que garanticen la interoperabilidad entre los distintos sistemas de información utilizados en el sistema educativo español.
 
@@ -689,13 +687,13 @@ Asimismo, las madres, padres o tutores y tutoras legales deberán participar y a
 
 De conformidad con lo establecido en el
 
-artículo 4.2 en su letra e), de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación
+artículo 4.2 en su letra e), de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación
 
 , los padres, madres o tutores legales tendrán, además, derecho a conocer las decisiones relativas a su evaluación y promoción de sus hijos y colaborar en las medidas de apoyo o refuerzo que adopten los centros educativos para facilitar su progreso educativo.
 
 La consejería competente en materia de educación determinará el procedimiento para que los y las responsables legales del alumno o alumna puedan ejercer los derechos de información y acceso a los documentos oficiales de evaluación y a las pruebas y documentos de las evaluaciones que se realicen a sus hijos, hijas, tutelados o tuteladas y también ejercer el derecho de reclamación, si fuera necesario, sin perjuicio del respeto a las garantías establecidas en la
 
-Ley Orgánica 3/2018, de 5 de diciembre
+[Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre
 
 , y demás normativa aplicable en materia de protección de datos de carácter personal. A tal fin, el acceso a las actas de evaluación podrá sustituirse por un boletín individualizado con la información del acta referida al alumno o alumna de que se trate.
 
@@ -829,9 +827,9 @@ La consejería competente en materia de educación promoverá la elaboración y 
 
 ## DISPOSICIONES ADICIONALES
 
-Disposición adicional primera Enseñanzas de religión 1. La enseñanza de religión se impartirá en la Educación Primaria, de acuerdo con lo establecido en la disposición adicional segunda de la Ley Orgánica 2/2006, de 3 de mayo . 2. Los centros educativos garantizarán que, al inicio del curso, los padres, madres o tutoras o tutores legales de los alumnos y las alumnas puedan manifestar su voluntad de que estos reciban o no enseñanzas de religión. 3. Los centros docentes dispondrán las medidas organizativas para que los alumnos y las alumnas cuyas madres, padres, tutoras o tutores legales hayan optado por que no cursen enseñanzas de Religión, reciban la debida atención educativa. Dicha atención se planificará y programará por los centros de modo que se dirijan al desarrollo de las competencias clave, a través de la realización de proyectos significativos para el alumnado y de la resolución colaborativa de problemas, reforzando la autoestima, la autonomía, la reflexión y la responsabilidad. En todo caso, las actividades propuestas irán dirigidas a reforzar los aspectos más transversales del currículo, favoreciendo la interdisciplinariedad y la conexión entre los diferentes saberes. 4. Las actividades referidas, en ningún caso, comportarán el aprendizaje de contenidos curriculares asociados al conocimiento del hecho religioso ni a ninguna otra área de la etapa. 5. Será competencia de la jerarquía eclesiástica y de las correspondientes autoridades religiosas, respectivamente, la determinación del currículo de la enseñanza de religión católica y de otras confesiones religiosas, según los acuerdos de cooperación, en materia educativa, suscritos por el Estado español. 6. La evaluación de la enseñanza de la religión católica se realizará en los mismos términos y con los mismos efectos que la de las otras áreas de la Educación Primaria. La evaluación de la enseñanza de las diferentes confesiones religiosas se ajustará a lo establecido en los Acuerdos de Cooperación suscritos por el Estado español. 7. Con el fin de garantizar el principio de igualdad y la libre concurrencia entre todo el alumnado, las calificaciones que se hubieran obtenido en la evaluación de las enseñanzas de Religión no se computarán en aquellas convocatorias en las que deban entrar en concurrencia los expedientes académicos.
+Disposición adicional primera Enseñanzas de religión 1. La enseñanza de religión se impartirá en la Educación Primaria, de acuerdo con lo establecido en la disposición adicional segunda de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo . 2. Los centros educativos garantizarán que, al inicio del curso, los padres, madres o tutoras o tutores legales de los alumnos y las alumnas puedan manifestar su voluntad de que estos reciban o no enseñanzas de religión. 3. Los centros docentes dispondrán las medidas organizativas para que los alumnos y las alumnas cuyas madres, padres, tutoras o tutores legales hayan optado por que no cursen enseñanzas de Religión, reciban la debida atención educativa. Dicha atención se planificará y programará por los centros de modo que se dirijan al desarrollo de las competencias clave, a través de la realización de proyectos significativos para el alumnado y de la resolución colaborativa de problemas, reforzando la autoestima, la autonomía, la reflexión y la responsabilidad. En todo caso, las actividades propuestas irán dirigidas a reforzar los aspectos más transversales del currículo, favoreciendo la interdisciplinariedad y la conexión entre los diferentes saberes. 4. Las actividades referidas, en ningún caso, comportarán el aprendizaje de contenidos curriculares asociados al conocimiento del hecho religioso ni a ninguna otra área de la etapa. 5. Será competencia de la jerarquía eclesiástica y de las correspondientes autoridades religiosas, respectivamente, la determinación del currículo de la enseñanza de religión católica y de otras confesiones religiosas, según los acuerdos de cooperación, en materia educativa, suscritos por el Estado español. 6. La evaluación de la enseñanza de la religión católica se realizará en los mismos términos y con los mismos efectos que la de las otras áreas de la Educación Primaria. La evaluación de la enseñanza de las diferentes confesiones religiosas se ajustará a lo establecido en los Acuerdos de Cooperación suscritos por el Estado español. 7. Con el fin de garantizar el principio de igualdad y la libre concurrencia entre todo el alumnado, las calificaciones que se hubieran obtenido en la evaluación de las enseñanzas de Religión no se computarán en aquellas convocatorias en las que deban entrar en concurrencia los expedientes académicos.
 
-Disposición adicional segunda Enseñanzas del sistema educativo español impartidas en lenguas extranjeras 1. La consejería competente en materia de educación podrá autorizar que una parte de las áreas del currículo se impartan mediante el uso de metodologías de aprendizaje integrado de contenidos y lenguas extranjeras, sin que ello suponga modificación de los aspectos básicos del currículo, regulados en el presente decreto, ni conlleve la imposición de aportaciones a las madres, padres ni a las personas encargadas de la tutoría legal. En este caso, procurarán que, a lo largo de la etapa, los alumnos y las alumnas adquieran la terminología propia de las áreas en ambas lenguas: en la lengua castellana y en la lengua extranjera. 2. Los centros públicos y privados concertados que impartan una parte de las áreas del currículo en lenguas extranjeras aplicarán, en todo caso, los criterios generales para la admisión del alumnado establecidos en la Ley Orgánica 2/2006, de 3 de mayo . Entre tales criterios, no se incluirán requisitos lingüísticos.
+Disposición adicional segunda Enseñanzas del sistema educativo español impartidas en lenguas extranjeras 1. La consejería competente en materia de educación podrá autorizar que una parte de las áreas del currículo se impartan mediante el uso de metodologías de aprendizaje integrado de contenidos y lenguas extranjeras, sin que ello suponga modificación de los aspectos básicos del currículo, regulados en el presente decreto, ni conlleve la imposición de aportaciones a las madres, padres ni a las personas encargadas de la tutoría legal. En este caso, procurarán que, a lo largo de la etapa, los alumnos y las alumnas adquieran la terminología propia de las áreas en ambas lenguas: en la lengua castellana y en la lengua extranjera. 2. Los centros públicos y privados concertados que impartan una parte de las áreas del currículo en lenguas extranjeras aplicarán, en todo caso, los criterios generales para la admisión del alumnado establecidos en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo . Entre tales criterios, no se incluirán requisitos lingüísticos.
 
 Disposición adicional tercera Adaptación de horarios en centros incompletos y con aulas mixtas Los centros educativos incompletos o que estén organizados en aulas mixtas asumirán la nueva distribución horaria de periodos lectivos para cada área en el conjunto de cada ciclo durante el curso 2022/2023, con el fin de atender la singularidad organizativa de dichos centros.
 
@@ -860,3 +858,17 @@ Anexo  II Áreas de educación primaria Conocimiento del Medio Natural, Social y
 Anexo  III Situaciones de aprendizaje. El desarrollo de las competencias clave del Perfil de salida del alumnado al término de la enseñanza básica, que se concretan en las competencias específicas de área de la etapa, se ve favorecido por el desarrollo de una metodología didáctica que reconozca al alumnado como agente de su propio aprendizaje. Para ello es imprescindible la implementación de propuestas pedagógicas que, partiendo de los centros de interés de los alumnos y alumnas, les permitan construir el conocimiento con autonomía y creatividad desde sus propios aprendizajes y experiencias. Las situaciones de aprendizaje son una herramienta eficaz para integrar todos los elementos curriculares (competencias, criterios y saberes básicos) de las distintas áreas mediante tareas y actividades significativas y relevantes para resolver problemas de manera creativa y cooperativa, reforzando la autoestima, la autonomía, la reflexión y la responsabilidad. Para que la adquisición de las competencias sea efectiva, las situaciones de aprendizaje deben estar bien contextualizadas y ser respetuosas con las experiencias del alumnado y sus diferentes formas de comprender la realidad. Estas situaciones concretan y evalúan las experiencias de aprendizaje del alumnado y deben estar compuestas por tareas de creciente complejidad, en función de su nivel psicoevolutivo, y cuya resolución conlleve la construcción de nuevos aprendizajes. Con ellas se busca ofrecer al alumnado la oportunidad de conectar sus aprendizajes y aplicarlos en contextos cercanos a su vida cotidiana, favoreciendo su compromiso con el aprendizaje propio. Así planteadas, las situaciones de aprendizaje constituyen un componente que, alineado con los principios del Diseño Universal para el Aprendizaje, permite aprender a aprender y sentar las bases para el aprendizaje durante toda la vida fomentando procesos pedagógicos flexibles y accesibles que se ajusten a las necesidades, las características y los diferentes ritmos de aprendizaje del alumnado. Las situaciones de aprendizaje se caracterizan por generar acciones cognitivas, afectivas y emocionales, serán flexibles y contempladas en el diseño curricular, considerando cómo, cuándo y qué aprende el alumno. Reconocen al alumno como sujeto activo capaz de lograr autonomía para aprender, y del profesor como orientador de procesos que promuevan la formación. El diseño de las situaciones de aprendizaje debe suponer la transferencia de los aprendizajes adquiridos por parte del alumnado, posibilitando la articulación coherente y eficaz de distintos conocimientos, destrezas y actitudes propios de esta etapa. Las situaciones deben partir del planteamiento de unos objetivos claros y precisos que integren diversos saberes básicos. Además, deben proponer escenarios que favorezcan diferentes tipos de agrupamientos, desde el trabajo individual al trabajo en grupos, permitiendo que el alumnado vaya asumiendo responsabilidades personales progresivamente y actúe de forma cooperativa en la resolución creativa del reto planteado. Su puesta en práctica debe implicar la producción y la interacción oral e incluir el uso de recursos auténticos en distintos soportes y formatos, tanto analógicos como digitales. Las situaciones de aprendizaje deben fomentar aspectos relacionados con el interés común, la sostenibilidad o la convivencia democrática, esenciales para que el alumnado se prepare para responder con eficacia a los retos del siglo XXI. Para que una situación de aprendizaje sea competencial, el niño debe ser el agente de su propio aprendizaje, construyendo conocimiento con autonomía y creatividad, permitiendo la transferencia de aprendizajes. Elementos a tener en cuenta para elaborar una situación de aprendizaje: 1. Justificación y contextualización. 2. Fundamentación curricular: Tomando como referencia los criterios de evaluación, concretamos las competencias específicas que se persiguen y se hacen explícitos los saberes básicos que estarán incluidos en el diseño. 3. Se hace referencia a la metodología que se va a utilizar a lo largo de las actividades propuestas, preferentemente metodologías activas para que el alumno aprenda haciendo. 4. Proponer escenarios que favorezcan diferentes tipos de agrupamiento desde el trabajo individual al trabajo en grupo. 5. Recursos: Uso de diferentes recursos, soportes y formatos tanto analógico como digitales. 6. Tareas y actividades. - Partir de los conocimientos del alumnado (activación). - Graduadas de más sencillas a complejas. - Proporcionar modelos de conceptos y procesos mediante recursos adecuados e instrucciones claras (demostración). - Programar actividades suficientes para ensayar y posteriormente dominar la competencia (aplicación). - Programar actividades de reflexión sobre lo que se ha hecho o aprendido (integración). - Que sean útiles y funcionales para el alumnado, que supongan retos y desafíos que despierten su curiosidad por aprender (despertar el deseo de aprender). - Que partan de su centro de interés, lo que le aportará entusiasmo para aprender (motivación). - Contextualizadas y cercanas al alumnado, que sean respetuosas con sus experiencias y las diferentes maneras de percibir la realidad, acordes con su nivel psicoevolutivo (individualización). - Que potencien el desarrollo de procesos cognitivos, emocionales y psicomotrices en el alumnado (desarrollo integral) - Principalmente relacionadas con el interés común, la sostenibilidad y convivencia (ODS). 7. Instrumentos de evaluación: serán diversos, heterogéneos y adaptados a las tareas y actividades diseñadas para la situación de aprendizaje (observación directa, rúbricas, dianas de evaluación, portafolios, coevaluación, etc). Modelo para el diseño de una situación de aprendizaje. Titulo Justificación y contextualización Razonar el sentido de los aprendizajes aclarando su finalidad en relación con el desarrollo del currículo. Vinculados con los proyectos del centro. Curso. Áreas. Objetivos 1. 2. 3. ... Temporalización Número de sesiones Fundamentación curricular Competencias especificas Criterios      de evaluación Saberes básicos Instrumentos de evaluación Metodología Agrupamientos Recursos Espacios Actividades 1. 2. 3. … Observaciones
 
 Anexo  IV A. Horario lectivo semanal de las áreas de la etapa de Educación Primaria. B. Horario lectivo semanal de las áreas de la etapa de Educación Primaria para centros con Segunda Lengua Extranjera. Educación Primaria Número de sesiones semanales por área y curso 1er CICLO 2º CICLO 3er CICLO 1º 2º 3º 4º 5º 6º Conocimiento del Medio Natural, Social y Cultural 4 4 4 4 4 4 Lengua Castellana y Literatura 6 6 6 6 6 6 Lengua Extranjera 4 4 4 4 3 4 Matemáticas 6 6 6 6 5 6 Educación Artística 3 3 3 3 3 3 Educación Física 3 3 3 3 3 3 Religión/Alternativa a la Religión 2 2 2 2 2 2 Proyecto de Centro/Materia trasversal 2 2 2 2 2 2 Educación en Valores cívicos y éticos 2 Educación Primaria Número de sesiones semanales por área y curso 1er CICLO 2º CICLO 3er CICLO 1º 2º 3º 4º 5º 6º Conocimiento del Medio Natural, Social y Cultural 4 4 4 4 4 4 Lengua Castellana y Literatura 6 6 6 6 6 6 Lengua Extranjera 4 4 4 4 3 4 Matemáticas 6 6 6 6 5 6 Educación Artística 3 3 3 3 3 3 Educación Física 3 3 3 3 3 3 Religión/Alternativa a la Religión 2 2 2 2 2 2 Segunda Lengua Extranjera 1 1 1 1 1 1 Proyecto de Centro/Materia trasversal 1 1 1 1 1 1 Educación en Valores cívicos y éticos 2 C. Horario escolar, expresado en minutos, correspondiente a la Educación Primaria. Educación Primaria Número de minutos semanales por área y ciclo 1er CICLO 2º CICLO 3er CICLO 5º 6º Conocimiento del Medio Natural, Social y Cultural 360 360 360 Lengua Castellana y Literatura 540 540 540 Lengua Extranjera 360 360 315 Matemáticas 540 540 495 Educación Artística 270 270 270 Educación Física 270 270 270 Religión/Alternativa a la Religión 180 180 180 Proyecto de Centro/Materia trasversal 180 180 180 Educación en Valores cívicos y éticos 0 0 90 D. Horario escolar, expresado en minutos, correspondiente a la Educación Primaria con Segunda Lengua Extranjera. Educación Primaria Número de minutos semanales por área y ciclo 1er CICLO 2º CICLO 3er CICLO 5º 6º Conocimiento del Medio Natural, Social y Cultural 360 360 360 Lengua Castellana y Literatura 540 540 540 Lengua Extranjera 360 360 135 180 Matemáticas 540 540 495 Educación Artística 270 270 270 Educación Física 270 270 270 Religión/Alternativa a la Religión 180 180 180 Segunda Lengua Extranjera 90 90 90 Proyecto de Centro/Materia trasversal 90 90 90 Educación en Valores cívicos y éticos 0 0 90 0
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**RD157_2022 Ensenanzas Minimas de Educacion Primaria**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
+- [**L7_2010 Ley de Educacion de Castilla-La Mancha**](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md)
+- [**O185_2022 Evaluacion Primaria**](./O185_2022_regulacion_evaluacion_educacion_primaria.md)
+

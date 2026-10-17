@@ -27,6 +27,7 @@ tags:
 - madrid
 fundamentos_derecho:
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
+relaciones: {}
 ---
 # Orden 2293/2013, de 15 de julio, por la que se establecen y/o modifican las plantillas de maestros, la composición de unidades y otros datos de determinados colegios de Educación Infantil y Primaria y de Educación Especial
 
@@ -48,7 +49,7 @@ no, por el que se establece la estructura orgánica de la Consejería de Educaci
 Deporte,
 DISPONGO:
 
-#### Artículo . #### Artículo . Modificar la plantilla orgánica, la composición de unidades y otros datos de los cole-
+Modificar la plantilla orgánica, la composición de unidades y otros datos de los cole-
 
 gios de Educación Infantil y Primaria y de Educación Especial que se citan en el Anexo,
 con indicación de aquellos puestos que se definen como bilingües y/o singular-itinerantes.
@@ -55176,3 +55177,11 @@ FI-B
 0
 0
 (03/25.374/13)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+

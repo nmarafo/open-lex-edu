@@ -22,14 +22,18 @@ clasificacion:
 fundamentos_derecho:
 - norma_id: norm-and-l17-2007
 - norma_id: norm-and-l9-2007-administracion-junta-andalucia-laja
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2000-544
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 - norma_id: norm-es-rd-276-2007
 - norma_id: norm-es-2007-5478
+relaciones: {}
+categoria: 08_personal_docente
+fecha_promulgacion: '2010-06-04'
+comunidad_autonoma: Andalucía
 ---
+
 # Decreto 302/2010, de 1 de junio, por el que se ordena la función pública docente y se regula la selección del profesorado y la provisión de los puestos de trabajo docentes.
 
 ## Preámbulo
@@ -51,7 +55,7 @@ tenor del cual corresponde al Estado dictar las normas básicas
 de desarrollo del artículo 27 del texto constitucional, a fin de 
 garantizar el cumplimiento de las obligaciones de los poderes 
 públicos en esta materia.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, 
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, 
 en sus disposiciones adicionales sexta a decimotercera, esta-
 blece la bases del régimen estatutario de la función pública 
 docente, la ordenación y funciones de los cuerpos docentes, 
@@ -59,7 +63,7 @@ los requisitos de ingreso en los mismos, las equivalencias de
 titulaciones del profesorado, así como el ingreso y la promo-
 ción interna en dichos cuerpos de funcionarios docentes. Asi-
 mismo, el apartado 2 de la citada disposición adicional sexta 
-de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, dispone que las 
+de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, dispone que las 
 Comunidades Autónomas ordenarán su función pública do-
 cente en el marco de sus competencias, respetando en todo 
 caso las normas básicas dictadas por el Estado. 
@@ -124,13 +128,13 @@ aplicable.
 2. De conformidad con lo establecido en los artículos 
 13.2 y 143.2 de la [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de diciembre, en la fun-
 ción pública docente se integra el personal funcionario de ca-
-rrera de los cuerpos a que se refiere la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), 
+rrera de los cuerpos a que se refiere la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), 
 de 3 de mayo. Se incluye, asimismo, el personal funcionario 
 en prácticas y el personal funcionario interino asimilado a los 
 referidos cuerpos que prestan sus servicios en los centros, zo-
 nas y servicios educativos.
 Artículo 3. Personal en régimen de contratación laboral.
-1. De conformidad con la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de 
+1. De conformidad con la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de 
 mayo, y con la legislación de función pública de la Administra-
 ción de la Junta de Andalucía, realizará funciones docentes en 
 régimen de contratación laboral el siguiente personal:
@@ -138,7 +142,7 @@ a) El profesorado especialista a que se refieren los apar-
 tados 10 y 13 del artículo 13 de la [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de 
 diciembre.
 b) El personal laboral fijo al que se refiere la disposición 
-transitoria quinta de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, 
+transitoria quinta de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, 
 no acogido a los procedimientos de funcionarización convoca-
 dos por la Consejería de Educación.
 2. De conformidad con el artículo 13.6 de [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), 
@@ -154,7 +158,7 @@ diciembre, en la disposición adicional tercera de la Ley Orgá-
 nica 2/2006, de 3 de mayo, en el Real Decreto 696/2007, de 
 1 de junio, por el que se regula la relación laboral del profeso-
 rado de religión prevista en la disposición adicional tercera de 
-la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, y en las 
+la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y en las 
 disposiciones que los desarrollen.
 Artículo 4. Profesorado de otros países.
 1. La Consejería competente en materia de educación, 
@@ -193,7 +197,7 @@ la [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_and
 en materia de educación podrá incorporar a las enseñanzas 
 artísticas superiores a profesorado, con la categoría de emé-
 rito, de acuerdo con lo que a tales efectos se establezca en 
-desarrollo del artículo 96.4 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 
+desarrollo del artículo 96.4 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 
 de mayo. 
 Artículo 6. Personal funcionario docente adscrito a la Ad-
 ministración educativa.
@@ -233,7 +237,7 @@ establecida en ésta, en la [Ley 17/2007](../01_marco_normativo_general_y_organi
 en el [Real Decreto 276/2007](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md), de 23 de febrero, por el que 
 se aprueba el Reglamento de ingreso, accesos y adquisición 
 de nuevas especialidades en los cuerpos docentes a que se 
-refiere la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, 
+refiere la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, 
 y se regula el régimen transitorio de ingreso a que se refiere 
 la disposición transitoria decimoséptima de la citada Ley, en el 
 presente Decreto y en las normas que los desarrollen.
@@ -287,7 +291,7 @@ vinciales de la Consejería competente en materia de educa-
 ción, a propuesta de los directores y directoras de los centros 
 donde preste servicio, acreditados para esta función, sin per-
 juicio de lo establecido en el apartado 2.c) de la disposición 
-adicional octava de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, 
+adicional octava de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, 
 que atribuye con carácter preferente esta función al personal 
 funcionario de los cuerpos de catedráticos. 
 2. El personal funcionario que dirija la fase de prácticas 
@@ -624,7 +628,7 @@ Página núm. 21
 Artículo 27. Procedimientos de provisión de puestos con 
 carácter definitivo.
 1. De acuerdo con lo establecido en la disposición adicio-
-nal sexta de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, el perso-
+nal sexta de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, el perso-
 nal funcionario de carrera accederá a puestos de trabajo de la 
 plantilla orgánica de los centros, zonas y servicios educativos 
 a través de los concursos de traslados, de ámbito estatal o 
@@ -632,10 +636,10 @@ autonómico, y de los procedimientos de redistribución o de
 recolocación.
 2. Los concursos de traslados de ámbito estatal se convo-
 carán de conformidad con lo establecido en el apartado 3 de 
-la disposición adicional sexta de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 
+la disposición adicional sexta de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 
 de mayo, y en la normativa que la desarrolle.
 3. En virtud de lo establecido en el apartado 4 de la dis-
-posición adicional sexta de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de 
+posición adicional sexta de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de 
 mayo, la Consejería competente en materia de educación 
 podrá realizar convocatorias para la provisión de puestos de 
 trabajo vacantes, en los centros, zonas y servicios educativos, 
@@ -1006,7 +1010,7 @@ su orden de enumeración.
 Disposición adicional primera. Cursos primero y segundo 
 de la educación secundaria obligatoria.
 1. De conformidad con lo establecido en el apartado 2 de 
-la disposición adicional séptima de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), 
+la disposición adicional séptima de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), 
 de 3 de mayo, la Consejería competente en materia de educa-
 ción determinará los requisitos de formación o titulación que 
 debe cumplir el personal funcionario de carrera de los cuerpos 
@@ -1042,7 +1046,7 @@ caso, enseñanzas distintas de las asignadas, con carácter ge-
 neral, al cuerpo docente al que pertenezca, de acuerdo con lo 
 que, a tales efectos, se determine reglamentariamente en el 
 marco de lo establecido en la disposición adicional séptima de 
-la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 Disposición adicional tercera. Enseñanzas artísticas supe-
 riores y de idiomas.
 1. De conformidad con lo dispuesto en el artículo 13.13 
@@ -1193,3 +1197,17 @@ JOSÉ ANTONIO GRIÑÁN MARTÍNEZ
 Presidente de la Junta de Andalucía
 FRANCISCO JOSÉ ÁLVAREZ DE LA CHICA
 Consejero de Educación
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2000-544**](../../../estatal/01_marco_normativo_general_y_organico/LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- [**BOE-A-2007-5478**](../../../estatal/08_personal_docente/RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)

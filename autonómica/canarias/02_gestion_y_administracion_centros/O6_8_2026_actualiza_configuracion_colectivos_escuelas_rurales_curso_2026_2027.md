@@ -60,7 +60,6 @@ fundamentos_derecho:
 - norma_id: norm-can-l-14-1990
 - norma_id: norm-can-l-4-2023
 - norma_id: norm-can-d-109-1999
-- norma_id: norm-mad-l4-2023
 - norma_id: norm-es-l-39-2015
 ---
 # Orden de 6 de agosto de 2026, por la que se actualiza la configuración de los Colectivos de Escuelas Rurales del ámbito de la Comunidad Autónoma de Canarias, para el curso escolar 2026-2027.
@@ -651,9 +650,17 @@ SANTO DOMINGO
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 2, Art. 58, Art. 29, Art. 6)
-- **Fundamentado en**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md) (Art. 2, Art. 58, Art. 29, Art. 6)
-- **Fundamentado en**: [**L4_2023 Ley del Gobierno de Canarias**](../01_marco_normativo_general_y_organico/L4_2023_presidencia_gobierno_canarias.md) (Art. 2, Art. 58, Art. 29, Art. 6)
-- **Fundamentado en**: [**D109_1999 Colectivos de Escuelas Rurales (CER)**](./D109_1999_regula_regimen_creacion_funcionamiento_colectivos_escuelas.md) (Art. 2, Art. 58, Art. 29, Art. 6)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 45)
+### Relaciones Directas
+- **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Fundamentado en**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- **Fundamentado en**: [**L4_2023 Ley del Gobierno de Canarias**](../01_marco_normativo_general_y_organico/L4_2023_presidencia_gobierno_canarias.md)
+- **Fundamentado en**: [**D109_1999 Colectivos de Escuelas Rurales (CER)**](./D109_1999_regula_regimen_creacion_funcionamiento_colectivos_escuelas.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+
+### Fundamentos de Derecho
+- [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- [**L4_2023 Ley del Gobierno de Canarias**](../01_marco_normativo_general_y_organico/L4_2023_presidencia_gobierno_canarias.md)
+- [**D109_1999 Colectivos de Escuelas Rurales (CER)**](./D109_1999_regula_regimen_creacion_funcionamiento_colectivos_escuelas.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+

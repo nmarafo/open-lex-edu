@@ -12,7 +12,7 @@ fecha_disposicion: '2024-03-20'
 fecha_publicacion: '2024-03-22'
 boletin: BOA
 numero_boletin: '59'
-estado: Vigente
+estado: Derogada
 redaccion: original
 fuente_oficial: https://noticias.juridicas.com/base_datos/CCAA/840761-d-45-2024-de-20-mar-ca-aragon-estructura-organica-del-departamento-de-educacion.html
 clasificacion:
@@ -23,15 +23,16 @@ tags:
 - administración educativa
 - Aragón
 relaciones:
-  desarrolla:
-  - norma_id: norm-es-lo2-2006
-    titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-    descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos
-      de la etapa
+  derogada_por:
+  - norm-ara-d141-2026
 fundamentos_derecho:
-- norma_id: norm-es-lo2-2006
-  titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-  descripcion: Marco orgánico estatal de las enseñanzas mínimas
+- norma_id: norm-es-l-31-1995
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-3-2022
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-es-rd-659-2023
+- norma_id: norm-ara-d32-2018
 ---
 
 # Decreto 45/2024, de 20 de marzo, del Gobierno de Aragón, por el que se aprueba la estructura orgánica del Departamento de Educación, Ciencia y Universidades
@@ -64,7 +65,7 @@ Con este Decreto se dota al Departamento de Educación, Ciencia y Universidades 
 
 Se busca con esta estructura organizativa garantizar el desarrollo de las políticas que competen al Departamento, sirviendo con objetividad a los intereses generales de acuerdo con los principios de agilidad, economía, suficiencia, claridad en la organización, adecuación estricta de los medios a los fines institucionales y al servicio efectivo a la ciudadanía. En la tramitación de este Decreto se ha respetado el principio de transparencia, dando la exigida publicidad activa a los documentos que conforman el expediente a través del Portal de Transparencia de Aragón.
 
-En consecuencia, con este Decreto y los trámites impulsados para su aprobación, se ha dado cumplimiento a los principios de calidad normativa que se regulan en el artículo 129.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas .
+En consecuencia, con este Decreto y los trámites impulsados para su aprobación, se ha dado cumplimiento a los principios de calidad normativa que se regulan en el artículo 129.1 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas .
 
 La Unidad de Igualdad de Género de la Secretaría General Técnica de Educación, Ciencia y Universidades ha emitido tanto el informe de impacto de género por razón de orientación sexual, expresión e identidad de género, como el informe de impacto por razón de discapacidad, sobre el Decreto que se aprueba en cumplimiento de lo previsto en el artículo 44.4.a) y b) del texto refundido de la Ley del Presidente o Presidenta y del Gobierno de Aragón aprobado por el Decreto Legislativo 1/2022, de 6 de abril , del Gobierno de Aragón.
 
@@ -90,11 +91,11 @@ b)
 
 La gestión de los edificios e instalaciones de todos los centros públicos de enseñanza dependientes de la Comunidad Autónoma de Aragón adscritos a las enseñanzas reguladas por la
 
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , y la
 
-Ley Orgánica 3/2022, de 31 de marzo
+[Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo
 
 , de ordenación e integración de la Formación Profesional.
 
@@ -170,7 +171,7 @@ Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educat
 
 , así como las recogidas en la
 
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 y la organización y gestión del Registro de Títulos Académicos y Profesionales No Universitarios de Aragón (Registro de Títulos).
 
@@ -238,7 +239,7 @@ La implantación del Plan de Prevención de este Departamento.
 
 La ostentación de la condición de empresario a los efectos previstos en el
 
-artículo 14 de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales
+artículo 14 de la [Ley 31/1995](../../../estatal/02_gestion_y_administracion_centros/L31_1995_prevencion_riesgos_laborales.md), de 8 de noviembre, de Prevención de Riesgos Laborales
 
 .
 
@@ -408,7 +409,7 @@ e)
 
 Todas las funciones que el
 
-Decreto 32/2018, de 20 de febrero
+[Decreto 32/2018](../04_organizacion_escolar_y_funcionamiento/D32_2018_organizacion_funcionamiento_inspeccion_educacion_aragon.md), de 20 de febrero
 
 , del Gobierno de Aragón, por el que se regula la Inspección de Educación en la Comunidad Autónoma de Aragón y su normativa de desarrollo le atribuyan.
 
@@ -558,11 +559,11 @@ b)
 
 La gestión de los edificios e instalaciones de todos los centros públicos de enseñanza de titularidad autonómica adscritos a las enseñanzas reguladas por la
 
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , y la
 
-Ley Orgánica 3/2022, de 31 de marzo
+[Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo
 
 , de ordenación e integración de la Formación Profesional, en colaboración con los Servicios Provinciales.
 
@@ -764,7 +765,7 @@ i)
 
 La coordinación del desarrollo del Sistema de Formación Profesional derivado del
 
-Real Decreto 659/2023, de 18 de julio
+[Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio
 
 , por el que se desarrolla la ordenación del Sistema de Formación Profesional, sin perjuicio de las competencias del Instituto Aragonés de Empleo (INAEM).
 
@@ -1470,11 +1471,11 @@ artículo 9 del Decreto 74/2000, de 11 de abril
 
 Quedan adscritos orgánicamente a los Servicios Provinciales por razón del territorio los centros docentes públicos no universitarios aragoneses. Funcionalmente los centros docentes públicos dependerán de la unidad administrativa u órgano directivo que establezca su norma de creación y, en todo caso, dispondrán de la autonomía pedagógica, de organización y de gestión en los términos recogidos en la
 
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , la
 
-Ley Orgánica 8/1985, de 3 de julio, Reguladora del Derecho a la Educación
+[Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, Reguladora del Derecho a la Educación
 
 y las normas que las desarrollen.
 
@@ -1493,3 +1494,16 @@ Disposición derogatoria única Derogación normativa Quedan derogadas cuantas d
 Disposición final primera Facultades de desarrollo Se faculta a la persona titular del Departamento de Educación, Ciencia y Universidades para dictar cuantas disposiciones sean necesarias para el desarrollo y ejecución de este Decreto.
 
 Disposición final segunda Entrada en vigor Este Decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Aragón».
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](../../../estatal/02_gestion_y_administracion_centros/L31_1995_prevencion_riesgos_laborales.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- [**D32/2018**](../04_organizacion_escolar_y_funcionamiento/D32_2018_organizacion_funcionamiento_inspeccion_educacion_aragon.md)

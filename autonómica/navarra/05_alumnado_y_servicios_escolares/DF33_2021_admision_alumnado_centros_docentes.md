@@ -28,10 +28,11 @@ tags:
 relaciones:
   desarrolla:
   - norma_id: norm-es-lo-2-2006
-  fundamentado_en:
-  - norma_id: norm-es-constitucion-1978
+fundamentos_derecho:
+- norma_id: norm-es-l-40-2015
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-8-1985
 ---
-
 ## Preámbulo
 
 Decreto Foral 33/2021, de 28 de abril, por el que se regula la admisión del alumnado en los centros docentes públicos y privados concertados de la Comunidad Foral de Navarra.
@@ -258,7 +259,7 @@ Entrada en vigor.
 
 Preámbulo
 
-Siguiendo los principios establecidos en la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+Siguiendo los principios establecidos en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , fue dictado el Decreto Foral 31/2007, de 2 de abril, por el que se regula la admisión del alumnado en los centros públicos y privados concertados de la Comunidad Foral de Navarra que imparten enseñanzas no universitarias
 
@@ -268,17 +269,17 @@ El artículo 2
 
 del mencionado Decreto Foral 31/2007, de 2 de abril, recogía que, para aplicar lo establecido en el mismo, se constituirá una Comisión General de Escolarización, pudiendo asimismo constituirse Comisiones Locales de Escolarización en los términos previstos en el artículo 86
 
-de la Ley Orgánica 2/2006, de 3 de mayo, de Educación. A tal fin, se dictó el Decreto Foral 40/2011, de 9 de mayo, por el que se crean y regulan la Comisión General de Escolarización de Navarra y las Comisiones Locales de Escolarización
+de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. A tal fin, se dictó el Decreto Foral 40/2011, de 9 de mayo, por el que se crean y regulan la Comisión General de Escolarización de Navarra y las Comisiones Locales de Escolarización
 
 .
 
-Si bien ambos decretos forales han servido como garantía eficaz del cumplimiento de los derechos reguladores establecidos en la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+Si bien ambos decretos forales han servido como garantía eficaz del cumplimiento de los derechos reguladores establecidos en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , el nuevo texto derivado de las modificaciones introducidas en la misma por la Ley Orgánica 3/2020, de 29 de diciembre
 
 , hace necesaria la correspondiente actualización de la normativa de admisión del alumnado en los centros públicos y privados concertados de la Comunidad Foral de Navarra y el establecimiento de mecanismos que permitan continuar evolucionando hacia una mayor eficiencia y eficacia en todo lo concerniente a dicha admisión.
 
-El nuevo texto consolidado de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, regula en el título II, capítulo III
+El nuevo texto consolidado de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, regula en el título II, capítulo III
 
 , la escolarización en centros públicos y privados concertados, estableciendo en el artículo 84.1 que las Administraciones educativas regularán la admisión de alumnado en centros públicos y privados concertados de tal forma que se garantice el derecho a la educación, el acceso en condiciones de igualdad y la libertad de elección de centro por padres, madres o tutores legales. En dicha regulación se dispondrán las medidas necesarias para evitar la segregación del alumnado por motivos socioeconómicos o de otra naturaleza, atendiéndose, en todo caso, a una adecuada y equilibrada distribución entre los centros escolares del alumnado con necesidad específica de apoyo educativo.
 
@@ -290,7 +291,7 @@ de la Ley Orgánica 13/1982, de 10 de agosto, de reintegración y amejoramiento 
 
 En este contexto es responsabilidad del Departamento de Educación asegurar el acceso de todo el alumnado en condiciones de igualdad y calidad, así como la libertad de elección de centro por parte de las familias, conjugando ambos derechos con una adecuada y equilibrada escolarización del alumnado con necesidad específica de apoyo educativo.
 
-A tal efecto, y además de la garantía de acceso a la enseñanza o la libre elección de centro, con el presente decreto foral se pretenden establecer mecanismos que contribuyan a una mayor calidad en la gestión del proceso de admisión a través de principios reguladores que incidan en la no discriminación, en la igualdad en la aplicación de las normas, en la calidad educativa, en la igualdad de oportunidades y en la cohesión social. De igual manera, se pretende avanzar en la distribución equilibrada del alumnado con necesidad específica de apoyo educativo en los centros sostenidos con fondos públicos que establece la Ley Orgánica 2/2006, de 3 de mayo
+A tal efecto, y además de la garantía de acceso a la enseñanza o la libre elección de centro, con el presente decreto foral se pretenden establecer mecanismos que contribuyan a una mayor calidad en la gestión del proceso de admisión a través de principios reguladores que incidan en la no discriminación, en la igualdad en la aplicación de las normas, en la calidad educativa, en la igualdad de oportunidades y en la cohesión social. De igual manera, se pretende avanzar en la distribución equilibrada del alumnado con necesidad específica de apoyo educativo en los centros sostenidos con fondos públicos que establece la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , a través de medidas tales como la reserva obligatoria de plazas en todos los centros para este alumnado y en evitar la segregación escolar en las actuaciones de planificación educativa o en la escolarización del alumnado desfavorecido por razones socioeconómicas o de otra naturaleza.
 
@@ -310,7 +311,7 @@ Por su parte, en la sección segunda se regulan los criterios de escolarización
 
 En lo referido a los criterios prioritarios de admisión, los mismos se corresponden con lo previsto en el artículo 84
 
-de la Ley Orgánica 2/2006, de 3 de mayo, de Educación. De entre todos los criterios prioritarios se ha puesto especial énfasis en el criterio prioritario de la existencia de hermanos o hermanas, cualquiera que sea su número, matriculados en el centro, y en el de la proximidad del domicilio o del lugar de trabajo de padres, madres o tutores legales, atendiendo a los ámbitos definidos en el Decreto Foral 80/2019, de 3 de julio, por el que se reordena la Red de Centros Educativos Públicos de la Comunidad Foral de Navarra
+de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. De entre todos los criterios prioritarios se ha puesto especial énfasis en el criterio prioritario de la existencia de hermanos o hermanas, cualquiera que sea su número, matriculados en el centro, y en el de la proximidad del domicilio o del lugar de trabajo de padres, madres o tutores legales, atendiendo a los ámbitos definidos en el Decreto Foral 80/2019, de 3 de julio, por el que se reordena la Red de Centros Educativos Públicos de la Comunidad Foral de Navarra
 
 , y a las áreas de influencia y limítrofes, así como en el criterio prioritario de renta per cápita de la unidad familiar. La referida sección segunda contempla, asimismo, la posibilidad de aplicar criterios complementarios que el Departamento de Educación pudiera establecer, en el proceso de admisión del alumnado, para resolver situaciones de empate que no hubieran podido ser resueltas por aplicación de los criterios prioritarios de admisión.
 
@@ -322,7 +323,7 @@ En la sección primera se define la Comisión General de Escolarización de Nava
 
 Por su parte, en la sección segunda se definen las Comisiones Locales de Escolarización, estableciéndose, del mismo modo, sus funciones y composición, así como aspectos relativos a su funcionamiento y a la creación y supresión de las mismas. En línea con uno de los principios reguladores del presente decreto foral, dichas Comisiones Locales de Escolarización velarán, particularmente, por la presencia equilibrada de alumnado con necesidad específica de apoyo educativo entre los centros sostenidos con fondos públicos de su ámbito territorial. Al objeto de permitir una mejora en la eficacia y eficiencia en la gestión de dichas Comisiones Locales de Escolarización, que serán presididas por un inspector o inspectora de educación de la zona, se ha procedido a aligerar el número de sus componentes, respetando, en todo caso, el principio de representatividad establecido en el artículo 86
 
-de la Ley Orgánica 2/2006, de 3 de mayo, de Educación. En lo referido al área de Pamplona y Comarca, debido al gran número de solicitudes de incorporación tardía y la necesidad de dar una respuesta lo más ágil y rápida posible, las funciones otorgadas a las correspondientes Comisiones Locales de Escolarización serán asumidas por la unidad del Departamento de Educación competente en materia de escolarización.
+de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. En lo referido al área de Pamplona y Comarca, debido al gran número de solicitudes de incorporación tardía y la necesidad de dar una respuesta lo más ágil y rápida posible, las funciones otorgadas a las correspondientes Comisiones Locales de Escolarización serán asumidas por la unidad del Departamento de Educación competente en materia de escolarización.
 
 El capítulo IV
 
@@ -680,7 +681,7 @@ c) La Comisión General de Escolarización de Navarra se reunirá, cuantas veces
 
 d) Para todo lo no establecido en este decreto foral en lo relativo a la Comisión General de Escolarización de Navarra, se estará a lo dispuesto para los órganos colegiados en la Ley Foral 11/2019, de 11 de marzo, de la Administración de la Comunidad Foral de Navarra y del Sector Público Institucional Foral
 
-, así como a lo dispuesto en la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
+, así como a lo dispuesto en la [Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md), de 1 de octubre, de Régimen Jurídico del Sector Público
 
 .
 
@@ -816,7 +817,7 @@ Funcionamiento de las Comisiones Locales de Escolarización.
 
 6. Para todo lo no establecido en este decreto foral en lo relativo al funcionamiento de las Comisiones Locales de Escolarización, se estará a lo dispuesto para los órganos colegiados en la Ley Foral 11/2019, de 11 de marzo, de la Administración de la Comunidad Foral de Navarra y del Sector Público Institucional Foral
 
-, así como a lo dispuesto en la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
+, así como a lo dispuesto en la [Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md), de 1 de octubre, de Régimen Jurídico del Sector Público
 
 .
 
@@ -868,7 +869,7 @@ Incumplimientos.
 
 2. La contravención de las normas sobre admisión de alumnado por los centros privados concertados será causa de incumplimiento del concierto por parte de la titularidad del centro, de conformidad con lo previsto en el artículo 62
 
-de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación.
+de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación.
 
 ### Disposición Adicional Primera.
 
@@ -890,7 +891,7 @@ Centros privados no concertados y no financiados por la Administración de la Co
 
 De conformidad con lo establecido en el artículo 25
 
-de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación, los centros docentes privados no concertados que no sean sostenidos, ni siquiera en parte, por fondos públicos provenientes de la Administración de la Comunidad Foral, dispondrán de autonomía para establecer los criterios y determinar el proceso de admisión del alumnado en los mismos.
+de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, los centros docentes privados no concertados que no sean sostenidos, ni siquiera en parte, por fondos públicos provenientes de la Administración de la Comunidad Foral, dispondrán de autonomía para establecer los criterios y determinar el proceso de admisión del alumnado en los mismos.
 
 ### Disposición Adicional Cuarta.
 
@@ -914,7 +915,7 @@ El Departamento de Educación solicitará, cuando se precise y en el marco que s
 
 En el caso de la información de carácter tributario se estará a lo dispuesto en los apartados 10 y 11 del artículo 84
 
-de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 ### Disposición Transitoria Primera.
 
@@ -961,3 +962,16 @@ Accesibilidad
 Aviso legal
 
 |
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+

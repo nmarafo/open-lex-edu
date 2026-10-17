@@ -29,9 +29,6 @@ relaciones:
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
-  - norma_id: norm-es-lo-2-2006
-    articulos_destino:
-    - Art. 71
   - norma_id: norm-can-d-81-2010
     capitulo_origen: Capítulo III. ESCOLARIZACIÓN DEL ALUMNADO CON NEAE
     articulos_origen:
@@ -40,30 +37,21 @@ relaciones:
     capitulo_origen: Capítulo III. ESCOLARIZACIÓN DEL ALUMNADO CON NEAE
     articulos_origen:
     - Art. 18
-  - norma_id: norm-can-d-81-2010
-    capitulo_origen: Capítulo V. ESCOLARIZACIÓN Y RECURSOS EN AULAS ENCLAVE
-    articulos_origen:
-    - Art. 24
-  - norma_id: norm-can-o-2013-10-09
-    capitulo_origen: Capítulo V. ESCOLARIZACIÓN Y RECURSOS EN AULAS ENCLAVE
-    articulos_origen:
-    - Art. 24
 fundamentos_derecho:
 - norma_id: norm-can-o-2007-11-07-evaluacion-basica
 - norma_id: norm-can-d-81-2010
 - norma_id: norm-can-o-2013-10-09
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-can-d-104-2010
-- norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-can-d-104-2010
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+- norma_id: norm-can-o-2008-05-08
 ---
 # Orden de 13 de diciembre de 2010, por la que se regula la atención al alumnado con necesidades específicas de apoyo educativo en la Comunidad Autónoma de Canarias.
 
 ## Preámbulo
 
-La [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Edu-
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Edu-
 
 cación (en adelante, LOE), en su artículo 71, estable-
 
@@ -267,7 +255,7 @@ este alumnado, y la orientación a las familias como
 
 garantía de una mayor calidad educativa.
 
-Conforme dispone la [Ley 1/1983](../../madrid/01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md), de 14 de abril,
+Conforme dispone la Ley 1/1983, de 14 de abril,
 
 del Gobierno y de la Administración Pública de la Co-
 
@@ -3387,7 +3375,7 @@ mentario de los centros privados concertados con
 
 unidades de Educación Especial concertadas y en la
 
-Orden de 8 de mayo de 2008, por la que se adscri-
+[Orden de 8 de mayo de 2008](../04_organizacion_escolar_y_funcionamiento/O8_5_2008_adscripcion_funcional_centros_privados_canarias.md), por la que se adscri-
 
 ben funcionalmente los centros privados concertados
 
@@ -5013,12 +5001,20 @@ rado o la familia del alumno o alumna.
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Cita a**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Cita a**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 71)
-- **Cita a**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) desde *(Capítulo III. ESCOLARIZACIÓN DEL ALUMNADO CON NEAE, Art. 18)*
-- **Cita a**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md) desde *(Capítulo III. ESCOLARIZACIÓN DEL ALUMNADO CON NEAE, Art. 18)*
-- **Cita a**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) desde *(Capítulo V. ESCOLARIZACIÓN Y RECURSOS EN AULAS ENCLAVE, Art. 24)*
-- **Cita a**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md) desde *(Capítulo V. ESCOLARIZACIÓN Y RECURSOS EN AULAS ENCLAVE, Art. 24)*
+### Relaciones Directas
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- **Cita**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+
+### Fundamentos de Derecho
+- [**O7_11_2007 Regulacion Evaluacion y Promocion Ensenanza Basica Canarias**](../03_ordenacion_curricular_y_ensenanzas/O7_11_2007_regulacion_evaluacion_promocion_ensenanza_basica_canarias.md)
+- [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D104_2010 Atencion a la Diversidad en Ensenanza No Universitaria**](./D104_2010_regula_atencion_diversidad_alumnado_ensenanza_no_universitaria.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**Orden Adscripción Centros Privados Canarias 2008**](../04_organizacion_escolar_y_funcionamiento/O8_5_2008_adscripcion_funcional_centros_privados_canarias.md)
+

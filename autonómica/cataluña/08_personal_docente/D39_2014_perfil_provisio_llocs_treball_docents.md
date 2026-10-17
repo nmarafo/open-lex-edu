@@ -1,7 +1,8 @@
 ---
 id: norm-cat-d39-2014
 codigo_sintetizado: D 39/2014
-titulo: Decret 39/2014, de 25 de març, pel qual es regulen els procediments per definir el perfil i la provisió dels llocs de treball docents.
+titulo: Decret 39/2014, de 25 de març, pel qual es regulen els procediments per definir
+  el perfil i la provisió dels llocs de treball docents.
 jurisdiccion: Cataluña
 ambito: Autonómico
 tipo_disposicion: Decreto
@@ -24,8 +25,10 @@ tags:
 - perfiles profesionales
 - profesorado
 - cataluña
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-cat-d155-2010
 ---
-
 ## Preàmbul
 
 Decret 39/2014, de 25 de març, pel qual es regulen els procediments per definir el perfil i la provisió dels llocs de treball docents.
@@ -300,7 +303,7 @@ b) Funcionaris dels cossos docents de secundària que hagin adquirit una nova es
 
 a) Funcionaris remoguts per supressió o modificació del lloc de treball que ocupaven amb caràcter definitiu en un centre o servei educatiu, per ocupar un lloc de treball vacant d’un altre centre educatiu públic del mateix municipi on estigués ubicat el lloc de treball del qual han estat remoguts o, si escau, en un centre educatiu públic d’un altre municipi de l’àmbit territorial que determini la convocatòria.
 
-b) Directors de centres educatius públics que, tenint la destinació definitiva en el centre que han dirigit, optin per canviar de centre, en l’àmbit de Catalunya i per una sola vegada, en els dos primers concursos generals de provisió que es convoquin en finalitzar el segon mandat consecutiu o un de posterior, en aplicació de l’article 30.5 del Decret 155/2010, de 2 de novembre, de la direcció dels centres educatius públics i del personal directiu professional docent.
+b) Directors de centres educatius públics que, tenint la destinació definitiva en el centre que han dirigit, optin per canviar de centre, en l’àmbit de Catalunya i per una sola vegada, en els dos primers concursos generals de provisió que es convoquin en finalitzar el segon mandat consecutiu o un de posterior, en aplicació de l’article 30.5 del [Decret 155/2010](../02_gestion_y_administracion_centros/D155_2010_direccio_centres_educatius_publics_personal_directiu.md), de 2 de novembre, de la direcció dels centres educatius públics i del personal directiu professional docent.
 
  c) Funcionaris docents de carrera que hagin cessat o hagin estat remoguts d’un lloc de treball obtingut pel sistema de provisió especial i els que haguessin passat a ocupar un altre lloc de treball a l’Administració amb pèrdua de la plaça docent que ocupaven amb caràcter definitiu.
 
@@ -308,7 +311,7 @@ b) Directors de centres educatius públics que, tenint la destinació definitiva
 
  e) Funcionaris docents reincorporats a la docència a Catalunya per finalització de l’adscripció a llocs o places a l’exterior amb pèrdua de la plaça docent que ocupaven amb caràcter definitiu.
 
-b) Directors de centres educatius públics que, tenint la destinació definitiva en el centre que han dirigit, optin per canviar de centre, en l’àmbit de Catalunya i per una sola vegada, en els dos primers concursos generals de provisió que es convoquin en finalitzar el segon mandat consecutiu o un de posterior, en aplicació de l’article 30.5 del Decret 155/2010, de 2 de novembre, de la direcció dels centres educatius públics i del personal directiu professional docent.
+b) Directors de centres educatius públics que, tenint la destinació definitiva en el centre que han dirigit, optin per canviar de centre, en l’àmbit de Catalunya i per una sola vegada, en els dos primers concursos generals de provisió que es convoquin en finalitzar el segon mandat consecutiu o un de posterior, en aplicació de l’article 30.5 del [Decret 155/2010](../02_gestion_y_administracion_centros/D155_2010_direccio_centres_educatius_publics_personal_directiu.md), de 2 de novembre, de la direcció dels centres educatius públics i del personal directiu professional docent.
 
 c) Funcionaris docents de carrera que hagin cessat o hagin estat remoguts d’un lloc de treball obtingut pel sistema de provisió especial i els que haguessin passat a ocupar un altre lloc de treball a l’Administració amb pèrdua de la plaça docent que ocupaven amb caràcter definitiu.
 
@@ -1858,3 +1861,11 @@ Seguretat i medi ambient
 Grup 12
 
 Serveis socioculturals i a la comunitat
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**D155/2010**](../02_gestion_y_administracion_centros/D155_2010_direccio_centres_educatius_publics_personal_directiu.md)
+

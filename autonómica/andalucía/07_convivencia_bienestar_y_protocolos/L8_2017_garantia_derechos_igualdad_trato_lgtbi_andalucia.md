@@ -23,7 +23,12 @@ fundamentos_derecho:
 - norma_id: norm-and-d19-2007
 - norma_id: norm-and-l2-2014-no-discriminacion-identidad-genero-transexuales-andalucia
 - norma_id: norm-es-2015-8222
+relaciones: {}
+categoria: 07_convivencia_bienestar_y_protocolos
+fecha_promulgacion: '2018-01-15'
+comunidad_autonoma: Andalucía
 ---
+
 # Ley 8/2017, de 28 de diciembre, para garantizar los derechos, la igualdad de trato y no discriminación de las personas LGTBI y sus familiares en Andalucía.
 
 ## Preámbulo
@@ -1669,3 +1674,13 @@ Sevilla, 28 de diciembre de 2017
 SUSANA DÍAZ PACHECO
 Presidenta de la Junta de Andalucía
 00127784
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía.](../01_marco_normativo_general_y_organico/L12_2007_promocion_igualdad_genero_andalucia.md)
+- [Decreto 19/2007, de 23 de enero, por el que se adoptan medidas para la promoción de la ...](./D19_2007_promocion_cultura_paz_mejora_convivencia_centros_andalucia.md)
+- [Ley 2/2014, de 8 de julio, integral para la no discriminación por motivos de identidad ...](./L2_2014_no_discriminacion_identidad_genero_transexuales_andalucia.md)
+- [**BOE-A-2015-8222**](../../../estatal/01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)

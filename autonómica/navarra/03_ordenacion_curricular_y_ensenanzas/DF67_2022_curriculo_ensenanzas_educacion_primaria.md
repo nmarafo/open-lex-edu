@@ -23,16 +23,14 @@ tags:
 - currículo
 - LOMLOE
 - Educación Primaria
-relaciones:
-  desarrolla:
-  - norma_id: norm-es-lo2-2006
-    titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-    descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos
-      de la etapa
+relaciones: {}
 fundamentos_derecho:
-- norma_id: norm-es-lo2-2006
-  titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-  descripcion: Marco orgánico estatal de las enseñanzas mínimas
+- norma_id: norm-es-2021-18812
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-es-rd-157-2022
 ---
 
 # Decreto Foral 67/2022, de 22 de junio, por el que se establece el currículo de las enseñanzas de la etapa de Educación Primaria en la Comunidad Foral de Navarra
@@ -59,11 +57,11 @@ En relación con las evaluaciones diagnósticas, en cuarto curso, los centros ed
 
 En su virtud, previo informe del Consejo Escolar de Navarra, a propuesta del Consejero de Educación y de conformidad con la decisión adoptada por el Gobierno de Navarra en sesión celebrada el día veintidós de junio de dos mil veintidós, decreto:
 
-### Artículo 1.Objeto y ámbito de aplicación.
+## Artículo 1. Objeto y ámbito de aplicación.
 
 El presente decreto foral, cuyo objeto es establecer el currículo de la etapa de Educación Primaria, será de aplicación en los centros públicos, centros privados y centros privados concertados de la Comunidad Foral de Navarra que, debidamente autorizados por el Departamento de Educación, impartan enseñanzas de Educación Primaria.
 
-### Artículo 2.Currículo.
+## Artículo 2. Currículo.
 
 1. A los efectos de lo dispuesto en el presente decreto foral, se entiende por currículo el conjunto de objetivos, competencias (clave y específicas), contenidos enunciados en forma de saberes básicos, métodos pedagógicos y criterios de evaluación que regulan la práctica educativa.
 
@@ -71,7 +69,7 @@ El presente decreto foral, cuyo objeto es establecer el currículo de la etapa d
 
 3. El Departamento de Educación contribuirá al desarrollo del currículo favoreciendo la elaboración de modelos abiertos de programación docente y de materiales didácticos que atiendan a las distintas necesidades del alumnado y del profesorado.
 
-### Artículo 3.Definiciones.
+## Artículo 3. Definiciones.
 
 A efectos de este decreto foral, se entenderá por:
 
@@ -93,17 +91,17 @@ h) Situaciones de aprendizaje: situaciones y actividades que implican el desplie
 
 i) Perfil de salida del alumnado (en adelante, perfil de salida): herramienta en la que se concretan los principios y fines del sistema educativo español referidos a la Educación Básica. El perfil de salida identifica y define, en conexión con los retos del siglo XXI, las competencias clave que el alumnado debe haber desarrollado al finalizar la Educación Básica, e introduce orientaciones sobre el nivel de desempeño esperado al término de la Educación Primaria.
 
-### Artículo 4.La Educación Primaria en el marco del sistema educativo.
+## Artículo 4. La Educación Primaria en el marco del sistema educativo.
 
 1. La Educación Primaria es una etapa educativa que forma parte de la Educación Básica y comprende tres ciclos, de dos cursos cada uno, que se cursarán, ordinariamente, desde el año natural en el que alumnado cumple los seis años hasta el año natural en el que cumple los doce años de edad.
 
 2. La Educación Primaria se organiza en áreas, que tendrán un carácter global e integrador y estarán orientadas al desarrollo de las competencias del alumnado. Dichas áreas podrán ser organizadas en ámbitos.
 
-### Artículo 5.Fines.
+## Artículo 5. Fines.
 
 La finalidad de la Educación Primaria es facilitar al alumnado los aprendizajes de la expresión y comprensión oral, la lectura, la escritura, el cálculo, las habilidades lógicas y matemáticas, la adquisición de nociones básicas de la cultura y el hábito de convivencia, así como los de estudio y trabajo, el sentido artístico, la creatividad y la afectividad, con el fin de garantizar una formación integral que contribuya al pleno desarrollo de la personalidad de las alumnas y alumnos y a su preparación para cursar con aprovechamiento la Educación Secundaria Obligatoria.
 
-### Artículo 6.Principios generales.
+## Artículo 6. Principios generales.
 
 1. La Educación Primaria tiene carácter obligatorio y gratuito.
 
@@ -111,7 +109,7 @@ La finalidad de la Educación Primaria es facilitar al alumnado los aprendizajes
 
 3. Las medidas organizativas, metodológicas y curriculares que se adopten a tal fin se regirán por los principios del Diseño Universal para el Aprendizaje: formas de implicación (el porqué del aprendizaje), medios de representación (el qué del aprendizaje) y medios de acción y expresión (el cómo del aprendizaje).
 
-### Artículo 7.Principios pedagógicos.
+## Artículo 7. Principios pedagógicos.
 
 1. En esta etapa se pondrá especial énfasis en garantizar la inclusión educativa, la atención personalizada al alumnado y a sus necesidades de aprendizaje, la participación y la convivencia, la prevención de dificultades de aprendizaje y la puesta en práctica de mecanismos de refuerzo y flexibilización, alternativas metodológicas u otras medidas adecuadas tan pronto como se detecten cualesquiera de estas situaciones.
 
@@ -133,7 +131,7 @@ La finalidad de la Educación Primaria es facilitar al alumnado los aprendizajes
 
 10. En la enseñanza de las lenguas extranjeras, se priorizará la comprensión, la expresión y la interacción oral. La lengua castellana o, en su caso, el euskera solo se utilizará como apoyo en el proceso de aprendizaje de aquellas.
 
-### Artículo 8.Objetivos de la etapa.
+## Artículo 8. Objetivos de la etapa.
 
 La Educación Primaria contribuirá a desarrollar en las niñas y niños las capacidades que les permitan:
 
@@ -165,7 +163,7 @@ m) Desarrollar sus capacidades afectivas en todos los ámbitos de la personalida
 
 n) Desarrollar hábitos cotidianos de movilidad activa autónoma saludable, fomentando la educación vial y actitudes de respeto que incidan en la prevención de los accidentes de tráfico.
 
-### Artículo 9.Organización de la etapa. Áreas.
+## Artículo 9. Organización de la etapa. Áreas.
 
 1. La etapa de Educación Primaria se organiza, con carácter general, en áreas. Las alumnas y alumnos cursarán las siguientes áreas en cada uno de los cursos de la etapa:
 
@@ -199,7 +197,7 @@ g) Matemáticas.
 
 9. Con el objeto de reforzar la inclusión, el Departamento de Educación, en atención a las diferencias individuales, podrá incorporar a su oferta educativa el conocimiento y la toma de conciencia sobre las distintas formas de comunicación y soportes utilizados por el alumnado con discapacidad, tales como el conocimiento de sistemas aumentativos y alternativos de comunicación, incluyendo los productos de apoyo a la comunicación oral y las lenguas de signos españolas.
 
-### Artículo 10.Perfil de salida, competencias clave y descriptores operativos.
+## Artículo 10. Perfil de salida, competencias clave y descriptores operativos.
 
 1. En el anexo I del presente decreto foral se establece el perfil de salida que recoge las competencias clave concretadas en descriptores operativos que orientan sobre el nivel de desempeño esperado al completar la Educación Primaria y favorecen y explicitan la continuidad, la coherencia y la cohesión entre las dos etapas de la Enseñanza Básica.
 
@@ -225,7 +223,7 @@ g) Matemáticas.
 
 4. Las enseñanzas establecidas en el presente decreto foral tienen por objeto garantizar el desarrollo de las competencias clave previsto en el perfil de salida.
 
-### Artículo 11.Competencias específicas, métodos pedagógicos, criterios de evaluación, saberes básicos y situaciones de aprendizaje.
+## Artículo 11. Competencias específicas, métodos pedagógicos, criterios de evaluación, saberes básicos y situaciones de aprendizaje.
 
 1. En el anexo II del presente decreto foral se fijan las competencias específicas de cada área, que serán comunes para todos los ciclos de la etapa, así como los criterios de evaluación y los contenidos enunciados en forma de saberes básicos que se establecen para cada ciclo en cada una de las áreas.
 
@@ -235,15 +233,15 @@ g) Matemáticas.
 
 4. Para la adquisición y desarrollo tanto de las competencias clave como de las competencias específicas, el equipo docente planificará situaciones de aprendizaje. Con el fin de facilitar al profesorado su propia práctica, en el anexo III del presente decreto foral se enuncian orientaciones para su diseño.
 
-### Artículo 12.Tutoría y orientación.
+## Artículo 12. Tutoría y orientación.
 
 1. En la Educación Primaria, la orientación y la acción tutorial acompañarán el proceso educativo individual y colectivo del alumnado, fomentando, asimismo, el respeto mutuo, el respeto a las diversidades y la cooperación entre iguales, con especial atención a la igualdad de género.
 
-2. Desde la tutoría se coordinará la intervención educativa del conjunto del profesorado y se mantendrá una relación permanente con las madres, los padres, las tutoras o los tutores legales, a fin de facilitar el ejercicio de los derechos reconocidos en el artículo 4.1.d)y g) de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación.
+2. Desde la tutoría se coordinará la intervención educativa del conjunto del profesorado y se mantendrá una relación permanente con las madres, los padres, las tutoras o los tutores legales, a fin de facilitar el ejercicio de los derechos reconocidos en el artículo 4.1.d) y g) de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación.
 
 3. A lo largo del tercer ciclo, desde la tutoría se coordinará la incorporación de elementos de orientación educativa, académica y profesional que incluyan, al menos, el progresivo descubrimiento de estudios y profesiones, así como la generación de intereses vocacionales libres de estereotipos sexistas.
 
-### Artículo 13.Evaluación.
+## Artículo 13. Evaluación.
 
 1. La evaluación del alumnado será global, continua y formativa, y tendrá en cuenta el grado de desarrollo de las competencias clave y su progreso en el conjunto de los procesos de aprendizaje.
 
@@ -257,7 +255,7 @@ g) Matemáticas.
 
 6. El profesorado evaluará tanto los aprendizajes del alumnado como los procesos de enseñanza y su propia práctica docente.
 
-### Artículo 14.Promoción.
+## Artículo 14. Promoción.
 
 1. Al final de cada ciclo, el equipo docente adoptará las decisiones relativas a la promoción del alumnado de manera colegiada, tomando especialmente en consideración la información y el criterio de la tutora o el tutor.
 
@@ -269,7 +267,7 @@ g) Matemáticas.
 
 5. Con el fin de garantizar la continuidad del proceso de formación del alumnado, cada alumna o alumno dispondrá al finalizar la etapa de un informe sobre su evolución y el grado de desarrollo de las competencias clave, según disponga el Departamento de Educación.
 
-### Artículo 15.Atención a las diferencias individuales.
+## Artículo 15. Atención a las diferencias individuales.
 
 1. Con objeto de reforzar la inclusión y asegurar el derecho a una educación de calidad, en esta etapa se pondrá especial énfasis en la atención individualizada a las alumnas y alumnos, en la detección precoz de sus necesidades específicas y en el establecimiento de mecanismos de apoyo y refuerzo para evitar la permanencia en un mismo curso, particularmente en entornos socialmente desfavorecidos.
 
@@ -279,7 +277,7 @@ g) Matemáticas.
 
 4. Los mecanismos de apoyo y refuerzo que deberán ponerse en práctica tan pronto como se detecten dificultades de aprendizaje serán tanto organizativos como curriculares y metodológicos. Entre ellos podrán considerarse el apoyo en el grupo ordinario, los agrupamientos flexibles o las adaptaciones del currículo.
 
-### Artículo 16.Alumnado con necesidades específicas de apoyo educativo.
+## Artículo 16. Alumnado con necesidades específicas de apoyo educativo.
 
 A) Principios generales.
 
@@ -317,7 +315,7 @@ E) Alumnado con altas capacidades intelectuales.
 
 2. En los términos que establezca el Departamento de Educación, se podrá flexibilizar la escolarización del alumnado de altas capacidades intelectuales, de forma que pueda reducirse un curso la duración de la etapa, cuando se prevea que esta es la medida más adecuada para el desarrollo de su equilibrio personal y su socialización, siempre y cuando las medidas ordinarias no hayan sido suficientes para dar respuesta a las necesidades educativas de la alumna o el alumno.
 
-### Artículo 17.Autonomía de los centros.
+## Artículo 17. Autonomía de los centros.
 
 1. El Departamento de Educación facilitará a los centros educativos el ejercicio de su autonomía pedagógica, de organización y de gestión, en los términos recogidos en el título V, capítulo II de la Ley Orgánica 2/2006, de 3 de mayo, y en las normas que la desarrollan.
 
@@ -331,17 +329,17 @@ E) Alumnado con altas capacidades intelectuales.
 
 6. Para garantizar la continuidad del proceso de formación y una transición y evolución positiva desde la Educación Infantil a la Educación Primaria y desde ésta a la Educación Secundaria Obligatoria, el Departamento de Educación y los centros establecerán mecanismos que favorezcan la coordinación entre las diferentes etapas.
 
-### Artículo 18.Evaluación de diagnóstico.
+## Artículo 18. Evaluación de diagnóstico.
 
-1. En el cuarto curso de Educación Primaria, todos los centros educativos realizarán una evaluación de diagnóstico de las competencias adquiridas por su alumnado. Esta evaluación, que será responsabilidad del Departamento de Educación, tendrá carácter informativo, formativo y orientador para los centros, para el profesorado, para el alumnado y sus familias o tutoras y tutores legales y para el conjunto de la comunidad educativa. Esta evaluación, de carácter censal, tendrá como marco de referencia el establecido de acuerdo con el artículo 144.1de la Ley Orgánica 2/2006, de 3 de mayo.
+1. En el cuarto curso de Educación Primaria, todos los centros educativos realizarán una evaluación de diagnóstico de las competencias adquiridas por su alumnado. Esta evaluación, que será responsabilidad del Departamento de Educación, tendrá carácter informativo, formativo y orientador para los centros, para el profesorado, para el alumnado y sus familias o tutoras y tutores legales y para el conjunto de la comunidad educativa. Esta evaluación, de carácter censal, tendrá como marco de referencia el establecido de acuerdo con el artículo 144.1 de la Ley Orgánica 2/2006, de 3 de mayo.
 
 2. En el marco de los planes de mejora a los que se refiere el artículo 121 de la antedicha ley orgánica, y a partir del análisis de los resultados de la evaluación de diagnóstico, el Departamento de Educación promoverá que los centros educativos elaboren propuestas de actuación que contribuyan a que el alumnado alcance las competencias establecidas, permitan adoptar medidas de mejora de la calidad y la equidad de la educación y orienten la práctica docente.
 
-### Artículo 19.Participación y derecho a la información de madres, padres, tutoras o tutores legales.
+## Artículo 19. Participación y derecho a la información de madres, padres, tutoras o tutores legales.
 
 Las madres, los padres, las tutoras o los tutores legales deberán participar y apoyar la evolución del proceso educativo de sus hijas, hijos, tuteladas o tutelados, colaborando en las medidas de apoyo o refuerzo que adopten los centros para facilitar su progreso. Tendrán, además, derecho a conocer las decisiones relativas a su evaluación y promoción, así como al acceso a los documentos oficiales de su evaluación y a las pruebas y documentos de las evaluaciones que se les realicen, en la parte referida a la alumna o alumno de que se trate, sin perjuicio del respeto a las garantías establecidas en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, y demás normativa aplicable en materia de protección de datos de carácter personal.
 
-### Artículo 20.Documentos e informes de evaluación.
+## Artículo 20. Documentos e informes de evaluación.
 
 1. En la Educación Primaria, los documentos oficiales de evaluación son las actas de evaluación, el expediente académico, el historial académico, el informe de final de etapa y, en su caso, el informe personal por traslado.
 
@@ -349,9 +347,9 @@ Las madres, los padres, las tutoras o los tutores legales deberán participar y 
 
 3. El Departamento de Educación establecerá las características de los informes finales de ciclo y etapa a los que se refieren los apartados 4 y 5 del artículo 14 del presente decreto foral.
 
-4. Los documentos oficiales de evaluación deberán recoger la mención del presente decreto foral. Cuando hayan de surtir efectos fuera del ámbito de la Comunidad Foral de Navarra, se estará a lo dispuesto en el artículo 15.3de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
+4. Los documentos oficiales de evaluación deberán recoger la mención del presente decreto foral. Cuando hayan de surtir efectos fuera del ámbito de la Comunidad Foral de Navarra, se estará a lo dispuesto en el artículo 15.3 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
 
-### Artículo 21.Actas de evaluación.
+## Artículo 21. Actas de evaluación.
 
 1. Las actas de evaluación se extenderán para cada uno de los cursos y se cerrarán al término del período lectivo ordinario. Comprenderán, al menos, la relación nominal del alumnado que compone el grupo, junto con los resultados de la evaluación de las áreas o ámbitos y las decisiones sobre promoción y permanencia.
 
@@ -361,7 +359,7 @@ Las madres, los padres, las tutoras o los tutores legales deberán participar y 
 
 4. Las actas de evaluación serán firmadas por la tutora o el tutor del grupo y llevará el visto bueno de la persona titular de la dirección del centro educativo.
 
-### Artículo 22.Expediente académico.
+## Artículo 22. Expediente académico.
 
 1. El expediente académico recogerá, junto con los datos de identificación del centro, los de la alumna o alumno, así como la información relativa a su proceso de evaluación. Se abrirá en el momento de incorporación al centro y recogerá, al menos, los resultados de la evaluación de las áreas o ámbitos, las decisiones de promoción de etapa, las medidas de apoyo educativo y las adaptaciones curriculares que se hayan adoptado para la alumna o alumno.
 
@@ -369,7 +367,7 @@ Las madres, los padres, las tutoras o los tutores legales deberán participar y 
 
 3. La custodia y el archivo de los expedientes académicos corresponden a los centros educativos en que se hayan realizado los estudios de las enseñanzas correspondientes, y serán supervisados por el Servicio de Inspección Educativa.
 
-### Artículo 23.Historial académico.
+## Artículo 23. Historial académico.
 
 1. El historial académico llevará el visto bueno de la directora o director del centro educativo y tendrá valor acreditativo de los estudios realizados. Como mínimo, recogerá los datos identificativos de la alumna o alumno, las áreas cursadas en cada uno de los años de escolarización, las medidas curriculares y organizativas aplicadas, los resultados de la evaluación, las decisiones sobre promoción y permanencia, la información relativa a los cambios de centro y las fechas en que se hubieran producido los diferentes hitos. Deberá figurar, asimismo, la indicación de las áreas que se hubieran cursado con adaptaciones curriculares significativas.
 
@@ -377,13 +375,13 @@ Las madres, los padres, las tutoras o los tutores legales deberán participar y 
 
 3. Tras finalizar la etapa, el historial académico de Educación Primaria se entregará a las madres, padres, tutoras o tutores legales de la alumna o alumno. Igualmente, se enviará una copia del historial académico y del informe final de etapa al centro de Educación Secundaria en el que vaya a proseguir sus estudios la alumna o alumno, previa petición de dicho centro.
 
-### Artículo 24.Informe personal por traslado.
+## Artículo 24. Informe personal por traslado.
 
 1. En caso de traslado antes de finalizar la etapa, el centro de origen deberá remitir al de destino, y a petición de este, el informe personal por traslado, junto a una copia del historial académico. El centro receptor abrirá el correspondiente expediente académico y la nueva matriculación adquirirá carácter definitivo una vez recibida la copia del historial académico.
 
 2. El informe personal por traslado contendrá los resultados de las evaluaciones que se hubieran realizado, la aplicación, en su caso, de medidas curriculares y organizativas, y todas aquellas observaciones que se consideren oportunas acerca del progreso general de la alumna o alumno.
 
-### Artículo 25.Autenticidad, seguridad y confidencialidad.
+## Artículo 25. Autenticidad, seguridad y confidencialidad.
 
 1. El Departamento de Educación establecerá los procedimientos oportunos para garantizar la autenticidad de los documentos oficiales de evaluación, la integridad de los datos recogidos en los mismos y su supervisión y custodia, así como su conservación y traslado en caso de supresión o extinción del centro.
 
@@ -393,11 +391,11 @@ Las madres, los padres, las tutoras o los tutores legales deberán participar y 
 
 4. El expediente electrónico de la alumna o el alumno estará constituido, al menos, por los datos contenidos en los documentos oficiales de evaluación, y cumplirá con lo establecido en el Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica.
 
-## Disposición Adicional Primera.Implantación y horario.
+## Disposición Adicional Primera. Implantación y horario.
 
 El Departamento de Educación, mediante orden foral, regulará la implantación y el horario de estas enseñanzas.
 
-## Disposición Adicional Segunda.Enseñanzas de religión.
+## Disposición Adicional Segunda. Enseñanzas de religión.
 
 1. Las enseñanzas de religión se incluirán en la Educación Primaria de acuerdo con lo establecido en la disposición adicional primera del Real Decreto 157/2022, de 1 de marzo, por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria, que desarrolla lo recogido en la disposición adicional segunda de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
 
@@ -411,17 +409,17 @@ El Departamento de Educación, mediante orden foral, regulará la implantación 
 
 6. Con el fin de garantizar el principio de igualdad y la libre concurrencia entre todo el alumnado, las calificaciones que se hubieran obtenido en la evaluación de las enseñanzas de religión no se computarán en las convocatorias en las que deban entrar en concurrencia los expedientes académicos.
 
-## Disposición Adicional Tercera.Enseñanzas del sistema educativo español impartidas en lenguas extranjeras.
+## Disposición Adicional Tercera. Enseñanzas del sistema educativo español impartidas en lenguas extranjeras.
 
 El Departamento de Educación podrá autorizar que una parte de las áreas del currículo se impartan en lenguas extranjeras, sin que ello suponga modificación de los aspectos básicos del currículo regulados en el presente decreto foral. En este caso, procurará que a lo largo de la etapa las alumnas y alumnos adquieran la terminología propia de las áreas, tanto en la lengua extranjera como en castellano o, si fuera el caso, en euskera.
 
-## Disposición Transitoria Primera.Aplicabilidad, durante el año académico 20222023, del Decreto Foral 60/2014, de 16 de julio, por el que se establece el currículo de las enseñanzas de Educación Primaria en la Comunidad Foral de Navarra.
+Disposición Transitoria Primera. Aplicabilidad, durante el año académico 20222023, del Decreto Foral 60/2014, de 16 de julio, por el que se establece el currículo de las enseñanzas de Educación Primaria en la Comunidad Foral de Navarra.
 
 1. Durante el año académico 2022-2023, las enseñanzas reguladas de acuerdo con el Decreto Foral 60/2014, de 16 de julio, por el que se establece el currículo de las enseñanzas de Educación Primaria en la Comunidad Foral de Navarra, serán de aplicación en los cursos segundo, cuarto y sexto de Educación Primaria.
 
 2. Durante el año académico 2022-2023, los estándares de aprendizaje evaluables que figuran en los anexos del citado Decreto Foral 60/2014, de 16 de julio, tendrán carácter meramente orientativo para los cursos segundo, cuarto y sexto de Educación Primaria.
 
-## Disposición Transitoria Segunda.Evaluación durante el año académico 20222023.
+## Disposición Transitoria Segunda. Evaluación durante el año académico 20222023.
 
 Durante el año académico 2022-2023, en los cursos segundo, cuarto y sexto de Educación Primaria será de aplicación lo dispuesto en los capítulos I y II del Real Decreto 984/2021, de 16 de noviembre, por el que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional.
 
@@ -431,15 +429,15 @@ Durante el año académico 2022-2023, en los cursos segundo, cuarto y sexto de E
 
 2. En las normas de igual o inferior rango, queda derogado todo aquello que se oponga a lo establecido en el presente decreto foral.
 
-## Disposición Final Primera.Calendario de implantación.
+## Disposición Final Primera. Calendario de implantación.
 
 Lo dispuesto en el presente decreto foral se implantará para los cursos primero, tercero y quinto en el curso escolar 2022-2023, y para los cursos segundo, cuarto y sexto en el curso 2023-2024.
 
-## Disposición Final Segunda.Desarrollo normativo.
+## Disposición Final Segunda. Desarrollo normativo.
 
 Se autoriza al consejero o consejera competente en materia educativa para dictar cuantas disposiciones sean necesarias para la ejecución y desarrollo de lo establecido en el presente decreto foral.
 
-## Disposición Final Tercera.Entrada en vigor.
+## Disposición Final Tercera. Entrada en vigor.
 
 El presente decreto foral entrará en vigor el día siguiente al de su publicación en el Boletín Oficial de Navarra.
 
@@ -447,16 +445,14 @@ El presente decreto foral entrará en vigor el día siguiente al de su publicaci
 
 ## ANEXO I
 
-Vínculo a objeto
-
 ## ANEXO II.
 
 ## ANEXO II
-
-Vínculo a objeto
 
 ## ANEXO III.
 
 ## ANEXO III
 
-Vínculo a objeto
+Contacte con nosotros |
+Accesibilidad |
+Aviso legal |

@@ -38,33 +38,7 @@ relaciones:
     - Art. 173
     - Art. 9
     - Art. 211
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II. Actuaciones en situación de desprotección social del
-      menor e instituciones de protección de menores
-    articulos_origen:
-    - D. Final decimoquinta. Disposición final decimosexta.
-    titulo_destino: Título I
-    capitulo_destino: Capítulo III
-    articulos_destino:
-    - Art. 158
-    - Art. 173
-    - Art. 9
-    - Art. 211
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II. Actuaciones en situación de desprotección social del
-      menor e instituciones de protección de menores
-    capitulo_origen: Capítulo II. Derechos del menor.
-    articulos_origen:
-    - Art. 7
   cita:
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II. Actuaciones en situación de desprotección social del
-      menor e instituciones de protección de menores
-    capitulo_origen: Capítulo II. Derechos del menor.
-    articulos_origen:
-    - Art. 3
-    articulos_destino:
-    - Art. 3
   - norma_id: norm-es-2000-544
     titulo_origen: Título II. Actuaciones en situación de desprotección social del
       menor e instituciones de protección de menores
@@ -93,49 +67,7 @@ relaciones:
       del menor.
     articulos_origen:
     - Art. 22
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    capitulo_origen: Capítulo IV. Centros de protección específicos de menores con
-      problemas de conducta.
-    articulos_origen:
-    - Art. 31
-    titulo_destino: Título IX
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    capitulo_origen: Capítulo IV. Centros de protección específicos de menores con
-      problemas de conducta.
-    articulos_origen:
-    - D. Final segunda.
-    articulos_destino:
-    - Art. 9
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    capitulo_origen: Capítulo IV. Centros de protección específicos de menores con
-      problemas de conducta.
-    articulos_origen:
-    - D. Final octava. El artículo 174.2 del Código Civil queda redactado como sigue:.
   fundamentado_en:
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    capitulo_origen: Capítulo IV. Centros de protección específicos de menores con
-      problemas de conducta.
-    articulos_origen:
-    - D. Final vigésima.... primera.
-    articulos_destino:
-    - Art. 10
-    - Art. 21
-    - Art. 23
-    - Art. 149
-    disposiciones_destino:
-    - D. Transitoria única
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    capitulo_origen: Capítulo IV. Centros de protección específicos de menores con
-      problemas de conducta.
-    articulos_origen:
-    - D. Final vigésima.... primera.
-    articulos_destino:
-    - Art. 149
   - norma_id: norm-es-ce-1978
   - norma_id: norm-es-lo-1-1982
   fundamento_de:
@@ -146,14 +78,9 @@ relaciones:
   - norma_id: norm-es-lo-3-2018
   - norma_id: norm-es-lo-5-2000
   - norma_id: norm-es-lo-8-2021
-  - norma_id: norm-mad-d-23-2023
-  - norma_id: norm-and-d147-2002
-  - norma_id: norm-mad-d-32-2019
-  - norma_id: norm-mad-o-1240-2013
   fundamentos_derecho:
   - norma_id: norm-es-ce-1978
   articulos:
-  - norma_id: '39'
   - norma_id: norm-es-lo-1-1982
 fundamentos_derecho:
 - norma_id: norm-es-lo-1-1982
@@ -1098,12 +1025,12 @@ La presente Ley entrará en vigor a los treinta días de su publicación en el �
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO1_1982 Proteccion Civil del Derecho al Honor e Intimidad**](./LO1_1982_proteccion_civil_derecho_honor_intimidad_personal.md) (Título I, Capítulo III, Art. 158, Art. 173, Art. 9, Art. 211) desde *(Título II. Actuaciones en situación de desprotección social del menor e instituciones de protección de menores, D. Final decimoquinta. Disposición final decimosexta.)*
-- **Desarrolla**: `norm-es-c-1978` (Título I, Capítulo III, Art. 158, Art. 173, Art. 9, Art. 211) desde *(Título II. Actuaciones en situación de desprotección social del menor e instituciones de protección de menores, D. Final decimoquinta. Disposición final decimosexta.)*
-- **Desarrolla**: `norm-es-c-1978` desde *(Título II. Actuaciones en situación de desprotección social del menor e instituciones de protección de menores, Capítulo II. Derechos del menor., Art. 7)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 10, Art. 21, Art. 23, Art. 149, D. Transitoria única) desde *(Título II, Capítulo IV. Centros de protección específicos de menores con problemas de conducta., D. Final vigésima.... primera.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149) desde *(Título II, Capítulo IV. Centros de protección específicos de menores con problemas de conducta., D. Final vigésima.... primera.)*
+### Relaciones Directas
+- **Desarrolla**: [**LO1_1982 Proteccion Civil del Derecho al Honor e Intimidad**](./LO1_1982_proteccion_civil_derecho_honor_intimidad_personal.md)
+- **Cita**: [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
+- **Cita**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- **Cita**: [**LO5_2000 Responsabilidad Penal de los Menores**](./LO5_2000_reguladora_responsabilidad_penal_menores.md)
+- **Cita**: [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
 - **Fundamentado en**: [**CE_1978 Constitucion Espanola**](./DOC1_constitucion_espanola.md)
 - **Fundamentado en**: [**LO1_1982 Proteccion Civil del Derecho al Honor e Intimidad**](./LO1_1982_proteccion_civil_derecho_honor_intimidad_personal.md)
 - **Fundamento de**: [**BOE-A-2004-15601**](./LO1774_2004_aprueba_reglamento_ley_organica_reguladora_responsabilidad.md)
@@ -1113,15 +1040,13 @@ La presente Ley entrará en vigor a los treinta días de su publicación en el �
 - **Fundamento de**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
 - **Fundamento de**: [**LO5_2000 Responsabilidad Penal de los Menores**](./LO5_2000_reguladora_responsabilidad_penal_menores.md)
 - **Fundamento de**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
-- **Fundamento de**: `norm-mad-d-23-2023`
-- **Fundamento de**: `norm-and-d147-2002`
-- **Fundamento de**: `norm-mad-d-32-2019`
-- **Fundamento de**: `norm-mad-o-1240-2013`
-- **Cita a**: `norm-es-c-1978` (Art. 3) desde *(Título II. Actuaciones en situación de desprotección social del menor e instituciones de protección de menores, Capítulo II. Derechos del menor., Art. 3)*
-- **Cita a**: [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md) desde *(Título II. Actuaciones en situación de desprotección social del menor e instituciones de protección de menores, Capítulo IV. Medidas y principios rectores de la acción administrativa., Art. 10)*
-- **Cita a**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md) (Art. 1) desde *(Título II, Capítulo I. Actuaciones en situaciones de desprotección social del menor., Art. 17)*
-- **Cita a**: [**LO5_2000 Responsabilidad Penal de los Menores**](./LO5_2000_reguladora_responsabilidad_penal_menores.md) (Art. 3) desde *(Título II, Capítulo I. Actuaciones en situaciones de desprotección social del menor., Art. 17 bis)*
-- **Cita a**: [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md) desde *(Título II, Capítulo I. Actuaciones en situaciones de desprotección social del menor., Art. 22)*
-- **Cita a**: `norm-es-c-1978` (Título IX) desde *(Título II, Capítulo IV. Centros de protección específicos de menores con problemas de conducta., Art. 31)*
-- **Cita a**: `norm-es-c-1978` (Art. 9) desde *(Título II, Capítulo IV. Centros de protección específicos de menores con problemas de conducta., D. Final segunda.)*
-- **Cita a**: `norm-es-c-1978` desde *(Título II, Capítulo IV. Centros de protección específicos de menores con problemas de conducta., D. Final octava. El artículo 174.2 del Código Civil queda redactado como sigue:.)*
+- **Fundamentos derecho**: [**CE_1978 Constitucion Espanola**](./DOC1_constitucion_espanola.md)
+- **Articulos**: [**LO1_1982 Proteccion Civil del Derecho al Honor e Intimidad**](./LO1_1982_proteccion_civil_derecho_honor_intimidad_personal.md)
+
+### Fundamentos de Derecho
+- [**LO1_1982 Proteccion Civil del Derecho al Honor e Intimidad**](./LO1_1982_proteccion_civil_derecho_honor_intimidad_personal.md)
+- [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
+- [**LO5_2000 Responsabilidad Penal de los Menores**](./LO5_2000_reguladora_responsabilidad_penal_menores.md)
+- [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+

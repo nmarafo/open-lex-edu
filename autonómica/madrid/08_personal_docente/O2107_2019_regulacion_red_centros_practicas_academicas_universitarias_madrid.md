@@ -16,7 +16,7 @@ fecha_disposicion: '2019-07-12'
 fecha_publicacion: '2019-07-12'
 boletin: BOCM
 numero_boletin: '164'
-estado: Vigente
+estado: Derogada
 redaccion: original
 fuente_oficial: https://www.bocm.es/boletin/CM_Orden_BOCM/2019/07/12/BOCM-20190712-12.PDF
 clasificacion:
@@ -28,15 +28,18 @@ tags:
 - formacion_inicial
 - madrid
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2015-8470
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-rd-1834-2008
 - norma_id: norm-es-2016-3229
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+- norma_id: norm-mad-d120-2017
+relaciones:
+  derogada_por:
+  - norma_id: norm-mad-ins-2026-001
 ---
 # Orden 2107/2019, de 4 de julio, de la Consejería de Educación e Investigación, por la que se establece el procedimiento para la realización del Prácticum del Máster en Profesorado de Educación Secundaria Obligatoria y Bachillerato, Formación Profesional y Enseñanzas de Idiomas y de la Formación equivalente durante el curso 2019-2020 en centros de la Comunidad de Madrid
 
@@ -50,7 +53,7 @@ por la que se establece el procedimiento para la realización del Prácticum del
 Máster en Profesorado de Educación Secundaria Obligatoria y Bachillerato,
 Formación Profesional y Enseñanzas de Idiomas y de la Formación equivalente
 durante el curso 2019-2020 en centros de la Comunidad de Madrid.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, establece en los artículos 94, 95 y 97 que para
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, establece en los artículos 94, 95 y 97 que para
 impartir enseñanza en los niveles de Educación Secundaria Obligatoria, Bachillerato, For-
 mación Profesional y Enseñanza de Idiomas será necesario estar en posesión de la forma-
 ción pedagógica y didáctica de nivel de Postgrado, de acuerdo con lo dispuesto en el artícu-
@@ -72,12 +75,12 @@ Secundaria Obligatoria y Bachillerato, Formación Profesional y Enseñanza de Id
 Asimismo, la disposición adicional primera del [Real Decreto 1834/2008](../../../estatal/02_gestion_y_administracion_centros/RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md), de 8 de no-
 viembre, preceptúa que la formación pedagógica y didáctica del profesorado que no puede
 acceder a los estudios de Máster por razones derivadas de su titulación, se acreditará me-
-diante una formación equivalente a la exigida en el artículo 100 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md),
+diante una formación equivalente a la exigida en el artículo 100 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
 de 3 de mayo. En este sentido, la Orden EDU/2645/2011, de 23 de septiembre, modificada
 por la Orden ECD/1058/2013, establece la Formación equivalente a la formación pedagó-
 gica y didáctica exigible para aquellas personas que, estando en posesión de una titulación
 declarada equivalente a efectos de docencia, no pueden realizar los estudios de máster, con-
-forme a lo establecido en el artículo 100 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+forme a lo establecido en el artículo 100 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 Tanto para el Máster en Formación de Profesorado como para la Formación equiva-
 lente se establece una fase de Prácticum obligatoria que se realizará en colaboración con las
 instituciones educativas establecidas mediante convenios entre las Universidades y las Ad-
@@ -102,7 +105,7 @@ bitual con menores en cuanto a la exigencia de no haber sido condenado por sente
 por algún delito contra la libertad e indemnidad sexual. A tal fin y en su virtud,
 DISPONGO:
 
-#### Artículo . #### Artículo . Primero
+Primero
 
 Universidades
 1.
@@ -138,8 +141,8 @@ Centros de prácticas
 Podrán ser centros de prácticas del alumnado del Máster en Profesorado de Edu-
 cación Secundaria Obligatoria y Bachillerato, Formación Profesional y Enseñanzas de Idio-
 mas los centros educativos de la Comunidad de Madrid en los que se impartan todas o al-
-guna de dichas enseñanzas en los términos establecidos en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de
-mayo, de Educación, modificada por la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la
+guna de dichas enseñanzas en los términos establecidos en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de
+mayo, de Educación, modificada por la Ley Orgánica 8/2013, de 9 de diciembre, para la
 mejora de la calidad educativa. Los alumnos de la Formación equivalente al Máster reali-
 zarán las prácticas en los centros educativos de la Comunidad de Madrid que impartan en-
 señanzas de Formación Profesional.
@@ -235,7 +238,7 @@ y pautas del plan de prácticas de la Escuela o Facultad Universitaria correspon
 
 BOCM
 4.
-De acuerdo con el artículo 7.2 del Decreto 120/2017, por el que se regula la forma-
+De acuerdo con el artículo 7.2 del [Decreto 120/2017](./D120_2017_formacion_permanente_dedicacion_innovacion_personal_docente_madrid.md), por el que se regula la forma-
 ción permanente, la dedicación y la innovación del personal docente no universitario de la Co-
 munidad de Madrid, “tendrán la consideración de actividades de innovación las tutorías en re-
 lación con las prácticas que habiliten al profesorado para el ejercicio de la función docente”. Se
@@ -412,3 +415,22 @@ Madrid, a 4 de julio de 2019.
 El Consejero de Educación e Investigación,
 RAFAEL VAN GRIEKEN SALVADOR
 (03/24.528/19)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Derogada por**: [**Instrucciones Comienzo Curso 2026-2027 Madrid**](../04_organizacion_escolar_y_funcionamiento/I15_7_2026_instrucciones_comienzo_curso_centros_docentes_publicos_madrid.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2015-8470**](../../../estatal/01_marco_normativo_general_y_organico/L26_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**](../../../estatal/02_gestion_y_administracion_centros/RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md)
+- [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**D120_2017 Formacion Permanente Dedicacion e Innovacion del Personal Docente Madrid**](./D120_2017_formacion_permanente_dedicacion_innovacion_personal_docente_madrid.md)
+

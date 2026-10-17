@@ -1,7 +1,10 @@
 ---
 id: norm-ara-r29-4-2025
 codigo_sintetizado: R29_04_2025 Calendario escolar e instrucciones del curso en Aragon
-titulo: Resolución de 29 de abril de 2025, de la Dirección General de Planificación, Centros y Formación Profesional, por la que se establece el calendario escolar y las instrucciones complementarias para el curso escolar en la Comunidad Autónoma de Aragón
+titulo: Resolución de 29 de abril de 2025, de la Dirección General de Planificación,
+  Centros y Formación Profesional, por la que se establece el calendario escolar y
+  las instrucciones complementarias para el curso escolar en la Comunidad Autónoma
+  de Aragón
 jurisdiccion: Aragón
 ambito: Autonómico
 organo_emisor: Dirección General de Planificación, Centros y Formación Profesional
@@ -26,17 +29,19 @@ tags:
 relaciones:
   fundamentado_en:
   - norma_id: norm-ara-d45-2024
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-ara-d45-2024
 ---
-
 # Resolución de 29 de abril de 2025, de la Dirección General de Planificación, Centros y Formación Profesional, por la que se establece el calendario escolar y las instrucciones complementarias para el curso escolar en la Comunidad Autónoma de Aragón
 
 ## Preámbulo
 
-El Estatuto de Autonomía de Aragón atribuye a la Comunidad Autónoma la competencia exclusiva en materia de enseñanza no universitaria, sin perjuicio de las facultades estatales básicas derivadas del artículo 27 de la Constitución Española y de la Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE), modificada por la Ley Orgánica 3/2020, de 29 de diciembre (LOMLOE).
+El Estatuto de Autonomía de Aragón atribuye a la Comunidad Autónoma la competencia exclusiva en materia de enseñanza no universitaria, sin perjuicio de las facultades estatales básicas derivadas del artículo 27 de la Constitución Española y de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE), modificada por la Ley Orgánica 3/2020, de 29 de diciembre (LOMLOE).
 
-De conformidad con lo dispuesto en la disposición adicional quinta de la Ley Orgánica 2/2006, de 3 de mayo, el calendario escolar comprenderá un mínimo de 175 días lectivos para las enseñanzas obligatorias. Corresponde a la Administración educativa autonómica fijar anualmente el marco temporal de las actividades lectivas, los períodos vacacionales, los días festivos y las directrices organizativas para el inicio y desarrollo del curso escolar.
+De conformidad con lo dispuesto en la disposición adicional quinta de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, el calendario escolar comprenderá un mínimo de 175 días lectivos para las enseñanzas obligatorias. Corresponde a la Administración educativa autonómica fijar anualmente el marco temporal de las actividades lectivas, los períodos vacacionales, los días festivos y las directrices organizativas para el inicio y desarrollo del curso escolar.
 
-El Decreto 45/2024, de 20 de marzo, del Gobierno de Aragón, por el que se establece la estructura orgánica del Departamento de Educación, Ciencia y Universidades, confiere a la Dirección General de Planificación, Centros y Formación Profesional las competencias sobre ordenación temporal de los centros docentes y fijación del calendario escolar.
+El [Decreto 45/2024](../01_marco_normativo_general_y_organico/D45_2024_estructura_organica_departamento_educacion_ciencia_universidades.md), de 20 de marzo, del Gobierno de Aragón, por el que se establece la estructura orgánica del Departamento de Educación, Ciencia y Universidades, confiere a la Dirección General de Planificación, Centros y Formación Profesional las competencias sobre ordenación temporal de los centros docentes y fijación del calendario escolar.
 
 En su virtud, previa consulta al Consejo Escolar de Aragón y a las organizaciones sindicales más representativas del sector educativo, esta Dirección General resuelve:
 
@@ -94,3 +99,15 @@ Las escuelas oficiales de idiomas, los conservatorios profesionales de música y
 ## Disposición final única. Efectos
 
 La presente resolución surtirá efectos a partir del día siguiente al de su publicación en el Boletín Oficial de Aragón y mantendrá su vigencia durante el curso escolar de referencia.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**D45/2024**](../01_marco_normativo_general_y_organico/D45_2024_estructura_organica_departamento_educacion_ciencia_universidades.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D45/2024**](../01_marco_normativo_general_y_organico/D45_2024_estructura_organica_departamento_educacion_ciencia_universidades.md)
+

@@ -42,8 +42,12 @@ fundamentos_derecho:
 - norma_id: norm-and-d-21-2020
 - norma_id: norm-and-o-20-2-2020
 - norma_id: norm-and-r19-1-2026-acceso-extraordinario-bolsas-trabajo-cuerpos-docentes-andalucia
+categoria: 05_alumnado_y_servicios_escolares
+fecha_promulgacion: '2026-01-26'
+comunidad_autonoma: Andalucía
 ---
-# [Resolución de 19 de enero de 2026](../08_personal_docente/R19_1_2026_acceso_extraordinario_bolsas_trabajo_cuerpos_docentes_andalucia.md), de la Dirección General de Planificación, Centros y Enseñanza Concertada, por la que se establece el calendario de actuaciones del procedimiento ordinario de admisión del alumnado en los centros docentes públicos y privados concertados para cursar las enseñanzas de segundo ciclo de educación infantil, educación primaria, educación especial, educación secundaria obligatoria y bachillerato para el curso escolar 2026/27.
+
+# Resolución de 19 de enero de 2026, de la Dirección General de Planificación, Centros y Enseñanza Concertada, por la que se establece el calendario de actuaciones del procedimiento ordinario de admisión del alumnado en los centros docentes públicos y privados concertados para cursar las enseñanzas de segundo ciclo de educación infantil, educación primaria, educación especial, educación secundaria obligatoria y bachillerato para el curso escolar 2026/27.
 
 ## Preámbulo
 
@@ -85,7 +89,14 @@ Sevilla, 19 de enero de 2026.- El Director General, Rafael Salas Machuca.
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)**](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
-- **Desarrolla**: [**LO2_2006 Ley Orgánica de Educación**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 
+### Fundamentos de Derecho
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [**D21_2020 Criterios Admision Alumnado Centros Andalucia**](./D21_2020_criterios_admision_alumnado_centros_docentes_andalucia.md)
+- [**O20_2_2020 Procedimiento Admision Alumnado Centros Docentes Andalucia**](./O20_2_2020_procedimiento_admision_alumnado_centros_docentes_andalucia.md)
+- [Resolución de 19 de enero de 2026, de la Dirección General del Profesorado y Gestión de...](../08_personal_docente/R19_1_2026_acceso_extraordinario_bolsas_trabajo_cuerpos_docentes_andalucia.md)

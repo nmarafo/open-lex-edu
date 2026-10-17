@@ -23,19 +23,9 @@ tags:
 - participacion_educativa
 - organos_colegiados
 - comunidad_educativa
-relaciones:
-  fundamentado_en:
-  - norma_id: norm-est-lo-8-1985
-    tipo: Ley Orgánica
-    numero: 8/1985
-    titulo: Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación
-  - norma_id: norm-est-cpe-1978
-    tipo: Constitución
-    numero: '1978'
-    titulo: Constitución Española de 1978
-  desarrolla: []
+relaciones: {}
+fundamentos_derecho: []
 ---
-
 # Ley 3/1986, de 18 de diciembre, de consejos escolares de Galicia
 
 ## Preámbulo

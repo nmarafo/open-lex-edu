@@ -1,7 +1,10 @@
 ---
 id: norm-ast-r4-9-2026
 codigo_sintetizado: R04_09_2026 Regulacion fase de practicas cuerpos docentes Asturias
-titulo: Resolución de 4 de septiembre de 2026, de la Consejería de Educación, por la que se regula la fase de prácticas de las personas aspirantes seleccionadas en los procedimientos selectivos para ingreso y acceso a los cuerpos docentes en el Principado de Asturias
+titulo: Resolución de 4 de septiembre de 2026, de la Consejería de Educación, por
+  la que se regula la fase de prácticas de las personas aspirantes seleccionadas en
+  los procedimientos selectivos para ingreso y acceso a los cuerpos docentes en el
+  Principado de Asturias
 jurisdiccion: Asturias
 ambito: Autonómico
 organo_emisor: Consejería de Educación
@@ -27,19 +30,22 @@ tags:
 relaciones:
   fundamentado_en:
   - norma_id: norm-es-rd-276-2007
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-rd-276-2007
+- norma_id: norm-ast-d50-2025
 ---
-
 # Resolución de 4 de septiembre de 2026, de la Consejería de Educación, por la que se regula la fase de prácticas de las personas aspirantes seleccionadas en los procedimientos selectivos para ingreso y acceso a los cuerpos docentes en el Principado de Asturias
 
 ## Preámbulo
 
-El Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la Ley Orgánica 2/2006, de 3 de mayo, de Educación, aprobado por el Real Decreto 276/2007, de 23 de febrero, preceptúa en su título IV que los procedimientos selectivos de ingreso constarán de una fase de prácticas que formará parte del proceso de selección.
+El Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, aprobado por el [Real Decreto 276/2007](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md), de 23 de febrero, preceptúa en su título IV que los procedimientos selectivos de ingreso constarán de una fase de prácticas que formará parte del proceso de selección.
 
 Finalizadas las fases de oposición y concurso de los procedimientos selectivos convocados en el Principado de Asturias para el ingreso en los cuerpos docentes, y una vez publicada la lista de personas aspirantes seleccionadas, procede nombrarlas funcionarias en prácticas y regular el régimen de la fase tutelada de docencia.
 
 Corresponde a la Consejería de Educación regular los pormenores organizativos de dicha fase, la designación de los órganos evaluadores, los contenidos del curso de formación teórica inicial, el nombramiento de tutores y los criterios de calificación de los aspirantes.
 
-Por todo ello, en uso de las competencias que le confiere el Decreto 50/2025, de 16 de julio, de estructura orgánica básica de la Consejería de Educación, se resuelve:
+Por todo ello, en uso de las competencias que le confiere el [Decreto 50/2025](../01_marco_normativo_general_y_organico/D50_2025_estructura_organica_basica_consejeria_educacion.md), de 16 de julio, de estructura orgánica básica de la Consejería de Educación, se resuelve:
 
 ## Primero. Objeto y duración de la fase de prácticas
 
@@ -94,3 +100,16 @@ Aprobadas las actas de calificación definitiva, la Consejería de Educación el
 ## Disposición final única. Efectos
 
 La presente resolución surtirá efectos a partir del día siguiente al de su publicación en el Boletín Oficial del Principado de Asturias.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- [**D50/2025**](../01_marco_normativo_general_y_organico/D50_2025_estructura_organica_basica_consejeria_educacion.md)
+

@@ -27,14 +27,18 @@ tags:
 - andalucia
 relaciones:
   fundamentado_en:
-  - norm-and-l-2-2014
-  - norm-es-lo-2-2006
-  - norm-and-o-20-6-2011
+  - norma_id: norm-es-lo-2-2006
 fundamentos_derecho:
 - norma_id: norm-and-l2-2014-no-discriminacion-identidad-genero-transexuales-andalucia
 - norma_id: norm-and-o20-6-2011-promocion-convivencia-mediacion-escolar-andalucia
+categoria: 07_convivencia_bienestar_y_protocolos
+fecha_promulgacion: '2015-04-28'
+comunidad_autonoma: Andalucía
 ---
+
 # Protocolo de actuación sobre identidad de género en el sistema educativo andaluz.
+
+## Preámbulo
 
 ## Protocolo y Directrices
 
@@ -241,7 +245,9 @@ Dirección General de Participación y Equidad
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**Ley 2/2014 No Discriminación por Motivos de Identidad de Género de Andalucía**](L2_2014_no_discriminacion_identidad_genero_transexuales_andalucia.md)
-- **Fundamentado en**: [**LO2_2006 Ley Orgánica de Educación**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**Orden de 20 de junio de 2011 Convivencia Escolar Andalucía**](O20_6_2011_promocion_convivencia_mediacion_escolar_andalucia.md)
+### Relaciones Directas
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [Ley 2/2014, de 8 de julio, integral para la no discriminación por motivos de identidad ...](./L2_2014_no_discriminacion_identidad_genero_transexuales_andalucia.md)
+- [Orden de 20 de junio de 2011, por la que se adoptan medidas para la promoción de la con...](./O20_6_2011_promocion_convivencia_mediacion_escolar_andalucia.md)

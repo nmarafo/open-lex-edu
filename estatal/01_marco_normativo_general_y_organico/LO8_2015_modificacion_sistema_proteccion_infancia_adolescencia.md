@@ -23,47 +23,12 @@ tags:
 - proteccion-menores
 relaciones:
   fundamentado_en:
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 39
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - Art. 778
-    articulos_destino:
-    - Art. 763
-    - Art. 778 bis
-    - Art. 81
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - Art. 778
-    articulos_destino:
-    - Art. 149
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final cuarta. Carácter orgánico y títulos competenciales.
-    articulos_destino:
-    - Art. 81
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final cuarta. Carácter orgánico y títulos competenciales.
-    articulos_destino:
-    - Art. 149
-    disposiciones_destino:
-    - D. Transitoria única
-    - D. Final primera
-    - D. Final tercera
   - norma_id: norm-es-2000-544
   - norma_id: norm-es-ce-1978
   - norma_id: norm-es-lo-1-1996
   - norma_id: norm-es-lo-1-2004
   modifica:
   - norma_id: norm-es-lo-1-1996
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 14
-    - Art. 15
-    - Art. 16
-    - Art. 17
   - norma_id: norm-es-2000-544
     disposiciones_destino:
     - D. Final primera
@@ -74,90 +39,15 @@ relaciones:
     - D. Final primera
     - D. Final segunda
     - D. Final tercera
-  - norma_id: norm-es-2000-544
-    articulos_origen:
-    - Art. 778 bis
-    disposiciones_destino:
-    - D. Final segunda
-  - norma_id: norm-es-lo-1-2004
-    articulos_origen:
-    - Art. 778 bis
-    disposiciones_destino:
-    - D. Final tercera
-  - norma_id: norm-es-lo-1-1996
-    articulos_origen:
-    - Art. 778 bis
-  - norma_id: norm-es-lo-1-1996
-    articulos_origen:
-    - Art. 778
-    articulos_destino:
-    - Art. 25
-  - norma_id: norm-es-2000-544
-    articulos_origen:
-    - D. Final segunda. Modificación del apartado 2 del artículo 59 bis de la Ley
-      Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros
-      en España y su integración social.
-    articulos_destino:
-    - Art. 59 bis
-    disposiciones_destino:
-    - D. Final segunda
-  - norma_id: norm-es-2000-544
-    articulos_origen:
-    - D. Final segunda. Modificación del apartado 2 del artículo 59 bis de la Ley
-      Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros
-      en España y su integración social.
-    articulos_destino:
-    - Art. 59 bis
-  - norma_id: norm-es-lo-1-2004
-    articulos_origen:
-    - D. Final tercera. Modificación de la Ley Orgánica 1/2004, de 28 de diciembre,
-      de Medidas de Protección Integral contra la Violencia de Género.
-    disposiciones_destino:
-    - D. Final tercera
-  - norma_id: norm-es-lo-1-2004
-    articulos_origen:
-    - D. Final tercera. Modificación de la Ley Orgánica 1/2004, de 28 de diciembre,
-      de Medidas de Protección Integral contra la Violencia de Género.
-  - norma_id: norm-es-2000-544
-    articulos_origen:
-    - D. Final cuarta. Carácter orgánico y títulos competenciales.
-    articulos_destino:
-    - Art. 149
-    disposiciones_destino:
-    - D. Final segunda
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final cuarta. Carácter orgánico y títulos competenciales.
-    articulos_destino:
-    - Art. 149
-    disposiciones_destino:
-    - D. Final segunda
   - norma_id: norm-es-lo-8-2021
     articulos_origen:
     - D. Final séptima. Entrada en vigor.
-  cita:
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 39
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - Art. 778 bis
-    articulos_destino:
-    - Art. 18
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - Art. 778 bis
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - Art. 31
-    titulo_destino: Título IX
   fundamento_de:
   - norma_id: norm-es-2021-11382
   - norma_id: norm-es-lo-8-2021
   fundamentos_derecho:
   - norma_id: norm-es-ce-1978
   articulos:
-  - norma_id: '27'
   - norma_id: norm-es-2000-544
   - norma_id: norm-es-lo-1-1996
   - norma_id: norm-es-lo-1-2004
@@ -176,7 +66,7 @@ El artículo 39 de la Constitución establece la obligación de los poderes púb
 
 En cumplimiento de este mandato, el legislador estatal, en el marco de sus competencias, ha regulado las instituciones jurídico-públicas y privadas sobre las que se asienta la protección del menor.
 
-El resultado, cuyo máximo exponente es la [Ley Orgánica 1/1996](LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md), de 15 de enero, de Protección Jurídica del Menor, de modificación parcial del Código Civil y de Enjuiciamiento Civil, en adelante Ley Orgánica de Protección Jurídica del Menor, es un marco regulador que garantiza a los menores una protección uniforme en todo el territorio del Estado, y que ha servido de referencia a la legislación que las Comunidades Autónomas han ido aprobando de acuerdo con su competencia en materia de asistencia social, servicios sociales y protección pública de menores.
+El resultado, cuyo máximo exponente es la [Ley Orgánica 1/1996](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md), de 15 de enero, de Protección Jurídica del Menor, de modificación parcial del Código Civil y de Enjuiciamiento Civil, en adelante Ley Orgánica de Protección Jurídica del Menor, es un marco regulador que garantiza a los menores una protección uniforme en todo el territorio del Estado, y que ha servido de referencia a la legislación que las Comunidades Autónomas han ido aprobando de acuerdo con su competencia en materia de asistencia social, servicios sociales y protección pública de menores.
 
 Sin embargo, transcurridos casi veinte años desde la aprobación de la citada norma, se han producido importantes cambios sociales que inciden en la situación de los menores y que demandan una mejora de sus instrumentos de protección jurídica en aras del cumplimiento efectivo del citado artículo 39 de la Constitución.
 
@@ -184,7 +74,7 @@ Así se constata en las Recomendaciones contenidas en el Informe sobre «Centros
 
 De conformidad con las propuestas y recomendaciones referidas, esta ley tiene como objeto introducir los cambios jurídicos-procesales y sustantivos necesarios en aquellos ámbitos considerados como materia orgánica, al incidir en los derechos fundamentales y libertades públicas establecidos en los artículos 14, 15, 16, 17.1, 18.2 y 24 de la Constitución. Se busca con ello la mejora de los citados instrumentos de protección, a los efectos de continuar garantizando a los menores una protección uniforme en todo el territorio del Estado, que sirva de marco a las Comunidades Autónomas en el desarrollo de su respectiva legislación de protección de menores, con independencia de su situación administrativa, en caso de extranjeros. Para ello, mediante dos artículos y tres disposiciones finales, se procede a la modificación de las principales leyes que regulan las instituciones para la protección de los menores.
 
-En el artículo primero se establecen las modificaciones de la Ley Orgánica de Protección Jurídica del Menor; en el artículo segundo se determinan las modificaciones que afectan a la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, en lo sucesivo Ley de Enjuiciamiento Civil; en la disposición final primera se recogen las modificaciones correspondientes a la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial, en adelante Ley Orgánica del Poder Judicial; en la disposición final segunda se modifica la [Ley Orgánica 4/2000](LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md), de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social y en la disposición final tercera se modifica la [Ley Orgánica 1/2004](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
+En el artículo primero se establecen las modificaciones de la Ley Orgánica de Protección Jurídica del Menor; en el artículo segundo se determinan las modificaciones que afectan a la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, en lo sucesivo Ley de Enjuiciamiento Civil; en la disposición final primera se recogen las modificaciones correspondientes a la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial, en adelante Ley Orgánica del Poder Judicial; en la disposición final segunda se modifica la [Ley Orgánica 4/2000](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md), de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social y en la disposición final tercera se modifica la [Ley Orgánica 1/2004](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
 
 **II**
 
@@ -262,7 +152,7 @@ Se introduce una disposición adicional primera que establece la utilización de
 
 Mediante la inclusión de una disposición derogatoria se establece una cláusula general derogatoria.
 
-#### Artículo primero. Modificación de la [Ley Orgánica 1/1996](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md), de 15 de enero, de Protección Jurídica del Menor, de modificación parcial del Código Civil y de la Ley de Enjuiciamiento Civil.
+#### Artículo primero. Modificación de la Ley Orgánica 1/1996, de 15 de enero, de Protección Jurídica del Menor, de modificación parcial del Código Civil y de la Ley de Enjuiciamiento Civil.
 
 La [Ley Orgánica 1/1996](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md), de 15 de enero, de Protección Jurídica del Menor, de modificación parcial del Código Civil y de la Ley de Enjuiciamiento Civil, queda modificada en los siguientes términos:
 
@@ -582,7 +472,7 @@ Se modifica el apartado 2 del artículo 91 de la Ley Orgánica 6/1985, de 1 de j
 
 «2. Corresponde también a los Juzgados de lo Contencioso-administrativo autorizar, mediante auto, la entrada en los domicilios y en los restantes edificios o lugares cuyo acceso requiera el consentimiento de su titular, cuando ello proceda para la ejecución forzosa de actos de la Administración, salvo que se trate de la ejecución de medidas de protección de menores acordadas por la Entidad Pública competente en la materia.»
 
-#### Disposición final segunda. Modificación del apartado 2 del artículo 59 bis de la [Ley Orgánica 4/2000](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md), de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social.
+#### Disposición final segunda. Modificación del apartado 2 del artículo 59 bis de la Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social.
 
 Se modifica el apartado 2 del artículo 59 bis de la [Ley Orgánica 4/2000](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md), de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social, que queda redactado en los siguientes términos:
 
@@ -592,7 +482,7 @@ Dicho período de restablecimiento y reflexión tendrá una duración de, al men
 
 Con carácter extraordinario la Administración Pública competente velará por la seguridad y protección de aquellas otras personas, que se encuentren en España, con las que la víctima tenga vínculos familiares o de cualquier otra naturaleza, cuando se acredite que la situación de desprotección en que quedarían frente a los presuntos traficantes constituye un obstáculo insuperable para que la víctima acceda a cooperar.»
 
-#### Disposición final tercera. Modificación de la [Ley Orgánica 1/2004](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
+#### Disposición final tercera. Modificación de la Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
 
 La [Ley Orgánica 1/2004](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género, queda modificada en los siguientes términos:
 
@@ -654,54 +544,44 @@ MARIANO RAJOY BREY
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
-- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](./DOC1_constitucion_espanola.md)
-- **Fundamentado en**: [**LO1_1996 Proteccion Juridica del Menor**](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
-- **Fundamentado en**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
-- **Fundamento de**: [**BOE-A-2021-11382**](../07_convivencia_bienestar_y_protocolos/L2_2021_igualdad_social_no_discriminacion_razon_identidad.md)
-- **Fundamento de**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
-- **Fundamento de**: [**Resolucion BOC 122**](../../autonómica/canarias/06_atencion_diversidad_y_orientacion/R8_2_2018_ordena_publicacion_convenio_colaboracion_entre.md)
-- **Fundamento de**: [**Resolucion BOC 1**](../../autonómica/canarias/01_marco_normativo_general_y_organico/R30_6_2017_dictan_instrucciones_actuacion_centros_docentes_sostenidos.md)
+- **Fundamentado en**: **BOE-A-2000-544**
+- **Fundamentado en**: **CE_1978 Constitucion Espanola**
+- **Fundamentado en**: **LO1_1996 Proteccion Juridica del Menor**
+- **Fundamentado en**: **LO1_2004 Proteccion Integral contra la Violencia de Genero**
+- **Fundamento de**: **BOE-A-2021-11382**
+- **Fundamento de**: **LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**
+- **Fundamento de**: **Resolucion BOC 122**
+- **Fundamento de**: **Resolucion BOC 1**
 
 ### Fundamentos de Derecho
 
-- [**CE_1978 Constitucion Espanola**](./DOC1_constitucion_espanola.md)
-- [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
-- [**LO1_1996 Proteccion Juridica del Menor**](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
-- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- **CE_1978 Constitucion Espanola**
+- **BOE-A-2000-544**
+- **LO1_1996 Proteccion Juridica del Menor**
+- **LO1_2004 Proteccion Integral contra la Violencia de Genero**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
-- **Modifica**: `norm-es-c-1978` (Art. 14, Art. 15, Art. 16, Art. 17)
-- **Modifica**: [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md) (D. Final primera, D. Final segunda, D. Final tercera)
-- **Modifica**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md) (D. Final primera, D. Final segunda, D. Final tercera)
-- **Modifica**: [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md) (D. Final segunda) desde *(Art. 778 bis)*
-- **Modifica**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md) (D. Final tercera) desde *(Art. 778 bis)*
-- **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md) desde *(Art. 778 bis)*
-- **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md) (Art. 25) desde *(Art. 778)*
-- **Modifica**: [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md) (Art. 59 bis, D. Final segunda) desde *(D. Final segunda. Modificación del apartado 2 del artículo 59 bis de la [Ley Orgánica 4/2000](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md), de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social.)*
-- **Modifica**: [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md) (Art. 59 bis) desde *(D. Final segunda. Modificación del apartado 2 del artículo 59 bis de la [Ley Orgánica 4/2000](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md), de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social.)*
-- **Modifica**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md) (D. Final tercera) desde *(D. Final tercera. Modificación de la [Ley Orgánica 1/2004](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.)*
-- **Modifica**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md) desde *(D. Final tercera. Modificación de la [Ley Orgánica 1/2004](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.)*
-- **Modifica**: [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md) (Art. 149, D. Final segunda) desde *(D. Final cuarta. Carácter orgánico y títulos competenciales.)*
-- **Modifica**: `norm-es-c-1978` (Art. 149, D. Final segunda) desde *(D. Final cuarta. Carácter orgánico y títulos competenciales.)*
-- **Modifica**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md) desde *(D. Final séptima. Entrada en vigor.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 39)
-- **Fundamentado en**: `norm-es-c-1978` (Art. 763, Art. 778 bis, Art. 81) desde *(Art. 778)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149) desde *(Art. 778)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 81) desde *(D. Final cuarta. Carácter orgánico y títulos competenciales.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, D. Transitoria única, D. Final primera, D. Final tercera) desde *(D. Final cuarta. Carácter orgánico y títulos competenciales.)*
+### Relaciones Directas
 - **Fundamentado en**: [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
 - **Fundamentado en**: [**CE_1978 Constitucion Espanola**](./DOC1_constitucion_espanola.md)
 - **Fundamentado en**: [**LO1_1996 Proteccion Juridica del Menor**](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
 - **Fundamentado en**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+- **Modifica**: [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
+- **Modifica**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- **Modifica**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
 - **Fundamento de**: [**BOE-A-2021-11382**](../07_convivencia_bienestar_y_protocolos/L2_2021_igualdad_social_no_discriminacion_razon_identidad.md)
 - **Fundamento de**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
-- **Cita a**: `norm-es-c-1978` (Art. 39)
-- **Cita a**: `norm-es-c-1978` (Art. 18) desde *(Art. 778 bis)*
-- **Cita a**: `norm-es-c-1978` desde *(Art. 778 bis)*
-- **Cita a**: `norm-es-c-1978` (Título IX) desde *(Art. 31)*
+- **Fundamentos derecho**: [**CE_1978 Constitucion Espanola**](./DOC1_constitucion_espanola.md)
+- **Articulos**: [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
+- **Articulos**: [**LO1_1996 Proteccion Juridica del Menor**](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+- **Articulos**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+
+### Fundamentos de Derecho
+- [**LO1_1996 Proteccion Juridica del Menor**](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+- [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
+- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+

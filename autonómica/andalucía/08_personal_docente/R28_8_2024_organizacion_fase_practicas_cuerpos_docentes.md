@@ -32,26 +32,30 @@ tags:
 - andalucia
 relaciones:
   fundamentado_en:
-  - norm-es-rd-276-2007
-  - norm-es-lo-2-2006
-  - norm-and-d-302-2010
+  - norma_id: norm-es-rd-276-2007
+  - norma_id: norm-es-lo-2-2006
 fundamentos_derecho:
 - norma_id: norm-and-d154-2022
 - norma_id: norm-and-l12-2007-promocion-igualdad-genero-andalucia
 - norma_id: norm-and-l17-2007
 - norma_id: norm-and-l9-2007-administracion-junta-andalucia-laja
 - norma_id: norm-and-d302-2010-ordenacion-funcion-publica-docente-seleccion-provision-andalucia
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-l-31-1995
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 - norma_id: norm-es-rd-276-2007
 - norma_id: norm-es-2007-5478
+categoria: 08_personal_docente
+fecha_promulgacion: '2024-08-30'
+comunidad_autonoma: Andalucía
 ---
+
 # Resolución de 28 de agosto de 2024, de la Dirección General del Profesorado y Gestión de Recursos Humanos, por la que se regula la organización de la fase de prácticas del personal seleccionado en los procedimientos selectivos para el ingreso en los cuerpos docentes (BOJA n.º 169 de 30/08/2024).
+
+## Preámbulo
 
 ## Protocolo y Directrices
 
@@ -110,7 +114,7 @@ la seguridad jurídica y normativa necesaria para tal fin, y los centros articul
 00306897
  Número 169 - Viernes, 30 de agosto de 2024
 uso de su autonomía organizativa y pedagógica medidas para su efectiva aplicación, en 
-virtud de lo regulado tanto en el artículo 120 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de 
+virtud de lo regulado tanto en el artículo 120 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de 
 Educación, como en el artículo 125 de la [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de diciembre, de Educación 
 de Andalucía.
 Entre los objetivos del Programa de Cooperación Territorial para la Mejora de la 
@@ -123,7 +127,7 @@ de apoyo a dicha actuación se incluye como novedad, la incorporación de una fo
 voluntaria con una duración de 40 horas para certificar un nivel A1 de competencia digital 
 en esta fase de prácticas.
 El Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los 
-cuerpos de funcionarios docentes a los que se refiere la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de 
+cuerpos de funcionarios docentes a los que se refiere la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de 
 mayo, de Educación, aprobado por el [Real Decreto 276/2007](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md), de 23 de febrero, regula 
 en los artículos 30 y 31 la fase de prácticas del personal que resulte seleccionado en los 
 diferentes procedimientos selectivos.
@@ -546,7 +550,21 @@ Sevilla, 28 de agosto de 2024.- El Director General, Carlos Muñoz Morales.
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**RD276_2007 Reglamento de Ingreso, Accesos y Adquisición de Nuevas Especialidades en Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_reglamento_ingreso_accesos_adquisicion_especialidades_cuerpos_docentes.md)
-- **Fundamentado en**: [**LO2_2006 Ley Orgánica de Educación**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**Decreto 302/2010 Función Pública Docente Andalucía**](D302_2010_ordenacion_funcion_publica_docente_seleccion_provision_andalucia.md)
+### Relaciones Directas
+- **Fundamentado en**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [Decreto 154/2022, de 9 de agosto, por el que se establece la estructura orgánica de la ...](../01_marco_normativo_general_y_organico/D154_2022_estructura_organica_consejeria_desarrollo_educativo_andalucia.md)
+- [Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía.](../01_marco_normativo_general_y_organico/L12_2007_promocion_igualdad_genero_andalucia.md)
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md)
+- [Decreto 302/2010, de 1 de junio, por el que se ordena la función pública docente y se r...](./D302_2010_ordenacion_funcion_publica_docente_seleccion_provision_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](../../../estatal/02_gestion_y_administracion_centros/L31_1995_prevencion_riesgos_laborales.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- [**BOE-A-2007-5478**](../../../estatal/08_personal_docente/RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)

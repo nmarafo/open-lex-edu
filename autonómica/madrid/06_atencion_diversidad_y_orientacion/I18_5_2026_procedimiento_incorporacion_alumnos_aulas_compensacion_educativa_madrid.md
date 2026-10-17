@@ -24,16 +24,14 @@ tags:
 - orientacion-educativa
 relaciones:
   fundamentado_en:
-  - norm-es-lo-2-2006
-  - norm-mad-d-65-2022
+  - norma_id: norm-es-lo-2-2006
 fuente_pdf_oficial: https://www.comunidad.madrid/transparencia/sites/default/files/regulation/documents/2026-05-18_instrucciones_ace_2026-2027_vfinal.pdf
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-d248-2023
 - norma_id: norm-mad-d65-2022
 - norma_id: norm-mad-d23-2023
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
@@ -52,7 +50,7 @@ PROCEDIMIENTO DE INCORPORACIÓN DE  LOS ALUMNOS A LAS AULAS DE
 COMPENSACIÓN EDUCATIVA DE LA COMUNIDAD DE MADRID DURANTE EL 
 CURSO 2026-2027. 
  
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, establece en los capítulos I y II del 
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece en los capítulos I y II del 
 Título II, la atención educativa de  los alumn os con necesidad es específicas de apoyo 
 educativo y la  equidad y  compensación de las desigualdades en educaci ón 
 respectivamente. El artículo 71 define los alumnos que requieren una atención educativa 
@@ -746,7 +744,7 @@ realizada en interés p úblico o en el ejercicio de po deres p úblicos conferi
 responsable del tratamiento. 
 RGPD 6.1 a) e l interesado dio su consentimiento para el tratamiento de sus datos 
 personales para uno o varios fines específicos. 
-[Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 23 de mayo de Educación. 
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 23 de mayo de Educación. 
 4. ¿Cómo ejercer sus derechos? ¿Cuáles son sus derechos cuando nos 
 facilita sus datos?  
 Puede ejercer, si  lo desea , los dere chos de acces o, rectificación y supresión de 
@@ -1595,3 +1593,21 @@ Arzobispo
 Morcillo 
 28025324 Valdemoro 
 Comercio
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D248_2023 Estructura Organica Consejeria Educacion Ciencia Universidades Madrid**](../01_marco_normativo_general_y_organico/D248_2023_estructura_organica_consejeria_educacion_ciencia_universidades_madrid.md)
+- [Decreto 65/2022, de 20 de julio, por el que se establece la ordenación y el currículo d...](../03_ordenacion_curricular_y_ensenanzas/D65_2022_ordenacion_curriculo_educacion_secundaria_obligatoria_madrid.md)
+- [Decreto 23/2023, de 22 de marzo, por el que se regula la atención a las diferencias ind...](./D23_2023_atencion_diferencias_individuales_alumnos_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

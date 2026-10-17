@@ -36,7 +36,11 @@ fundamentos_derecho:
 - norma_id: norm-and-l6-2006-gobierno-comunidad-autonoma-andalucia
 - norma_id: norm-and-115-2002
 - norma_id: norm-es-1984-17387
+categoria: 01_marco_normativo_general_y_organico
+fecha_promulgacion: '2007-08-02'
+comunidad_autonoma: Andalucía
 ---
+
 # Orden de 13 de julio de 2007, por la que se desarrolla la organización y el funcionamiento de la inspección educativa de Andalucía.
 
 ## Preámbulo
@@ -2497,7 +2501,14 @@ R.6. Otros
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)**](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
-- **Desarrolla**: [**LO2_2006 Ley Orgánica de Educación**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](./L17_2007_educacion_andalucia_lea.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 
+### Fundamentos de Derecho
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](./L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](./L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [DECRETO 115/2002, de 25 de marzo, por el que se regula la organización y el funcionamie...](../04_organizacion_escolar_y_funcionamiento/D115_2002_reglamento_inspeccion_educativa_andalucia.md)
+- [**BOE-A-1984-17387**](../../../estatal/01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)

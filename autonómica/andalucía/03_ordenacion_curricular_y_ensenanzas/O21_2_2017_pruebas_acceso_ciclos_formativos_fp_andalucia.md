@@ -42,10 +42,9 @@ fundamentos_derecho:
 - norma_id: norm-and-d-55-2012
 - norma_id: norm-and-d301-2009
 - norma_id: norm-and-d-40-2011
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-1999-23750
 - norma_id: norm-es-2001-7022
 - norma_id: norm-es-2016-3229
@@ -53,7 +52,11 @@ fundamentos_derecho:
 - norma_id: norm-es-2002-4371
 - norma_id: norm-es-2010-12201
 - norma_id: norm-es-2012-5337
+categoria: 03_ordenacion_curricular_y_ensenanzas
+fecha_promulgacion: '2017-03-24'
+comunidad_autonoma: Andalucía
 ---
+
 # Orden de 21 de febrero de 2017, por la que se regulan las pruebas de acceso a los ciclos formativos de formación profesional de grado medio y de grado superior y el curso de formación específico.
 
 ## Preámbulo
@@ -61,8 +64,8 @@ fundamentos_derecho:
 Orden de 21 de febrero de 2017, por la que se regulan las pruebas de acceso a 
 los ciclos formativos de formación profesional de grado medio y grado superior 
 y el curso de formación específico. 
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, tras la modificación efectuada 
-por la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la mejora de la calidad educativa 
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, tras la modificación efectuada 
+por la Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa 
 (LOMCE), establece en su artículo 41 que podrán acceder a la formación profesional 
 aquellas personas aspirantes que, careciendo de los requisitos académicos, superen 
 una prueba de acceso de acuerdo con los criterios establecidos por el Gobierno. Regula, 
@@ -100,14 +103,14 @@ venido aplicando desde el curso 2007/2008.
 Si bien el Real Decreto 1147/2011, de 29 de julio, modificó el acceso a los ciclos 
 formativos de formación profesional de grado medio y grado superior, incorporando nuevas 
 condiciones de acceso y modificando las pruebas de acceso a estos ciclos formativos, el 
-Real Decreto-[ley 14/2012](../../../estatal/08_personal_docente/RD14_2012_real_decreto_ley_medidas_urgentes_racionalizacion.md), de 20 de abril, de medidas urgentes de racionalización del 
+Real Decreto-ley 14/2012, de 20 de abril, de medidas urgentes de racionalización del 
 gasto público en el ámbito educativo, pospuso su aplicación al curso escolar 2014/2015 
 y la disposición adicional sexta del Real Decreto 127/2014, de 28 febrero, por el que se 
 regulan aspectos específicos de la formación profesional básica de las enseñanzas de 
 formación profesional del sistema educativo, se aprueban catorce títulos profesionales 
 básicos, se fijan sus currículos básicos y se modifica el Real Decreto 1850/2009, de 4 de 
 diciembre, sobre expedición de títulos académicos y profesionales correspondientes a las 
-enseñanzas establecidas en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, difirió 
+enseñanzas establecidas en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, difirió 
 su aplicación al curso académico 2015/2016.
 Dado que los requisitos de acceso a los ciclos formativos de formación profesional 
 también afectan a las pruebas para la obtención de los títulos de Técnico y Técnico 
@@ -116,7 +119,7 @@ la que se regulan las pruebas para la obtención de título de Técnico y Técni
 de ciclos formativos de formación profesional del sistema educativo y se convocan las 
 correspondientes en el año 2010.
 Todos los cambios normativos citados, unidos a las nuevas condiciones de acceso 
-y admisión a los ciclos formativos establecidos en la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de 
+y admisión a los ciclos formativos establecidos en la Ley Orgánica 8/2013, de 9 de 
 diciembre, que deberán entrar en vigor el curso 2016/2017, justifican la necesidad de 
 proceder a la aprobación de una nueva Orden que sustituya a la hasta ahora en vigor.
 En su virtud, a propuesta de la persona titular de la Dirección General de Formación 
@@ -592,7 +595,7 @@ de la parte o ámbito, sin estar exentos de la misma, la calificación de la par
 correspondiente será «NP», aunque haya obtenido calificación en alguno de los ejercicios 
 restantes. Asimismo, en la misma convocatoria no se podrá trasladar la calificación de la 
 parte común de las pruebas superadas de una opción a otra.
-4. De conformidad con el artículo 41.4 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, 
+4. De conformidad con el artículo 41.4 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, 
 los alumnos y alumnas que no hayan superado las pruebas de acceso o que deseen 
 elevar las calificaciones obtenidas, podrán repetirlas en convocatorias sucesivas, previa 
 solicitud. 
@@ -915,7 +918,7 @@ de acceso a los ciclos formativos de formación profesional y el curso de prepar
 las mismas
 2. Queda derogada la Orden de 23 de junio de 2003, por la que se establecen las 
 pruebas de madurez correspondientes a las formaciones deportivas del periodo transitorio, 
-reguladas por el [Real decreto 1913/1997](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre, para los aspirantes que no 
+reguladas por el Real decreto 1913/1997, de 19 de diciembre, para los aspirantes que no 
 cumplan los requisitos académicos establecidos para el acceso.
 3. Quedan igualmente derogadas todas aquellas normas de inferior o igual rango cuyo 
 contenido se oponga a lo establecido en la presente Orden.
@@ -1370,7 +1373,7 @@ exime
 Materias del 
 bachillerato LOMCE 
 aprobadas
-([Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), 
+(Ley Orgánica 8/2013, 
 de 9 de diciembre)
 Materias del 
 bachillerato LOE 
@@ -1381,7 +1384,7 @@ mayo)
 Materias del 
 bachillerato LOGSE 
 aprobadas
-([Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), 
+(Ley Orgánica 1/1990, 
 de 3 de octubre)
 Asignaturas del BUP y 
 COU aprobadas
@@ -2090,7 +2093,27 @@ Q�
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)**](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
-- **Desarrolla**: [**LO2_2006 Ley Orgánica de Educación**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 
+### Fundamentos de Derecho
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md)
+- [**D436_2008 Ordenacion Educacion Personas Adultas Andalucia**](./D436_2008_ordenacion_educacion_personas_adultas_andalucia.md)
+- [**D55_2012 Ordenacion Ensenanzas Deportivas Regimen Especial Andalucia**](./D55_2012_ordenacion_ensenanzas_deportivas_regimen_especial_andalucia.md)
+- [Decreto 301/2009, de 14 de julio, por el que se regula el calendario y la jornada escol...](../04_organizacion_escolar_y_funcionamiento/D301_2009_regulacion_calendario_jornada_escolar_andalucia.md)
+- [**D40_2011 Criterios Procedimiento Admision Alumnado Centros Docentes Andalucia**](../05_alumnado_y_servicios_escolares/D40_2011_criterios_procedimiento_admision_alumnado_centros_docentes_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2002-4371**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**BOE-A-2012-5337**](../../../estatal/08_personal_docente/RD14_2012_real_decreto_ley_medidas_urgentes_racionalizacion.md)

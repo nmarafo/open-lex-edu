@@ -1,7 +1,9 @@
 ---
 id: norm-cyl-d52-2018
 codigo_sintetizado: D52/2018
-titulo: Decreto 52/2018, de 27 de diciembre, por el que se regula la admisión del alumnado en centros docentes sostenidos con fondos públicos de la Comunidad de Castilla y León
+titulo: Decreto 52/2018, de 27 de diciembre, por el que se regula la admisión del
+  alumnado en centros docentes sostenidos con fondos públicos de la Comunidad de Castilla
+  y León
 jurisdiccion: Castilla y León
 ambito: Autonómico
 organo_emisor: Consejería de Educación
@@ -23,15 +25,14 @@ tags:
 - centros-sostenidos-fondos-publicos
 - baremacion
 - Castilla y Leon
-relaciones:
-  fundamentado_en:
-  - norma_id: norm-est-lo-2-2006
-    tipo: Ley Orgánica
-    numero: 2/2006
-    titulo: Ley Orgánica 2/2006, de 3 de mayo, de Educación
-  desarrolla: []
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-l-19-2013
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-cyl-l-3-1999
 ---
-
 # Decreto 52/2018, de 27 de diciembre, por el que se regula la admisión del alumnado en centros docentes sostenidos con fondos públicos de la Comunidad de Castilla y León
 
 ## Preámbulo
@@ -66,7 +67,7 @@ la enseñanza en toda su extensión, niveles y grados, modalidades y especialida
 
 acuerdo con lo dispuesto en la normativa estatal.
 
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación, regula en el título II, capítulo III,
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, regula en el título II, capítulo III,
 
 la escolarización en centros públicos y privados concertados, estableciendo en el
 
@@ -84,7 +85,7 @@ Por Decreto 11/2013, de 14 de marzo, se regula la admisión del alumnado en
 
 centros docentes sostenidos con fondos públicos de la Comunidad de Castilla y León.
 
-Esta normativa dictada siguiendo los principios que establece la Ley Orgánica 2/2006,
+Esta normativa dictada siguiendo los principios que establece la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
 
 de 3 de mayo, ha sido garantía eficaz del derecho a la educación, ha permitido el acceso
 
@@ -122,7 +123,7 @@ Se pretende avanzar en la distribución equilibrada del alumnado con necesidad
 
 específica de apoyo educativo en los centros sostenidos con fondos públicos que establece
 
-la Ley Orgánica 2/2006, de 3 de mayo, a través de medidas tales como la reserva obligatoria
+la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, a través de medidas tales como la reserva obligatoria
 
 de plazas en todos los centros para este alumnado, en evitar la segregación escolar en las
 
@@ -176,7 +177,7 @@ de libertad de elección y de una relación fluida entre los progenitores o tuto
 
 alumnado y los centros docentes.
 
-Se incorporan las previsiones establecidas en los artículos 14 y 28 de la Ley 39/2015,
+Se incorporan las previsiones establecidas en los artículos 14 y 28 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md),
 
 de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas,
 
@@ -192,7 +193,7 @@ El presente Decreto se adecúa a los principios de buena regulación: necesidad,
 
 eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia establecidos en
 
-el artículo 129 de la Ley 39/2015, de 1 de octubre. A tales efectos, tanto en el preámbulo
+el artículo 129 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre. A tales efectos, tanto en el preámbulo
 
 como en el articulado se hacen constar los fines perseguidos con esta regulación,
 
@@ -222,7 +223,7 @@ públicos, reorganiza los procesos y rebaja las cargas administrativas innecesar
 
 adecuándose también y de manera esencial al principio de transparencia, en los términos
 
-del artículo 7, apartados c) y d) de la Ley 19/2013, de 9 de diciembre, de Transparencia,
+del artículo 7, apartados c) y d) de la [Ley 19/2013](../../../estatal/01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md), de 9 de diciembre, de Transparencia,
 
 Acceso a la Información Pública y Buen Gobierno y con carácter previo a la elaboración
 
@@ -232,7 +233,7 @@ Abierto de conformidad con el artículo 75.2 de la Ley 3/2001, de 3 de julio, de
 
 de la Administración de la Comunidad de Castilla y León, en relación con el artículo 133.1
 
-de la Ley 39/2015, de 1 de octubre.
+de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre.
 
 Por otro lado, durante su tramitación se ha sometido a la participación ciudadana
 
@@ -244,7 +245,7 @@ se ha dado audiencia mediante su publicación en el citado Portal de conformidad
 
 ## artículo 75.5 de la Ley 3/2001, de 3 de julio, y se ha recabado dictamen del Consejo
 
-Escolar de Castilla y León, de conformidad con el artículo 8.1.a) de la Ley 3/1999, de
+Escolar de Castilla y León, de conformidad con el artículo 8.1.a) de la [Ley 3/1999](../02_gestion_y_administracion_centros/L3_1999_consejo_escolar_castilla_leon.md), de
 
 17 de marzo, del Consejo Escolar de Castilla y León.
 
@@ -842,7 +843,7 @@ que respecta al tratamiento de sus datos personales y a la libre circulación de
 
 y por el que se deroga la Directiva 95/46/CE (Reglamento general de protección de datos),
 
-así como en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de datos personales
+así como en la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de datos personales
 
 y garantía de los derechos digitales. Las infracciones en las que puedan incurrir se regirán
 
@@ -874,7 +875,7 @@ de prioridad que se aleguen para ser valorados en el proceso de admisión salvo 
 
 persona interesada no tenga la obligación de aportarla de conformidad con el artículo 28
 
-de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las
+de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las
 
 Administraciones Públicas, en cuyo caso la consejería competente en materia de educación
 
@@ -1497,3 +1498,15 @@ El Consejero de Educación,
 Fdo.: Fernando Rey Martínez
 
 CV: BOCYL-D-28122018-2
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**L19_2013 Transparencia y Buen Gobierno**](../../../estatal/01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**L3_1999 Consejo Escolar de Castilla y Leon**](../02_gestion_y_administracion_centros/L3_1999_consejo_escolar_castilla_leon.md)
+

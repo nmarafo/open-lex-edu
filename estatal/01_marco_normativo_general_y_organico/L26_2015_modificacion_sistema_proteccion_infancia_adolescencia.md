@@ -23,45 +23,6 @@ tags:
 - proteccion-menores
 relaciones:
   fundamentado_en:
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 39
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final decimoquinta. Títulos competenciales.
-    articulos_destino:
-    - Art. 149
-    disposiciones_destino:
-    - D. Transitoria primera
-    - D. Final primera
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final decimoquinta. Títulos competenciales.
-    articulos_destino:
-    - Art. 149
-    disposiciones_destino:
-    - D. Final segunda
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final decimoquinta. Títulos competenciales.
-    articulos_destino:
-    - Art. 149
-    disposiciones_destino:
-    - D. Final tercera
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final decimoquinta. Títulos competenciales.
-    articulos_destino:
-    - Art. 149
-    disposiciones_destino:
-    - D. Final cuarta
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final decimoquinta. Títulos competenciales.
-    articulos_destino:
-    - Art. 149
-    disposiciones_destino:
-    - D. Final quinta
   - norma_id: norm-es-1999-23750
   - norma_id: norm-es-2000-544
   - norma_id: norm-es-2010-12201
@@ -111,183 +72,17 @@ relaciones:
     - D. Final quinta
     - D. Final octava
     - D. Final novena
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - Art. 176 bis
-  - norma_id: norm-es-2016-3229
-    articulos_origen:
-    - Art. 176 bis
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - Art. 176 bis
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - Art. 176 bis
-  - norma_id: norm-es-lo-1-1996
-    articulos_origen:
-    - Art. 176 bis
-  - norma_id: norm-es-lo-1-1996
-    articulos_origen:
-    - Art. 21
-    articulos_destino:
-    - Art. 9
-  - norma_id: norm-es-lo-1-1996
-    articulos_origen:
-    - D. Transitoria cuarta. Certificación de antecedentes penales.
-    articulos_destino:
-    - Art. 13
-  - norma_id: norm-es-lo-1-1996
-    articulos_origen:
-    - D. Final segunda. Modificación de la Ley 41/2002, de 14 de noviembre, básica
-      reguladora de la autonomía del paciente y de derechos y obligaciones en materia
-      de información y documentación clínica.
-    articulos_destino:
-    - Art. 9
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - D. Final sexta. Modificación de la [Ley Orgánica 2/2006](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, de Educación.
-    disposiciones_destino:
-    - D. Final sexta
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - D. Final sexta. Modificación de la [Ley Orgánica 2/2006](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, de Educación.
-    disposiciones_destino:
-    - D. Final sexta
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - D. Final sexta. Modificación de la [Ley Orgánica 2/2006](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, de Educación.
-    disposiciones_destino:
-    - D. Final sexta
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - D. Final sexta. Modificación de la [Ley Orgánica 2/2006](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, de Educación.
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - D. Final sexta. Modificación de la [Ley Orgánica 2/2006](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, de Educación.
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - D. Final sexta. Modificación de la [Ley Orgánica 2/2006](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, de Educación.
-  - norma_id: norm-es-2016-3229
-    articulos_origen:
-    - D. Final séptima. Modificación de la [Ley Orgánica 8/2013](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md),
-      de 9 de diciembre, para la Mejora de la Calidad Educativa.
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - D. Final séptima. Modificación de la [Ley Orgánica 8/2013](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md),
-      de 9 de diciembre, para la Mejora de la Calidad Educativa.
-    articulos_destino:
-    - Art. 84
-  - norma_id: norm-es-2016-3229
-    articulos_origen:
-    - D. Final séptima. Modificación de la [Ley Orgánica 8/2013](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md),
-      de 9 de diciembre, para la Mejora de la Calidad Educativa.
-    articulos_destino:
-    - Art. 84
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - D. Final séptima. Modificación de la [Ley Orgánica 8/2013](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md),
-      de 9 de diciembre, para la Mejora de la Calidad Educativa.
-    articulos_destino:
-    - Art. 84
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - D. Final séptima. Modificación de la [Ley Orgánica 8/2013](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md),
-      de 9 de diciembre, para la Mejora de la Calidad Educativa.
-    articulos_destino:
-    - Art. 84
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - D. Final séptima. Modificación de la [Ley Orgánica 8/2013](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md),
-      de 9 de diciembre, para la Mejora de la Calidad Educativa.
-    articulos_destino:
-    - Art. 87
-  - norma_id: norm-es-2016-3229
-    articulos_origen:
-    - D. Final séptima. Modificación de la [Ley Orgánica 8/2013](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md),
-      de 9 de diciembre, para la Mejora de la Calidad Educativa.
-    articulos_destino:
-    - Art. 87
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - D. Final séptima. Modificación de la [Ley Orgánica 8/2013](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md),
-      de 9 de diciembre, para la Mejora de la Calidad Educativa.
-    articulos_destino:
-    - Art. 87
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - D. Final séptima. Modificación de la [Ley Orgánica 8/2013](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md),
-      de 9 de diciembre, para la Mejora de la Calidad Educativa.
-    articulos_destino:
-    - Art. 87
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final decimoquinta. Títulos competenciales.
-    articulos_destino:
-    - Art. 149
   - norma_id: norm-es-lo-8-2021
     articulos_origen:
     - D. Final decimoquinta. Títulos competenciales.
   cita:
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 39
   - norma_id: norm-es-2000-544
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - Art. 19 bis
-    articulos_destino:
-    - Art. 20
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - Art. 176 bis
-  - norma_id: norm-es-2000-544
-    articulos_origen:
-    - Art. 9
   - norma_id: norm-es-1999-23750
     articulos_origen:
     - Art. 21
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - Art. 21
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - Art. 21
-    articulos_destino:
-    - Art. 17
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - Art. 21
-    articulos_destino:
-    - Art. 18
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - Art. 23
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - Art. 23
-    articulos_destino:
-    - Art. 32
-  - norma_id: norm-es-2000-544
-    articulos_origen:
-    - D. Final octava. Modificación de la Ley 43/2006, de 29 de diciembre, para la
-      mejora del crecimiento y del empleo.
-    articulos_destino:
-    - Art. 59 bis
   - norma_id: norm-es-lo-1-2004
     articulos_origen:
     - Art. 179 ter
-    disposiciones_destino:
-    - D. Adicional primera
-  - norma_id: norm-es-lo-1-2004
-    articulos_origen:
-    - D. Final undécima. Modificación del texto refundido de la Ley de Clases Pasivas
-      del Estado, aprobado por el Real Decreto Legislativo 670/1987, de 30 de abril.
     disposiciones_destino:
     - D. Adicional primera
   desarrolla:
@@ -302,7 +97,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-ce-1978
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-2000-544
   - norma_id: norm-es-lo-1-1996
   - norma_id: norm-es-1999-23750
@@ -312,10 +106,8 @@ relaciones:
   - norma_id: norm-es-2010-12201
   - norma_id: norm-es-lo-1-2004
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-can-l-16-2003
-- norma_id: norm-es-lo-1-1996
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-1-1996
 - norma_id: norm-es-2000-544
 - norma_id: norm-es-2013-13756
 - norma_id: norm-es-1999-23750
@@ -342,7 +134,7 @@ La Constitución Española establece en su artículo 39 la obligación de los po
 
 Entre estos acuerdos e instrumentos internacionales destacan dos Convenciones de Naciones Unidas, la Convención sobre los Derechos del Niño, de 20 de noviembre de 1989, ratificada el 30 de noviembre de 1990 y sus Protocolos facultativos, y la Convención de los Derechos de las Personas con Discapacidad, de 13 de diciembre de 2006, instrumento de ratificación de 23 noviembre de 2007. Además, resultan reseñables dos Convenios impulsados por la Conferencia de La Haya de Derecho internacional privado: el Convenio relativo a la protección del niño y a la cooperación en materia de adopción internacional, de 29 de mayo de 1993, ratificado el de 30 de junio de 1995 y el Convenio relativo a la competencia, la ley aplicable, el reconocimiento, la ejecución y la cooperación en materia de responsabilidad parental y de medidas de protección de los niños, de 28 de mayo de 2010, ratificado el 6 de septiembre de 2010. Por otra parte, deben destacarse también tres Convenios del Consejo de Europa, el relativo a la adopción de menores, hecho en Estrasburgo el 27 de noviembre de 2008, ratificado el 16 de julio de 2010, el relativo a la protección de los niños contra la explotación y el abuso sexual, hecho en Lanzarote el 25 de octubre de 2007, ratificado el 22 de julio de 2010, así como el Convenio Europeo sobre el Ejercicio de los Derechos de los Niños, hecho en Estrasburgo el 25 de enero de 1996, ratificado el 11 de noviembre de 2014. Y, finalmente, el Reglamento (CE) n.º 2201/2003 del Consejo de 27 de noviembre de 2003, relativo a la competencia, el reconocimiento y la ejecución de resoluciones judiciales en materia matrimonial y de responsabilidad parental, por el que se deroga el Reglamento (CE) n.º 1347/2000.
 
-La [Ley Orgánica 1/1996](LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md), de 15 de enero, de Protección Jurídica del Menor de modificación parcial del código Civil y de la Ley de Enjuiciamiento Civil, en adelante Ley Orgánica de Protección Jurídica del Menor constituye, junto a las previsiones del código Civil en esta materia, el principal marco regulador de los derechos de los menores de edad, garantizándoles una protección uniforme en todo el territorio del Estado. Esta ley ha sido el referente de la legislación que las Comunidades Autónomas han ido aprobando posteriormente, de acuerdo con sus competencias en esta materia.
+La [Ley Orgánica 1/1996](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md), de 15 de enero, de Protección Jurídica del Menor de modificación parcial del código Civil y de la Ley de Enjuiciamiento Civil, en adelante Ley Orgánica de Protección Jurídica del Menor constituye, junto a las previsiones del código Civil en esta materia, el principal marco regulador de los derechos de los menores de edad, garantizándoles una protección uniforme en todo el territorio del Estado. Esta ley ha sido el referente de la legislación que las Comunidades Autónomas han ido aprobando posteriormente, de acuerdo con sus competencias en esta materia.
 
 Sin embargo, transcurridos casi veinte años desde su publicación, se han producido cambios sociales importantes que inciden en la situación de los menores y que demandan una mejora de los instrumentos de protección jurídica, en aras del cumplimiento efectivo del citado artículo 39 de la Constitución y las normas de carácter internacional mencionadas.
 
@@ -350,7 +142,7 @@ Así se constata en diversas propuestas y observaciones formuladas estos años a
 
 De acuerdo con todo ello, la presente ley tiene como objeto introducir los cambios necesarios en la legislación española de protección a la infancia y a la adolescencia que permitan continuar garantizando a los menores una protección uniforme en todo el territorio del Estado y que constituya una referencia para las comunidades autónomas en el desarrollo de su respectiva legislación en la materia. Además, y de modo recíproco, esta ley incorpora algunas novedades que ya han sido introducidas por algunas normas autonómicas estos años atrás.
 
-La reforma consta de cuatro artículos, veintiuna disposiciones finales, además de siete disposiciones adicionales, cinco disposiciones transitorias y una disposición derogatoria. En el artículo primero se recogen las modificaciones de la Ley Orgánica, de Protección Jurídica del Menor; en el segundo las que afectan al código Civil; en el tercero las correspondientes a la Ley 54/2007, de 28 de diciembre, de Adopción Internacional, en adelante Ley de Adopción Internacional; en el cuarto las relativas a la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, en lo sucesivo Ley de Enjuiciamiento Civil; en la disposición final primera las que afectan a la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa, en adelante, Ley de Jurisdicción Contencioso-administrativa; en la disposición final segunda las relativas a la Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica, en adelante Ley de la Autonomía del Paciente; en la disposición final tercera la relativa al Real Decreto Legislativo 1/1995, de 24 de marzo, por el que se aprueba el texto refundido de la Ley del Estatuto de los Trabajadores; en la disposición final cuarta la que afecta a la Ley 7/2007, de 12 de abril, del Estatuto Básico del Empleado Público; en la disposición final quinta las que afectan a la Ley 40/2003, de 18 de noviembre, de Protección a las Familias Numerosas; en las disposiciones finales sexta y séptima, las relativas a la [Ley Orgánica 2/2006](LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y a la [Ley Orgánica 8/2013](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de la Calidad Educativa; en la disposición final octava las correspondientes a la Ley 43/2006, de 29 de diciembre, para la mejora del crecimiento y del empleo; en la disposición final novena, la que afecta a la Ley 39/2006, de 14 de diciembre, de promoción de la autonomía personal y atención a las personas en situación de dependencia; en las disposiciones finales décima a decimocuarta las que afectan a la modificación del texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 1/1994, de 20 de junio, a la Ley de Enjuiciamiento Criminal, a la Ley 35/2011, de 10 de octubre, reguladora de la Jurisdicción Social, y al texto refundido de la Ley de Clases Pasivas del Estado, aprobado por el Real Decreto Legislativo 670/1987, de 30 de abril. Las siete últimas disposiciones finales se refieren al título competencial, habilitación normativa a las Ciudades de Ceuta y Melilla y al Gobierno en general, a la creación del registro central de delincuentes sexuales, a las modificaciones y desarrollos reglamentarios, a la incorporación de normativa europea, al no incremento del gasto presupuestario y a la entrada en vigor.
+La reforma consta de cuatro artículos, veintiuna disposiciones finales, además de siete disposiciones adicionales, cinco disposiciones transitorias y una disposición derogatoria. En el artículo primero se recogen las modificaciones de la Ley Orgánica, de Protección Jurídica del Menor; en el segundo las que afectan al código Civil; en el tercero las correspondientes a la Ley 54/2007, de 28 de diciembre, de Adopción Internacional, en adelante Ley de Adopción Internacional; en el cuarto las relativas a la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, en lo sucesivo Ley de Enjuiciamiento Civil; en la disposición final primera las que afectan a la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa, en adelante, Ley de Jurisdicción Contencioso-administrativa; en la disposición final segunda las relativas a la Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica, en adelante Ley de la Autonomía del Paciente; en la disposición final tercera la relativa al Real Decreto Legislativo 1/1995, de 24 de marzo, por el que se aprueba el texto refundido de la Ley del Estatuto de los Trabajadores; en la disposición final cuarta la que afecta a la Ley 7/2007, de 12 de abril, del Estatuto Básico del Empleado Público; en la disposición final quinta las que afectan a la Ley 40/2003, de 18 de noviembre, de Protección a las Familias Numerosas; en las disposiciones finales sexta y séptima, las relativas a la [Ley Orgánica 2/2006](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y a la Ley Orgánica 8/2013, de 9 de diciembre, para la Mejora de la Calidad Educativa; en la disposición final octava las correspondientes a la Ley 43/2006, de 29 de diciembre, para la mejora del crecimiento y del empleo; en la disposición final novena, la que afecta a la Ley 39/2006, de 14 de diciembre, de promoción de la autonomía personal y atención a las personas en situación de dependencia; en las disposiciones finales décima a decimocuarta las que afectan a la modificación del texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 1/1994, de 20 de junio, a la Ley de Enjuiciamiento Criminal, a la Ley 35/2011, de 10 de octubre, reguladora de la Jurisdicción Social, y al texto refundido de la Ley de Clases Pasivas del Estado, aprobado por el Real Decreto Legislativo 670/1987, de 30 de abril. Las siete últimas disposiciones finales se refieren al título competencial, habilitación normativa a las Ciudades de Ceuta y Melilla y al Gobierno en general, a la creación del registro central de delincuentes sexuales, a las modificaciones y desarrollos reglamentarios, a la incorporación de normativa europea, al no incremento del gasto presupuestario y a la entrada en vigor.
 
 En la disposición adicional primera, se recoge la referencia a la utilización en los textos legales de la expresión «Entidad Pública» en relación a la Entidad Pública de protección de menores competente territorialmente; en la disposición adicional segunda, las referencias al acogimiento preadoptivo, al acogimiento simple y a las Entidades Colaboradoras de Adopción Internacional; la disposición adicional tercera habilita al Gobierno a promover, con las Comunidades Autónomas, el establecimiento de criterios comunes y mínimos estándares de cobertura, calidad y accesibilidad en la aplicación de la presente ley; la disposición adicional cuarta establece el régimen jurídico de los centros específicos de protección de menores con problemas de conducta de entidades privadas colaboradoras de las entidades públicas competentes; la disposición adicional quinta establece un mecanismo interterritorial de asignaciones de familias para acogimiento, o, en su caso, adopción; y la disposición adicional sexta establece una equiparación de regímenes jurídicos de acogimiento previstos en la presente ley con relación a las normas existentes con anterioridad a la misma y a las legislaciones correspondientes de las Comunidades Autónomas. Las dos primeras disposiciones transitorias establecen la normativa aplicable a los procedimientos judiciales ya iniciados a la fecha de su entrada en vigor, así como al cese de los acogimientos constituidos judicialmente.
 
@@ -366,7 +158,7 @@ Se introduce un nuevo capítulo III en el título I con la rúbrica «Deberes de
 
 En el artículo 10 se.
 
-refuerzan las medidas para facilitar el ejercicio de los derechos de los menores y se establece un marco regulador adecuado de los relativos a los menores extranjeros, reconociendo, respecto de los que se encuentren en España y con independencia de su situación administrativa, sus derechos a la educación, a la asistencia sanitaria y a los servicios sociales, tal y como se recogen en la [Ley Orgánica 4/2000](LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md), de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social, y en la [Ley 16/2003](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/L16_2003_prevencion_proteccion_integral_mujeres_contra_violencia.md), de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud.
+refuerzan las medidas para facilitar el ejercicio de los derechos de los menores y se establece un marco regulador adecuado de los relativos a los menores extranjeros, reconociendo, respecto de los que se encuentren en España y con independencia de su situación administrativa, sus derechos a la educación, a la asistencia sanitaria y a los servicios sociales, tal y como se recogen en la [Ley Orgánica 4/2000](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md), de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social, y en la Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud.
 
 Asimismo, se reconoce el derecho a obtener la preceptiva documentación de residencia a todos los menores extranjeros que estén tutelados por las Entidades Públicas una vez que haya quedado acreditada la imposibilidad de retorno con su familia o al país de origen.
 
@@ -586,7 +378,7 @@ En relación con esta iniciativa, debe significarse que, si bien la modificació
 
 La disposición final quinta modifica la Ley 40/2003, de 18 de noviembre, de Protección a las Familias Numerosas, para reformar las condiciones de mantenimiento de los efectos del título oficial de familia numerosa. La normativa actual condiciona la vigencia del título hasta que el número de hijos que cumplan los requisitos previstos sea el mínimo establecido. Esto supone que cuando los hermanos mayores van saliendo del título, por dejar de cumplir el requisito de edad, fundamentalmente, la familia puede perder el derecho al título si quedan menos de tres o dos hermanos que cumplan los requisitos, dándose la paradoja de que los hermanos menores que han generado para la familia el derecho al título luego no pueden disfrutar de estos beneficios. Teniendo en cuenta que, en un porcentaje elevadísimo, los títulos vigentes corresponden a familias numerosas con tres o dos hijos, el cumplimiento de la edad máxima por parte del mayor arrastra la pérdida del título y de todos los beneficios para toda la familia con bastante frecuencia. Por ello, esta reforma pretende acomodarse a la situación efectiva de las familias numerosas y evitar una situación de discriminación entre los hermanos.
 
-Las disposiciones finales sexta y séptima introducen sendas modificaciones de la [Ley Orgánica 2/2006](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y de la [Ley Orgánica 8/2013](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de la Calidad Educativa, para revisar los criterios de asignación de plaza escolar con vistas a tener en cuenta la condición legal de familia numerosa y situación de acogimiento familiar del alumno o la alumna, así como incrementar la reserva de plazas en los centros educativos para casos del inicio de una medida de acogimiento familiar en el alumno o la alumna.
+Las disposiciones finales sexta y séptima introducen sendas modificaciones de la [Ley Orgánica 2/2006](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y de la Ley Orgánica 8/2013, de 9 de diciembre, para la Mejora de la Calidad Educativa, para revisar los criterios de asignación de plaza escolar con vistas a tener en cuenta la condición legal de familia numerosa y situación de acogimiento familiar del alumno o la alumna, así como incrementar la reserva de plazas en los centros educativos para casos del inicio de una medida de acogimiento familiar en el alumno o la alumna.
 
 La disposición final octava modifica la Ley 43/2006, de 29 de diciembre, para la mejora del crecimiento y del empleo, como consecuencia de la necesidad de protección de las personas que hayan sido víctimas de trata de seres humanos.
 
@@ -598,7 +390,7 @@ Más específicamente, la nueva normativa impide el acceso a las citadas prestac
 
 Se completa así un nuevo entorno normativo que mejora el anteriormente existente y supone un paso adicional de gran importancia desde la perspectiva de los mecanismos de protección social dentro de un ámbito especialmente sensible y en el que ha de contarse con iniciativas y actuaciones desde las diferentes áreas para garantizar un marco de protección integral.
 
-#### Artículo primero. Modificación de la [Ley Orgánica 1/1996](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md), de 15 de enero, de Protección Jurídica del Menor, de modificación parcial del código Civil y de la Ley de Enjuiciamiento Civil.
+#### Artículo primero. Modificación de la Ley Orgánica 1/1996, de 15 de enero, de Protección Jurídica del Menor, de modificación parcial del código Civil y de la Ley de Enjuiciamiento Civil.
 
 La [Ley Orgánica 1/1996](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md), de 15 de enero, de Protección Jurídica del Menor, de modificación parcial del código Civil y de la Ley de Enjuiciamiento Civil, queda modificada en los siguientes términos:
 
@@ -2100,7 +1892,7 @@ Las memorias del análisis de impacto normativo que deben acompañar a los antep
 
 Cuatro. El Gobierno remitirá a las Cortes Generales, en el plazo más breve posible, un Proyecto de Ley de reforma de la Ley 40/2003, de 18 de noviembre, de Protección a las Familias Numerosas, con el objetivo de garantizar la igualdad de oportunidades y el acceso a los bienes y servicios públicos, contribuyendo a la redistribución de la renta y la riqueza de las familias.
 
-#### Disposición final sexta. Modificación de la [Ley Orgánica 2/2006](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
+#### Disposición final sexta. Modificación de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
 
 La [Ley Orgánica 2/2006](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, queda modificada en los siguientes términos:
 
@@ -2118,13 +1910,13 @@ Dos. Se modifica el apartado 2 del artículo 87, que queda redactado como sigue:
 
 Asimismo, podrán autorizar un incremento de hasta un diez por ciento del número máximo de alumnos y alumnas por aula en los centros públicos y privados concertados de una misma área de escolarización, bien para atender necesidades inmediatas de escolarización del alumnado de incorporación tardía, bien por necesidades que vengan motivadas por traslado de la unidad familiar en período de escolarización extraordinaria, debido a la movilidad forzosa de cualquiera de los padres, madres o tutores legales, o debido al inicio de una medida de acogimiento familiar en el alumno o la alumna.»
 
-#### Disposición final séptima. Modificación de la [Ley Orgánica 8/2013](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de la Calidad Educativa.
+#### Disposición final séptima. Modificación de la Ley Orgánica 8/2013, de 9 de diciembre, para la Mejora de la Calidad Educativa.
 
-Uno. El apartado sesenta del artículo único de la [Ley Orgánica 8/2013](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de la Calidad Educativa queda modificado del modo que el primer párrafo del apartado 2 del artículo 84 de la [Ley Orgánica 2/2006](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, tendrá el siguiente contenido:
+Uno. El apartado sesenta del artículo único de la Ley Orgánica 8/2013, de 9 de diciembre, para la Mejora de la Calidad Educativa queda modificado del modo que el primer párrafo del apartado 2 del artículo 84 de la [Ley Orgánica 2/2006](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, tendrá el siguiente contenido:
 
 «Cuando no existan plazas suficientes, el proceso de admisión se regirá por los criterios prioritarios de existencia de hermanos matriculados en el centro, padres, madres o tutores legales que trabajen en el mismo, proximidad del domicilio o del lugar de trabajo de alguno de sus padres, madres o tutores legales, renta per cápita de la unidad familiar y condición legal de familia numerosa, situación de acogimiento familiar del alumno o alumna, y concurrencia de discapacidad en el alumno o alumna o en alguno de sus padres, madres o hermanos, sin que ninguno de ellos tenga carácter excluyente y sin perjuicio de lo establecido en el apartado 7 de este artículo.»
 
-Dos. El apartado sesenta del artículo único de la [Ley Orgánica 8/2013](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la mejora de la calidad educativa queda modificado del modo que el apartado 2 del artículo 87 de la [Ley Orgánica 2/2006](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, tendrá el siguiente contenido:
+Dos. El apartado sesenta del artículo único de la Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa queda modificado del modo que el apartado 2 del artículo 87 de la [Ley Orgánica 2/2006](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, tendrá el siguiente contenido:
 
 «Asimismo, podrán autorizar un incremento de hasta un diez por ciento del número máximo de alumnos y alumnas por aula en los centros públicos y privados concertados de una misma área de escolarización, bien por necesidades que vengan motivadas por traslado de la unidad familiar en período de escolarización extraordinaria debido a la movilidad forzosa de cualquiera de los padres, madres o tutores legales, o debido al inicio de una medida de acogimiento familiar en el alumno o la alumna.»
 
@@ -2360,78 +2152,41 @@ MARIANO RAJOY BREY
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
-- **Fundamentado en**: [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2013-13756**](../02_gestion_y_administracion_centros/L27_2013_racionalizacion_sostenibilidad_administracion_local.md)
-- **Fundamentado en**: [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](./DOC1_constitucion_espanola.md)
-- **Fundamentado en**: [**LO1_1996 Proteccion Juridica del Menor**](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
-- **Fundamentado en**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](./RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
-- **Fundamento de**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
-- **Fundamento de**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](./RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
-- **Fundamento de**: [**Resolucion BOC 1**](../../autonómica/canarias/01_marco_normativo_general_y_organico/R30_6_2017_dictan_instrucciones_actuacion_centros_docentes_sostenidos.md)
+- **Fundamentado en**: **BOE-A-1999-23750**
+- **Fundamentado en**: **BOE-A-2000-544**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2013-13756**
+- **Fundamentado en**: **BOE-A-2016-3229**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **CE_1978 Constitucion Espanola**
+- **Fundamentado en**: **LO1_1996 Proteccion Juridica del Menor**
+- **Fundamentado en**: **LO1_2004 Proteccion Integral contra la Violencia de Genero**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**
+- **Fundamento de**: **LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**
+- **Fundamento de**: **RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**
+- **Fundamento de**: **Resolucion BOC 1**
 
 ### Fundamentos de Derecho
 
-- [**CE_1978 Constitucion Espanola**](./DOC1_constitucion_espanola.md)
-- [**LO2_2006 Ley Organica de Educacion**](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](./RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
-- [**L16_2003 Prevencion y Proteccion de Mujeres contra la Violencia de Genero**](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/L16_2003_prevencion_proteccion_integral_mujeres_contra_violencia.md)
-- [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
-- [**LO1_1996 Proteccion Juridica del Menor**](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
-- [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
-- [**BOE-A-2013-13756**](../02_gestion_y_administracion_centros/L27_2013_racionalizacion_sostenibilidad_administracion_local.md)
-- [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
-- [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- **CE_1978 Constitucion Espanola**
+- **LO2_2006 Ley Organica de Educacion**
+- **RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**
+- **L16_2003 Prevencion y Proteccion de Mujeres contra la Violencia de Genero**
+- **BOE-A-2000-544**
+- **LO1_1996 Proteccion Juridica del Menor**
+- **BOE-A-1999-23750**
+- **BOE-A-2013-13756**
+- **BOE-A-2016-3229**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
+- **LO1_2004 Proteccion Integral contra la Violencia de Genero**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**BOE-A-2013-13756**](../02_gestion_y_administracion_centros/L27_2013_racionalizacion_sostenibilidad_administracion_local.md) (D. Adicional cuarta) desde *(D. Final decimoquinta. Títulos competenciales.)*
-- **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Final primera, D. Final segunda, D. Final tercera, D. Final cuarta, D. Final quinta, D. Final octava, D. Final novena)
-- **Modifica**: [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md) (D. Final primera, D. Final segunda, D. Final tercera, D. Final cuarta, D. Final quinta, D. Final octava, D. Final novena)
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Final primera, D. Final segunda, D. Final tercera, D. Final cuarta, D. Final quinta, D. Final octava, D. Final novena)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Final primera, D. Final segunda, D. Final tercera, D. Final cuarta, D. Final quinta, D. Final octava, D. Final novena)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Art. 176 bis)*
-- **Modifica**: [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md) desde *(Art. 176 bis)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Art. 176 bis)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Art. 176 bis)*
-- **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md) desde *(Art. 176 bis)*
-- **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md) (Art. 9) desde *(Art. 21)*
-- **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md) (Art. 13) desde *(D. Transitoria cuarta. Certificación de antecedentes penales.)*
-- **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md) (Art. 9) desde *(D. Final segunda. Modificación de la Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Final sexta) desde *(D. Final sexta. Modificación de la [Ley Orgánica 2/2006](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Final sexta) desde *(D. Final sexta. Modificación de la [Ley Orgánica 2/2006](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Final sexta) desde *(D. Final sexta. Modificación de la [Ley Orgánica 2/2006](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(D. Final sexta. Modificación de la [Ley Orgánica 2/2006](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(D. Final sexta. Modificación de la [Ley Orgánica 2/2006](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(D. Final sexta. Modificación de la [Ley Orgánica 2/2006](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.)*
-- **Modifica**: [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md) desde *(D. Final séptima. Modificación de la [Ley Orgánica 8/2013](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de la Calidad Educativa.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 84) desde *(D. Final séptima. Modificación de la [Ley Orgánica 8/2013](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de la Calidad Educativa.)*
-- **Modifica**: [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md) (Art. 84) desde *(D. Final séptima. Modificación de la [Ley Orgánica 8/2013](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de la Calidad Educativa.)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 84) desde *(D. Final séptima. Modificación de la [Ley Orgánica 8/2013](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de la Calidad Educativa.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 84) desde *(D. Final séptima. Modificación de la [Ley Orgánica 8/2013](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de la Calidad Educativa.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 87) desde *(D. Final séptima. Modificación de la [Ley Orgánica 8/2013](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de la Calidad Educativa.)*
-- **Modifica**: [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md) (Art. 87) desde *(D. Final séptima. Modificación de la [Ley Orgánica 8/2013](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de la Calidad Educativa.)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 87) desde *(D. Final séptima. Modificación de la [Ley Orgánica 8/2013](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de la Calidad Educativa.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 87) desde *(D. Final séptima. Modificación de la [Ley Orgánica 8/2013](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de la Calidad Educativa.)*
-- **Modifica**: `norm-es-c-1978` (Art. 149) desde *(D. Final decimoquinta. Títulos competenciales.)*
-- **Modifica**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md) desde *(D. Final decimoquinta. Títulos competenciales.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 39)
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, D. Transitoria primera, D. Final primera) desde *(D. Final decimoquinta. Títulos competenciales.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, D. Final segunda) desde *(D. Final decimoquinta. Títulos competenciales.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, D. Final tercera) desde *(D. Final decimoquinta. Títulos competenciales.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, D. Final cuarta) desde *(D. Final decimoquinta. Títulos competenciales.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, D. Final quinta) desde *(D. Final decimoquinta. Títulos competenciales.)*
+### Relaciones Directas
 - **Fundamentado en**: [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
 - **Fundamentado en**: [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
 - **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
@@ -2443,19 +2198,36 @@ MARIANO RAJOY BREY
 - **Fundamentado en**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](./RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+- **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Modifica**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- **Cita**: [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
+- **Cita**: [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- **Cita**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- **Desarrolla**: [**BOE-A-2013-13756**](../02_gestion_y_administracion_centros/L27_2013_racionalizacion_sostenibilidad_administracion_local.md)
 - **Fundamento de**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
 - **Fundamento de**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](./RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
-- **Cita a**: `norm-es-c-1978` (Art. 39)
-- **Cita a**: [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
-- **Cita a**: `norm-es-c-1978` (Art. 20) desde *(Art. 19 bis)*
-- **Cita a**: `norm-es-c-1978` desde *(Art. 176 bis)*
-- **Cita a**: [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md) desde *(Art. 9)*
-- **Cita a**: [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md) desde *(Art. 21)*
-- **Cita a**: `norm-es-c-1978` desde *(Art. 21)*
-- **Cita a**: `norm-es-c-1978` (Art. 17) desde *(Art. 21)*
-- **Cita a**: `norm-es-c-1978` (Art. 18) desde *(Art. 21)*
-- **Cita a**: `norm-es-c-1978` desde *(Art. 23)*
-- **Cita a**: `norm-es-c-1978` (Art. 32) desde *(Art. 23)*
-- **Cita a**: [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md) (Art. 59 bis) desde *(D. Final octava. Modificación de la Ley 43/2006, de 29 de diciembre, para la mejora del crecimiento y del empleo.)*
-- **Cita a**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md) (D. Adicional primera) desde *(Art. 179 ter)*
-- **Cita a**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md) (D. Adicional primera) desde *(D. Final undécima. Modificación del texto refundido de la Ley de Clases Pasivas del Estado, aprobado por el Real Decreto Legislativo 670/1987, de 30 de abril.)*
+- **Fundamentos derecho**: [**CE_1978 Constitucion Espanola**](./DOC1_constitucion_espanola.md)
+- **Articulos**: [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
+- **Articulos**: [**LO1_1996 Proteccion Juridica del Menor**](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+- **Articulos**: [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- **Articulos**: [**BOE-A-2013-13756**](../02_gestion_y_administracion_centros/L27_2013_racionalizacion_sostenibilidad_administracion_local.md)
+- **Articulos**: [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- **Articulos**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](./LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO1_1996 Proteccion Juridica del Menor**](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+- [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
+- [**BOE-A-2013-13756**](../02_gestion_y_administracion_centros/L27_2013_racionalizacion_sostenibilidad_administracion_local.md)
+- [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+

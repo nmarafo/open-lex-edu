@@ -25,16 +25,16 @@ tags:
 - centros_escolares
 - madrid
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-l12-1999-creacion-consejo-escolar-comunidad-madrid
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-mad-d-29-2013
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+relaciones: {}
 ---
-# Decreto 11/2019, de 5 de marzo, del Consejo de Gobierno, por el que se modifica el [Decreto 29/2013](./D29_2013_libertad_eleccion_centro_escolar_madrid.md), de 11 de abril, de Libertad de Elección de Centro Escolar en la Comunidad de Madrid
+# Decreto 11/2019, de 5 de marzo, del Consejo de Gobierno, por el que se modifica el Decreto 29/2013, de 11 de abril, de Libertad de Elección de Centro Escolar en la Comunidad de Madrid
 
 ## Preámbulo
 
@@ -59,7 +59,7 @@ bles casos de empate en puntuación que se produzcan en cada centro.
 El presente Decreto del Consejo de Gobierno, por el que se modifica el Decre-
 to 29/2013, de 11 de abril, se dicta al amparo de las competencias que corresponden a la Co-
 munidad de Madrid de conformidad con lo dispuesto en el artículo 29 del Estatuto de Auto-
-nomía de la Comunidad de Madrid y la disposición final sexta de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md),
+nomía de la Comunidad de Madrid y la disposición final sexta de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
 de 3 de mayo, de Educación.
 Este Decreto se adecúa a los principios de buena regulación previstos en el artículo 129
 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Admi-
@@ -303,3 +303,17 @@ RAFAEL VAN GRIEKEN SALVADOR
 El Presidente,
 ÁNGEL GARRIDO GARCÍA
 (03/8.972/19)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**Ley De Creacion Del Consejo Escolar De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L12_1999_creacion_consejo_escolar_comunidad_madrid.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [**D29_2013 Libertad Eleccion Centro Escolar Madrid**](./D29_2013_libertad_eleccion_centro_escolar_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

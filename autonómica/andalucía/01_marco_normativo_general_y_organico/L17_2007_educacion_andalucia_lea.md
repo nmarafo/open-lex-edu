@@ -25,18 +25,6 @@ tags:
 - equidad
 relaciones:
   desarrolla:
-  - norma_id: norm-and-l9-1999
-    seccion_origen: Sección 3. ª Cooperación en la prestación del servicio educativo
-      y en la realización de actividades o servicios
-    titulo_destino: Título PRELIMINAR
-    capitulo_destino: Capítulo I
-    articulos_destino:
-    - Art. 27
-    - Art. 52
-    - Art. 10
-    - Art. 21
-    disposiciones_destino:
-    - D. Derogatoria y
   - norma_id: norm-and-l4-1984
     seccion_origen: Sección 3. ª Cooperación en la prestación del servicio educativo
       y en la realización de actividades o servicios
@@ -85,126 +73,6 @@ relaciones:
     - Art. 21
     disposiciones_destino:
     - D. Derogatoria y
-  - norma_id: norm-es-c-1978
-    seccion_origen: Sección 3. ª Cooperación en la prestación del servicio educativo
-      y en la realización de actividades o servicios
-    titulo_destino: Título PRELIMINAR
-    capitulo_destino: Capítulo I
-    articulos_destino:
-    - Art. 27
-    - Art. 52
-    - Art. 10
-    - Art. 21
-    disposiciones_destino:
-    - D. Derogatoria y
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título Preliminar
-    articulos_origen:
-    - Art. 4
-    articulos_destino:
-    - Art. 1
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título Preliminar
-    articulos_origen:
-    - Art. 4
-    articulos_destino:
-    - Art. 1
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título Preliminar
-    articulos_origen:
-    - Art. 4
-    articulos_destino:
-    - Art. 1
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título Preliminar
-    articulos_origen:
-    - Art. 4
-    articulos_destino:
-    - Art. 1
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 1. ª La función pública docente
-    articulos_origen:
-    - Art. 13
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 1. ª La función pública docente
-    articulos_origen:
-    - Art. 13
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 1. ª La función pública docente
-    articulos_origen:
-    - Art. 13
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 1. ª La función pública docente
-    articulos_origen:
-    - Art. 13
-    disposiciones_destino:
-    - D. Adicional tercera
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 1. ª La función pública docente
-    articulos_origen:
-    - Art. 13
-    disposiciones_destino:
-    - D. Adicional tercera
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 1. ª La función pública docente
-    articulos_origen:
-    - Art. 13
-    disposiciones_destino:
-    - D. Adicional tercera
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 1. ª La función pública docente
-    articulos_origen:
-    - Art. 13
-    articulos_destino:
-    - Art. 96
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 1. ª La función pública docente
-    articulos_origen:
-    - Art. 13
-    articulos_destino:
-    - Art. 96
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 1. ª La función pública docente
-    articulos_origen:
-    - Art. 13
-    articulos_destino:
-    - Art. 96
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 2. ª Selección y provisión
-    articulos_origen:
-    - Art. 15
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 2. ª Selección y provisión
-    articulos_origen:
-    - Art. 15
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 2. ª Selección y provisión
-    articulos_origen:
-    - Art. 15
   - norma_id: norm-es-lo-8-1985
     titulo_origen: Título II
     capitulo_origen: Capítulo I. El currículo.
@@ -212,26 +80,12 @@ relaciones:
     - Art. 38
     disposiciones_destino:
     - D. Adicional primera
-  - norma_id: norm-and-d-19-2007
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Derogatoria única. Derogación normativa.
   - norma_id: norm-and-d19-2007
     titulo_origen: Título VIII
     articulos_origen:
     - D. Derogatoria única. Derogación normativa.
   - norma_id: norm-es-ce-1978
   cita:
-  - norma_id: norm-and-l9-1999
-    capitulo_origen: Capítulo IX. está dedicado a la educación permanente de personas
-      adultas, concebida como
-    titulo_destino: Título III
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo I. El alumnado.
-    seccion_origen: Sección 1. ª Derechos y deberes
-    articulos_origen:
-    - Art. 6
   - norma_id: norm-es-lo-8-1985
     titulo_origen: Título Preliminar
     capitulo_origen: Capítulo I. El alumnado.
@@ -261,184 +115,18 @@ relaciones:
       de la
     articulos_origen:
     - Art. 22
-  - norma_id: norm-es-lo-8-1985
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo IV. Las familias.
-    seccion_origen: Sección 2. ª Asociaciones de padres y madres del alumnado
-    articulos_origen:
-    - Art. 34
-    articulos_destino:
-    - Art. 5
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I. El currículo.
-    articulos_origen:
-    - Art. 39
   - norma_id: norm-es-2002-12018
     titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
       de 3 de mayo.
     capitulo_origen: Capítulo V. Formación profesional.
     articulos_origen:
     - Art. 73
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo VI. Enseñanzas artísticas artículo 78 Definición. De
-      acuerdo con lo recogido en el artículo 45.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, son enseñanzas artísticas las siguientes:.
-    seccion_origen: Sección 2. ª Enseñanzas artísticas profesionales
-    articulos_origen:
-    - Art. 86
-    titulo_destino: Título I
-    capitulo_destino: Capítulo VI
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo VI. Enseñanzas artísticas artículo 78 Definición. De
-      acuerdo con lo recogido en el artículo 45.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, son enseñanzas artísticas las siguientes:.
-    seccion_origen: Sección 2. ª Enseñanzas artísticas profesionales
-    articulos_origen:
-    - Art. 86
-    titulo_destino: Título I
-    capitulo_destino: Capítulo VI
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo VI. Enseñanzas artísticas artículo 78 Definición. De
-      acuerdo con lo recogido en el artículo 45.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, son enseñanzas artísticas las siguientes:.
-    seccion_origen: Sección 2. ª Enseñanzas artísticas profesionales
-    articulos_origen:
-    - Art. 86
-    titulo_destino: Título I
-    capitulo_destino: Capítulo VI
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título correspondiente se realizarán de acuerdo con lo recogido
-      en la sección tercera del
-    capitulo_origen: Capítulo VI. del Título I de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    seccion_origen: Sección 4. ª El Instituto Andaluz de Enseñanzas Artísticas Superiores
-    articulos_origen:
-    - Art. 100
-    articulos_destino:
-    - Art. 100
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título correspondiente se realizarán de acuerdo con lo recogido
-      en la sección tercera del
-    capitulo_origen: Capítulo VI. del Título I de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    seccion_origen: Sección 4. ª El Instituto Andaluz de Enseñanzas Artísticas Superiores
-    articulos_origen:
-    - Art. 100
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título correspondiente se realizarán de acuerdo con lo recogido
-      en la sección tercera del
-    capitulo_origen: Capítulo VIII. Enseñanzas deportivas.
-    articulos_origen:
-    - Art. 104
-    titulo_destino: Título I
-    capitulo_destino: Capítulo VIII
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título correspondiente se realizarán de acuerdo con lo recogido
-      en la sección tercera del
-    capitulo_origen: Capítulo VIII. Enseñanzas deportivas.
-    articulos_origen:
-    - Art. 104
-    titulo_destino: Título I
-    capitulo_destino: Capítulo VIII
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título correspondiente se realizarán de acuerdo con lo recogido
-      en la sección tercera del
-    capitulo_origen: Capítulo VIII. Enseñanzas deportivas.
-    articulos_origen:
-    - Art. 104
-    titulo_destino: Título I
-    capitulo_destino: Capítulo VIII
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título VI
-    capitulo_origen: Capítulo III. La Agencia Andaluza de Evaluación Educativa.
-    articulos_origen:
-    - Art. 168
-    articulos_destino:
-    - Art. 168
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título VI
-    capitulo_origen: Capítulo III. La Agencia Andaluza de Evaluación Educativa.
-    articulos_origen:
-    - Art. 168
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título VII
-    capitulo_origen: Capítulo II. Cooperación entre la Administración educativa y
-      las universidades.
-    articulos_origen:
-    - Art. 175
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título VII
-    capitulo_origen: Capítulo II. Cooperación entre la Administración educativa y
-      las universidades.
-    articulos_origen:
-    - Art. 175
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título VII
-    capitulo_origen: Capítulo II. Cooperación entre la Administración educativa y
-      las universidades.
-    articulos_origen:
-    - Art. 175
   - norma_id: norm-and-l4-1984
     titulo_origen: Título VII
     capitulo_origen: Capítulo IV. Colaboración de otras entidades.
     seccion_origen: Sección 3. ª Organizaciones empresariales y sindicales artículo
       182 Participación de las organizaciones empresariales y sindicales en los. Consejos
       Escolares.
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Transitoria quinta. Personal laboral fijo de centros dependientes de.
-    disposiciones_destino:
-    - D. Transitoria quinta
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Transitoria quinta. Personal laboral fijo de centros dependientes de.
-    disposiciones_destino:
-    - D. Transitoria quinta
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Transitoria quinta. Personal laboral fijo de centros dependientes de.
-    disposiciones_destino:
-    - D. Transitoria quinta
-  - norma_id: norm-and-l4-1984
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Final primera. Modificación de la [Ley 4/1984](../04_organizacion_escolar_y_funcionamiento/L4_1984_consejos_escolares_andalucia.md),
-      de 9 de enero, de Consejos
-    articulos_destino:
-    - Art. 6
-    - Art. 10
-  - norma_id: norm-and-l4-1984
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Final primera. Modificación de la [Ley 4/1984](../04_organizacion_escolar_y_funcionamiento/L4_1984_consejos_escolares_andalucia.md),
-      de 9 de enero, de Consejos
-    articulos_destino:
-    - Art. 10
-  - norma_id: norm-and-l4-1984
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Final primera. Modificación de la [Ley 4/1984](../04_organizacion_escolar_y_funcionamiento/L4_1984_consejos_escolares_andalucia.md),
-      de 9 de enero, de Consejos
-    articulos_destino:
-    - Art. 17
-    - Art. 6
-  - norma_id: norm-and-l4-1984
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Final primera. Modificación de la [Ley 4/1984](../04_organizacion_escolar_y_funcionamiento/L4_1984_consejos_escolares_andalucia.md),
-      de 9 de enero, de Consejos
-    articulos_destino:
-    - Art. 17
   modifica:
   - norma_id: norm-and-l4-1984
     capitulo_origen: Capítulo III. crea la Agencia Andaluza de Evaluación Educativa
@@ -476,723 +164,6 @@ relaciones:
     - Art. 52
     disposiciones_destino:
     - D. Derogatoria única
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título Preliminar
-    articulos_origen:
-    - Art. 3
-    titulo_destino: Título IV
-    capitulo_destino: Capítulo IV
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título Preliminar
-    articulos_origen:
-    - Art. 3
-    titulo_destino: Título IV
-    capitulo_destino: Capítulo IV
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título Preliminar
-    articulos_origen:
-    - Art. 3
-    titulo_destino: Título IV
-    capitulo_destino: Capítulo IV
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 1. ª La función pública docente
-    articulos_origen:
-    - Art. 13
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 1. ª La función pública docente
-    articulos_origen:
-    - Art. 13
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 1. ª La función pública docente
-    articulos_origen:
-    - Art. 13
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 1. ª La función pública docente
-    articulos_origen:
-    - Art. 13
-    disposiciones_destino:
-    - D. Transitoria quinta
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 1. ª La función pública docente
-    articulos_origen:
-    - Art. 13
-    disposiciones_destino:
-    - D. Transitoria quinta
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 1. ª La función pública docente
-    articulos_origen:
-    - Art. 13
-    disposiciones_destino:
-    - D. Transitoria quinta
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 1. ª La función pública docente
-    articulos_origen:
-    - Art. 13
-    articulos_destino:
-    - Art. 96
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 1. ª La función pública docente
-    articulos_origen:
-    - Art. 13
-    articulos_destino:
-    - Art. 96
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 1. ª La función pública docente
-    articulos_origen:
-    - Art. 13
-    articulos_destino:
-    - Art. 96
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 1. ª La función pública docente
-    articulos_origen:
-    - Art. 13
-    articulos_destino:
-    - Art. 96
-    - Art. 97
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 1. ª La función pública docente
-    articulos_origen:
-    - Art. 13
-    articulos_destino:
-    - Art. 96
-    - Art. 97
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 1. ª La función pública docente
-    articulos_origen:
-    - Art. 13
-    articulos_destino:
-    - Art. 96
-    - Art. 97
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 2. ª Selección y provisión
-    articulos_origen:
-    - Art. 15
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 2. ª Selección y provisión
-    articulos_origen:
-    - Art. 15
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 2. ª Selección y provisión
-    articulos_origen:
-    - Art. 15
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 2. ª Selección y provisión
-    articulos_origen:
-    - Art. 15
-    disposiciones_destino:
-    - D. Adicional octava
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 2. ª Selección y provisión
-    articulos_origen:
-    - Art. 15
-    disposiciones_destino:
-    - D. Adicional octava
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 2. ª Selección y provisión
-    articulos_origen:
-    - Art. 15
-    disposiciones_destino:
-    - D. Adicional octava
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 3. ª Formación
-    articulos_origen:
-    - Art. 18
-    articulos_destino:
-    - Art. 100
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 3. ª Formación
-    articulos_origen:
-    - Art. 18
-    articulos_destino:
-    - Art. 100
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 3. ª Formación
-    articulos_origen:
-    - Art. 18
-    articulos_destino:
-    - Art. 100
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 4. ª Promoción profesional, reconocimiento, apoyo y valoración
-      de la
-    articulos_origen:
-    - Art. 23
-    articulos_destino:
-    - Art. 104
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 4. ª Promoción profesional, reconocimiento, apoyo y valoración
-      de la
-    articulos_origen:
-    - Art. 23
-    articulos_destino:
-    - Art. 104
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo II. El profesorado.
-    seccion_origen: Sección 4. ª Promoción profesional, reconocimiento, apoyo y valoración
-      de la
-    articulos_origen:
-    - Art. 23
-    articulos_destino:
-    - Art. 104
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    titulo_destino: Título I
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    titulo_destino: Título I
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    titulo_destino: Título I
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    articulos_origen:
-    - Art. 45
-    articulos_destino:
-    - Art. 14
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    articulos_origen:
-    - Art. 45
-    articulos_destino:
-    - Art. 14
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    articulos_origen:
-    - Art. 45
-    articulos_destino:
-    - Art. 14
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo III. Educación básica.
-    seccion_origen: Sección 1. ª Aspectos generales
-    articulos_origen:
-    - Art. 46
-    articulos_destino:
-    - Art. 28
-    - Art. 140
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo III. Educación básica.
-    seccion_origen: Sección 1. ª Aspectos generales
-    articulos_origen:
-    - Art. 46
-    articulos_destino:
-    - Art. 28
-    - Art. 140
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo III. Educación básica.
-    seccion_origen: Sección 1. ª Aspectos generales
-    articulos_origen:
-    - Art. 46
-    articulos_destino:
-    - Art. 28
-    - Art. 140
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo III. Educación básica.
-    seccion_origen: Sección 2. ª Educación primaria
-    articulos_origen:
-    - Art. 52
-    titulo_destino: Título I
-    capitulo_destino: Capítulo II
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo III. Educación básica.
-    seccion_origen: Sección 2. ª Educación primaria
-    articulos_origen:
-    - Art. 52
-    titulo_destino: Título I
-    capitulo_destino: Capítulo II
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo III. Educación básica.
-    seccion_origen: Sección 2. ª Educación primaria
-    articulos_origen:
-    - Art. 52
-    titulo_destino: Título I
-    capitulo_destino: Capítulo II
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo III. Educación básica.
-    seccion_origen: Sección 3. ª Educación secundaria obligatoria
-    articulos_origen:
-    - Art. 55
-    titulo_destino: Título I
-    capitulo_destino: Capítulo III
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo III. Educación básica.
-    seccion_origen: Sección 3. ª Educación secundaria obligatoria
-    articulos_origen:
-    - Art. 55
-    titulo_destino: Título I
-    capitulo_destino: Capítulo III
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo III. Educación básica.
-    seccion_origen: Sección 3. ª Educación secundaria obligatoria
-    articulos_origen:
-    - Art. 55
-    titulo_destino: Título I
-    capitulo_destino: Capítulo III
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo III. Educación básica.
-    seccion_origen: Sección 3. ª Educación secundaria obligatoria
-    articulos_origen:
-    - Art. 56
-    articulos_destino:
-    - Art. 27
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo III. Educación básica.
-    seccion_origen: Sección 3. ª Educación secundaria obligatoria
-    articulos_origen:
-    - Art. 56
-    articulos_destino:
-    - Art. 27
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo III. Educación básica.
-    seccion_origen: Sección 3. ª Educación secundaria obligatoria
-    articulos_origen:
-    - Art. 56
-    articulos_destino:
-    - Art. 27
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo III. Educación básica.
-    seccion_origen: Sección 3. ª Educación secundaria obligatoria
-    articulos_origen:
-    - Art. 59
-    articulos_destino:
-    - Art. 30
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo III. Educación básica.
-    seccion_origen: Sección 3. ª Educación secundaria obligatoria
-    articulos_origen:
-    - Art. 59
-    articulos_destino:
-    - Art. 30
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo III. Educación básica.
-    seccion_origen: Sección 3. ª Educación secundaria obligatoria
-    articulos_origen:
-    - Art. 59
-    articulos_destino:
-    - Art. 30
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo IV
-    articulos_origen:
-    - Art. 62
-    titulo_destino: Título I
-    capitulo_destino: Capítulo IV
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo IV
-    articulos_origen:
-    - Art. 62
-    titulo_destino: Título I
-    capitulo_destino: Capítulo IV
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo IV
-    articulos_origen:
-    - Art. 62
-    titulo_destino: Título I
-    capitulo_destino: Capítulo IV
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo V. Formación profesional.
-    articulos_origen:
-    - Art. 68
-    titulo_destino: Título I
-    capitulo_destino: Capítulo V
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo V. Formación profesional.
-    articulos_origen:
-    - Art. 68
-    titulo_destino: Título I
-    capitulo_destino: Capítulo V
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo V. Formación profesional.
-    articulos_origen:
-    - Art. 68
-    titulo_destino: Título I
-    capitulo_destino: Capítulo V
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo V. Formación profesional.
-    articulos_origen:
-    - Art. 77
-    articulos_destino:
-    - Art. 44
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo V. Formación profesional.
-    articulos_origen:
-    - Art. 77
-    articulos_destino:
-    - Art. 44
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo V. Formación profesional.
-    articulos_origen:
-    - Art. 77
-    articulos_destino:
-    - Art. 44
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo VI. Enseñanzas artísticas artículo 78 Definición. De
-      acuerdo con lo recogido en el artículo 45.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, son enseñanzas artísticas las siguientes:.
-    capitulo_destino: Capítulo VI
-    articulos_destino:
-    - Art. 78
-    - Art. 45
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo VI. Enseñanzas artísticas artículo 78 Definición. De
-      acuerdo con lo recogido en el artículo 45.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, son enseñanzas artísticas las siguientes:.
-    capitulo_destino: Capítulo VI
-    articulos_destino:
-    - Art. 78
-    - Art. 45
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo VI. Enseñanzas artísticas artículo 78 Definición. De
-      acuerdo con lo recogido en el artículo 45.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, son enseñanzas artísticas las siguientes:.
-    capitulo_destino: Capítulo VI
-    articulos_destino:
-    - Art. 78
-    - Art. 45
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo VI. Enseñanzas artísticas artículo 78 Definición. De
-      acuerdo con lo recogido en el artículo 45.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, son enseñanzas artísticas las siguientes:.
-    seccion_origen: Sección 2. ª Enseñanzas artísticas profesionales
-    articulos_origen:
-    - Art. 84
-    titulo_destino: Título I
-    capitulo_destino: Capítulo VI
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo VI. Enseñanzas artísticas artículo 78 Definición. De
-      acuerdo con lo recogido en el artículo 45.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, son enseñanzas artísticas las siguientes:.
-    seccion_origen: Sección 2. ª Enseñanzas artísticas profesionales
-    articulos_origen:
-    - Art. 84
-    titulo_destino: Título I
-    capitulo_destino: Capítulo VI
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    capitulo_origen: Capítulo VI. Enseñanzas artísticas artículo 78 Definición. De
-      acuerdo con lo recogido en el artículo 45.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo, son enseñanzas artísticas las siguientes:.
-    seccion_origen: Sección 2. ª Enseñanzas artísticas profesionales
-    articulos_origen:
-    - Art. 84
-    titulo_destino: Título I
-    capitulo_destino: Capítulo VI
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título correspondiente se realizarán de acuerdo con lo recogido
-      en la sección tercera del
-    capitulo_origen: Capítulo VI. del Título I de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    titulo_destino: Título I
-    capitulo_destino: Capítulo VI
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título correspondiente se realizarán de acuerdo con lo recogido
-      en la sección tercera del
-    capitulo_origen: Capítulo VI. del Título I de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    titulo_destino: Título I
-    capitulo_destino: Capítulo VI
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título correspondiente se realizarán de acuerdo con lo recogido
-      en la sección tercera del
-    capitulo_origen: Capítulo VI. del Título I de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
-      de 3 de mayo.
-    titulo_destino: Título I
-    capitulo_destino: Capítulo VI
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título correspondiente se realizarán de acuerdo con lo recogido
-      en la sección tercera del
-    capitulo_origen: Capítulo VII. Enseñanzas especializadas de idiomas.
-    articulos_origen:
-    - Art. 101
-    titulo_destino: Título I
-    capitulo_destino: Capítulo VII
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título correspondiente se realizarán de acuerdo con lo recogido
-      en la sección tercera del
-    capitulo_origen: Capítulo VII. Enseñanzas especializadas de idiomas.
-    articulos_origen:
-    - Art. 101
-    titulo_destino: Título I
-    capitulo_destino: Capítulo VII
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título correspondiente se realizarán de acuerdo con lo recogido
-      en la sección tercera del
-    capitulo_origen: Capítulo VII. Enseñanzas especializadas de idiomas.
-    articulos_origen:
-    - Art. 101
-    titulo_destino: Título I
-    capitulo_destino: Capítulo VII
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título correspondiente se realizarán de acuerdo con lo recogido
-      en la sección tercera del
-    capitulo_origen: Capítulo VII. Enseñanzas especializadas de idiomas.
-    articulos_origen:
-    - Art. 103
-    articulos_destino:
-    - Art. 103
-    - Art. 60
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título correspondiente se realizarán de acuerdo con lo recogido
-      en la sección tercera del
-    capitulo_origen: Capítulo VII. Enseñanzas especializadas de idiomas.
-    articulos_origen:
-    - Art. 103
-    articulos_destino:
-    - Art. 103
-    - Art. 60
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título correspondiente se realizarán de acuerdo con lo recogido
-      en la sección tercera del
-    capitulo_origen: Capítulo VII. Enseñanzas especializadas de idiomas.
-    articulos_origen:
-    - Art. 103
-    articulos_destino:
-    - Art. 103
-    - Art. 60
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título correspondiente se realizarán de acuerdo con lo recogido
-      en la sección tercera del
-    capitulo_origen: Capítulo VIII. Enseñanzas deportivas.
-    articulos_origen:
-    - Art. 104
-    articulos_destino:
-    - Art. 64
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título correspondiente se realizarán de acuerdo con lo recogido
-      en la sección tercera del
-    capitulo_origen: Capítulo VIII. Enseñanzas deportivas.
-    articulos_origen:
-    - Art. 104
-    articulos_destino:
-    - Art. 64
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título correspondiente se realizarán de acuerdo con lo recogido
-      en la sección tercera del
-    capitulo_origen: Capítulo VIII. Enseñanzas deportivas.
-    articulos_origen:
-    - Art. 104
-    articulos_destino:
-    - Art. 64
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título III
-    capitulo_origen: Capítulo I. Alumnado con necesidades específicas de apoyo educativo.
-    seccion_origen: Sección 1. ª Aspectos generales
-    articulos_origen:
-    - Art. 113
-    articulos_destino:
-    - Art. 71
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título III
-    capitulo_origen: Capítulo I. Alumnado con necesidades específicas de apoyo educativo.
-    seccion_origen: Sección 1. ª Aspectos generales
-    articulos_origen:
-    - Art. 113
-    articulos_destino:
-    - Art. 71
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título III
-    capitulo_origen: Capítulo I. Alumnado con necesidades específicas de apoyo educativo.
-    seccion_origen: Sección 1. ª Aspectos generales
-    articulos_origen:
-    - Art. 113
-    articulos_destino:
-    - Art. 71
-  - norma_id: norm-and-l9-1999
-    titulo_origen: Título III
-    capitulo_origen: Capítulo I. Alumnado con necesidades específicas de apoyo educativo.
-    seccion_origen: Sección 1. ª Aspectos generales
-    articulos_origen:
-    - Art. 113
-    titulo_destino: Título II
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título III
-    capitulo_origen: Capítulo I. Alumnado con necesidades específicas de apoyo educativo.
-    seccion_origen: Sección 1. ª Aspectos generales
-    articulos_origen:
-    - Art. 113
-    titulo_destino: Título II
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título III
-    capitulo_origen: Capítulo I. Alumnado con necesidades específicas de apoyo educativo.
-    seccion_origen: Sección 1. ª Aspectos generales
-    articulos_origen:
-    - Art. 113
-    titulo_destino: Título II
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título III
-    capitulo_origen: Capítulo I. Alumnado con necesidades específicas de apoyo educativo.
-    seccion_origen: Sección 1. ª Aspectos generales
-    articulos_origen:
-    - Art. 113
-    titulo_destino: Título II
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo II. La función directiva.
-    articulos_origen:
-    - Art. 131
-    titulo_destino: Título V
-    capitulo_destino: Capítulo IV
-    articulos_destino:
-    - Art. 140
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo II. La función directiva.
-    articulos_origen:
-    - Art. 131
-    titulo_destino: Título V
-    capitulo_destino: Capítulo IV
-    articulos_destino:
-    - Art. 140
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo II. La función directiva.
-    articulos_origen:
-    - Art. 131
-    titulo_destino: Título V
-    capitulo_destino: Capítulo IV
-    articulos_destino:
-    - Art. 140
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo II. La función directiva.
-    articulos_origen:
-    - Art. 134
-    articulos_destino:
-    - Art. 139
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo II. La función directiva.
-    articulos_origen:
-    - Art. 134
-    articulos_destino:
-    - Art. 139
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo II. La función directiva.
-    articulos_origen:
-    - Art. 134
-    articulos_destino:
-    - Art. 139
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo III. Órganos colegiados de gobierno y de coordinación
-      docente.
-    seccion_origen: Sección 1. ª Consejo escolar
-    articulos_origen:
-    - Art. 135
-    articulos_destino:
-    - Art. 126
-    - Art. 127
-    - Art. 140
   - norma_id: norm-es-lo-8-1985
     titulo_origen: Título IV
     capitulo_origen: Capítulo III. Órganos colegiados de gobierno y de coordinación
@@ -1204,49 +175,6 @@ relaciones:
     - Art. 126
     - Art. 127
     - Art. 140
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo III. Órganos colegiados de gobierno y de coordinación
-      docente.
-    seccion_origen: Sección 1. ª Consejo escolar
-    articulos_origen:
-    - Art. 135
-    articulos_destino:
-    - Art. 126
-    - Art. 127
-    - Art. 140
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo III. Órganos colegiados de gobierno y de coordinación
-      docente.
-    seccion_origen: Sección 1. ª Consejo escolar
-    articulos_origen:
-    - Art. 135
-    articulos_destino:
-    - Art. 126
-    - Art. 127
-    - Art. 140
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo III. Órganos colegiados de gobierno y de coordinación
-      docente.
-    seccion_origen: Sección 2. ª Claustro de profesorado
-    articulos_origen:
-    - Art. 136
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo III. Órganos colegiados de gobierno y de coordinación
-      docente.
-    seccion_origen: Sección 2. ª Claustro de profesorado
-    articulos_origen:
-    - Art. 136
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo III. Órganos colegiados de gobierno y de coordinación
-      docente.
-    seccion_origen: Sección 2. ª Claustro de profesorado
-    articulos_origen:
-    - Art. 136
   - norma_id: norm-es-1984-17387
     titulo_origen: Título V
     capitulo_origen: Capítulo II. Descentralización educativa.
@@ -1256,277 +184,7 @@ relaciones:
     articulos_destino:
     - Art. 151
     - Art. 153
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título V
-    capitulo_origen: Capítulo II. Descentralización educativa.
-    seccion_origen: Sección 3. ª La inspección educativa
-    articulos_origen:
-    - Art. 145
-    articulos_destino:
-    - Art. 151
-    - Art. 153
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título V
-    capitulo_origen: Capítulo II. Descentralización educativa.
-    seccion_origen: Sección 3. ª La inspección educativa
-    articulos_origen:
-    - Art. 145
-    articulos_destino:
-    - Art. 151
-    - Art. 153
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título V
-    capitulo_origen: Capítulo II. Descentralización educativa.
-    seccion_origen: Sección 3. ª La inspección educativa
-    articulos_origen:
-    - Art. 145
-    articulos_destino:
-    - Art. 151
-    - Art. 153
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título VI
-    capitulo_origen: Capítulo II. Evaluación del sistema educativo y de los centros
-      docentes.
-    articulos_origen:
-    - Art. 156
-    articulos_destino:
-    - Art. 144
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título VI
-    capitulo_origen: Capítulo II. Evaluación del sistema educativo y de los centros
-      docentes.
-    articulos_origen:
-    - Art. 156
-    articulos_destino:
-    - Art. 144
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título VI
-    capitulo_origen: Capítulo II. Evaluación del sistema educativo y de los centros
-      docentes.
-    articulos_origen:
-    - Art. 156
-    articulos_destino:
-    - Art. 144
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título VI
-    capitulo_origen: Capítulo II. Evaluación del sistema educativo y de los centros
-      docentes.
-    articulos_origen:
-    - Art. 156
-    articulos_destino:
-    - Art. 21
-    - Art. 29
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título VI
-    capitulo_origen: Capítulo II. Evaluación del sistema educativo y de los centros
-      docentes.
-    articulos_origen:
-    - Art. 156
-    articulos_destino:
-    - Art. 21
-    - Art. 29
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título VI
-    capitulo_origen: Capítulo II. Evaluación del sistema educativo y de los centros
-      docentes.
-    articulos_origen:
-    - Art. 156
-    articulos_destino:
-    - Art. 21
-    - Art. 29
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título VI
-    capitulo_origen: Capítulo III. La Agencia Andaluza de Evaluación Educativa.
-    articulos_origen:
-    - Art. 160
-    titulo_destino: Título VI
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título VI
-    capitulo_origen: Capítulo III. La Agencia Andaluza de Evaluación Educativa.
-    articulos_origen:
-    - Art. 160
-    titulo_destino: Título VI
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título VI
-    capitulo_origen: Capítulo III. La Agencia Andaluza de Evaluación Educativa.
-    articulos_origen:
-    - Art. 160
-    titulo_destino: Título VI
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título VII
-    capitulo_origen: Capítulo I. Cooperación entre la Administración educativa y las
-      Corporaciones locales.
-    seccion_origen: Sección 2. ª Cooperación en la creación, conservación, mantenimiento
-      y
-    articulos_origen:
-    - Art. 171
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título VII
-    capitulo_origen: Capítulo I. Cooperación entre la Administración educativa y las
-      Corporaciones locales.
-    seccion_origen: Sección 2. ª Cooperación en la creación, conservación, mantenimiento
-      y
-    articulos_origen:
-    - Art. 171
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título VII
-    capitulo_origen: Capítulo I. Cooperación entre la Administración educativa y las
-      Corporaciones locales.
-    seccion_origen: Sección 2. ª Cooperación en la creación, conservación, mantenimiento
-      y
-    articulos_origen:
-    - Art. 171
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título VII
-    capitulo_origen: Capítulo I. Cooperación entre la Administración educativa y las
-      Corporaciones locales.
-    seccion_origen: Sección 2. ª Cooperación en la creación, conservación, mantenimiento
-      y
-    articulos_origen:
-    - Art. 171
-    disposiciones_destino:
-    - D. Adicional decimoquinta
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título VII
-    capitulo_origen: Capítulo I. Cooperación entre la Administración educativa y las
-      Corporaciones locales.
-    seccion_origen: Sección 2. ª Cooperación en la creación, conservación, mantenimiento
-      y
-    articulos_origen:
-    - Art. 171
-    disposiciones_destino:
-    - D. Adicional decimoquinta
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título VII
-    capitulo_origen: Capítulo I. Cooperación entre la Administración educativa y las
-      Corporaciones locales.
-    seccion_origen: Sección 2. ª Cooperación en la creación, conservación, mantenimiento
-      y
-    articulos_origen:
-    - Art. 171
-    disposiciones_destino:
-    - D. Adicional decimoquinta
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título VII
-    capitulo_origen: Capítulo III. Cooperación entre administraciones educativas.
-    articulos_origen:
-    - Art. 176
-    articulos_destino:
-    - Art. 9
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título VII
-    capitulo_origen: Capítulo III. Cooperación entre administraciones educativas.
-    articulos_origen:
-    - Art. 176
-    articulos_destino:
-    - Art. 9
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título VII
-    capitulo_origen: Capítulo III. Cooperación entre administraciones educativas.
-    articulos_origen:
-    - Art. 176
-    articulos_destino:
-    - Art. 9
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Adicional segunda. Datos personales del alumnado.
-    disposiciones_destino:
-    - D. Adicional vigesimotercera
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Adicional segunda. Datos personales del alumnado.
-    disposiciones_destino:
-    - D. Adicional vigesimotercera
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Adicional segunda. Datos personales del alumnado.
-    disposiciones_destino:
-    - D. Adicional vigesimotercera
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Adicional cuarta. Profesorado de religión.
-    disposiciones_destino:
-    - D. Adicional tercera
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Adicional cuarta. Profesorado de religión.
-    disposiciones_destino:
-    - D. Adicional tercera
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Adicional cuarta. Profesorado de religión.
-    disposiciones_destino:
-    - D. Adicional tercera
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Transitoria primera. Acceso a la función pública docente.
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Transitoria primera. Acceso a la función pública docente.
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Transitoria primera. Acceso a la función pública docente.
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Transitoria segunda. Personal interino mayor de cincuenta y cinco años.
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Transitoria segunda. Personal interino mayor de cincuenta y cinco años.
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Transitoria segunda. Personal interino mayor de cincuenta y cinco años.
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Transitoria quinta. Personal laboral fijo de centros dependientes de.
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Transitoria quinta. Personal laboral fijo de centros dependientes de.
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Transitoria quinta. Personal laboral fijo de centros dependientes de.
-  - norma_id: norm-and-l4-1984
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Final primera. Modificación de la [Ley 4/1984](../04_organizacion_escolar_y_funcionamiento/L4_1984_consejos_escolares_andalucia.md),
-      de 9 de enero, de Consejos
-    disposiciones_destino:
-    - D. Final primera
-  - norma_id: norm-and-l4-1984
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Final primera. Modificación de la [Ley 4/1984](../04_organizacion_escolar_y_funcionamiento/L4_1984_consejos_escolares_andalucia.md),
-      de 9 de enero, de Consejos
-    articulos_destino:
-    - Art. 16
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Final primera. Modificación de la [Ley 4/1984](../04_organizacion_escolar_y_funcionamiento/L4_1984_consejos_escolares_andalucia.md),
-      de 9 de enero, de Consejos
-    articulos_destino:
-    - Art. 16
   fundamentado_en:
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo III. crea la Agencia Andaluza de Evaluación Educativa
-      como una agencia
-    articulos_destino:
-    - Art. 27
-    - Art. 149
   - norma_id: norm-es-lo-8-1985
     titulo_origen: Título Preliminar
     capitulo_origen: Capítulo I. El alumnado.
@@ -1544,14 +202,17 @@ fundamentos_derecho:
 - norma_id: norm-and-l4-1984
 - norma_id: norm-and-l9-1999-solidaridad-en-la-educacion-andalucia
 - norma_id: norm-and-d19-2007
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-es-1984-17387
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-1984-17387
 - norma_id: norm-es-lo-8-1985
 - norma_id: norm-es-2002-12018
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+categoria: 01_marco_normativo_general_y_organico
+fecha_promulgacion: '2007-12-26'
+comunidad_autonoma: Andalucía
 ---
+
 # Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)
 
 ## Preámbulo
@@ -1592,7 +253,7 @@ servicios de apoyo a la educación, y se recoge la organización de la inspecci�
 
 ### Capítulo III. crea la Agencia Andaluza de Evaluación Educativa como una agencia
 
-administrativa de la Administración de la Junta de Andalucía y regula su organización y funcionamiento. El Título VII trata de la cooperación entre administraciones y entidades en el ámbito educativo. El Capítulo I se centra en la cooperación con la Administración local, que, sin duda, juega un papel esencial en la educación. Este capítulo sienta las bases de la colaboración de las Corporaciones locales con la Administración educativa, estableciendo el marco de cooperación entre estas instituciones. El Capítulo II recoge los campos más relevantes de cooperación de la Administración educativa con las universidades, principalmente en la enseñanza de personas adultas, la realización de trabajos de investigación e innovación educativa, la formación inicial y permanente del profesorado y las prácticas del alumnado de la universidad en el sistema educativo. Finalmente, el Capítulo III contempla la posibilidad de concertación de políticas educativas y de programas de cooperación territorial, y el Capítulo IV regula la colaboración con entidades de voluntariado, con organizaciones empresariales y sindicales y con medios de comunicación social, así como su participación en el sistema educativo. Asimismo, dispone la creación de un censo de entidades colaboradoras de la enseñanza. El Título VIII recoge la obligación del Gobierno de presentar anualmente al Parlamento de Andalucía un informe sobre el gasto público en educación. En las disposiciones adicionales se recoge la gratuidad de los estudios de bachillerato, formación profesional inicial y enseñanzas artísticas profesionales de artes plásticas y diseño en los centros docentes públicos, los aspectos referidos a la utilización de los datos personales del alumnado por los centros y la Administración educativa, garantizando la confidencialidad de los mismos, la autorización de los centros de atención socioeducativa, guarderías infantiles o guarderías infantiles municipales para impartir el primer ciclo de la educación infantil y su denominación como escuelas infantiles, en el caso de ser de titularidad pública, la regulación del profesorado de religión y el acceso a la enseñanza posobligatoria de la población extranjera. En las disposiciones transitorias se abordan diversas cuestiones, como las medidas que permitan la reducción del porcentaje del profesorado interino en los centros y servicios educativos, incluida la convocatoria de procedimientos selectivos durante los años de implantación de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo; la garantía de la estabilidad laboral del personal interino asimilado a los distintos cuerpos y especialidades docentes que, durante los años de implantación de la citada Ley Orgánica, haya cumplido cincuenta y cinco años y tenga reconocido, al menos, cinco años de servicio en las bolsas de trabajo de la Comunidad Autónoma andaluza; la garantía de la estabilidad laboral del personal interino de la especialidad de educación física, asimilado al cuerpo declarado a extinguir de profesores especiales de institutos técnicos de enseñanzas medias, que accedió a dicha situación con anterioridad a 1990 y que permanezca en la misma a la entrada en vigor de esta Ley, y el procedimiento de acceso a la condición de funcionario del personal laboral fijo que realiza funciones docentes en los centros y secciones de educación permanente y en los centros dependientes de administraciones no autonómicas que se hayan incorporado o se incorporen a la Comunidad Autónoma durante los tres primeros años de vigencia de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo. Asimismo, se contempla la transformación de determinados conservatorios elementales de música en profesionales y la aplicación de las normas actualmente en vigor sobre requisitos mínimos de los centros que impartan el primer ciclo de la educación infantil hasta tanto se dicten las que se aprueben como desarrollo de esta Ley. De otra parte, se prevé, en relación con el personal funcionario del cuerpo de maestros adscrito a puestos de trabajo del primer ciclo de la educación secundaria obligatoria, su continuidad en dichos puestos indefinidamente, así como su movilidad en relación con las vacantes determinadas a tal fin por la Administración educativa, contemplándose, en el supuesto de que dicho personal accediera a los cuerpos de profesores de enseñanza secundaria y de profesores de artes plásticas y diseño, su permanencia en su mismo destino en los términos asimismo establecidos por la Administración educativa. Finalmente, se establece que, en las materias cuya regulación remite la presente Ley a ulteriores disposiciones reglamentarias, y en tanto estas no sean dictadas, serán de aplicación, en cada caso, las normas de este rango que lo venían siendo a la fecha de entrada en vigor de esta Ley. Se recoge una disposición derogatoria única. Las disposiciones finales abordan, entre otros aspectos, la modificación de la [Ley 4/1984](../04_organizacion_escolar_y_funcionamiento/L4_1984_consejos_escolares_andalucia.md), de 9 de enero; el plazo para establecer la composición y funciones del Consejo Andaluz de Enseñanzas Artísticas Superiores, y la normativa de aplicación para el desarrollo reglamentario de la Ley.
+administrativa de la Administración de la Junta de Andalucía y regula su organización y funcionamiento. El Título VII trata de la cooperación entre administraciones y entidades en el ámbito educativo. El Capítulo I se centra en la cooperación con la Administración local, que, sin duda, juega un papel esencial en la educación. Este capítulo sienta las bases de la colaboración de las Corporaciones locales con la Administración educativa, estableciendo el marco de cooperación entre estas instituciones. El Capítulo II recoge los campos más relevantes de cooperación de la Administración educativa con las universidades, principalmente en la enseñanza de personas adultas, la realización de trabajos de investigación e innovación educativa, la formación inicial y permanente del profesorado y las prácticas del alumnado de la universidad en el sistema educativo. Finalmente, el Capítulo III contempla la posibilidad de concertación de políticas educativas y de programas de cooperación territorial, y el Capítulo IV regula la colaboración con entidades de voluntariado, con organizaciones empresariales y sindicales y con medios de comunicación social, así como su participación en el sistema educativo. Asimismo, dispone la creación de un censo de entidades colaboradoras de la enseñanza. El Título VIII recoge la obligación del Gobierno de presentar anualmente al Parlamento de Andalucía un informe sobre el gasto público en educación. En las disposiciones adicionales se recoge la gratuidad de los estudios de bachillerato, formación profesional inicial y enseñanzas artísticas profesionales de artes plásticas y diseño en los centros docentes públicos, los aspectos referidos a la utilización de los datos personales del alumnado por los centros y la Administración educativa, garantizando la confidencialidad de los mismos, la autorización de los centros de atención socioeducativa, guarderías infantiles o guarderías infantiles municipales para impartir el primer ciclo de la educación infantil y su denominación como escuelas infantiles, en el caso de ser de titularidad pública, la regulación del profesorado de religión y el acceso a la enseñanza posobligatoria de la población extranjera. En las disposiciones transitorias se abordan diversas cuestiones, como las medidas que permitan la reducción del porcentaje del profesorado interino en los centros y servicios educativos, incluida la convocatoria de procedimientos selectivos durante los años de implantación de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo; la garantía de la estabilidad laboral del personal interino asimilado a los distintos cuerpos y especialidades docentes que, durante los años de implantación de la citada Ley Orgánica, haya cumplido cincuenta y cinco años y tenga reconocido, al menos, cinco años de servicio en las bolsas de trabajo de la Comunidad Autónoma andaluza; la garantía de la estabilidad laboral del personal interino de la especialidad de educación física, asimilado al cuerpo declarado a extinguir de profesores especiales de institutos técnicos de enseñanzas medias, que accedió a dicha situación con anterioridad a 1990 y que permanezca en la misma a la entrada en vigor de esta Ley, y el procedimiento de acceso a la condición de funcionario del personal laboral fijo que realiza funciones docentes en los centros y secciones de educación permanente y en los centros dependientes de administraciones no autonómicas que se hayan incorporado o se incorporen a la Comunidad Autónoma durante los tres primeros años de vigencia de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo. Asimismo, se contempla la transformación de determinados conservatorios elementales de música en profesionales y la aplicación de las normas actualmente en vigor sobre requisitos mínimos de los centros que impartan el primer ciclo de la educación infantil hasta tanto se dicten las que se aprueben como desarrollo de esta Ley. De otra parte, se prevé, en relación con el personal funcionario del cuerpo de maestros adscrito a puestos de trabajo del primer ciclo de la educación secundaria obligatoria, su continuidad en dichos puestos indefinidamente, así como su movilidad en relación con las vacantes determinadas a tal fin por la Administración educativa, contemplándose, en el supuesto de que dicho personal accediera a los cuerpos de profesores de enseñanza secundaria y de profesores de artes plásticas y diseño, su permanencia en su mismo destino en los términos asimismo establecidos por la Administración educativa. Finalmente, se establece que, en las materias cuya regulación remite la presente Ley a ulteriores disposiciones reglamentarias, y en tanto estas no sean dictadas, serán de aplicación, en cada caso, las normas de este rango que lo venían siendo a la fecha de entrada en vigor de esta Ley. Se recoge una disposición derogatoria única. Las disposiciones finales abordan, entre otros aspectos, la modificación de la [Ley 4/1984](../04_organizacion_escolar_y_funcionamiento/L4_1984_consejos_escolares_andalucia.md), de 9 de enero; el plazo para establecer la composición y funciones del Consejo Andaluz de Enseñanzas Artísticas Superiores, y la normativa de aplicación para el desarrollo reglamentario de la Ley.
 **V**
 La presente Ley se aprueba en el ejercicio de las competencias que posee la Comunidad Autónoma, recogidas en el artículo 52 l.
 
@@ -1759,9 +420,9 @@ Las asociaciones del alumnado se inscribirán en el Censo de Entidades Colaborad
 3. Asimismo, de conformidad con la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, y con la legislación de función pública de la Administración de la Junta de Andalucía, realizará funciones docentes el siguiente personal en régimen de contratación laboral:
 a) El profesorado especialista a que se refieren los apartados 10 y 13 del presente
 artículo.
-b) El personal laboral fijo a que se refiere la disposición transitoria quinta de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+b) El personal laboral fijo a que se refiere la disposición transitoria quinta de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 
-4. Al profesorado que imparta la enseñanza de las religiones en los centros docentes públicos le será de aplicación lo establecido en la disposición adicional tercera de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, y disposiciones que la desarrollan.
+4. Al profesorado que imparta la enseñanza de las religiones en los centros docentes públicos le será de aplicación lo establecido en la disposición adicional tercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, y disposiciones que la desarrollan.
 
 5. El personal docente funcionario de carrera e interino se regirá por:
 a) Las normas que regulan las bases del régimen estatutario del personal funcionario docente.
@@ -1799,7 +460,7 @@ d) La normativa reguladora de la función pública de la Administración de la J
 
 2. La fase de prácticas, a la que se refiere el apartado 1 de la disposición adicional
 
-#### Duodécima. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, tendrá la duración de un curso académico, y durante la misma se comprobará el grado de desarrollo de las competencias profesionales de cada candidato o candidata. Esta fase de prácticas se realizará en un centro docente público previamente acreditado, a estos efectos, por la Administración educativa.
+#### Duodécima. de la Ley Orgánica 2/2006, de 3 de mayo, tendrá la duración de un curso académico, y durante la misma se comprobará el grado de desarrollo de las competencias profesionales de cada candidato o candidata. Esta fase de prácticas se realizará en un centro docente público previamente acreditado, a estos efectos, por la Administración educativa.
 
 3. Asimismo, la fase de prácticas incluirá la realización de un curso de formación organizado por la Administración educativa en los términos que se determinen reglamentariamente.
 
@@ -1867,7 +528,7 @@ d) La concesión de premios por contribuciones destacadas para la mejora de las 
 
 #### Artículo 22. Promoción profesional.
 
-1. Sin perjuicio de lo establecido en la disposición adicional duodécima de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, la Administración educativa favorecerá la promoción profesional del profesorado de los centros docentes públicos sin necesidad de cambio del cuerpo docente al que se pertenece.
+1. Sin perjuicio de lo establecido en la disposición adicional duodécima de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, la Administración educativa favorecerá la promoción profesional del profesorado de los centros docentes públicos sin necesidad de cambio del cuerpo docente al que se pertenece.
 
 2. En la promoción profesional del profesorado se tendrá en cuenta la acreditación de los méritos que se determinen, entre los que se considerarán, al menos, los siguientes: la participación en proyectos de experimentación, investigación e innovación educativa, sometidas a su correspondiente evaluación; la impartición de la docencia de su materia en una lengua extranjera; el ejercicio de la función directiva; la acción tutorial; la implicación en la mejora de la enseñanza y del rendimiento del alumnado, y la dirección de la fase de prácticas del profesorado de nuevo ingreso.
 
@@ -2037,7 +698,7 @@ El currículo deberá contemplar la presencia de contenidos y de actividades rel
 
 2. Los objetivos y la ordenación de la etapa son los que se recogen en el Capítulo I del
 
-## Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
+## Título I. de la Ley Orgánica 2/2006, de 3 de mayo.
 
 3. La educación infantil tiene carácter voluntario. La Administración educativa garantizará progresivamente la existencia de puestos escolares en el primer ciclo de la etapa para atender la demanda de las familias. Con esta finalidad, se crearán escuelas infantiles y se determinarán las condiciones en las que podrán establecerse convenios con las Corporaciones locales, otras administraciones y entidades privadas sin fines de lucro.
 
@@ -2306,7 +967,7 @@ La planificación educativa anual contemplará una oferta de enseñanzas de form
 
 4. La Consejería competente en materia de educación promoverá la colaboración entre los centros que imparten la formación profesional inicial y el sector empresarial andaluz para apoyar la investigación e innovación.
 
-### Capítulo VI. Enseñanzas artísticas artículo 78 Definición. De acuerdo con lo recogido en el artículo 45.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, son enseñanzas artísticas las siguientes:.
+### Capítulo VI. Enseñanzas artísticas artículo 78 Definición. De acuerdo con lo recogido en el artículo 45.2 de la Ley Orgánica 2/2006, de 3 de mayo, son enseñanzas artísticas las siguientes:.
 
 a) Las enseñanzas elementales de música y de danza.
 b) **Las enseñanzas artísticas profesionales.** Tienen esta condición las enseñanzas profesionales de música y de danza, así como los grados medio y superior de artes plásticas y diseño.
@@ -2381,7 +1042,7 @@ Las enseñanzas profesionales de música y de danza se impartirán en los respec
 
 1. Las enseñanzas profesionales de artes plásticas y diseño se organizarán en ciclos de grado medio y grado superior de formación específica.
 
-2. La organización, el acceso y la obtención del título correspondiente se llevarán a cabo de acuerdo con lo recogido en la sección segunda del Capítulo VI del Título I de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+2. La organización, el acceso y la obtención del título correspondiente se llevarán a cabo de acuerdo con lo recogido en la sección segunda del Capítulo VI del Título I de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 
 3. A los únicos efectos de ingreso en los ciclos formativos de artes plásticas y diseño, todos los centros que impartan estas enseñanzas se constituirán en un distrito único que permitirá una gestión centralizada de todas las solicitudes presentadas, de acuerdo con lo que se establezca.
 
@@ -2401,7 +1062,7 @@ Las enseñanzas profesionales de música y de danza se impartirán en los respec
 
 ## Título c. orrespondiente se realizarán de acuerdo con lo recogido en la sección tercera del
 
-### Capítulo VI. del Título I de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
+### Capítulo VI. del Título I de la Ley Orgánica 2/2006, de 3 de mayo.
 
 2. A los únicos efectos de ingreso en los centros que imparten enseñanzas artísticas superiores, estos centros se constituirán en un distrito único, que permitirá una gestión centralizada de todas las solicitudes presentadas, de acuerdo con lo que se establezca.
 
@@ -2512,7 +1173,7 @@ f) Cualesquiera otros ingresos o recursos que pudiera recibir de acuerdo con la 
 
 4. Las enseñanzas de idiomas se podrán impartir en las modalidades presencial, semipresencial y a distancia. Las modalidades semipresencial y a distancia se realizarán utilizando, preferentemente, las tecnologías de la información y la comunicación.
 
-#### Artículo 103. Requisitos de las escuelas oficiales de idiomas De acuerdo con lo recogido en el artículo 60.1 de la [Ley Orgánica 2/2006](. /. /../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, la Administración educativa regulará los requisitos que habrán de reunir las escuelas oficiales de idiomas relativos, en todo caso, a la relación numérica alumnado-profesorado, a las instalaciones y al número de puestos escolares.
+#### Artículo 103. Requisitos de las escuelas oficiales de idiomas De acuerdo con lo recogido en el artículo 60.1 de la Ley Orgánica 2/2006, de 3 de mayo, la Administración educativa regulará los requisitos que habrán de reunir las escuelas oficiales de idiomas relativos, en todo caso, a la relación numérica alumnado-profesorado, a las instalaciones y al número de puestos escolares.
 
 ### Capítulo VIII. Enseñanzas deportivas.
 
@@ -2520,7 +1181,7 @@ f) Cualesquiera otros ingresos o recursos que pudiera recibir de acuerdo con la 
 
 1. Las enseñanzas deportivas tienen como finalidad preparar al alumnado para la actividad profesional en relación con una modalidad o especialidad deportiva, así como facilitar su adaptación a la evolución del mundo laboral y deportivo y a la ciudadanía activa.
 
-2. La organización de estas enseñanzas y la obtención del título correspondiente se llevarán a cabo de acuerdo con lo recogido en el Capítulo VIII del Título I de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+2. La organización de estas enseñanzas y la obtención del título correspondiente se llevarán a cabo de acuerdo con lo recogido en el Capítulo VIII del Título I de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 
 3. Las enseñanzas deportivas se podrán impartir en las modalidades presencial, semipresencial y a distancia. Las modalidades semipresencial y a distancia se realizarán utilizando, preferentemente, las tecnologías de la información y la comunicación.
 
@@ -3090,7 +1751,7 @@ Los municipios pondrán a disposición de la Administración educativa los solar
 
 1. De conformidad con lo establecido en el apartado 2 de la disposición adicional
 
-#### Decimoquinta. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, la conservación, el mantenimiento y la vigilancia de los edificios destinados a centros públicos de educación infantil, de educación primaria o de educación especial dependientes de la Administración educativa corresponderán al municipio respectivo. Dichos edificios no podrán destinarse a otros servicios o finalidades sin autorización previa de la Administración educativa.
+#### Decimoquinta. de la Ley Orgánica 2/2006, de 3 de mayo, la conservación, el mantenimiento y la vigilancia de los edificios destinados a centros públicos de educación infantil, de educación primaria o de educación especial dependientes de la Administración educativa corresponderán al municipio respectivo. Dichos edificios no podrán destinarse a otros servicios o finalidades sin autorización previa de la Administración educativa.
 
 2. No obstante lo anterior, cuando se trate de actuaciones tendentes a la rehabilitación energética, al uso de energías renovables y al cumplimiento de los objetivos climáticos de los edificios educativos, los municipios y la Junta de Andalucía podrán cofinanciar el presupuesto de la actuación. Dicha inversión vendrá instrumentalizada por Convenio financiero entre la Administración titular del centro y la Junta de Andalucía. Las cuantías incentivables por la Junta de Andalucía podrán ascender al 100% del presupuesto de la actuación.
 
@@ -3140,7 +1801,7 @@ e) Prácticas en el sistema educativo del alumnado matriculado en las universida
 f) Actividades de extensión universitaria y de voluntariado.
 g) Potenciación de la actividad académica bilingüe.
 h) Elaboración, producción y difusión de materiales pedagógicos y de apoyo al currículo.
-i) Incorporación del profesorado de los cuerpos docentes regulados en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, a los departamentos universitarios, en los términos establecidos en la
+i) Incorporación del profesorado de los cuerpos docentes regulados en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, a los departamentos universitarios, en los términos establecidos en la
 
 #### Disposición adicional vigesimoséptima. ... de la Ley Orgánica 6/2001, de 21 de diciembre, de.
 
@@ -3295,7 +1956,7 @@ administraciones no autonómicas.
 
 4. Quienes accedan por este procedimiento estarán exentos de la realización de la fase de prácticas y obtendrán destino definitivo, como funcionarios de carrera del cuerpo que corresponda, en los mismos puestos que venían ocupando como personal laboral fijo.
 
-5. Los procedimientos de ingreso a que hace referencia esta disposición sólo serán de aplicación en el plazo de tres años contados desde la entrada en vigor de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de acuerdo con lo recogido en la disposición transitoria quinta de la misma.
+5. Los procedimientos de ingreso a que hace referencia esta disposición sólo serán de aplicación en el plazo de tres años contados desde la entrada en vigor de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de acuerdo con lo recogido en la disposición transitoria quinta de la misma.
 
 #### Disposición transitoria sexta. Transformación de conservatorios elementales de música.
 
@@ -3341,7 +2002,7 @@ h) Decreto 241/2007, de 4 de septiembre, por el que se establece la ordenación 
 i) Orden de 10 de mayo de 2006, conjunta de las Consejerías de Economía y Hacienda y de Educación, por la que se dictan instrucciones para la gestión económica de los centros docentes públicos dependientes de la Consejería de Educación y se delegan competencias en los directores y directoras de los mismos.
 j) Orden de 11 de mayo de 2006, conjunta de las Consejerías de Economía y Hacienda y de Educación, por la que se regula la gestión económica de los fondos con destino a inversiones que perciban con cargo al presupuesto de la Consejería de Educación los centros docentes públicos de educación secundaria, de enseñanzas de régimen especial, a excepción de los conservatorios elementales de música, y las residencias escolares, dependientes de la Consejería de Educación.
 
-#### Disposición final primera. Modificación de la [Ley 4/1984](../04_organizacion_escolar_y_funcionamiento/L4_1984_consejos_escolares_andalucia.md), de 9 de enero, de Consejos
+#### Disposición final primera. Modificación de la Ley 4/1984, de 9 de enero, de Consejos
 
 Escolares.
 
@@ -3377,204 +2038,40 @@ El desarrollo reglamentario de esta Ley se llevará a efecto de acuerdo con lo d
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**Ley 9/1999, de 18 de noviembre, de Solidaridad en la Educación**](../06_atencion_diversidad_y_orientacion/L9_1999_solidaridad_en_la_educacion_andalucia.md) (Título PRELIMINAR, Capítulo I, Art. 27, Art. 52, Art. 10, Art. 21, D. Derogatoria y)
-- **Desarrolla**: [**Ley 4/1984, de 9 de enero, de Consejos Escolares de Andalucía**](../04_organizacion_escolar_y_funcionamiento/L4_1984_consejos_escolares_andalucia.md) (Título PRELIMINAR, Capítulo I, Art. 27, Art. 52, Art. 10, Art. 21, D. Derogatoria y)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título PRELIMINAR, Capítulo I, Art. 27, Art. 52, Art. 10, Art. 21, D. Derogatoria y)
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título PRELIMINAR, Capítulo I, Art. 27, Art. 52, Art. 10, Art. 21, D. Derogatoria y)
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título PRELIMINAR, Capítulo I, Art. 27, Art. 52, Art. 10, Art. 21, D. Derogatoria y)
-- **Desarrolla**: `norm-es-c-1978` (Título PRELIMINAR, Capítulo I, Art. 27, Art. 52, Art. 10, Art. 21, D. Derogatoria y)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 1) desde *(Título Preliminar, Art. 4)*
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 1) desde *(Título Preliminar, Art. 4)*
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 1) desde *(Título Preliminar, Art. 4)*
-- **Desarrolla**: `norm-es-c-1978` (Art. 1) desde *(Título Preliminar, Art. 4)*
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 13)*
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 13)*
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 13)*
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Adicional tercera) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 13)*
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Adicional tercera) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 13)*
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Adicional tercera) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 13)*
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 96) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 13)*
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 96) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 13)*
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 96) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 13)*
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 15)*
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 15)*
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 15)*
-- **Desarrolla**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (D. Adicional primera) desde *(Título II, Capítulo I. El currículo., Art. 38)*
-- **Desarrolla**: [**D19_2007 Derechos Deberes Alumnado Convivencia Andalucia**](../07_convivencia_bienestar_y_protocolos/D19_2007_derechos_deberes_alumnado_normas_convivencia_andalucia.md) desde *(Título VIII, D. Derogatoria única. Derogación normativa.)*
-- **Desarrolla**: [**Decreto 19/2007, de 23 de enero, por el que se adoptan medidas para la prom**](../07_convivencia_bienestar_y_protocolos/D19_2007_promocion_cultura_paz_mejora_convivencia_centros_andalucia.md) desde *(Título VIII, D. Derogatoria única. Derogación normativa.)*
+### Relaciones Directas
+- **Desarrolla**: [Ley 4/1984, de 9 de enero, de Consejos Escolares de Andalucía](../04_organizacion_escolar_y_funcionamiento/L4_1984_consejos_escolares_andalucia.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Desarrolla**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Desarrolla**: [Decreto 19/2007, de 23 de enero, por el que se adoptan medidas para la promoción de la ...](../07_convivencia_bienestar_y_protocolos/D19_2007_promocion_cultura_paz_mejora_convivencia_centros_andalucia.md)
 - **Desarrolla**: [**CE_1978 Constitucion Espanola**](../../../estatal/01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **Modifica**: [**Ley 4/1984, de 9 de enero, de Consejos Escolares de Andalucía**](../04_organizacion_escolar_y_funcionamiento/L4_1984_consejos_escolares_andalucia.md) (Título VII, Capítulo I, Art. 52, D. Derogatoria única) desde *(Capítulo III. crea la Agencia Andaluza de Evaluación Educativa como una agencia)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título VII, Capítulo I, Art. 52, D. Derogatoria única) desde *(Capítulo III. crea la Agencia Andaluza de Evaluación Educativa como una agencia)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título VII, Capítulo I, Art. 52, D. Derogatoria única) desde *(Capítulo III. crea la Agencia Andaluza de Evaluación Educativa como una agencia)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título VII, Capítulo I, Art. 52, D. Derogatoria única) desde *(Capítulo III. crea la Agencia Andaluza de Evaluación Educativa como una agencia)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título IV, Capítulo IV) desde *(Título Preliminar, Art. 3)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título IV, Capítulo IV) desde *(Título Preliminar, Art. 3)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título IV, Capítulo IV) desde *(Título Preliminar, Art. 3)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 13)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 13)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 13)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Transitoria quinta) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 13)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Transitoria quinta) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 13)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Transitoria quinta) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 13)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 96) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 13)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 96) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 13)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 96) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 13)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 96, Art. 97) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 13)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 96, Art. 97) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 13)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 96, Art. 97) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 13)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 15)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 15)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 15)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Adicional octava) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 15)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Adicional octava) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 15)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Adicional octava) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 15)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 100) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 18)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 100) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 18)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 100) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 18)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 104) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 23)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 104) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 23)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 104) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 23)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título I) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título I) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título I) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 14) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Art. 45)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 14) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Art. 45)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 14) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Art. 45)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 28, Art. 140) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo III. Educación básica., Art. 46)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 28, Art. 140) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo III. Educación básica., Art. 46)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 28, Art. 140) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo III. Educación básica., Art. 46)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título I, Capítulo II) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo III. Educación básica., Art. 52)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título I, Capítulo II) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo III. Educación básica., Art. 52)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título I, Capítulo II) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo III. Educación básica., Art. 52)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título I, Capítulo III) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo III. Educación básica., Art. 55)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título I, Capítulo III) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo III. Educación básica., Art. 55)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título I, Capítulo III) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo III. Educación básica., Art. 55)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 27) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo III. Educación básica., Art. 56)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 27) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo III. Educación básica., Art. 56)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 27) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo III. Educación básica., Art. 56)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 30) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo III. Educación básica., Art. 59)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 30) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo III. Educación básica., Art. 59)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 30) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo III. Educación básica., Art. 59)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título I, Capítulo IV) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo IV, Art. 62)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título I, Capítulo IV) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo IV, Art. 62)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título I, Capítulo IV) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo IV, Art. 62)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título I, Capítulo V) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo V. Formación profesional., Art. 68)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título I, Capítulo V) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo V. Formación profesional., Art. 68)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título I, Capítulo V) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo V. Formación profesional., Art. 68)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 44) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo V. Formación profesional., Art. 77)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 44) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo V. Formación profesional., Art. 77)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 44) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo V. Formación profesional., Art. 77)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Capítulo VI, Art. 78, Art. 45) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo VI. Enseñanzas artísticas artículo 78 Definición. De acuerdo con lo recogido en el artículo 45.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, son enseñanzas artísticas las siguientes:.)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Capítulo VI, Art. 78, Art. 45) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo VI. Enseñanzas artísticas artículo 78 Definición. De acuerdo con lo recogido en el artículo 45.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, son enseñanzas artísticas las siguientes:.)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Capítulo VI, Art. 78, Art. 45) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo VI. Enseñanzas artísticas artículo 78 Definición. De acuerdo con lo recogido en el artículo 45.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, son enseñanzas artísticas las siguientes:.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título I, Capítulo VI) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo VI. Enseñanzas artísticas artículo 78 Definición. De acuerdo con lo recogido en el artículo 45.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, son enseñanzas artísticas las siguientes:., Art. 84)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título I, Capítulo VI) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo VI. Enseñanzas artísticas artículo 78 Definición. De acuerdo con lo recogido en el artículo 45.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, son enseñanzas artísticas las siguientes:., Art. 84)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título I, Capítulo VI) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo VI. Enseñanzas artísticas artículo 78 Definición. De acuerdo con lo recogido en el artículo 45.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, son enseñanzas artísticas las siguientes:., Art. 84)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título I, Capítulo VI) desde *(Título correspondiente se realizarán de acuerdo con lo recogido en la sección tercera del, Capítulo VI. del Título I de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título I, Capítulo VI) desde *(Título correspondiente se realizarán de acuerdo con lo recogido en la sección tercera del, Capítulo VI. del Título I de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título I, Capítulo VI) desde *(Título correspondiente se realizarán de acuerdo con lo recogido en la sección tercera del, Capítulo VI. del Título I de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título I, Capítulo VII) desde *(Título correspondiente se realizarán de acuerdo con lo recogido en la sección tercera del, Capítulo VII. Enseñanzas especializadas de idiomas., Art. 101)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título I, Capítulo VII) desde *(Título correspondiente se realizarán de acuerdo con lo recogido en la sección tercera del, Capítulo VII. Enseñanzas especializadas de idiomas., Art. 101)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título I, Capítulo VII) desde *(Título correspondiente se realizarán de acuerdo con lo recogido en la sección tercera del, Capítulo VII. Enseñanzas especializadas de idiomas., Art. 101)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 103, Art. 60) desde *(Título correspondiente se realizarán de acuerdo con lo recogido en la sección tercera del, Capítulo VII. Enseñanzas especializadas de idiomas., Art. 103)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 103, Art. 60) desde *(Título correspondiente se realizarán de acuerdo con lo recogido en la sección tercera del, Capítulo VII. Enseñanzas especializadas de idiomas., Art. 103)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 103, Art. 60) desde *(Título correspondiente se realizarán de acuerdo con lo recogido en la sección tercera del, Capítulo VII. Enseñanzas especializadas de idiomas., Art. 103)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 64) desde *(Título correspondiente se realizarán de acuerdo con lo recogido en la sección tercera del, Capítulo VIII. Enseñanzas deportivas., Art. 104)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 64) desde *(Título correspondiente se realizarán de acuerdo con lo recogido en la sección tercera del, Capítulo VIII. Enseñanzas deportivas., Art. 104)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 64) desde *(Título correspondiente se realizarán de acuerdo con lo recogido en la sección tercera del, Capítulo VIII. Enseñanzas deportivas., Art. 104)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 71) desde *(Título III, Capítulo I. Alumnado con necesidades específicas de apoyo educativo., Art. 113)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 71) desde *(Título III, Capítulo I. Alumnado con necesidades específicas de apoyo educativo., Art. 113)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 71) desde *(Título III, Capítulo I. Alumnado con necesidades específicas de apoyo educativo., Art. 113)*
-- **Modifica**: [**Ley 9/1999, de 18 de noviembre, de Solidaridad en la Educación**](../06_atencion_diversidad_y_orientacion/L9_1999_solidaridad_en_la_educacion_andalucia.md) (Título II) desde *(Título III, Capítulo I. Alumnado con necesidades específicas de apoyo educativo., Art. 113)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título II) desde *(Título III, Capítulo I. Alumnado con necesidades específicas de apoyo educativo., Art. 113)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título II) desde *(Título III, Capítulo I. Alumnado con necesidades específicas de apoyo educativo., Art. 113)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título II) desde *(Título III, Capítulo I. Alumnado con necesidades específicas de apoyo educativo., Art. 113)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título V, Capítulo IV, Art. 140) desde *(Título IV, Capítulo II. La función directiva., Art. 131)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título V, Capítulo IV, Art. 140) desde *(Título IV, Capítulo II. La función directiva., Art. 131)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título V, Capítulo IV, Art. 140) desde *(Título IV, Capítulo II. La función directiva., Art. 131)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 139) desde *(Título IV, Capítulo II. La función directiva., Art. 134)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 139) desde *(Título IV, Capítulo II. La función directiva., Art. 134)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 139) desde *(Título IV, Capítulo II. La función directiva., Art. 134)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 126, Art. 127, Art. 140) desde *(Título IV, Capítulo III. Órganos colegiados de gobierno y de coordinación docente., Art. 135)*
-- **Modifica**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 126, Art. 127, Art. 140) desde *(Título IV, Capítulo III. Órganos colegiados de gobierno y de coordinación docente., Art. 135)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 126, Art. 127, Art. 140) desde *(Título IV, Capítulo III. Órganos colegiados de gobierno y de coordinación docente., Art. 135)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 126, Art. 127, Art. 140) desde *(Título IV, Capítulo III. Órganos colegiados de gobierno y de coordinación docente., Art. 135)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título IV, Capítulo III. Órganos colegiados de gobierno y de coordinación docente., Art. 136)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título IV, Capítulo III. Órganos colegiados de gobierno y de coordinación docente., Art. 136)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título IV, Capítulo III. Órganos colegiados de gobierno y de coordinación docente., Art. 136)*
-- **Modifica**: [**BOE-A-1984-17387**](../../../estatal/01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md) (Art. 151, Art. 153) desde *(Título V, Capítulo II. Descentralización educativa., Art. 145)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 151, Art. 153) desde *(Título V, Capítulo II. Descentralización educativa., Art. 145)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 151, Art. 153) desde *(Título V, Capítulo II. Descentralización educativa., Art. 145)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 151, Art. 153) desde *(Título V, Capítulo II. Descentralización educativa., Art. 145)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 144) desde *(Título VI, Capítulo II. Evaluación del sistema educativo y de los centros docentes., Art. 156)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 144) desde *(Título VI, Capítulo II. Evaluación del sistema educativo y de los centros docentes., Art. 156)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 144) desde *(Título VI, Capítulo II. Evaluación del sistema educativo y de los centros docentes., Art. 156)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 21, Art. 29) desde *(Título VI, Capítulo II. Evaluación del sistema educativo y de los centros docentes., Art. 156)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 21, Art. 29) desde *(Título VI, Capítulo II. Evaluación del sistema educativo y de los centros docentes., Art. 156)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 21, Art. 29) desde *(Título VI, Capítulo II. Evaluación del sistema educativo y de los centros docentes., Art. 156)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título VI) desde *(Título VI, Capítulo III. La Agencia Andaluza de Evaluación Educativa., Art. 160)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título VI) desde *(Título VI, Capítulo III. La Agencia Andaluza de Evaluación Educativa., Art. 160)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título VI) desde *(Título VI, Capítulo III. La Agencia Andaluza de Evaluación Educativa., Art. 160)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título VII, Capítulo I. Cooperación entre la Administración educativa y las Corporaciones locales., Art. 171)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título VII, Capítulo I. Cooperación entre la Administración educativa y las Corporaciones locales., Art. 171)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título VII, Capítulo I. Cooperación entre la Administración educativa y las Corporaciones locales., Art. 171)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Adicional decimoquinta) desde *(Título VII, Capítulo I. Cooperación entre la Administración educativa y las Corporaciones locales., Art. 171)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Adicional decimoquinta) desde *(Título VII, Capítulo I. Cooperación entre la Administración educativa y las Corporaciones locales., Art. 171)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Adicional decimoquinta) desde *(Título VII, Capítulo I. Cooperación entre la Administración educativa y las Corporaciones locales., Art. 171)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 9) desde *(Título VII, Capítulo III. Cooperación entre administraciones educativas., Art. 176)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 9) desde *(Título VII, Capítulo III. Cooperación entre administraciones educativas., Art. 176)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 9) desde *(Título VII, Capítulo III. Cooperación entre administraciones educativas., Art. 176)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Adicional vigesimotercera) desde *(Título VIII, D. Adicional segunda. Datos personales del alumnado.)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Adicional vigesimotercera) desde *(Título VIII, D. Adicional segunda. Datos personales del alumnado.)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Adicional vigesimotercera) desde *(Título VIII, D. Adicional segunda. Datos personales del alumnado.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Adicional tercera) desde *(Título VIII, D. Adicional cuarta. Profesorado de religión.)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Adicional tercera) desde *(Título VIII, D. Adicional cuarta. Profesorado de religión.)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Adicional tercera) desde *(Título VIII, D. Adicional cuarta. Profesorado de religión.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título VIII, D. Transitoria primera. Acceso a la función pública docente.)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título VIII, D. Transitoria primera. Acceso a la función pública docente.)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título VIII, D. Transitoria primera. Acceso a la función pública docente.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título VIII, D. Transitoria segunda. Personal interino mayor de cincuenta y cinco años.)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título VIII, D. Transitoria segunda. Personal interino mayor de cincuenta y cinco años.)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título VIII, D. Transitoria segunda. Personal interino mayor de cincuenta y cinco años.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título VIII, D. Transitoria quinta. Personal laboral fijo de centros dependientes de.)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título VIII, D. Transitoria quinta. Personal laboral fijo de centros dependientes de.)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título VIII, D. Transitoria quinta. Personal laboral fijo de centros dependientes de.)*
-- **Modifica**: [**Ley 4/1984, de 9 de enero, de Consejos Escolares de Andalucía**](../04_organizacion_escolar_y_funcionamiento/L4_1984_consejos_escolares_andalucia.md) (D. Final primera) desde *(Título VIII, D. Final primera. Modificación de la [Ley 4/1984](../04_organizacion_escolar_y_funcionamiento/L4_1984_consejos_escolares_andalucia.md), de 9 de enero, de Consejos)*
-- **Modifica**: [**Ley 4/1984, de 9 de enero, de Consejos Escolares de Andalucía**](../04_organizacion_escolar_y_funcionamiento/L4_1984_consejos_escolares_andalucia.md) (Art. 16) desde *(Título VIII, D. Final primera. Modificación de la [Ley 4/1984](../04_organizacion_escolar_y_funcionamiento/L4_1984_consejos_escolares_andalucia.md), de 9 de enero, de Consejos)*
-- **Modifica**: `norm-es-c-1978` (Art. 16) desde *(Título VIII, D. Final primera. Modificación de la [Ley 4/1984](../04_organizacion_escolar_y_funcionamiento/L4_1984_consejos_escolares_andalucia.md), de 9 de enero, de Consejos)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 27, Art. 149) desde *(Capítulo III. crea la Agencia Andaluza de Evaluación Educativa como una agencia)*
-- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 7) desde *(Título Preliminar, Capítulo I. El alumnado., Art. 10)*
+- **Cita**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**BOE-A-2002-12018**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md)
+- **Cita**: [Ley 4/1984, de 9 de enero, de Consejos Escolares de Andalucía](../04_organizacion_escolar_y_funcionamiento/L4_1984_consejos_escolares_andalucia.md)
+- **Modifica**: [Ley 4/1984, de 9 de enero, de Consejos Escolares de Andalucía](../04_organizacion_escolar_y_funcionamiento/L4_1984_consejos_escolares_andalucia.md)
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Modifica**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Modifica**: [**BOE-A-1984-17387**](../../../estatal/01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
+- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- **Cita a**: [**Ley 9/1999, de 18 de noviembre, de Solidaridad en la Educación**](../06_atencion_diversidad_y_orientacion/L9_1999_solidaridad_en_la_educacion_andalucia.md) (Título III) desde *(Capítulo IX. está dedicado a la educación permanente de personas adultas, concebida como)*
-- **Cita a**: `norm-es-c-1978` desde *(Título Preliminar, Capítulo I. El alumnado., Art. 6)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 8) desde *(Título Preliminar, Capítulo I. El alumnado., Art. 7)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 22)*
-- **Cita a**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 22)*
-- **Cita a**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título Preliminar, Capítulo II. El profesorado., Art. 22)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 5) desde *(Título Preliminar, Capítulo IV. Las familias., Art. 34)*
-- **Cita a**: `norm-es-c-1978` desde *(Título II, Capítulo I. El currículo., Art. 39)*
-- **Cita a**: [**BOE-A-2002-12018**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo V. Formación profesional., Art. 73)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título I, Capítulo VI) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo VI. Enseñanzas artísticas artículo 78 Definición. De acuerdo con lo recogido en el artículo 45.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, son enseñanzas artísticas las siguientes:., Art. 86)*
-- **Cita a**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título I, Capítulo VI) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo VI. Enseñanzas artísticas artículo 78 Definición. De acuerdo con lo recogido en el artículo 45.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, son enseñanzas artísticas las siguientes:., Art. 86)*
-- **Cita a**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título I, Capítulo VI) desde *(Título I. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Capítulo VI. Enseñanzas artísticas artículo 78 Definición. De acuerdo con lo recogido en el artículo 45.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, son enseñanzas artísticas las siguientes:., Art. 86)*
-- **Cita a**: `norm-es-c-1978` (Art. 100) desde *(Título correspondiente se realizarán de acuerdo con lo recogido en la sección tercera del, Capítulo VI. del Título I de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Art. 100)*
-- **Cita a**: `norm-es-c-1978` desde *(Título correspondiente se realizarán de acuerdo con lo recogido en la sección tercera del, Capítulo VI. del Título I de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo., Art. 100)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título I, Capítulo VIII) desde *(Título correspondiente se realizarán de acuerdo con lo recogido en la sección tercera del, Capítulo VIII. Enseñanzas deportivas., Art. 104)*
-- **Cita a**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título I, Capítulo VIII) desde *(Título correspondiente se realizarán de acuerdo con lo recogido en la sección tercera del, Capítulo VIII. Enseñanzas deportivas., Art. 104)*
-- **Cita a**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título I, Capítulo VIII) desde *(Título correspondiente se realizarán de acuerdo con lo recogido en la sección tercera del, Capítulo VIII. Enseñanzas deportivas., Art. 104)*
-- **Cita a**: `norm-es-c-1978` (Art. 168) desde *(Título VI, Capítulo III. La Agencia Andaluza de Evaluación Educativa., Art. 168)*
-- **Cita a**: `norm-es-c-1978` desde *(Título VI, Capítulo III. La Agencia Andaluza de Evaluación Educativa., Art. 168)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título VII, Capítulo II. Cooperación entre la Administración educativa y las universidades., Art. 175)*
-- **Cita a**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título VII, Capítulo II. Cooperación entre la Administración educativa y las universidades., Art. 175)*
-- **Cita a**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título VII, Capítulo II. Cooperación entre la Administración educativa y las universidades., Art. 175)*
-- **Cita a**: [**Ley 4/1984, de 9 de enero, de Consejos Escolares de Andalucía**](../04_organizacion_escolar_y_funcionamiento/L4_1984_consejos_escolares_andalucia.md) desde *(Título VII, Capítulo IV. Colaboración de otras entidades.)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Transitoria quinta) desde *(Título VIII, D. Transitoria quinta. Personal laboral fijo de centros dependientes de.)*
-- **Cita a**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Transitoria quinta) desde *(Título VIII, D. Transitoria quinta. Personal laboral fijo de centros dependientes de.)*
-- **Cita a**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Transitoria quinta) desde *(Título VIII, D. Transitoria quinta. Personal laboral fijo de centros dependientes de.)*
-- **Cita a**: [**Ley 4/1984, de 9 de enero, de Consejos Escolares de Andalucía**](../04_organizacion_escolar_y_funcionamiento/L4_1984_consejos_escolares_andalucia.md) (Art. 6, Art. 10) desde *(Título VIII, D. Final primera. Modificación de la [Ley 4/1984](../04_organizacion_escolar_y_funcionamiento/L4_1984_consejos_escolares_andalucia.md), de 9 de enero, de Consejos)*
-- **Cita a**: [**Ley 4/1984, de 9 de enero, de Consejos Escolares de Andalucía**](../04_organizacion_escolar_y_funcionamiento/L4_1984_consejos_escolares_andalucia.md) (Art. 10) desde *(Título VIII, D. Final primera. Modificación de la [Ley 4/1984](../04_organizacion_escolar_y_funcionamiento/L4_1984_consejos_escolares_andalucia.md), de 9 de enero, de Consejos)*
-- **Cita a**: [**Ley 4/1984, de 9 de enero, de Consejos Escolares de Andalucía**](../04_organizacion_escolar_y_funcionamiento/L4_1984_consejos_escolares_andalucia.md) (Art. 17, Art. 6) desde *(Título VIII, D. Final primera. Modificación de la [Ley 4/1984](../04_organizacion_escolar_y_funcionamiento/L4_1984_consejos_escolares_andalucia.md), de 9 de enero, de Consejos)*
-- **Cita a**: [**Ley 4/1984, de 9 de enero, de Consejos Escolares de Andalucía**](../04_organizacion_escolar_y_funcionamiento/L4_1984_consejos_escolares_andalucia.md) (Art. 17) desde *(Título VIII, D. Final primera. Modificación de la [Ley 4/1984](../04_organizacion_escolar_y_funcionamiento/L4_1984_consejos_escolares_andalucia.md), de 9 de enero, de Consejos)*
+
+### Fundamentos de Derecho
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](./L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](./L9_2007_administracion_junta_andalucia_laja.md)
+- [Ley 4/1984, de 9 de enero, de Consejos Escolares de Andalucía](../04_organizacion_escolar_y_funcionamiento/L4_1984_consejos_escolares_andalucia.md)
+- [LEY 9/1999, de 18 de noviembre, de Solidaridad en la Educación.](../06_atencion_diversidad_y_orientacion/L9_1999_solidaridad_en_la_educacion_andalucia.md)
+- [Decreto 19/2007, de 23 de enero, por el que se adoptan medidas para la promoción de la ...](../07_convivencia_bienestar_y_protocolos/D19_2007_promocion_cultura_paz_mejora_convivencia_centros_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-1984-17387**](../../../estatal/01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**BOE-A-2002-12018**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

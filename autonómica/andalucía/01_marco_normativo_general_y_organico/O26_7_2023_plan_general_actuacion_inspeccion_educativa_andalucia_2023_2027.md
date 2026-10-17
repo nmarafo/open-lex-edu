@@ -39,8 +39,11 @@ fundamentos_derecho:
 - norma_id: norm-and-l6-2006-gobierno-comunidad-autonoma-andalucia
 - norma_id: norm-and-o-13-7-2007
 - norma_id: norm-and-115-2002
-- norma_id: norm-can-res-boc-2023-085-51
+categoria: 01_marco_normativo_general_y_organico
+fecha_promulgacion: '2023-08-01'
+comunidad_autonoma: Andalucía
 ---
+
 # Orden de 26 de julio de 2023, por la que se establece el Plan General de Actuación de la Inspección Educativa de Andalucía para el período 2023-2027.
 
 ## Preámbulo
@@ -81,7 +84,7 @@ Educativa de la Consejería de Educación y Deporte (2021-2027) aprobado por Acu
 10 de noviembre de 2021, del Consejo de Gobierno, así como el Informe de fiscalización 
 operativo, con enfoque evaluador, de la gestión de los planes y programas para la 
 reducción del abandono educativo y para el incremento del éxito escolar, ordenada su 
-publicación por [Resolución de 18 de abril de 2023](../../canarias/03_ordenacion_curricular_y_ensenanzas/R18_4_2023_dictan_instrucciones_organizacion_cursos_especializacion_idiomas.md), de la Cámara de Cuentas de Andalucía.
+publicación por Resolución de 18 de abril de 2023, de la Cámara de Cuentas de Andalucía.
 Por todo ello, en virtud de lo establecido en la disposición final primera del 
 Decreto 115/2002, de 25 de marzo, por el que se regula la organización y el funcionamiento 
 de la Inspección Educativa, y conforme a las facultades que me confiere el artículo 44.2 de 
@@ -608,7 +611,14 @@ y Formación Profesional
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)**](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
-- **Desarrolla**: [**LO2_2006 Ley Orgánica de Educación**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](./L17_2007_educacion_andalucia_lea.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 
+### Fundamentos de Derecho
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](./L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](./L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [**O13_7_2007 Organizacion Funcionamiento Inspeccion Educativa Andalucia**](./O13_7_2007_organizacion_funcionamiento_inspeccion_educativa_andalucia.md)
+- [DECRETO 115/2002, de 25 de marzo, por el que se regula la organización y el funcionamie...](../04_organizacion_escolar_y_funcionamiento/D115_2002_reglamento_inspeccion_educativa_andalucia.md)

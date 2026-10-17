@@ -25,8 +25,8 @@ tags:
 - primer-ciclo-infantil
 relaciones:
   fundamentado_en:
-  - norm-es-lo-2-2006
-  - norm-mad-d-36-2022
+  - norma_id: norm-es-lo-2-2006
+  - norma_id: norm-mad-d-36-2022
 fuente_pdf_oficial: https://www.comunidad.madrid/docs/assets/2024/07/02/instrucciones_funcionamiento_escuelas_infantiles_a_partir_del_curso_2024-2025.pdf
 fundamentos_derecho:
 - norma_id: norm-mad-o123-2015
@@ -212,3 +212,15 @@ INFANTIL, PRIMARIA Y ESPECIAL
  
 La autenticidad de este documento se puede comprobar en www.madrid.org/csv
 1221035143982576489339
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**D36_2022 Ordenacion y Curriculo Educacion Infantil Madrid**](../03_ordenacion_curricular_y_ensenanzas/D36_2022_ordenacion_curriculo_educacion_infantil_madrid.md)
+
+### Fundamentos de Derecho
+- [Orden 123/2015, de 26 de enero, sobre admisión de alumnos en primer ciclo de Educación ...](../05_alumnado_y_servicios_escolares/O123_2015_admision_alumnos_primer_ciclo_educacion_infantil_madrid.md)
+

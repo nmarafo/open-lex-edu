@@ -23,18 +23,10 @@ tags:
 - profesorado
 - personal docente
 - Asturias
-relaciones:
-  desarrolla:
-  - norma_id: norm-es-lo2-2006
-    titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-    descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos
-      de la etapa
+relaciones: {}
 fundamentos_derecho:
-- norma_id: norm-es-lo2-2006
-  titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-  descripcion: Marco orgánico estatal de las enseñanzas mínimas
+- norma_id: norm-es-lo-2-2006
 ---
-
 # Ley del Principado de Asturias 3/2013, de 28 de junio, de medidas de autoridad del profesorado
 
 ## Preámbulo
@@ -59,7 +51,7 @@ Por su parte, el artículo 18 del Estatuto de Autonomía del Principado de Astur
 
 ### 3.
 
-Integrando este bloque de constitucionalidad, la Ley Orgánica 2/2006, de 3 de mayo, de Educación , proclama en su exposición de motivos «la mejora de las condiciones en que el profesorado realiza su trabajo, así como el reconocimiento, apoyo y valoración social de la función docente», en tanto que en su artículo 104.1 establece que las Administraciones educativas velarán «por que el profesorado reciba el trato, la consideración y el respeto acordes con la importancia social de su tarea». Además, dispone que las Administraciones educativas prestarán una atención prioritaria a la mejora de las condiciones en que el profesorado realiza su trabajo y al estímulo de una creciente consideración y reconocimiento social de la función docente.
+Integrando este bloque de constitucionalidad, la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación , proclama en su exposición de motivos «la mejora de las condiciones en que el profesorado realiza su trabajo, así como el reconocimiento, apoyo y valoración social de la función docente», en tanto que en su artículo 104.1 establece que las Administraciones educativas velarán «por que el profesorado reciba el trato, la consideración y el respeto acordes con la importancia social de su tarea». Además, dispone que las Administraciones educativas prestarán una atención prioritaria a la mejora de las condiciones en que el profesorado realiza su trabajo y al estímulo de una creciente consideración y reconocimiento social de la función docente.
 
 ### 4.
 
@@ -101,7 +93,7 @@ La presente ley tiene por objeto reconocer la autoridad del profesorado de centr
 
 La presente ley será de aplicación en los centros educativos sostenidos con fondos públicos del Principado de Asturias que impartan alguna de las enseñanzas previstas en la
 
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 .
 
@@ -209,7 +201,7 @@ Los hechos constatados por el profesorado en el ejercicio de las competencias co
 
 De acuerdo con la disposición adicional vigésimo tercera de la
 
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , los centros educativos podrán recabar de los padres, representantes legales o en su caso de las instituciones públicas competentes, y de los propios alumnos, la colaboración necesaria para la aplicación de las normas que garanticen el efectivo derecho a la educación en los centros educativos en relación con la información sobre las circunstancias personales, familiares o sociales de su alumnado, garantizando en todo momento el derecho a la intimidad y a la protección de los datos personales.
 
@@ -240,3 +232,11 @@ Primera Habilitación normativa Se habilita al Consejo de Gobierno y a la Consej
 Segunda Entrada en vigor La presente ley entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Principado de Asturias.
 
 Por tanto, ordeno a todos los ciudadanos a quienes sea de aplicación esta Ley coadyuven a su cumplimiento, así como a todos los Tribunales y Autoridades que la guarden y la hagan guardar.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+

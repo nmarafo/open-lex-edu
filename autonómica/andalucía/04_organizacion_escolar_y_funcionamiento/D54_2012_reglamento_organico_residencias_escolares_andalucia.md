@@ -36,11 +36,15 @@ fundamentos_derecho:
 - norma_id: norm-and-d285-2010-regulacion-sistema-informacion-seneca-andalucia
 - norma_id: norm-and-d-71-2009
 - norma_id: norm-and-d302-2010-ordenacion-funcion-publica-docente-seleccion-provision-andalucia
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+categoria: 04_organizacion_escolar_y_funcionamiento
+fecha_promulgacion: '2012-03-26'
+comunidad_autonoma: Andalucía
+fuente_pdf_oficial: http://www.juntadeandalucia.es/boja/2012/59/2
 ---
+
 # Decreto 54/2012, de 6 de marzo, por el que se aprueba el Reglamento Orgánico de las Residencias Escolares de la Comunidad Autónoma de Andalucía.
 
 ## Preámbulo
@@ -517,7 +521,7 @@ Artículo 9. Personal docente de las residencias escolares.
 1. El personal integrante del equipo directivo de las resi-
 dencias escolares, al que se refiere el artículo 71, pertenecerá 
 a los cuerpos de funcionarios docentes establecidos en la dis-
-posición adicional séptima de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 
+posición adicional séptima de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 
 de mayo, de Educación.
 2. Las residencias escolares podrán contar para su fun-
 cionamiento con educadores y educadoras de actividades for-
@@ -878,7 +882,7 @@ la zona donde está ubicada.
 2. El proyecto educativo definirá los objetivos particulares 
 que la residencia escolar se propone alcanzar, partiendo de 
 su realidad y tomando como referencia los objetivos contem-
-plados en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, y la Ley 
+plados en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, y la Ley 
 17/2007, de 10 de diciembre.
 3. El proyecto educativo contendrá, al menos, los siguien-
 tes aspectos:
@@ -3017,7 +3021,7 @@ podrá acordar, previa autorización de la correspondiente De-
 legación Provincial de la Consejería competente en materia 
 de educación, la admisión de alumnado menor de 25 años 
 matriculado en cualquiera de las enseñanzas a que se refie-
-ren la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, o la Ley Orgánica 
+ren la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, o la Ley Orgánica 
 6/2001, de 21 de diciembre, de Universidades. 
 2. Los criterios para la admisión de este alumnado serán 
 establecidos por el Consejo de Residencia. En todo caso, ten-
@@ -3257,3 +3261,23 @@ Artículo 1. Objeto.
 El presente Decreto tiene por objeto crear y regular la es-
 tructura, organización y funcionamiento del Censo de Asocia-
 ciones en Salud de Andalucía, en adelante, el Censo.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+
+### Fundamentos de Derecho
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md)
+- [**D151_1997 Registro de Centros Docentes Andalucia**](../02_gestion_y_administracion_centros/D151_1997_crea_regula_registro_centros_docentes_andalucia.md)
+- [Decreto 285/2010, de 11 de mayo, por el que se regula el Sistema de Información Séneca ...](../02_gestion_y_administracion_centros/D285_2010_regulacion_sistema_informacion_seneca_andalucia.md)
+- [**D71_2009 Censo de Entidades Colaboradoras de la Ensenanza Andalucia**](../02_gestion_y_administracion_centros/D71_2009_regula_censo_entidades_colaboradoras_ensenanza_andalucia.md)
+- [Decreto 302/2010, de 1 de junio, por el que se ordena la función pública docente y se r...](../08_personal_docente/D302_2010_ordenacion_funcion_publica_docente_seleccion_provision_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

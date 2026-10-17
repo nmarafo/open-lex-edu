@@ -1,7 +1,8 @@
 ---
 id: norm-can-o-2025-11-10
 codigo_sintetizado: Orden Autorización Aulas Canarias 2025
-titulo: Orden de 10 de noviembre de 2025, por la que se autoriza la implantación de aulas y unidades en centros docentes de la Comunidad Autónoma de Canarias.
+titulo: Orden de 10 de noviembre de 2025, por la que se autoriza la implantación de
+  aulas y unidades en centros docentes de la Comunidad Autónoma de Canarias.
 jurisdiccion: Canarias
 ambito: Autonómico
 organo_emisor: Consejería de Educación del Gobierno de Canarias
@@ -20,8 +21,18 @@ tags:
 - planificacion-educativa
 anexos_extraidos_pdf: true
 ocr_procesado: true
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-rd-95-2022
+- norma_id: norm-can-d-196-2022
+- norma_id: norm-can-d-201-2008
+- norma_id: norm-can-d-81-2010
+- norma_id: norm-can-d-84-2024
+- norma_id: norm-can-l-14-1990
+- norma_id: norm-can-l-6-2014
+- norma_id: norm-can-lo-1-2018
 ---
-
 # Orden de 10 de noviembre de 2025, por la que se autoriza la implantación de aulas y unidades en centros docentes de la Comunidad Autónoma de Canarias.
 
 ## Preámbulo
@@ -97,7 +108,7 @@ mediante Orden de 18 de junio de 2025, por la que se autoriza la implantación d
 con carácter de experiencia piloto, del primer ciclo de Educación Infantil, en determinados 
 centros docentes dependientes de esta Consejería, en el curso 2025-2026, y se modifican 
 las Órdenes de 24 de marzo de 2023 y de 16 de octubre de 2024.
-Todo ello, por cuanto de conformidad con la Ley Orgánica 2/2006, de 3 de mayo, de 
+Todo ello, por cuanto de conformidad con la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de 
 Educación, artículo 15, las Administraciones Públicas incrementarán progresivamente la 
 oferta de plazas públicas en el primer ciclo de Educación Infantil con el fin de atender todas 
 las solicitudes de escolarización de la población infantil de cero a tres años, promoviendo 
@@ -105,7 +116,7 @@ la existencia de centros públicos que incorporen la Educación Infantil con otr
 educativas posteriores y pudiendo establecer que el primer ciclo de la Educación Infantil se 
 oferte en centros que abarquen el ciclo completo o una parte del mismo.
 FUNDAMENTOS DE DERECHO
-Primero.- La Ley Orgánica 1/2018, de 5 de noviembre, de reforma del Estatuto de 
+Primero.- La [Ley Orgánica 1/2018](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md), de 5 de noviembre, de reforma del Estatuto de 
 Autonomía de Canarias, establece, en su artículo 21, que todas las personas tienen derecho 
 a una educación pública, gratuita, aconfesional y de calidad, prestando especial atención a 
 la Educación Infantil, en los términos de dicha ley.
@@ -120,7 +131,7 @@ artículos 27 y 149.1.30.ª de la Constitución. Dicha competencia, continúa el
 la determinación de los contenidos educativos del primer ciclo de la Educación Infantil y 
 la regulación de los centros en los que se imparta dicho ciclo, así como la definición de sus 
 plantillas de profesorado y las titulaciones y especializaciones del personal restante.
-Segundo.- La Ley Orgánica 2/2006, de 3 de mayo, de Educación, regula, en el 
+Segundo.- La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, regula, en el 
 Título I, Capítulo I, la Educación Infantil como una etapa única, aunque organizada en 
 dos ciclos, y establece en su artículo 15 que las Administraciones Públicas incrementarán 
 progresivamente la oferta de plazas públicas en el primer ciclo con el fin de atender todas 
@@ -128,7 +139,7 @@ las solicitudes de escolarización de la población infantil de cero a tres año
 la existencia de centros públicos que incorporen la Educación Infantil con otras etapas 
 educativas posteriores y pudiendo establecer que el primer ciclo de la Educación Infantil se 
 oferte en centros que abarquen el ciclo completo o una parte del mismo.
-Tercero.- La Ley 6/2014, de 25 de julio, Canaria de Educación no Universitaria, 
+Tercero.- La [Ley 6/2014](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md), de 25 de julio, Canaria de Educación no Universitaria, 
 establece en su artículo 29, apartado 2, que la Educación Infantil consta de dos ciclos: el 
 primero, primera infancia, comprende entre los cero y los tres años de edad; el segundo, 
 primera enseñanza, comprende entre los tres y los seis años de edad. En el apartado 3 de este 
@@ -150,20 +161,20 @@ reducción de alumnado, no tienen un uso definido y adoptará las medidas necesa
 facilitar la transformación progresiva en plazas de educación infantil de la oferta de atención 
 a niños de 0 a 3 años que no tiene esta consideración, garantizando así el mantenimiento de 
 una red pública de infraestructuras.
-Cuarto.- Esta etapa educativa se desarrolla de conformidad con el Decreto 201/2008, 
+Cuarto.- Esta etapa educativa se desarrolla de conformidad con el [Decreto 201/2008](../03_ordenacion_curricular_y_ensenanzas/D201_2008_contenidos_educativos_requisitos_centros_primer_ciclo_educacion_infantil.md), 
 de 30 de septiembre, por el que se establecen los contenidos educativos y los requisitos de 
 los centros que imparten el primer ciclo de Educación Infantil en la Comunidad Autónoma 
 de Canarias, y la Orden de 3 de febrero de 2009, por la que se establece la adecuación de 
 los requisitos para la creación o autorización de centros que imparten el primer ciclo de 
 Educación Infantil en la Comunidad Autónoma de Canarias, así como la determinación 
-del régimen transitorio regulados en el Decreto 201/2008, de 30 de septiembre, junto 
-con el Real Decreto 95/2022, de 1 de febrero, por el que se establece la ordenación y las 
+del régimen transitorio regulados en el [Decreto 201/2008](../03_ordenacion_curricular_y_ensenanzas/D201_2008_contenidos_educativos_requisitos_centros_primer_ciclo_educacion_infantil.md), de 30 de septiembre, junto 
+con el [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1 de febrero, por el que se establece la ordenación y las 
 
 de noviembre de 202546850
-enseñanzas mínimas de la Educación Infantil, y el Decreto 196/2022, de 13 de octubre, por 
+enseñanzas mínimas de la Educación Infantil, y el [Decreto 196/2022](../03_ordenacion_curricular_y_ensenanzas/D196_2022_establece_ordenacion_curriculo_educacion_infantil_comunidad.md), de 13 de octubre, por 
 el que se establece la ordenación y el currículo de la Educación Infantil en la Comunidad 
 Autónoma de Canarias.
-Quinto.- El Decreto 81/2010, de 8 de julio, por el que se aprueba el Reglamento 
+Quinto.- El [Decreto 81/2010](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md), de 8 de julio, por el que se aprueba el Reglamento 
 Orgánico de los centros docentes públicos no universitarios de la Comunidad Autónoma 
 de Canarias, en su artículo 1.2, dispone que la autorización para impartir las enseñanzas 
 autorizadas de régimen general de Educación Infantil, en los centros docentes públicos, 
@@ -182,10 +193,10 @@ prioritariamente para niñas y niños de 1 y 2 años, con nuevas plazas de titul
 en el ejercicio presupuestario 2022, en el marco del Componente 21 “modernización y 
 digitalización del sistema educativo, incluida la educación temprana de 0-3 años” del 
 Mecanismo de Recuperación y Resiliencia.
-En virtud de lo dispuesto en el artículo 29.1.m) de la Ley 14/1990, de 26 de julio, 
+En virtud de lo dispuesto en el artículo 29.1.m) de la [Ley 14/1990](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md), de 26 de julio, 
 de Régimen Jurídico de las Administraciones Públicas de Canarias, y el artículo 6 del 
 Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad 
-Física y Deportes, aprobado por el Decreto 84/2024, de 10 de junio,
+Física y Deportes, aprobado por el [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md), de 10 de junio,
 RESUELVO :
 Primero.- Autorizar, en el curso 2025-2026, con carácter de experiencia piloto, la 
 implantación de aulas del primer ciclo de Educación Infantil en los siguientes términos:
@@ -748,3 +759,19 @@ LA ALDEA DE SAN NICOLÁS 35003851 CEIP LA LADERA 1 13
 LA ALDEA DE SAN NICOLÁS 35007118 CEIP VIRGEN DEL CARMEN 1 13
 LAS PALMAS DE GRAN CANARIA 35008718 CEIP BATERÍA DE SAN JUAN 1 13
 LAS PALMAS DE GRAN CANARIA 35015280 CEIP EUROPA – NÉSTOR ÁLAMO 1 13
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**RD95_2022 Ensenanzas Minimas de Educacion Infantil**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md)
+- [**D196_2022 Ordenacion y Curriculo de Educacion Infantil en Canarias**](../03_ordenacion_curricular_y_ensenanzas/D196_2022_establece_ordenacion_curriculo_educacion_infantil_comunidad.md)
+- [**D201/2008**](../03_ordenacion_curricular_y_ensenanzas/D201_2008_contenidos_educativos_requisitos_centros_primer_ciclo_educacion_infantil.md)
+- [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+

@@ -23,11 +23,10 @@ tags:
 - escolarizacion
 relaciones:
   fundamentado_en:
-  - norm-can-d-61-2007
-  - norm-can-l-16-2003
+  - norma_id: norm-can-l-16-2003
 fuente_pdf_oficial: https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/_galerias/descargas/normativa-internas/Instrucciones_admision_violencia_de_genero.pdf
+fundamentos_derecho: []
 ---
-
 # Instrucciones de 13 de abril de 2016, de la Dirección General de Centros e Infraestructura Educativa, sobre la protección de datos en el proceso de admisión y la documentación que acredita la prioridad motivada por el cambio de residencia derivada de actos de violencia de género.
 
 ## Preámbulo
@@ -113,3 +112,11 @@ Educativa, a fin de tomar las medidas oportunas, sin perjuicio de que el centro 
 medidas correctoras desde ese momento.
 ANA ISABEL DORTA ALONSO - D. GRAL DE CENTROS E INF. EDUCATIVA Fecha: 13/04/2016 - 15:02:30
 autenticidad de esta copia, mediante el número de documento electrónico siguiente:
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**L16_2003 Prevencion y Proteccion de Mujeres contra la Violencia de Genero**](../07_convivencia_bienestar_y_protocolos/L16_2003_prevencion_proteccion_integral_mujeres_contra_violencia.md)
+

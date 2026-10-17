@@ -24,8 +24,8 @@ fecha_disposicion: '1994-06-21'
 relaciones:
   fundamentado_en:
   - norma_id: norm-can-d-84-2024
+fundamentos_derecho: []
 ---
-
 # Resolución de 21 de junio de 1994, de la Dirección General de Trabajo, por la que se hace público Acuerdo de la Comisión Negociadora del Convenio Colectivo del Personal Laboral de la Comunidad Autónoma de Canarias sobre jubilación voluntaria.
 
 ## Preámbulo
@@ -1476,5 +1476,6 @@ Programador*. Subdirector.
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
+### Relaciones Directas
 - **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+

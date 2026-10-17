@@ -1,39 +1,39 @@
 ---
 id: norm-cat-r-2026-09-04-fase-practiques-docents
-codigo_sintetizado: "R4_09_2026 Regulacio Fase Practiques Cossos Docents Catalunya"
-titulo: "Resolució de 4 de setembre de 2026, de la Direcció General de Professorat i Personal de Centres Públics, per la qual es regula la fase de pràctiques de les persones aspirants seleccionades en el concurs oposició d'ingrés als cossos docents a Catalunya."
-jurisdiccion: "Cataluña"
-ambito: "Autonómico"
-organo_emisor: "Departament d'Educació"
-tipo_disposicion: "Resolución"
-numero_disposicion: "s/n"
-fecha_disposicion: "2026-09-04"
-fecha_publicacion: "2026-09-09"
-boletin: "DOGC"
-numero_boletin: "9490"
-estado: "Vigente"
-redaccion: "oficial"
-fuente_oficial: "https://portaldogc.gencat.cat/utilsEZA/dogc/2026/9490/26251020.pdf"
-
+codigo_sintetizado: R4_09_2026 Regulacio Fase Practiques Cossos Docents Catalunya
+titulo: Resolució de 4 de setembre de 2026, de la Direcció General de Professorat
+  i Personal de Centres Públics, per la qual es regula la fase de pràctiques de les
+  persones aspirants seleccionades en el concurs oposició d'ingrés als cossos docents
+  a Catalunya.
+jurisdiccion: Cataluña
+ambito: Autonómico
+organo_emisor: Departament d'Educació
+tipo_disposicion: Resolución
+numero_disposicion: s/n
+fecha_disposicion: '2026-09-04'
+fecha_publicacion: '2026-09-09'
+boletin: DOGC
+numero_boletin: '9490'
+estado: Vigente
+redaccion: oficial
+fuente_oficial: https://portaldogc.gencat.cat/utilsEZA/dogc/2026/9490/26251020.pdf
 clasificacion:
-  categoria_canonica: "08_personal_docente"
-  subcategoria: "Selección e ingreso"
-
+  categoria_canonica: 08_personal_docente
+  subcategoria: Selección e ingreso
 tags:
-  - fase-de-practiques
-  - oposicions
-  - professorat
-  - avaluacio-docent
-  - catalunya
-
+- fase-de-practiques
+- oposicions
+- professorat
+- avaluacio-docent
+- catalunya
 relaciones:
   desarrolla:
-    - norma_id: "norm-es-rd-276-2007"
+  - norma_id: norm-es-rd-276-2007
   fundamentado_en:
-    - norma_id: "norm-cat-l12-2009"
-    - norma_id: "norm-es-lo-2-2006"
+  - norma_id: norm-cat-l12-2009
+  - norma_id: norm-es-lo-2-2006
+fundamentos_derecho: []
 ---
-
 # Resolució de 4 de setembre de 2026, de la Direcció General de Professorat i Personal de Centres Públics, per la qual es regula la fase de pràctiques de les persones aspirants seleccionades en el concurs oposició d'ingrés als cossos docents a Catalunya.
 
 ## Preàmbul
@@ -70,3 +70,13 @@ Les persones aspirants seleccionades seran nomenades funcionàries en pràctique
 ## Disposició final única. Efectes
 
 Aquesta resolució produirà efectes a partir del dia de la seua publicació al DOGC.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- **Fundamentado en**: [**L 12/2009**](../01_marco_normativo_general_y_organico/L12_2009_educacion_cataluna.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+

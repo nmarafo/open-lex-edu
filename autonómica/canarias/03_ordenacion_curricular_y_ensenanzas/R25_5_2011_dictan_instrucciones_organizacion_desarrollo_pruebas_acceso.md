@@ -91,45 +91,6 @@ relaciones:
     capitulo_origen: Capítulo I
     articulos_destino:
     - Art. 54
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo I
-    articulos_destino:
-    - Art. 69
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo I
-    articulos_destino:
-    - Art. 69
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo I
-    articulos_destino:
-    - Art. 69
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo I
-    articulos_destino:
-    - Art. 5
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo I
-    articulos_destino:
-    - Art. 5
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo I
-    articulos_destino:
-    - Art. 5
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo II. Prueba de acceso para las personas aspirantes SIN
-      requisitos académicos.
-    articulos_destino:
-    - Art. 5
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo II. Prueba de acceso para las personas aspirantes SIN
-      requisitos académicos.
-    articulos_destino:
-    - Art. 5
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo II. Prueba de acceso para las personas aspirantes SIN
-      requisitos académicos.
-    articulos_destino:
-    - Art. 5
   cita:
   - norma_id: norm-es-lo-2-2006
     capitulo_origen: Capítulo III. PRUEBA ESPECÍFICA DE ACCESO A LAS ENSEÑANZAS ARTÍSTICAS
@@ -163,7 +124,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-1999-23750
   - norma_id: norm-es-2021-20113
@@ -173,11 +133,11 @@ fuente_pdf_oficial: https://sede.gobiernodecanarias.org/boc/boc-a-2011-106-2943.
 fuente_juriscan: http://www.gobcan.es/juriscan/ficha.jsp?id=65631
 fundamentos_derecho:
 - norma_id: norm-can-d-212-1991
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-1999-23750
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+- norma_id: norm-can-d-364-2007
 ---
 # Resolución de 25 de mayo de 2011, por la que se dictan instrucciones sobre organización y desarrollo de las pruebas de acceso a las enseñanzas artísticas superiores de Grado en Música, Arte Dramático y Diseño en la Comunidad Autónoma de Canarias, y se convocan las correspondientes al curso académico 2011 (BOC n.º 106, de 31 de mayo).
 
@@ -185,7 +145,7 @@ fundamentos_derecho:
 
 Consejería de Educación, Universidades, Cultura y Deportes y Educación de Adultos.- Resolución de 25 de mayo de 2011, por la que se dictan instrucciones sobre organización y desarrollo de las pruebas de acceso a las enseñanzas artísticas superiores de Grado en Música, Arte Dramático y Diseño en la Comunidad Autónoma de Canarias, y se convocan las correspondientes al curso académico 2011. A iniciativa del Servicio de Enseñanzas Artísticas de este Centro Directivo y de acuerdo con el siguiente ANTECEDENTE DE HECHO Único.- De acuerdo con lo dispuesto en la Orden de 29 de abril de 2011, que aprueba, con carácter experimental, la implantación de los estudios oficiales de Grado en Música, Arte Dramático y Diseño en el ámbito de la Comunidad Autónoma de Canarias, corresponde a la Dirección General competente en materia de enseñanzas artísticas superiores convocar y organizar las pruebas de acceso en los centros autorizados a impartirlas. FUNDAMENTOS JURÍDICOS
 Primero.- La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (BOE nº 106, de 4 de mayo), establece que para acceder a las enseñanzas artísticas superiores se requerirá estar en posesión del título de bachiller o haber superado la prueba de acceso a la universidad para mayores de 25 años, así como la superación de las correspondientes pruebas específicas, a que se refieren los artículos 54, 55, 56 y 57 de la citada Ley Orgánica. Asimismo, el artículo 69, apartado 5, de la citada Ley Orgánica establece que las personas mayores de diecinueve años de edad podrán acceder directamente a las enseñanzas artísticas superiores mediante la superación de una prueba específica, regulada y organizada por las Administraciones educativas, que acredite que el aspirante posee la madurez en relación con los objetivos del bachillerato y los conocimientos, habilidades y aptitudes necesarios para cursar con aprovechamiento las correspondientes enseñanzas.
-Segundo.- En consonancia con los citados preceptos, el artículo 12, apartado 1, del Real Decreto 1614/2009, de 26 de octubre, por el que se establece la ordenación de las enseñanzas artísticas superiores reguladas por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (BOE nº 259, de 27 de octubre) y el artículo 5 de los Reales Decretos 630/2010, 631/2010 y 633/2010, de 14 de mayo, por los que se regula el contenido básico de las enseñanzas artísticas superiores de Grado en Arte Dramático, Música y Diseño, respectivamente, establecidas en la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación (BOE nº 137, de 5 de junio), determinan los requisitos y condiciones para el acceso a los estudios oficiales conducentes al título de Graduado o Graduada en los ámbitos de las enseñanzas artísticas superiores mencionados. De este modo, se establece que la prueba específica de acceso a estos estudios se llevará a cabo para cada especialidad y tendrá como finalidad valorar la madurez, los conocimientos y las aptitudes para cursar con aprovechamiento estas enseñanzas, correspondiendo a las Administraciones educativas, en su ámbito competencial, la convocatoria, organización, desarrollo y evaluación de la citada prueba.
+Segundo.- En consonancia con los citados preceptos, el artículo 12, apartado 1, del Real Decreto 1614/2009, de 26 de octubre, por el que se establece la ordenación de las enseñanzas artísticas superiores reguladas por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (BOE nº 259, de 27 de octubre) y el artículo 5 de los Reales Decretos 630/2010, 631/2010 y 633/2010, de 14 de mayo, por los que se regula el contenido básico de las enseñanzas artísticas superiores de Grado en Arte Dramático, Música y Diseño, respectivamente, establecidas en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (BOE nº 137, de 5 de junio), determinan los requisitos y condiciones para el acceso a los estudios oficiales conducentes al título de Graduado o Graduada en los ámbitos de las enseñanzas artísticas superiores mencionados. De este modo, se establece que la prueba específica de acceso a estos estudios se llevará a cabo para cada especialidad y tendrá como finalidad valorar la madurez, los conocimientos y las aptitudes para cursar con aprovechamiento estas enseñanzas, correspondiendo a las Administraciones educativas, en su ámbito competencial, la convocatoria, organización, desarrollo y evaluación de la citada prueba.
 Tercero.- Por otra parte, la Orden de la Consejería de Educación, Universidades, Cultura y Deportes, de 29 de abril de 2011, por la que se aprueba, con carácter experimental, la implantación de los estudios oficiales de Grado en Música, Arte Dramático y Diseño, en el ámbito de la Comunidad Autónoma de Canarias (BOC nº 99, de 19 de mayo), en su Disposición final primera, apartado segundo, habilita a la Dirección General de Formación Profesional y Educación de Adultos para establecer la regulación de las pruebas de acceso a los estudios de Grado de Arte Dramático, Música y Diseño y realizar las convocatorias correspondientes. Por todo ello, resulta necesario dictar instrucciones sobre la organización y desarrollo de las pruebas de acceso a las enseñanzas artísticas superiores de Grado en la Comunidad Autónoma de Canarias, con la finalidad de establecer el marco normativo de referencia para el acceso a estas enseñanzas, adecuándolo a la normativa básica de aplicación emanada de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. Asimismo, es preciso proceder a realizar la convocatoria de tales pruebas para el curso académico 2011-2012, con el fin de garantizar su difusión y publicidad entre todas las personas interesadas.
 Cuarto.- De acuerdo con lo que dispone la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común en su artículo 21, los órganos administrativos podrán dirigir las actividades de sus órganos jerárquicamente dependientes mediante instrucciones y órdenes de servicio. Cuando una disposición específica así lo establezca o se estime conveniente por razón de los destinatarios o de los efectos que puedan producirse, las instrucciones y órdenes de servicio se publicarán en el periódico oficial que corresponda.
 
@@ -386,7 +346,7 @@ e) Cuando se acceda mediante prueba de acceso y con el título de Técnico Super
 
 4. La relación provisional de plazas adjudicadas será publicada en el tablón de anuncios del centro, otorgándose a los interesados un plazo de dos días a partir de la publicación de la misma para reclamar, publicándose la relación definitiva al día siguiente a la expiración del plazo mencionado.
 
-5. En aplicación del artículo 5.7 del Real Decreto 633/2010, de 14 de mayo, por el que se regula el contenido básico de las enseñanzas artísticas superiores de Grado de Diseño establecidas en la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, quienes estén en posesión del Título de Técnico Superior de Artes Plásticas y Diseño podrán acceder directamente al primer curso de los estudios de Grado en Diseño, sin necesidad de realizar la prueba específica de acceso, en el porcentaje que las Administraciones educativas determinen. A tales efectos, se establece un porcentaje de un veinticinco por ciento de las plazas ofertadas para quienes accedan directamente a los estudios de Grado en Diseño, por esta vía. El orden de preferencia en la admisión vendrá determinado por la mayor calificación final del ciclo formativo de grado superior cursado.
+5. En aplicación del artículo 5.7 del Real Decreto 633/2010, de 14 de mayo, por el que se regula el contenido básico de las enseñanzas artísticas superiores de Grado de Diseño establecidas en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, quienes estén en posesión del Título de Técnico Superior de Artes Plásticas y Diseño podrán acceder directamente al primer curso de los estudios de Grado en Diseño, sin necesidad de realizar la prueba específica de acceso, en el porcentaje que las Administraciones educativas determinen. A tales efectos, se establece un porcentaje de un veinticinco por ciento de las plazas ofertadas para quienes accedan directamente a los estudios de Grado en Diseño, por esta vía. El orden de preferencia en la admisión vendrá determinado por la mayor calificación final del ciclo formativo de grado superior cursado.
 
 6. Las plazas no cubiertas en este cupo acrecentarán el resto de plazas ofertadas. Vigésimo séptima.- Formalización de matrícula. Quienes hayan superado las correspondientes pruebas de acceso y obtenido plaza deberán formalizar la matrícula en los respectivos centros, en los plazos que se establezcan, previa presentación de la documentación requerida y del abono de los precios públicos o privados fijados en cada caso. Vigésimo octava.- Proceso de acogida u orientación al alumnado de nuevo ingreso. Los centros establecerán procedimientos de información, acogida y orientación de los estudiantes de nuevo ingreso para facilitar su incorporación a las enseñanzas artísticas superiores correspondientes.
 
@@ -438,7 +398,7 @@ b) Resolución correcta de los enlaces de acordes y de la conducción melódica 
 
 4. Calificación final de la prueba. La calificación final de la prueba resultará de la suma de las calificaciones medias ponderadas de las partes A y B y se expresará en una escala del cero al diez, con dos decimales, siendo preciso obtener una calificación igual o superior a cinco puntos para la superación de la misma.
 
-5. Cálculo de la calificación final de la prueba para personas aspirantes con el Título Profesional de Música. El procedimiento para el cálculo de la calificación final de la prueba de acceso de las personas aspirantes que hayan finalizado las enseñanzas profesionales de música reguladas por el Decreto 364/2007, de 2 de octubre, por el que se establece la ordenación y el currículo de las enseñanzas profesionales de música en la Comunidad Autónoma de Canarias, será el que se describe a continuación:
+5. Cálculo de la calificación final de la prueba para personas aspirantes con el Título Profesional de Música. El procedimiento para el cálculo de la calificación final de la prueba de acceso de las personas aspirantes que hayan finalizado las enseñanzas profesionales de música reguladas por el [Decreto 364/2007](./D364_2007_ordenacion_curriculo_ensenanzas_profesionales_musica_canarias.md), de 2 de octubre, por el que se establece la ordenación y el currículo de las enseñanzas profesionales de música en la Comunidad Autónoma de Canarias, será el que se describe a continuación:
 
 1. Quienes ostenten este título podrán presentar ante el CSMC la correspondiente certificación, en la que deberá constar la nota media del expediente académico de las enseñanzas profesionales de música cursadas, de conformidad con lo establecido en el Real Decreto 1593/2009, de 18 de diciembre, por el que se modifican el Real Decreto 1577/2006, de 22 de diciembre, el Real Decreto 85/2007, de 26 de enero, y el Real Decreto 1467/2007, de 2 de noviembre, en lo relativo al cálculo de la nota media de los estudiantes de las enseñanzas profesionales de música y danza (BOE nº 15, de 18 de enero) y en el artículo 23 de la Orden de 17 de abril de 2009, por la que se regula la evaluación, promoción y permanencia del alumnado que cursa enseñanzas profesionales de música y se establecen los requisitos para la obtención del
 título profesional de música (BOC nº 83, de 4 de mayo).
@@ -761,48 +721,43 @@ A las 08.30 horas, presentación para la realización del 1º ejercicio de la pr
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamento de**: [**Resolucion BOC 111**](../05_alumnado_y_servicios_escolares/R5_2_2026_dgacesc_convoca_procedimiento_admision_alumnado_centros.md)
-- **Fundamento de**: [**Resolucion BOC 66**](./R2_6_2011_corrigen_errores_materiales_resolucion_dicta_instrucciones.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **Decreto BOC 212/1991**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **BOE-A-1999-23750**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamento de**: **Resolucion BOC 111**
+- **Fundamento de**: **Resolucion BOC 66**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
-- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **LO2_2006 Ley Organica de Educacion**
+- **BOE-A-1999-23750**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
+- **Decreto BOC 212/1991**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 54, Art. 55, Art. 56, Art. 57, Art. 69, Art. 12, Art. 5, Art. 21, D. Final primera)
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 54, Art. 55, Art. 56, Art. 57, Art. 69, Art. 12, Art. 5, Art. 21, D. Final primera)
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 54, Art. 55, Art. 56, Art. 57, Art. 69, Art. 12, Art. 5, Art. 21, D. Final primera)
-- **Modifica**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) (Art. 4, Art. 12, Art. 19, Art. 114, Art. 115)
-- **Modifica**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 4, Art. 12, Art. 19, Art. 114, Art. 115)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 54) desde *(Capítulo I)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 54) desde *(Capítulo I)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 54) desde *(Capítulo I)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 69) desde *(Capítulo I)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 69) desde *(Capítulo I)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 69) desde *(Capítulo I)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 5) desde *(Capítulo I)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 5) desde *(Capítulo I)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 5) desde *(Capítulo I)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 5) desde *(Capítulo II. Prueba de acceso para las personas aspirantes SIN requisitos académicos.)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 5) desde *(Capítulo II. Prueba de acceso para las personas aspirantes SIN requisitos académicos.)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 5) desde *(Capítulo II. Prueba de acceso para las personas aspirantes SIN requisitos académicos.)*
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Modifica**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- **Modifica**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
 - **Fundamentado en**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - **Fundamentado en**: [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
@@ -812,7 +767,18 @@ A las 08.30 horas, presentación para la realización del 1º ejercicio de la pr
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - **Fundamento de**: [**Resolucion BOC 111**](../05_alumnado_y_servicios_escolares/R5_2_2026_dgacesc_convoca_procedimiento_admision_alumnado_centros.md)
 - **Fundamento de**: [**Resolucion BOC 66**](./R2_6_2011_corrigen_errores_materiales_resolucion_dicta_instrucciones.md)
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 5) desde *(Capítulo III. PRUEBA ESPECÍFICA DE ACCESO A LAS ENSEÑANZAS ARTÍSTICAS SUPERIORES DE GRADO Decimonovena.- Perfil de las personas aspirantes.)*
-- **Cita a**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 5) desde *(Capítulo III. PRUEBA ESPECÍFICA DE ACCESO A LAS ENSEÑANZAS ARTÍSTICAS SUPERIORES DE GRADO Decimonovena.- Perfil de las personas aspirantes.)*
-- **Cita a**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 5) desde *(Capítulo III. PRUEBA ESPECÍFICA DE ACCESO A LAS ENSEÑANZAS ARTÍSTICAS SUPERIORES DE GRADO Decimonovena.- Perfil de las personas aspirantes.)*
-- **Cita a**: [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md) desde *(Capítulo V. PROTECCIÓN DE DATOS PERSONALES Trigésimo segunda.- Protección de datos personales.)*
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- **Articulos**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+
+### Fundamentos de Derecho
+- [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**D364/2007**](./D364_2007_ordenacion_curriculo_ensenanzas_profesionales_musica_canarias.md)
+

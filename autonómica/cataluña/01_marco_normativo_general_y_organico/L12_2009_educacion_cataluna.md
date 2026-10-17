@@ -24,8 +24,10 @@ tags:
 - sistema educativo
 - organización escolar
 - lec
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-2024-11613
 ---
-
 ## Preámbulo
 
 Ley 12/2009, de 10 de julio, de educación de Cataluña.
@@ -2720,7 +2722,7 @@ f) Las bases generales de la política de becas y de ayudas al estudio.
 
 10. El Consejo Escolar de Cataluña, en razón de la materia tratada en una sesión, puede solicitar que comparezcan, con voz y sin voto, representantes de entidades cuya actuación incida en los centros educativos.
 
-Se modifica el apartado 6 por la disposición final 3.1 de la Ley 1/2024, de 3 de enero. Ref. BOE-A-2024-1310
+Se modifica el apartado 6 por la disposición final 3.1 de la [Ley 1/2024](../../../estatal/03_ordenacion_curricular_y_ensenanzas/L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md), de 3 de enero. Ref. BOE-A-2024-1310
 
 Última actualización, publicada el 04/01/2024, en vigor a partir del 24/01/2024.
 
@@ -3418,7 +3420,7 @@ Texto añadido, publicado el 17/03/2023, en vigor a partir del 18/03/2023.
 
 Todas las referencias que se realicen al Consejo Escolar de Cataluña deben entenderse realizadas al Consejo de Educación de Cataluña.
 
-Se añade por la disposición final 3.2 de la Ley 1/2024, de 3 de enero. Ref. BOE-A-2024-1310
+Se añade por la disposición final 3.2 de la [Ley 1/2024](../../../estatal/03_ordenacion_curricular_y_ensenanzas/L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md), de 3 de enero. Ref. BOE-A-2024-1310
 
 Texto añadido, publicado el 04/01/2024, en vigor a partir del 24/01/2024.
 
@@ -3426,7 +3428,7 @@ Texto añadido, publicado el 04/01/2024, en vigor a partir del 24/01/2024.
 
 (Derogada)
 
-Se deroga por la disposición derogatoria de la Ley 1/2024, de 3 de enero. Ref. BOE-A-2024-1310
+Se deroga por la disposición derogatoria de la [Ley 1/2024](../../../estatal/03_ordenacion_curricular_y_ensenanzas/L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md), de 3 de enero. Ref. BOE-A-2024-1310
 
 Última actualización, publicada el 04/01/2024, en vigor a partir del 24/01/2024.
 
@@ -3537,3 +3539,11 @@ La presente ley entra en vigor al día siguiente de su publicación en el Diari 
 Por tanto, ordeno que todos los ciudadanos a los que sea de aplicación esta Ley cooperen en su cumplimiento y que los tribunales y autoridades a los que corresponda la hagan cumplir.
 
 Palacio de la Generalidad, 10 de julio de 2009.–El Presidente de la Generalidad de Cataluña, José Montilla i Aguilera.–El Consejero de Educación, Ernest Maragall i Mira.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-2024-11613**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md)
+

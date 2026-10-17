@@ -1,10 +1,9 @@
 ---
 id: norm-mad-d106-2018-ordenacion-ensenanzas-idiomas-regimen-especial-madrid
 codigo_sintetizado: D106 2018 Ordenacion Ensenanzas Idiomas Regimen Especial Madrid
-titulo: Implantación enseñanzas– Decreto 106/2018, de 19 de junio, del Consejo de
-  Gobierno, por el que se ordenan las enseñanzas de idiomas de régimen especial y
-  se establecen los currículos de los niveles básico, intermedio y avanzado en la
-  Comunidad de Madrid
+titulo: Decreto 106/2018, de 19 de junio, del Consejo de Gobierno, por el que se ordenan
+  las enseñanzas de idiomas de régimen especial y se establecen los currículos de
+  los niveles básico, intermedio y avanzado en la Comunidad de Madrid
 jurisdiccion: Madrid
 ambito: Autonómico
 organo_emisor: CONSEJERÍA DE EDUCACIÓN E INVESTIGACIÓN
@@ -26,17 +25,17 @@ tags:
 - curriculo_eoi
 - madrid
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-l12-1999-creacion-consejo-escolar-comunidad-madrid
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2016-3229
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-rd-1041-2017
 - norma_id: norm-es-2010-12201
+relaciones: {}
 ---
-# Implantación enseñanzas– Decreto 106/2018, de 19 de junio, del Consejo de Gobierno, por el que se ordenan las enseñanzas de idiomas de régimen especial y se establecen los currículos de los niveles básico, intermedio y avanzado en la Comunidad de Madrid
+# Decreto 106/2018, de 19 de junio, del Consejo de Gobierno, por el que se ordenan las enseñanzas de idiomas de régimen especial y se establecen los currículos de los niveles básico, intermedio y avanzado en la Comunidad de Madrid
 
 ## Preámbulo
 
@@ -46,10 +45,10 @@ Consejería de Educación e Investigación
 DECRETO 106/2018, de 19 de junio, del Consejo de Gobierno, por el que se or-
 denan las enseñanzas de idiomas de régimen especial y se establecen los currícu-
 los de los niveles básico, intermedio y avanzado en la Comunidad de Madrid.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, ha visto modificados algunos
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, ha visto modificados algunos
 aspectos de las Enseñanzas de Idiomas de régimen especial como resultado de la publica-
-ción de la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la mejora de la calidad educativa.
-En su artículo 59.1, la citada [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, establece que las En-
+ción de la Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa.
+En su artículo 59.1, la citada [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, establece que las En-
 señanzas de idiomas tienen por objeto capacitar al alumnado para el uso adecuado de los
 diferentes idiomas fuera de las etapas ordinarias del sistema educativo, que se organizan en
 los niveles: básico, intermedio y avanzado. Estos niveles se corresponden, respectivamen-
@@ -76,7 +75,7 @@ La Comunidad de Madrid propone una distribución y duración de cursos por nivel
 que atienda al grado de dificultad en el aprendizaje de los distintos idiomas, según sea la
 proximidad lingüística de las lenguas y a la exposición de los interesados a las mismas.
 Los centros que imparten estas enseñanzas, en el uso de la autonomía que les confiere
-la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, en sus artículos 6.bis.5 y 120, desa-
+la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en sus artículos 6.bis.5 y 120, desa-
 rrollarán y complementarán el currículo establecido en este decreto.
 Con esta norma, la Comunidad de Madrid regula las enseñanzas de idiomas con la in-
 tención de que, dado que forman parte de lo que se denomina “aprendizaje a lo largo de toda
@@ -93,7 +92,7 @@ las enseñanzas de las Escuelas Oficiales de Idiomas de la Comunidad de Madrid; 
 creto 98/2008, de 17 de julio, del Consejo de Gobierno, por el que se establece el currículo
 del nivel avanzado de las enseñanzas de las Escuelas Oficiales de Idiomas de la Comuni-
 dad de Madrid y sus normas de desarrollo.
-Además, en el marco de flexibilidad establecido por la citada [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3
+Además, en el marco de flexibilidad establecido por la citada [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3
 de mayo, y con el fin de permitir a los ciudadanos la transición de la formación al trabajo y
 
 BOCM
@@ -825,7 +824,7 @@ Formación Profesional.
 por el presente decreto
 La incorporación del alumnado procedente de las enseñanzas reguladas por el Real
 Decreto 1629/2006, de 29 de diciembre, por el que se fijan los aspectos básicos del currícu-
-lo de las enseñanzas de idiomas de régimen especial reguladas por la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md),
+lo de las enseñanzas de idiomas de régimen especial reguladas por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
 de 3 de mayo, de Educación, modificado por el Real Decreto 999/2012, de 29 de junio, se
 hará al curso que corresponda, según se indica en el anexo VI.
 
@@ -842,7 +841,7 @@ ciales de Idiomas de la Comunidad de Madrid.
 3.
 Quedan derogadas las Órdenes 3661/2007, de 6 de julio, de la Consejera de Educa-
 ción, por la que se regula para la Comunidad de Madrid la implantación y la organización de
-las enseñanzas de idiomas de régimen especial derivadas de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de
+las enseñanzas de idiomas de régimen especial derivadas de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de
 mayo, de Educación; 1798/2008, de 7 de abril, de la Consejería de Educación, por la que se
 regula para la Comunidad de Madrid la evaluación en las Enseñanzas de Idiomas de Régimen
 Especial; 2318/2008, de 29 de abril, por la que se regula para la Comunidad de Madrid la prue-
@@ -42418,7 +42417,7 @@ introducción del asunto (en el supuesto de que..., a efectos de, a instancias d
 conformidad con, según lo dispuesto en, etc.), para su desarrollo (ha acordado/resuelto,
 se autoriza/modifica) o para su cierre (Así lo DISPONGO:
 
-#### Artículo . #### Artículo . , para su conocimiento y efectos).
+, para su conocimiento y efectos).
 
 - Convenciones relativas a la puntuación y a la organización de los diferentes tipos de textos
 del nivel: académico, divulgativo, especializado, literario (por ejemplo, textos científico-
@@ -47105,3 +47104,18 @@ Curso de nivel avanzado C1
 Certificado de Nivel C1
 1er curso de nivel avanzado C2
 (03/21.240/18)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**Ley De Creacion Del Consejo Escolar De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L12_1999_creacion_consejo_escolar_comunidad_madrid.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**RD1041_2017 Curriculo Basico de Idiomas de Regimen Especial**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1041_2017_exigencias_minimas_curriculo_basico_idiomas_regimen_especial.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

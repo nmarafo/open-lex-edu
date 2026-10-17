@@ -32,7 +32,7 @@ relaciones:
   - norma_id: norm-es-l-39-2015
   - norma_id: norm-mad-d-29-2013
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-d-52-2021
 - norma_id: norm-mad-l12-1999-creacion-consejo-escolar-comunidad-madrid
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
@@ -40,7 +40,6 @@ fundamentos_derecho:
 - norma_id: norm-mad-d-36-2022
 - norma_id: norm-mad-o-1190-2021
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-rd-95-2022
@@ -57,7 +56,7 @@ ORDEN 460/2023, de 17 de febrero, de la Vicepresidencia, Consejería de Edu-
 cación y Universidades, por la que se regulan aspectos de organización y fun-
 cionamiento, evaluación y autonomía pedagógica en la etapa de Educación In-
 fantil en la Comunidad de Madrid.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, define la Educación Infantil
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, define la Educación Infantil
 como la etapa educativa con identidad propia que atiende a niños desde el nacimiento has-
 ta los seis años de edad. En su artículo 14.1 se ordena la etapa en dos ciclos, el primero com-
 prenderá hasta los tres años de edad y el segundo desde los tres a los seis años.
@@ -550,7 +549,7 @@ establecido en la citada orden.
 La incorporación de este alumnado un año por debajo de su edad cronológica en el
 primer ciclo podrá extinguirse a lo largo de la etapa según el procedimiento establecido en el
 
-#### Artículo 8. de la [Orden 1190/2021](./O1190_2021_regulacion_bilinguismo_centros_concertados_madrid.md), de 29 de abril. De no extinguirse durante la etapa, se extin-
+#### Artículo 8. de la Orden 1190/2021, de 29 de abril. De no extinguirse durante la etapa, se extin-
 
 guirá de oficio en los términos indicados en el mismo artículo, al objeto de que el alumnado
 comience la Educación Primaria en el año natural en el que cumpla 6 años de edad.
@@ -694,7 +693,7 @@ Corresponde a los centros docentes, en virtud de su autonomía pedagógica, deci
 dir los materiales educativos y, en su caso, los libros de texto que hayan de utilizarse en el
 desarrollo de las áreas. Dichos materiales se adaptarán, en todo caso, al currículo dispues-
 to en el [Decreto 36/2022](./D36_2022_ordenacion_curriculo_educacion_infantil_madrid.md), de 8 de junio, de acuerdo con lo establecido en la disposición adi-
-cional cuarta de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+cional cuarta de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 3.
 La planificación y programación de la atención educativa a la que se refiere el ar-
 tículo 8.5 del [Decreto 36/2022](./D36_2022_ordenacion_curriculo_educacion_infantil_madrid.md), de 8 de junio, se incluirá en el proyecto educativo de cada
@@ -752,7 +751,7 @@ de datos personales del alumnado
 La obtención y tratamiento de los datos personales del alumnado y, en particular, los
 contenidos en los documentos oficiales de evaluación, su cesión de unos centros a otros y
 la adopción de medidas que garanticen la seguridad y confidencialidad de dichos datos, es-
-tará a lo dispuesto en la disposición adicional vigesimotercera de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md),
+tará a lo dispuesto en la disposición adicional vigesimotercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
 de 3 de mayo, así como la Ley 3/2018, de 5 de diciembre, de Protección de Datos Persona-
 les y garantía de los derechos digitales y disposiciones normativas que se dicten en su de-
 sarrollo.
@@ -771,7 +770,7 @@ Se deroga la Orden 680/2009, de 19 de febrero, de la Consejería de Educación, 
 que se regulan para la Comunidad de Madrid la evaluación en la Educación Infantil y los
 documentos de aplicación.
 
-#### Disposición FINAL PRIMERA. Modificación de la [Orden 1190/2021](./O1190_2021_regulacion_bilinguismo_centros_concertados_madrid.md), de 29 de abril, de la Consejería de Educación
+#### Disposición FINAL PRIMERA. Modificación de la Orden 1190/2021, de 29 de abril, de la Consejería de Educación
 
 y Juventud, por la que se regula la medida de permanencia de un año más en el primer
 ciclo de la etapa de Educación Infantil en la Comunidad de Madrid
@@ -803,7 +802,7 @@ Objeto y ámbito de aplicación.
 1.
 La presente orden tiene por objeto regular la medida de permanencia de un año
 más en el primer ciclo de la etapa de Educación Infantil, que se extiende de los cero a los
-tres años de edad, de acuerdo con el artículo 14.1 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo,
+tres años de edad, de acuerdo con el artículo 14.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo,
 
 BOCM
 así como la extinción de la medida de permanencia de un año más en la etapa de Educación
@@ -1196,7 +1195,7 @@ VICEPRESIDENCIA,
 CONSEJERÍA DE EDUCACIÓN
 Y UNIVERSIDADES
 
-## Anexo VI. Modificación del Anexo II de la [Orden 1190/2021](./O1190_2021_regulacion_bilinguismo_centros_concertados_madrid.md), de 29 de abril
+## Anexo VI. Modificación del Anexo II de la Orden 1190/2021, de 29 de abril
 
 ## Anexo II. EDUCACIÓN INFANTIL
 
@@ -1247,7 +1246,7 @@ VICEPRESIDENCIA,
 CONSEJERÍA DE EDUCACIÓN
 Y UNIVERSIDADES
 
-## Anexo VII. Modificación del Anexo III de la [Orden 1190/2021](./O1190_2021_regulacion_bilinguismo_centros_concertados_madrid.md), de 29 de abril
+## Anexo VII. Modificación del Anexo III de la Orden 1190/2021, de 29 de abril
 
 ## Anexo III. EDUCACIÓN INFANTIL
 
@@ -1293,7 +1292,7 @@ VICEPRESIDENCIA,
 CONSEJERÍA DE EDUCACIÓN
 Y UNIVERSIDADES
 
-## Anexo VIII. MODIFICACIÓN DEL ANEXO IV DE LA [ORDEN 1190/2021](./O1190_2021_regulacion_bilinguismo_centros_concertados_madrid.md), DE 29 DE ABRIL
+## Anexo VIII. MODIFICACIÓN DEL ANEXO IV DE LA ORDEN 1190/2021, DE 29 DE ABRIL
 
 ## Anexo IV. 1.- Datos del alumno/a
 
@@ -1441,7 +1440,7 @@ VICEPRESIDENCIA,
 CONSEJERÍA DE EDUCACIÓN
 Y UNIVERSIDADES
 
-## Anexo IX. MODIFICACIÓN DEL ANEXO V DE LA [ORDEN 1190/2021](./O1190_2021_regulacion_bilinguismo_centros_concertados_madrid.md), DE 29 DE ABRIL
+## Anexo IX. MODIFICACIÓN DEL ANEXO V DE LA ORDEN 1190/2021, DE 29 DE ABRIL
 
 ## Anexo V. EDUCACIÓN INFANTIL
 
@@ -1484,7 +1483,7 @@ Diligencia por la que se hace constar que el presente Expediente Personal, abier
 1630/2006, de 29 de diciembre (BOE del 4 de enero de 2007), del [Decreto 17/2008](./D17_2008_desarrollo_ensenanzas_educacion_infantil_madrid.md), de 6 de marzo (BOCM de 12
 de marzo de 2008) y de la Orden ORDEN 680/2009, de 19 de febrero QUEDA CERRADO por la entrada en vigor
 de la nueva ordenación académica de acuerdo con la Ley Orgánica 3/2020, de 29 de diciembre, por la que se
-modifica la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación (BOE del 30 de diciembre de 2020)y su normativa de
+modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (BOE del 30 de diciembre de 2020)y su normativa de
 desarrollo.
 ____ de___________________ de 20 ____
 VºBº El/La Director/a
@@ -1523,3 +1522,28 @@ El/La secretario/a
 
 
 (03/3.025/23)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Fundamentado en**: [**D29_2013 Libertad Eleccion Centro Escolar Madrid**](../05_alumnado_y_servicios_escolares/D29_2013_libertad_eleccion_centro_escolar_madrid.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D52_2021 Procedimiento Elaboracion Disposiciones Normativas en Madrid**](../01_marco_normativo_general_y_organico/D52_2021_procedimiento_elaboracion_disposiciones_normativas_madrid.md)
+- [**Ley De Creacion Del Consejo Escolar De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L12_1999_creacion_consejo_escolar_comunidad_madrid.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [**Desarrollo De Las Ensenanzas De La Educacion Infantil En Madrid**](./D17_2008_desarrollo_ensenanzas_educacion_infantil_madrid.md)
+- [**D36_2022 Ordenacion y Curriculo Educacion Infantil Madrid**](./D36_2022_ordenacion_curriculo_educacion_infantil_madrid.md)
+- [**O1190_2021 Bilinguismo Centros Concertados Madrid**](./O1190_2021_regulacion_bilinguismo_centros_concertados_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**RD95_2022 Ensenanzas Minimas de Educacion Infantil**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

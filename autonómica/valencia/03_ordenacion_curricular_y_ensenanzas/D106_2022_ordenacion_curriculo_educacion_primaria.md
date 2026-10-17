@@ -23,18 +23,18 @@ tags:
 - currículo
 - LOMLOE
 - Educación Primaria
-relaciones:
-  desarrolla:
-  - norma_id: norm-es-lo2-2006
-    titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-    descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos
-      de la etapa
+relaciones: {}
 fundamentos_derecho:
-- norma_id: norm-es-lo2-2006
-  titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-  descripcion: Marco orgánico estatal de las enseñanzas mínimas
+- norma_id: norm-es-2010-11426
+- norma_id: norm-es-2014-2222
+- norma_id: norm-es-2021-18812
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-1-2004
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-es-lo-8-2021
+- norma_id: norm-es-rd-157-2022
 ---
-
 # Decreto 106/2022, de 5 de agosto, del Consell, de ordenación y currículo de la etapa de Educación Primaria
 
 Norma afectada por LE0000740835_20220811 DOCV 3 Noviembre. Corrección de errores D 106/2022 de 5 Ago. CA Valenciana (ordenación y currículo de la etapa de Educación Primaria)
@@ -47,7 +47,7 @@ D. 106/2022, 5 agosto rectificado por CORRECCION DE ERRORES  («D.O.C.V.» 3 nov
 
 El artículo 53.1 del Estatuto de Autonomía de la Comunitat Valenciana dispone que es competencia exclusiva de la Generalitat la regulación y administración de la enseñanza en toda su extensión, niveles y grados, modalidades y especialidades, sin perjuicio de lo que dispone el artículo 27 de la Constitución y las leyes orgánicas que, conforme al apartado 1 del artículo 81 de aquella, lo desarrollan, de las facultades que atribuye al Estado el número 30 del apartado 1 del artículo 149 de la Constitución Española , para dictar normativa básica en materia de educación.
 
-La Ley orgánica 3/2020, de 29 de diciembre , por la que se modifica la Ley orgánica 2/2006, de 3 de mayo, de educación , introduce en la redacción anterior de la norma cambios importantes, muchos de estos derivados, tal como indica la misma ley en su exposición de motivos, de la conveniencia de revisar las medidas previstas en el texto original a fin de adaptar el sistema educativo a los retos y desafíos del siglo XXI de acuerdo con los objetivos fijados por la Unión Europea y la UNESCO para la década 2020-2030.
+La Ley orgánica 3/2020, de 29 de diciembre , por la que se modifica la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación , introduce en la redacción anterior de la norma cambios importantes, muchos de estos derivados, tal como indica la misma ley en su exposición de motivos, de la conveniencia de revisar las medidas previstas en el texto original a fin de adaptar el sistema educativo a los retos y desafíos del siglo XXI de acuerdo con los objetivos fijados por la Unión Europea y la UNESCO para la década 2020-2030.
 
 Esta ley define el currículo en el artículo 6, apartado 1, como “el conjunto de objetivos, competencias, contenidos, métodos pedagógicos y criterios de evaluación de cada una de las enseñanzas reguladas en la presente ley». Y en el apartado 2 de aquel se especifica cual es el objetivo: “El currículo irá orientado a facilitar el desarrollo educativo de los alumnos y las alumnas, garantizando su formación integral, contribuyendo al pleno desarrollo de su personalidad y preparándolos para el ejercicio pleno de los derechos humanos, de una ciudadanía activa y democrática en la sociedad actual. En ningún caso podrá suponer una barrera que genere abandono escolar o impida el acceso y disfrute del derecho a la educación».
 
@@ -59,17 +59,17 @@ Finalmente, el artículo 6 bis, respecto al reparto de competencias, en el apart
 
 Así pues, las administraciones educativas, de acuerdo con el artículo 6.5, “serán las responsables de establecer el currículo correspondiente para su ámbito territorial, del cual formarán parte los aspectos básicos mencionados anteriormente. Finalmente, corresponderá a los propios centros desarrollar y completar, en su caso, el currículo de las diferentes etapas y ciclos en uso de su autonomía, tal como se recoge en la misma ley, en el capítulo II del título V».
 
-En consecuencia, se ha publicado el Real decreto 157/2022, de 1 de marzo , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria, que define, entre otros aspectos, los objetivos, fines y principios generales y pedagógicos del conjunto de la etapa, así como las competencias clave y el perfil de salida del alumnado al final de la enseñanza bàsica.
+En consecuencia, se ha publicado el [Real decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria, que define, entre otros aspectos, los objetivos, fines y principios generales y pedagógicos del conjunto de la etapa, así como las competencias clave y el perfil de salida del alumnado al final de la enseñanza bàsica.
 
-Este Real decreto 157/2022 recoge para cada área las competencias específicas previstas para la etapa, así como los criterios de evaluación y los saberes básicos establecidos para cada ciclo en cada una de las áreas y ha derogado el anterior Real decreto 126/2014, de 28 de febrero , por el que se establece el currículo básico de la Educación Primaria. También ha derogado el capítulo II del Real decreto 984/2021, de 16 de noviembre , por el que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional, aunque se reconoce su aplicación en los cursos segundo, cuarto y sexto del curso académico 2022-2023 en la disposición transitoria segunda.
+Este [Real decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md) recoge para cada área las competencias específicas previstas para la etapa, así como los criterios de evaluación y los saberes básicos establecidos para cada ciclo en cada una de las áreas y ha derogado el anterior [Real decreto 126/2014](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD126_2014_establece_curriculo_basico_educacion_primaria.md), de 28 de febrero , por el que se establece el currículo básico de la Educación Primaria. También ha derogado el capítulo II del [Real decreto 984/2021](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md), de 16 de noviembre , por el que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional, aunque se reconoce su aplicación en los cursos segundo, cuarto y sexto del curso académico 2022-2023 en la disposición transitoria segunda.
 
 El Real decreto reconoce en el preámbulo que los cambios introducidos por la Ley orgánica 3/2020 han sido significativos para la ordenación y la organización de las enseñanzas en la Educación Primaria. Así, se han recuperado los tres ciclos anteriormente existentes, reordenando las áreas a fin de favorecer el desarrollo de las competencias del alumnado, y permitiendo su organización en ámbitos. En el tercer ciclo se ha añadido, además, un área de Educación en Valores Cívicos y Éticos. Por otro lado, se ha establecido que la evaluación durante la etapa se basará en el grado de desarrollo de las competencias previstas. Y también que cada alumno y alumna dispondrá, al finalizar la etapa, de un informe sobre su evolución y las competencias desarrolladas, según dispongan las administraciones educativas, a fin de garantizar una transición con las mayores garantías en la etapa de Educación Secundaria Obligatoria.
 
-Además, el Real decreto 157/2022, en la disposición final primera , establece su carácter básico, a excepción del anexo III sobre las situaciones de aprendizaje, que carece del carácter de normativa básica.
+Además, el [Real decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), en la disposición final primera , establece su carácter básico, a excepción del anexo III sobre las situaciones de aprendizaje, que carece del carácter de normativa básica.
 
 La disposición final tercera determina que este decreto se implantará para los cursos primero, tercero y quinto en el curso escolar 2022-2023, y para los cursos segundo, cuarto y sexto en el curso 2023-2024.
 
-Es procedente ahora determinar el currículo correspondiente al ámbito autonómico relativo a la etapa de Educación Primaria, para dar respuesta a los retos y a las circunstancias actuales del sistema educativo, completando así el marco legal establecido por el Real decreto 157/2022 y reflejando en el articulado todos los aspectos básicos de este real decreto.
+Es procedente ahora determinar el currículo correspondiente al ámbito autonómico relativo a la etapa de Educación Primaria, para dar respuesta a los retos y a las circunstancias actuales del sistema educativo, completando así el marco legal establecido por el [Real decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md) y reflejando en el articulado todos los aspectos básicos de este real decreto.
 
 La Ley 4/1983, de 23 de noviembre , de la Generalitat, de uso y enseñanza del valenciano, establece como objetivo específico proteger la recuperación del valenciano, lengua propia de la Comunitat Valenciana, y garantizar su uso normal y oficial. En el ámbito de la enseñanza, el artículo 19 determina que el alumnado, al acabar la escolarización, tiene que estar capacitado para utilizar, oralmente y por escrito, el valenciano en igualdad con el castellano.
 
@@ -79,7 +79,7 @@ La Ley 4/2018, de 21 de febrero, de la Generalitat, por la que se regula y promu
 
 Además, establece un programa plurilingüe único para todo el alumnado y para todo el territorio valenciano, que tiene como objetivos garantizar al alumnado el logro de una competencia plurilingüe, así como la igualdad de oportunidades del alumnado valenciano y su integración en el sistema educativo y en la sociedad valenciana, y garantizar la normalización del uso social e institucional del valenciano dentro del sistema educativo. En cuanto a la competencia plurilingüe, implica el dominio oral y escrito de las dos lenguas oficiales, el dominio funcional de una o más lenguas extranjeras y el contacto enriquecedor con lenguas y culturas no curriculares, pero propias de una parte del alumnado; así como el interés y la curiosidad por las lenguas, el conocimiento sobre cómo son y cómo funcionan y los procedimientos para la construcción de estos conocimientos a partir de la observación, la manipulación y la comparación de las diferentes lenguas presentes en el aula, y desde una perspectiva crítica sobre cómo se usan.
 
-Este decreto recoge los avances y las principales actuaciones aprobadas recientemente por la siguiente normativa: la Ley orgánica 8/2021, de 4 de junio , de protección integral a la infancia y la adolescencia ante la violencia, y la Ley 26/2018, de 21 de diciembre , de la Generalitat, de derechos y garantías de la infancia y adolescencia.
+Este decreto recoge los avances y las principales actuaciones aprobadas recientemente por la siguiente normativa: la [Ley orgánica 8/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md), de 4 de junio , de protección integral a la infancia y la adolescencia ante la violencia, y la Ley 26/2018, de 21 de diciembre , de la Generalitat, de derechos y garantías de la infancia y adolescencia.
 
 ### II.
 
@@ -113,9 +113,9 @@ El título I está dedicado a las disposiciones comunes en un capítulo único. 
 
 ### IV
 
-Este decreto se adecúa a los principios de buena regulación previstos en el artículo 129 de la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas .
+Este decreto se adecúa a los principios de buena regulación previstos en el artículo 129 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas .
 
-En cuanto a los principios de necesidad y eficacia, se trata de una norma necesaria para la regulación de las enseñanzas de Educación Primaria de manera detallada y se adecúa al objetivo de desplegar la normativa básica conforme a la nueva redacción de la Ley orgánica 2/2006, de 3 de mayo , después de las modificaciones introducidas por la Ley orgánica 3/2020, de 29 de diciembre , y el Real decreto 157/2022, de 1 de marzo , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria.
+En cuanto a los principios de necesidad y eficacia, se trata de una norma necesaria para la regulación de las enseñanzas de Educación Primaria de manera detallada y se adecúa al objetivo de desplegar la normativa básica conforme a la nueva redacción de la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , después de las modificaciones introducidas por la Ley orgánica 3/2020, de 29 de diciembre , y el [Real decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria.
 
 Todo lo anterior aconseja que la norma autonómica de desarrollo no dé lugar a una simple revisión parcial de los decretos vigentes que regulan los contenidos educativos de la Educación Primaria, sino a la aprobación de un nuevo decreto que derogue y sustituya el anterior.
 
@@ -131,7 +131,7 @@ Cumple también con el principio de transparencia, ya que identifica claramente 
 
 ### V
 
-Corresponde al Consell, en uso de sus competencias, establecer los elementos del currículo que la normativa básica indica y concretar los aspectos de la ordenación académica que le corresponden de acuerdo con la distribución competencial recogida en el artículo 6.5 y en la disposición final sexta de la Ley orgánica 3/2020, de 29 de diciembre , por la que se modifica la Ley orgánica 2/2006, de 3 de mayo, de educación .
+Corresponde al Consell, en uso de sus competencias, establecer los elementos del currículo que la normativa básica indica y concretar los aspectos de la ordenación académica que le corresponden de acuerdo con la distribución competencial recogida en el artículo 6.5 y en la disposición final sexta de la Ley orgánica 3/2020, de 29 de diciembre , por la que se modifica la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación .
 
 En consecuencia, de acuerdo con lo dispuesto en el artículo 28.c de la Ley 5/1983, de 30 de diciembre , del Consell, previo informe del Consell Escolar de la Comunitat Valenciana, conforme con el Consell Jurídic Consultiu de la Comunitat Valenciana, a propuesta de la consellera de Educación, Cultura y Deporte, previa deliberación del Consell, en la reunión de 5 de agosto
 
@@ -147,7 +147,7 @@ DECRETO
 
 Este decreto tiene por objeto el desarrollo del currículo de la etapa de Educación Primaria, así como establecer los aspectos de la ordenación general y la evaluación de esta de acuerdo con lo que disponen los artículos 6.3 y 6.5 de la
 
-Ley orgánica 2/2006, de 3 de mayo, de educación
+[Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 
 , modificada por la
 
@@ -155,7 +155,7 @@ Ley orgánica 3/2020, de 29 de diciembre
 
 , y el
 
-Real decreto 157/2022, de 1 de marzo
+[Real decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 
 , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria.
 
@@ -163,7 +163,7 @@ Real decreto 157/2022, de 1 de marzo
 
 Este decreto se aplicará los centros educativos públicos y privados de la Comunitat Valenciana autorizados para impartir las enseñanzas de Educación Primaria reguladas en la
 
-Ley orgánica 2/2006, de 3 de mayo
+[Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 .
 
@@ -171,7 +171,7 @@ Ley orgánica 2/2006, de 3 de mayo
 
 Para la aplicación de este decreto es necesario definir los conceptos siguientes de acuerdo con lo que establece el
 
-artículo 2 del Real decreto 157/2022, de 1 de marzo
+artículo 2 del [Real decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 
 , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria:
 
@@ -211,7 +211,7 @@ Línea pedagógica de centro: es el conjunto de estrategias, procedimientos, té
 
 De acuerdo con lo que establece el
 
-artículo 3 del Real decreto 157/2022
+artículo 3 del [Real decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
 
 :
 
@@ -227,7 +227,7 @@ La Educación Primaria comprende tres ciclos de dos niveles académicos cada uno
 
 De acuerdo con lo que establece el
 
-artículo 4 del Real decreto 157/2022
+artículo 4 del [Real decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
 
 .
 
@@ -273,7 +273,7 @@ En el proceso de aprendizaje resulta fundamental la adquisición de hábitos de 
 
 De acuerdo con lo que establece el
 
-artículo 6 del Real decreto 157/2022
+artículo 6 del [Real decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
 
 .
 
@@ -337,7 +337,7 @@ En el proceso de aprendizaje de la lengua extranjera, las lenguas oficiales se u
 
 De acuerdo con lo que establece el
 
-artículo 7 del Real decreto 157/2022
+artículo 7 del [Real decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
 
 .
 
@@ -419,7 +419,7 @@ Promover actitudes de respeto entre todos los miembros de la comunidad educativa
 
 De acuerdo con lo que establece el
 
-artículo 11 del Real decreto 157/2022
+artículo 11 del [Real decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
 
 .
 
@@ -431,7 +431,7 @@ El currículo de la Educación Primaria incluye los siguientes elementos: los ob
 
 En este decreto se establece el currículo de Educación Primaria en nuestro ámbito autonómico, según lo dispuesto en el
 
-Real decreto 157/2022
+[Real decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
 
 , que incluye las enseñanzas mínimas que se determinan. Los centros educativos, en uso de la autonomía con la que cuentan, tienen que desarrollar y completar el currículo de la Educación Primaria establecido por este decreto, una concreción que tiene que formar parte del proyecto educativo.
 
@@ -651,7 +651,7 @@ Se garantizará la presencia de las lenguas familiares no curriculares en el iti
 
 De acuerdo con lo que establece el
 
-artículo 21 del Real decreto 157/2022
+artículo 21 del [Real decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
 
 .
 
@@ -663,11 +663,11 @@ Los centros educativos tienen que ajustar la práctica docente a los elementos c
 
 La conselleria competente en materia de educación facilitará a los centros el ejercicio de su autonomía pedagógica, de organización y de gestión, en los términos recogidos en la
 
-Ley orgánica 2/2006, de 3 de mayo
+[Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , y en el
 
-Real decreto 157/2022, de 1 de marzo
+[Real decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 
 .
 
@@ -691,7 +691,7 @@ Los centros promoverán compromisos educativos con las familias o los tutores o 
 
 De acuerdo con lo que establece el
 
-artículo 12 del Real decreto 157/2022
+artículo 12 del [Real decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
 
 .
 
@@ -699,7 +699,7 @@ artículo 12 del Real decreto 157/2022
 
 En el anexo IV de este decreto se establece, para cada uno de los ciclos de la etapa y para las diferentes áreas de la Educación Primaria, el horario escolar de acuerdo con lo que determina el
 
-Real decreto 157/2022
+[Real decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
 
 para las enseñanzas mínimas.
 
@@ -1017,7 +1017,7 @@ que estén libres de estereotipos sexistas o discriminatorios.
 
 Corresponde a los centros educativos, en el marco de su autonomía pedagógica, elegir los materiales curriculares, siempre que se adapten al rigor científico adecuado a la edad del alumnado y al currículo establecido por la conselleria competente en materia de educación. Los materiales tienen que reflejar y fomentar el respeto a los principios, valores, libertades, derechos y deberes constitucionales y estatutarios, así como a los principios y valores recogidos en la
 
-Ley orgánica 1/2004, de 28 de diciembre, de medidas de protección integral contra la violencia de género
+[Ley orgánica 1/2004](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre, de medidas de protección integral contra la violencia de género
 
 , a los que tiene que ajustarse toda la actividad educativa.
 
@@ -1225,7 +1225,7 @@ El tutor o tutora tiene que coordinar y presidir las sesiones de evaluación de 
 
 En el cuarto curso de Educación Primaria, todos los centros tienen que realizar una evaluación diagnóstica, que tendrá carácter formativo e interno. La finalidad de esta evaluación será con carácter diagnóstico y se comprobará al menos el grado de dominio de la competencia en comunicación lingüística y de la competencia matemática. Esta evaluación, de carácter censal, tendrá como marco de referencia lo establecido de acuerdo con el
 
-artículo 144.1 de la Ley orgánica 2/2006, de 3 de mayo
+artículo 144.1 de la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 .
 
@@ -1249,7 +1249,7 @@ Estas evaluaciones deben tener en cuenta al alumnado con necesidades educativas 
 
 Respecto a la evaluación general del sistema educativo en el último curso de educación primaria, se llevará a cabo, con carácter muestral y plurianual, una evaluación de las competencias adquiridas por el alumnado. Esta evaluación debe tener carácter informativo, formativo y orientador para los centros e informativo para el alumnado, sus familias y para el conjunto de la comunidad educativa. Esta evaluación debe tener como marco de referencia lo establecido de acuerdo con el
 
-artículo 143 de la Ley orgánica 2/2006, de 3 de mayo
+artículo 143 de la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 .
 
@@ -1313,7 +1313,7 @@ Los documentos oficiales de evaluación tienen que mencionar este decreto y las 
 
 De acuerdo con lo que dispone el
 
-artículo 15.3 de Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas
+artículo 15.3 de [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas
 
 , la Administración pública instructora tendrá que traducir al castellano los documentos, expedientes o partes de los mismos que tengan que surtir efecto fuera del territorio de la comunidad autónoma y los documentos dirigidos a los interesados que así lo solicitan expresamente. Si tuvieran que surtir efecto en el territorio de una comunidad autónoma donde sea cooficial esa misma lengua diferente del castellano, no será precisa su traducción.
 
@@ -1325,7 +1325,7 @@ Los centros educativos tienen que garantizar la confidencialidad de los datos de
 
 De acuerdo con lo que establece el
 
-artículo 26 del Real decreto 157/2022
+artículo 26 del [Real decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
 
 .
 
@@ -1357,7 +1357,7 @@ A partir de los datos consignados en las actas, se elaborará un informe de los 
 
 De acuerdo con lo que establece el
 
-artículo 27 del Real decreto 157/2022
+artículo 27 del [Real decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
 
 .
 
@@ -1487,7 +1487,7 @@ Se tienen que establecer los procedimientos oportunos para garantizar la autenti
 
 En lo referente a la obtención de los datos personales del alumnado, a la cesión de estos de unos centros a otros y a la seguridad y confidencialidad de estos, se seguirá la legislación vigente en materia de protección de datos de carácter personal y, en todo caso, lo que establece la
 
-disposición adicional vigesimotercera de la Ley orgánica 2/2006, de 3 de mayo
+disposición adicional vigesimotercera de la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 .
 
@@ -1495,11 +1495,11 @@ disposición adicional vigesimotercera de la Ley orgánica 2/2006, de 3 de mayo
 
 Los documentos oficiales de evaluación y los procedimientos de validación descritos en los apartados anteriores podrán ser sustituidos por sus equivalentes realizados por medios electrónicos, informáticos o telemáticos, siempre que queden garantizadas la autenticidad, integridad y conservación, y se cumplan las garantías y los requisitos establecidos por la
 
-Ley orgánica 3/2018, de 5 de diciembre
+[Ley orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre
 
 , de garantía de los derechos digitales; por la
 
-Ley 39/2015, de 1 de octubre
+[Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre
 
 , y por la normativa que las desarrolle.
 
@@ -1573,7 +1573,7 @@ Implicar a la familia en la mejora del proceso de aprendizaje.
 
 Las madres, padres, tutores o tutoras legales tienen que participar y dar apoyo a la evolución del proceso educativo de su hijo, hija, tutelado o tutelada, colaborar en las medidas de apoyo o refuerzo que adopten los centros para facilitar su progreso. Además, deben tener derecho a conocer las decisiones relativas a su evaluación y promoción, así como al acceso a los documentos oficiales de evaluación y a las pruebas y los documentos de las evaluaciones que se realicen a sus hijos, hijas, tutelados o tuteladas, sin perjuicio del respeto a las garantías que establece la
 
-Ley orgánica 3/2018, de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales
+[Ley orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales
 
 , y cualquier otra normativa aplicable en materia de protección de datos de carácter personal.
 
@@ -1619,7 +1619,7 @@ Las madres, padres, tutores y tutoras legales tendrán que conocer las decisione
 
 De acuerdo con lo que se establece en el
 
-artículo 21.7 del Real decreto 157/2022
+artículo 21.7 del [Real decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
 
 , para garantizar la continuidad del proceso de formación y una transición y evolución positivas desde la Educación Infantil hasta la Educación Primaria y desde esta hasta la Educación Secundaria Obligatoria, la conselleria competente en materia de educación y los centros tienen que establecer mecanismos para favorecer la coordinación entre las diferentes etapas.
 
@@ -1685,15 +1685,15 @@ El centro de Educación Primaria tiene que organizar una visita al instituto ads
 
 ## DISPOSICIONES ADICIONALES
 
-Primera Enseñanzas de Religión De acuerdo con lo que establece la disposición adicional primera del Real decreto 157/2022 : 1. Las enseñanzas de Religión se incluirán en la Educación Primaria de acuerdo con lo que establece la disposición adicional segunda de la Ley orgánica 2/2006, de 3 de mayo . 2. La determinación del currículo de la enseñanza de religión católica y de las diferentes confesiones religiosas con las que el Estado ha subscrito acuerdos de cooperación en materia educativa será competencia, respectivamente, de la jerarquía eclesiástica y de las autoridades religiosas correspondientes. 3. Los centros tienen que garantizar que, en el periodo de matrícula, las madres, los padres, las tutoras o los tutores de los alumnos y las alumnas puedan manifestar si quieren cursar o no enseñanza de Religión. 4. Para el alumnado que curse enseñanzas de Religión: a) La evaluación de la enseñanza de la Religión se tiene que realizar en los mismos términos y con los mismos efectos que la de las otras áreas de la Educación Primaria. La evaluación de la enseñanza de las diferentes confesiones religiosas se tiene que ajustar a lo que establecen los acuerdos de cooperación subscritos por el Estado. b) Con el fin de garantizar el principio de igualdad y la libre concurrencia entre todo el alumnado, las calificaciones que se hayan obtenido en la evaluación de las enseñanzas de Religión no se tienen que computar en las convocatorias en las que tengan que entrar en concurrencia los expedientes académicos ni cuando haya que acudir a estos a efectos de admisión de los alumnos y las alumnas para realizar una selección entre los solicitantes. 5. Para el alumnado que no curse enseñanzas de Religión: a) Los centros educativos tienen que disponer las medidas organizativas para que los alumnos y las alumnas cuyas madres, padres, tutoras o tutores no hayan optado por cursar enseñanzas de Religión reciban la atención educativa debida, sin que se establezca ninguna área ni materia con carácter alternativo. b) Esta atención educativa la tienen que planificar y establecer los centros de manera que se dirija al desarrollo de las competencias clave, a través de la realización de proyectos significativos para el alumnado y de la resolución colaborativa de problemas, reforzando la autoestima, la autonomía, la reflexión y la responsabilidad. En todo caso, las actividades propuestas tienen que estar dirigidas a reforzar los aspectos más transversales del currículo, favoreciendo la interdisciplinariedad y la conexión entre los diferentes saberes. c) Las actividades a las que se refiere este apartado en ningún caso tienen que comportar el aprendizaje de contenidos curriculares asociados al conocimiento del hecho religioso ni a cualquier área de la etapa ni tienen que ser calificadas.
+Primera Enseñanzas de Religión De acuerdo con lo que establece la disposición adicional primera del [Real decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md) : 1. Las enseñanzas de Religión se incluirán en la Educación Primaria de acuerdo con lo que establece la disposición adicional segunda de la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo . 2. La determinación del currículo de la enseñanza de religión católica y de las diferentes confesiones religiosas con las que el Estado ha subscrito acuerdos de cooperación en materia educativa será competencia, respectivamente, de la jerarquía eclesiástica y de las autoridades religiosas correspondientes. 3. Los centros tienen que garantizar que, en el periodo de matrícula, las madres, los padres, las tutoras o los tutores de los alumnos y las alumnas puedan manifestar si quieren cursar o no enseñanza de Religión. 4. Para el alumnado que curse enseñanzas de Religión: a) La evaluación de la enseñanza de la Religión se tiene que realizar en los mismos términos y con los mismos efectos que la de las otras áreas de la Educación Primaria. La evaluación de la enseñanza de las diferentes confesiones religiosas se tiene que ajustar a lo que establecen los acuerdos de cooperación subscritos por el Estado. b) Con el fin de garantizar el principio de igualdad y la libre concurrencia entre todo el alumnado, las calificaciones que se hayan obtenido en la evaluación de las enseñanzas de Religión no se tienen que computar en las convocatorias en las que tengan que entrar en concurrencia los expedientes académicos ni cuando haya que acudir a estos a efectos de admisión de los alumnos y las alumnas para realizar una selección entre los solicitantes. 5. Para el alumnado que no curse enseñanzas de Religión: a) Los centros educativos tienen que disponer las medidas organizativas para que los alumnos y las alumnas cuyas madres, padres, tutoras o tutores no hayan optado por cursar enseñanzas de Religión reciban la atención educativa debida, sin que se establezca ninguna área ni materia con carácter alternativo. b) Esta atención educativa la tienen que planificar y establecer los centros de manera que se dirija al desarrollo de las competencias clave, a través de la realización de proyectos significativos para el alumnado y de la resolución colaborativa de problemas, reforzando la autoestima, la autonomía, la reflexión y la responsabilidad. En todo caso, las actividades propuestas tienen que estar dirigidas a reforzar los aspectos más transversales del currículo, favoreciendo la interdisciplinariedad y la conexión entre los diferentes saberes. c) Las actividades a las que se refiere este apartado en ningún caso tienen que comportar el aprendizaje de contenidos curriculares asociados al conocimiento del hecho religioso ni a cualquier área de la etapa ni tienen que ser calificadas.
 
-Segunda Calendario De acuerdo con lo que establece la disposición adicional tercera del Real decreto 157/2022 , la conselleria competente en materia de educación tiene que publicar anualmente el calendario escolar previsto para cada curso académico
+Segunda Calendario De acuerdo con lo que establece la disposición adicional tercera del [Real decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md) , la conselleria competente en materia de educación tiene que publicar anualmente el calendario escolar previsto para cada curso académico
 
 Tercera Incidencia presupuestaria y necesidad de recursos La implementación y el desarrollo posterior de este decreto no pueden tener ninguna incidencia en la dotación de todos y cada uno de los capítulos de gasto asignados a la Conselleria de Educación, Cultura y Deporte, y en todo caso deberán atenderse con los medios personales y materiales que esta tenga asignados.
 
 Cuarta Obligaciones administrativas de los centros de titularidad privada 1. Los centros de titularidad privada que imparten enseñanzas de Educación Primaria, en cuestiones de evaluación y titulación, tendrán que hacer uso de la aplicación Innovación Tecnológica Administrativa para Centros y Alumnado que la conselleria competente en materia de educación pone al alcance de los centros educativos. 2. Así mismo, los centros de titularidad privada están obligados a elaborar los documentos para la gestión de la evaluación que figuran en este decreto, así como a entregar dentro del plazo y en la forma oportuna a los centros públicos a los que se encuentran adscritos la documentación correspondiente sobre evaluación y expedición de títulos.
 
-Quinta Condiciones de formación inicial para el profesorado de los centros privados de Educación Infantil y Educación Primaria para ejercer la función de orientación 1. Para desarrollar la función de orientación educativa en centros privados de la Comunitat Valenciana es necesario acreditar los requisitos establecidos en el artículo 5 del Real decreto 860/2010, de 2 de julio , por el que se regulan las condiciones de formación inicial del profesorado de los centros privados para ejercer la docencia en las enseñanzas de Educación Secundaria Obligatoria o de Bachillerato. 2. Con el fin de regular la formación establecida en el artículo 5.2 del Real decreto 860/2010, de 2 de julio , así como de garantizar la calidad de las enseñanzas de la Educación Infantil y de Educación Primaria, para ejercer funciones de orientación educativa en los centros educativos privados ubicados en el ámbito territorial de la Comunitat Valenciana, se tiene que poseer una licenciatura o un grado y además aportar cualquier máster oficial cuyas enseñanzas estén relacionadas con el alumnado con necesidades educativas especiales derivadas de la diversidad funcional. No obstante, las personas que posean la titulación de grado en Pedagogía o grado en Psicología no deberán aportar la formación de máster oficial establecida en el apartado anterior para ejercer las funciones de orientación educativa en Educación infantil y en Educación Primaria en centros privados
+Quinta Condiciones de formación inicial para el profesorado de los centros privados de Educación Infantil y Educación Primaria para ejercer la función de orientación 1. Para desarrollar la función de orientación educativa en centros privados de la Comunitat Valenciana es necesario acreditar los requisitos establecidos en el artículo 5 del [Real decreto 860/2010](../../../estatal/02_gestion_y_administracion_centros/RD860_2010_regulan_condiciones_formacion_inicial_profesorado_centros.md), de 2 de julio , por el que se regulan las condiciones de formación inicial del profesorado de los centros privados para ejercer la docencia en las enseñanzas de Educación Secundaria Obligatoria o de Bachillerato. 2. Con el fin de regular la formación establecida en el artículo 5.2 del [Real decreto 860/2010](../../../estatal/02_gestion_y_administracion_centros/RD860_2010_regulan_condiciones_formacion_inicial_profesorado_centros.md), de 2 de julio , así como de garantizar la calidad de las enseñanzas de la Educación Infantil y de Educación Primaria, para ejercer funciones de orientación educativa en los centros educativos privados ubicados en el ámbito territorial de la Comunitat Valenciana, se tiene que poseer una licenciatura o un grado y además aportar cualquier máster oficial cuyas enseñanzas estén relacionadas con el alumnado con necesidades educativas especiales derivadas de la diversidad funcional. No obstante, las personas que posean la titulación de grado en Pedagogía o grado en Psicología no deberán aportar la formación de máster oficial establecida en el apartado anterior para ejercer las funciones de orientación educativa en Educación infantil y en Educación Primaria en centros privados
 
 ## DISPOSICIÓN TRANSITORIA
 
@@ -1719,31 +1719,31 @@ ANEXO  III EDUCACIÓ PRIMÀRIA CURRÍCULUM DE LAS ÁREAS DE EDUCACIÓN PRIMARIA 
 
 ANEXO  IV DISTRIBUCIÓN HORARIA EDUCACIÓN PRIMARIA Primer cicle (1r i 2n) / Primer ciclo (1º y 2º) Àrees Áreas Minuts per cicle i setmana Minutos por ciclo y semana Coneixement del Medi Natural, Social i Cultural Conocimiento del Medio Natural, Social y Cultural 315 minuts per cicle / minutos por ciclo Música i Dansa Música y Danza 180 minuts per cicle / minutos por ciclo Educació Plàstica i Visual Educación Plástica y Visual 90 minuts per cicle / minutos por ciclo Educació Física Educación Física 270 minuts per cicle / minutos por ciclo Valencià: Llengua i Literatura Valenciano: Lengua y Literatura 315 minuts per cicle / minutos por ciclo Llengua Castellana i Literatura Lengua Castellana y Literatura 315 minuts per cicle / minutos por ciclo Llengua Estrangera: Anglés Lengua extranjera: Inglés 270 minuts per cicle / minutos por ciclo Matemàtiques Matemáticas 450 minuts per cicle / minutos por ciclo Tutoria Tutoría 90 minuts per cicle / minutos por ciclo Projectes Interdisciplinaris Proyectos interdisciplinarios 270 minuts per cicle / minutos por ciclo Segon cicle (3r i 4t) / Segundo ciclo (3º y 4º) Àrees Áreas Minuts per cicle i setmana Minutos por ciclo y semana Coneixement del Medi Natural, Social i Cultural Conocimiento del Medio Natural, Social y Cultural 315 minuts per cicle / minutos por ciclo Música i Dansa Música y Danza 180 minuts per cicle / minutos por ciclo Educació Plàstica i Visual Educación Plástica y Visual 90 minuts per cicle / minutos por ciclo Educació Física Educación Física 270 minuts per cicle / minutos por ciclo Valencià: Llengua i Literatura Valenciano: Lengua y Literatura 315 minuts per cicle / minutos por ciclo Llengua Castellana i Literatura Lengua Castellana y Literatura 315 minuts per cicle / minutos por ciclo Llengua Estrangera: Anglés Lengua extranjera: Inglés 270 minuts per cicle / minutos por ciclo Matemàtiques Matemáticas 450 minuts per cicle / minutos por ciclo Tutoria Tutoría 90 minuts per cicle / minutos por ciclo Projectes Interdisciplinaris Proyectos interdisciplinarios 270 minuts per cicle / minutos por ciclo Tercer cicle (5é i 6é) / Tercer ciclo (5º y 6º) Àrees Áreas Minuts per cicle i setmana Minutos por ciclo y semana Coneixement del Medi Natural, Social i Cultural Conocimiento del Medio Natural, Social y Cultural 270 minuts per cicle / minutos por ciclo Música i Dansa Música y Danza 180 minuts per cicle / minutos por ciclo Educació Plàstica i Visual Educación Plástica y Visual 90 minuts per cicle / minutos por ciclo Educació Física Educación Física 270 minuts per cicle / minutos por ciclo Educació en Valors Cívics i Ètics Educación en Valores Cívicos y Éticos 135 minuts per cicle / minutos por ciclo Valencià: Llengua i Literatura Valenciano: Lengua y Literatura 315 minuts per cicle / minutos por ciclo Llengua Castellana i Literatura Lengua Castellana y Literatura 315 minuts per cicle / minutos por ciclo Llengua Estrangera: Anglés Lengua extranjera: Inglés 270 minuts per cicle / minutos por ciclo Matemàtiques Matemáticas 360 minuts per cicle / minutos por ciclo Tutoria Tutoría 90 minuts per cicle / minutos por ciclo Projectes Interdisciplinaris Proyectos interdisciplinarios 270 minuts per cicle / minutos por ciclo El alumnado de la Educación Primaria puede optar por cursar enseñanzas de religión con una carga horaria de 135 minutos semanales por ciclo.
 
-ANEXO  V INFORME DE EVALUACIÓN EDUCACIÓN PRIMARIA Real Decreto 157/2022, de 1 de marzo , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria. EDUCACIÓN PRIMARIA CALIFICACIÓN DE LOS APRENDIZAJES Real Decreto 157/2022, de 1 de marzo , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria.
+ANEXO  V INFORME DE EVALUACIÓN EDUCACIÓN PRIMARIA [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria. EDUCACIÓN PRIMARIA CALIFICACIÓN DE LOS APRENDIZAJES [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria.
 
-ANEXO  VI ACTAS DE EVALUACIÓN Real Decreto 157/2022, de 1 de marzo , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria. ACTA DE EVALUACIÓN FINAL DEL PRIMER CURSO EDUCACIÓN PRIMARIA ACTA DE EVALUACIÓN FINAL DEL PRIMER CURSO
+ANEXO  VI ACTAS DE EVALUACIÓN [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria. ACTA DE EVALUACIÓN FINAL DEL PRIMER CURSO EDUCACIÓN PRIMARIA ACTA DE EVALUACIÓN FINAL DEL PRIMER CURSO
 
-ANEXO  VI ACTAS DE EVALUACIÓN Real Decreto 157/2022, de 1 de marzo , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria. ACTA DE EVALUACIÓN FINAL DEL SEGUNDO CURSO EDUCACIÓN PRIMARIA ACTA DE EVALUACIÓN FINAL DEL SEGUNDO CURSO
+ANEXO  VI ACTAS DE EVALUACIÓN [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria. ACTA DE EVALUACIÓN FINAL DEL SEGUNDO CURSO EDUCACIÓN PRIMARIA ACTA DE EVALUACIÓN FINAL DEL SEGUNDO CURSO
 
-ANEXO  VI ACTAS DE EVALUACIÓN Real Decreto 157/2022, de 1 de marzo , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria. ACTA DE EVALUACIÓN FINAL DEL TERCER CURSO EDUCACIÓN PRIMARIA ACTA DE EVALUACIÓN FINAL DEL TERCER CURSO
+ANEXO  VI ACTAS DE EVALUACIÓN [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria. ACTA DE EVALUACIÓN FINAL DEL TERCER CURSO EDUCACIÓN PRIMARIA ACTA DE EVALUACIÓN FINAL DEL TERCER CURSO
 
-ANEXO  VI ACTAS DE EVALUACIÓN Real Decreto 157/2022, de 1 de marzo , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria. ACTA DE EVALUACIÓN FINAL DEL CUARTO CURSO EDUCACIÓN PRIMARIA ACTA DE EVALUACIÓN FINAL DEL CUARTO CURSO
+ANEXO  VI ACTAS DE EVALUACIÓN [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria. ACTA DE EVALUACIÓN FINAL DEL CUARTO CURSO EDUCACIÓN PRIMARIA ACTA DE EVALUACIÓN FINAL DEL CUARTO CURSO
 
-ANEXO  VI ACTAS DE EVALUACIÓN Real Decreto 157/2022, de 1 de marzo , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria. ACTA DE EVALUACIÓN FINAL DEL QUINTO CURSO EDUCACIÓN PRIMARIA ACTA DE EVALUACIÓN FINAL DEL QUINTO CURSO
+ANEXO  VI ACTAS DE EVALUACIÓN [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria. ACTA DE EVALUACIÓN FINAL DEL QUINTO CURSO EDUCACIÓN PRIMARIA ACTA DE EVALUACIÓN FINAL DEL QUINTO CURSO
 
-ANEXO  VI ACTAS DE EVALUACIÓN Real Decreto 157/2022, de 1 de marzo , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria. ACTA DE EVALUACIÓN FINAL DEL SEXTO CURSO EDUCACIÓN PRIMARIA ACTA DE EVALUACIÓN FINAL DEL SEXTO CURSO
+ANEXO  VI ACTAS DE EVALUACIÓN [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria. ACTA DE EVALUACIÓN FINAL DEL SEXTO CURSO EDUCACIÓN PRIMARIA ACTA DE EVALUACIÓN FINAL DEL SEXTO CURSO
 
-ANEXO  VI EDUCACIÓN PRIMARIA Real Decreto 157/2022, de 1 de marzo , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria. INFORME DE LOS RESULTADOS DE LA EVALUACIÓN FINAL DEL ALUMNADO Curso académico: VALORACIÓN GENERAL DE LOS RESULTADOS
+ANEXO  VI EDUCACIÓN PRIMARIA [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria. INFORME DE LOS RESULTADOS DE LA EVALUACIÓN FINAL DEL ALUMNADO Curso académico: VALORACIÓN GENERAL DE LOS RESULTADOS
 
 ANEXO  VII
 
 ANEXO  VIII
 
-ANEXO  IX INFORME FINAL DE ETAPA PARA EL ALUMNADO DE EDUCACIÓN PRIMARIA Ley Orgánica 3/2020, de 29 de diciembre , por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación Real Decreto 157/2022, de 1 de marzo , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria.
+ANEXO  IX INFORME FINAL DE ETAPA PARA EL ALUMNADO DE EDUCACIÓN PRIMARIA Ley Orgánica 3/2020, de 29 de diciembre , por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria.
 
-ANEXO  X EDUCACIÓN PRIMARIA INFORME PERSONAL POR TRASLADO Real Decreto 157/2022, de 1 de marzo , por el que se estabecen la ordenación y las enseñanzas mínimas de la Educación Primaria.
+ANEXO  X EDUCACIÓN PRIMARIA INFORME PERSONAL POR TRASLADO [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo , por el que se estabecen la ordenación y las enseñanzas mínimas de la Educación Primaria.
 
-ANEXO  XI EXPEDIENTE ACADÉMICO EDUCACIÓN PRIMARIA Real Decreto 157/2022, de 1 de marzo , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria.
+ANEXO  XI EXPEDIENTE ACADÉMICO EDUCACIÓN PRIMARIA [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria.
 
 ANEXO  XII HISTORIAL ACADÉMICO EDUCACIÓN PRIMARIA NIA:
 
@@ -1760,3 +1760,19 @@ ANEXO  XII HISTORIAL ACADÉMICO
 ANEXO  XII HISTORIAL ACADÉMICO
 
 ANEXO  XII HISTORIAL ACADÉMICO
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-2010-11426**](../../../estatal/02_gestion_y_administracion_centros/RD860_2010_regulan_condiciones_formacion_inicial_profesorado_centros.md)
+- [**BOE-A-2014-2222**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD126_2014_establece_curriculo_basico_educacion_primaria.md)
+- [**BOE-A-2021-18812**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- [**RD157_2022 Ensenanzas Minimas de Educacion Primaria**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
+

@@ -1,7 +1,8 @@
 ---
 id: norm-cyl-d92-2004
 codigo_sintetizado: D92/2004
-titulo: Decreto 92/2004, de 29 de julio, por el que se regula la Inspección Educativa en Castilla y León
+titulo: Decreto 92/2004, de 29 de julio, por el que se regula la Inspección Educativa
+  en Castilla y León
 jurisdiccion: Castilla y León
 ambito: Autonómico
 organo_emisor: Consejería de Educación
@@ -23,15 +24,9 @@ tags:
 - supervision-docente
 - evaluacion
 - Castilla y Leon
-relaciones:
-  fundamentado_en:
-  - norma_id: norm-est-lo-2-2006
-    tipo: Ley Orgánica
-    numero: 2/2006
-    titulo: Ley Orgánica 2/2006, de 3 de mayo, de Educación
-  desarrolla: []
+relaciones: {}
+fundamentos_derecho: []
 ---
-
 # Decreto 92/2004, de 29 de julio, por el que se regula la Inspección Educativa en Castilla y León
 
 ## Preámbulo

@@ -1,5 +1,5 @@
 ---
-id: norm-and-o3-8-2010-servicios-complementarios-aula-matinal-comedor-andalucia
+id: norm-and-o-3-8-2010
 titulo: Orden de 3 de agosto de 2010, por la que se regulan los servicios complementarios
   de la enseñanza de aula matinal, comedor escolar y actividades extraescolares en
   los centros docentes públicos, así como la ampliación de horario.
@@ -13,7 +13,7 @@ fecha_disposicion: '2010-08-12'
 fecha_publicacion: '2010-08-12'
 boletin: BOJA
 numero_boletin: '158'
-estado: Vigente
+estado: Derogada
 redaccion: original
 fuente_oficial: http://www.juntadeandalucia.es/boja/2010/158/3
 fuente_pdf_oficial: http://www.juntadeandalucia.es/boja/pdf/2010/158/3
@@ -26,7 +26,15 @@ fundamentos_derecho:
 - norma_id: norm-and-d301-2009
 - norma_id: norm-and-d137-2002-apoyo-familias-andaluzas-servicios-educativos
 - norma_id: norm-es-1999-23750
+relaciones: {}
+derogada_por:
+- norm-and-d-6-2017
+- norm-and-o-17-4-2017
+categoria: 05_alumnado_y_servicios_escolares
+fecha_promulgacion: '2010-08-12'
+comunidad_autonoma: Andalucía
 ---
+
 # Orden de 3 de agosto de 2010, por la que se regulan los servicios complementarios de la enseñanza de aula matinal, comedor escolar y actividades extraescolares en los centros docentes públicos, así como la ampliación de horario.
 
 ## Preámbulo
@@ -1337,3 +1345,14 @@ de nombre “Séneca. Datos generales y académicos del alumnado”, con la fina
 dependientes de la Consejería de Educación, así como de las respectivas unidades familiares. 
 De acuerdo con lo previsto en la citada Ley Orgánica, puede ejercitar los derechos de acceso, rectificación, cancelación y oposición dirigiendo un escrito a la Secretaría General
 Técnica de la Consejería de Educación de la Junta de Andalucía. Avda. Juan Antonio de Vizarrón, s/n, Edificio Torretriana. 41071 SEVILLA
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [Decreto 301/2009, de 14 de julio, por el que se regula el calendario y la jornada escol...](../04_organizacion_escolar_y_funcionamiento/D301_2009_regulacion_calendario_jornada_escolar_andalucia.md)
+- [DECRETO 137/2002, de 30 de abril, de apoyo a las familias andaluzas.](./D137_2002_apoyo_familias_andaluzas_servicios_educativos.md)
+- [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)

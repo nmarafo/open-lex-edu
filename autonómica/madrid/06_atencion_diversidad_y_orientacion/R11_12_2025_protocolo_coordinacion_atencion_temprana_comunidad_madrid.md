@@ -22,8 +22,8 @@ tags:
 - educacion-infantil
 relaciones:
   fundamentado_en:
-  - norm-es-lo-2-2006
-  - norm-mad-d-36-2022
+  - norma_id: norm-es-lo-2-2006
+  - norma_id: norm-mad-d-36-2022
 fuente_pdf_oficial: https://www.comunidad.madrid/transparencia/sites/default/files/regulation/documents/protocolo_atencion_temprana_diciembre_2025-bvcm050528.pdf
 fundamentos_derecho:
 - norma_id: norm-mad-d23-2023
@@ -3818,3 +3818,16 @@ actuación en todas sus fases, desde la inicial de derivación hasta la fase fin
 intervención terapéutica. 
  
 Incluye los mecanismos de coordinación entre los profesionales de la Cons ejería de
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**D36_2022 Ordenacion y Curriculo Educacion Infantil Madrid**](../03_ordenacion_curricular_y_ensenanzas/D36_2022_ordenacion_curriculo_educacion_infantil_madrid.md)
+
+### Fundamentos de Derecho
+- [Decreto 23/2023, de 22 de marzo, por el que se regula la atención a las diferencias ind...](./D23_2023_atencion_diferencias_individuales_alumnos_madrid.md)
+- [**D46_2015 Coordinacion Prestacion Atencion Temprana Madrid**](./D46_2015_coordinacion_prestacion_atencion_temprana_comunidad_madrid.md)
+

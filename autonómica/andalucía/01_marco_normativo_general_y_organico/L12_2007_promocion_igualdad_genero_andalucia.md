@@ -22,7 +22,12 @@ fundamentos_derecho:
 - norma_id: norm-and-l6-2006-gobierno-comunidad-autonoma-andalucia
 - norma_id: norm-es-lo-1-2004
 - norma_id: norm-es-2007-6115
+relaciones: {}
+categoria: 01_marco_normativo_general_y_organico
+fecha_promulgacion: '2007-12-18'
+comunidad_autonoma: Andalucía
 ---
+
 # Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía.
 
 ## Preámbulo
@@ -1445,3 +1450,12 @@ violencia hacia las mujeres dirigida contra las mismas por el
 mero hecho de serlo. Así, de forma específica, en el seno de la 
 Asamblea General de la Organización de Naciones Unidas se 
 adoptó en 1979 la Convención sobre la eliminación de todas
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](./L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- [**BOE-A-2007-6115**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)

@@ -25,18 +25,16 @@ tags:
 - derechos y deberes
 - alumnado
 - Asturias
-relaciones:
-  desarrolla:
-  - norma_id: norm-es-lo2-2006
-    titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-    descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos
-      de la etapa
+relaciones: {}
 fundamentos_derecho:
-- norma_id: norm-es-lo2-2006
-  titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-  descripcion: Marco orgánico estatal de las enseñanzas mínimas
+- norma_id: norm-es-2007-6115
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-l-40-2015
+- norma_id: norm-es-lo-1-2004
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-ast-l3-2013
 ---
-
 # Decreto 7/2019, de 6 de febrero, de primera modificación del Decreto 249/2007, de 26 de septiembre, por el que se regulan los derechos y deberes del alumnado y normas de convivencia en los centros docentes no universitarios del Principado de Asturias
 
 ## Preámbulo
@@ -47,15 +45,15 @@ D [PRINCIPADO DE ASTURIAS] 7/2019, 6 febrero, rectificado por Corrección de er
 
 ## Preámbulo
 
-El sistema educativo español se inspira en principios como la calidad de la educación para todo el alumnado, la equidad que garantice la igualdad de oportunidades para el pleno desarrollo de la personalidad a través de la educación, la inclusión educativa y la igualdad de derechos y oportunidades que ayuden a superar cualquier discriminación. Así se dispone en el artículo 1 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación .
+El sistema educativo español se inspira en principios como la calidad de la educación para todo el alumnado, la equidad que garantice la igualdad de oportunidades para el pleno desarrollo de la personalidad a través de la educación, la inclusión educativa y la igualdad de derechos y oportunidades que ayuden a superar cualquier discriminación. Así se dispone en el artículo 1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación .
 
-Pero como protagonistas también de la educación; la Ley incluye entre estos principios, el papel de los padres, madres y tutores legales como primeros responsables de la educación de sus hijos e hijas y la consideración de la función docente como factor esencial de la calidad de la educación, el reconocimiento social del profesorado y el apoyo a su tarea; cuestiones que ya contemplaba la Ley Orgánica 8/1985, de 3 de julio, reguladora del derecho a la educación, en su artículo 4 , que establecía que corresponde a los padres o tutores fomentar el respeto por todos los componentes de la comunidad educativa.
+Pero como protagonistas también de la educación; la Ley incluye entre estos principios, el papel de los padres, madres y tutores legales como primeros responsables de la educación de sus hijos e hijas y la consideración de la función docente como factor esencial de la calidad de la educación, el reconocimiento social del profesorado y el apoyo a su tarea; cuestiones que ya contemplaba la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del derecho a la educación, en su artículo 4 , que establecía que corresponde a los padres o tutores fomentar el respeto por todos los componentes de la comunidad educativa.
 
-Otro de los principios que inspiran la Ley Orgánica 2/2006, de 3 de mayo , es la educación para la prevención de conflictos y la resolución pacífica de los mismos, así como para la no violencia en todos los ámbitos de la vida personal, familiar y social, y en especial en el del acoso escolar.
+Otro de los principios que inspiran la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , es la educación para la prevención de conflictos y la resolución pacífica de los mismos, así como para la no violencia en todos los ámbitos de la vida personal, familiar y social, y en especial en el del acoso escolar.
 
 Y entre los fines a los que se orientará el sistema educativo, señalados en el artículo 2, se encuentran la educación en el respeto de los derechos y libertades fundamentales, en la igualdad de derechos y oportunidades entre hombres y mujeres y en la igualdad de trato y no discriminación de las personas con discapacidad; la educación en el ejercicio de la tolerancia y de la libertad dentro de los principios democráticos de convivencia, así como en la prevención de conflictos y la resolución pacífica de los mismos; o la formación para la paz y el respeto a los derechos humanos.
 
-La Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa modificó varios artículos de la Ley Orgánica 2/2006, de 3 de mayo , entre ellos el artículo 124 relativo a las normas de organización, funcionamiento y convivencia de los centros docentes, dándole un mayor contenido a las normas de convivencia y de conducta que se reflejarán en el plan de convivencia, destacando aspectos como la promoción de la resolución pacífica de conflictos, la prevención de la violencia de género, igualdad y no discriminación, la aplicación de medidas correctoras de carácter educativo y recuperador y calificando como faltas muy graves aquellas conductas que atenten contra la dignidad personal de otros miembros de la comunidad educativa.
+La Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa modificó varios artículos de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , entre ellos el artículo 124 relativo a las normas de organización, funcionamiento y convivencia de los centros docentes, dándole un mayor contenido a las normas de convivencia y de conducta que se reflejarán en el plan de convivencia, destacando aspectos como la promoción de la resolución pacífica de conflictos, la prevención de la violencia de género, igualdad y no discriminación, la aplicación de medidas correctoras de carácter educativo y recuperador y calificando como faltas muy graves aquellas conductas que atenten contra la dignidad personal de otros miembros de la comunidad educativa.
 
 Destaca asimismo, la consideración de autoridad pública que el artículo 124 atribuye a los miembros del equipo directivo y al profesorado, así como el valor probatorio en los procedimientos de adopción de medidas correctoras de los hechos que constaten los profesores y profesoras y su presunción de veracidad «iuris tantum».
 
@@ -71,17 +69,17 @@ Resulta pues, necesario, modificar el Decreto 249/2007, de 26 de septiembre , co
 
 A tal efecto, en el presente decreto se incluyen diversos apartados en los que se destaca el deber de respeto hacia el profesorado y su labor docente y, por tanto, se señalan las competencias que tendrá el profesorado frente a aquellas conductas contrarias a las normas de convivencia del centro docente y las medidas disciplinarias que podrá aplicar directamente. Por otra parte, el profesor o la profesora contra quienes se haya producido una conducta grave contraria a la autoridad del profesorado, deberá emitir un informe del que se dará traslado a la dirección del centro, cuyo contenido gozará de presunción de veracidad.
 
-Por otra parte, el presente decreto es el instrumento más adecuado para adaptar la normativa relativa a las normas de convivencia de los centros docentes a la modificación de los artículos 1 y 124 de la Ley Orgánica 2/2006, de 3 de mayo , operada por la Ley Orgánica 8/2013, de 9 de diciembre , relativos a los principios del sistema educativo y a las normas de organización, funcionamiento y convivencia de los centros docentes.
+Por otra parte, el presente decreto es el instrumento más adecuado para adaptar la normativa relativa a las normas de convivencia de los centros docentes a la modificación de los artículos 1 y 124 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , operada por la Ley Orgánica 8/2013, de 9 de diciembre , relativos a los principios del sistema educativo y a las normas de organización, funcionamiento y convivencia de los centros docentes.
 
 Con el fin de garantizar el principio de seguridad jurídica, en la presente modificación, además de lo establecido en la Ley del Principado de Asturias 3/2013, de 28 de junio , se ha tenido en cuenta el contenido de otras normas que afectan a los derechos y deberes del alumnado.
 
-Asimismo, en aplicación del principio de transparencia, y de conformidad con lo previsto en el artículo 133 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas , con carácter previo a la elaboración del proyecto de decreto se ha facilitado la participación activa de las personas y entidades potencialmente afectadas, mediante la oportuna consulta pública.
+Asimismo, en aplicación del principio de transparencia, y de conformidad con lo previsto en el artículo 133 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas , con carácter previo a la elaboración del proyecto de decreto se ha facilitado la participación activa de las personas y entidades potencialmente afectadas, mediante la oportuna consulta pública.
 
-Por todo lo anterior, se cumplen con los principios de buena regulación dispuestos en el artículo 129 de la Ley 39/2015, de 1 de octubre .
+Por todo lo anterior, se cumplen con los principios de buena regulación dispuestos en el artículo 129 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre .
 
-En la regulación del presente decreto se ha pretendido superar estereotipos, prejuicios y discriminaciones por razón de sexo, así como fomentar la resolución pacífica de conflictos, tal y como se prescribe en el artículo 4 de la Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género .
+En la regulación del presente decreto se ha pretendido superar estereotipos, prejuicios y discriminaciones por razón de sexo, así como fomentar la resolución pacífica de conflictos, tal y como se prescribe en el artículo 4 de la [Ley Orgánica 1/2004](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género .
 
-Además; la Ley Orgánica 3/2007, de 22 de marzo, para la Igualdad Efectiva de Mujeres y Hombres, en su artículo 24 y la Ley del Principado de Asturias 2/2011, de 11 de marzo , para la igualdad de mujeres y hombres y la erradicación de la violencia de género, en su artículo 15 establecen la integración del principio de igualdad entre hombres y mujeres en la educación.
+Además; la [Ley Orgánica 3/2007](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md), de 22 de marzo, para la Igualdad Efectiva de Mujeres y Hombres, en su artículo 24 y la Ley del Principado de Asturias 2/2011, de 11 de marzo , para la igualdad de mujeres y hombres y la erradicación de la violencia de género, en su artículo 15 establecen la integración del principio de igualdad entre hombres y mujeres en la educación.
 
 En la tramitación de la norma se ha solicitado informe al Consejo Escolar del Principado de Asturias, que ha sido favorable.
 
@@ -125,7 +123,7 @@ Principios generales
 
 Además de los principios generales establecidos en el
 
-artículo 1 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , y en el
 
@@ -145,7 +143,7 @@ b)
 
 La consideración del centro docente como ámbito de convivencia, de respeto mutuo y de desarrollo de la personalidad del alumnado, en el que el ejercicio de los derechos tanto del alumnado, como del profesorado, establecidos en el presente decreto y en la
 
-Ley 3/2013, de 28 de junio
+[Ley 3/2013](../08_personal_docente/L3_2013_medidas_autoridad_profesorado.md), de 28 de junio
 
 , implica el deber correlativo de conocimiento y respeto de los derechos de todos los miembros de la comunidad escolar.
 
@@ -169,7 +167,7 @@ g)
 
 El impulso desde la administración educativa de los mecanismos necesarios para facilitar las funciones del profesorado previstas en el
 
-artículo 91 de la Ley Orgánica 2/2006, de 3 de mayo
+artículo 91 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , y su reconocimiento como un referente de autoridad.
 
@@ -191,7 +189,7 @@ Competencias del profesorado
 
 El profesor o profesora que tenga constancia de cualquier conducta contraria a las normas de convivencia del centro docente, elaborará un informe con el contenido al que se refiere el artículo 42 bis. Los hechos constatados en dicho informe gozarán de presunción de veracidad, sin perjuicio de las pruebas que en defensa de los respectivos derechos e intereses puedan ser señaladas o aportadas, de acuerdo con el
 
-artículo 6 de la Ley 3/2013, de 28 de junio
+artículo 6 de la [Ley 3/2013](../08_personal_docente/L3_2013_medidas_autoridad_profesorado.md), de 28 de junio
 
 .
 
@@ -377,7 +375,7 @@ Planes Integrales de Convivencia
 
 Conforme se establece en el
 
-artículo 124.1 de la Ley Orgánica 2/2006, de 3 de mayo
+artículo 124.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , los centros docentes elaborarán un Plan Integral de Convivencia cuya concreción anual se incorporará a la programación general anual.
 
@@ -937,7 +935,7 @@ Cualquier conducta de las indicadas en el apartado anterior que afecte al profes
 
 Conforme se establece en el
 
-artículo 124.2 de la Ley Orgánica 2/2006, de 3 de mayo
+artículo 124.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , aquellas conductas que atenten contra la dignidad personal de otros miembros de la comunidad educativa, que tengan como origen o consecuencia una discriminación o acoso basado en el género, orientación o identidad sexual, o un origen racial, étnico, religioso, de creencias o de discapacidad, o que se realicen contra el alumnado más vulnerable por sus características personales, sociales o educativas tendrán la calificación de falta muy grave y llevarán asociadas como medidas correctoras las establecidas en las letras e) o f) del apartado 1 del artículo 40.
 
@@ -1089,7 +1087,7 @@ Recusación de la persona instructora
 
 El alumno o alumna, o sus padres, madres, tutoras o tutores legales, podrán recusar al instructor o instructora por alguna de las causas establecidas en el
 
-artículo 24 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
+artículo 24 de la [Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md), de 1 de octubre, de Régimen Jurídico del Sector Público
 
 .
 
@@ -1151,7 +1149,7 @@ Recursos o reclamaciones que procedan contra la resolución.
 
 El Director o Directora comunicará a la Dirección General competente en materia de centros y al Servicio de Inspección Educativa la resolución adoptada y la notificará al alumno o alumna y a su padre, madre o tutor y tutora legal de conformidad con lo establecido en el
 
-artículo 40 de la Ley 39/2015, de 1 de octubre
+artículo 40 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre
 
 .»
 
@@ -1169,7 +1167,7 @@ artículos 121
 
 y
 
-122 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas
+122 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas
 
 .»
 
@@ -1214,3 +1212,17 @@ Disposición transitoria única Procedimientos iniciados con anterioridad a la e
 Disposición final primera Habilitación normativa Se autoriza a la persona titular de la Consejería competente en materia de educación para dictar cuantas disposiciones sean precisas para el desarrollo y aplicación de lo previsto en este Decreto.
 
 Disposición final segunda Entrada en vigor El presente decreto entrará en vigor a los veinte días de su publicación en el Boletín Oficial del Principado de Asturias.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-2007-6115**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**L3/2013**](../08_personal_docente/L3_2013_medidas_autoridad_profesorado.md)
+

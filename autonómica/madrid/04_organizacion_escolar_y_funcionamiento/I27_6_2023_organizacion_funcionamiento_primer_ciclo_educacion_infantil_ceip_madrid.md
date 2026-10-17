@@ -25,11 +25,10 @@ tags:
 - espacios-educativos
 relaciones:
   fundamentado_en:
-  - norm-es-lo-2-2006
-  - norm-mad-d-36-2022
+  - norma_id: norm-es-lo-2-2006
+  - norma_id: norm-mad-d-36-2022
 fuente_pdf_oficial: https://www.comunidad.madrid/docs/assets/2023/06/27/instrucciones_primer_ciclo_infantil_en_ceip_2023-2024.pdf
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2013-13756
 - norma_id: norm-es-1985-5392
@@ -665,7 +664,7 @@ distintos momentos de la jornada escolar.
  Garantizar que el alumnado tenga suficiente  contacto con los espacios al aire 
 libre.  
  Fijar un horario adecuado para la atención a las familias.  
-En cumplimiento de la normativa vigente, [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de 
+En cumplimiento de la normativa vigente, [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de 
 Educación, Disposición adicional decimoquinta y [Ley 27/2013](../../../estatal/02_gestion_y_administracion_centros/L27_2013_racionalizacion_sostenibilidad_administracion_local.md), de 27 de diciembre, de 
 racionalización y sostenibilidad de la Administración Local, que modifica la [Ley 7/1985](../../../estatal/02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md), 
 de 2  de abril, reguladora de las Bases de Régimen Local, “la conservación, el 
@@ -951,3 +950,19 @@ para impartir el primer ciclo de Educación Infantil incluirán la evaluación d
 organización y funcionamiento de dichas enseñanzas en la Memoria Anual. 
  
 DIRECTOR GENERAL DE EDUCACIÓN INFANTIL, PRIMARIA Y ESPECIAL
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**D36_2022 Ordenacion y Curriculo Educacion Infantil Madrid**](../03_ordenacion_curricular_y_ensenanzas/D36_2022_ordenacion_curriculo_educacion_infantil_madrid.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2013-13756**](../../../estatal/02_gestion_y_administracion_centros/L27_2013_racionalizacion_sostenibilidad_administracion_local.md)
+- [**BOE-A-1985-5392**](../../../estatal/02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

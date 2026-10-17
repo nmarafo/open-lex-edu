@@ -23,14 +23,13 @@ tags:
 - comision-convivencia
 relaciones:
   fundamentado_en:
-  - norm-can-d-114-2011
-  - norm-can-l-6-2014
+  - norma_id: norm-can-d-114-2011
+  - norma_id: norm-can-l-6-2014
 fuente_pdf_oficial: https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/_galerias/descargas/normativa-internas/InstruccionesResolConvivencia2015.pdf
 fundamentos_derecho:
 - norma_id: norm-can-d-106-2009
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-can-d-114-2011
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-can-d-114-2011
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 ---
@@ -71,7 +70,7 @@ FUNDAMENTOS DE DERECHO.
  
  
 I.  La dirección de los centros docentes en el ejercic io de sus competencias de acuerdo tanto 
-con la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, LOE, y la s modificaciones planteadas por la Ley 
+con la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, LOE, y la s modificaciones planteadas por la Ley 
 Orgánica 8/2013, de 9 de diciembre, LOMCE, como con las demás normas que la desarrollan, 
 aplicarán las medidas contempladas cuando el alumno  o la alumna cometa alguna infracción, 
 actuando con el máximo rigor que exige la garantía de los derechos que tiene cada alumno o 
@@ -1049,7 +1048,7 @@ fecha_______________________por el que se le impone  la sanción de ____________
 el expediente disciplinario que le fue incoado al citado alumno. 
  
 2.- Que, conforme al art. 72.1.e),  del [Decreto 114/2011](./D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md), de 11 de mayo, en relación con el art. 132, f) de la 
-[Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md) de 3 de mayo, de Educación, y e l art 114 y ss. de la Ley de Régimen Jurídico de la s 
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) de 3 de mayo, de Educación, y e l art 114 y ss. de la Ley de Régimen Jurídico de la s 
 Administraciones Públicas y del Procedimiento Admin istrativo Común, por medio del presente escrito, 
 interpone RECURSO DE ALZADA , basado en los siguientes . 
  
@@ -1647,3 +1646,19 @@ En _____________________ a _____ de __________________ del 20__
  
  
 Sr/a Director/a del Centro
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**D114_2011 Decreto de Convivencia Escolar**](./D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
+- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+
+### Fundamentos de Derecho
+- [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](../04_organizacion_escolar_y_funcionamiento/D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D114_2011 Decreto de Convivencia Escolar**](./D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

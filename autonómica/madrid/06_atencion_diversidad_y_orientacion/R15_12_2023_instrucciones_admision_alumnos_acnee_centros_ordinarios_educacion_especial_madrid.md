@@ -17,7 +17,7 @@ fecha_disposicion: '2024-01-03'
 fecha_publicacion: '2024-01-03'
 boletin: BOCM
 numero_boletin: '2'
-estado: Vigente
+estado: Derogada
 redaccion: original
 fuente_oficial: https://www.bocm.es/boletin/CM_Orden_BOCM/2024/01/03/BOCM-20240103-20.PDF
 clasificacion:
@@ -38,6 +38,10 @@ fundamentos_derecho:
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-1-2004
 - norma_id: norm-es-2013-12632
+- norma_id: norm-mad-d244-2021
+relaciones:
+  derogada_por:
+  - norma_id: norm-mad-r26-11-2025-instrucciones-admision-alumnos-centros-sostenidos-madrid
 ---
 # Resolución conjunta de 15 de diciembre de 2023, de las Viceconsejerías de Política Educativa y de Organización Educativa, por la que se dictan instrucciones sobre la participación en el proceso de admisión de alumnos en centros docentes sostenidos con fondos públicos que imparten segundo ciclo de Educación Infantil, Educación Primaria, Educación Secundaria Obligatoria, Bachillerato, así como las etapas de educación especial en la Comunidad de Madrid para el curso 2024-2025
 
@@ -863,7 +867,7 @@ tima. Incluirán de forma priorizada centros que cuenten con dicha modalidad de 
 zación y en todos los casos se adjuntará el modelo Anexo V.
 5.
 La escolarización de los alumnos con NEE en la modalidad de Educación Espe-
-cial se realizará según lo establecido en el artículo 4 de la [Orden 2808/2023](../05_alumnado_y_servicios_escolares/O2808_2023_proceso_admision_alumnado_infantil_primaria_eso_bachillerato_madrid.md), de 30 de julio
+cial se realizará según lo establecido en el artículo 4 de la [Orden 2808/2023](./O2808_2023_escolarizacion_atencion_diferencias_individuales_centros_educacion_especial_madrid.md), de 30 de julio
 y de modo análogo al resto de solicitudes de alumnado con NEE se realizará por los SAE
 de forma personalizada a través de la aplicación Raíces.
 Decimotercera
@@ -1480,7 +1484,7 @@ para la admisión a las enseñanzas de Bachillerato:
 en la solicitud.
 — En cumplimiento de lo dispuesto en el Anexo II del [Decreto 29/2013](../05_alumnado_y_servicios_escolares/D29_2013_libertad_eleccion_centro_escolar_madrid.md), de 11 de
 abril, del Consejo de Gobierno, de libertad de elección de centro escolar en la
-Comunidad de Madrid, modificado y actualizado por el Decreto 244/2021,
+Comunidad de Madrid, modificado y actualizado por el [Decreto 244/2021](../05_alumnado_y_servicios_escolares/D244_2021_modificacion_decreto_libertad_eleccion_centro_escolar_madrid.md),
 de 29 de diciembre, el centro valorará el expediente académico de los solici-
 tantes en el último curso finalizado. El expediente académico se acreditará
 mediante certificación académica personal o documentación equivalente.
@@ -1698,3 +1702,22 @@ Fdo.: _________________________
 DESTINATARIO
 SERVICIO DE APOYO A LA ESCOLARIZACIÓN ____________________
 (03/21.358/23)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Derogada por**: [**R26 11 2025 Instrucciones Admision Alumnos Centros Sostenidos Madrid**](../05_alumnado_y_servicios_escolares/R26_11_2025_instrucciones_admision_alumnos_centros_sostenidos_madrid.md)
+
+### Fundamentos de Derecho
+- [**D248_2023 Estructura Organica Consejeria Educacion Ciencia Universidades Madrid**](../01_marco_normativo_general_y_organico/D248_2023_estructura_organica_consejeria_educacion_ciencia_universidades_madrid.md)
+- [**D29_2013 Libertad Eleccion Centro Escolar Madrid**](../05_alumnado_y_servicios_escolares/D29_2013_libertad_eleccion_centro_escolar_madrid.md)
+- [Orden 1240/2013, de 17 de abril, de la Consejería de Educación, Juventud y Deporte, por...](../05_alumnado_y_servicios_escolares/O1240_2013_procedimiento_admision_alumnado_centros_sostenidos_fondos_publicos_madrid.md)
+- [**O2808_2023 Proceso de Admision de Alumnado en Madrid**](./O2808_2023_escolarizacion_atencion_diferencias_individuales_centros_educacion_especial_madrid.md)
+- [Decreto 23/2023, de 22 de marzo, por el que se regula la atención a las diferencias ind...](./D23_2023_atencion_diferencias_individuales_alumnos_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- [**BOE-A-2013-12632**](../../../estatal/07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
+- [**D244_2021 Modificacion del Decreto 29_2013 de Libertad de Eleccion de Centro Escolar Madrid**](../05_alumnado_y_servicios_escolares/D244_2021_modificacion_decreto_libertad_eleccion_centro_escolar_madrid.md)
+

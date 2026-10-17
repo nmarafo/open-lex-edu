@@ -1,7 +1,8 @@
 ---
 id: norm-pva-d98-2016
 codigo_sintetizado: D 98/2016
-titulo: Decreto 98/2016, de 28 de junio, de la Inspección de Educación en la Comunidad Autónoma del País Vasco.
+titulo: Decreto 98/2016, de 28 de junio, de la Inspección de Educación en la Comunidad
+  Autónoma del País Vasco.
 jurisdiccion: País Vasco
 ambito: Autonómico
 tipo_disposicion: Decreto
@@ -22,8 +23,12 @@ tags:
 - supervisión escolar
 - organización escolar
 - país vasco
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-1984-17387
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-rdl-5-2015
 ---
-
 ## Preámbulo
 
 Decreto 98/2016, de 28 de junio, de la Inspección de Educación en la Comunidad Autónoma del País Vasco.
@@ -32,7 +37,7 @@ El Estatuto de Autonomía del País Vasco atribuye la competencia propia sobre l
 
 Posteriormente la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, la Ley 1/1993, de 19 de febrero, de la Escuela Pública Vasca, y la Ley Orgánica 9/1995, de 20 de noviembre, de la participación, la evaluación y el gobierno de los centros docentes, establecieron un nuevo marco normativo para la Inspección de Educación.
 
-De acuerdo con lo previsto en el Título VII de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, corresponde al departamento competente en materia educativa ordenar, regular y ejercer la inspección educativa en la Comunidad Autónoma de Euskadi. Esta inspección debe realizarse sobre todos los elementos y aspectos del sistema educativo no universitario, a fin de asegurar el cumplimiento de las leyes, la garantía de los derechos y la observancia de los deberes de cuantos participan en los procesos de enseñanza y aprendizaje, la mejora del sistema educativo y la calidad y equidad de la enseñanza.
+De acuerdo con lo previsto en el Título VII de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, corresponde al departamento competente en materia educativa ordenar, regular y ejercer la inspección educativa en la Comunidad Autónoma de Euskadi. Esta inspección debe realizarse sobre todos los elementos y aspectos del sistema educativo no universitario, a fin de asegurar el cumplimiento de las leyes, la garantía de los derechos y la observancia de los deberes de cuantos participan en los procesos de enseñanza y aprendizaje, la mejora del sistema educativo y la calidad y equidad de la enseñanza.
 
 Con la aprobación de la Ley 15/2008, de 19 de diciembre, de creación de diversos cuerpos docentes de la enseñanza no universitaria de la Comunidad Autónoma del País Vasco, se creó, entre otros, el Cuerpo de Inspectores e Inspectoras de Educación de la Comunidad Autónoma del País Vasco, con el carácter de Cuerpo propio, completando, así, los cuerpos docentes que constituyen la función pública docente vasca. El presente Decreto viene a establecer la ordenación y el funcionamiento que corresponde al Cuerpo de Inspectores e Inspectoras de Educación de la Comunidad Autónoma del País Vasco.
 
@@ -72,7 +77,7 @@ OBJETO Y ÁMBITO, FUNCIONES Y ATRIBUCIONES DE LA INSPECCIÓN DE EDUCACIÓN
 
 1.– El presente Decreto tiene por objeto regular la organización y el funcionamiento, el acceso, la formación y la evaluación de la Inspección de Educación del País Vasco.
 
-2.– La inspección educativa será ejercida por el departamento competente en materia educativa a través de las funcionarias y los funcionarios públicos del Cuerpo de Inspectores e Inspectoras de Educación del País Vasco, así como de los pertenecientes al extinguido Cuerpo de Inspectores al servicio de la Administración educativa creado por la Ley 30/1984, de 2 de agosto, de Medidas para la Reforma de la Función Pública, modificada por la Ley 23/1988, de 28 de julio, que no hubieran optado en su momento por su incorporación al de Inspectores de Educación.
+2.– La inspección educativa será ejercida por el departamento competente en materia educativa a través de las funcionarias y los funcionarios públicos del Cuerpo de Inspectores e Inspectoras de Educación del País Vasco, así como de los pertenecientes al extinguido Cuerpo de Inspectores al servicio de la Administración educativa creado por la [Ley 30/1984](../../../estatal/01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md), de 2 de agosto, de Medidas para la Reforma de la Función Pública, modificada por la Ley 23/1988, de 28 de julio, que no hubieran optado en su momento por su incorporación al de Inspectores de Educación.
 
 3.– La inspección educativa se realizará sobre todos los elementos y aspectos del sistema educativo no universitario, a fin de asegurar el cumplimiento de las leyes, la garantía de los derechos y la observancia de los deberes de cuantos participan en los procesos de enseñanza y aprendizaje, la mejora del sistema educativo y la calidad y equidad de la enseñanza.
 
@@ -122,7 +127,7 @@ l) Cualesquiera otras que le sean atribuidas por el departamento competente en m
 
 7.– La Intervención de la Inspección de Educación en los procesos de evaluación de personas tendrá como finalidad la mejora del desarrollo de las funciones de éstas, contribuyendo así a la mejora del funcionamiento de los centros y con ello de los resultados educativos del alumnado.
 
-8.– En el desempeño de sus funciones, los inspectores y las inspectoras tendrán los derechos y estarán sujetos a los deberes establecidos en las leyes, especialmente en lo previsto en la Ley del Estatuto Básico del Empleado Público (Real Decreto Legislativo 5/2015, de 30 de octubre), en la Ley de la Función Pública Vasca (Ley 6/1989, de 6 de julio) y en el presente Decreto. Asimismo respetarán los principios éticos y se atendrán al código de conducta fijado en dichos textos legales.
+8.– En el desempeño de sus funciones, los inspectores y las inspectoras tendrán los derechos y estarán sujetos a los deberes establecidos en las leyes, especialmente en lo previsto en la Ley del Estatuto Básico del Empleado Público ([Real Decreto Legislativo 5/2015](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md), de 30 de octubre), en la Ley de la Función Pública Vasca (Ley 6/1989, de 6 de julio) y en el presente Decreto. Asimismo respetarán los principios éticos y se atendrán al código de conducta fijado en dichos textos legales.
 
 
 ### Artículo 4.– Atribuciones de los inspectores y las inspectoras.
@@ -494,7 +499,7 @@ ACCESO A LA INSPECCIÓN Y PROVISIÓN DE PUESTOS
 
 ### Artículo 23.– Procedimiento de acceso y provisión de puestos de trabajo.
 
-El acceso al Cuerpo de Inspectores e Inspectoras de Educación del País Vasco y la provisión de puestos de trabajo de los funcionarios y las funcionarias del Cuerpo de Inspectores e Inspectoras de Educación se realizarán conforme a los previsto en la Ley Orgánica 2/2006, de 3 de mayo, de Educación y en la Ley 15/2008, de 19 de diciembre, de creación de diversos cuerpos docentes de la enseñanza no universitaria de la Comunidad Autónoma del País Vasco.
+El acceso al Cuerpo de Inspectores e Inspectoras de Educación del País Vasco y la provisión de puestos de trabajo de los funcionarios y las funcionarias del Cuerpo de Inspectores e Inspectoras de Educación se realizarán conforme a los previsto en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación y en la Ley 15/2008, de 19 de diciembre, de creación de diversos cuerpos docentes de la enseñanza no universitaria de la Comunidad Autónoma del País Vasco.
 
 
 ### Artículo 24.– Provisión de puestos de trabajo con carácter temporal.
@@ -673,3 +678,13 @@ Número de Inspectores e Inspectoras: 5.
 Centro de trabajo: Eibar.
 
 Análisis documental
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-1984-17387**](../../../estatal/01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+

@@ -42,11 +42,6 @@ relaciones:
       de género, así como las características sexuales.
     articulos_origen:
     - Art. 16
-  - norma_id: norm-es-lo-3-2018
-    titulo_origen: Título II
-    capitulo_origen: Capítulo V. Actuación institucional en materia sanitaria.
-    articulos_origen:
-    - Art. 31
   modifica:
   - norma_id: norm-es-lo-3-2018
     articulos_origen:
@@ -55,34 +50,11 @@ relaciones:
     titulo_origen: Título Preliminar
     articulos_origen:
     - Art. 6
-  - norma_id: norm-es-lo-1-1996
-    titulo_origen: Título II
-    capitulo_origen: Capítulo III. Asistencia sanitaria a personas trans.
-    articulos_origen:
-    - Art. 26
-    articulos_destino:
-    - Art. 9
-  - norma_id: norm-es-lo-1-1996
-    titulo_origen: Título II
-    capitulo_origen: Capítulo III. Asistencia sanitaria a personas trans.
-    articulos_origen:
-    - Art. 26
-    articulos_destino:
-    - Art. 2
-    - Art. 11
   - norma_id: norm-es-2015-8222
     titulo_origen: Título II
     capitulo_origen: Capítulo V. Actuación institucional en materia sanitaria.
     articulos_origen:
     - Art. 28
-  - norma_id: norm-es-lo-1-1996
-    titulo_origen: Título III
-    capitulo_origen: Capítulo II. Protocolos y planes de actuación.
-    articulos_origen:
-    - Art. 34
-    articulos_destino:
-    - Art. 2
-    - Art. 11
   fundamentado_en:
   - norma_id: norm-es-2010-4518
     titulo_origen: Título I
@@ -104,7 +76,6 @@ relaciones:
   - norma_id: norm-es-lo-1-1996
   - norma_id: norm-es-lo-3-2018
   articulos:
-  - norma_id: '136'
   - norma_id: norm-es-2015-8222
   - norma_id: norm-es-l-39-2015
   - norma_id: norm-es-l-40-2015
@@ -112,10 +83,6 @@ relaciones:
   - norma_id: norm-es-lo-3-2018
   - norma_id: norm-es-2010-4518
 fundamentos_derecho:
-- norma_id: norm-and-dl2-2021-procedimientos-admision-alumnado-centros-docentes-andalucia
-- norma_id: norm-can-l-1-1997
-- norma_id: norm-can-lo-1-2018
-- norma_id: norm-can-l-16-2003
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
 - norma_id: norm-es-lo-1-1996
@@ -123,13 +90,13 @@ fundamentos_derecho:
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-2010-4518
 ---
-# [Ley 2/2021](../../autonómica/andalucía/05_alumnado_y_servicios_escolares/DL2_2021_procedimientos_admision_alumnado_centros_docentes_andalucia.md), de 7 de junio, de igualdad social y no discriminación por razón de identidad de género, expresión de género y características sexuales.
+# Ley 2/2021, de 7 de junio, de igualdad social y no discriminación por razón de identidad de género, expresión de género y características sexuales.
 
 ## Preámbulo
 
 **I**
 
-El concepto de género en el ordenamiento jurídico canario, tal y como recoge la vigente [Ley 1/2010](L1_2010_canaria_igualdad_entre_mujeres_hombres.md), de 26 de febrero, Canaria de Igualdad entre Mujeres y Hombres, es una construcción social y cultural marcada por las desigualdades y que viene determinada por una concepción tradicional en el contexto jurídico occidental de la división de las personas en dos categorías diferentes en base a las características genitales de nacimiento; de esta forma, las personas nacidas con genitalidad de hembra han pasado a ser socializadas como mujeres, del mismo modo que las personas nacidas con genitalidad de macho han pasado a ser socializadas como hombres. A partir de ahí, esta diferenciación binaria entre dos sexos ha servido como piedra angular de un sistema relacional jerarquizado y basado en la supremacía de los hombres con respecto a las mujeres que obvia el hecho de que la naturaleza humana no solo va más allá de la mera apreciación visual de los órganos genitales externos en el momento del nacimiento, sino que, como estableció el Tribunal Europeo de Derechos Humanos, tras una decisión adoptada por unanimidad en dos importantes sentencias de 2002, no es un concepto puramente biológico, sino, sobre todo, psicosocial.
+El concepto de género en el ordenamiento jurídico canario, tal y como recoge la vigente [Ley 1/2010](./L1_2010_canaria_igualdad_entre_mujeres_hombres.md), de 26 de febrero, Canaria de Igualdad entre Mujeres y Hombres, es una construcción social y cultural marcada por las desigualdades y que viene determinada por una concepción tradicional en el contexto jurídico occidental de la división de las personas en dos categorías diferentes en base a las características genitales de nacimiento; de esta forma, las personas nacidas con genitalidad de hembra han pasado a ser socializadas como mujeres, del mismo modo que las personas nacidas con genitalidad de macho han pasado a ser socializadas como hombres. A partir de ahí, esta diferenciación binaria entre dos sexos ha servido como piedra angular de un sistema relacional jerarquizado y basado en la supremacía de los hombres con respecto a las mujeres que obvia el hecho de que la naturaleza humana no solo va más allá de la mera apreciación visual de los órganos genitales externos en el momento del nacimiento, sino que, como estableció el Tribunal Europeo de Derechos Humanos, tras una decisión adoptada por unanimidad en dos importantes sentencias de 2002, no es un concepto puramente biológico, sino, sobre todo, psicosocial.
 
 Como la propia [Ley 1/2010](./L1_2010_canaria_igualdad_entre_mujeres_hombres.md) reconoce, el género presenta variaciones de concepción en diferentes culturas y en diferentes momentos históricos dentro de una misma cultura, y, así, es una realidad multifacética que incluye la vivencia interna e individual del género tal como cada persona la siente –identidad de género–, así como la forma en la que cada persona comunica o expresa ante los demás su identidad de género –expresión de género–, con independencia de sus características sexuales, tanto las presentes en el momento del nacimiento, y no siempre visibles a simple vista, como las resultantes de un complejo proceso de desarrollo sexual a varios niveles –cromosómico, gonadal, hormonal, genital y cerebral–, que la ciencia, primero, y la legislación, después, han ido incorporando en un proceso cada vez más rápido respecto a centurias y décadas pasadas.
 
@@ -139,7 +106,7 @@ La constatación de las graves violaciones de los derechos humanos que esto ha p
 
 Precisamente, este reconocimiento está presente en el ordenamiento jurídico español desde la Ley 3/2007, de 15 de marzo, reguladora de la rectificación registral de la mención relativa al sexo de las personas y no es ajeno a la larga lucha de las personas trans en nuestra sociedad para conseguir desarrollarse socialmente en el género sentido, con incontables dificultades y sufrimiento. En esta línea, la Ley Canaria 8/2014, de 28 de octubre, de no discriminación por motivos de identidad de género y de reconocimiento de los derechos de las personas transexuales supuso el primer paso en el reconocimiento normativo, político y administrativo de una realidad que se concretaba en la exigencia de establecer, en el ámbito competencial canario, un conjunto de medidas para atender las necesidades específicas de las personas transexuales.
 
-Ahora bien, los importantes cambios producidos en esta materia desde la entrada en vigor de aquella norma, empezando por la ampliación del ámbito competencial canario en virtud de la [Ley Orgánica 1/2018](../../autonómica/canarias/01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md), de 5 de noviembre, de reforma del Estatuto de Autonomía de Canarias, cuyo
+Ahora bien, los importantes cambios producidos en esta materia desde la entrada en vigor de aquella norma, empezando por la ampliación del ámbito competencial canario en virtud de la Ley Orgánica 1/2018, de 5 de noviembre, de reforma del Estatuto de Autonomía de Canarias, cuyo
 
 #### Artículo 18. obliga.
 
@@ -173,7 +140,7 @@ Se entiende que para conseguir, como se pretende, que el estatuto jurídico de l
 
 **IV**
 
-La presente ley se dicta al amparo de distintos títulos competenciales contemplados en el nuevo Estatuto de Autonomía de Canarias vigente tras la reforma efectuada en virtud de la [Ley Orgánica 1/2018](../../autonómica/canarias/01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md), de 5 de noviembre, y constituye un ejemplo de norma legislativa trasversal, ya que abarca diversos títulos competenciales asumidos por Canarias. Así, y en primer lugar, se sustenta en un bloque de competencias exclusivas, tales como cultura y patrimonio cultural (artículos 136 y 137 EAC); deportes y actividades de ocio (artículo 138 EAC); organización, funcionamiento interno, evaluación, inspección y control de los centros, servicios y establecimientos sanitarios y en la atención sociosanitaria, incluida la inmigración (artículos 141 y 144 EAC); servicios sociales (artículo 142 EAC); políticas de género (artículo 145 EAC); juventud (artículo 146 EAC); protección de menores y promoción de las familias (artículo 147 EAC); y, finalmente, policía autonómica, protección civil y sistema penitenciario.
+La presente ley se dicta al amparo de distintos títulos competenciales contemplados en el nuevo Estatuto de Autonomía de Canarias vigente tras la reforma efectuada en virtud de la Ley Orgánica 1/2018, de 5 de noviembre, y constituye un ejemplo de norma legislativa trasversal, ya que abarca diversos títulos competenciales asumidos por Canarias. Así, y en primer lugar, se sustenta en un bloque de competencias exclusivas, tales como cultura y patrimonio cultural (artículos 136 y 137 EAC); deportes y actividades de ocio (artículo 138 EAC); organización, funcionamiento interno, evaluación, inspección y control de los centros, servicios y establecimientos sanitarios y en la atención sociosanitaria, incluida la inmigración (artículos 141 y 144 EAC); servicios sociales (artículo 142 EAC); políticas de género (artículo 145 EAC); juventud (artículo 146 EAC); protección de menores y promoción de las familias (artículo 147 EAC); y, finalmente, policía autonómica, protección civil y sistema penitenciario.
 
 En segundo lugar, en relación con las competencias de desarrollo legislativo y ejecución en materia de educación (artículo 133 EAC) y de enseñanza universitaria (artículo 134 EAC); e, igualmente, en materia de medios de comunicación social y audiovisual (artículo 164 EAC) y de cooperación internacional al desarrollo (artículos 195.2 y 198.3).
 
@@ -661,7 +628,7 @@ i) Solicitar en cualquier momento una segunda opinión de las personas profesion
 
 j) Recibir las prestaciones descritas en esta ley en el menor plazo posible y de forma directa y no segregada.
 
-2. Dentro de sus competencias, y previo cumplimiento de los requisitos y trámites previstos en la [Ley 16/2003](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/L16_2003_prevencion_proteccion_integral_mujeres_contra_violencia.md), de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud, el sistema sanitario público de Canarias:
+2. Dentro de sus competencias, y previo cumplimiento de los requisitos y trámites previstos en la Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud, el sistema sanitario público de Canarias:
 
 a) Proporcionará a las personas trans que así lo soliciten el tratamiento hormonal, considerando siempre el formato de administración más adecuado para la persona solicitante y en base a sus expectativas en relación con la gestión de su propio cuerpo, de acuerdo con su derecho a la autodeterminación de la identidad o expresión de género sentida. En el caso de menores de edad, la atención se realizará en los términos expresados en el artículo siguiente de esta ley.
 
@@ -717,7 +684,7 @@ f) Con carácter previo al recurso ante la autoridad judicial, desde el Servicio
 
 g) El personal sanitario debe brindar toda la información necesaria a las personas que ostentan la tutela y a quienes representan legalmente a las personas trans, sin que esta información sea parcializada, sesgada o pretenda influir en la formación de criterios contrarios a los que salvaguardan la autonomía, la integridad física y mental y la libre determinación.
 
-h) Resultará de aplicación a la atención sanitaria de las personas trans menores de edad en la Comunidad Autónoma de Canarias la [Ley 1/1997](../../autonómica/canarias/01_marco_normativo_general_y_organico/L1_1997_atencion_integral_menores.md), de 7 de febrero, de atención integral a menores, en lo que no se oponga a este artículo y al resto de la presente ley o normativa que en el futuro la sustituya.
+h) Resultará de aplicación a la atención sanitaria de las personas trans menores de edad en la Comunidad Autónoma de Canarias la Ley 1/1997, de 7 de febrero, de atención integral a menores, en lo que no se oponga a este artículo y al resto de la presente ley o normativa que en el futuro la sustituya.
 
 ## Capítulo IV. Atención sanitaria a las personas intersexuales.
 
@@ -741,7 +708,7 @@ e) Se establecerá un protocolo específico de actuación en materia de intersex
 
 4. En materia de consentimiento de la persona menor de edad intersexual se seguirán las reglas establecidas en el apartado 3 del artículo 26 de la presente ley.
 
-5. Resultará de aplicación a la atención sanitaria de las personas intersexuales menores de edad en la Comunidad Autónoma de Canarias la [Ley 1/1997](../../autonómica/canarias/01_marco_normativo_general_y_organico/L1_1997_atencion_integral_menores.md), de 7 de febrero, de atención integral a menores, en lo que no se oponga a este artículo y al resto de la presente ley o normativa que en el futuro la sustituya.
+5. Resultará de aplicación a la atención sanitaria de las personas intersexuales menores de edad en la Comunidad Autónoma de Canarias la Ley 1/1997, de 7 de febrero, de atención integral a menores, en lo que no se oponga a este artículo y al resto de la presente ley o normativa que en el futuro la sustituya.
 
 6. El personal sanitario debe brindar toda la información necesaria a las personas que ostentan la tutela y a quienes representen legalmente a las personas intersexuales, sin que esta información sea parcializada, sesgada o pretenda influir en la formación de criterios contrarios a los que salvaguardan la autonomía, la integridad física y mental y la libre determinación.
 
@@ -1411,45 +1378,56 @@ Canarias, 7 de junio de 2021.–El Presidente, Ángel Víctor Torres Pérez.
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-2010-4518**](./L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
-- **Fundamentado en**: [**BOE-A-2015-8222**](../01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- **Fundamentado en**: [**LO1_1996 Proteccion Juridica del Menor**](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
-- **Fundamentado en**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
-- **Fundamento de**: [**L4_2023 Ley del Gobierno de Canarias**](../../autonómica/canarias/01_marco_normativo_general_y_organico/L4_2023_presidencia_gobierno_canarias.md)
-- **Fundamento de**: [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../../autonómica/canarias/01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
+- **Fundamentado en**: **BOE-A-2010-4518**
+- **Fundamentado en**: **BOE-A-2015-8222**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamentado en**: **L40_2015 Regimen Juridico del Sector Publico**
+- **Fundamentado en**: **LO1_1996 Proteccion Juridica del Menor**
+- **Fundamentado en**: **LO3_2018 Proteccion de Datos Personales (LOPDGDD)**
+- **Fundamento de**: **L4_2023 Ley del Gobierno de Canarias**
+- **Fundamento de**: **D84_2024 Reglamento Organico de la Consejeria de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**LO1_2018 Estatuto de Autonomia de Canarias**](../../autonómica/canarias/01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
-- [**L1_1997 Ley de Atencion Integral a los Menores de Canarias**](../../autonómica/canarias/01_marco_normativo_general_y_organico/L1_1997_atencion_integral_menores.md)
-- [**L16_2003 Prevencion y Proteccion de Mujeres contra la Violencia de Genero**](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/L16_2003_prevencion_proteccion_integral_mujeres_contra_violencia.md)
-- [**BOE-A-2015-8222**](../01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
-- [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- [**LO1_1996 Proteccion Juridica del Menor**](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
-- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
-- [**BOE-A-2010-4518**](./L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
+- **LO1_2018 Estatuto de Autonomia de Canarias**
+- **L1_1997 Ley de Atencion Integral a los Menores de Canarias**
+- **L16_2003 Prevencion y Proteccion de Mujeres contra la Violencia de Genero**
+- **BOE-A-2015-8222**
+- **L39_2015 Procedimiento Administrativo Comun**
+- **L40_2015 Regimen Juridico del Sector Publico**
+- **LO1_1996 Proteccion Juridica del Menor**
+- **LO3_2018 Proteccion de Datos Personales (LOPDGDD)**
+- **BOE-A-2010-4518**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Modifica**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md) desde *(Art. 18)*
-- **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md) desde *(Título Preliminar, Art. 6)*
-- **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md) (Art. 9) desde *(Título II, Capítulo III. Asistencia sanitaria a personas trans., Art. 26)*
-- **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md) (Art. 2, Art. 11) desde *(Título II, Capítulo III. Asistencia sanitaria a personas trans., Art. 26)*
-- **Modifica**: [**BOE-A-2015-8222**](../01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md) desde *(Título II, Capítulo V. Actuación institucional en materia sanitaria., Art. 28)*
-- **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md) (Art. 2, Art. 11) desde *(Título III, Capítulo II. Protocolos y planes de actuación., Art. 34)*
-- **Fundamentado en**: [**BOE-A-2010-4518**](./L1_2010_canaria_igualdad_entre_mujeres_hombres.md) (Art. 6) desde *(Título I, Capítulo II. Medidas generales relativas a la identidad y expresión de género, así como las características sexuales., Art. 13)*
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) desde *(Título XII, Art. 65)*
-- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) desde *(Título XII, Art. 65)*
+### Relaciones Directas
+- **Cita**: [**BOE-A-2010-4518**](./L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
+- **Cita**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- **Cita**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Modifica**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+- **Modifica**: [**BOE-A-2015-8222**](../01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
+- **Fundamentado en**: [**BOE-A-2010-4518**](./L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
 - **Fundamentado en**: [**BOE-A-2015-8222**](../01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
 - **Fundamentado en**: [**LO1_1996 Proteccion Juridica del Menor**](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
 - **Fundamentado en**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
-- **Cita a**: [**BOE-A-2010-4518**](./L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
-- **Cita a**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md) desde *(Título I, Capítulo I. Tratamiento administrativo de la identidad y expresión de género, así como de las características sexuales., Art. 9)*
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) desde *(Título I, Capítulo II. Medidas generales relativas a la identidad y expresión de género, así como las características sexuales., Art. 16)*
-- **Cita a**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md) desde *(Título II, Capítulo V. Actuación institucional en materia sanitaria., Art. 31)*
+- **Articulos**: [**BOE-A-2015-8222**](../01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
+- **Articulos**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Articulos**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Articulos**: [**LO1_1996 Proteccion Juridica del Menor**](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+- **Articulos**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- **Articulos**: [**BOE-A-2010-4518**](./L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
+
+### Fundamentos de Derecho
+- [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**LO1_1996 Proteccion Juridica del Menor**](../01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+- [**BOE-A-2015-8222**](../01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**BOE-A-2010-4518**](./L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
+

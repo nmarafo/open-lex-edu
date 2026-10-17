@@ -1,7 +1,11 @@
 ---
 id: norm-cyl-r18-9-2025
-codigo_sintetizado: R18_09_2025 Directrices planes actividades Inspeccion Educativa Castilla y Leon
-titulo: Resolución de 18 de septiembre de 2025, de la Secretaría General de la Consejería de Educación, por la que se establecen las directrices para la elaboración de los planes anuales de actividades de las Áreas de Inspección Educativa y el plan de formación específica de la Inspección Educativa en Castilla y León
+codigo_sintetizado: R18_09_2025 Directrices planes actividades Inspeccion Educativa
+  Castilla y Leon
+titulo: Resolución de 18 de septiembre de 2025, de la Secretaría General de la Consejería
+  de Educación, por la que se establecen las directrices para la elaboración de los
+  planes anuales de actividades de las Áreas de Inspección Educativa y el plan de
+  formación específica de la Inspección Educativa en Castilla y León
 jurisdiccion: Castilla y León
 ambito: Autonómico
 organo_emisor: Secretaría General de la Consejería de Educación
@@ -26,8 +30,9 @@ tags:
 relaciones:
   fundamentado_en:
   - norma_id: norm-cyl-d-14-2022
+fundamentos_derecho:
+- norma_id: norm-es-lo-3-2022
 ---
-
 # Resolución de 18 de septiembre de 2025, de la Secretaría General de la Consejería de Educación, por la que se establecen las directrices para la elaboración de los planes anuales de actividades de las Áreas de Inspección Educativa y el plan de formación específica de la Inspección Educativa en Castilla y León
 
 ## Preámbulo
@@ -48,7 +53,7 @@ La presente resolución tiene por objeto fijar las directrices para la elaboraci
 
 Durante el curso escolar, las Áreas de Inspección Educativa desarrollarán con carácter preferente las siguientes líneas de intervención:
 a) Supervisión de la implantación curricular y pedagógica LOMLOE en todas las etapas educativas, analizando el diseño de las situaciones de aprendizaje y los instrumentos de evaluación formativa.
-b) Seguimiento y asesoramiento en la aplicación del nuevo marco legal de la Formación Profesional (Ley Orgánica 3/2022).
+b) Seguimiento y asesoramiento en la aplicación del nuevo marco legal de la Formación Profesional ([Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)).
 c) Verificación de la inclusión educativa, analizando la adecuada escolarización y dotación de recursos para el alumnado con necesidades educativas especiales y necesidades específicas de apoyo educativo.
 d) Supervisión del funcionamiento de la figura del coordinador o coordinadora de bienestar y protección del alumnado en cumplimiento de la LOPIVI, y seguimiento de los protocolos ante acoso escolar y ciberacoso.
 e) Evaluación de la función directiva y seguimiento de los docentes nombrados funcionarios en prácticas.
@@ -70,3 +75,14 @@ Al concluir las actividades escolares de cada curso, cada Área de Inspección e
 ## Disposición final única. Eficacia
 
 La presente resolución surtirá efectos a partir del día siguiente al de su publicación en el Boletín Oficial de Castilla y León.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**D14_2022 Estructura Organica Consejeria Educacion**](../01_marco_normativo_general_y_organico/D14_2022_estructura_organica_consejeria_educacion.md)
+
+### Fundamentos de Derecho
+- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+

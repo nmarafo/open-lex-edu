@@ -1,7 +1,9 @@
 ---
 id: norm-ext-r29-8-2025
 codigo_sintetizado: R29_08_2025 Regulacion fase de practicas cuerpos docentes Extremadura
-titulo: Resolución de 29 de agosto de 2025, de la Dirección General de Personal Docente, por la que se regula la fase de prácticas de las personas aspirantes seleccionadas en los procedimientos selectivos para ingreso en los cuerpos docentes en Extremadura
+titulo: Resolución de 29 de agosto de 2025, de la Dirección General de Personal Docente,
+  por la que se regula la fase de prácticas de las personas aspirantes seleccionadas
+  en los procedimientos selectivos para ingreso en los cuerpos docentes en Extremadura
 jurisdiccion: Extremadura
 ambito: Autonómico
 organo_emisor: Dirección General de Personal Docente
@@ -27,13 +29,15 @@ tags:
 relaciones:
   fundamentado_en:
   - norma_id: norm-es-rd-276-2007
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-rd-276-2007
 ---
-
 # Resolución de 29 de agosto de 2025, de la Dirección General de Personal Docente, por la que se regula la fase de prácticas de las personas aspirantes seleccionadas en los procedimientos selectivos para ingreso en los cuerpos docentes en Extremadura
 
 ## Preámbulo
 
-El artículo 29 del Real Decreto 276/2007, de 23 de febrero, por el que se aprueba el Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la Ley Orgánica 2/2006, de 3 de mayo, de Educación, preceptúa que los procedimientos de selección de ingreso comprenderán una fase de prácticas tutelada que formará parte del proceso selectivo.
+El artículo 29 del [Real Decreto 276/2007](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md), de 23 de febrero, por el que se aprueba el Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, preceptúa que los procedimientos de selección de ingreso comprenderán una fase de prácticas tutelada que formará parte del proceso selectivo.
 
 Finalizadas las fases de oposición y concurso de los procedimientos selectivos convocados en Extremadura, y una vez publicada la relación de personas aspirantes seleccionadas, procede nombrarlas funcionarias en prácticas y fijar el marco normativo de su período tutelado de docencia.
 
@@ -88,3 +92,15 @@ Finalizada la evaluación definitiva, la Dirección General de Personal Docente 
 ## Disposición final única. Entrada en vigor
 
 La presente resolución entrará en vigor el día siguiente al de su publicación en el Diario Oficial de Extremadura.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+

@@ -1,7 +1,11 @@
 ---
 id: norm-clm-r1-9-2025
-codigo_sintetizado: R01_09_2025 Instrucciones organizacion y funcionamiento centros Castilla-La Mancha
-titulo: Resolución de 1 de septiembre de 2025, de la Dirección General de Innovación Educativa y Centros, por la que se dictan instrucciones de organización y funcionamiento para el desarrollo del curso escolar en los centros docentes públicos de Castilla-La Mancha
+codigo_sintetizado: R01_09_2025 Instrucciones organizacion y funcionamiento centros
+  Castilla-La Mancha
+titulo: Resolución de 1 de septiembre de 2025, de la Dirección General de Innovación
+  Educativa y Centros, por la que se dictan instrucciones de organización y funcionamiento
+  para el desarrollo del curso escolar en los centros docentes públicos de Castilla-La
+  Mancha
 jurisdiccion: Castilla-La Mancha
 ambito: Autonómico
 organo_emisor: Dirección General de Innovación Educativa y Centros
@@ -27,17 +31,24 @@ tags:
 relaciones:
   fundamentado_en:
   - norma_id: norm-clm-l-7-2010
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-clm-d-85-2018
+- norma_id: norm-clm-d80-2022
+- norma_id: norm-clm-d81-2022
+- norma_id: norm-clm-d82-2022
+- norma_id: norm-clm-d83-2022
+- norma_id: norm-clm-l-7-2010
 ---
-
 # Resolución de 1 de septiembre de 2025, de la Dirección General de Innovación Educativa y Centros, por la que se dictan instrucciones de organización y funcionamiento para el desarrollo del curso escolar en los centros docentes públicos de Castilla-La Mancha
 
 ## Preámbulo
 
-La Ley 7/2010, de 20 de julio, de Educación de Castilla-La Mancha, reconoce a los centros docentes autonomía pedagógica, de organización y de gestión para definir su modelo educativo en el marco de las directrices y prioridades de la Administración educativa autonómica.
+La [Ley 7/2010](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md), de 20 de julio, de Educación de Castilla-La Mancha, reconoce a los centros docentes autonomía pedagógica, de organización y de gestión para definir su modelo educativo en el marco de las directrices y prioridades de la Administración educativa autonómica.
 
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE), modificada por la Ley Orgánica 3/2020, de 29 de diciembre (LOMLOE), encomienda a las Administraciones educativas la regulación de los aspectos organizativos y de funcionamiento que permitan el inicio ordenado de las actividades lectivas, la distribución de horarios y la elaboración de los documentos programáticos institucionales.
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE), modificada por la Ley Orgánica 3/2020, de 29 de diciembre (LOMLOE), encomienda a las Administraciones educativas la regulación de los aspectos organizativos y de funcionamiento que permitan el inicio ordenado de las actividades lectivas, la distribución de horarios y la elaboración de los documentos programáticos institucionales.
 
-En Castilla-La Mancha, el Decreto 80/2022, el Decreto 81/2022, el Decreto 82/2022 y el Decreto 83/2022 establecen la ordenación y el currículo de las etapas de Educación Infantil, Primaria, Secundaria Obligatoria y Bachillerato, respectivamente. Resulta imprescindible coordinar las directrices de comienzo de curso en los centros públicos de la región, facilitando la labor directiva y pedagógica de los claustros.
+En Castilla-La Mancha, el [Decreto 80/2022](../03_ordenacion_curricular_y_ensenanzas/D80_2022_ordenacion_curriculo_educacion_infantil.md), el [Decreto 81/2022](../03_ordenacion_curricular_y_ensenanzas/D81_2022_ordenacion_curriculo_educacion_primaria.md), el [Decreto 82/2022](../03_ordenacion_curricular_y_ensenanzas/D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md) y el [Decreto 83/2022](../03_ordenacion_curricular_y_ensenanzas/D83_2022_ordenacion_curriculo_bachillerato.md) establecen la ordenación y el currículo de las etapas de Educación Infantil, Primaria, Secundaria Obligatoria y Bachillerato, respectivamente. Resulta imprescindible coordinar las directrices de comienzo de curso en los centros públicos de la región, facilitando la labor directiva y pedagógica de los claustros.
 
 En su virtud, y en uso de las competencias atribuidas a esta Dirección General, se resuelve:
 
@@ -63,7 +74,7 @@ d) Planificación del período de adaptación para el alumnado de primer y segun
 
 2. La PGA integrará preceptivamente:
 a) Los objetivos prioritarios de centro para el curso académico.
-b) El Plan de Atención a la Diversidad e Inclusión, en el marco del Decreto 85/2018.
+b) El Plan de Atención a la Diversidad e Inclusión, en el marco del [Decreto 85/2018](../06_atencion_diversidad_y_orientacion/D85_2018_inclusion_educativa_alumnado.md).
 c) El Plan de Convivencia y las directrices de la coordinación de bienestar y protección del alumnado (LOPIVI).
 d) El Plan de Lectura y el Plan Digital de Centro.
 e) El programa anual de actividades complementarias y extracurriculares.
@@ -83,3 +94,20 @@ La Inspección de Educación supervisará la correcta elaboración y aplicación
 ## Disposición final única. Eficacia
 
 La presente resolución surtirá efectos a partir del inicio del curso escolar de su publicación en el Diario Oficial de Castilla-La Mancha (DOCM).
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**L7_2010 Ley de Educacion de Castilla-La Mancha**](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D85_2018 Inclusion Educativa**](../06_atencion_diversidad_y_orientacion/D85_2018_inclusion_educativa_alumnado.md)
+- [**D80_2022**](../03_ordenacion_curricular_y_ensenanzas/D80_2022_ordenacion_curriculo_educacion_infantil.md)
+- [**D81_2022**](../03_ordenacion_curricular_y_ensenanzas/D81_2022_ordenacion_curriculo_educacion_primaria.md)
+- [**D82_2022**](../03_ordenacion_curricular_y_ensenanzas/D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md)
+- [**D83_2022**](../03_ordenacion_curricular_y_ensenanzas/D83_2022_ordenacion_curriculo_bachillerato.md)
+- [**L7_2010 Ley de Educacion de Castilla-La Mancha**](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md)
+

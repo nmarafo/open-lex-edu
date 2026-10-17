@@ -46,14 +46,17 @@ fundamentos_derecho:
 - norma_id: norm-and-o-30-5-2023-eso
 - norma_id: norm-and-o-30-5-2023-primaria
 - norma_id: norm-and-d328-2010
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-rd-95-2022
 - norma_id: norm-es-2010-12201
+categoria: 03_ordenacion_curricular_y_ensenanzas
+fecha_promulgacion: '2023-06-02'
+comunidad_autonoma: Andalucía
 ---
-# [Orden de 30 de mayo de 2023](./O30_5_2023_desarrollo_curriculo_evaluacion_bachillerato_andalucia.md), por la que se desarrolla el currículo correspondiente a la etapa de Educación Infantil en la Comunidad Autónoma de Andalucía, se regulan determinados aspectos de la atención a la diversidad y a las diferencias individuales, se establece la ordenación de la evaluación del proceso de aprendizaje del alumnado y se determinan los procesos de tránsito entre ciclos y con Educación Primaria.
+
+# Orden de 30 de mayo de 2023, por la que se desarrolla el currículo correspondiente a la etapa de Educación Infantil en la Comunidad Autónoma de Andalucía, se regulan determinados aspectos de la atención a la diversidad y a las diferencias individuales, se establece la ordenación de la evaluación del proceso de aprendizaje del alumnado y se determinan los procesos de tránsito entre ciclos y con Educación Primaria.
 
 ## Preámbulo
 
@@ -78,7 +81,7 @@ materia.
 En el ejercicio de esta competencia se ha publicado el [Decreto 100/2023](./D100_2023_ordenacion_curriculo_educacion_infantil_andalucia.md), de 9 de 
 mayo, por el que se establece la ordenación y el currículo de la etapa de Educación 
 Infantil en la Comunidad Autónoma de Andalucía, de conformidad con lo dispuesto en la 
-[Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, y en el [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1 de 
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y en el [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1 de 
 febrero, quedando derogado el Decreto 428/2008, de 29 de julio, por el que se establece 
 la ordenación y las enseñanzas correspondientes a la Educación Infantil en Andalucía.
 Como desarrollo del [Decreto 100/2023](./D100_2023_ordenacion_curriculo_educacion_infantil_andalucia.md), de 9 de mayo, se hace necesario disponer de 
@@ -771,7 +774,7 @@ habrá de publicarse en el Boletín Oficial de la Junta de Andalucía.
 1. El contenido de los artículos 5.1, 5.2, 5.5 reproduce, total o parcialmente, normas 
 dictadas por el Estado al amparo del artículo 149.1.30.ª de la Constitución Española, 
 recogidas en los artículos 14 de «Ordenación y principios pedagógicos» y 75.2 de 
-«Inclusión educativa, social y laboral», de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+«Inclusión educativa, social y laboral», de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 2. El contenido de los artículos 4.1, 4.2, 4.5, 5.1, 5.2, 6.3, 7.1, reproduce, total 
 o parcialmente, normas dictadas por el Estado al amparo del artículo 149.1.30.ª de la 
 Constitución Española, recogidas en los artículos 8.1, 8.2 de «Áreas», 11.2 del «Horario», 
@@ -4720,7 +4723,24 @@ Fdo.:_____________________________________                                     F
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)**](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
-- **Desarrolla**: [**LO2_2006 Ley Orgánica de Educación**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 
+### Fundamentos de Derecho
+- [Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía.](../01_marco_normativo_general_y_organico/L12_2007_promocion_igualdad_genero_andalucia.md)
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [Decreto 149/2009, de 12 de mayo, por el que se regulan los centros que imparten el prim...](../02_gestion_y_administracion_centros/D149_2009_regulacion_centros_primer_ciclo_educacion_infantil_andalucia.md)
+- [Decreto 100/2023, de 9 de mayo, por el que se establece la ordenación y el currículo de...](./D100_2023_ordenacion_curriculo_educacion_infantil_andalucia.md)
+- [**O30_5_2023 Desarrollo Curriculo Evaluacion Bachillerato Andalucia**](./O30_5_2023_desarrollo_curriculo_evaluacion_bachillerato_andalucia.md)
+- [**O30_5_2023 Desarrollo Curriculo Evaluacion Eso Andalucia**](./O30_5_2023_desarrollo_curriculo_evaluacion_eso_andalucia.md)
+- [**O30_5_2023 Desarrollo Curriculo Evaluacion Primaria Andalucia**](./O30_5_2023_desarrollo_curriculo_evaluacion_primaria_andalucia.md)
+- [Decreto 328/2010, de 13 de julio, por el que se aprueba el Reglamento Orgánico de las e...](../04_organizacion_escolar_y_funcionamiento/D328_2010_reglamento_organico_escuelas_infantiles_colegios_primaria_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**RD95_2022 Ensenanzas Minimas de Educacion Infantil**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

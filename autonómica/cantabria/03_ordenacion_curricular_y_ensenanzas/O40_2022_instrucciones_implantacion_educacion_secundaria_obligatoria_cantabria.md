@@ -1,7 +1,9 @@
 ---
 id: norm-ctb-o-40-2022
 codigo_sintetizado: Orden EDU/40/2022
-titulo: Orden EDU/40/2022, de 8 de agosto, por la que se dictan instrucciones para la implantación de la Educación Secundaria Obligatoria en la Comunidad Autónoma de Cantabria
+titulo: Orden EDU/40/2022, de 8 de agosto, por la que se dictan instrucciones para
+  la implantación de la Educación Secundaria Obligatoria en la Comunidad Autónoma
+  de Cantabria
 jurisdiccion: Cantabria
 ambito: Autonómico
 organo_emisor: Consejería de Educación y Formación Profesional
@@ -29,33 +31,34 @@ relaciones:
   - norma_id: norm-ctb-d73-2022
     tipo: Decreto
     numero: 73/2022
-    titulo: Decreto 73/2022, de 27 de julio, por el que se establece el currículo de la Educación Secundaria Obligatoria y del Bachillerato en la Comunidad Autónoma de Cantabria
-  - norma_id: norm-est-rd-217-2022
-    tipo: Real Decreto
-    numero: 217/2022
-    titulo: Real Decreto 217/2022, de 29 de marzo, por el que se establece la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria
+    titulo: Decreto 73/2022, de 27 de julio, por el que se establece el currículo
+      de la Educación Secundaria Obligatoria y del Bachillerato en la Comunidad Autónoma
+      de Cantabria
   desarrolla:
   - norma_id: norm-ctb-d73-2022
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-rd-217-2022
+- norma_id: norm-ctb-d73-2022
 ---
-
 # Orden EDU/40/2022, de 8 de agosto, por la que se dictan instrucciones para la implantación de la Educación Secundaria Obligatoria en la Comunidad Autónoma de Cantabria
 
 ## Preámbulo
 
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación, define las características básicas de 
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, define las características básicas de 
 la Educación Secundaria Obligatoria y determina, en su artículo 6.5, que las Administraciones 
 educativas competentes establecerán el currículo de las distintas enseñanzas reguladas en la 
 referida Ley, del que formarán parte los aspectos básicos relativos a los objetivos, competencias, contenidos, métodos pedagógicos y criterios de evaluación que constituyen las enseñanzas mínimas.
-El Real Decreto 217/2022, de 29 de marzo, establece la ordenación y las enseñanzas mínimas correspondientes a la Educación Secundaria Obligatoria, configurada como una etapa 
+El [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo, establece la ordenación y las enseñanzas mínimas correspondientes a la Educación Secundaria Obligatoria, configurada como una etapa 
 educativa con identidad propia para un alumnado de edades comprendidas entre los doce y los 
 dieciséis años, al cabo de la cual pueden, legalmente, incorporarse al mundo del trabajo y que 
 posibilita que todo el alumnado pueda tener acceso a la educación y, por ende, a la cultur a.
 El objetivo de esta etapa es garantizar a todo el alumnado las mismas oportunidades de 
 formación y de titulación.
-El Decreto 73/2022, de 27 de julio, por el que se establece el currículo de la Educación 
+El [Decreto 73/2022](./D73_2022_curriculo_educacion_secundaria_obligatoria_bachillerato.md), de 27 de julio, por el que se establece el currículo de la Educación 
 Secundaria Obligatoria y del Bachillerato en la Comunidad Autónoma de Cantabria, desarrolla, 
 además de los contenidos mínimos establecidos a nivel estatal para la etapa de Bachillerato, 
-los elementos curriculares recogidos en el Real Decreto 217/2022, de 29 de marzo, por el que 
+los elementos curriculares recogidos en el [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo, por el que 
 se establece la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria.
 La presente orden, en desarrollo del citado decreto, concreta la ordenación de la etapa de 
 Educación Secundaria y las condiciones en las que los centros, en el marco de su autonomía, 
@@ -82,7 +85,7 @@ del Bachillerato en la Comunidad Autónoma de Cantabria.
 
 1. El número máximo de alumnos en cada uno de los grupos de la Educación Secundaria 
 Obligatoria será de treinta, garantizándose en todo momento la continuidad del alumnado 
-matriculado en el centro. Dicho número podrá ser incrementado cuando se produzcan necesidades derivadas de los supuestos previstos en el artículo 87.2 de la Ley Orgánica 2/2006, de 
+matriculado en el centro. Dicho número podrá ser incrementado cuando se produzcan necesidades derivadas de los supuestos previstos en el artículo 87.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 
 3 de mayo.
 2. En los grupos en los que se escolarice alumnado con necesidades educativas especiales, 
 el número máximo de alumnos por grupo será de veinticinco en aquellas unidades en las que 
@@ -103,11 +106,11 @@ lectivo semanal correspondiente se ajustará a lo establecido en el anexo I.
 3. No obstante lo dispuesto en los apartados anteriores, los centros podrán presentar a 
 la Consejería competente en materia de Educación un proyecto de horario diferente para su 
 aprobación en las condiciones y siguiendo el procedimiento que dicha Consejería determine. 
-Dicho proyecto, que respetará el horario mínimo establecido en el Real Decreto 217/2022, de 
+Dicho proyecto, que respetará el horario mínimo establecido en el [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 
 29 de marzo, deberá ser previamente aprobado por el Claustro de profesores, y el Consejo 
 Escolar del centro.
 4. Los centros educativos deberán elaborar las programaciones didácticas de las materias 
-de acuerdo con lo recogido en el anexo I-A del Decreto 73/2022, de 27 de julio, y en el anexo 
+de acuerdo con lo recogido en el anexo I-A del [Decreto 73/2022](./D73_2022_curriculo_educacion_secundaria_obligatoria_bachillerato.md), de 27 de julio, y en el anexo 
 II de la presente orden.
 
 ### Artículo 4. Especificaciones sobre las materias optativas en los tres primeros cursos de la 
@@ -154,7 +157,7 @@ h) Taller de Creatividad Musical.
 
 Secundaria Obligatoria.
 En el cuarto curso de la Enseñanza Secundaria Obligatoria, todo el alumnado debe cursar, 
-además de las materias que se recogen en el artículo 11.1 del Decreto 73/2022, de 27 de julio, 
+además de las materias que se recogen en el artículo 11.1 del [Decreto 73/2022](./D73_2022_curriculo_educacion_secundaria_obligatoria_bachillerato.md), de 27 de julio, 
 tres materias de entre las que se enumeran en el artículo 11.2 del citado decreto, y además 
 una optativa de entre las siguientes:
 a) Artes Escénicas y Danza.
@@ -301,7 +304,7 @@ reflexión, el pensamiento y la responsabilidad en los mismos.
 ### Artículo 12. Consejo orientador.
 
 1. Al finalizar el segundo curso de la Educación Secundaria Obligatoria, de conformidad con 
-lo establecido en el artículo 19, apartado 5, del Decreto 73/2022, de 27 de julio, por el que se 
+lo establecido en el artículo 19, apartado 5, del [Decreto 73/2022](./D73_2022_curriculo_educacion_secundaria_obligatoria_bachillerato.md), de 27 de julio, por el que se 
 establece el currículo de la Educación Secundaria Obligatoria y del Bachillerato en la Comunidad Autónoma de Cantabria, se entregará a los padres, madres o tutores legales del alumnado 
 un consejo orientador que deberá incluir, al menos, la siguiente información:
 a) Grado del logro de los objetivos de la etapa y grado de adquisición de las competencias 
@@ -313,7 +316,7 @@ mación, especificando, entre otros, las recomendaciones referidas a los siguien
 Grado Básico.
 3º Incorporación a un Programa de Formación Profesional Básica.
 c) Conclusiones de la evaluación psicopedagógica, en su caso.
-2. Al finalizar la etapa, o en su caso, al concluir la escolarización obligatoria, según lo dispuesto en el artículo 19 apartado 6 del Decreto 73/2022, de 27 de julio, todo el alumnado 
+2. Al finalizar la etapa, o en su caso, al concluir la escolarización obligatoria, según lo dispuesto en el artículo 19 apartado 6 del [Decreto 73/2022](./D73_2022_curriculo_educacion_secundaria_obligatoria_bachillerato.md), de 27 de julio, todo el alumnado 
 recibirá un consejo orientador individualizado, con el objeto de que encuentre una opción adecuada para su futuro formativo, que incluirá la siguiente información:
 a) Grado de logro de objetivos y nivel de adquisición de las competencias clave.
 b) Campos académicos-profesionales por los que el alumno ha mostrado ma
@@ -322,7 +325,7 @@ c) Expectativas del alumno sobre su futuro académico y profesional.
 d) Propuesta del equipo docente sobre la opción y opciones académicas, formativas o profesionales más convenientes.
 e) Propuesta orientadora argumentada del equipo docente en relación con las opciones 
 formativas posteriores.
-3. De conformidad con lo dispuesto en el artículo 18, apartado 5, del Real Decreto 217/2022, 
+3. De conformidad con lo dispuesto en el artículo 18, apartado 5, del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), 
 de 29 de marzo, cuando el equipo docente proponga a un alumno su incorporación a un Ciclo 
 Formativo de Grado Básico al finalizar el tercer curso, dicha propuesta se formulará a través 
 de un nuevo consejo orientador que se emitirá con esa única finalidad.
@@ -370,7 +373,7 @@ centro educativo y se recogerá en su Programación General Anual.
 Tercera. Enseñanzas impartidas en Lenguas Extranjeras.
 La Consejería competente en materia de Educación podrá autorizar el desarrollo de programas de educación bilingüe o plurilingüe en centros docentes, en los que alguna o algunas 
 materias del currículo se impartan en lengua extranjera sin que ello suponga modificación del 
-currículo de las materias establecido en el Decreto 73/2022, de 27 de julio. En este caso, se 
+currículo de las materias establecido en el [Decreto 73/2022](./D73_2022_curriculo_educacion_secundaria_obligatoria_bachillerato.md), de 27 de julio. En este caso, se 
 procurará que, a lo largo de la etapa, el alumnado participante en estos programas adquiera la 
 terminología y las destrezas propias de las asignaturas en ambas lenguas.
 Cuarta. Enseñanzas de religión.
@@ -383,7 +386,7 @@ Las referencias hechas a materias optativas en la Orden EDU/94/2008, de 14 de oc
 por la que se establecen convalidaciones entre materias optativas de Educación Secundaria 
 Obligatoria y Bachillerato y asignaturas de enseñanzas profesionales de Música y Danza se 
 entenderán hechas a las materias del mismo tipo que se establecen en la nueva ordenación de 
-la Educación Secundaria Obligatoria derivada del Decreto 73/2022, de 27 de julio.
+la Educación Secundaria Obligatoria derivada del [Decreto 73/2022](./D73_2022_curriculo_educacion_secundaria_obligatoria_bachillerato.md), de 27 de julio.
 Sexta. Referencias de género.
 Todas las referencias para las que se usa la forma de masculino genérico, deben entenderse 
 aplicables indistintamente a mujeres y hombres.
@@ -558,3 +561,17 @@ TOTAL 30
  
  
 2022/6238
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**D73_2022**](./D73_2022_curriculo_educacion_secundaria_obligatoria_bachillerato.md)
+- **Desarrolla**: [**D73_2022**](./D73_2022_curriculo_educacion_secundaria_obligatoria_bachillerato.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
+- [**D73_2022**](./D73_2022_curriculo_educacion_secundaria_obligatoria_bachillerato.md)
+

@@ -29,24 +29,24 @@ tags:
 - ensenanzas_deportivas
 - comunidad_de_madrid
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-mad-d-63-2019
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2001-7022
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2007-19326
 - norma_id: norm-es-2010-12201
 - norma_id: norm-es-2007-10487
+relaciones: {}
 ---
 # Decreto 187/2021, de 21 de julio, del Consejo de Gobierno, por el que se regulan las pruebas de acceso a ciclos formativos de formación profesional y a las enseñanzas profesionales de artes plásticas y diseño y la prueba sustitutiva de los requisitos académicos para el acceso a las enseñanzas deportivas de régimen especial y a las formaciones deportivas en período transitorio en la Comunidad de Madrid
 
 ## Preámbulo
 
-El artículo 3 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, establece que el
+El artículo 3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece que el
 sistema educativo se organiza en etapas, ciclos, grados, cursos y niveles de enseñanza de
 forma que asegure la transición entre los mismos y, en su caso, dentro de cada uno de ellos.
 Para garantizar dicha transición entre etapas de las diferentes enseñanzas la legislación pre-
@@ -55,7 +55,7 @@ el acceso universal y permanente a la educación, facilitando una oferta de apre
 xibles que permitan adquirir las competencias básicas y, en su caso, las correspondientes ti-
 tulaciones, a aquellos jóvenes y adultos que abandonaron el sistema educativo sin ninguna
 titulación.
-En este sentido, la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, contempla la posibilidad de ac-
+En este sentido, la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, contempla la posibilidad de ac-
 ceder a las enseñanzas de formación profesional, a las enseñanzas profesionales de artes
 plásticas y diseño y a las enseñanzas deportivas de régimen especial, tanto de grado medio
 como de grado superior, mediante la superación de una prueba de acceso a aquellas perso-
@@ -77,7 +77,7 @@ ción profesional del sistema educativo, en el artículo 32 del [Real Decreto 13
 de octubre, por el que se establece la ordenación general de las enseñanzas deportivas de ré-
 gimen especial, y en el artículo 17 del [Real Decreto 596/2007](../../../estatal/05_alumnado_y_servicios_escolares/RD596_2007_establece_ordenacion_general_ensenanzas_profesionales_artes.md), de 4 de mayo, por el que se
 establece la ordenación general de las enseñanzas profesionales de artes plásticas y diseño.
-El artículo 41 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, contempla la posibilidad de ac-
+El artículo 41 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, contempla la posibilidad de ac-
 ceder a las enseñanzas de formación profesional, tanto de grado medio como de grado supe-
 rior, mediante la superación de una prueba de acceso. Dicha prueba deberá acreditar los co-
 nocimientos y habilidades suficientes para cursar con aprovechamiento los ciclos formativos
@@ -109,7 +109,7 @@ nos puedan optar entre realizar un ejercicio de Matemáticas o de Historia de Es
 algunos casos, para adecuar los contenidos de la prueba a la especificidad de determinados
 ciclos formativos. La parte específica consta de dos ejercicios que se agrupan en tres opcio-
 nes diferentes por su vinculación a determinadas familias profesionales o ciclos formativos.
-Por otra parte, el artículo 52 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, también permi-
+Por otra parte, el artículo 52 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, también permi-
 te acceder a los ciclos formativos de grado medio y superior de enseñanzas profesionales
 de artes plásticas y diseño a aquellos aspirantes que, careciendo de los requisitos académi-
 cos establecidos, superen una prueba de acceso. El mismo artículo prevé, además, que tan-
@@ -131,7 +131,7 @@ de 16 de abril, de la Consejería de Educación, por la que se regula para la Co
 Madrid el acceso a los ciclos formativos de grado medio y de grado superior de las ense-
 ñanzas profesionales de artes plásticas y diseño, norma que se deroga con el presente de-
 creto, y que recoge lo que establece el [Real Decreto 596/2007](../../../estatal/05_alumnado_y_servicios_escolares/RD596_2007_establece_ordenacion_general_ensenanzas_profesionales_artes.md), de 4 de mayo.
-El artículo 64 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, dispone que podrán acceder a
+El artículo 64 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, dispone que podrán acceder a
 los grados medio y superior de enseñanzas deportivas aquellos aspirantes que, careciendo de
 los títulos o certificados indicados en el apartado 2 del mismo artículo, superen una prueba de
 acceso regulada por las Administraciones educativas, de acuerdo con los criterios que esta-
@@ -265,10 +265,10 @@ La prueba común de acceso a ciclos formativos de grado medio se organizará en
 dos vías, de tal forma que se entenderá que dicha prueba corresponderá:
 1.o Por la vía de enseñanzas de formación profesional, a la prueba de acceso a los
 ciclos formativos de grado medio de formación profesional a la que alude el
-#### artículo 41.2 c) de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, el ar-
+#### artículo 41.2 c) de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, el ar-
 tículo 15 del Real Decreto 1147/2011, de 29 de julio, por el que se establece
 la ordenación general de la formación profesional del sistema educativo y el
-#### artículo 34 del [Decreto 63/2019](./D63_2019_ordenacion_organizacion_formacion_profesional_madrid.md), de 16 de julio, del Consejo de Gobierno, por
+#### artículo 34 del Decreto 63/2019, de 16 de julio, del Consejo de Gobierno, por
 el que se regula la ordenación y la organización de la formación profesional
 en la Comunidad de Madrid.
 Asimismo, en virtud de lo determinado en el artículo 31.2 del Real Decre-
@@ -278,7 +278,7 @@ prueba de acceso a la formación profesional de grado medio podrá sustituir a
 la prueba de acceso al mismo grado de las enseñanzas deportivas, en esta vía
 se entenderá incluida la prueba sustitutiva de los requisitos académicos para
 el acceso a las enseñanzas deportivas de grado medio a las que alude el artícu-
-lo 64.2 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, y a las formaciones depor-
+lo 64.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, y a las formaciones depor-
 tivas en período transitorio de nivel I según la disposición transitoria primera
 del [Real Decreto 1363/2007](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre.
 
@@ -290,24 +290,24 @@ profesionales de artes plásticas y diseño, para quienes no reúnen los requisi
 tos académicos para el acceso, a la que alude el artículo 16.3.a) del Real De-
 creto 596/2007, de 4 de mayo, por el que se establece la ordenación general
 de las enseñanzas profesionales de artes plásticas y diseño, en virtud de lo es-
-tablecido en el artículo 52.3 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+tablecido en el artículo 52.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 b)
 La prueba común de acceso a ciclos formativos de grado superior se organizará en
 tres vías, de tal forma que se entenderá que dicha prueba corresponderá:
 1.o Por la vía de enseñanzas de formación profesional, a la parte común de la prueba
 de acceso a los ciclos formativos de grado superior de formación profesional a
 la que aluden los artículos 18 y 20 del Real Decreto 1147/2011, de 29 de julio,
-en virtud de lo establecido en el artículo 41.3.d) de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md),
+en virtud de lo establecido en el artículo 41.3.d) de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
 de 3 de mayo, así como el artículo 34 del [Decreto 63/2019](./D63_2019_ordenacion_organizacion_formacion_profesional_madrid.md), de 16 de julio.
 2.o Por la vía de enseñanzas de artes plásticas y diseño, a la parte general de la
 prueba de acceso a los ciclos formativos de grado superior de las enseñanzas
 profesionales de artes plásticas y diseño a que se refiere el artículo 16.3.a) del
 [Real Decreto 596/2007](../../../estatal/05_alumnado_y_servicios_escolares/RD596_2007_establece_ordenacion_general_ensenanzas_profesionales_artes.md), de 4 de mayo, para quienes no reúnan los requisitos
 académicos para el acceso a los mismos, en virtud de lo establecido en el ar-
-tículo 52.3 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+tículo 52.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 3.o Por la vía de enseñanzas deportivas, a la prueba sustitutiva de los requisitos
 académicos para el acceso a las enseñanzas deportivas de grado superior a que
-se refiere el artículo 64.2 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, y de las
+se refiere el artículo 64.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, y de las
 formaciones deportivas en período transitorio de nivel III en virtud de la dis-
 posición transitoria primera del [Real Decreto 1363/2007](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre.
 c)
@@ -330,7 +330,7 @@ La prueba o parte específica de la prueba de acceso a ciclos formativos de grad
 superior de artes plásticas y diseño alude a la prueba específica prevista en el ar-
 tículo 14.3 del [Real Decreto 596/2007](../../../estatal/05_alumnado_y_servicios_escolares/RD596_2007_establece_ordenacion_general_ensenanzas_profesionales_artes.md), de 4 de mayo para quienes reúnen los re-
 quisitos académicos y a la parte específica de la prueba de acceso prevista en el
-#### artículo 16.3.b) del [Real Decreto 596/2007](../../../estatal/05_alumnado_y_servicios_escolares/RD596_2007_establece_ordenacion_general_ensenanzas_profesionales_artes.md), de 4 de mayo, para quienes no reúnen
+#### artículo 16.3.b) del Real Decreto 596/2007, de 4 de mayo, para quienes no reúnen
 los requisitos académicos, en virtud de lo dispuesto en el artículo 52.1 de la Ley
 Orgánica 2/2006, de 3 de mayo. Tanto la prueba específica como la parte especí-
 fica de la prueba de acceso coinciden en contenidos y estructura.
@@ -1727,7 +1727,7 @@ Medidas para la adaptación de las pruebas
 #### Artículo 51
 Solicitud para la adaptación de las pruebas
 1.
-De conformidad con lo dispuesto en el artículo 74.5 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md),
+De conformidad con lo dispuesto en el artículo 74.5 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
 de 3 de mayo, se adoptarán las medidas oportunas para la adaptación en la realización de
 las pruebas para quienes acrediten debidamente alguna discapacidad o necesidad educativa
 específica que les impida realizarlas de modo ordinario, según el procedimiento y condicio-
@@ -2923,11 +2923,11 @@ Científico Tecnológica
 CALIFICACIÓN 
 FINAL(3) 
 De acuerdo con el artículo 16 del [Real Decreto 596/2007](../../../estatal/05_alumnado_y_servicios_escolares/RD596_2007_establece_ordenacion_general_ensenanzas_profesionales_artes.md), de 4 de mayo, por el que se establece la ordenación general de las 
-enseñanzas profesionales de artes plásticas y diseño y conforme al artículo 52.3 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de 
+enseñanzas profesionales de artes plásticas y diseño y conforme al artículo 52.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de 
 Educación, la superación de esta prueba, que tiene validez en todo el territorio nacional, exime del requisito académico de acceso al 
 grado medio de las enseñanzas profesionales de artes plásticas y diseño, para lo cual deberán superar exclusivamente la prueba 
 específica que permita acreditar las aptitudes necesarias en cada caso a la que se refiere el artículo 14 del [Real Decreto 596/2007](../../../estatal/05_alumnado_y_servicios_escolares/RD596_2007_establece_ordenacion_general_ensenanzas_profesionales_artes.md), de 4 
-de mayo y el artículo 52.1 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación. 
+de mayo y el artículo 52.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. 
 La superación de esta prueba no dará derecho en ningún caso a la expedición del título de Graduado en Educación Secundaria 
 Obligatoria. 
 En …………………………………..……, a …….. de …………………………. de ……………. 
@@ -4057,11 +4057,11 @@ CALIFICACIÓN
 FINAL
 (4) 
 De acuerdo con el artículo 16 [Real Decreto 596/2007](../../../estatal/05_alumnado_y_servicios_escolares/RD596_2007_establece_ordenacion_general_ensenanzas_profesionales_artes.md), de 4 de mayo, por el que se establece la ordenación general de las enseñanzas 
-profesionales de artes plásticas y diseño y conforme al artículo 52.3 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, la 
+profesionales de artes plásticas y diseño y conforme al artículo 52.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, la 
 superación de esta prueba, que tiene validez en todo el territorio nacional, exime del requisito académico de acceso al grado superior de 
 las enseñanzas profesionales de artes plásticas y diseño, para lo cual deberán superar exclusivamente la prueba específica que permita 
 acreditar las aptitudes necesarias en cada caso a la que se refiere el artículo 14 del [Real Decreto 596/2007](../../../estatal/05_alumnado_y_servicios_escolares/RD596_2007_establece_ordenacion_general_ensenanzas_profesionales_artes.md), de 4 de mayo, y el artículo 
-52.2 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación. 
+52.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. 
 La superación de esta prueba no dará derecho en ningún caso a la expedición del título de Bachiller. 
 En ………………………….., a ……… de …………………………. de …………… 
 Vº Bº                                                                                                     
@@ -5386,9 +5386,9 @@ OPCIÓN DE LA PRUEBA DE
 ACCESO A CICLOS FORMATIVOS 
 DE GRADO SUPERIOR 
 FAMILIAS PROFESIONALES 
-[Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación. 
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. 
 (LOE) 
-[Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 
+Ley Orgánica 1/1990, de 
 3 de octubre, de 
 Ordenación General del 
 Sistema Educativo. 
@@ -5896,3 +5896,21 @@ Fdo.: ………………………………………………….
 cinco, o en su caso cuando se haya resuelto favorablemente la exención de la prueba específica de acceso a ciclos formativos de grado medio/superior de enseñanzas de artes 
 plásticas y diseño, en cuyo caso se consignará la expresión «EX». 
 (03/24.300/21)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [**D63_2019 Ordenacion y Organizacion de Formacion Profesional en Madrid**](./D63_2019_ordenacion_organizacion_formacion_profesional_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2007-19326**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**BOE-A-2007-10487**](../../../estatal/05_alumnado_y_servicios_escolares/RD596_2007_establece_ordenacion_general_ensenanzas_profesionales_artes.md)
+

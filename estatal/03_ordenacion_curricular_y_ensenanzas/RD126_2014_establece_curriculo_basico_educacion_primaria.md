@@ -40,110 +40,13 @@ relaciones:
   - norma_id: norm-es-2010-12201
     articulos_destino:
     - Art. 6
-  - norma_id: norm-es-lo-2-2006
-    articulos_destino:
-    - Art. 6 bis
-  - norma_id: norm-es-2021-20113
-    articulos_destino:
-    - Art. 6 bis
-  - norma_id: norm-es-2010-12201
-    articulos_destino:
-    - Art. 6 bis
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - Art. 13
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - Art. 13
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - Art. 13
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - Art. 14
-    articulos_destino:
-    - Art. 71
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - Art. 14
-    articulos_destino:
-    - Art. 71
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - Art. 14
-    articulos_destino:
-    - Art. 71
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - Art. 14
-    articulos_destino:
-    - Art. 20
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - Art. 14
-    articulos_destino:
-    - Art. 20
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - Art. 14
-    articulos_destino:
-    - Art. 20
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - Art. 14
-    articulos_destino:
-    - Art. 78
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - Art. 14
-    articulos_destino:
-    - Art. 78
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - Art. 14
-    articulos_destino:
-    - Art. 78
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - D. Adicional cuarta. Documentos oficiales de evaluación.
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - D. Adicional cuarta. Documentos oficiales de evaluación.
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - D. Adicional cuarta. Documentos oficiales de evaluación.
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - D. Adicional cuarta. Documentos oficiales de evaluación.
-    articulos_destino:
-    - Art. 111
-    disposiciones_destino:
-    - D. Adicional vigesimotercera
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - D. Adicional cuarta. Documentos oficiales de evaluación.
-    articulos_destino:
-    - Art. 111
-    disposiciones_destino:
-    - D. Adicional vigesimotercera
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - D. Adicional cuarta. Documentos oficiales de evaluación.
-    articulos_destino:
-    - Art. 111
-    disposiciones_destino:
-    - D. Adicional vigesimotercera
   cita:
   - norma_id: norm-es-2016-3229
-  - norma_id: norm-es-c-1978
   - norma_id: norm-es-lo-8-1985
     articulos_origen:
     - Art. 9
     articulos_destino:
     - Art. 4
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final cuarta. Entrada en vigor.
   desarrolla:
   - norma_id: norm-es-lo-2-2006
     articulos_destino:
@@ -181,21 +84,11 @@ relaciones:
     articulos_origen:
     - D. Adicional cuarta. Documentos oficiales de evaluación.
   fundamentado_en:
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 149
-    - Art. 27
   - norma_id: norm-es-lo-8-1985
     articulos_origen:
     - Art. 16
     articulos_destino:
     - Art. 4
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final primera. Calendario de implantación.
-    articulos_destino:
-    - Art. 149
-    - Art. 27
   - norma_id: norm-es-1999-23750
   - norma_id: norm-es-2010-12201
   - norma_id: norm-es-2016-3229
@@ -208,16 +101,12 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-ce-1978
   articulos:
-  - norma_id: '1'
-  - norma_id: '2'
   - norma_id: norm-es-1999-23750
   - norma_id: norm-es-lo-8-1985
   - norma_id: norm-es-2016-3229
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-mad-d-126-2014
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-1999-23750
 - norma_id: norm-es-lo-8-1985
@@ -225,19 +114,19 @@ fundamentos_derecho:
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 ---
-# Real [Decreto 126/2014](../../autonómica/madrid/05_alumnado_y_servicios_escolares/D126_2014_precios_publicos_servicios_comedor_escuelas_infantiles_madrid.md), de 28 de febrero, por el que se establece el currículo básico de la Educación Primaria.
+# Real Decreto 126/2014, de 28 de febrero, por el que se establece el currículo básico de la Educación Primaria.
 
 ## Preámbulo
 
-La [Ley Orgánica 8/2013](LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de la Calidad Educativa, ha modificado el artículo 6 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, para definir el currículo como la regulación de los elementos que determinan los procesos de enseñanza y aprendizaje para cada una de las enseñanzas. El currículo estará integrado por los objetivos de cada enseñanza y etapa educativa; las competencias, o capacidades para activar y aplicar de forma integrada los contenidos propios de cada enseñanza y etapa educativa, para lograr la realización adecuada de actividades y la resolución eficaz de problemas complejos, los contenidos, o conjuntos de conocimientos, habilidades, destrezas y actitudes que contribuyen al logro de los objetivos de cada enseñanza y etapa educativa y a la adquisición de competencias; la metodología didáctica, que comprende tanto la descripción de las prácticas docentes como la organización del trabajo de los docentes; los estándares y resultados de aprendizaje evaluables; y los criterios de evaluación del grado de adquisición de las competencias y del logro de los objetivos de cada enseñanza y etapa educativa. Los contenidos se ordenan en asignaturas, que se clasifican en materias, ámbitos, áreas y módulos en función de las enseñanzas, las etapas educativas o los programas en que participe el alumnado.
+La Ley Orgánica 8/2013, de 9 de diciembre, para la Mejora de la Calidad Educativa, ha modificado el artículo 6 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, para definir el currículo como la regulación de los elementos que determinan los procesos de enseñanza y aprendizaje para cada una de las enseñanzas. El currículo estará integrado por los objetivos de cada enseñanza y etapa educativa; las competencias, o capacidades para activar y aplicar de forma integrada los contenidos propios de cada enseñanza y etapa educativa, para lograr la realización adecuada de actividades y la resolución eficaz de problemas complejos, los contenidos, o conjuntos de conocimientos, habilidades, destrezas y actitudes que contribuyen al logro de los objetivos de cada enseñanza y etapa educativa y a la adquisición de competencias; la metodología didáctica, que comprende tanto la descripción de las prácticas docentes como la organización del trabajo de los docentes; los estándares y resultados de aprendizaje evaluables; y los criterios de evaluación del grado de adquisición de las competencias y del logro de los objetivos de cada enseñanza y etapa educativa. Los contenidos se ordenan en asignaturas, que se clasifican en materias, ámbitos, áreas y módulos en función de las enseñanzas, las etapas educativas o los programas en que participe el alumnado.
 
 Según el nuevo artículo 6 bis de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, corresponde al Gobierno, entre otros, el diseño del currículo básico, en relación con los objetivos, competencias, contenidos, estándares y resultados de aprendizaje evaluables y criterios de evaluación, que garantice el carácter oficial y la validez en todo el territorio nacional de las titulaciones a que se refiere esta Ley Orgánica.
 
-Uno de los pilares centrales de la reforma educativa operada por la [Ley Orgánica 8/2013](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, descansa sobre una nueva configuración del currículo de Educación Primaria, Educación Secundaria Obligatoria y Bachillerato. En el bloque de asignaturas troncales se garantizan los conocimientos y competencias que permitan adquirir una formación sólida y continuar con aprovechamiento las etapas posteriores en aquellas asignaturas que deben ser comunes a todo el alumnado, y que en todo caso deben ser evaluadas en las evaluaciones finales de etapa. El bloque de asignaturas específicas permite una mayor autonomía a la hora de fijar horarios y contenidos de las asignaturas, así como para conformar su oferta. El bloque de asignaturas de libre configuración autonómica supone el mayor nivel de autonomía, en el que las Administraciones educativas y en su caso los centros pueden ofrecer asignaturas de diseño propio, entre las que se encuentran las ampliaciones de las materias troncales o específicas. Esta distribución no obedece a la importancia o carácter instrumental o fundamental de las asignaturas sino a la distribución de competencias entre el Estado y las Comunidades Autónomas, acorde con la Constitución española.
+Uno de los pilares centrales de la reforma educativa operada por la Ley Orgánica 8/2013, de 9 de diciembre, descansa sobre una nueva configuración del currículo de Educación Primaria, Educación Secundaria Obligatoria y Bachillerato. En el bloque de asignaturas troncales se garantizan los conocimientos y competencias que permitan adquirir una formación sólida y continuar con aprovechamiento las etapas posteriores en aquellas asignaturas que deben ser comunes a todo el alumnado, y que en todo caso deben ser evaluadas en las evaluaciones finales de etapa. El bloque de asignaturas específicas permite una mayor autonomía a la hora de fijar horarios y contenidos de las asignaturas, así como para conformar su oferta. El bloque de asignaturas de libre configuración autonómica supone el mayor nivel de autonomía, en el que las Administraciones educativas y en su caso los centros pueden ofrecer asignaturas de diseño propio, entre las que se encuentran las ampliaciones de las materias troncales o específicas. Esta distribución no obedece a la importancia o carácter instrumental o fundamental de las asignaturas sino a la distribución de competencias entre el Estado y las Comunidades Autónomas, acorde con la Constitución española.
 
 Esta nueva configuración curricular supone un importante incremento en la autonomía de las Administraciones educativas y de los centros, que pueden decidir las opciones y vías en las que se especializan y fijar la oferta de asignaturas de los bloques de asignaturas específicas y de libre configuración autonómica, en el marco de la programación de las enseñanzas que establezca cada Administración educativa. El sistema es más flexible porque permite ajustar la oferta formativa y sus itinerarios a la demanda de las familias y a la proximidad de facultades o escuelas universitarias y otros centros docentes, y favorece la especialización de los centros en función de los itinerarios ofrecidos.
 
-La nueva organización de la Educación Primaria se desarrolla en los artículos 16 a 21 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, tras su modificación realizada por la [Ley Orgánica 8/2013](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre. El currículo básico de las asignaturas correspondientes a la Educación Primaria se ha diseñado de acuerdo con lo indicado en dichos artículos, en un intento de simplificar su regulación, que se ha centrado en los elementos curriculares indispensables.
+La nueva organización de la Educación Primaria se desarrolla en los artículos 16 a 21 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, tras su modificación realizada por la Ley Orgánica 8/2013, de 9 de diciembre. El currículo básico de las asignaturas correspondientes a la Educación Primaria se ha diseñado de acuerdo con lo indicado en dichos artículos, en un intento de simplificar su regulación, que se ha centrado en los elementos curriculares indispensables.
 
 En línea con la Recomendación 2006/962/EC, del Parlamento Europeo y del Consejo, de 18 de diciembre de 2006, sobre las competencias clave para el aprendizaje permanente, este real decreto se basa en la potenciación del aprendizaje por competencias, integradas en los elementos curriculares para propiciar una renovación en la práctica docente y en el proceso de enseñanza y aprendizaje. Se proponen nuevos enfoques en el aprendizaje y evaluación, que han de suponer un importante cambio en las tareas que han de resolver los alumnos y planteamientos metodológicos innovadores. La competencia supone una combinación de habilidades prácticas, conocimientos, motivación, valores éticos, actitudes, emociones, y otros componentes sociales y de comportamiento que se movilizan conjuntamente para lograr una acción eficaz. Se contemplan, pues, como conocimiento en la práctica, un conocimiento adquirido a través de la participación activa en prácticas sociales que, como tales, se pueden desarrollar tanto en el contexto educativo formal, a través del currículo, como en los contextos educativos no formales e informales.
 
@@ -3891,20 +3780,60 @@ Bloque 3. La convivencia y los valores sociales
 
 ### Relaciones Directas
 
+- **Fundamentado en**: **BOE-A-1999-23750**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2016-3229**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **CE_1978 Constitucion Espanola**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**
+- **Fundamento de**: **BOE-A-2021-18812**
+- **Fundamento de**: **RD157_2022 Ensenanzas Minimas de Educacion Primaria**
+- **Fundamento de**: **Resolucion BOC 60**
+
+### Fundamentos de Derecho
+
+- **CE_1978 Constitucion Espanola**
+- **LO2_2006 Ley Organica de Educacion**
+- **BOE-A-1999-23750**
+- **LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**
+- **BOE-A-2016-3229**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- **Cita**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Desarrolla**: [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
 - **Fundamentado en**: [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
 - **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
 - **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
 - **Fundamento de**: [**BOE-A-2021-18812**](./RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md)
 - **Fundamento de**: [**RD157_2022 Ensenanzas Minimas de Educacion Primaria**](./RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
-- **Fundamento de**: [**Resolucion BOC 60**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R13_5_2015_innovacion_promocion_educativa_universidades_sostenibilidad_establecen.md)
+- **Fundamentos derecho**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Articulos**: [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- **Articulos**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Articulos**: [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- **Articulos**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 
 ### Fundamentos de Derecho
-
-- [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
 - [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
 - [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
@@ -3912,53 +3841,3 @@ Bloque 3. La convivencia y los valores sociales
 - [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 
----
-
-## Relaciones Normativas y Fundamentos de Derecho
-
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 16, Art. 17, Art. 18, Art. 19, Art. 20, Art. 21)
-- **Desarrolla**: [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md) (Art. 16, Art. 17, Art. 18, Art. 19, Art. 20, Art. 21)
-- **Desarrolla**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 16, Art. 17, Art. 18, Art. 19, Art. 20, Art. 21)
-- **Desarrolla**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 16, Art. 17, Art. 18, Art. 19, Art. 20, Art. 21)
-- **Desarrolla**: [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md) desde *(D. Adicional cuarta. Documentos oficiales de evaluación.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 6)
-- **Modifica**: [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md) (Art. 6)
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 6)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 6)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 6 bis)
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 6 bis)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 6 bis)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Art. 13)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Art. 13)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Art. 13)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 71) desde *(Art. 14)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 71) desde *(Art. 14)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 71) desde *(Art. 14)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 20) desde *(Art. 14)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 20) desde *(Art. 14)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 20) desde *(Art. 14)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 78) desde *(Art. 14)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 78) desde *(Art. 14)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 78) desde *(Art. 14)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(D. Adicional cuarta. Documentos oficiales de evaluación.)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(D. Adicional cuarta. Documentos oficiales de evaluación.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(D. Adicional cuarta. Documentos oficiales de evaluación.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 111, D. Adicional vigesimotercera) desde *(D. Adicional cuarta. Documentos oficiales de evaluación.)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 111, D. Adicional vigesimotercera) desde *(D. Adicional cuarta. Documentos oficiales de evaluación.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 111, D. Adicional vigesimotercera) desde *(D. Adicional cuarta. Documentos oficiales de evaluación.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, Art. 27)
-- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 4) desde *(Art. 16)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, Art. 27) desde *(D. Final primera. Calendario de implantación.)*
-- **Fundamentado en**: [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamento de**: [**BOE-A-2021-18812**](./RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md)
-- **Fundamento de**: [**RD157_2022 Ensenanzas Minimas de Educacion Primaria**](./RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
-- **Cita a**: [**BOE-A-2016-3229**](./LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
-- **Cita a**: `norm-es-c-1978`
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 4) desde *(Art. 9)*
-- **Cita a**: `norm-es-c-1978` desde *(D. Final cuarta. Entrada en vigor.)*

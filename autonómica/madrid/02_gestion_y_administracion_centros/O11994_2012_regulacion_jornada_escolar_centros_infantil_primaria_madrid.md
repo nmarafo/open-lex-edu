@@ -14,7 +14,7 @@ fecha_disposicion: '2012-12-21'
 fecha_publicacion: '2013-01-15'
 boletin: BOCM
 numero_boletin: '12'
-estado: Vigente
+estado: Derogada
 redaccion: original
 fuente_oficial: https://www.bocm.es/boletin/CM_Orden_BOCM/2013/01/15/BOCM-20130115-11.PDF
 clasificacion:
@@ -32,6 +32,9 @@ fundamentos_derecho:
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-mad-d17-2008-desarrollo-ensenanzas-educacion-infantil-madrid
 - norma_id: norm-es-lo-8-1985
+relaciones:
+  derogada_por:
+  - norma_id: norm-mad-d94-2025-regulacion-jornada-escolar-centros-docentes-madrid
 ---
 # Orden 11994/2012, de 21 de diciembre, por la que se regula la jornada escolar en los centros docentes que imparten segundo ciclo de Educación Infantil y Educación Primaria en la Comunidad de Madrid
 
@@ -374,3 +377,17 @@ Fdo.: …………..…………..…………..…………..…………..…�
  
 ILMO. SR. DIRECTOR DEL ÁREA TERRITORIAL DE MADRID-…………..…………..…………..…………..…………..…………..…………..…………..…………..……… 
 (03/737/12)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Derogada por**: [**D94 2025 Regulacion Jornada Escolar Centros Docentes Madrid**](./D94_2025_regulacion_jornada_escolar_centros_docentes_madrid.md)
+
+### Fundamentos de Derecho
+- [**Ley De Creacion Del Consejo Escolar De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L12_1999_creacion_consejo_escolar_comunidad_madrid.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [**Desarrollo De Las Ensenanzas De La Educacion Infantil En Madrid**](../03_ordenacion_curricular_y_ensenanzas/D17_2008_desarrollo_ensenanzas_educacion_infantil_madrid.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+

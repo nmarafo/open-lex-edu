@@ -42,8 +42,8 @@ relaciones:
   desarrolla:
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-rd-132-2010
+fundamentos_derecho: []
 ---
-
 # Decreto 149/2000, de 22 de junio, por el que se regula el régimen jurídico de la autonomía de gestión de los centros docentes públicos no universitarios de la Comunidad de Madrid
 
 ## Preámbulo
@@ -156,7 +156,7 @@ En su virtud, a propuesta de la
 Consejería de Educación, previa deliberación por el Consejo de Gobierno,
 DISPONGO:
 
-#### Artículo . #### Artículo . #### CAPÍTULO PRIMERO
+#### CAPÍTULO PRIMERO
 
 Disposiciones generales ([2])
 
@@ -642,9 +642,22 @@ docentes sostenidos con recursos públicos, para la gestión de fondos de la
 Unión Europea y de programas de cooperación territorial.
 [3].           Véase el DISPONGO:
 
-#### Artículo . #### Artículo . decimotercero de la Orden
+decimotercero de la Orden
 
 365/2024, de 13 de febrero, de la Consejería de Educación, Ciencia y
 Universidades, por la que se delega el ejercicio de determinadas competencias y
 se desconcentra el Protectorado de Fundaciones.
 [4].           Redacción dada al apartado 1 del art. 8 por Decreto 89/2014, de 24 de julio.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**BOE-A-1984-17387**](../../../estatal/01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Fundamentado en**: [**D29_2013 Libertad Eleccion Centro Escolar Madrid**](../05_alumnado_y_servicios_escolares/D29_2013_libertad_eleccion_centro_escolar_madrid.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
+

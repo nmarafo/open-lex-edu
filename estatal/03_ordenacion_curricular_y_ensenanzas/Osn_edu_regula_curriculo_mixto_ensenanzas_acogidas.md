@@ -36,43 +36,8 @@ relaciones:
     - Art. 2
     articulos_destino:
     - Art. 2
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - D. Adicional única. Acceso a la universidad española.
-    articulos_destino:
-    - Art. 38
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - D. Adicional única. Acceso a la universidad española.
-    articulos_destino:
-    - Art. 38
-  - norma_id: norm-es-2010-4130
-    articulos_origen:
-    - D. Adicional única. Acceso a la universidad española.
-    articulos_destino:
-    - Art. 38
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - D. Adicional única. Acceso a la universidad española.
-    articulos_destino:
-    - Art. 38
   cita:
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 7
   - norma_id: norm-es-2010-4130
-  - norma_id: norm-es-2010-4130
-    articulos_origen:
-    - Art. 2
-  - norma_id: norm-es-2010-4130
-    articulos_origen:
-    - Art. 10
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final segunda. Entrada en vigor.
-  - norma_id: norm-es-2010-4130
-    articulos_origen:
-    - D. Final segunda. Entrada en vigor.
   desarrolla:
   - norma_id: norm-es-2010-4130
     articulos_origen:
@@ -83,11 +48,6 @@ relaciones:
     - Art. 2
     articulos_destino:
     - Art. 4
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final primera. Título competencial.
-    articulos_destino:
-    - Art. 149
   - norma_id: norm-es-2010-12201
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-ce-1978
@@ -95,13 +55,10 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-ce-1978
   articulos:
-  - norma_id: '1'
-  - norma_id: '2'
   - norma_id: norm-es-2010-4130
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-4130
@@ -119,7 +76,7 @@ La Constitución Española establece, en su artículo149.1.30.ª, como competenc
 
 En consecuencia, los representantes de España y de Francia, animados por la voluntad común de continuar promoviendo la cooperación cultural entre los dos Estados, en particular en el ámbito educativo, firmaron el Acuerdo entre el Gobierno del Reino de España y el Gobierno de la República Francesa relativo a la doble titulación de Bachiller y de Baccalauréat, hecho «ad referendum» en París el 10 de enero de 2008, con el objetivo de establecer un marco de cooperación educativa que permita otorgar simultáneamente los títulos de Bachiller y de Baccalauréat.
 
-Finalmente, el [Real Decreto 102/2010](RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md), de 5 de febrero, por el que se regula la ordenación de las enseñanzas acogidas al Acuerdo entre el Gobierno de España y el Gobierno de Francia relativo a la doble titulación de Bachiller y de Baccalauréat en centros docentes españoles, ordena la aplicación de ambos acuerdos de modo que sus beneficios puedan extenderse a centros de todas las Administraciones educativas, respetando sus competencias en materia de currículo.
+Finalmente, el [Real Decreto 102/2010](./RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md), de 5 de febrero, por el que se regula la ordenación de las enseñanzas acogidas al Acuerdo entre el Gobierno de España y el Gobierno de Francia relativo a la doble titulación de Bachiller y de Baccalauréat en centros docentes españoles, ordena la aplicación de ambos acuerdos de modo que sus beneficios puedan extenderse a centros de todas las Administraciones educativas, respetando sus competencias en materia de currículo.
 
 Asimismo, su
 
@@ -151,9 +108,9 @@ El currículo mixto respetará en todo caso la estructura y la carga horaria del
 
 #### Artículo 4. Prueba externa.
 
-1. De acuerdo con lo establecido en el artículo 8 l [Real.
+1. De acuerdo con lo establecido en el artículo 8 l Real.
 
-Decreto 102/2010](./RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md), de 5 de febrero, el alumnado de los centros docentes españoles que cursa las enseñanzas acogidas al Acuerdo entre el Gobierno de España y el Gobierno de Francia relativo a la doble titulación de Bachiller y de Baccalauréat, realizará una prueba externa sobre las materias específicas del currículo mixto correspondientes al segundo curso de bachillerato.
+Decreto 102/2010, de 5 de febrero, el alumnado de los centros docentes españoles que cursa las enseñanzas acogidas al Acuerdo entre el Gobierno de España y el Gobierno de Francia relativo a la doble titulación de Bachiller y de Baccalauréat, realizará una prueba externa sobre las materias específicas del currículo mixto correspondientes al segundo curso de bachillerato.
 
 2. La Comisión Técnica establecida en su artículo 9 será la encargada de preparar, previo acuerdo con la parte francesa, todo lo relativo a la prueba externa.
 
@@ -881,43 +838,44 @@ y (Sello del centro)
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2010-4130**](./RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2010-4130**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **CE_1978 Constitucion Espanola**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**BOE-A-2010-4130**](./RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md)
-- [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **CE_1978 Constitucion Espanola**
+- **LO2_2006 Ley Organica de Educacion**
+- **BOE-A-2010-4130**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**BOE-A-2010-4130**](./RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md) desde *(Art. 1)*
+### Relaciones Directas
 - **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Modifica**: [**BOE-A-2010-4130**](./RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md) (Art. 2) desde *(Art. 2)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 38) desde *(D. Adicional única. Acceso a la universidad española.)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 38) desde *(D. Adicional única. Acceso a la universidad española.)*
-- **Modifica**: [**BOE-A-2010-4130**](./RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md) (Art. 38) desde *(D. Adicional única. Acceso a la universidad española.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 38) desde *(D. Adicional única. Acceso a la universidad española.)*
-- **Fundamentado en**: [**BOE-A-2010-4130**](./RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md) (Art. 4) desde *(Art. 2)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149) desde *(D. Final primera. Título competencial.)*
+- **Modifica**: [**BOE-A-2010-4130**](./RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md)
+- **Cita**: [**BOE-A-2010-4130**](./RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md)
+- **Desarrolla**: [**BOE-A-2010-4130**](./RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md)
+- **Fundamentado en**: [**BOE-A-2010-4130**](./RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md)
 - **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Cita a**: `norm-es-c-1978` (Art. 7)
-- **Cita a**: [**BOE-A-2010-4130**](./RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md)
-- **Cita a**: [**BOE-A-2010-4130**](./RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md) desde *(Art. 2)*
-- **Cita a**: [**BOE-A-2010-4130**](./RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md) desde *(Art. 10)*
-- **Cita a**: `norm-es-c-1978` desde *(D. Final segunda. Entrada en vigor.)*
-- **Cita a**: [**BOE-A-2010-4130**](./RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md) desde *(D. Final segunda. Entrada en vigor.)*
+- **Fundamentos derecho**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Articulos**: [**BOE-A-2010-4130**](./RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md)
+- **Articulos**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-4130**](./RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md)
+- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

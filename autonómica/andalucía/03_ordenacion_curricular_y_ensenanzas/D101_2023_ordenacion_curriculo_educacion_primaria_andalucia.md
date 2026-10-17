@@ -1,5 +1,5 @@
 ---
-id: norm-and-d101-2023-ordenacion-curriculo-educacion-primaria-andalucia
+id: norm-and-d-101-2023
 titulo: Decreto 101/2023, de 9 de mayo, por el que se establece la ordenación y el
   currículo de la etapa de Educación Primaria en la Comunidad Autónoma de Andalucía.
 jurisdiccion: Andalucía
@@ -25,14 +25,20 @@ fundamentos_derecho:
 - norma_id: norm-and-l6-2006-gobierno-comunidad-autonoma-andalucia
 - norma_id: norm-and-d285-2010-regulacion-sistema-informacion-seneca-andalucia
 - norma_id: norm-and-d93-2013-regulacion-formacion-profesorado-sistema-andaluz-andalucia
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-rd-157-2022
 - norma_id: norm-es-2010-12201
+relaciones: {}
+deroga:
+- norm-and-o-15-1-2021
+categoria: 03_ordenacion_curricular_y_ensenanzas
+fecha_promulgacion: '2023-05-15'
+comunidad_autonoma: Andalucía
 ---
+
 # Decreto 101/2023, de 9 de mayo, por el que se establece la ordenación y el currículo de la etapa de Educación Primaria en la Comunidad Autónoma de Andalucía.
 
 ## Preámbulo
@@ -486,7 +492,7 @@ g) Segunda Lengua Extranjera en el tercer ciclo.
 2. A las áreas incluidas en el apartado 1, se añadirá en el tercer ciclo el área de 
 Educación en Valores Cívicos y Éticos.
 3. El horario de autonomía del centro, según lo regulado en el artículo 120.4 de la 
-[Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, será establecido por orden de la 
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, será establecido por orden de la 
 Consejería competente en materia de educación, quien podrá autorizar la impartición de 
 distintas áreas en dicho tiempo.
 4. La tutoría podrá ser trabajada de manera integrada con el resto de áreas o podrá 
@@ -573,7 +579,7 @@ Lengua Extranjera junto con el área en cuestión de manera que se conforme un �
 3. Los centros que impartan una parte de las áreas del currículo en lenguas extranjeras 
 aplicarán, en todo caso, los criterios para la admisión del alumnado establecidos en el 
 
-### artículo 84 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo. Entre tales criterios no se incluirán
+### artículo 84 de la Ley Orgánica 2/2006, de 3 de mayo. Entre tales criterios no se incluirán
 
 requisitos lingüísticos.
 
@@ -691,7 +697,7 @@ nacional.
 1. Mediante orden de la Consejería competente en materia de educación se 
 establecerán las características de los informes finales de ciclo a los que se refiere el 
 
-### artículo 15.4 del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo.
+### artículo 15.4 del Real Decreto 157/2022, de 1 de marzo.
 
 2. Además, se considerarán informes de evaluación los boletines de calificaciones y 
 las actas de las sesiones de evaluación continua.
@@ -715,7 +721,7 @@ BOJA
 Depósito Legal: SE-410/1979. ISSN: 2253-802X	
 https://www.juntadeandalucia.es/eboja
 personal y, en todo caso, a lo establecido en la disposición adicional vigesimotercera de 
-la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 3. De conformidad con lo establecido en el artículo 13.1 del [Decreto 285/2010](../02_gestion_y_administracion_centros/D285_2010_regulacion_sistema_informacion_seneca_andalucia.md), de 
 11 de mayo, por el que se regula el Sistema de Información Séneca y se establece su 
 utilización para la gestión del Sistema Educativo andaluz, los centros docentes sostenidos 
@@ -746,7 +752,7 @@ competente en materia de educación. Los centros docentes dispondrán de autonom
 para organizar medidas generales y específicas, así como programas de atención a la 
 diversidad y a las diferencias individuales.
 3. La escolarización del alumnado que se incorpora tardíamente al Sistema Educativo, 
-al que se refiere el artículo 78 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, se realizará 
+al que se refiere el artículo 78 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, se realizará 
 atendiendo a sus circunstancias, conocimientos, edad e historial académico, de modo 
 que se pueda incorporar al curso más adecuado a sus características y conocimientos 
 previos, con los apoyos oportunos, y de esta forma continuar con aprovechamiento su 
@@ -776,7 +782,7 @@ BOJA
 BOJA
 Depósito Legal: SE-410/1979. ISSN: 2253-802X	
 https://www.juntadeandalucia.es/eboja
-se refiere el artículo 73.1 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, establecerá los 
+se refiere el artículo 73.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, establecerá los 
 procedimientos oportunos cuando sea necesario realizar adaptaciones que se aparten 
 significativamente de los elementos del currículo.
 
@@ -846,7 +852,7 @@ Tutoría y orientación
 1. La tutoría y la orientación forman parte de la función docente. Corresponderá a los 
 centros docentes la programación, desarrollo y evaluación de la acción tutorial que será 
 recogida en el Plan de orientación y acción tutorial, incluido en su Proyecto educativo, de 
-acuerdo con lo establecido en el artículo 121.2 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+acuerdo con lo establecido en el artículo 121.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 2. En la etapa de Educación Primaria, la tutoría personal del alumnado y la orientación 
 educativa y psicopedagógica constituirán un elemento fundamental en la ordenación de 
 la etapa y orientarán el proceso educativo individual y colectivo del alumnado.
@@ -868,7 +874,7 @@ los centros docentes desarrollarán y concretarán, en su caso, el currículo en
 educativo y lo adaptarán a las necesidades de su alumnado y a las características 
 específicas del entorno social y cultural en el que se encuentra, configurando así su 
 oferta formativa.
-3. De conformidad con lo dispuesto en el artículo 120.4 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), 
+3. De conformidad con lo dispuesto en el artículo 120.4 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), 
 de 3 de mayo, los centros docentes, en el ejercicio de su autonomía, podrán adoptar 
 experimentaciones, innovaciones pedagógicas, programas educativos, planes de trabajo, 
 formas de organización, normas de convivencia o ampliación del calendario escolar o 
@@ -882,7 +888,7 @@ evolución positiva desde la etapa de Educación Infantil a la etapa de Educaci�
 y desde ésta a la etapa de Educación Secundaria Obligatoria, los centros establecerán 
 mecanismos para favorecer la coordinación entre las mismas, de acuerdo con lo que se 
 establezca por orden de la Consejería competente en materia de educación.
-5. Conforme a lo dispuesto en el artículo 110.4 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 
+5. Conforme a lo dispuesto en el artículo 110.4 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 
 de mayo, los centros docentes, como espacios abiertos a la sociedad de los que son 
 elemento nuclear, promoverán el trabajo y la coordinación con las administraciones, 
 entidades y asociaciones de su entorno inmediato, creando comunidades educativas 
@@ -1019,7 +1025,7 @@ o parcialmente, normas dictadas por el Estado al amparo del artículo 149.1.30.�
 Constitución Española, recogidas en los artículos 17 de los «Objetivos de la Educación 
 Primaria», 19.5 de los «Principios pedagógicos», 20.3, 20.4, 20.5 de la «Evaluación 
 durante la etapa», primer párrafo del artículo 21 de la «Evaluación de diagnóstico», 78.2 
-de la «Escolarización» y 121.1 del «Proyecto educativo», de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 
+de la «Escolarización» y 121.1 del «Proyecto educativo», de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 
 3 de mayo.
 2. El contenido de los artículos 2.1, 2.2, 2.5, 4, 5, 6, 8.2, 8.6, 8.7, 9, 10, 11.2, 11.4, 
 11.5, 11.6, 11.7, 11.8, 12.4, 14.1, 14.3, 16.1, 16.2, 17.3, 17.4, 17.5, 18.1, 18.2, 18.3, 20.4, 
@@ -2231,3 +2237,20 @@ diversas técnicas plásticas, visuales,
 audiovisuales, sonoras o corporales, 
 para elaborar propuestas artísticas y 
 culturales.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía.](../01_marco_normativo_general_y_organico/L12_2007_promocion_igualdad_genero_andalucia.md)
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [Decreto 285/2010, de 11 de mayo, por el que se regula el Sistema de Información Séneca ...](../02_gestion_y_administracion_centros/D285_2010_regulacion_sistema_informacion_seneca_andalucia.md)
+- [Decreto 93/2013, de 27 de agosto, por el que se regula la formación inicial y permanent...](../08_personal_docente/D93_2013_regulacion_formacion_profesorado_sistema_andaluz_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**RD157_2022 Ensenanzas Minimas de Educacion Primaria**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

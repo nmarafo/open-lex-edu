@@ -31,8 +31,9 @@ tags:
 fundamentos_derecho:
 - norma_id: norm-mad-o2297-2015-constitucion-listas-espera-extraordinarias-interinos-madrid
 - norma_id: norm-es-l-39-2015
+relaciones: {}
 ---
-# Orden 3795/2018, de 18 de octubre, de la Consejería de Educación e Investigación, por la que, en cumplimiento de la sentencia número 272, de 23 de abril de 2018, de la Sala de lo Contencioso-Administrativo del Tribunal Superior de Justicia de Madrid, se incluye a doña Esther Castillo de la Llave en la lista de espera constituida por la [Orden 2297/2015](./O2297_2015_constitucion_listas_espera_extraordinarias_interinos_madrid.md), de 3 de agosto, de la Consejería de Educación, Juventud y Deporte
+# Orden 3795/2018, de 18 de octubre, de la Consejería de Educación e Investigación, por la que, en cumplimiento de la sentencia número 272, de 23 de abril de 2018, de la Sala de lo Contencioso-Administrativo del Tribunal Superior de Justicia de Madrid, se incluye a doña Esther Castillo de la Llave en la lista de espera constituida por la Orden 2297/2015, de 3 de agosto, de la Consejería de Educación, Juventud y Deporte
 
 ## Preámbulo
 
@@ -84,7 +85,7 @@ de la [Orden 2297/2015](./O2297_2015_constitucion_listas_espera_extraordinarias_
 En virtud de lo anteriormente expuesto,
 DISPONGO:
 
-#### Artículo . #### Artículo . Primero
+Primero
 
 Incluir a doña Esther Castillo de la Llave, con DNI ****4573F, en la lista de espera
 constituida en virtud de la [Orden 2297/2015](./O2297_2015_constitucion_listas_espera_extraordinarias_interinos_madrid.md), de 3 de agosto, de la Consejería de Educación,
@@ -109,3 +110,12 @@ Madrid, a 18 de octubre de 2018.
 El Consejero de Educación e Investigación,
 RAFAEL VAN GRIEKEN SALVADOR
 (03/34.094/18)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**Constitucion De Listas De Espera Extraordinarias De Profesorado Interino Madrid**](./O2297_2015_constitucion_listas_espera_extraordinarias_interinos_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+

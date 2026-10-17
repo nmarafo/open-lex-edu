@@ -25,7 +25,7 @@ tags:
 - unidad_convivencia
 - madrid
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-d-52-2021
 - norma_id: norm-mad-l12-1999-creacion-consejo-escolar-comunidad-madrid
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
@@ -33,10 +33,10 @@ fundamentos_derecho:
 - norma_id: norm-mad-d61-2019-organizacion-estructura-funcionamiento-inspeccion-educativa-madrid
 - norma_id: norm-mad-d32-2019
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 - norma_id: norm-es-lo-8-2021
+relaciones: {}
 ---
 # Orden 6/2023, de 3 de enero, de la Vicepresidencia, Consejería de Educación y Universidades, por la que se crea la Unidad de Convivencia y contra el Acoso Escolar de la Comunidad de Madrid
 
@@ -48,7 +48,7 @@ Vicepresidencia, Consejería de Educación y Universidades
 ORDEN 6/2023, de 3 de enero, de la Vicepresidencia, Consejería de Educación
 y Universidades, por la que se establecen la estructura y funciones de la unidad
 de convivencia y contra el acoso escolar.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, considera como principio del
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, considera como principio del
 sistema educativo español, en su artículo 1.k, “La educación para la convivencia, el respe-
 to, la prevención de conflictos y la resolución pacífica de los mismos, así como para la no
 violencia en todos los ámbitos de la vida personal, familiar y social, y en especial en el del
@@ -58,7 +58,7 @@ Por su parte, el artículo 2.c incluye entre los fines que el sistema educativo 
 conseguir “la educación en el ejercicio de la tolerancia y de la libertad dentro de los princi-
 pios democráticos de convivencia, así como en la prevención de conflictos y la resolución
 pacífica de los mismos”.
-En este sentido, el artículo 124 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educa-
+En este sentido, el artículo 124 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educa-
 ción, determina la obligatoriedad de que los centros educativos elaboren un plan de convi-
 vencia. Asimismo, establece que las normas de convivencia y conducta serán de obligado
 cumplimiento y deberán concretar los derechos y deberes de los alumnos y alumnas, y las
@@ -385,3 +385,21 @@ Madrid, a 3 de enero de 2023.
 El Vicepresidente, Consejero de Educación y Universidades,
 ENRIQUE OSSORIO CRESPO
 (03/197/23)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D52_2021 Procedimiento Elaboracion Disposiciones Normativas en Madrid**](../01_marco_normativo_general_y_organico/D52_2021_procedimiento_elaboracion_disposiciones_normativas_madrid.md)
+- [**Ley De Creacion Del Consejo Escolar De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L12_1999_creacion_consejo_escolar_comunidad_madrid.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [Ley 2/2010, de 15 de junio, de Autoridad del Profesor de la Comunidad de Madrid](../01_marco_normativo_general_y_organico/L2_2010_autoridad_profesor_comunidad_madrid.md)
+- [**Reglamento Organico De La Inspeccion Educativa De La Comunidad De Madrid**](../04_organizacion_escolar_y_funcionamiento/D61_2019_organizacion_estructura_funcionamiento_inspeccion_educativa_madrid.md)
+- [Decreto 32/2019, de 9 de abril, por el que se establece el marco regulador de la conviv...](./D32_2019_marco_regulador_convivencia_centros_docentes_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+

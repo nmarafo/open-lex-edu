@@ -22,8 +22,8 @@ tags:
 - protocolos-educativos
 relaciones:
   fundamentado_en:
-  - norm-can-d-114-2011
-  - norm-es-rdl-5-2015
+  - norma_id: norm-can-d-114-2011
+  - norma_id: norm-es-rdl-5-2015
 fuente_pdf_oficial: https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/_galerias/descargas/normativa-internas/resolucion_sgt_comision_resolucion_de_conflictos.pdf
 fundamentos_derecho:
 - norma_id: norm-can-d-114-2011
@@ -202,3 +202,16 @@ Técnica.
 la competente para interpretar lo anteriormente establecido.
 MARIA ANGELES BOGAS GALVEZ - SECRETARIO/A GRAL. DE S.G.T Fecha: 10/04/2018 - 14:46:51
 autenticidad de esta copia, mediante el número de documento electrónico siguiente:
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**D114_2011 Decreto de Convivencia Escolar**](./D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
+- **Fundamentado en**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+
+### Fundamentos de Derecho
+- [**D114_2011 Decreto de Convivencia Escolar**](./D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
+- [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+

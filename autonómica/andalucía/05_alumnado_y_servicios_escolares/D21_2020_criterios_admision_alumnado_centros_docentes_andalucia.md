@@ -29,15 +29,6 @@ tags:
 - andalucia
 relaciones:
   cita:
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 52
-    - Art. 149
-    - Art. 27
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 47
-    - Art. 149
   - norma_id: norm-es-lo-2-2006
     articulos_destino:
     - Art. 84
@@ -51,52 +42,6 @@ relaciones:
     articulos_destino:
     - Art. 3
     - Art. 2
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 2
-    articulos_destino:
-    - Art. 84
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 2
-    articulos_destino:
-    - Art. 84
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 2
-    articulos_destino:
-    - Art. 84
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 2
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 2
-    articulos_destino:
-    - Art. 74
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 2
-    articulos_destino:
-    - Art. 74
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 2
-    articulos_destino:
-    - Art. 74
-  - norma_id: norm-and-l17-2007
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 6
-    articulos_destino:
-    - Art. 44
   - norma_id: norm-es-l-39-2015
     capitulo_origen: Capítulo II. Áreas de influencia, criterios de admisión, acreditación
       y prioridad.
@@ -106,13 +51,6 @@ relaciones:
     articulos_destino:
     - Art. 28
     - Art. 53
-  - norma_id: norm-and-l17-2007
-    capitulo_origen: Capítulo III. Admisión del alumnado con necesidades específicas
-      de apoyo educativo.
-    articulos_origen:
-    - Art. 33
-    articulos_destino:
-    - Art. 113
   - norma_id: norm-es-lo-8-1985
     capitulo_origen: Capítulo IV. Procedimiento.
     seccion_origen: Sección 1. ª Órganos de admisión
@@ -120,34 +58,6 @@ relaciones:
     - Art. 34
     articulos_destino:
     - Art. 57
-  - norma_id: norm-es-l-39-2015
-    capitulo_origen: Capítulo IV. Procedimiento.
-    seccion_origen: Sección 2. ª Procedimiento ordinario
-    articulos_origen:
-    - Art. 45
-    articulos_destino:
-    - Art. 10
-  - norma_id: norm-es-l-39-2015
-    capitulo_origen: Capítulo IV. Procedimiento.
-    seccion_origen: Sección 2. ª Procedimiento ordinario
-    articulos_origen:
-    - Art. 45
-    articulos_destino:
-    - Art. 66
-  - norma_id: norm-es-l-39-2015
-    capitulo_origen: Capítulo IV. Procedimiento.
-    seccion_origen: Sección 2. ª Procedimiento ordinario
-    articulos_origen:
-    - Art. 45
-    articulos_destino:
-    - Art. 13
-  - norma_id: norm-es-l-39-2015
-    capitulo_origen: Capítulo IV. Procedimiento.
-    seccion_origen: Sección 2. ª Procedimiento ordinario
-    articulos_origen:
-    - Art. 46
-    disposiciones_destino:
-    - D. Adicional primera
   - norma_id: norm-es-l-40-2015
     capitulo_origen: Capítulo IV. Procedimiento.
     seccion_origen: Sección 2. ª Procedimiento ordinario
@@ -155,29 +65,10 @@ relaciones:
     - Art. 46
     disposiciones_destino:
     - D. Adicional primera
-  - norma_id: norm-es-lo-8-1985
-    capitulo_origen: Capítulo VI. Sanciones.
-    articulos_origen:
-    - Art. 55
-    articulos_destino:
-    - Art. 62
   - norma_id: norm-es-lo-3-2018
     capitulo_origen: Capítulo VI. Sanciones.
     articulos_origen:
     - D. Adicional primera. Protección de datos de carácter personal.
-  - norma_id: norm-es-lo-8-1985
-    capitulo_origen: Capítulo VI. Sanciones.
-    articulos_origen:
-    - D. Adicional novena. Admisión del alumnado en centros docentes privados no concertados.
-    articulos_destino:
-    - Art. 25
-  - norma_id: norm-and-l17-2007
-    capitulo_origen: Capítulo VI. Sanciones.
-    articulos_origen:
-    - D. Final segunda. Reproducción de normativa autonómica.
-    articulos_destino:
-    - Art. 2
-    - Art. 3
   modifica:
   - norma_id: norm-es-lo-2-2006
     articulos_destino:
@@ -194,21 +85,6 @@ relaciones:
   - norma_id: norm-es-l-39-2015
     articulos_destino:
     - Art. 129
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo IV. Procedimiento.
-    seccion_origen: Sección 1. ª Órganos de admisión
-    articulos_origen:
-    - Art. 40
-    articulos_destino:
-    - Art. 15
-  - norma_id: norm-es-l-39-2015
-    capitulo_origen: Capítulo IV. Procedimiento.
-    seccion_origen: Sección 3. ª Procedimiento extraordinario
-    articulos_origen:
-    - Art. 51
-    articulos_destino:
-    - Art. 50
-    - Art. 16
   concordancia:
   - norma_id: norm-es-lo-8-1985
     capitulo_origen: Capítulo I
@@ -256,118 +132,9 @@ relaciones:
     - Art. 31
     articulos_destino:
     - Art. 71
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo IV. Procedimiento.
-    seccion_origen: Sección 1. ª Órganos de admisión
-    articulos_origen:
-    - Art. 34
-    articulos_destino:
-    - Art. 127
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo IV. Procedimiento.
-    seccion_origen: Sección 1. ª Órganos de admisión
-    articulos_origen:
-    - Art. 34
-    articulos_destino:
-    - Art. 127
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo IV. Procedimiento.
-    seccion_origen: Sección 1. ª Órganos de admisión
-    articulos_origen:
-    - Art. 34
-    articulos_destino:
-    - Art. 127
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo IV. Procedimiento.
-    seccion_origen: Sección 1. ª Órganos de admisión
-    articulos_origen:
-    - Art. 35
-    articulos_destino:
-    - Art. 132
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo IV. Procedimiento.
-    seccion_origen: Sección 1. ª Órganos de admisión
-    articulos_origen:
-    - Art. 35
-    articulos_destino:
-    - Art. 132
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo IV. Procedimiento.
-    seccion_origen: Sección 1. ª Órganos de admisión
-    articulos_origen:
-    - Art. 35
-    articulos_destino:
-    - Art. 132
-  - norma_id: norm-es-l-39-2015
-    capitulo_origen: Capítulo IV. Procedimiento.
-    seccion_origen: Sección 2. ª Procedimiento ordinario
-    articulos_origen:
-    - Art. 43
-    articulos_destino:
-    - Art. 16
-  - norma_id: norm-es-l-39-2015
-    capitulo_origen: Capítulo IV. Procedimiento.
-    seccion_origen: Sección 2. ª Procedimiento ordinario
-    articulos_origen:
-    - Art. 44
-    articulos_destino:
-    - Art. 68
-    - Art. 21
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo VI. Sanciones.
-    articulos_origen:
-    - D. Final primera. Reproducción de normativa estatal.
-    articulos_destino:
-    - Art. 2
-    - Art. 149
-    - Art. 84
-    disposiciones_destino:
-    - D. Adicional quinta
-    - D. Adicional vigesimoprimera
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo VI. Sanciones.
-    articulos_origen:
-    - D. Final primera. Reproducción de normativa estatal.
-    articulos_destino:
-    - Art. 2
-    - Art. 149
-    - Art. 84
-    disposiciones_destino:
-    - D. Adicional quinta
-    - D. Adicional vigesimoprimera
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo VI. Sanciones.
-    articulos_origen:
-    - D. Final primera. Reproducción de normativa estatal.
-    articulos_destino:
-    - Art. 2
-    - Art. 149
-    - Art. 84
-    disposiciones_destino:
-    - D. Adicional quinta
-    - D. Adicional vigesimoprimera
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo VI. Sanciones.
-    articulos_origen:
-    - D. Final primera. Reproducción de normativa estatal.
-    articulos_destino:
-    - Art. 2
-    - Art. 149
-    - Art. 84
-    disposiciones_destino:
-    - D. Adicional quinta
-    - D. Adicional vigesimoprimera
   - norma_id: norm-and-l17-2007
   desarrolla:
   - norma_id: norm-es-l-40-2015
-    capitulo_origen: Capítulo IV. Procedimiento.
-    seccion_origen: Sección 1. ª Órganos de admisión
-    articulos_origen:
-    - Art. 40
-    titulo_destino: Título IV
-    capitulo_destino: Capítulo II
-    seccion_destino: Sección 3.ª
-  - norma_id: norm-es-c-1978
     capitulo_origen: Capítulo IV. Procedimiento.
     seccion_origen: Sección 1. ª Órganos de admisión
     articulos_origen:
@@ -411,15 +178,21 @@ fundamentos_derecho:
 - norma_id: norm-and-l6-2006-gobierno-comunidad-autonoma-andalucia
 - norma_id: norm-and-l9-2007-administracion-junta-andalucia-laja
 - norma_id: norm-and-d-40-2011
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-lo-8-1985
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+deroga:
+- norm-and-d-40-2011
+categoria: 05_alumnado_y_servicios_escolares
+fecha_promulgacion: '2020-02-19'
+comunidad_autonoma: Andalucía
+fuente_pdf_oficial: https://www.juntadeandalucia.es/boja/2020/34/1
 ---
+
 # Decreto 21/2020, de 17 de febrero, por el que se regulan los criterios y el procedimiento de admisión del alumnado en los centros docentes públicos y privados concertados para impartir las enseñanzas de Educación Infantil, Educación Primaria, Educación Especial, Educación Secundaria Obligatoria y Bachillerato.
 
 ## Preámbulo
@@ -432,7 +205,7 @@ texto constitucional, a fin de garantizar el cumplimiento de las obligaciones de
 
 Asimismo, el artículo 47.1.1.º del Estatuto de Autonomía para Andalucía establece, como competencia exclusiva de la Comunidad Autónoma, el procedimiento administrativo derivado de las especialidades de la organización propia de la Comunidad Autónoma, respetando, en todo caso, lo dispuesto en el artículo 149.1.18.º de la Constitución, que faculta al Estado para fijar las bases del régimen jurídico de las Administraciones públicas.
 
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, establece en su artículo 84.1 que las Administraciones educativas regularán la admisión del alumnado en centros docentes públicos y privados concertados, de tal forma que se garantice el derecho a la educación, el acceso en condiciones de igualdad y la libertad de elección de centro por parte de padres, madres o tutores. Asimismo, recoge que, en todo caso, se atenderá a una adecuada y equilibrada distribución entre los centros escolares del alumnado con necesidad específica de apoyo educativo.
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece en su artículo 84.1 que las Administraciones educativas regularán la admisión del alumnado en centros docentes públicos y privados concertados, de tal forma que se garantice el derecho a la educación, el acceso en condiciones de igualdad y la libertad de elección de centro por parte de padres, madres o tutores. Asimismo, recoge que, en todo caso, se atenderá a una adecuada y equilibrada distribución entre los centros escolares del alumnado con necesidad específica de apoyo educativo.
 
 La [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de diciembre, de Educación de Andalucía, establece en su artículo 3 que la planificación del Sistema Educativo Público de Andalucía, que entre otros, está compuesto por los centros docentes públicos y los centros docentes privados concertados, corresponde a la Consejería competente en materia de educación. Por su parte, el artículo 2.5 de la citada Ley dispone que la Consejería competente en materia de educación programará la oferta educativa de las enseñanzas que en la legislación vigente se declaran gratuitas, teniendo en cuenta la oferta existente de centros docentes públicos y privados concertados y, como garantía de la calidad de la enseñanza, una adecuada y equilibrada escolarización del alumnado con necesidades específicas de apoyo educativo. Asimismo, la Administración educativa garantizará la existencia de plazas suficientes.
 
@@ -444,7 +217,7 @@ Consolidada en la Comunidad Autónoma de Andalucía la plena escolarización del
 
 De acuerdo con todos estos principios, el presente Decreto dispone que el alumnado será admitido en los centros docentes sostenidos con fondos públicos sin más limitaciones que las derivadas de los requisitos de edad y, en su caso, de las condiciones académicas. Solo en el supuesto de que no haya en los centros docentes plazas suficientes para atender todas las solicitudes de ingreso, se aplicarán los criterios de admisión recogidos en el mismo, estableciendo la valoración objetiva que corresponde a cada uno de los alumnos y alumnas. Los criterios de admisión pretenden considerar aquellas situaciones de las familias que tienen una mayor incidencia en la elección del centro docente que desean para sus hijos e hijas, favoreciéndose de manera particular la escolarización de los hermanos y hermanas en el mismo centro en aras de la necesaria conciliación de la vida laboral y familiar.
 
-Las modificaciones de mayor relevancia recogidas en la presente norma se refieren a la adopción de medidas que permitan la reagrupación familiar de hermanos y hermanas en los centros docentes; el establecimiento de adscripción de centros docentes sostenidos con fondos públicos, lo que incluye a los privados concertados, en el marco de lo establecido en el artículo 84.5 y 84.7, primer párrafo, de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo; se modifican las puntuaciones de los criterios de admisión, profundizando en el apoyo a las familias numerosas y monoparentales y a la escolarización en el primer ciclo de la educación infantil; en relación con las zonas de influencia se garantiza la capacidad de las familias para elegir el tipo de centro que desean para sus hijos e hijas, siempre que en el municipio haya oferta de centros docentes públicos y privados concertados. Asimismo deja de ser un criterio de admisión para convertirse en un motivo de prioridad en la escolarización, el que el representante o los representantes legales del alumno o alumna tengan su puesto de trabajo habitual en el centro para el que soliciten la admisión. A esta prioridad en la escolarización se añaden dos nuevas circunstancias, la de las personas deportistas con licencia deportiva en vigor en cualquier Sociedad Anónima Deportiva con domicilio social en Andalucía que compita en la máxima categoría nacional y la de ser familiar hasta segundo grado de consanguinidad de una persona víctima de terrorismo. También se modifica el plazo de vigencia de la lista de personas solicitantes no admitidas en un centro sostenido con fondos públicos solicitado como prioritario.
+Las modificaciones de mayor relevancia recogidas en la presente norma se refieren a la adopción de medidas que permitan la reagrupación familiar de hermanos y hermanas en los centros docentes; el establecimiento de adscripción de centros docentes sostenidos con fondos públicos, lo que incluye a los privados concertados, en el marco de lo establecido en el artículo 84.5 y 84.7, primer párrafo, de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo; se modifican las puntuaciones de los criterios de admisión, profundizando en el apoyo a las familias numerosas y monoparentales y a la escolarización en el primer ciclo de la educación infantil; en relación con las zonas de influencia se garantiza la capacidad de las familias para elegir el tipo de centro que desean para sus hijos e hijas, siempre que en el municipio haya oferta de centros docentes públicos y privados concertados. Asimismo deja de ser un criterio de admisión para convertirse en un motivo de prioridad en la escolarización, el que el representante o los representantes legales del alumno o alumna tengan su puesto de trabajo habitual en el centro para el que soliciten la admisión. A esta prioridad en la escolarización se añaden dos nuevas circunstancias, la de las personas deportistas con licencia deportiva en vigor en cualquier Sociedad Anónima Deportiva con domicilio social en Andalucía que compita en la máxima categoría nacional y la de ser familiar hasta segundo grado de consanguinidad de una persona víctima de terrorismo. También se modifica el plazo de vigencia de la lista de personas solicitantes no admitidas en un centro sostenido con fondos públicos solicitado como prioritario.
 
 En la tramitación de este Decreto, se ha actuado conforme a los principios de necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia establecidos en el artículo 129 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, erigiéndose en el instrumento más adecuado para el cumplimiento de sus fines, sin que sirva a dicho cumplimiento una modificación de la normativa que sustituye y deroga, esto es, el [Decreto 40/2011](./D40_2011_criterios_procedimiento_admision_alumnado_centros_docentes_andalucia.md), de 22 de febrero, por el que se regulan los criterios y el procedimiento de admisión del alumnado en los centros docentes públicos y privados concertados para cursar las enseñanzas de segundo ciclo de educación infantil, educación primaria, educación especial, educación secundaria obligatoria y bachillerato. Asimismo, se garantizan los principios de proporcionalidad de la regulación, la cual responde a una mejor y mayor cobertura de las necesidades que están afectadas por dicho Decreto, y de seguridad jurídica, asegurándose su plena adaptación al resto del ordenamiento jurídico y contribuyendo a un marco normativo equilibrado y consistente que permita un mejor conocimiento del mismo a toda la comunidad educativa, en cuanto se refiere al procedimiento de admisión del alumnado en las enseñanzas mencionadas.
 
@@ -454,7 +227,7 @@ En su virtud, a propuesta del Consejero de Educación y Deporte, de conformidad 
 
 DISPONGO:
 
-#### Artículo . #### Artículo . ### Capítulo I
+### Capítulo I
 
 ### Disposiciones generales
 
@@ -468,7 +241,7 @@ DISPONGO:
 
 1. Todas las personas entre tres y dieciocho años tienen derecho a una plaza escolar gratuita que les garantice, en condiciones de calidad, cursar el segundo ciclo de educación infantil, la enseñanza básica y el bachillerato sin más limitaciones que los requisitos de edad y, en el caso del bachillerato, las condiciones académicas establecidas en la legislación vigente.
 
-2. La escolarización del alumnado en las enseñanzas a las que se refiere este Decreto garantizará el ejercicio del derecho a la educación, el acceso en condiciones de igualdad y la libertad de elección de centro por los padres, madres, tutores o guardadores, en los términos establecidos en el artículo 84 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, y en el presente Decreto.
+2. La escolarización del alumnado en las enseñanzas a las que se refiere este Decreto garantizará el ejercicio del derecho a la educación, el acceso en condiciones de igualdad y la libertad de elección de centro por los padres, madres, tutores o guardadores, en los términos establecidos en el artículo 84 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y en el presente Decreto.
 
 3. En ningún caso habrá discriminación en la admisión del alumnado por razón de nacimiento, raza, sexo, religión, opinión o cualquier otra condición o circunstancia personal o social.
 
@@ -492,7 +265,7 @@ Asimismo, en los centros privados concertados que impartan varias etapas educati
 
 10. La Administración educativa realizará una distribución equilibrada del alumnado con necesidades específicas de apoyo educativo entre los centros docentes sostenidos con fondos públicos, en condiciones que faciliten su adecuada atención educativa y su inclusión social.
 
-11. De acuerdo con el artículo 74 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, el límite de edad para poder permanecer escolarizado el alumnado con necesidades educativas especiales debidas a diferentes grados y tipos de capacidades personales de orden físico, psíquico, cognitivo o sensorial en los centros docentes específicos de educación especial y en los centros docentes de educación secundaria, cursando la enseñanza básica en la modalidad de aula específica de educación especial, será de veintiún años. A tales efectos se entenderá que el último curso escolar en el que podrá permanecer escolarizado este alumnado es aquél en el que cumple dicha edad.
+11. De acuerdo con el artículo 74 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, el límite de edad para poder permanecer escolarizado el alumnado con necesidades educativas especiales debidas a diferentes grados y tipos de capacidades personales de orden físico, psíquico, cognitivo o sensorial en los centros docentes específicos de educación especial y en los centros docentes de educación secundaria, cursando la enseñanza básica en la modalidad de aula específica de educación especial, será de veintiún años. A tales efectos se entenderá que el último curso escolar en el que podrá permanecer escolarizado este alumnado es aquél en el que cumple dicha edad.
 
 #### Artículo 3. Requisitos.
 
@@ -802,7 +575,7 @@ b) El resultado del sorteo se obtendrá dividiendo entre diez mil el número que
 
 1. El Sistema Educativo Público de Andalucía garantizará la igualdad efectiva en el acceso y permanencia en el mismo al alumnado con necesidades específicas de apoyo educativo y asegurará su no discriminación.
 
-2. Se considera alumnado con necesidades específicas de apoyo educativo aquel que presenta necesidades educativas especiales debidas a diferentes grados y tipos de capacidades personales de orden físico, psíquico, cognitivo o sensorial, entre los que se incluyen los trastornos del desarrollo; el que, por proceder de otros países o por cualquier otro motivo, se incorpore de forma tardía al sistema educativo, el que precise de acciones de carácter compensatorio y el que presenta altas capacidades intelectuales, de acuerdo con lo establecido en el artículo 71.2 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+2. Se considera alumnado con necesidades específicas de apoyo educativo aquel que presenta necesidades educativas especiales debidas a diferentes grados y tipos de capacidades personales de orden físico, psíquico, cognitivo o sensorial, entre los que se incluyen los trastornos del desarrollo; el que, por proceder de otros países o por cualquier otro motivo, se incorpore de forma tardía al sistema educativo, el que precise de acciones de carácter compensatorio y el que presenta altas capacidades intelectuales, de acuerdo con lo establecido en el artículo 71.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 
 3. A los efectos de este Decreto se entiende que el alumnado que precisa de acciones de carácter compensatorio es aquel que, por motivos familiares, se encuentra en situación de dificultad social extrema o riesgo de exclusión, quedando incluidos en este supuesto los hijos e hijas de mujeres atendidas en centros de acogida para mujeres víctimas de la violencia de género y el alumnado víctima directa de acto terrorista o familiar hasta el primer grado por consanguinidad, así como los menores que estén sujetos a tutela o guarda por la Entidad Pública competente en materia de protección de menores o que procedan de adopción, y los hijos e hijas de familias que se dediquen a tareas agrícolas de temporada o a profesiones itinerantes.
 
@@ -832,13 +605,13 @@ b) El resultado del sorteo se obtendrá dividiendo entre diez mil el número que
 
 #### Artículo 34. Competencias del Consejo Escolar.
 
-1. De conformidad con lo establecido en el artículo 127.e) de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, el Consejo Escolar de los centros docentes públicos informará sobre la admisión del alumnado en los términos que regule mediante Orden la persona titular de la Consejería competente en materia de educación, con sujeción a lo establecido en la normativa vigente que le sea de aplicación.
+1. De conformidad con lo establecido en el artículo 127.e) de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, el Consejo Escolar de los centros docentes públicos informará sobre la admisión del alumnado en los términos que regule mediante Orden la persona titular de la Consejería competente en materia de educación, con sujeción a lo establecido en la normativa vigente que le sea de aplicación.
 
 2. En los centros docentes privados concertados, corresponde a la persona física o jurídica titular de los mismos la admisión del alumnado, debiendo garantizar el Consejo Escolar el cumplimiento de las normas generales sobre dicha admisión, de acuerdo con lo dispuesto en el artículo 57.c) de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio. Con este fin, el referido Consejo Escolar asesorará a la persona física o jurídica titular del centro, que será la responsable del cumplimiento de las citadas normas.
 
 #### Artículo 35. Competencias de la dirección de los centros públicos.
 
-De conformidad con lo dispuesto en el artículo 132.n) de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, la persona que ejerza la dirección del centro docente público decidirá sobre la admisión del alumnado, con sujeción a lo establecido en la normativa vigente que resulte de aplicación.
+De conformidad con lo dispuesto en el artículo 132.n) de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, la persona que ejerza la dirección del centro docente público decidirá sobre la admisión del alumnado, con sujeción a lo establecido en la normativa vigente que resulte de aplicación.
 
 #### Artículo 36. Comisiones de garantías de admisión.
 
@@ -1114,7 +887,7 @@ b) La persona titular del correspondiente órgano territorial provincial de la A
 
 #### Disposición adicional primera. Protección de datos de carácter personal.
 
-1. En relación con los datos de carácter personal de las personas interesadas en los procedimientos que se regulan en el presente Decreto se aplicará lo establecido en el Reglamento (UE) 2016/679, del Parlamento Europeo y del Consejo de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos y por el que se deroga la Directiva 95/46/CE (Reglamento General de Protección de Datos), en la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, y en la disposición adicional vigesimotercera de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+1. En relación con los datos de carácter personal de las personas interesadas en los procedimientos que se regulan en el presente Decreto se aplicará lo establecido en el Reglamento (UE) 2016/679, del Parlamento Europeo y del Consejo de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos y por el que se deroga la Directiva 95/46/CE (Reglamento General de Protección de Datos), en la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, y en la disposición adicional vigesimotercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 
 2. En las publicaciones de los actos administrativos correspondientes al procedimiento regulado en el presente Decreto se estará a lo dispuesto en la disposición adicional séptima de la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre. De acuerdo con esta previsión, las personas participantes en el procedimiento se identificarán mediante su nombre y apellidos, añadiendo cuatro cifras numéricas aleatorias del documento nacional de identidad, número de identidad de extranjero, pasaporte o documento equivalente. Cuando la publicación se refiera a una pluralidad de afectados, las cifras aleatorias deberán alternarse.
 
@@ -1164,7 +937,7 @@ Queda derogado el [Decreto 40/2011](./D40_2011_criterios_procedimiento_admision_
 
 #### Disposición final primera. Reproducción de normativa estatal.
 
-Los artículos 2.1, 2.2, 2.3, primer párrafo, 2.4, 2.6, 2.7, primer párrafo, 2.8, 4.2, 4.4, 5.2, 10.2, párrafos a), b), c) y d), 10.3, 20.1, 20.3 y 46.1, así como la disposición adicional quinta, párrafo primero, reproducen normas dictadas por el Estado al amparo del artículo 149.1.1.ª y 30.ª de la Constitución Española y recogidas en los artículos 84.1, 84.2, 84.3, 84.5, 84.7 y 84.9 de la «Admisión de alumnos», 85.1 y 85.3 de las «Condiciones específicas de admisión de alumnos en las etapas postobligatorias», 86.3 de la «Igualdad en la aplicación de las normas de admisión», 87.2 y 87.4 del «Equilibrio en la admisión de alumnos», 88.1 de las «Garantías de gratuidad», 109.1 y 109. 2 de la «Programación de la red de centros» y en la disposición adicional vigesimoprimera de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+Los artículos 2.1, 2.2, 2.3, primer párrafo, 2.4, 2.6, 2.7, primer párrafo, 2.8, 4.2, 4.4, 5.2, 10.2, párrafos a), b), c) y d), 10.3, 20.1, 20.3 y 46.1, así como la disposición adicional quinta, párrafo primero, reproducen normas dictadas por el Estado al amparo del artículo 149.1.1.ª y 30.ª de la Constitución Española y recogidas en los artículos 84.1, 84.2, 84.3, 84.5, 84.7 y 84.9 de la «Admisión de alumnos», 85.1 y 85.3 de las «Condiciones específicas de admisión de alumnos en las etapas postobligatorias», 86.3 de la «Igualdad en la aplicación de las normas de admisión», 87.2 y 87.4 del «Equilibrio en la admisión de alumnos», 88.1 de las «Garantías de gratuidad», 109.1 y 109. 2 de la «Programación de la red de centros» y en la disposición adicional vigesimoprimera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 #### Disposición final segunda. Reproducción de normativa autonómica.
 
@@ -1222,64 +995,45 @@ Servicios de Información
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Título IV, Capítulo II, Sección 3.ª) desde *(Capítulo IV. Procedimiento., Art. 40)*
-- **Desarrolla**: `norm-es-c-1978` (Título IV, Capítulo II, Sección 3.ª) desde *(Capítulo IV. Procedimiento., Art. 40)*
+### Relaciones Directas
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- **Cita**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Cita**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Cita**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Cita**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Modifica**: [**D40_2011 Criterios Procedimiento Admision Alumnado Centros Docentes Andalucia**](./D40_2011_criterios_procedimiento_admision_alumnado_centros_docentes_andalucia.md)
+- **Modifica**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Concordancia**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Concordancia**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Fundamentado en**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- **Desarrolla**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
 - **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 84)
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 84)
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 84)
-- **Modifica**: [**D40_2011 Asociaciones de Alumnado Andalucía**](./D40_2011_regulacion_asociaciones_alumnado_andalucia.md) (Art. 129)
-- **Modifica**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 129)
-- **Modifica**: `norm-es-c-1978` (Art. 15) desde *(Capítulo IV. Procedimiento., Art. 40)*
-- **Modifica**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 50, Art. 16) desde *(Capítulo IV. Procedimiento., Art. 51)*
-- **Deroga**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Adicional vigesimotercera) desde *(Capítulo VI. Sanciones., D. Adicional primera. Protección de datos de carácter personal.)*
-- **Deroga**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md) (D. Adicional vigesimotercera) desde *(Capítulo VI. Sanciones., D. Adicional primera. Protección de datos de carácter personal.)*
-- **Deroga**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Adicional vigesimotercera) desde *(Capítulo VI. Sanciones., D. Adicional primera. Protección de datos de carácter personal.)*
-- **Deroga**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Adicional vigesimotercera) desde *(Capítulo VI. Sanciones., D. Adicional primera. Protección de datos de carácter personal.)*
-- **Deroga**: [**D40_2011 Asociaciones de Alumnado Andalucía**](./D40_2011_regulacion_asociaciones_alumnado_andalucia.md) desde *(Capítulo VI. Sanciones., D. Derogatoria única. Derogación normativa.)*
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 10, Art. 28, Art. 53) desde *(Capítulo II. Áreas de influencia, criterios de admisión, acreditación y prioridad., Art. 19)*
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 71) desde *(Capítulo III. Admisión del alumnado con necesidades específicas de apoyo educativo., Art. 31)*
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 71) desde *(Capítulo III. Admisión del alumnado con necesidades específicas de apoyo educativo., Art. 31)*
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 71) desde *(Capítulo III. Admisión del alumnado con necesidades específicas de apoyo educativo., Art. 31)*
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 127) desde *(Capítulo IV. Procedimiento., Art. 34)*
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 127) desde *(Capítulo IV. Procedimiento., Art. 34)*
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 127) desde *(Capítulo IV. Procedimiento., Art. 34)*
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 132) desde *(Capítulo IV. Procedimiento., Art. 35)*
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 132) desde *(Capítulo IV. Procedimiento., Art. 35)*
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 132) desde *(Capítulo IV. Procedimiento., Art. 35)*
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 16) desde *(Capítulo IV. Procedimiento., Art. 43)*
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 68, Art. 21) desde *(Capítulo IV. Procedimiento., Art. 44)*
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 2, Art. 149, Art. 84, D. Adicional quinta, D. Adicional vigesimoprimera) desde *(Capítulo VI. Sanciones., D. Final primera. Reproducción de normativa estatal.)*
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 2, Art. 149, Art. 84, D. Adicional quinta, D. Adicional vigesimoprimera) desde *(Capítulo VI. Sanciones., D. Final primera. Reproducción de normativa estatal.)*
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 2, Art. 149, Art. 84, D. Adicional quinta, D. Adicional vigesimoprimera) desde *(Capítulo VI. Sanciones., D. Final primera. Reproducción de normativa estatal.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 2, Art. 149, Art. 84, D. Adicional quinta, D. Adicional vigesimoprimera) desde *(Capítulo VI. Sanciones., D. Final primera. Reproducción de normativa estatal.)*
-- **Fundamentado en**: [**Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)**](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
-- **En concordancia con**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 51) desde *(Capítulo I, Art. 2)*
-- **En concordancia con**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 28, Art. 53) desde *(Capítulo III. Admisión del alumnado con necesidades específicas de apoyo educativo., Art. 32)*
-- **Cita a**: `norm-es-c-1978` (Art. 52, Art. 149, Art. 27)
-- **Cita a**: `norm-es-c-1978` (Art. 47, Art. 149)
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 84)
-- **Cita a**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 84)
-- **Cita a**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 84)
-- **Cita a**: [**Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)**](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md) (Art. 3, Art. 2)
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 84) desde *(Capítulo I, Art. 2)*
-- **Cita a**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 84) desde *(Capítulo I, Art. 2)*
-- **Cita a**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 84) desde *(Capítulo I, Art. 2)*
-- **Cita a**: `norm-es-c-1978` desde *(Capítulo I, Art. 2)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 74) desde *(Capítulo I, Art. 2)*
-- **Cita a**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 74) desde *(Capítulo I, Art. 2)*
-- **Cita a**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 74) desde *(Capítulo I, Art. 2)*
-- **Cita a**: [**Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)**](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md) (Art. 44) desde *(Capítulo I, Art. 6)*
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 28, Art. 53) desde *(Capítulo II. Áreas de influencia, criterios de admisión, acreditación y prioridad., Art. 20)*
-- **Cita a**: [**Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)**](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md) (Art. 113) desde *(Capítulo III. Admisión del alumnado con necesidades específicas de apoyo educativo., Art. 33)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 57) desde *(Capítulo IV. Procedimiento., Art. 34)*
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 10) desde *(Capítulo IV. Procedimiento., Art. 45)*
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 66) desde *(Capítulo IV. Procedimiento., Art. 45)*
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 13) desde *(Capítulo IV. Procedimiento., Art. 45)*
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (D. Adicional primera) desde *(Capítulo IV. Procedimiento., Art. 46)*
-- **Cita a**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (D. Adicional primera) desde *(Capítulo IV. Procedimiento., Art. 46)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 62) desde *(Capítulo VI. Sanciones., Art. 55)*
-- **Cita a**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md) desde *(Capítulo VI. Sanciones., D. Adicional primera. Protección de datos de carácter personal.)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 25) desde *(Capítulo VI. Sanciones., D. Adicional novena. Admisión del alumnado en centros docentes privados no concertados.)*
-- **Cita a**: [**Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)**](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md) (Art. 2, Art. 3) desde *(Capítulo VI. Sanciones., D. Final segunda. Reproducción de normativa autonómica.)*
+- **Deroga**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Deroga**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- **Deroga**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Deroga**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Deroga**: [**D40_2011 Criterios Procedimiento Admision Alumnado Centros Docentes Andalucia**](./D40_2011_criterios_procedimiento_admision_alumnado_centros_docentes_andalucia.md)
+
+### Fundamentos de Derecho
+- [Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía.](../01_marco_normativo_general_y_organico/L12_2007_promocion_igualdad_genero_andalucia.md)
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md)
+- [**D40_2011 Criterios Procedimiento Admision Alumnado Centros Docentes Andalucia**](./D40_2011_criterios_procedimiento_admision_alumnado_centros_docentes_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

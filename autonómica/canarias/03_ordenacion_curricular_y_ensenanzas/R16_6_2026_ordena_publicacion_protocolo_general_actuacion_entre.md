@@ -40,20 +40,6 @@ relaciones:
   - norma_id: norm-es-1985-5392
     articulos_origen:
     - D. Adicional tercera. , reconoce a la.
-  - norma_id: norm-can-d-84-2024
-    articulos_origen:
-    - D. Adicional tercera. , reconoce a la.
-    articulos_destino:
-    - Art. 5
-    - Art. 29
-    - Art. 156
-  - norma_id: norm-can-l-14-1990
-    articulos_origen:
-    - D. Adicional tercera. , reconoce a la.
-    articulos_destino:
-    - Art. 5
-    - Art. 29
-    - Art. 156
   - norma_id: norm-es-lo-8-2021
     articulos_origen:
     - D. Adicional tercera. , reconoce a la.
@@ -71,21 +57,6 @@ relaciones:
     articulos_destino:
     - Art. 5
     - Art. 57
-  - norma_id: norm-es-lo-8-2021
-    articulos_origen:
-    - D. Adicional tercera. , reconoce a la.
-    articulos_destino:
-    - Art. 5
-    - Art. 57
-  - norma_id: norm-es-l-40-2015
-    articulos_origen:
-    - D. Adicional tercera. , reconoce a la.
-    titulo_destino: Título VIII
-    capitulo_destino: Capítulo VI
-    articulos_destino:
-    - Art. 57
-    - Art. 6
-    - Art. 4
   - norma_id: norm-es-1995-25444
     articulos_origen:
     - D. Adicional tercera. , reconoce a la.
@@ -96,15 +67,6 @@ relaciones:
     - Art. 6
     - Art. 4
   - norma_id: norm-es-l-9-2017
-    articulos_origen:
-    - D. Adicional tercera. , reconoce a la.
-    titulo_destino: Título VIII
-    capitulo_destino: Capítulo VI
-    articulos_destino:
-    - Art. 57
-    - Art. 6
-    - Art. 4
-  - norma_id: norm-es-lo-8-2021
     articulos_origen:
     - D. Adicional tercera. , reconoce a la.
     titulo_destino: Título VIII
@@ -160,9 +122,6 @@ relaciones:
   - norma_id: norm-es-l-39-2015
     articulos_origen:
     - D. Adicional tercera. , reconoce a la.
-  - norma_id: norm-es-l-40-2015
-    articulos_origen:
-    - D. Adicional tercera. , reconoce a la.
   - norma_id: norm-es-l-9-2017
     articulos_origen:
     - D. Adicional tercera. , reconoce a la.
@@ -176,29 +135,12 @@ relaciones:
     - D. Adicional tercera. , reconoce a la.
     articulos_destino:
     - Art. 156
-  - norma_id: norm-can-res-boc-2024-230-25
-    articulos_origen:
-    - D. Adicional tercera. , reconoce a la.
-  - norma_id: norm-es-rd-659-2023
-    articulos_origen:
-    - D. Adicional tercera. , reconoce a la.
   - norma_id: norm-es-rdl-2-2015
     articulos_origen:
     - D. Adicional tercera. , reconoce a la.
   - norma_id: norm-es-1971-1198
     articulos_origen:
     - D. Adicional tercera. , reconoce a la.
-  - norma_id: norm-es-l-40-2015
-    articulos_origen:
-    - D. Adicional tercera. , reconoce a la.
-    articulos_destino:
-    - Art. 51
-  - norma_id: norm-es-l-40-2015
-    articulos_origen:
-    - D. Adicional tercera. , reconoce a la.
-    titulo_destino: Título PRELIMINAR
-    capitulo_destino: Capítulo LL
-    seccion_destino: Sección 3ª
   desarrolla:
   - norma_id: norm-can-d-84-2024
     titulo_destino: Título IV
@@ -263,36 +205,6 @@ relaciones:
     - Art. 331
     - Art. 3
     - Art. 20
-  - norma_id: norm-can-l-6-2014
-    articulos_origen:
-    - D. Adicional tercera. , reconoce a la.
-    articulos_destino:
-    - Art. 55
-    - Art. 52
-    - Art. 156
-    - Art. 33
-    - Art. 12
-    - Art. 9
-  - norma_id: norm-can-res-boc-2024-230-25
-    articulos_origen:
-    - D. Adicional tercera. , reconoce a la.
-    articulos_destino:
-    - Art. 55
-    - Art. 52
-    - Art. 156
-    - Art. 33
-    - Art. 12
-    - Art. 9
-  - norma_id: norm-can-res-134
-    articulos_origen:
-    - D. Adicional tercera. , reconoce a la.
-    articulos_destino:
-    - Art. 55
-    - Art. 52
-    - Art. 156
-    - Art. 33
-    - Art. 12
-    - Art. 9
   - norma_id: norm-es-l-40-2015
     articulos_origen:
     - D. Adicional tercera. , reconoce a la.
@@ -303,56 +215,7 @@ relaciones:
     - Art. 33
     - Art. 12
     - Art. 9
-  - norma_id: norm-es-lo-3-2022
-    articulos_origen:
-    - D. Adicional tercera. , reconoce a la.
-    articulos_destino:
-    - Art. 55
-    - Art. 52
-    - Art. 156
-    - Art. 33
-    - Art. 12
-    - Art. 9
-  - norma_id: norm-es-rd-659-2023
-    articulos_origen:
-    - D. Adicional tercera. , reconoce a la.
-    articulos_destino:
-    - Art. 55
-    - Art. 52
-    - Art. 156
-    - Art. 33
-    - Art. 12
-    - Art. 9
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Adicional tercera. , reconoce a la.
-    articulos_destino:
-    - Art. 55
-    - Art. 52
-    - Art. 156
-    - Art. 33
-    - Art. 12
-    - Art. 9
-  - norma_id: norm-es-l-40-2015
-    articulos_origen:
-    - D. Adicional tercera. , reconoce a la.
-    articulos_destino:
-    - Art. 49
-  - norma_id: norm-can-res-134
-    articulos_origen:
-    - D. Adicional tercera. , reconoce a la.
-    articulos_destino:
-    - Art. 42
-    - Art. 2
-    - Art. 55
   - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - D. Adicional tercera. , reconoce a la.
-    articulos_destino:
-    - Art. 42
-    - Art. 2
-    - Art. 55
-  - norma_id: norm-es-lo-3-2022
     articulos_origen:
     - D. Adicional tercera. , reconoce a la.
     articulos_destino:
@@ -373,79 +236,12 @@ relaciones:
     - Art. 42
     - Art. 2
     - Art. 55
-  - norma_id: norm-can-res-boc-2024-230-25
-    articulos_origen:
-    - D. Adicional tercera. , reconoce a la.
-    articulos_destino:
-    - Art. 11
-    - Art. 55
-    - Art. 156
-  - norma_id: norm-can-res-134
-    articulos_origen:
-    - D. Adicional tercera. , reconoce a la.
-    articulos_destino:
-    - Art. 11
-    - Art. 55
-    - Art. 156
-  - norma_id: norm-es-2001-7022
-    articulos_origen:
-    - D. Adicional tercera. , reconoce a la.
-    articulos_destino:
-    - Art. 11
-    - Art. 55
-    - Art. 156
-  - norma_id: norm-es-lo-3-2022
-    articulos_origen:
-    - D. Adicional tercera. , reconoce a la.
-    articulos_destino:
-    - Art. 11
-    - Art. 55
-    - Art. 156
-  - norma_id: norm-es-rd-659-2023
-    articulos_origen:
-    - D. Adicional tercera. , reconoce a la.
-    articulos_destino:
-    - Art. 11
-    - Art. 55
-    - Art. 156
   - norma_id: norm-es-rdl-2-2015
     articulos_origen:
     - D. Adicional tercera. , reconoce a la.
     articulos_destino:
     - Art. 11
     - Art. 29
-  - norma_id: norm-can-res-boc-2024-230-25
-    articulos_origen:
-    - D. Adicional tercera. , reconoce a la.
-  - norma_id: norm-es-rd-659-2023
-    articulos_origen:
-    - D. Adicional tercera. , reconoce a la.
-  - norma_id: norm-can-res-boc-2024-230-25
-    articulos_origen:
-    - D. Adicional tercera. , reconoce a la.
-    articulos_destino:
-    - Art. 153
-    - Art. 162
-    disposiciones_destino:
-    - D. Adicional 52º
-  - norma_id: norm-es-rd-659-2023
-    articulos_origen:
-    - D. Adicional tercera. , reconoce a la.
-    articulos_destino:
-    - Art. 153
-    - Art. 162
-    disposiciones_destino:
-    - D. Adicional 52º
-  - norma_id: norm-can-res-boc-2024-230-25
-    articulos_origen:
-    - D. Adicional tercera. , reconoce a la.
-    articulos_destino:
-    - Art. 155
-  - norma_id: norm-es-rd-659-2023
-    articulos_origen:
-    - D. Adicional tercera. , reconoce a la.
-    articulos_destino:
-    - Art. 155
   - norma_id: norm-es-lo-8-2021
     articulos_origen:
     - D. Adicional tercera. , reconoce a la.
@@ -456,7 +252,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-can-d-84-2024
   - norma_id: norm-can-l-14-1990
   - norma_id: norm-can-lo-1-2018
@@ -484,13 +279,11 @@ fundamentos_derecho:
 - norma_id: norm-can-l-6-2014
 - norma_id: norm-can-lo-1-2018
 - norma_id: norm-can-res-boc-2024-230-25
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-can-res-134
-- norma_id: norm-mad-d11-2019
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
 - norma_id: norm-es-1995-25444
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-1985-5392
 - norma_id: norm-es-l-9-2017
 - norma_id: norm-es-2001-7022
@@ -509,25 +302,25 @@ fundamentos_derecho:
 
 Consejería de Educación, Formación Profesional, Actividad Física y Deportes 2245 Secretaría General Técnica.- Resolución de 16 de junio de 2026, por la que se ordena la publicación del Protocolo General de Actuación entre la Consejería de Educación, Formación Profesional, Actividad Física y Deportes y la Federación Canaria de Municipios, como organismo intermedio, para el desarrollo de la formación en empresa u organismo equiparado por el alumnado de formación profesional matriculado en centros docentes de titularidad pública de la Comunidad Autónoma de Canarias. El artículo 20 l.
 
-[Decreto 11/2019](../../madrid/05_alumnado_y_servicios_escolares/D11_2019_modificacion_decreto_libertad_eleccion_centro_escolar_madrid.md), de 11 de febrero, por el que se regula la actividad convencional y se crean y regulan el Registro General Electrónico de Convenios del Sector Público de la Comunidad Autónoma y el Registro Electrónico de Órganos de Cooperación de la Administración Pública de la Comunidad Autónoma de Canarias, establece que los órganos u organismos del sector público de la Comunidad Autónoma de Canarias, a través de sus secretarías generales técnicas u órgano equivalente, deberán publicar los convenios en el Boletín Oficial de Canarias dentro de los veinte días siguientes a su firma. En el plazo indicado en el apartado anterior, deberán publicar también en el Boletín Oficial de Canarias los anexos, adendas, prórrogas y otros actos de modificación o extinción del convenio. En cumplimiento de los fundamentos jurídicos citados y con la finalidad de facilitar el público conocimiento de los compromisos asumidos en el ámbito de la actividad convencional del sector público autonómico,
+Decreto 11/2019, de 11 de febrero, por el que se regula la actividad convencional y se crean y regulan el Registro General Electrónico de Convenios del Sector Público de la Comunidad Autónoma y el Registro Electrónico de Órganos de Cooperación de la Administración Pública de la Comunidad Autónoma de Canarias, establece que los órganos u organismos del sector público de la Comunidad Autónoma de Canarias, a través de sus secretarías generales técnicas u órgano equivalente, deberán publicar los convenios en el Boletín Oficial de Canarias dentro de los veinte días siguientes a su firma. En el plazo indicado en el apartado anterior, deberán publicar también en el Boletín Oficial de Canarias los anexos, adendas, prórrogas y otros actos de modificación o extinción del convenio. En cumplimiento de los fundamentos jurídicos citados y con la finalidad de facilitar el público conocimiento de los compromisos asumidos en el ámbito de la actividad convencional del sector público autonómico,
 RESUELVO:
 Ordenar la publicación en el Boletín Oficial de Canarias del Protocolo General de Actuación entre la Consejería de Educación, Formación Profesional, Actividad Física y Deportes del Gobierno de Canarias y la Federación Canaria de Municipios ( FECAM), como organismo intermedio, para el desarrollo de la formación en empresa u organismo equiparado por el alumnado de formación profesional matriculado en centros docentes de titularidad pública de la Comunidad Autónoma de Canarias, suscrito el 15 de junio de 2026. Las Palmas de Gran Canaria, a 16 de junio de 2026.- El Secretario General Técnico, Manuel Peinado Bosch.
 
 ## Anexo
 
-PROTOCOLO GENERAL DE ACTUACIÓN ENTRE LA CONSEJERÍA DE EDUCACIÓN, FORMACIÓN PROFESIONAL, ACTIVIDAD FÍSICA Y DEPORTES DEL GOBIERNO DE CANARIAS Y LA FEDERACIÓN CANARIA DE MUNICIPIOS (FECAM), COMO ORGANISMO INTERMEDIO, PARA EL DESARROLLO DE LA FORMACIÓN EN EMPRESA U ORGANISMO EQUIPARADO POR EL ALUMNADO DE FORMACIÓN PROFESIONAL MATRICULADO EN CENTROS DOCENTES DE TITULARIDAD PÚBLICA DE LA COMUNIDAD AUTÓNOMA DE CANARIAS. REUNIDOS De una parte, D. Hipólito Alejandro Suárez Nuez, Consejero de Educación, Formación Profesional, Actividad Física y Deportes de la Comunidad Autónoma de Canarias, en virtud de nombramiento efectuado mediante Decreto 43/2023, de 14 de julio, del Presidente, y en ejercicio de sus competencias recogidas en el artículo 29.1.m) de la [Ley 14/1990](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md), de 26 de julio, de Régimen Jurídico de las Administraciones Públicas de Canarias, así como en el [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md), de 10 de junio, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, en nombre y representación de la misma. De otra parte, Dña. María Concepción Brito Núñez, Presidenta de la Federación Canaria de Municipios (en adelante FECAM), en virtud del acuerdo de la Asamblea General de 2 de octubre de 2023, actúa en nombre y representación de la FECAM en el ejercicio de las competencias que le atribuye el artículo 31.1.a), en relación con el artículo 8.1.f), de sus Estatutos. Las partes en la representación que ostentan se reconocen la capacidad legal necesaria para formalizar el presente Protocolo General de Actuación, y en su virtud EXPONEN
+PROTOCOLO GENERAL DE ACTUACIÓN ENTRE LA CONSEJERÍA DE EDUCACIÓN, FORMACIÓN PROFESIONAL, ACTIVIDAD FÍSICA Y DEPORTES DEL GOBIERNO DE CANARIAS Y LA FEDERACIÓN CANARIA DE MUNICIPIOS (FECAM), COMO ORGANISMO INTERMEDIO, PARA EL DESARROLLO DE LA FORMACIÓN EN EMPRESA U ORGANISMO EQUIPARADO POR EL ALUMNADO DE FORMACIÓN PROFESIONAL MATRICULADO EN CENTROS DOCENTES DE TITULARIDAD PÚBLICA DE LA COMUNIDAD AUTÓNOMA DE CANARIAS. REUNIDOS De una parte, D. Hipólito Alejandro Suárez Nuez, Consejero de Educación, Formación Profesional, Actividad Física y Deportes de la Comunidad Autónoma de Canarias, en virtud de nombramiento efectuado mediante Decreto 43/2023, de 14 de julio, del Presidente, y en ejercicio de sus competencias recogidas en el artículo 29.1.m) de la [Ley 14/1990](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md), de 26 de julio, de Régimen Jurídico de las Administraciones Públicas de Canarias, así como en el [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md), de 10 de junio, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, en nombre y representación de la misma. De otra parte, Dña. María Concepción Brito Núñez, Presidenta de la Federación Canaria de Municipios (en adelante FECAM), en virtud del acuerdo de la Asamblea General de 2 de octubre de 2023, actúa en nombre y representación de la FECAM en el ejercicio de las competencias que le atribuye el artículo 31.1.a), en relación con el artículo 8.1.f), de sus Estatutos. Las partes en la representación que ostentan se reconocen la capacidad legal necesaria para formalizar el presente Protocolo General de Actuación, y en su virtud EXPONEN
 Primero.- La Comunidad Autónoma de Canarias es competente, a través de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, para el desarrollo legislativo y ejecución en materia de enseñanza no universitaria, según establece el artículo 133 l.
 
 Estatuto de Autonomía de Canarias, aprobado por [Ley Orgánica 1/2018](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md), de 5 de noviembre, de reforma del Estatuto de Autonomía de Canarias.
 Segundo.- La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, define en el artículo 42 bis la.
 
 Formación Profesional dual del Sistema Educativo Español como el conjunto de acciones e iniciativas formativas que, en corresponsabilidad con las empresas, tienen por objeto la cualificación profesional de las personas, armonizando los procesos de enseñanza y aprendizaje entre los centros docentes y los centros de trabajo. Asimismo, dispone que el Gobierno, previa consulta a las Comunidades Autónomas, regulará las condiciones y requisitos básicos que permitan el desarrollo por las Administraciones educativas de la Formación Profesional dual en el ámbito del sistema educativo.
-Tercero.- La [Ley Orgánica 3/2022](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de ordenación e integración de la Formación Profesional (en adelante LOOIFP), establece como uno de sus principios generales, recogido en el apartado g) del artículo 3.1, el de la "participación de las empresas
+Tercero.- La [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de ordenación e integración de la Formación Profesional (en adelante LOOIFP), establece como uno de sus principios generales, recogido en el apartado g) del artículo 3.1, el de la "participación de las empresas
 
-y los agentes económicos y sociales en el diseño, desarrollo, evaluación e innovación de la formación profesional, asegurando el circuito de transferencia de conocimiento formaciónempresa y el interés público", fijándose, además, como uno de los objetivos del Sistema de Formación Profesional, a tenor de lo establecido en el artículo 6.7, "el impulso de la dimensión dual de la formación profesional y de sus vínculos con el sistema productivo en un marco de colaboración público-privada entre administraciones, centros, empresas u organismos equiparados, organizaciones empresariales y sindicales, entidades y tercer sector para la creación conjunta de valor …". Por su parte, en el Título IV de la LOOIFP, relativo a la impartición de la formación profesional, se contiene el Capítulo II, que dedica su regulación a las empresas y organismos equiparados. Asimismo, el presente Protocolo General de Actuación atiende al carácter transitorio que presenta el módulo de Formación en Centros de Trabajo (en adelante FCT) según se desprende del artículo 11.3 y 4 del Real Decreto 278/2023, de 11 de abril, por el que se establece el calendario de implementación del Sistema de Formación Profesional establecido por la citada [Ley Orgánica 3/2022](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, considerando la existencia actual de Ciclos Formativos regulados sobre la base de la [Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo.
+y los agentes económicos y sociales en el diseño, desarrollo, evaluación e innovación de la formación profesional, asegurando el circuito de transferencia de conocimiento formaciónempresa y el interés público", fijándose, además, como uno de los objetivos del Sistema de Formación Profesional, a tenor de lo establecido en el artículo 6.7, "el impulso de la dimensión dual de la formación profesional y de sus vínculos con el sistema productivo en un marco de colaboración público-privada entre administraciones, centros, empresas u organismos equiparados, organizaciones empresariales y sindicales, entidades y tercer sector para la creación conjunta de valor …". Por su parte, en el Título IV de la LOOIFP, relativo a la impartición de la formación profesional, se contiene el Capítulo II, que dedica su regulación a las empresas y organismos equiparados. Asimismo, el presente Protocolo General de Actuación atiende al carácter transitorio que presenta el módulo de Formación en Centros de Trabajo (en adelante FCT) según se desprende del artículo 11.3 y 4 del Real Decreto 278/2023, de 11 de abril, por el que se establece el calendario de implementación del Sistema de Formación Profesional establecido por la citada [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, considerando la existencia actual de Ciclos Formativos regulados sobre la base de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo.
 Cuarto.- La [Ley 6/2014](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md), de 25 de julio, Canaria de Educación no Universitaria, en su artículo 331 establece que "La formación profesional comprende el conjunto de acciones formativas que capacitan para el desempeño cualificado de las diversas profesiones, el acceso al empleo y la participación activa en la vida social, cultural y económica".
-Quinto.- El [Real Decreto 659/2023](R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, señala en su artículo 3.1 como uno de los objetivos del Sistema de Formación Profesional "a) Garantizar a todas las personas, en condiciones de equidad y a lo largo de la vida, una Formación Profesional de calidad, en diferentes modalidades, significativa personal y socialmente, que satisfaga tanto el desarrollo de la personalidad como las necesidades individuales de cualificación y recualificación permanentes con arreglo a itinerarios diversificados, y de respuesta a sus necesidades formativas a medida que se producen, atendiendo a sus circunstancias personales, sociales y laborales".
-Sexto.- La Consejería de Educación, Formación Profesional, Actividad Física y Deportes del Gobierno de Canarias (en adelante CEFPAFD), a través de la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial, tiene competencias en materia de Formación Profesional, según el artículo 20.2.e) del Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, aprobado mediante el [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md), de 10 de junio, estando capacitada para promover la participación y la colaboración con distintos agentes sociales, administraciones públicas y otras entidades, a través de convenios y acuerdos relacionados con las enseñanzas de su ámbito competencial.
+Quinto.- El [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, señala en su artículo 3.1 como uno de los objetivos del Sistema de Formación Profesional "a) Garantizar a todas las personas, en condiciones de equidad y a lo largo de la vida, una Formación Profesional de calidad, en diferentes modalidades, significativa personal y socialmente, que satisfaga tanto el desarrollo de la personalidad como las necesidades individuales de cualificación y recualificación permanentes con arreglo a itinerarios diversificados, y de respuesta a sus necesidades formativas a medida que se producen, atendiendo a sus circunstancias personales, sociales y laborales".
+Sexto.- La Consejería de Educación, Formación Profesional, Actividad Física y Deportes del Gobierno de Canarias (en adelante CEFPAFD), a través de la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial, tiene competencias en materia de Formación Profesional, según el artículo 20.2.e) del Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, aprobado mediante el [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md), de 10 de junio, estando capacitada para promover la participación y la colaboración con distintos agentes sociales, administraciones públicas y otras entidades, a través de convenios y acuerdos relacionados con las enseñanzas de su ámbito competencial.
 Séptimo.- La FECAM es una asociación sin ánimo de lucro integrada por todos los municipios de Canarias, con personalidad jurídica plena, constituida al amparo de la Ley Orgánica 1/2002, de 22 de marzo, reguladora del Derecho de Asociación, y la Ley 4/2003, de 28 de febrero, de Asociaciones Canarias, según las previsiones de la disposición
 
 adicional quinta de la [Ley 7/1985](../../../estatal/02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md), de 2 de abril, reguladora de las Bases del Régimen Local (en adelante LBRL). La FECAM está debidamente inscrita en el registro de asociaciones Canarias, tal como exige la normativa vigente. La FECAM es una asociación creada para la protección y promoción de los intereses comunes de todos los municipios canarios, con respeto y observancia de la autonomía local de todos ellos, tal como dispone el artículo 2 de sus Estatutos. Tiene entre sus fines, apoyar, dentro de sus competencias, toda clase de iniciativas públicas y privadas que tengan la finalidad de mejorar los servicios públicos municipales, la elevación del nivel y calidad de vida de los canarios, el fomento de nuestro acervo autóctono y la defensa de la cultura, costumbres y tradiciones de Canarias en su conjunto. La Ley 7/2015, de 1 de abril, de los municipios de Canarias, en el apartado 4 de la
@@ -641,16 +434,16 @@ MODELO DE SOLICITUD DE ADHESIÓN SOLICITUD DE ADHESIÓN AL PROTOCOLO GENERAL DE 
 ## Anexo I
 
 ORDEN de 26 de agosto de 2025, por la que se aprueba el modelo de convenio para la realización de la formación en empresa u organismo equiparado por el alumnado matriculado en el Sistema de Formación Profesional de la Comunidad Autónoma de Canarias. Vista la Memoria Propuesta suscrita por la Directora General de Formación Profesional y Enseñanzas de Régimen Especial de fecha 30 de julio de 2025, y teniendo en cuenta lo siguiente:
-Primero.- La [Ley Orgánica 3/2022](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md) de 31 de marzo, de Ordenación e Integración de la Formación Profesional (en adelante LOOIFP), establece la constitución y ordenación de un sistema único e integrado de la formación profesional en todo el territorio nacional, transformando significativamente el sistema de formación profesional. En su artículo 55.1 dispone que «toda la oferta de formación profesional de los Grados C y D vinculada al Catálogo Nacional de Estándares de Competencias Profesionales tendrá carácter dual, incorporando una fase de formación en empresa u organismo equiparado. La oferta de los Cursos de Especialización del Grado E tendrá carácter dual, en los términos previstos en el apartado 1 del artículo 52». El apartado 8 del citado precepto dispone que «Los centros del sistema de formación profesional autorizados para impartir enseñanzas de formación profesional del sistema educativo, sean de titularidad pública o privada, establecerán los acuerdos con las empresas u organismos equiparados que aseguren el acceso efectivo de todo el alumnado a la realización de la formación en empresa u organismos equiparado».
-Segundo.- El [Real Decreto 659/2023](R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se desarrolla la ordenación del sistema de formación profesional en su artículo 156.1 preceptúa que «el centro de formación profesional autorizado para impartir las ofertas de formación profesional establecerá un acuerdo marco o convenio de cooperación con la empresa, empresas u organismos equiparados, en los términos que cada Administración competente establezca». En esta línea, el apartado 2 establece el contenido mínimo que deben tener los acuerdos o convenios que se suscriban cuyo modelo deberá ser aprobado por la administración correspondiente.
+Primero.- La [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md) de 31 de marzo, de Ordenación e Integración de la Formación Profesional (en adelante LOOIFP), establece la constitución y ordenación de un sistema único e integrado de la formación profesional en todo el territorio nacional, transformando significativamente el sistema de formación profesional. En su artículo 55.1 dispone que «toda la oferta de formación profesional de los Grados C y D vinculada al Catálogo Nacional de Estándares de Competencias Profesionales tendrá carácter dual, incorporando una fase de formación en empresa u organismo equiparado. La oferta de los Cursos de Especialización del Grado E tendrá carácter dual, en los términos previstos en el apartado 1 del artículo 52». El apartado 8 del citado precepto dispone que «Los centros del sistema de formación profesional autorizados para impartir enseñanzas de formación profesional del sistema educativo, sean de titularidad pública o privada, establecerán los acuerdos con las empresas u organismos equiparados que aseguren el acceso efectivo de todo el alumnado a la realización de la formación en empresa u organismos equiparado».
+Segundo.- El [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se desarrolla la ordenación del sistema de formación profesional en su artículo 156.1 preceptúa que «el centro de formación profesional autorizado para impartir las ofertas de formación profesional establecerá un acuerdo marco o convenio de cooperación con la empresa, empresas u organismos equiparados, en los términos que cada Administración competente establezca». En esta línea, el apartado 2 establece el contenido mínimo que deben tener los acuerdos o convenios que se suscriban cuyo modelo deberá ser aprobado por la administración correspondiente.
 Tercero.- En consonancia con lo anterior, procede señalar que la [Ley 6/2014](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md), de 25 de julio, Canaria de Educación no Universitaria establece, en su artículo 33 relativo a la formación profesional, la promoción de la colaboración con las empresas y entidades empresariales y de profesionales autónomos y, en particular, con aquellas relacionadas con los sectores emergentes, en crecimiento e innovadores.
 Cuarto.- El artículo 12 de la [Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md), de 1 de octubre, de Régimen Jurídico del Sector Público establece que los titulares de los órganos administrativos podrán, en materias de su competencia, que ostenten, bien por atribución, bien por delegación de competencias, delegar la firma de sus resoluciones y actos administrativos en los titulares de los órganos o unidades administrativas que de ellos dependan, dentro de los límites señalados en el artículo 9 de dicha norma. La delegación de firma no alterará la competencia del órgano delegante y su validez no requiere de publicación.
 
-El [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md), de 10 de junio, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, dispone en su artículo 5 2, g) que el Consejero o Consejera le corresponde la competencia de «suscribir. convenios y acuerdos con otras Administraciones, instituciones y entidades públicas o privadas relativos a planes, programas, servicios, actividades y medios relacionados con las áreas materiales de educación, formación profesional, actividad física y deportes». En virtud de lo expuesto, y de acuerdo con lo previsto en el artículo 29 de la [Ley 14/1990](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md) de 26 de julio, de Régimen Jurídico de las Administraciones Públicas de Canarias, en relación con el artículo 5 2 g) del Reglamento Orgánico de Educación, Formación Profesional, Actividad Física y. Deportes, aprobado por [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md), de 10 de junio.
+El [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md), de 10 de junio, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, dispone en su artículo 5 2, g) que el Consejero o Consejera le corresponde la competencia de «suscribir. convenios y acuerdos con otras Administraciones, instituciones y entidades públicas o privadas relativos a planes, programas, servicios, actividades y medios relacionados con las áreas materiales de educación, formación profesional, actividad física y deportes». En virtud de lo expuesto, y de acuerdo con lo previsto en el artículo 29 de la [Ley 14/1990](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md) de 26 de julio, de Régimen Jurídico de las Administraciones Públicas de Canarias, en relación con el artículo 5 2 g) del Reglamento Orgánico de Educación, Formación Profesional, Actividad Física y. Deportes, aprobado por [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md), de 10 de junio.
 RESUELVO:
-Primero.- Aprobar el modelo tipo de convenio de colaboración para la realización de la fase de formación en empresas u organismos equiparados de las enseñanzas de Formación Profesional que posibilite y regule la realización de la fase de formación práctica del alumnado de formación profesional que se prevé en el artículo 156 l [Real.
+Primero.- Aprobar el modelo tipo de convenio de colaboración para la realización de la fase de formación en empresas u organismos equiparados de las enseñanzas de Formación Profesional que posibilite y regule la realización de la fase de formación práctica del alumnado de formación profesional que se prevé en el artículo 156 l Real.
 
-Decreto 659/2023](R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional y que se recoge como Anexo a la presente Orden.
+Decreto 659/2023, de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional y que se recoge como Anexo a la presente Orden.
 Segundo.- Este convenio tipo de colaboración deberá ser suscrito obligatoriamente por los centros docentes con enseñanzas de Formación Profesional sostenidos con fondos públicos y demás centros de la comunidad autónoma de Canarias. A tal efecto, se facilitará a los centros docentes el acceso y cumplimentación de dicho modelo a través del sistema de gestión de prácticas de formación profesional denominado "GDCAN".
 Tercero.- Delegar en la persona titular de la dirección de los centros docentes la firma de los convenios que, siguiendo el modelo aprobado en el presente acto, suscriban dichos centros docentes con las empresas u organismos equiparados cuando se trate de centros docentes públicos dependientes de la Consejería competente en materia de formación profesional.
 Cuarto.- La vigencia de los convenios suscritos conforme al modelo tipo recogido en el Anexo atenderá a lo dispuesto en el artículo 49, h) de la [Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md), de 1 de octubre, del Régimen Jurídico del Sector Público.
@@ -664,10 +457,10 @@ CONVENIO ENTRE EL CENTRO DOCENTE Y LA ENTIDAD PARA LA REALIZACIÓN DE LA FORMACI
 D./Dña.______, con DNI________, como director/a del centro docente_________, con código_________, y domicilio en la calle__________, del término municipal______________, provincia de_______, código postal _______, teléfono________, e-mail del centro docente _________, en adelante referido como " el centro docente". POR LA EMPRESA U ORGANISMO EQUIPARADO:
 D./Dña.___________, con NIF/CIF________, en calidad de_________actuando como representante legal de_________, con domicilio social en __________, término municipal _______, provincia de_______, teléfono _________, e-mail ______________, en adelante referida como "la entidad colaboradora". EXPONEN
 Primero.- La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, define en el artículo 42.bis la Formación Profesional dual del Sistema Educativo Español como el conjunto de acciones e iniciativas formativas que, en corresponsabilidad con las empresas, tienen por objeto la cualificación profesional de las personas, armonizando los procesos de enseñanza y aprendizaje entre los centros docentes y los centros de trabajo. Asimismo dispone que el Gobierno, previa consulta a las Comunidades Autónomas, regulará las condiciones y requisitos básicos que permitan el desarrollo por las Administraciones educativas de la Formación Profesional dual en el ámbito del sistema educativo.
-Segundo.- La [Ley Orgánica 3/2022](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de Ordenación e Integración de la Formación Profesional (LOOIFP) define en su artículo 2.12 la formación profesional dual como la formación profesional que se realiza armonizando los procesos de enseñanza y aprendizaje entre el centro de formación profesional y la empresa u organismo equiparado, en corresponsabilidad entre ambos agentes, con la finalidad de la mejora de la empleabilidad de la persona en formación. A su vez, en su artículo 55.2 establece que el carácter dual de la Formación Profesional se desarrollará mediante una distribución adecuada de los procesos formativos entre los centros de formación profesional y las empresas u organismos equiparados. A tal efecto, se establecen dos regímenes de oferta, general e intensiva, contribuyendo ambos al logro de las competencias previstas en cada oferta de formación.
+Segundo.- La [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de Ordenación e Integración de la Formación Profesional (LOOIFP) define en su artículo 2.12 la formación profesional dual como la formación profesional que se realiza armonizando los procesos de enseñanza y aprendizaje entre el centro de formación profesional y la empresa u organismo equiparado, en corresponsabilidad entre ambos agentes, con la finalidad de la mejora de la empleabilidad de la persona en formación. A su vez, en su artículo 55.2 establece que el carácter dual de la Formación Profesional se desarrollará mediante una distribución adecuada de los procesos formativos entre los centros de formación profesional y las empresas u organismos equiparados. A tal efecto, se establecen dos regímenes de oferta, general e intensiva, contribuyendo ambos al logro de las competencias previstas en cada oferta de formación.
 
-Por otro lado, el presente convenio atiende al carácter transitorio que presenta el módulo de Formación en Centros de Trabajo (FCT) según se desprende del artículo 11.3 y 4 del Real Decreto 278/2023, de 11 de abril, por el que se establece el calendario de implementación del Sistema de Formación Profesional establecido por la citada [Ley Orgánica 3/2022](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, considerando la existencia actual de Ciclos Formativos regulados sobre la base de la [Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo (derogada por la LOOIFP). Respecto de la duración de la fase de formación en la empresa, el apartado 5 del citado artículo 55 establece que tendrá una duración mínima del 25 % de la duración total prevista de la formación y deberá realizarse en el seno de una o varias empresas u organismos equiparados, públicos o privados, pertenecientes al sector productivo o de servicios que sirva de referencia a la formación. A ello, añade una excepción relativa a las ofertas asociadas a estándares de competencia profesional de nivel 1 disponiendo que podrán limitar la formación en empresa hasta un mínimo del 20 % de la duración total prevista de la formación. De igual modo, el presente acuerdo tiene en consideración las previsiones de los apartados 6 y 7 del repetido precepto. En el apartado 8 del mencionado artículo 55 de la LOOIFP se preceptúa que «Los centros del sistema de formación profesional autorizados para impartir enseñanzas de formación profesional del sistema educativo, sean de titularidad pública o privada, establecerán los acuerdos con las empresas u organismos equiparados que aseguren el acceso efectivo de todo el alumnado a la realización de la formación en empresa u organismos equiparado. No se podrá vincular el periodo de formación en empresa u organismo equiparado a contraprestación o donación por parte del centro de formación profesional, ni directamente ni a través de fundaciones u organizaciones vinculadas con ellos, cuando la citada estancia de formación en empresa u organismo equiparado forme parte del currículo de la oferta formativa.»
-Tercero.- El [Real Decreto 659/2023](R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional establece en su artículo 156.2 el contenido mínimo que debe tener el acuerdo o convenio a suscribir por la dirección de los centros de formación profesional autorizados para impartir las ofertas de dichas enseñanzas con las empresas u organismo equiparados.
+Por otro lado, el presente convenio atiende al carácter transitorio que presenta el módulo de Formación en Centros de Trabajo (FCT) según se desprende del artículo 11.3 y 4 del Real Decreto 278/2023, de 11 de abril, por el que se establece el calendario de implementación del Sistema de Formación Profesional establecido por la citada [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, considerando la existencia actual de Ciclos Formativos regulados sobre la base de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo (derogada por la LOOIFP). Respecto de la duración de la fase de formación en la empresa, el apartado 5 del citado artículo 55 establece que tendrá una duración mínima del 25 % de la duración total prevista de la formación y deberá realizarse en el seno de una o varias empresas u organismos equiparados, públicos o privados, pertenecientes al sector productivo o de servicios que sirva de referencia a la formación. A ello, añade una excepción relativa a las ofertas asociadas a estándares de competencia profesional de nivel 1 disponiendo que podrán limitar la formación en empresa hasta un mínimo del 20 % de la duración total prevista de la formación. De igual modo, el presente acuerdo tiene en consideración las previsiones de los apartados 6 y 7 del repetido precepto. En el apartado 8 del mencionado artículo 55 de la LOOIFP se preceptúa que «Los centros del sistema de formación profesional autorizados para impartir enseñanzas de formación profesional del sistema educativo, sean de titularidad pública o privada, establecerán los acuerdos con las empresas u organismos equiparados que aseguren el acceso efectivo de todo el alumnado a la realización de la formación en empresa u organismos equiparado. No se podrá vincular el periodo de formación en empresa u organismo equiparado a contraprestación o donación por parte del centro de formación profesional, ni directamente ni a través de fundaciones u organizaciones vinculadas con ellos, cuando la citada estancia de formación en empresa u organismo equiparado forme parte del currículo de la oferta formativa.»
+Tercero.- El [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional establece en su artículo 156.2 el contenido mínimo que debe tener el acuerdo o convenio a suscribir por la dirección de los centros de formación profesional autorizados para impartir las ofertas de dichas enseñanzas con las empresas u organismo equiparados.
 Cuarto.- La Disposición adicional quincuagésima segunda del Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Seguridad Social (TRLGSS) dispone que la realización de prácticas formativas en empresas, instituciones o entidades incluidas en programas de formación y la realización de prácticas académicas externas al amparo de la respectiva regulación legal y reglamentaria, determinará la inclusión en el sistema de la Seguridad Social de las personas que las realicen en los términos de esta disposición adicional. Así, se incluyen en dicha previsión, entre otras, las prácticas realizadas por alumnos de formación profesional, siempre que las mismas no se presten en el régimen de formación profesional intensiva, así como las realizadas por alumnos de Enseñanzas Artísticas Superiores, enseñanzas artísticas profesionales y enseñanzas deportivas del sistema educativo.
 
 El apartado 3 de dicha disposición adicional señala, entre otras previsiones, que la acción protectora será la correspondiente al régimen de Seguridad Social aplicable, con la exclusión de la protección por desempleo, de la cobertura del Fondo de Garantía Salarial y por Formación Profesional. En el supuesto de las prácticas no remuneradas se excluirá también la protección por la prestación de incapacidad temporal derivada de contingencias comunes. El punto 4 de la referida disposición contiene las reglas relativas al cumplimiento de las obligaciones a la Seguridad Social, así dispone:
@@ -708,7 +501,7 @@ de la [Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2
 
 1. La fase de formación en empresa u organismo equiparado tendrá con carácter general naturaleza formativa y carácter no laboral, y de su realización no se derivarán en ningún caso obligaciones propias de una relación laboral o de prestación contractual de servicios, sin perjuicio de las derivadas de la vinculación en régimen intensivo.
 
-2. La empresa u organismo equiparado no podrá cubrir, ni siquiera con carácter interino, ningún puesto de trabajo en plantilla con la persona que realice actividades formativas en la misma, salvo que se establezca al efecto una relación laboral, debiéndose cumplir con lo dispuesto en el artículo 156.2, i) del [Real Decreto 659/2023](R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio . En este caso, se considerará que la persona en formación abandona el plan de formación o, en su caso, programa formativo, y la empresa u organismo equiparado comunicará este hecho a l a persona titular de la Dirección del centro de formación, quien a su vez lo pondrá en conocimiento de la Dirección General competente en materia de Formación Profesional.
+2. La empresa u organismo equiparado no podrá cubrir, ni siquiera con carácter interino, ningún puesto de trabajo en plantilla con la persona que realice actividades formativas en la misma, salvo que se establezca al efecto una relación laboral, debiéndose cumplir con lo dispuesto en el artículo 156.2, i) del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio . En este caso, se considerará que la persona en formación abandona el plan de formación o, en su caso, programa formativo, y la empresa u organismo equiparado comunicará este hecho a l a persona titular de la Dirección del centro de formación, quien a su vez lo pondrá en conocimiento de la Dirección General competente en materia de Formación Profesional.
 
 3. En el supuesto d el alumnado vinculado a la empresa u organismo equiparado conforme al régimen intensivo, regirá lo dispuesto en la cláusula duodécima del presente Convenio.
 
@@ -716,7 +509,7 @@ de la [Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2
 
 A) Compromisos del centro docente. a)Velar por la calidad de las actividades formativas en empresas u organismos equiparados mediante las oportunas acciones de programación, estableciendo los mecanismos de seguimiento, evaluación y control del proceso de enseñanzas y aprendizaje del alumnado a través del equipo docente en colaboración con la empresa u organismo equiparado.
 b) Elaborar un plan de formación individualizado para cada persona en formación, conforme a lo dispuesto en el Anexo I del presente convenio.
-c) Designar al tutor o tutora dual del centro educativo responsable del seguimiento de la fase de formación en la empresa y de la comunicación con la misma, así como a los cotutores o coturoras conforme a lo dispuesto a la Instrucción Duodécima de la Resolución de 5 de noviembre, por la que se dictan instrucciones y orientaciones para la formación dual en empresas u organismos equiparados en los Certificados Profesionales (Grado C), los Ciclos Formativos de Grado Básico, Medio y Superior (Grados D, niveles 1, 2 y 3) y Cursos de Especialización (Grado E, niveles 2 y 3), en aplicación del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, en los centros docentes no universitarios de la Comunidad Autónoma de Canarias, consignando sus datos identificativos en el Plan de Formación individualizado.
+c) Designar al tutor o tutora dual del centro educativo responsable del seguimiento de la fase de formación en la empresa y de la comunicación con la misma, así como a los cotutores o coturoras conforme a lo dispuesto a la Instrucción Duodécima de la Resolución de 5 de noviembre, por la que se dictan instrucciones y orientaciones para la formación dual en empresas u organismos equiparados en los Certificados Profesionales (Grado C), los Ciclos Formativos de Grado Básico, Medio y Superior (Grados D, niveles 1, 2 y 3) y Cursos de Especialización (Grado E, niveles 2 y 3), en aplicación del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, en los centros docentes no universitarios de la Comunidad Autónoma de Canarias, consignando sus datos identificativos en el Plan de Formación individualizado.
 d) Facilitar al tutor o tutora docente la realización de las acciones relacionadas con la programación, seguimiento y evaluación de las actividades formativas en empresas u organismos equiparados.
 
 e) Proporcionar en el centro educativo la formación necesaria para que el alu mnado desarrolle el plan de formación en la empresa u organismo equiparado con aprovechamiento y en condiciones de seguridad, incidiendo en la necesidad de adoptar las medidas de prevención de riesgos laborales y en el respeto a las normas generales de seguridad individuales, colectivas y medioambientales.
@@ -736,20 +529,20 @@ h) Informar, de forma previa a la realización de la fase de formación en empre
 6. El alumno/a deberá respetar la política de confidencialidad aludida en este convenio sobre los datos e información concernientes a la empresa a los que tenga acceso o llegue a su
 
 conocimiento como consecuencia del desarrollo de la actividad formativa, evitando la reproducción o almacenamiento de los datos de la misma, así como su transmisión por cualquier medio.
-i) Comunicar al alumnado en formación en empresa u organismo equiparado los criterios de asignación de empresa establecidos en la cláusula novena del presente convenio, en las condiciones establecidas en el artículo 155 l [Real.
+i) Comunicar al alumnado en formación en empresa u organismo equiparado los criterios de asignación de empresa establecidos en la cláusula novena del presente convenio, en las condiciones establecidas en el artículo 155 l Real.
 
-Decreto 659/2023](R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio.
+Decreto 659/2023, de 18 de julio.
 
 j) Colaborar con el tutor o tutora dual en la valoración de la adquisición de los resultados de aprendizaje alcanzados, de acuerdo con los criterios de evaluación establecidos, recogida en los informes elaborados para su posterior calificación y registro en los documentos oficiales de evaluación.
 k) Cumplir con la legislación vigente en materia de Seguridad Social durante la fase de formación en empresa u organismo equiparado según lo señalado en la cláusula duodécima. En tal medida, la Consejería de Educación, Formación Profesional, Actividad Física y Deportes asume el coste del 5% no bonificado de las Cotizaciones por Contingencias Comunes de la Seguridad Social por cada alumno o alumna.
 l) Proporcionar la formación inicial del alumnado relativa a los riesgos específicos y las medidas de prevención de riesgos laborales correspondientes al perfil profesional y al uso de equipos de protección individual que se utilizan en el sector profesional en el que realiza la fase de formación en empresa u organismo equiparado.
 m) Proceder al alta y baja en el Sistema Nacional de la Seguridad Social conforme lo dispuesto en la Disposición Adicional 52º del Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el Texto Refundido de la Ley General de la Seguridad Social, gestionada a través del centro directivo competente en materia de Formación Profesional.
 B) Compromisos de la empresa u organismo equiparado:
-La empresa u organismo equiparado se compromete para la consecución de los fines del presente acuerdo, además de los establecidos en el artículo 153.2 del [real Decreto 659/2023](R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), a:
+La empresa u organismo equiparado se compromete para la consecución de los fines del presente acuerdo, además de los establecidos en el artículo 153.2 del [real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), a:
 a) Apoyar y desarrollar la realización formativa de formación profesional, tanto del plan de formación como programa formativo, en sus centros de trabajo o a través de la modalidad de teletrabajo, según lo dispuesto de forma expresa en el plan formación o programa formativo específico, en las condiciones y en los términos descritos en las distintas disposiciones establecidas al efecto.
 b) Facilitar el uso compartido de las instalaciones y equipamientos garantizando que se cumplen los requisitos en las instalaciones y recursos definidos en la normativa reguladora para el desarrollo de las actividades formativas, con la finalidad de verificar la adquisición de los resultados de aprendizaje, de uno o varios módulos profesionales, de acuerdo con los criterios de evaluación, de los ciclos formativos y/o cursos de especialización del Sistema de Formación Profesional.
 c) Comunicar, con antelación al comienzo de la actividad formativa, tanto al centro docente y a los/as alumnos/as, las normas que sobre Seguridad y Salud en el Trabajo tenga establecidas la Entidad con carácter general y aquellas otras que con carácter particular se hayan establecido para este tipo de alumnado.
-d) Designar a un tutor o tutora de la empresa u organismo equiparado como coordinador de la actividad formativa en la empresa, que tendrá entre sus funciones las establecidas en el artículo 162.1 del [Real decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) citado, y en la mencionada Instrucción Duodécima de la Resolución para la formación dual en empresas u organismos equiparados, y en particular:
+d) Designar a un tutor o tutora de la empresa u organismo equiparado como coordinador de la actividad formativa en la empresa, que tendrá entre sus funciones las establecidas en el artículo 162.1 del [Real decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) citado, y en la mencionada Instrucción Duodécima de la Resolución para la formación dual en empresas u organismos equiparados, y en particular:
 
 1. Tutorizar la realización en la empresa u organismo equiparado de las actividades formativas necesarias para la adquisición de los resultados de aprendizaje correspondientes.
 
@@ -791,11 +584,11 @@ Jornada y horario.
 
 1. Durante el periodo de formación en el centro educativo, el alumnado se regirá por el calendario escolar correspondiente a cada curso académico, debiendo cumplir con el horario del centro.
 
-2. La jornada de trabajo se desarrollará atendiendo a las condiciones específicas del grupo profesional por el cual se desarrolle la formación en empresa u organismo equiparado. En todo caso, habrá que atender a lo dispuesto en la normativa laboral vigente aplicable a cada caso concreto, así como a los límites establecidos en el [Real Decreto 659/2023](R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio para la formación en empresa u organismo equiparado y las instrucciones publicadas por la Administración educativa competente en el ámbito de la Comunidad Autónoma de Canarias.
+2. La jornada de trabajo se desarrollará atendiendo a las condiciones específicas del grupo profesional por el cual se desarrolle la formación en empresa u organismo equiparado. En todo caso, habrá que atender a lo dispuesto en la normativa laboral vigente aplicable a cada caso concreto, así como a los límites establecidos en el [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio para la formación en empresa u organismo equiparado y las instrucciones publicadas por la Administración educativa competente en el ámbito de la Comunidad Autónoma de Canarias.
 
 3. Cada periodo de formación en la empresa será compatible con la atención periódica en el centro educativo con la finalidad de realizar el seguimiento y valoración correspondiente del proceso de formación en el centro de trabajo, así como el desarrollo de las actividades actividades organizadas en el centro educativo, en su caso. Las ausencias o retrasos que con ese objeto se produzcan serán comunicadas con suficiente antelación a la empresa.
 
-4. Las condiciones específicas de la jornada y el horario de la fase de formación en empresa u organismo equiparado del alumnado que realice la formación en empresas se concretarán conforme al Anexo I. Este documento deberá ser firmado entre el centro educativo y la empresa u organismo equiparado. O C TAVA . - Asignación del alumnado. Para la formación en empresa, en términos generales, se aplicará lo dispuesto en el [Real decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional conforme dispuesto en su artículo 155, estableciendo que la asignación del alumnado se llevará a cabo por el centro educativo conjuntamente con la empresa, de acuerdo con criterios objetivos e idoneidad, públicos y acordes con la actividad de la misma, que no supongan discriminación. El número total de alumnos y alumnas asignado quedará establecido en el documento denominado "Plan de formación en empresa u organismo equiparado" que figura como
+4. Las condiciones específicas de la jornada y el horario de la fase de formación en empresa u organismo equiparado del alumnado que realice la formación en empresas se concretarán conforme al Anexo I. Este documento deberá ser firmado entre el centro educativo y la empresa u organismo equiparado. O C TAVA . - Asignación del alumnado. Para la formación en empresa, en términos generales, se aplicará lo dispuesto en el [Real decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional conforme dispuesto en su artículo 155, estableciendo que la asignación del alumnado se llevará a cabo por el centro educativo conjuntamente con la empresa, de acuerdo con criterios objetivos e idoneidad, públicos y acordes con la actividad de la misma, que no supongan discriminación. El número total de alumnos y alumnas asignado quedará establecido en el documento denominado "Plan de formación en empresa u organismo equiparado" que figura como
 
 ## Anexo I. al presente convenio.
 
@@ -817,7 +610,7 @@ El centro educativo registrará en el programa informático desarrollado al efec
 
 #### Décima. Régimen de becas para la formación en empresas.
 
-La relación entre el alumnado y el profesorado con la empresa, podrá celebrarse en régimen general conforme lo dispuesto en el [Real Decreto 659/2023](R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por lo que no se devengará retribución alguna por su actividad ni por los resultados derivados de ella. El alumnado que realiza las actividades formativas en la empresa, podrá percibir una beca mensual.
+La relación entre el alumnado y el profesorado con la empresa, podrá celebrarse en régimen general conforme lo dispuesto en el [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por lo que no se devengará retribución alguna por su actividad ni por los resultados derivados de ella. El alumnado que realiza las actividades formativas en la empresa, podrá percibir una beca mensual.
 
 #### Undécima. Formación en la empresa en régimen intensivo.
 
@@ -986,109 +779,66 @@ sobre protección de datos. Garantiza y tutela el derecho fundamental a la prote
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- **Fundamentado en**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
-- **Fundamentado en**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
-- **Fundamentado en**: [**Resolucion BOC 25**](R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
-- **Fundamentado en**: [**BOE-A-1971-1198**](../../../estatal/05_alumnado_y_servicios_escolares/D2078_1971_extiende_campo_aplicacion_seguro_escolar_alumnos.md)
-- **Fundamentado en**: [**BOE-A-1985-5392**](../../../estatal/02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md)
-- **Fundamentado en**: [**BOE-A-1995-25444**](../../../estatal/01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md)
-- **Fundamentado en**: [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- **Fundamentado en**: [**L9_2017 Contratos del Sector Publico (LCSP)**](../../../estatal/02_gestion_y_administracion_centros/L9_2017_contratos_sector_publico_transponen_ordenamiento_juridico.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
-- **Fundamentado en**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
-- **Fundamentado en**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
-- **Fundamentado en**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- **Fundamentado en**: [**RDL2_2015 Texto Refundido del Estatuto de los Trabajadores (ET)**](../../../estatal/09_personal_laboral_y_no_docente/RDL2_2015_aprueba_texto_refundido_ley_estatuto_trabajadores.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **Fundamentado en**: **L14_1990 Regimen Juridico Administraciones Canarias**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **LO1_2018 Estatuto de Autonomia de Canarias**
+- **Fundamentado en**: **Resolucion BOC 134**
+- **Fundamentado en**: **Resolucion BOC 25**
+- **Fundamentado en**: **BOE-A-1971-1198**
+- **Fundamentado en**: **BOE-A-1985-5392**
+- **Fundamentado en**: **BOE-A-1995-25444**
+- **Fundamentado en**: **BOE-A-2001-7022**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamentado en**: **L40_2015 Regimen Juridico del Sector Publico**
+- **Fundamentado en**: **L9_2017 Contratos del Sector Publico (LCSP)**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **LO3_2018 Proteccion de Datos Personales (LOPDGDD)**
+- **Fundamentado en**: **LO3_2022 Ley de Ordenacion e Integracion de la FP**
+- **Fundamentado en**: **LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**
+- **Fundamentado en**: **RD659_2023 Ordenacion General de la Formacion Profesional**
+- **Fundamentado en**: **RDL2_2015 Texto Refundido del Estatuto de los Trabajadores (ET)**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
-- [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
-- [**Resolucion BOC 25**](R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
-- [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
-- [**BOE-A-1995-25444**](../../../estatal/01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md)
-- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**BOE-A-1985-5392**](../../../estatal/02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md)
-- [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- [**L9_2017 Contratos del Sector Publico (LCSP)**](../../../estatal/02_gestion_y_administracion_centros/L9_2017_contratos_sector_publico_transponen_ordenamiento_juridico.md)
-- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
-- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
-- [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- [**BOE-A-1971-1198**](../../../estatal/05_alumnado_y_servicios_escolares/D2078_1971_extiende_campo_aplicacion_seguro_escolar_alumnos.md)
-- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
-- [**RDL2_2015 Texto Refundido del Estatuto de los Trabajadores (ET)**](../../../estatal/09_personal_laboral_y_no_docente/RDL2_2015_aprueba_texto_refundido_ley_estatuto_trabajadores.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **L14_1990 Regimen Juridico Administraciones Canarias**
+- **LO1_2018 Estatuto de Autonomia de Canarias**
+- **Resolucion BOC 25**
+- **Resolucion BOC 134**
+- **BOE-A-1995-25444**
+- **L39_2015 Procedimiento Administrativo Comun**
+- **L40_2015 Regimen Juridico del Sector Publico**
+- **LO2_2006 Ley Organica de Educacion**
+- **BOE-A-1985-5392**
+- **BOE-A-2001-7022**
+- **L9_2017 Contratos del Sector Publico (LCSP)**
+- **LO3_2018 Proteccion de Datos Personales (LOPDGDD)**
+- **BOE-A-2021-20113**
+- **LO3_2022 Ley de Ordenacion e Integracion de la FP**
+- **RD659_2023 Ordenacion General de la Formacion Profesional**
+- **BOE-A-1971-1198**
+- **BOE-A-2010-12201**
+- **LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**
+- **RDL2_2015 Texto Refundido del Estatuto de los Trabajadores (ET)**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Título IV, Capítulo II, Art. 6, Art. 11, Art. 331, Art. 3, Art. 20)
-- **Desarrolla**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md) (Título IV, Capítulo II, Art. 6, Art. 11, Art. 331, Art. 3, Art. 20)
-- **Desarrolla**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Título IV, Capítulo II, Art. 6, Art. 11, Art. 331, Art. 3, Art. 20)
-- **Desarrolla**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md) (Título IV, Capítulo II, Art. 6, Art. 11, Art. 331, Art. 3, Art. 20)
-- **Desarrolla**: [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) (Título IV, Capítulo II, Art. 6, Art. 11, Art. 331, Art. 3, Art. 20)
-- **Desarrolla**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md) (Título IV, Capítulo II, Art. 6, Art. 11, Art. 331, Art. 3, Art. 20)
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Título IV, Capítulo II, Art. 6, Art. 11, Art. 331, Art. 3, Art. 20)
-- **Desarrolla**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md) (Art. 55, Art. 52, Art. 156, Art. 33, Art. 12, Art. 9) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Desarrolla**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 55, Art. 52, Art. 156, Art. 33, Art. 12, Art. 9) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Desarrolla**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md) (Art. 55, Art. 52, Art. 156, Art. 33, Art. 12, Art. 9) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Desarrolla**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Art. 55, Art. 52, Art. 156, Art. 33, Art. 12, Art. 9) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Desarrolla**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md) (Art. 55, Art. 52, Art. 156, Art. 33, Art. 12, Art. 9) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 55, Art. 52, Art. 156, Art. 33, Art. 12, Art. 9) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Desarrolla**: `norm-es-c-1978` (Art. 55, Art. 52, Art. 156, Art. 33, Art. 12, Art. 9) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Desarrolla**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Art. 49) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Desarrolla**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md) (Art. 42, Art. 2, Art. 55) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 42, Art. 2, Art. 55) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Desarrolla**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md) (Art. 42, Art. 2, Art. 55) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 42, Art. 2, Art. 55) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 42, Art. 2, Art. 55) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Desarrolla**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 11, Art. 55, Art. 156) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Desarrolla**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md) (Art. 11, Art. 55, Art. 156) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Desarrolla**: [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) (Art. 11, Art. 55, Art. 156) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Desarrolla**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md) (Art. 11, Art. 55, Art. 156) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 11, Art. 55, Art. 156) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Desarrolla**: [**RDL2_2015 Texto Refundido del Estatuto de los Trabajadores (ET)**](../../../estatal/09_personal_laboral_y_no_docente/RDL2_2015_aprueba_texto_refundido_ley_estatuto_trabajadores.md) (Art. 11, Art. 29) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Desarrolla**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Desarrolla**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 153, Art. 162, D. Adicional 52º) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 153, Art. 162, D. Adicional 52º) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Desarrolla**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 155) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 155) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Desarrolla**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Modifica**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md) (Art. 42 bis)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 42 bis)
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 42 bis)
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 42 bis)
-- **Deroga**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 29, Art. 31, Art. 8, Art. 133)
-- **Fundamentado en**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md) (Art. 29, Art. 31, Art. 8, Art. 133)
-- **Fundamentado en**: [**BOE-A-1985-5392**](../../../estatal/02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 5, Art. 29, Art. 156) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Fundamentado en**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md) (Art. 5, Art. 29, Art. 156) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Fundamentado en**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md) (Art. 57) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Art. 51, Art. 52) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Fundamentado en**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md) (Art. 5, Art. 57) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Fundamentado en**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md) (Art. 5, Art. 57) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Título VIII, Capítulo VI, Art. 57, Art. 6, Art. 4) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Fundamentado en**: [**BOE-A-1995-25444**](../../../estatal/01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md) (Título VIII, Capítulo VI, Art. 57, Art. 6, Art. 4) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Fundamentado en**: [**L9_2017 Contratos del Sector Publico (LCSP)**](../../../estatal/02_gestion_y_administracion_centros/L9_2017_contratos_sector_publico_transponen_ordenamiento_juridico.md) (Título VIII, Capítulo VI, Art. 57, Art. 6, Art. 4) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Fundamentado en**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md) (Título VIII, Capítulo VI, Art. 57, Art. 6, Art. 4) desde *(D. Adicional tercera. , reconoce a la.)*
+### Relaciones Directas
+- **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Fundamentado en**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- **Fundamentado en**: [**BOE-A-1985-5392**](../../../estatal/02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md)
+- **Fundamentado en**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Fundamentado en**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- **Fundamentado en**: [**BOE-A-1995-25444**](../../../estatal/01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md)
+- **Fundamentado en**: [**L9_2017 Contratos del Sector Publico (LCSP)**](../../../estatal/02_gestion_y_administracion_centros/L9_2017_contratos_sector_publico_transponen_ordenamiento_juridico.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - **Fundamentado en**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
 - **Fundamentado en**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
@@ -1102,19 +852,77 @@ sobre protección de datos. Garantiza y tutela el derecho fundamental a la prote
 - **Fundamentado en**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
 - **Fundamentado en**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
 - **Fundamentado en**: [**RDL2_2015 Texto Refundido del Estatuto de los Trabajadores (ET)**](../../../estatal/09_personal_laboral_y_no_docente/RDL2_2015_aprueba_texto_refundido_ley_estatuto_trabajadores.md)
-- **Cita a**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md) (Art. 3)
-- **Cita a**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md) (Art. 3)
-- **Cita a**: [**BOE-A-1985-5392**](../../../estatal/02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md) (Art. 2)
-- **Cita a**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Cita a**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Art. 16) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Cita a**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Cita a**: [**L9_2017 Contratos del Sector Publico (LCSP)**](../../../estatal/02_gestion_y_administracion_centros/L9_2017_contratos_sector_publico_transponen_ordenamiento_juridico.md) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Cita a**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 156) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Cita a**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 156) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Cita a**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Cita a**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Cita a**: [**RDL2_2015 Texto Refundido del Estatuto de los Trabajadores (ET)**](../../../estatal/09_personal_laboral_y_no_docente/RDL2_2015_aprueba_texto_refundido_ley_estatuto_trabajadores.md) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Cita a**: [**BOE-A-1971-1198**](../../../estatal/05_alumnado_y_servicios_escolares/D2078_1971_extiende_campo_aplicacion_seguro_escolar_alumnos.md) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Cita a**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Art. 51) desde *(D. Adicional tercera. , reconoce a la.)*
-- **Cita a**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Título PRELIMINAR, Capítulo LL, Sección 3ª) desde *(D. Adicional tercera. , reconoce a la.)*
+- **Modifica**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
+- **Cita**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- **Cita**: [**BOE-A-1985-5392**](../../../estatal/02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md)
+- **Cita**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- **Cita**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Cita**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Cita**: [**L9_2017 Contratos del Sector Publico (LCSP)**](../../../estatal/02_gestion_y_administracion_centros/L9_2017_contratos_sector_publico_transponen_ordenamiento_juridico.md)
+- **Cita**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- **Cita**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- **Cita**: [**RDL2_2015 Texto Refundido del Estatuto de los Trabajadores (ET)**](../../../estatal/09_personal_laboral_y_no_docente/RDL2_2015_aprueba_texto_refundido_ley_estatuto_trabajadores.md)
+- **Cita**: [**BOE-A-1971-1198**](../../../estatal/05_alumnado_y_servicios_escolares/D2078_1971_extiende_campo_aplicacion_seguro_escolar_alumnos.md)
+- **Desarrolla**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Desarrolla**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Desarrolla**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- **Desarrolla**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
+- **Desarrolla**: [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Desarrolla**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- **Desarrolla**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Desarrolla**: [**RDL2_2015 Texto Refundido del Estatuto de los Trabajadores (ET)**](../../../estatal/09_personal_laboral_y_no_docente/RDL2_2015_aprueba_texto_refundido_ley_estatuto_trabajadores.md)
+- **Desarrolla**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- **Deroga**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Articulos**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- **Articulos**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- **Articulos**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- **Articulos**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
+- **Articulos**: [**BOE-A-1995-25444**](../../../estatal/01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md)
+- **Articulos**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Articulos**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**BOE-A-1985-5392**](../../../estatal/02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md)
+- **Articulos**: [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Articulos**: [**L9_2017 Contratos del Sector Publico (LCSP)**](../../../estatal/02_gestion_y_administracion_centros/L9_2017_contratos_sector_publico_transponen_ordenamiento_juridico.md)
+- **Articulos**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- **Articulos**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- **Articulos**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- **Articulos**: [**BOE-A-1971-1198**](../../../estatal/05_alumnado_y_servicios_escolares/D2078_1971_extiende_campo_aplicacion_seguro_escolar_alumnos.md)
+- **Articulos**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- **Articulos**: [**RDL2_2015 Texto Refundido del Estatuto de los Trabajadores (ET)**](../../../estatal/09_personal_laboral_y_no_docente/RDL2_2015_aprueba_texto_refundido_ley_estatuto_trabajadores.md)
+
+### Fundamentos de Derecho
+- [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**BOE-A-1995-25444**](../../../estatal/01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md)
+- [**BOE-A-1985-5392**](../../../estatal/02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md)
+- [**L9_2017 Contratos del Sector Publico (LCSP)**](../../../estatal/02_gestion_y_administracion_centros/L9_2017_contratos_sector_publico_transponen_ordenamiento_juridico.md)
+- [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- [**BOE-A-1971-1198**](../../../estatal/05_alumnado_y_servicios_escolares/D2078_1971_extiende_campo_aplicacion_seguro_escolar_alumnos.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- [**RDL2_2015 Texto Refundido del Estatuto de los Trabajadores (ET)**](../../../estatal/09_personal_laboral_y_no_docente/RDL2_2015_aprueba_texto_refundido_ley_estatuto_trabajadores.md)
+

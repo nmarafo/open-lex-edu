@@ -13,7 +13,7 @@ fecha_disposicion: '2013-06-11'
 fecha_publicacion: '2013-06-25'
 boletin: BOA
 numero_boletin: '123'
-estado: Vigente
+estado: Derogada
 redaccion: original
 fuente_oficial: https://noticias.juridicas.com/base_datos/CCAA/508350-d-105-2013-de-11-jun-ca-aragon-regula-el-sistema-aragones-de-formacion-permanente.html
 clasificacion:
@@ -25,15 +25,10 @@ tags:
 - red de formación
 - Aragón
 relaciones:
-  desarrolla:
-  - norma_id: norm-es-lo2-2006
-    titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-    descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos
-      de la etapa
+  derogada_por:
+  - norm-ara-d166-2018
 fundamentos_derecho:
-- norma_id: norm-es-lo2-2006
-  titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-  descripcion: Marco orgánico estatal de las enseñanzas mínimas
+- norma_id: norm-es-lo-2-2006
 ---
 
 # Decreto 105/2013, de 11 de junio, del Gobierno de Aragón, por el que se regula el sistema aragonés de formación permanente del profesorado, su régimen jurídico y la estructura de su red
@@ -44,7 +39,7 @@ Derogado por D 166/2018, de 18 Sep. CA Aragón (regulación de la formación del
 
 D [ARAGÓN] 105/2013, 11 junio, derogado por la disposición derogatoria única del D [ARAGÓN] 166/2018, de 18 de septiembre, del Gobierno de Aragón, por el que se regula la formación del profesorado de enseñanzas no universitarias que presta sus servicios en centros docentes sostenidos con fondos públicos en la Comunidad Autónoma de Aragón («B.O.A.» 1 octubre) el 2 de octubre de 2018.
 
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación , establece en su artículo 102.1 que la formación permanente constituye un derecho y una obligación de todo el profesorado y una responsabilidad de las Administraciones educativas y de los propios centros. El artículo 103.1, por su parte, indica que las Administraciones educativas planificarán las actividades de formación del profesorado, garantizarán una oferta diversificada y gratuita de estas actividades y establecerán las medidas oportunas para favorecer la participación del profesorado en ellas.
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación , establece en su artículo 102.1 que la formación permanente constituye un derecho y una obligación de todo el profesorado y una responsabilidad de las Administraciones educativas y de los propios centros. El artículo 103.1, por su parte, indica que las Administraciones educativas planificarán las actividades de formación del profesorado, garantizarán una oferta diversificada y gratuita de estas actividades y establecerán las medidas oportunas para favorecer la participación del profesorado en ellas.
 
 Asimismo, entre las funciones del profesorado establecidas en el artículo 91 se incluye la investigación, la experimentación y la mejora continua de los procesos de enseñanza correspondiente. Igualmente, en el artículo 105 se indica que las Administraciones educativas favorecerán el reconocimiento de la labor del profesorado.
 
@@ -1053,3 +1048,10 @@ Disposición derogatoria única Derogación normativa Quedan derogadas cuantas n
 Disposición final primera Desarrollo y aplicación Se faculta al titular del Departamento competente en materia de educación para dictar cuantas disposiciones sean precisas para el desarrollo y ejecución de lo previsto en el presente Decreto.
 
 Disposición final segunda Entrada en vigor El presente Decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Aragón».
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)

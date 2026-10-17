@@ -10,8 +10,8 @@ ambito: Autonómico
 organo_emisor: Dirección General de Ordenación, Inclusión e Innovación
 tipo_disposicion: Resolución
 estado: Vigente
-redaccion: original
-fuente_oficial: http://www.gobiernodecanarias.org/boc/2017/049/004.html
+redaccion: pdf_oficial_boc
+fuente_oficial: https://sede.gobiernodecanarias.org/boc/boc-a-2017-049-1120.pdf
 clasificacion:
   categoria_canonica: 02_gestion_y_administracion_centros
   subcategoria: Centros privados concertados
@@ -47,12 +47,6 @@ relaciones:
     - Art. 4
     - Art. 7
     - Art. 131
-  - norma_id: norm-es-lo-3-2020
-    articulos_destino:
-    - Art. 12
-    - Art. 4
-    - Art. 7
-    - Art. 131
   - norma_id: norm-can-d-84-2024
     articulos_destino:
     - Art. 12
@@ -82,56 +76,142 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-l-39-2015
 fuente_pdf_oficial: https://sede.gobiernodecanarias.org/boc/boc-a-2017-049-1120.pdf
 fuente_juriscan: http://www.gobiernodecanarias.org/juriscan/ficha.jsp?id=75527
 fundamentos_derecho:
 - norma_id: norm-can-d-135-2016
 - norma_id: norm-can-res-boc-2021-038-3
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-can-o-2010-05-10
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+- norma_id: norm-es-l-39-2015
 ---
 # Resolución de 2 de marzo de 2017, de la Dirección General de Ordenación, Innovación y Promoción Educativa, por la que se establecen los procedimientos administrativos sujetos al sistema de notificación electrónica mediante comparecencia en sede electrónica (BOC n.º 49, de 10 de marzo).
 
 ## Preámbulo
 
-Consejería de Educación, Universidades, Cultura y Deportes Dirección General de Personal.- [Resolución de 12 de febrero de 2021](../01_marco_normativo_general_y_organico/R12_2_2021_delega_direcciones_territoriales_educacion_determinada_competencia.md), por la que se delega en las Direcciones Territoriales de Educación determinada competencia relativa a cargos directivos de los centros públicos docentes del ámbito de gestión de este Departamento. Con el fin de dotar de mayor eficiencia y agilidad la gestión de cargos directivos de los centros docentes públicos no universitarios, se precisa delegar en las Direcciones Territoriales de Educación la competencia de esta Dirección General en relación con las Jefaturas de Estudio adjuntas en los centros educativos en los que se determine. ANTECEDENTES DE HECHO
-Primero.- El [Decreto 135/2016](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md), de 10 de octubre, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Universidades, Cultura y Deportes, atribuye a la Dirección General de Personal, de forma genérica, entre otras facultades, la de planificar, dirigir, controlar y coordinar la gestión del personal docente no universitario de la Comunidad Autónoma de Canarias y, concretamente, en su artículo 12.2.c) la competencia para la concesión de comisiones de servicio y la declaración de adscripciones provisionales al personal docente no universitario en centros públicos, extendiéndose tal atribución a los cargos directivos.
-Segundo.- El artículo 4 de la [Orden de 10 de mayo de 2010](../08_personal_docente/O10_5_2010_normas_aplicables_provision_puestos_trabajo_vacantes_caracter_provisional.md), por la que se establecen las normas aplicables para la provisión de puestos de trabajo vacantes con carácter provisional, por parte del personal funcionario de carrera, funcionario en prácticas y laboral fijo docente no universitario, en el ámbito de la Comunidad Autónoma de Canarias, atribuye a la Dirección General de Personal, la competencia administrativa para conceder comisiones de servicios en los supuestos previstos en la misma, entre ellos, según su artículo 7.g) para el desempeño de cargos directivos en centros docentes.
-Tercero.- La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de Educación, regula, en su artículo 131, la dirección de los centros públicos y la composición del equipo directivo distinguiendo entre la dirección, la jefatura de estudios, la secretaría y aquellos que determinen por las Administraciones Educativas.
-Cuarto.- Mediante Resolución de 1 de julio de 2010, se delega en las Direcciones Territoriales de Educación la competencia, entre otras, para el nombramiento y cese, así como para la concesión, cese y revocación de las comisiones de servicios para el desempeño del cargo de Jefaturas de Estudios Adjunta, resultando avocada la misma mediante Resolución de 15 de junio de 2012. Resultando precisa la unificación de la gestión de cargos directivos en su totalidad, se hace necesario conferir nuevamente a los órganos de gestión de esta Consejería tal competencia Página
+Boletín Oficial de Canarias núm. 49
+https://sede.gobcan.es/cpji/boc
+Viernes 10 de marzo de 2017
+6842
+III. Otras Resoluciones
+Consejería de Educación y Universidades
+1120 Dirección General de Ordenación, Innovación y Promoción Educativa.- Resolución 
+de 2 de marzo de 2017, por la que se establecen los procedimientos administrativos 
+sujetos al sistema de notificación electrónica mediante comparecencia en sede 
+electrónica.
+ANTECEDENTES DE HECHO
+[Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las 
+Administraciones Públicas (BOE nº 236, de 2.10.15), establece en su artículo 43.1 que las 
+notificaciones por medios electrónicos se practicarán mediante comparecencia en la sede 
+electrónica de la Administración u Organismo actuante, a través de la dirección electrónica 
+habilitada única o mediante ambos sistemas, según disponga cada Administración u 
+Organismo.
+El Decreto 19/2011, de 10 de febrero, por el que se regula la utilización de los medios 
+electrónicos en la Administración Pública de la Comunidad Autónoma de Canarias (BOC 
+nº 32, de 14.2.11), regula en su Capítulo sexto las comunicaciones y las notificaciones 
+electrónicas.
+La Orden de 9 de mayo de 2016, por la que se regula el sistema de notificación electrónica 
+mediante comparecencia en sedes electrónicas en el ámbito de la Administración Pública de 
+la Comunidad Autónoma de Canarias y sus organismos públicos dependientes (BOC nº 95, 
+de 18.5.16), recoge en su artículo 3.5 que “Mediante Resolución de los centros directivos 
+de la Administración Pública de la Comunidad Autónoma de Canarias y de sus organismos 
+públicos dependientes, competentes en el ámbito material de que se trate, se establecerán las 
+actuaciones administrativas que pueden ser objeto de notificación a través de este sistema. La 
+citada resolución deberá publicarse en el Boletín Oficial de Canarias y en la sede electrónica 
+correspondiente”.
+En el artículo 9 del Decreto 183/2015, de 21 de julio, por el que se determina la estructura 
+central y periférica, así como las sedes de las Consejerías del Gobierno de Canarias (BOC 
+nº 142, de 23.7.15), se dispone la estructura de la Consejería de Educación y Universidades 
+entre la que se encuentra la Dirección General de Ordenación, Innovación y Promoción 
+Educativa.
+En su virtud,
+R E S U E L V O:
+Primero.- Establecer, en el anexo de esta Resolución, los procedimientos 
+administrativos competencia de esta Dirección General de Ordenación, Innovación 
+y Promoción Educativa sujetos al sistema de notificación electrónica mediante 
+comparecencia en sede electrónica.
+boc-a-2017-049-1120
 
-que tienen atribuida para el resto de cargos directivos de los centros docentes del ámbito de gestión de esta Consejería. A los anteriores hechos son de aplicación los siguientes FUNDAMENTOS DE DERECHO
-Primero.- El artículo 12 l.
+Boletín Oficial de Canarias núm. 49
+https://sede.gobcan.es/cpji/boc
+Viernes 10 de marzo de 2017
+6843
+Segundo.- Se proceda a la publicación de esta Resolución, en la sede electrónica de la 
+Consejería de Educación y Universidades y, para general conocimiento, en el Boletín Oficial 
+de Canarias.
+Tercero.- La presente Resolución surtirá efectos desde el mismo día de su publicación 
+en el Boletín Oficial de Canarias.
+Contra la presente Resolución se podrá interponer recurso de alzada ante la Consejera 
+de Educación y Universidades, en el plazo de un mes a partir del día siguiente al de su 
+publicación en el Boletín Oficial de Canarias, de conformidad con lo dispuesto en los 
+artículos 121 y 122 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo 
+Común de las Administraciones Públicas.
+Las Palmas de Gran Canaria, a 2 de marzo de 2017.- El Director General de Ordenación, 
+Innovación y Promoción Educativa, Juan Rafael Bailón Casanova.
+boc-a-2017-049-1120
 
-[Decreto 135/2016](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md), de 10 de octubre, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Universidades, Cultura y Deportes que establece las competencias de la Dirección General de Personal, en relación con su artículo 17 que dispone que las Direcciones Territoriales ejercerán, además de las que atribuye el propio Reglamento, las que sean delegadas y encomendadas por los órganos superiores del Departamento.
-Segundo.- El artículo 9 de la [Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md), de 1 de octubre, de Régimen Jurídico del Sector Público que dispone que los órganos de las diferentes Administraciones públicas podrán delegar el ejercicio de las competencias que tengan atribuidas en otros órganos de la misma Administración, aun cuando no sean jerárquicamente dependientes, o en los Organismos Públicos o Entidades de Derecho Público vinculados o dependientes de aquellas. En su virtud,
-RESUELVO:
-Primero.- Delegar en las Direcciones Territoriales de Educación la competencia para el nombramiento y cese, así como para la concesión, cese y revocación de las comisiones de servicios para el desempeño del cargo de Jefatura de Estudios Adjunta en los centros educativos en que se determine, que ejercerán, en su ámbito territorial, bajo la dirección y coordinación de esta Dirección General de Personal que dictará cuantas normas e instrucciones considere necesarias.
-Segundo.- La delegación conferida por esta Resolución se entenderá sin perjuicio de la potestad de su revocación y en las Resoluciones que se adopten en el ejercicio de la misma se hará constar esta circunstancia considerándose, a todos los efectos, dictadas por esta Dirección General de Personal.
-Tercero.- La presente Resolución entrará en vigor a partir del día siguiente a su publicación en el Boletín Oficial de Canarias. Las Palmas de Gran Canaria, a 12 de febrero de 2021.- El Director General de Personal, Fidel Benigno Trujillo Santana.
+Boletín Oficial de Canarias núm. 49
+https://sede.gobcan.es/cpji/boc
+Viernes 10 de marzo de 2017
+6844
+Folio 3/3
+RESOLUCIÓN  DE  LA  DIRECCIÓN  GENERAL  DE  ORDENACIÓN,  INNOV ACIÓN  Y
+PROMOCIÓN  EDUCATIVA,  POR  LA QUE  SE  ESTABLECEN  LOS  PROCEDIMIENTOS
+ADMINISTRATIVOS  SUJETOS  AL  SISTEMA  DE  NOTIFICACIÓN  ELECTRÓNICA
+MEDIANTE COMPARECENCIA EN SEDE ELECTRÓNICA.
+A N E X O
+PROCEDIMIENTOS  ADMINISTRATIVOS  SUJETOS  AL  SISTEMA  DE
+NOTIFICACIÓN  ELECTRÓNICA  MEDIANTE  COMPARECENCIA  EN  SEDE
+ELECTRÓNICA
+PROCEDIMIENTO NORMA REGULADORA DEL
+PROCEDIMIENTO.
+- Procedimiento de suscripción, renovación
+y/o  modificación  de  los  conciertos
+educativos,  para  los  cursos  2017/2018  al
+2022/2023.
+Orden de 26 de diciembre de 2016, por la que
+se  dictan  normas  para  la  suscripción,
+renovación y/o modificación de los conciertos
+educativos de las enseñanzas de 2º Ciclo de
+Educación  Infantil,  Educación  Primaria,
+Educación Secundaria Obligatoria, Educación
+Especial,  Bachillerato  y  Formación
+Profesional  para  los  cursos  2017/2018  al
+2022/2023 (BOC n.º 252, de 29.12.16). 
+boc-a-2017-049-1120
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Desarrolla**: [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
-- **Modifica**: [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md) (Art. 12, Art. 4, Art. 7, Art. 131)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 12, Art. 4, Art. 7, Art. 131)
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 12, Art. 4, Art. 7, Art. 131)
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 12, Art. 4, Art. 7, Art. 131)
-- **Modifica**: `norm-es-lo-3-2020` (Art. 12, Art. 4, Art. 7, Art. 131)
-- **Modifica**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 12, Art. 4, Art. 7, Art. 131)
+### Relaciones Directas
+- **Modifica**: [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Modifica**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Concordancia**: [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
+- **Concordancia**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Concordancia**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **En concordancia con**: [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md) (Art. 17, Art. 9)
-- **En concordancia con**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Art. 17, Art. 9)
-- **En concordancia con**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 17, Art. 9)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+
+### Fundamentos de Derecho
+- [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
+- [**Resolucion BOC 3**](../01_marco_normativo_general_y_organico/R12_2_2021_delega_direcciones_territoriales_educacion_determinada_competencia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**Orden Provisión Provisional 2010**](../08_personal_docente/O10_5_2010_normas_aplicables_provision_puestos_trabajo_vacantes_caracter_provisional.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+

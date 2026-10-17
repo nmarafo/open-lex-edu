@@ -1,7 +1,9 @@
 ---
 id: norm-ast-r-2012-08-01-inspeccion-educativa
 codigo_sintetizado: Resolución de 1 de agosto de 2012
-titulo: Resolución de 1 de agosto de 2012, de la Consejería de Educación, Cultura y Deporte, por la que se aprueban las instrucciones de organización y funcionamiento del servicio de inspección educativa
+titulo: Resolución de 1 de agosto de 2012, de la Consejería de Educación, Cultura
+  y Deporte, por la que se aprueban las instrucciones de organización y funcionamiento
+  del servicio de inspección educativa
 jurisdiccion: Principado de Asturias
 ambito: Autonómico
 organo_emisor: Consejería de Educación, Cultura y Deporte
@@ -23,20 +25,15 @@ tags:
 - plan-actuacion
 - supervision-docente
 - Asturias
-relaciones:
-  fundamentado_en:
-  - norma_id: norm-est-lo-2-2006
-    tipo: Ley Orgánica
-    numero: 2/2006
-    titulo: Ley Orgánica 2/2006, de 3 de mayo, de Educación
-  desarrolla: []
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
 ---
-
 # Resolución de 1 de agosto de 2012, de la Consejería de Educación, Cultura y Deporte, por la que se aprueban las instrucciones de organización y funcionamiento del servicio de inspección educativa
 
 ## Preámbulo
 
-el título vii de la ley orgánica 2/2006, de 3 de mayo, de educación (loe), regula la inspección del sistema edu -
+el título vii de la [ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación (loe), regula la inspección del sistema edu -
 cativo, establece que es competencia y responsabilidad de los poderes públicos ejercerla, y que corresponde a las administraciones públicas competentes, ordenar, regular y ejercer la inspección educativa dentro del respectivo ámbito 
 territorial, al mismo tiempo que señala que la inspección educativa se realizará sobre todos los elementos y aspectos 
 del sistema educativo, a fin de asegurar el cumplimiento de las leyes, la garantía de los derechos y la observancia de los 
@@ -233,3 +230,11 @@ c)   reuniones de Área, de periodicidad variable en función de las distintas a
 coordinador/a correspondiente, para desarrollar y ajustar los criterios de aplicación de dichas actividades, acordar las mejoras oportunas en su desarrollo, y aportar elementos de valoración al informe en que concluye cada 
 una de ellas.
 d)   reuniones de la jefatura del servicio de inspección educativa con la totalidad de los/las componentes del servicio, para efectuar el seguimiento del plan y proponer los elementos de mejora que se estimen pertinentes.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+

@@ -19,7 +19,12 @@ clasificacion:
   subcategoria: Marco normativo general
 fundamentos_derecho:
 - norma_id: norm-and-l6-2006-gobierno-comunidad-autonoma-andalucia
+relaciones: {}
+categoria: 01_marco_normativo_general_y_organico
+fecha_promulgacion: '2007-10-31'
+comunidad_autonoma: Andalucía
 ---
+
 # Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.
 
 ## Preámbulo
@@ -2634,3 +2639,10 @@ de los requisitos necesarios para el diseño e implemen-
 tación de infraestructuras cableadas de red local en la 
 Administración Pública de la Junta de Andalucía.
 Ver esta disposición en fascículo 2 de 2 de este mismo número
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](./L6_2006_gobierno_comunidad_autonoma_andalucia.md)

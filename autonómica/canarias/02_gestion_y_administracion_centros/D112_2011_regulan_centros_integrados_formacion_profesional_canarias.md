@@ -12,7 +12,7 @@ fecha_disposicion: '2011-05-11'
 fecha_publicacion: '2011-05-26'
 boletin: BOC
 numero_boletin: '104'
-estado: Vigente
+estado: Derogada
 redaccion: original
 fuente_oficial: https://sede.gobiernodecanarias.org/boc/boc-a-2011-104-2866.pdf
 clasificacion:
@@ -27,13 +27,14 @@ tags:
 fundamentos_derecho:
 - norma_id: norm-can-d-81-2010
 - norma_id: norm-can-o-2013-10-09
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-es-l-53-1984
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-l-53-1984
 - norma_id: norm-es-2002-12018
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2005-21534
 - norma_id: norm-es-2010-12201
+derogada_por: Decreto 224/2017, de 13 de noviembre (norm-can-d-224-2017)
+relaciones: {}
 ---
 # Decreto 112/2011, de 11 de mayo, por el que se regulan los Centros integrados de formación profesional en la Comunidad Autónoma de Canarias.
 
@@ -67,7 +68,7 @@ El segundo párrafo del artículo 11.4 establece que las Administraciones, en el
 
 El [Real Decreto 1558/2005](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1558_2005_regulan_requisitos_basicos_centros_integrados_formacion.md), de 23 de diciembre, por el que se regulan los requisitos básicos de los Centros integrados de formación profesional, establece la tipología, fines y funciones de dichos centros, así como las condiciones que deberán reunir los mismos, y señala las competencias atribuidas a las Administraciones educativas y laborales de las Comunidades Autónomas para la creación y autorización de estos centros y la organización de una red de Centros integrados para facilitar a la ciudadanía el ejercicio del derecho a la formación a lo largo de toda la vida.
 
-La [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, señala en su artículo 39.5 que los estudios de formación profesional podrán realizarse tanto en los centros educativos que la norma establezca, como en los Centros integrados y de referencia nacional a los que se refiere el artículo 11 de la [Ley Orgánica 5/2002](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md), de 19 de junio, de las Cualificaciones y de la Formación Profesional.
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, señala en su artículo 39.5 que los estudios de formación profesional podrán realizarse tanto en los centros educativos que la norma establezca, como en los Centros integrados y de referencia nacional a los que se refiere el artículo 11 de la [Ley Orgánica 5/2002](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md), de 19 de junio, de las Cualificaciones y de la Formación Profesional.
 
 El Real Decreto 395/2007, de 23 de marzo, por el que se regula el subsistema de formación profesional para el empleo, introduce, entre otros, a los Centros integrados de formación profesional como centros para la mejora de las políticas del ámbito laboral que mejor pueden contribuir a la consecución de los objetivos de empleo. En su artículo 9.1.a).2º señala que estos centros impartirán, al menos, las ofertas formativas referidas al Catálogo Nacional de Cualificaciones Profesionales, que conduzcan a la obtención de títulos de formación profesional y certificados de profesionalidad.
 
@@ -566,3 +567,18 @@ LA CONSEJERA DE EMPLEO,
 INDUSTRIA Y COMERCIO,
 
 María del Mar Julios Reyes.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L53_1984 Incompatibilidades del Personal Publico**](../../../estatal/01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md)
+- [**BOE-A-2002-12018**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2005-21534**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1558_2005_regulan_requisitos_basicos_centros_integrados_formacion.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

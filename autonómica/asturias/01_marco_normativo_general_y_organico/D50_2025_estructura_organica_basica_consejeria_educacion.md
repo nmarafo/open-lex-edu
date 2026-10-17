@@ -22,18 +22,11 @@ tags:
 - estructura orgánica
 - administración educativa
 - Asturias
-relaciones:
-  desarrolla:
-  - norma_id: norm-es-lo2-2006
-    titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-    descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos
-      de la etapa
+relaciones: {}
 fundamentos_derecho:
-- norma_id: norm-es-lo2-2006
-  titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-  descripcion: Marco orgánico estatal de las enseñanzas mínimas
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-2-2006
 ---
-
 # Decreto 50/2025, de 29 de abril, por el que se establece la estructura orgánica básica de la Consejería de Educación
 
 ## Preámbulo
@@ -52,7 +45,7 @@ El Decreto 23/2025, de 16 de abril , del Presidente del Principado de Asturias, 
 
 Consecuentemente, es preciso integrar la nueva competencia atribuida en la estructura de la Consejería de Educación, distribuyendo las funciones entre los diversos órganos de la misma, lo que se hace, dado el entramado de las mismas, abordando un nuevo decreto de estructura orgánica, eludiendo una nueva modificación para mayor claridad, comprensión y seguridad jurídica.
 
-El presente decreto se ajusta a los principios de buena regulación recogidos en el artículo 129.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas , y conforme a los cuales deben actuar las Administraciones Públicas en el ejercicio de la iniciativa legislativa y la potestad reglamentaria. En concreto, la norma responde a la necesidad de regular la estructura orgánica básica de la Consejería, completando la reestructuración de la Administración del Principado de Asturias contenida en el Decreto 22/2023, de 31 de julio , del Presidente del Principado de Asturias, es eficaz al ser el instrumento adecuado para la regulación de dicha estructura orgánica y proporcionada en el cumplimiento de este cometido, no afectando a derechos y deberes de los ciudadanos. Además, contribuye a la satisfacción del principio de seguridad jurídica en el funcionamiento de la Consejería, al definir con claridad los órganos y sus funciones, posibilitando un conocimiento adecuado por parte de la ciudadanía de la estructura administrativa y un fácil acceso a la norma. Por último, respeta el principio de eficiencia, al no imponer cargas administrativas, por cuanto afecta exclusivamente a la organización interna de la Consejería.
+El presente decreto se ajusta a los principios de buena regulación recogidos en el artículo 129.1 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas , y conforme a los cuales deben actuar las Administraciones Públicas en el ejercicio de la iniciativa legislativa y la potestad reglamentaria. En concreto, la norma responde a la necesidad de regular la estructura orgánica básica de la Consejería, completando la reestructuración de la Administración del Principado de Asturias contenida en el Decreto 22/2023, de 31 de julio , del Presidente del Principado de Asturias, es eficaz al ser el instrumento adecuado para la regulación de dicha estructura orgánica y proporcionada en el cumplimiento de este cometido, no afectando a derechos y deberes de los ciudadanos. Además, contribuye a la satisfacción del principio de seguridad jurídica en el funcionamiento de la Consejería, al definir con claridad los órganos y sus funciones, posibilitando un conocimiento adecuado por parte de la ciudadanía de la estructura administrativa y un fácil acceso a la norma. Por último, respeta el principio de eficiencia, al no imponer cargas administrativas, por cuanto afecta exclusivamente a la organización interna de la Consejería.
 
 El artículo 25.n) de la Ley del Principado de Asturias 6/1984, de 5 de julio , del Presidente y del Consejo de Gobierno reserva a éste último la competencia para aprobar, a propuesta de la persona titular de la Consejería respectiva, la estructura de las diferentes Consejerías así como la creación, modificación o supresión de unidades orgánicas superiores a negociado, atribución que reitera el artículo 13.1 de la Ley del Principado de Asturias 2/1995, de 13 de marzo , sobre Régimen Jurídico de la Administración.
 
@@ -250,7 +243,7 @@ Cualesquiera otras que le puedan sean encomendadas por la Secretaria General Té
 
 A la Dirección General de Personal Docente le corresponde el ejercicio de las competencias respecto al personal docente al que se refiere la
 
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , así como la Inspección Educativa.
 
@@ -280,7 +273,7 @@ Vigencia: 8 octubre 2025
 
 Al Servicio de Plantillas, Costes de Personal y Relaciones laborales, le corresponden, en relación con el personal docente al que se refiere la
 
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , sin perjuicio de las competencias atribuidas a la Consejería de Presidencia, Reto Demográfico, Igualdad y Turismo las siguientes funciones:
 
@@ -324,7 +317,7 @@ Cualesquiera otras que le puedan ser encomendadas por la Dirección General de P
 
 Al Servicio de Gestión Administrativa y Salud Laboral le corresponde, en relación con el personal docente al que se refiere la
 
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , sin perjuicio de las competencias atribuidas a la Consejería de Presidencia, Reto Demográfico, Igualdad y Turismo, las siguientes funciones:
 
@@ -1067,3 +1060,12 @@ Disposición final primera Modificaciones presupuestarias Por la Consejería de 
 Disposición final segunda Plazo de adecuación de la relación de puestos de trabajo Se procederá a la adecuación de la relación de puestos de trabajo de la Consejería de Educación en el plazo de dos meses desde la entrada en vigor del presente decreto, respecto a aquellos puestos de trabajo con nivel orgánico de servicio y de secretaría de despacho o equivalentes, y en el plazo máximo de seis meses desde la entrada en vigor del presente decreto, respecto del resto de puestos de trabajo de esta Consejería.
 
 Disposición final tercera Entrada en vigor El presente decreto entrará en vigor el mismo día de su publicación en el Boletín Oficial del Principado de Asturias.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+

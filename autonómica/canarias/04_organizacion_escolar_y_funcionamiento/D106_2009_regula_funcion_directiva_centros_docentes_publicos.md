@@ -13,8 +13,8 @@ fecha_publicacion: '2009-08-04'
 boletin: BOC
 numero_boletin: '151'
 estado: Vigente
-redaccion: libro_azul
-fuente_oficial: https://www.gobiernodecanarias.org/boc/2009/151/002.html
+redaccion: pdf_oficial_boc
+fuente_oficial: https://www.gobiernodecanarias.org/boc/2009/155/001.html
 fuente_juriscan: https://www.gobiernodecanarias.org/juriscan/ficha.jsp?id=61582
 clasificacion:
   categoria_canonica: 04_organizacion_escolar_y_funcionamiento
@@ -33,19 +33,10 @@ relaciones:
     articulos_destino:
     - Art. 9
     - Art. 1
-  - norma_id: norm-can-d-84-2024
-    articulos_destino:
-    - Art. 3
-    - Art. 1
-    - Art. 13
   - norma_id: norm-can-l-6-2014
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-l-39-2015
   - norma_id: norm-es-l-40-2015
-  cita:
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 31
   desarrolla:
   - norma_id: norm-es-lo-2-2006
   fundamento_de:
@@ -59,393 +50,933 @@ relaciones:
   - norma_id: norm-can-res-juriscan-66772-94
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
-  articulos:
-  - norma_id: '131'
-  - norma_id: '132'
 anexos_extraidos_pdf: true
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-can-d-93-1999
+- norma_id: norm-can-l-2-1987
+- norma_id: norm-can-lo-1-2018
+- norma_id: norm-can-o-23-12-2009
+- norma_id: norm-can-o-28-9-2017
 ---
-
 # Decreto 106/2009, de 28 de julio, por el que se regula la función directiva en los centros docentes públicos no universitarios de la Comunidad Autónoma de Canarias.
 
 ## Preámbulo
 
-Archivo
-
-Búsqueda
-
-Estás en:
-
-Archivo
-
-Año 2009
-
-2009/151. Miércoles 5 de Agosto de 2009
-
-Anterior
-
-Siguiente
-
-1213 - ORDEN de 28 de julio de 2009, por la que se convocan para el año 2009 las subvenciones previstas en la Medida 421 (Cooperación) del Programa de Desarrollo Rural de Canarias, PDR 2007-2013, y se aprueban las bases que han de regir la misma.
-
-Examinada la iniciativa de la Dirección General de Desarrollo Rural para convocar en el año 2009 las subvenciones previstas en la Medida 421 (Cooperación) del "Programa de Desarrollo Rural de Canarias, PDR 2007-2013", y para aprobar las bases que han de regir las mismas, así como la propuesta formulada por la Secretaría General Técnica en relación con dicha iniciativa, y teniendo en cuenta los siguientes
-
-ANTECEDENTES DE HECHO
-
-Primero.- En el artículo 61 l.
-
-Reglamento (CE) 1698/2005, del Consejo, de 20 de septiembre, relativo a la ayuda al desarrollo rural a través del FEADER (DO L 277, de 21.10.05), se establece que el enfoque LEADER ha de contar como mínimo con siete elementos, uno de los cuales es la ejecución de proyectos de cooperación, mientras que en su artículo 63 se dispone que dichos proyectos han de estar relacionados con las estrategias de desarrollo de los Grupos de Acción Local.
-
-Segundo.- En el artículo 39 l.
-
-Reglamento (CE) 1974/2006, de la Comisión, de 15 de diciembre, por el que se aprueban disposiciones de aplicación del Reglamento (CE) 1698/2005 (DO L 368, de 23.12.06), se dispone que la cooperación entrañará la participación de al menos un Grupo de Acción Local seleccionado en virtud del Eje 4 (LEADER), y que serán éstos los que han de asumir la responsabilidad y coordinación en la ejecución de los proyectos correspondientes, sin perjuicio de que también puedan participar como socios las asociaciones de los sectores público y privado a que se refiere la letra e) del artículo 59 del Reglamento (CE) 1698/2005. Tercero.- En coherencia con lo que dispone el "Plan Estratégico Nacional de Desarrollo Rural para 2007-2013" y el "Marco Nacional de Desarrollo Rural 2007-2013", en la Medida 421 del "Programa de Desarrollo Rural de Canarias, PDR 2007-2013" se han previsto las subvenciones que se han de convocar en régimen de concurrencia competitiva para contribuir a la financiación de las actuaciones de cooperación que se acometan en esta Comunidad Autónoma (Cooperación Intrautonómica) con la finalidad, entre otras, de intercambiar experiencias y de poner en común los conocimientos técnicos y los recursos humanos y financieros dispersos en cada una de las comarcas de aplicación, de tal manera que se aprovechen y rentabilicen las complementariedades y los efectos sinérgicos resultantes de la interrelación entre los programas que cada Grupo de Acción Local viene desarrollando en su ámbito insular.
-
-Cuarto.- En la Ley 5/2008, de 23 de diciembre, de Presupuestos Generales de la Comunidad Autónoma de Canarias para 2009 (B.O.C. nº 261, de 31.12.08), existe crédito suficiente para atender las subvenciones que se convocan. Dichos créditos están cofinanciados por la Comisión Europea a través del Fondo Europeo Agrícola de Desarrollo Rural (FEADER) en un 85%.
-
-FUNDAMENTOS DE DERECHO
-
-Primero.- La aprobación de esta Orden corresponde a la titular de la Consejería de Agricultura, Ganadería, Pesca y Alimentación, de conformidad con lo establecido en los artículos 9.1 y 14.1, en relación con el apartado 3.1 del Decreto 36/2009, de 31 de marzo, por el que se establece el régimen general de subvenciones de la Comunidad Autónoma de Canarias, y en el artículo 1.2.e) del Reglamento Orgánico de la Consejería de Agricultura, Ganadería, Pesca y Alimentación, aprobado por Decreto 31/2007, de 5 de febrero.
-
-Segundo.- Las actividades subvencionables con arreglo a esta convocatoria se ajustan a las disposiciones del Tratado de la Unión Europea y a la normativa que de él se deriva, así como a las políticas y acciones comunitarias, y en particular, a las relativas a la competencia, a la contratación pública, a la protección y mejora del medio ambiente, a la eliminación de las desigualdades y a la consecución de la igualdad entre hombres y mujeres.
-
-Asimismo se ajustan a lo previsto en el artículo 56, en el apartado II), del artículo 52.b) y en el artículo 57 l.
-
-Reglamento (CE) 1698/2005, del Consejo, de 20 de septiembre de 2005, relativo a la ayuda al desarrollo rural a través del Fondo Europeo Agrícola de Desarrollo Rural (FEADER), a los Reglamentos (CE) nº 1974/2006, de la Comisión, de 15 de diciembre de 2006, por el que se establecen disposiciones de aplicación del Reglamento (CE) nº 1698/2005, y nº 1975/2006, de la Comisión, de 7 de diciembre de 2006, por el que se establecen disposiciones de aplicación del Reglamento (CE) nº 1698/2005, en lo que respecta a la aplicación de los procedimientos de control y la condicionalidad en relación con las medidas de ayuda al desarrollo rural, y a la Decisión de la Comisión C (2008), de 17 de julio de 2008, por la que se aprueba el Programa de Desarrollo Rural de Canarias (España), y por tanto elegibles o financiables con Fondos FEADER.
-
-Tercero.- En virtud de lo establecido en el artículo 3.1 del Decreto 36/2009, en relación con el ámbito funcional establecido en el artículo 1.2.e) del Reglamento Orgánico de la Consejería de Agricultura, Ganadería, Pesca y Alimentación, aprobado por Decreto 31/2007, de 5 de febrero, corresponde al titular del Departamento la competencia para conceder subvenciones. Por razones de eficacia y agilidad administrativa, dicha competencia se delega en el Director General de Desarrollo Rural al amparo de lo que establece el artículo 13 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
-
-Vistos los hechos y fundamentos enunciados, y en uso de las facultades que tengo atribuidas,
-
-RESUELVO:
-
-Primero.- Convocar para el año 2009 las subvenciones previstas en la Medida 421 (Cooperación) del "Programa de Desarrollo Rural de Canarias, PDR 2007-2013", las cuales tendrán la denominación de Subvenciones a la Cooperación Intrautonómica.
-
-#### Segundo. Aprobar las bases por las que se rige la presente convocatoria en los términos del anexo.
-
-Tercero.- Facultar al Director General de Desarrollo Rural a dictar cuantas actuaciones sean necesarias para el desarrollo de la presente Orden, así como delegar en el mismo la facultad de dictar los actos que pongan fin al procedimiento.
-
-Cuarto.- La presente resolución producirá sus efectos al día siguiente de su publicación en el Boletín Oficial de Canarias.
-
-Contra la presente resolución, que agota la vía administrativa, podrá interponerse recurso contencioso-administrativo ante la Sala correspondiente del Tribunal Superior de Justicia de Canarias en el plazo de dos meses contados a partir del día siguiente a su publicación, sin perjuicio de que pueda interponerse recurso potestativo de reposición ante este Órgano, en el plazo de un mes contado a partir del día siguiente a la publicación de la misma, con los efectos previstos en los artículos 116 y 117 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
-
-Santa Cruz de Tenerife, a 28 de julio de 2009. LA CONSEJERA DE AGRICULTURA,
-
-GANADERÍA, PESCA Y ALIMENTACIÓN,
-
-María del Pilar Merino Troncoso.
-
-## Anexo
-
-BASES DE LA CONVOCATORIA DE 2009 DE LAS SUBVENCIONES A LA COOPERACIÓN INTRAUTONÓMICA PREVISTAS EN LA MEDIDA 421 (COOPERACIÓN) DEL PROGRAMA DE DESARROLLO RURAL DE CANARIAS, PDR 2007-2013. Base 1.- Objeto y finalidad.
-
-1. Es objeto de las presentes bases establecer las normas por las que ha de regirse la convocatoria de las subvenciones previstas en la Medida 421 (Cooperación) del Programa de Desarrollo Rural de Canarias, PDR 2007-2013, las cuales tendrán la denominación de Subvenciones a la Cooperación Intrautonómica.
-
-2. Las subvenciones que se convocan tienen por finalidad:
-
-a) La coordinación y seguimiento a nivel regional de las actuaciones de los Grupos de Acción Local en relación con los objetivos comunes fijados en el Eje 4 (LEADER) del PDR de Canarias.
-
-b) La potenciación de actuaciones en común que afecten al menos a tres de las siete islas, en relación con la difusión y divulgación de las líneas de ayudas y subvenciones que están al alcance de los emprendedores de las zonas rurales, en particular las de medianías.
-
-c) La promoción de la realización, edición y publicación de documentos de interés desde el punto de vista histórico, de las tradiciones y de la conservación del patrimonio rural, cultural y arquitectónico, etc.
-
-d) La promoción de la realización, edición y publicación de estudios o asistencias técnicas sobre determinados aspectos de un subsector económico, su comportamiento y posible evolución, etc.
-
-e) El relanzamiento de la presencia y participación del subsector del medio rural en foros nacionales o internacionales de interés desde el punto de vista de los objetivos del Eje 4 (LEADER) del PDR.
-
-f) La potenciación de otras actuaciones de cooperación acordes con los fines del Eje 4 (LEADER) del PDR de Canarias.
-
-3. Siempre que estén directamente relacionados con los proyectos de cooperación aprobados, podrán considerarse gastos subvencionables los siguientes:
-
-a) Actuaciones organizativas, asistencia a reuniones, análisis previos, y elaboración de los proyectos de cooperación.
-
-b) Búsqueda de socios participantes y creación y mantenimiento de una herramienta ad hoc.
-
-c) Promoción de colaboraciones externas a la cooperación entre territorios rurales.
-
-d) **Programas de formación específica en materia de cooperación.** Formación de formadores, formación de empresarios y de representantes sociales interesados en la cooperación, formación de coordinadores de proyectos y apoyo a los grupos coordinadores en las labores inherentes a su condición.
-
-e) Recopilación y divulgación de buenas prácticas en materia de cooperación.
-
-f) Gastos de viajes y estancias para reuniones y contactos de concreción y aplicación del proyecto.
-
-g) Asesoramiento contable, jurídico y fiscal.
-
-h) Material audiovisual y promocional y de asistencia telemática.
-
-i) Contratación temporal de personal experto o imputación parcial y temporal de gastos salariales del personal técnico de los grupos de acción local existentes en los territorios participantes, cuyas retribuciones habrán de regirse por el Convenio de Oficinas y Despachos en vigor.
-
-j) Cuota empresarial de la Seguridad Social correspondiente a los gastos salariales del epígrafe anterior.
-
-k) Estudios de viabilidad, seguimiento y control, proyectos técnicos o profesionales y asistencias técnicas.
-
-l) Gastos de edición y publicación de documentos en los más diversos formatos, así como de elaboración o mejora de portales web vinculados a los proyectos de cooperación.
-
-m) Gastos de asistencia y participación en reuniones, ferias y foros relacionados con el proyecto de cooperación.
-
-4. Se consideran como inversiones no auxiliables las siguientes:
-
-a) La compra de terrenos, de inmuebles, de equipos de segunda mano o de simple reposición.
-
-b) Gastos generales y de funcionamiento de los grupos participantes.
-
-c) Compra de vehículos.
-
-d) Adquisición de bienes muebles con vida inferior a 5 años.
-
-e) Equipamientos de recreo (sala de cine, televisión, cámaras digitales, jardines, bar, pista de tenis, etc.).
-
-f) Regalos y atenciones protocolarias o de representación.
-
-g) Obras de embellecimiento.
-
-h) Los gastos de reparación y mantenimiento, así como la sustitución de equipos y maquinaria antiguos que no aporte mejoras tecnológicas.
-
-i) Los indicados en el artículo 31, apartados 7, 8 y 9, de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, salvo los gastos de asesoramiento contable, jurídico y fiscal, gastos de suscripción del acuerdo o convenio de cooperación y/o de constitución de la estructura jurídica común y los de garantía bancaria que sí serán objeto de subvención.
-
-j) Los indicados en el artículo 71 l.
-
-Reglamento (CE) nº 1698/2005, del Consejo, de 20 de septiembre de 2005, relativo a la ayuda al desarrollo rural a través del Fondo Europeo Agrícola de Desarrollo Rural (FEADER).
-
-Base 2.- Requisitos.
-
-1. Podrán acogerse a las subvenciones a la cooperación intrautonómica los Grupos de Acción Local que reúnan los siguientes requisitos:
-
-a) Haber sido seleccionados en virtud de la Orden de 7 de noviembre de 2008, de la Consejería de Agricultura, Ganadería, Pesca y Alimentación del Gobierno de Canarias, por la que se resuelve la Orden de 31 de julio de 2008, que convoca concurso para la selección de las zonas de actuación, de los programas comarcales de desarrollo rural y de los grupos de acción local responsables de la gestión de las ayudas del eje 4 (Leader) del Programa de Desarrollo Rural de Canarias, PDR 2007-2013 (B.O.C. nº 229, de 14.11.08).
-
-b) Que el proyecto de cooperación para el que se solicita subvención haya comenzado con posterioridad al 1 de enero de 2009. 2. No podrá obtener la condición de beneficiario el Grupo de Acción Local en el que concurra alguna de las circunstancias previstas en el artículo 13.2 de la Ley 38/2003, General de Subvenciones.
-
-3. El Grupo de Acción Local solicitante de la subvención ha de comprometerse a ejercer la condición de coordinador en los términos a que se refiere el artículo 39.1 del Reglamento (CE) nº 1974/2006, y llevará a cabo bajo la coordinación y supervisión del proyecto.
-
-4. El Grupo coordinador asumirá las siguientes funciones:
-
-a) Dirección y coordinación, redacción del anteproyecto y del proyecto definitivo, así como elaboración de la propuesta de acuerdos de cooperación y, en su caso, creación formal de la estructura jurídica común.
-
-b) Responsabilidad financiera del proyecto.
-
-c) Dirección y coordinación del proyecto.
-
-d) Control y seguimiento del proyecto de cooperación, en todos sus aspectos (técnicos, financieros, de participación, etc.).
-
-e) **Dirección y coordinación de la "post-ejecución".** Cierre financiero del proyecto y promoción del proyecto y divulgación a la población.
-
-5. Los gastos del grupo coordinador generados en el ejercicio de las funciones de coordinación se imputarán al proyecto de cooperación.
-
-Base 3.- Colaboradores.
-
-1. A efectos de las presentes bases, se considerarán colaboradores la Federación Canaria de Desarrollo Rural, FEDERCAN, las entidades públicas locales, fundaciones, asociaciones, cooperativas, sociedades agrarias de transformación, sociedades mercantiles, o empresarios individuales, organizaciones sindicales o empresariales y cualesquiera otras entidades con personalidad jurídica que manifiesten su interés por contribuir a la ejecución del proyecto, así como personas físicas que por su experiencia y preparación técnica también lo apoyen. Estas colaboraciones estarán sujetas a lo establecido en el artículo 29 de la Ley 38/2003, General de Subvenciones.
-
-2. Los colaboradores en un proyecto de cooperación no serán beneficiarios de las subvenciones reguladas por estas bases.
-
-Base 4.- Dotación presupuestaria, tipos y cuantías de las subvenciones.
-
-1. Dotación presupuestaria.
-
-Para la presente convocatoria de subvenciones a la cooperación intrautonómica se destinan créditos por importe de ciento veintisiete mil sesenta y nueve (127.069,00) euros, los cuales se financiarán con cargo a la aplicación presupuestaria 13.04.531A.780.00 (P.I.) 08713820.
-
-2. Tipo y cuantía de las subvenciones.
-
-La cuantía de la subvención podrá suponer el 100% del presupuesto aprobado.
-
-Base 5.- Solicitudes, plazo de presentación y documentación.
-
-1. Las solicitudes para acogerse a esta convocatoria se presentarán cumplimentadas en todos sus apartados, en el plazo de un mes contado a partir del día siguiente de la publicación de estas bases en el Boletín Oficial de Canarias (B.O.C.), ajustadas al modelo normalizado que figura como anexo I, e irán acompañadas de la siguiente documentación:
-
-a) Memoria descriptiva de la acción a subvencionar.
-
-b) Presupuesto detallado de las actuaciones para las que se solicita la subvención.
-
-c) Acuerdo o convenio suscrito entre los socios que integran el proyecto, en el que ha de figurar la delimitación de funciones y responsabilidades de cada uno de los mismos.
-
-2. La Consejería de Agricultura, Ganadería, Pesca y Alimentación podrá requerir al peticionario para que aporte cualquier otra documentación que sea necesaria para la comprobación de los requisitos exigidos para la concesión.
-
-3. La presentación de la solicitud de subvención implicará la autorización del solicitante a la Dirección General de Desarrollo Rural para:
-
-a) Obtener los datos necesarios para el reconocimiento, seguimiento y control de la ayuda a través de la Agencia Estatal de Administración Tributaria (A.E.A.T.), del Instituto Nacional de Seguridad Social y de la Administración Tributaria de Canarias.
-
-b) Acceder a la base de datos del P.I.C.C.A.C. para comprobar que el interesado está dado de alta como tercero ante el Gobierno de Canarias.
-
-c) Comprobar que el interesado está al corriente en sus obligaciones tributarias con la Comunidad Autónoma de Canarias.
-
-Base 6.- Criterios de concesión.
-
-1. Las subvenciones se adjudicarán, dentro de las disponibilidades presupuestarias, por el procedimiento de convocatoria pública con concurso.
-
-2. Las solicitudes presentadas se ordenarán de mayor a menor preferencia para obtener la subvención, en función de los resultados (puntuación) que obtengan al aplicárseles los criterios de selección o baremación siguientes:
-
-· Características técnicas del proyecto y adecuación a la estrategia del Eje (4) del PDR de Canarias 2007-2013 (hasta 25 puntos).
-
-· Contribución a la creación de empleo (hasta 20 puntos).
-
-· Incidencia sobre los colectivos de mujeres y jóvenes (hasta 15 puntos).
-
-· Grado de singularidad e innovación del proyecto (hasta 15 puntos).
-
-· Valor añadido que se prevé obtener (hasta 10 puntos).
-
-· Resultados previstos y contribución a la corrección de desequilibrios medioambientales, socioeconómicos y culturales (hasta 5 puntos).
-
-· Sensibilización y conservación del patrimonio natural y cultural de las zonas rurales (hasta 5 puntos).
-
-3. La calificación mínima exigida para la resolución favorable de un proyecto de cooperación será de 50 puntos.
-
-Base 7.- Procedimiento de concesión.
-
-1. La solicitud acompañada de la documentación que resulte preceptiva se presentará ante la Consejería de Agricultura, Ganadería, Pesca y Alimentación del Gobierno de Canarias, en las Agencias de Extensión Agraria, o en cualesquiera de las dependencias o formas previstas en el Decreto 164/1994, de 29 de julio, por el que se adaptan los procedimientos administrativos de la Comunidad Autónoma a la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
-
-Las solicitudes presentadas en las Agencias de Extensión Agraria deberán remitirse a la Consejería de Agricultura, Ganadería, Pesca y Alimentación, en cumplimiento de lo establecido en la Disposición Adicional Quinta y en el artículo 3 l.
-
-Decreto 105/2000, de 26 de junio, por el que se regulan determinados aspectos de los registros de la Administración Autonómica de Canarias, con carácter inmediato y siempre dentro de las 24 horas siguientes a su recepción.
-
-2. La Dirección General de Desarrollo Rural llevará a cabo los actos de instrucción necesarios para la determinación, conocimiento y comprobación de los datos en virtud de los cuales deba pronunciarse la resolución, de conformidad con lo establecido en el artículo 16.3 del Decreto 36/2009, de 31 de marzo, por el que se establece el régimen general de subvenciones de la Comunidad Autónoma de Canarias. En concreto, una vez recibida la solicitud, examinará si reúne los requisitos exigidos y si se acompaña la documentación preceptiva, requiriéndose en caso contrario al interesado para que en el plazo de 10 días hábiles, a contar desde la notificación del requerimiento, subsane o complete los documentos o datos que deban presentarse, advirtiéndole de que si así no lo hiciera se le tendrá por desistido de su petición, previa resolución que será dictada en los términos previstos en el artículo 42 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
-
-La Dirección General de Desarrollo Rural, previo informe del Comité de Evaluación aludido en el apartado siguiente, aprobará el presupuesto de las inversiones objeto de ayuda.
-
-3. Para la evaluación de las solicitudes y elaboración de la Propuesta de Resolución se constituirá un Comité de Evaluación, como órgano colegiado, con la siguiente composición:
-
-- El Director General de Desarrollo Rural, en calidad de presidente. En ausencia del presidente, actuará como suplente el Jefe de Sección de la Unidad de Apoyo al Director General de Desarrollo Rural.
-
-- Dos vocales elegidos de entre el personal adscrito al Servicio de Unidad de Apoyo al Director General de Desarrollo Rural. Uno de los vocales, que deberá ostentar la condición de funcionario, actuará como Secretario.
-
-El régimen jurídico de dicho órgano colegiado será el previsto con carácter general en la Ley 30/1992, de 26 de noviembre. Será función del Comité de Evaluación analizar y valorar las solicitudes presentadas, tras lo cual emitirá un informe-propuesta en el que se concrete el resultado de la evaluación efectuada y los criterios aplicados, que será elevado al órgano concedente a través del órgano instructor.
-
-4. Antes de dictarse la Propuesta de Resolución, la Dirección General de Desarrollo Rural dará trámite de audiencia a los interesados, de conformidad con lo dispuesto en el artículo 84.4 de la Ley 30/1992, de 26 de noviembre, en los supuestos de que a la vista de los datos consultados por esta Dirección General, de conformidad con lo establecido en el apartado 3 de la base 5, procediera la desestimación de la subvención solicitada. También será preceptivo dicho trámite en el supuesto de que haya de tenerse en cuenta en la resolución que pone fin al procedimiento, cualquier otro hecho, alegación o prueba distinta a las aducidas por los mismos.
-
-5. El órgano instructor, a la vista del expediente y del informe del órgano colegiado, elevará la Propuesta de Resolución provisional, debidamente motivada, al órgano concedente, que adoptará Propuesta de Resolución provisional. Dicha propuesta deberá notificarse a los interesados mediante publicación en el Boletín Oficial de Canarias, concediéndoles un plazo de 15 días para que presenten la aceptación expresa de la subvención. En caso de que no se otorgue la aceptación dentro del referido plazo se entenderá que el interesado no acepta la subvención.
-
-6. Si no se aceptase la subvención por alguno de los solicitantes incluidos en la Propuesta de Resolución provisional, y se hubiera liberado crédito suficiente para atender al menos una de las solicitudes denegadas que siguen en orden de puntuación, el órgano instructor podrá incluir en la propuesta de concesión, sin necesidad de una nueva convocatoria, al solicitante o solicitantes por orden de puntuación que reuniendo los requisitos establecidos en las bases, no hubieran resultado beneficiarios en la Propuesta de Resolución provisional por haberse agotado la dotación presupuestaria asignada a la convocatoria.
-
-7. Transcurrido el plazo para la aceptación expresa de los solicitantes, de acuerdo con lo previsto en el artículo 89 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, el órgano instructor elevará al órgano concedente la Propuesta de Resolución de concesión que resuelve el procedimiento.
-
-8. La Dirección General de Desarrollo Rural dictará y notificará los actos administrativos que procedan a efectos de poner fin al procedimiento en el plazo máximo de 6 meses contados desde el día siguiente a la publicación de esta Orden en el Boletín Oficial de Canarias.
-
-En la Resolución de concesión se hará constar, además de los extremos exigidos en las presentes bases y en el Decreto 36/2009, de 31 de marzo, por el que se establece el régimen general de subvenciones de la Comunidad Autónoma de Canarias, el presupuesto aprobado, el Fondo Estructural interviniente y el porcentaje de cofinanciación, en cumplimiento de las medidas de información y publicidad contenidas en el Reglamento (CE) nº 1698/2005, del Consejo, de 20 de septiembre, relativo a la ayuda al desarrollo rural a través del Fondo Europeo Agrícola de Desarrollo Rural (FEADER).
-
-Dicha resolución será notificada a los interesados mediante su publicación en el Boletín Oficial de Canarias (B.O.C.).
-
-9. En el caso de que en la Resolución de concesión se hayan incluido a solicitantes que no hubieran resultado beneficiarios en la Propuesta de Resolución provisional, se les concederá un plazo de 15 días hábiles para que presenten la aceptación expresa de la subvención. Entendiéndose que no aceptan la subvención si no se otorga la aceptación dentro del referido plazo, no obstante los solicitantes que hubieran aceptado la Propuesta de Resolución provisional no deberán presentar nueva aceptación.
-
-Dicha resolución será notificada a los interesados mediante su publicación en el Boletín Oficial de Canarias y pondrá fin a la vía administrativa.
-
-10. La resolución provisional y la de concesión de las subvenciones reguladas en estas bases, no crean derecho alguno a favor del beneficiario propuesto frente a la Administración, mientras no hayan sido notificadas y aceptadas.
-
-Base 8.- Condiciones a que se sujeta la concesión.
-
-El proyecto de cooperación ha de realizarse dentro del plazo que se establezca en la Resolución de concesión y sin que el mismo supere el 18 de diciembre de 2009. Base 9.- Abono de las subvenciones.
-
-1. Con carácter general, las subvenciones se abonarán una vez que los beneficiarios hayan presentado la justificación de los gastos y acrediten la finalización de la actuación y la consecución de los objetivos fijados.
-
-2. La fase de abono se iniciará mediante la comunicación del beneficiario a la Dirección General de Desarrollo Rural de la realización o adopción de la conducta objeto de subvención. Dicha comunicación irá acompañada de los medios de justificación que se señalan en la base 11. 3. En el supuesto de que los gastos realizados por el interesado fuesen inferiores a los aprobados, como consecuencia de una disminución del coste de la actividad realizada, se abonará la subvención en proporción a lo debidamente justificado, no alterando por ello el porcentaje inicial de la subvención concedida, y siempre que se cumpla, a juicio del órgano concedente, con el objeto y la finalidad de la convocatoria.
-
-4. Deberá incorporarse al expediente que se tramite para el pago total o parcial de la subvención, certificación expedida por la Dirección General de Desarrollo Rural, en la que quede de manifiesto:
-
-a) La justificación parcial o total de la misma, según se contemple o no la posibilidad de efectuar pagos fraccionados, cuando se trate de subvenciones de pago posterior.
-
-b) Que no ha sido dictada resolución firme de la procedencia del reintegro de la subvención o de la pérdida del derecho al cobro de la misma por alguna de las causas previstas en el artículo 37 de la Ley General de Subvenciones.
-
-c) Que no ha sido acordada por el órgano concedente de la subvención, como medida cautelar, la retención de los libramientos de pago o de las cantidades pendientes de abonar al beneficiario o entidad colaboradora, referidos a la misma subvención.
-
-5. No podrá realizarse el pago de la subvención en tanto el beneficiario no se halle al corriente en el cumplimiento de sus obligaciones tributarias y frente a la Seguridad Social o sea deudor por resolución firme de procedencia de reintegro.
-
-Base 10.- Anticipo de la subvención.
-
-Sin perjuicio de lo que se dispone en los apartados anteriores, la concesión de anticipos está condicionada a la aprobación por la Comisión Europea de las modificaciones realizadas a tal efecto en el PDR de Canarias 2007-2013, y deberán cumplir con los límites máximos y los requisitos previos a su liquidación que se establecen en el primer párrafo del apartado 2 del artículo 56 l.
-
-Reglamento (CE) 1974/2006, de la Comisión, de 15 de diciembre (DO L 368, de 23.12.06), modificado a través del apartado 9 del artículo 1 del Reglamento (CE) 363/2009, de la Comisión, de 4 de mayo (DO L 111, de 5.5.09).
-
-Base 11.- Plazos y medios de justificación.
-
-1. Se entiende por justificación de las subvenciones la acreditación del empleo de los fondos públicos recibidos en la realización de la actividad o en la adopción de la conducta subvencionada.
-
-2. El plazo de justificación de la subvención se establecerá en la Resolución de concesión, sin que en ningún caso pueda superar el 22 de diciembre de 2009. 3. Los medios de justificación de la subvención serán los documentos civiles, mercantiles o laborales que resulten procedentes, de acuerdo con el destino de la subvención concedida.
-
-4. Se considerarán medios de justificación preferentes:
-
-- Facturas en las que se reflejen los elementos que las integran y ajustadas a lo dispuesto en el Real Decreto 2.402/1985, de 18 de diciembre, regulador del deber de expedición y entrega de facturas. En las mismas deberá figurar el tipo y cuota del I.G.I.C.
-
-- Certificación bancaria acreditativa de los pagos realizados con cargo a la cuenta del beneficiario o, en su lugar, fotocopia de cheques o letras de cambio u órdenes de transferencia con los correspondientes apuntes bancarios con cargo a la cuenta corriente del beneficiario, que justifiquen la efectiva realización de los pagos.
-
-5. Los justificantes que habrán de aportarse serán los correspondientes a los gastos efectivamente pagados por los beneficiarios con arreglo a la normativa de aplicación contenida en el Reglamento (CE) nº 1698/2005, del Consejo, de 20 de septiembre, relativo a la ayuda al desarrollo rural a través del Fondo Europeo Agrícola de Desarrollo Rural (FEADER).
-
-6. En relación con lo que exige el apartado ñ) del artículo 10 l.
-
-Decreto 36/2009, de 31 de marzo, los beneficiarios han de dar publicidad del carácter público de la financiación de los proyectos de cooperación aprobados, siéndoles de aplicación las normas a que se refiere el artículo 58.3 del Reglamento (CE) 1974/2006 de la Comisión, de 15 de diciembre, por el que se establecen disposiciones de aplicación del Reglamento (CE) 1698/2005. Base 12.- Obligaciones de los beneficiarios.
-
-Los beneficiarios de las subvenciones reguladas en estas bases estarán sujetos al cumplimiento de las siguientes obligaciones:
-
-1. Cumplir el objetivo y realizar la actividad o adoptar el comportamiento que fundamenta la concesión de las subvenciones.
-
-2. Justificar ante el órgano concedente el cumplimiento de los requisitos y condiciones, así como la realización de la actividad y el cumplimiento de la finalidad que determinen la concesión o disfrute de la subvención.
-
-3. Someterse a las actuaciones de comprobación, a efectuar por el órgano concedente, así como cualesquiera otras de comprobación y control financiero que puedan realizar los órganos de control competentes, tanto nacionales como comunitarios, aportando cuanta información les sea requerida en el ejercicio de las actuaciones anteriores.
-
-4. Comunicar al órgano concedente la obtención de otras subvenciones, ayudas, ingresos o recursos que financien las actividades subvencionadas. Esta comunicación deberá efectuarse tan pronto como se conozca y, en todo caso, con anterioridad a la justificación de la aplicación dada a los fondos percibidos.
-
-5. Acreditar con anterioridad a dictarse la Propuesta de Resolución de concesión que se halla al corriente en el cumplimiento de sus obligaciones tributarias y frente a la Seguridad Social, en la forma que se determine reglamentariamente.
-
-6. Disponer de los libros contables, registros diligenciados y demás documentos debidamente auditados en los términos exigidos por la legislación mercantil y sectorial aplicable al beneficiario en cada caso, así como cuantos estados contables y registros específicos sean exigidos por las bases reguladoras de las subvenciones, con la finalidad de garantizar el adecuado ejercicio de las facultades de comprobación y control.
-
-7. Conservar los documentos justificativos de la aplicación de los fondos recibidos, incluidos los documentos electrónicos, en tanto puedan ser objeto de las actuaciones de comprobación y control.
-
-8. Adoptar las medidas de difusión contenidas en el apartado 4 del artículo 18 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones.
-
-9. Proceder al reintegro de los fondos percibidos en los supuestos contemplados en el artículo 37 de la Ley 38/2003, citada.
-
-10. Comunicar al órgano concedente las alteraciones que se produzcan en las circunstancias y requisitos subjetivos y objetivos tenidos en cuenta para la concesión de las ayudas.
-
-11. Conservar la documentación justificativa de la subvención durante un plazo de cinco años contados desde la finalización del plazo de justificación previsto en el apartado 2 de la base 11. Base 13.- Incompatibilidad de las subvenciones.
-
-Las subvenciones objeto de esta convocatoria son incompatibles con otras ayudas o subvenciones, ingresos o recursos para la misma finalidad concedidos por cualquier Administración, Entes públicos o privados, nacionales, de la Unión Europea o de organismos internacionales.
-
-Base 14.- Reintegro.
-
-1. No será exigible el abono de la ayuda o procederá su reintegro cuando concurra alguno de los supuestos establecidos en el artículo 37 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones (B.O.E. nº 276, de 18.11.03), debiendo procederse conforme a lo que dispone el artículo 40 y siguientes del Decreto 36/2009, de 31 de marzo, por el que se establece el régimen general de subvenciones de la Comunidad Autónoma de Canarias (B.O.C. nº 68, de 8.4.09).
-
-2. Cuando el cumplimiento por el beneficiario se aproxime de modo significativo al cumplimiento total y se acredite por éste una actuación inequívocamente tendente a la satisfacción de sus compromisos, la cantidad a reintegrar vendrá determinada por la aplicación del siguiente criterio: se reintegrará la parte de ayuda cobrada en exceso, incrementada con los intereses legalmente establecidos.
-
-Base 15.- Régimen jurídico.
-
-Para lo no establecido en estas bases se estará a lo dispuesto en el Reglamento (CE) nº 1698/2005, del Consejo, de 20 de septiembre de 2005, relativo a la ayuda al desarrollo rural a través del Fondo Europeo Agrícola de Desarrollo Rural (FEADER), en el Reglamento (CE) nº 1974/2006, de la Comisión, de 15 de diciembre de 2006, por el que se establecen disposiciones de aplicación del Reglamento (CE) nº 1698/2005, del Consejo, relativo a la ayuda al desarrollo rural a través del Fondo Europeo Agrícola de Desarrollo Rural (FEADER), en el Reglamento (CE) nº 1975/2006, de la Comisión, de 7 de diciembre de 2006, por el que se establecen disposiciones de aplicación del Reglamento (CE) nº 1698/2005, del Consejo, en lo que respecta a la aplicación de los procedimientos de control y la condicionalidad en relación con las medidas de ayuda al desarrollo rural y en la Decisión de la Comisión Europea C (2008), de 17 de julio de 2008, que aprueba el "Programa de Desarrollo Rural de Canarias, PDR 2007-2013".
-
-Asimismo se estará a lo dispuesto en los preceptos básicos de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, y en su Reglamento de desarrollo, aprobado por Real Decreto 887/2006, de 21 de julio, y en el Decreto 36/2009, de 31 de marzo, por el que se establece el régimen general de subvenciones de la Comunidad Autónoma de Canarias, en todo aquello que no se oponga o contradiga a los preceptos básicos de la citada Ley y de su Reglamento.
-
-## Anexo. S COMPLEMENTARIOS (Descargados desde PDF del BOC)
-
-## Anexo. Fuente: https://www.gobiernodecanarias.org/boc/2009/151/boc-2009-151-anexo-17626.pdf
-
-## Anexo I. ## Relaciones Normativas y Fundamentos de Derecho
-
-### Relaciones Directas
-
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- **Fundamento de**: [**D81_2010 Reglamento Organico de Centros (ROC)**](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
-- **Fundamento de**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](./O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
-- **Fundamento de**: [**Resolucion BOC 95**](./R2_12_2025_convoca_procedimiento_seleccion_directores_directoras_centros.md)
-- **Fundamento de**: [**Resolucion BOC 1**](../01_marco_normativo_general_y_organico/R30_6_2017_dictan_instrucciones_actuacion_centros_docentes_sostenidos.md)
-- **Fundamento de**: [**Resolucion BOC 126**](../07_convivencia_bienestar_y_protocolos/R21_6_2018_dictan_instrucciones_organizacion_funcionamiento_dirigidas_centros.md)
-- **Fundamento de**: [**Resolucion BOC 57**](../03_ordenacion_curricular_y_ensenanzas/R27_6_2023_resoluci_n_junio_direcci_n_general.md)
-- **Fundamento de**: [**Resolucion BOC 139**](../08_personal_docente/R24_2_2026_dictan_instrucciones_regulacion_periodo_vacacional_regimen.md)
-- **Fundamento de**: [**Resolucion BOC 94**](./R12_1_2012_dictan_instrucciones_procedimiento_establecen_indicadores_evaluacion.md)
-
-### Fundamentos de Derecho
-
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+CENTROS DOCENTES PÚBLICOS: REGULACIÓN DE LA FUNCIÓN DIRECTIVA Decreto 106/2009
+1
+Decreto 106/2009, de 28 de julio, por el que se regula la función directiva en los 
+centros docentes públicos no universitarios dependientes de la Comunidad Autó-
+noma de Canarias (BOC 155, de 11.8.2009) (1)
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , de Educación, destaca la importancia que 
+la función directiva tiene en los centros docentes públicos para desarrollar e impulsar 
+planes para la consecución de los objetivos del proyecto educativo del centro. Por ello, 
+el Título V aborda las competencias de la Dirección de los centros docentes públicos, 
+el procedimiento de selección de los directores y directoras y el reconocimiento de la 
+función directiva.
+El Estatuto de Autonomía de Canarias atribuye a la Comunidad Autónoma, en su ar ­
+tículo 32.1 (2), la competencia del desarrollo legislativo y ejecución de la enseñanza en 
+toda su extensión, niveles y grados, modalidades y especialidades, de acuerdo con lo 
+dispuesto en el artículo 27 de la Constitución y en las Leyes Orgánicas que, conforme 
+al apartado 1 del artículo 81 de la misma lo desarrollen, y sin perjuicio de las facultades 
+que atribuye al Estado el número 30ª, del apartado 1, del artículo 149 de la Constitución 
+y a la alta inspección para su cumplimiento y garantía .
+La importancia que la función directiva tiene en los centros docentes públicos acon ­
+seja desarrollar en nuestra Comunidad Autónoma lo establecido en la citada Ley Orgá­
+nica 2/2006, mediante una norma reguladora que establezca los principios generales de 
+actuación del equipo directivo, las competencias del director o de la directora, haciendo 
+más explícitas determinadas facultades y funciones, el procedimiento para la selección, 
+formación inicial y nombramiento de directores y directoras de los centros docentes pú­
+blicos y que garantice la selección por un concurso regido por los principios constitucio­
+nales y legales de igualdad, publicidad, mérito y capacidad. De esa forma, se favorecerá 
+el acceso a la Dirección de las personas más cualificadas y de las mejor valoradas por 
+la comunidad educativa.
+Las medidas de apoyo y reconocimiento de la función directiva y la evaluación de la 
+misma constituyen otros de los aspectos esenciales para la mejora de la práctica direc­
+tiva que requieren regulación.
+Por otra parte, el artículo 139 de la Ley Orgá nica 2/2006 prevé que, la evaluación 
+positiva alcan zada por los directores o directoras de los centros docentes públicos al 
+finalizar el período para el que fueron nombrados, conllevará un reconocimiento perso­
+nal, profesional y económico. De igual forma, el ejercicio de la dirección será especial ­
+mente valorado, a los efectos de la provisión de puestos de trabajo en la función pública 
+docente.
+Debido a la existencia de un gran número de normas y muy dispersas sobre la re ­
+gulación de los órganos de gobierno de los centros docentes públicos no universitarios 
+dependientes de la Comu nidad Autónoma de Canarias, es necesario desarrollar una 
+norma que refunda sus contenidos y los adapte a lo establecido en la citada Ley Orgá­
+nica 2/2006, teniendo en cuenta la situación real de estos centros docentes públicos, 
+tanto en los aspectos académicos como en los administrativos, en aras a propiciar los 
+mecanismos e instrumentos necesarios para mejorar la calidad de la labor gestora del 
+equipo directivo.
+En su virtud, a propuesta de la Consejera de Educación, Universidades, Cultura y 
+Deportes, previo informe del Consejo Escolar de Canarias, y previa deliberación del 
+Gobierno en su reunión del día 28 de julio de 2009,
+ (1) El presente Decreto se transcribe con las modificaciones introducidas por el Decreto 121/2015, de 22 
+de mayo (BOC 101, de 28.5.2015).
+ (2) Derogado. Véase el artículo 133 de la [Ley Orgánica 1/2018](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md), de 5 de noviembre, de reforma del Esta­
+turo de Autonomía de Canarias.
+
+Decreto 106/2009 ENSEÑANZAS NO UNIVERSITARIAS
+2
+DISPONGO:
+CAPÍTULO PRIMERO
+Disposiciones generales
+
+## Artículo 1. Objeto y ámbito de aplicación.
+
+1. El presente Decreto tiene por objeto regular las funciones del equipo directivo, ór ­
+gano ejecutivo de gobierno de los centros docentes públicos no universitarios, la selec­
+ción, la formación inicial, el nombramiento y el cese de los directores y de las directoras 
+y de los demás miembros del equipo directivo, así como el apoyo, el reconocimiento y 
+la evaluación de la función directiva.
+2. El presente Decreto será de aplicación para todo el profesorado que desarrolle la 
+función directiva en todos los centros docentes públicos no universitarios que depen ­
+dan de la Consejería competente en materia de educación de la Comunidad Autónoma 
+de Canarias, que impartan las enseñanzas definidas en el Título I de la Ley Orgánica 
+2/2006, de 3 de mayo, de Educación.
+
+## Artículo 2. Principios generales de actuación de los equipos directivos.
+
+Los equipos directivos, en el ámbito de sus funciones y competencias, actuarán de 
+acuerdo con los siguientes principios generales:
+a) Velarán para que las actividades de los centros docentes públicos se desarrollen 
+de acuerdo con los principios y valores de la Constitución, por la efectiva realización de 
+los fines de la educación establecidos en las leyes y disposiciones vigentes, por el logro 
+de los objetivos establecidos en el proyecto educativo del centro docente público, por la 
+calidad de la educación y por el fomento y promoción de la investigación e innovación 
+educativa.
+b) Garantizarán el ejercicio de los derechos reconocidos al alumnado, al personal 
+docente, a los representantes legales del alumnado y al perso nal de administración y de 
+servicios y velarán por el cumplimiento de los deberes correspondientes.
+c) Impulsarán medidas y actuaciones para lograr la plena igualdad entre hombres y 
+mujeres y fomentarán la educación para la prevención de conflictos y para la resolución 
+pacífica de los mismos, como medio para mejorar la convivencia y los hábitos ciudada­
+nos.
+d) Colaborarán en la implementación de medidas para favorecer la equidad educa ­
+tiva, que garanticen la igualdad de oportunidades, la inclusión educativa y la no dis ­
+criminación del alumnado, para compensar las desigualdades personales, culturales, 
+económicas y sociales.
+e) Fomentarán y favorecerán la participación de todos los miembros de la comunidad 
+educativa en la vida del centro docente público, en su organización y funcionamiento.
+f) Colaborarán en los planes de evaluación que se les encomienden en los términos 
+que establezca la Consejería competente en materia de educación, sin perjuicio de 
+los procesos de evaluación interna que los centros docentes definan en sus proyectos 
+educativos.
+g) Coordinarán la colaboración con otros centros docentes públicos de la zona, tanto 
+para la escolarización del alumnado, como para realizar una oferta educativa adecuada 
+a las necesidades del entorno.
+CAPÍTULO II
+La función directiva: el director o la directora y el equipo directivo
+
+## Artículo 3. El equipo directivo.
+
+1. El equipo directivo es el órgano ejecutivo de gobierno de los centros docentes y po­
+drá estar integrado por las personas titulares de la dirección, de la jefatura de estudios y 
+de la secretaría y, en su caso, de la vicedirección y de las jefaturas de estudios adjuntas, 
+
+ CENTROS DOCENTES PÚBLICOS: REGULACIÓN DE LA FUNCIÓN DIRECTIVA Decreto 106/2009
+3
+cuando el número de unidades y la complejidad organizativa del centro docente, de la 
+oferta de enseñanzas y de los proyectos singulares que en el mismo se desarrollen, así 
+lo requieran y según lo dispuesto en la normativa de organización y funcionamiento de 
+los centros docentes públicos.
+Podrán existir varias jefaturas de estudios en aquellos centros docentes en los que la 
+enseñanza se organice en varios turnos. Para su turno respectivo, cada jefe de estudios 
+actuará con plenitud de atribuciones y ejercerá todas las competencias previstas en el 
+
+## artículo 7 del presente Decreto.
+
+2. La jefatura de estudios adjunta dependerá directamente de la persona que ejer ­
+za la jefatura de estudios, que le encomendará las funciones a desempeñar, de entre 
+aquellas que le son propias, y que se relacionan en el artículo 7 del presente Decreto. 
+Además, tendrá las competencias que le asigne el director o directora del centro y las 
+que le sean encomendadas por la Administración educativa o por los correspondientes 
+Reglamentos y disposiciones vigentes.
+3. El procedimiento para la designación, nombramiento y cese de las jefaturas de 
+estudios adjuntas, será el mismo que el establecido, en este Decreto, para las jefaturas 
+de estudios.
+El director o la directora, previa comunicación al Claustro y al Consejo Escolar, for ­
+mulará propuesta de nombramiento y en su caso, de cese, al órgano competente de la 
+Administración educativa de Canarias, de las personas designadas para formar parte 
+del equipo directivo, de entre el profesorado, que tenga destino en el centro docente 
+público. Se procurará una presencia equilibrada de mujeres y hombres en la propuesta 
+de nombramiento de los miembros del equipo directivo.
+En el supuesto de no haber personas candidatas en el centro docente que voluntaria­
+mente deseen formar parte del equipo directivo, el director o la directora podrá formular 
+propuesta de nombramiento de profesorado con destino en otro centro docente, siem ­
+pre que puedan impartir alguna de las enseñanzas encomendadas al centro.
+4. El equipo directivo trabajará de forma coordinada en el desempeño de sus fun ­
+ciones, conforme a las instrucciones del director o de la directora, de acuerdo con los 
+principios generales establecidos en el artículo 2 y conforme a las funciones que se 
+establecen para cada uno de sus miembros en el presente Decreto.
+5. La Consejería competente en materia educativa establecerá el horario de dedica ­
+ción de los miembros del equipo directivo a las tareas propias de sus funciones direc ­
+tivas, teniendo en cuenta el número de unidades, la complejidad y los proyectos del 
+centro docente (3).
+
+## Artículo 4. Las funciones del equipo directivo.
+
+El equipo directivo tendrá las siguientes funciones:
+a) Velar por el buen funcionamiento del centro docente público, por la coordinación 
+de los programas de enseñanza y aprendizaje y el desarrollo de la práctica docente del 
+aula, sin perjuicio de las compe tencias atribuidas al Claustro, al Consejo Escolar y de ­
+más órganos de coordinación didáctica del centro.
+b) Estudiar y presentar al Claustro y al Consejo Escolar propuestas para facilitar y fo­
+mentar la participación coordinada de toda la comunidad educativa en la vida del centro 
+docente público.
+c) Elaborar y actualizar el proyecto educativo del centro docente público, el proyecto 
+de gestión, las normas de organización y funcionamiento y la programación general 
+ (3) El artículo 3 se transcribe con las modificaciones introducidas por el Decreto 121/2015, de 22 de mayo 
+(BOC 101, de 28.5.2015).
+
+Decreto 106/2009 ENSEÑANZAS NO UNIVERSITARIAS
+4
+anual, teniendo en cuenta las directrices y propuestas formuladas por el Consejo Es ­
+colar y por el Claustro, en el marco de lo establecido por la Consejería competente en 
+materia de educación.
+d) Realizar propuestas sobre las necesidades de recursos humanos del centro docen­
+te público, atendiendo a los criterios de especialidad del profesorado y a los principios 
+de eficacia y eficiencia del sistema educativo público, así como de las necesidades ma­
+teriales y de infraestructura del centro docente.
+e) Gestionar los recursos humanos y materiales del centro docente público a través 
+de una adecuada organización y funcionamiento del mismo.
+f) Proponer a la comunidad educativa actuaciones que favorezcan las relaciones en ­
+tre los distintos colectivos que la integran, mejoren la convivencia en el centro docente 
+público y fomenten un clima escolar que favorezca el estudio y la formación integral del 
+alumnado.
+g) Impulsar la coordinación, por medio de los órganos de coordinación docente, del 
+seguimiento de las prácticas del alumnado que curse estudios conducentes a títulos de 
+grado y posgrado.
+h) Fomentar la participación del centro docente público en proyectos europeos, de 
+innovación y desarrollo de la calidad y equidad educativa, en proyectos de formación y 
+de perfeccionamiento de la acción docente del profesorado, y de uso integrado de las 
+tecnologías de la información y la comunicación en la enseñanza.
+i) Colaborar con los responsables de la coordi nación de los programas y servicios 
+estratégicos que disponga la Consejería competente en materia educativa, para su im ­
+plantación y desarrollo en el centro docente, y proporcionar los medios y recur sos nece­
+sarios para alcanzar los objetivos propuestos.
+j) Desarrollar, velar y realizar el seguimiento del Proyecto de Dirección.
+k) Impulsar de oficio cuantas acciones se entiendan necesarias para la pronta puesta 
+en marcha del curso y el funcionamiento diario del centro, asegurando el cumplimiento 
+del calendario escolar.
+
+## Artículo 5. El director o la directora.
+
+1. El director o la directora es la persona respon sable de la organización y funciona­
+miento de todas las actividades que se llevan a cabo en el centro educativo y ejercerá la 
+dirección pedagógi ca, sin perjuicio de las competencias, funciones y responsabilidades 
+del resto de los miembros del equipo directivo y de los órganos colegiados de gobierno.
+2. Podrá realizar contratos menores concernientes a la adquisición de bienes y a la 
+contratación de obras, servicios y suministros, de acuerdo con lo dispuesto en la legis ­
+lación vigente en materia de Contratos del Sector Público, con los límites fijados en la 
+normativa correspondiente y con sometimiento a las disposiciones que establezca la 
+Administración Educativa de Canarias. Asimismo, podrá autorizar los gastos de acuerdo 
+con el presupuesto del centro, ordenar los pagos y visar las certificaciones y documen­
+tos oficiales del centro.
+Tendrá también capacidad de gestionar los recursos económicos y donaciones, cuya 
+obtención se haya aprobado por el Consejo Escolar, y que reciba el centro docente pú­
+blico por parte de la Administración, de instituciones y de empresas, que se reflejarán 
+en el presupuesto de ingresos y de los que se dará cuenta al Consejo Escolar y a la 
+Consejería competente en materia educativa.
+3. Con el fin de cumplir los objetivos propuestos en el proyecto educativo del cen ­
+tro, los directores y directoras podrán proponer la definición de los puestos de trabajo 
+
+ CENTROS DOCENTES PÚBLICOS: REGULACIÓN DE LA FUNCIÓN DIRECTIVA Decreto 106/2009
+5
+requeridos para el desarrollo de proyectos, actividades o medidas no reguladas por la 
+Consejería competente en materia educativa, atendiendo a su titulación o capacidad 
+profesional.
+A estos efectos, los distintos centros directivos de la Consejería competente en ma ­
+teria educativa, en el ámbito de sus competencias, establecerán las condiciones y los 
+procedimientos oportunos.
+4. En el ejercicio de la jefatura de todo el personal adscrito al centro, que le reconoce 
+el artículo 132, apartado e), de la Ley Orgánica de Edu ca ción, los directores y directoras 
+de los centros docentes públicos serán competentes para el ejercicio de la potestad 
+disciplinaria, en relación con las faltas leves respecto al personal funcionario y laboral, 
+docente y no docente, que presta servicios en su centro, en los casos que se recogen 
+a continuación:
+a) Incumplimiento injustificado del horario de trabajo, de permanencia obligada en el 
+centro, hasta un máximo de nueve horas al mes.
+b) La falta de asistencia al trabajo injustificada, en un día.
+5. Las faltas a las que se refiere el apartado anterior podrán ser sancionadas de acuer­
+do con la normativa vigente, debiendo ser comunicadas a la Administración educativa a 
+los efectos oportunos. Contra las resoluciones sancionadoras podrá interponerse recur­
+so de alzada o reclamación previa a la vía judicial ante la Dirección General de Perso nal  
+o la Secretaría General Técnica, según se trate de personal docente o no docente.
+6. Los directores o directoras podrán proponer sanción disciplinaria por la comisión de 
+faltas leves, distintas de las relacionadas en el apartado 4 de este artículo.
+7. Los directores y directoras de los centros docentes públicos serán competentes 
+para elevar la comunicación de las faltas del personal del centro al órgano competente 
+correspondiente, para el inicio del procedimiento disciplinario por faltas graves y muy 
+graves.
+
+## Artículo 6. Competencias de la Dirección de los Centros.
+
+Los directores y directoras de los centros docentes públicos tendrán las siguientes 
+competencias:
+a) Ostentar la representación del centro docen te público, con la condición de autori ­
+dad pública y representar a la Administración educativa en el mismo, haciéndole llegar a 
+ésta las propuestas, aspiraciones y necesidades de la comunidad educati va.
+b) Dirigir y coordinar todas las actividades del centro docente público hacia la conse­
+cución del proyecto educativo del mismo, de acuerdo con las disposiciones vigentes y 
+sin perjuicio de las compe tencias atribuidas al Claustro y al Consejo Escolar del centro 
+docente.
+c) Ejercer la dirección pedagógica, promover la innovación educativa e impulsar pla ­
+nes para la consecución de los objetivos del proyecto educativo del centro docente 
+público.
+d) Ejercer la jefatura de todo el personal adscri to al centro docente público, bajo la 
+supervisión de la Consejería competente en materia educativa .
+e) Organizar el horario, el sistema de trabajo diario y ordinario del personal sometido 
+al derecho laboral y conceder permisos por asuntos particulares al personal funcionario 
+no docente y personal laboral destinado en el centro docente, de acuerdo con la norma­
+tiva vigente.
+f) Dirigir la actividad administrativa del centro educativo, incluyendo, en su condición 
+de funcionario público, las competencias para cotejar y compulsar documentos adminis­
+
+Decreto 106/2009 ENSEÑANZAS NO UNIVERSITARIAS
+6
+trativos según la normativa vigente, sin perjuicio de las funciones de fe pública recono ­
+cidas, en este aspecto, a los secretarios y secretarias de los centros.
+g) Velar por el mantenimiento de las instalaciones y del mobiliario del centro docente 
+público, coordinando sus actuaciones, con el resto del equipo directivo, acorde con lo 
+dispuesto en la Ley 6/2006, de 17 de julio , del Patrimonio de la Comu nidad Autónoma 
+de Canarias.
+h) Favorecer la convivencia en el centro docente público, garantizar la mediación en 
+la resolución de los conflictos e imponer las medidas disciplinarias que correspondan al 
+alumnado, en cumplimiento de la normativa vigente, sin perjuicio de las competencias 
+atribuidas al Consejo Escolar. A tal fin, se promoverá la agilización de los procedimientos 
+para la resolución de los conflictos en los centros.
+i) Resolver las reclamaciones que contra las calificaciones finales y decisiones de 
+promoción o titulación puedan presentar, en su caso, el alumnado o sus representantes 
+legales en el centro docente público, mediante el procedimiento que establezca la Con­
+sejería competente en materia educativa.
+j) Impulsar la colaboración con las familias promoviendo la firma de los compromisos 
+educati vos pedagógicos y de convivencia, así como, con instituciones y con organismos 
+que faciliten la rela ción del centro con el entorno y fomenten un clima escolar, que favo­
+rezca el estudio y el desarrollo de cuantas actuaciones propicien una formación integral 
+en competencias y valores del alumnado.
+k) Impulsar los procesos de evaluación interna del centro docente público, colaborar 
+en las evaluaciones externas y en la evaluación del profesorado y promover planes de 
+mejora de la calidad del centro docente, así como proyectos de innovación e investiga­
+ción educativa.
+l) Convocar y presidir los actos académicos y las sesiones del Consejo Escolar y del 
+Claustro del profesorado del centro y ejecutar los acuerdos adoptados en el ámbito de 
+sus competencias.
+m) Proponer al órgano de la Consejería competente en materia educativa, el nombra­
+miento y cese de los miembros del equipo directivo, previa información al Claustro del 
+profesorado y al Consejo Escolar del centro docente público.
+n) Colaborar con los distintos órganos de la Consejería competente en materia de 
+educación en todo lo relativo al logro de los objetivos educativos y en actividades diver­
+sas de carácter centralizado, que precisen de la participación del personal adscrito al 
+centro docente público, así como formar parte de los órganos consultivos que se esta ­
+blezcan al efecto y proporcionar la información y documentación que le sea requerida 
+por la Consejería competente en materia de educación.
+o) Elaborar y proponer el calendario general de actividades docentes y no docentes, 
+incluyendo las actividades complementarias y extraescolares, así como los horarios del 
+profesorado y del alumnado, de acuerdo con la planificación de las enseñanzas, con el 
+proyecto educativo y en el marco de las disposiciones vigentes.
+p) Promover convenios de colaboración con otras instituciones, organismos o centros 
+de trabajo, de acuerdo al procedimiento que establezca la Consejería competente en 
+materia educativa.
+q) Proponer al órgano competente de la Administración educativa, la utilización de 
+las instalaciones y de las dependencias del centro docen te, por entidades o personas 
+ajenas a la comunidad educativa, previa información al Consejo Escolar.
+r) Garantizar el cumplimiento de las leyes y demás disposiciones vigentes.
+
+ CENTROS DOCENTES PÚBLICOS: REGULACIÓN DE LA FUNCIÓN DIRECTIVA Decreto 106/2009
+7
+s) Cualquier otra competencia que le sea encomendada por la Administración educa­
+tiva o por los correspondientes Reglamentos y disposiciones vigentes.
+
+## Artículo 7. La jefatura de estudios.
+
+La persona titular de la jefatura de estudios tendrá las siguientes competencias:
+a) Participar coordinadamente junto con el resto del equipo directivo en el desarrollo 
+de las funciones señaladas en el artículo 4 del presente Decreto.
+b) Coordinar, de conformidad con las instrucciones de la persona titular de la direc ­
+ción, las actividades de carácter académico, de orientación y tutoría, las programacio ­
+nes didácticas y la programación general anual, así como las actividades extraescolares 
+y complementarias del profesorado y del alumnado en relación con el proyecto educati­
+vo, en aquellos centros que no tengan vicedirección, y velar por su ejecución.
+c) Coordinar las actuaciones de los órganos de coordinación docente y de los compe­
+tentes en materia de orientación académica y profesional y de los de acción tutorial, que 
+se establezcan reglamen tariamente.
+d) Colaborar en la coordinación de las actividades de perfeccionamiento del profeso­
+rado, así como planificar y coordinar las actividades de formación y los proyectos que 
+se realicen en el centro.
+e) Ejercer, de conformidad con las instrucciones de la dirección, la jefatura del perso­
+nal docente en todo lo relativo al régimen académico.
+f) Elaborar, en colaboración con el resto de miembros del equipo directivo, los hora ­
+rios académi cos del alumnado y del profesorado, de acuerdo con los criterios pedagó ­
+gicos y organizativos incluidos en la programación general anual y con la normativa que 
+regule la organización y funcionamiento de los centros, así como velar por su estricto 
+cumplimiento .
+g) Controlar el cumplimiento de la jornada de trabajo del profesorado dejando siempre 
+constancia documental de la asistencia diaria, mediante el procedimiento que establez­
+ca la dirección del centro y según las instrucciones que dicte el órgano responsable de 
+la gestión de personal docente de la Consejería competente en materia educativa.
+h) Coordinar la utilización de espacios, medios y materiales didácticos de uso común 
+para el desarrollo de las actividades de carácter académico, de acuerdo con lo estable­
+cido en el proyecto educativo, en el proyecto de gestión y en la programación general 
+anual.
+i) Organizar los actos académicos y sustituir al director o directora en los supuestos 
+previstos.
+j) Coordinar los procesos de evaluación.
+k) Cualquier otra función que le pueda ser encomendada por la persona titular de la 
+dirección o por la Consejería competente en materia educativa, dentro de su ámbito 
+de competencias, o por los correspondientes reglamentos orgánicos y disposiciones 
+vigentes.
+
+## Artículo 8. La secretaría.
+
+La persona titular de la secretaría tendrá las siguientes competencias:
+a) Participar en coordinación con el resto del equipo directivo en el desarrollo de las 
+funciones señaladas en el artículo 4 del presente Decreto.
+b) Ordenar el régimen administrativo y económico del centro docente, de conformidad 
+con las instrucciones de la dirección y lo establecido en el proyecto de gestión del cen ­
+
+Decreto 106/2009 ENSEÑANZAS NO UNIVERSITARIAS
+8
+tro, elaborar el anteproyecto de presupuesto del centro docente, llevar la contabilidad y 
+rendir cuentas ante las autoridades correspondientes.
+c) Ejercer, de conformidad con las instrucciones del director o directora y bajo su auto­
+ridad, la supervisión y control del personal de administración y servicios adscrito al cen­
+tro docente público y velar por el cumplimiento de la jornada y las tareas establecidas.
+d) Actuar como secretario o secretaria de los órganos colegiados de gobierno, levan­
+tar acta de las sesiones y dar fe de los acuerdos adoptados con el visto bueno de la 
+persona titular de la dirección.
+e) Custodiar las actas, libros, archivos del centro docente y los documentos oficiales 
+de evaluación, así como expedir, con el visto bueno de la persona titular de la dirección, 
+las certificaciones que soliciten las autoridades y las personas intere sadas. Asimismo, 
+cotejar y compulsar documentos administrativos, conforme a la normativa vigente .
+f) Tener acceso al registro de centralización electrónica de los expedientes acadé ­
+micos del alumnado y custodiar, conservar y actualizar los expedientes, garantizando 
+la coincidencia entre los datos contenidos en el expediente del alumno o alumna en el 
+centro, en soporte documental o informático, y los datos que conforman el expediente 
+centralizado, conforme con el nivel de protección y seguridad establecido en la norma ­
+tiva vigente.
+g) Dar a conocer y difundir a toda la comunidad educativa cuanta información sobre 
+normativa, disposiciones legales o asuntos de interés general o profesional se reciba en 
+el centro docente público .
+h) Tomar parte en el proceso de elaboración del proyecto educativo de centro docente 
+público, de la programación general anual y de las normas de organización y funciona ­
+miento.
+i) Realizar el inventario general del centro docente y mantenerlo actualizado y velar 
+por el buen uso y conservación de las instalaciones y equipamiento escolar, en colabo­
+ración con los jefes o jefas de departamento, y de acuerdo con las indicaciones de la 
+persona titular de la dirección.
+j) Cualquier otra función que le pueda ser encomendada por la persona titular de la 
+dirección o por la Consejería competente en materia educativa, dentro de su ámbito 
+de competencias, o por los correspondientes Reglamentos orgánicos y disposiciones 
+vigentes.
+
+## Artículo 9. La vicedirección.
+
+La persona titular de la vicedirección tendrá las siguientes competencias:
+a) Sustituir al director o directora en caso de ausencia, enfermedad o vacante y de 
+suspensión o cese hasta su sustitución por el procedimiento legalmente establecido.
+b) Coordinar la realización de actividades complementarias y extraescolares, según 
+las directrices aprobadas por el Consejo Escolar del centro docente público, y desem ­
+peñar las funciones de jefe de departamento de actividades complementarias y extraes­
+colares.
+c) Organizar, conjuntamente con la jefatura de estudios, los actos académicos.
+d) Coordinar e impulsar la participación de todos los miembros de la comunidad esco­
+lar en las actividades del centro docente público.
+e) Planificar, administrar, dinamizar y coordinar la utilización de la biblioteca y sus 
+recursos didácticos.
+f) Cualquier otra función que le pueda ser encomendada por la persona titular de la 
+dirección dentro del ámbito de sus competencias o por la Consejería competente en 
+materia educativa, dentro de su ámbito de competencias, o por los correspondientes 
+Reglamentos orgánicos y disposiciones vigentes.
+
+ CENTROS DOCENTES PÚBLICOS: REGULACIÓN DE LA FUNCIÓN DIRECTIVA Decreto 106/2009
+9
+
+## Artículo 10. Suplencia de los miembros del equipo directivo.
+
+1. En caso de ausencia, enfermedad o vacante de la persona titular de la dirección 
+del centro docente, se hará cargo provisionalmente de sus funciones quien sea titular 
+de la jefatura de estudios, salvo que el centro disponga de vicedirección, en cuyo caso, 
+su titular sustituirá al director o directora.
+En caso de enfermedad o ausencia de la persona que ostente la dirección del centro, 
+si no hubiera vicedirección, ni jefatura de estudios, sustituirá al director o directora, el 
+profesor o profesora designado por la persona titular de la dirección para estas situacio­
+nes. En los casos de vacante del puesto de director o directora, lo sustituirá el profe sor 
+o profesora más antiguo en el centro y si hubie re varios de igual antigüedad, el de mayor 
+antigüe dad en el Cuerpo.
+2. En caso de ausencia, enfermedad o vacante del o de la titular de la jefatura de es­
+tudios, se hará cargo provisionalmente de sus funciones la persona titular de la jefatura 
+de estudios adjunta. En el supuesto de haber varias jefaturas de estudios adjuntas la 
+designación la realizará el director o directora de entre sus titulares. En los centros don­
+de no exista jefatura de estudios adjunta, sustituirá a la persona titular de la jefatura de 
+estudios, el profesor o profesora que designe la dirección.
+3. Igualmente, en caso de ausencia, enfermedad o vacante de la persona titular de 
+la secretaría, se hará cargo el profesor o la profesora que designe el o la titular de la 
+dirección.
+4. De las designaciones efectuadas por la persona titular de la dirección para sustituir 
+provisionalmente a los titulares de la jefatura de estudios o de la secretaría se informará a 
+los órganos colegiados de gobierno y al órgano competente de la Administración educativa.
+CAPÍTULO III
+Selección, nombramiento y cese del director o de la directora
+
+## Artículo 11. Principios generales.
+
+1. La selección de los directores y directoras de los centros docentes públicos se 
+realizará por concurso de méritos, entre el profesorado que ostente la condición de fun­
+cionarios de carrera y que imparta alguna de las enseñanzas encomendadas al centro, 
+y de conformidad con los principios de igualdad, publicidad, mérito y capacidad, según 
+lo establecido en el Capítulo IV del Título V de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , 
+de Edu cación, con la participación de la comunidad educativa y la Administración edu ­
+cativa. Dicho proceso debe permitir seleccionar a las candidaturas más idóneas profe ­
+sionalmente y que obtengan el mayor apoyo de la comunidad educativa.
+2. Por Orden de la Consejería competente en materia de educación, se desarrollará 
+el procedimiento de selección y nombramiento de directores y directoras de los centros 
+docentes públicos (4).
+
+## Artículo 12. Requisitos de selección.
+
+1. De acuerdo con lo establecido en la Ley Orgánica de Educación, serán requisitos 
+para poder participar en el concurso de méritos los siguien tes:
+a) Tener una antigüedad de al menos cinco años como funcionario o funcionaria de 
+carrera en la función pública docente.
+ (4) Téngase en cuenta las siguientes disposiciones:
+­ [Orden de 23 de diciembre de 2009](./O23_12_2009_procedimientos_seleccion_nombramiento_evaluacion_directores_centros_publicos.md), de la Consejería de Educación, Universidades, Cultura y Depor­
+tes, por la que se determinan los procedimientos para la selección, evaluación y renovación de los 
+nombramientos de las direcciones de los centros docentes públicos de enseñanzas no universitarias 
+de la C.A.C.
+­ [Orden de 28 de septiembre de 2017](./O28_9_2017_procedimiento_seleccion_nombramiento_renovacion_directores_cifp_canarias.md), de la Consejería de Educación y Universidades, por la que se 
+aprueba el procedimiento para la selección, nombramiento y renovación de los directores y de los 
+equipos directivos de los centros integrados de formación profesional públicos de la C.A.C.
+
+Decreto 106/2009 ENSEÑANZAS NO UNIVERSITARIAS
+10
+b) Haber impartido docencia directa como funcionario o funcionaria de carrera, du ­
+rante un período de igual duración, en alguna de las enseñanzas de las que ofrece el 
+centro al que se opta.
+c) Estar prestando servicios en un centro docente público del ámbito de la Comunidad 
+Autó noma de Canarias, con una antigüedad en el mismo de al menos un curso completo 
+al publicarse la convocatoria.
+d) Presentar un proyecto de dirección que incluya, entre otros, los objetivos, las líneas 
+de actuación y la evaluación del mismo.
+2. El personal docente que haya desempeñado  con anterioridad el cargo de director 
+o directora de un centro docente público, podrá participar en una nueva convocatoria de 
+concurso de méritos siempre que haya obtenido una evaluación positi va del desempeño 
+del cargo o que haya transcurri do el plazo establecido desde la finalización del período 
+en el que se obtuvo una evaluación negati va .
+3. En las escuelas de educación infantil, en los centros incompletos de educación 
+primaria, en los de educación secundaria y centros de educación obligatoria con menos 
+de ocho unidades, en los centros que impartan enseñanzas artísticas profesionales, de­
+portivas, de idiomas o las dirigidas a personas adultas con menos de ocho profesores o 
+profesoras, la Consejería competente en materia educativa podrá eximir a las personas 
+candidatas de cumplir algunos de los requisitos establecidos en el apartado 1, letras a), 
+b) o c) de este artículo.
+
+## Artículo 13. Convocatoria y criterios de selec ción.
+
+1. Para la selección de directores y directoras, el órgano competente de la Adminis ­
+tración educativa aprobará las convocatorias de concurso de méritos, que establecerán 
+los criterios objetivos y el procedimiento de valoración de los méritos del candidato y del 
+proyecto presentado, y se publicará según lo establecido reglamentariamente.
+2. En la convocatoria se incluirá el baremo para la valoración de los méritos exigidos 
+en la misma, debiendo éste recoger, entre otros, los méritos académicos, los méritos 
+profesionales y la valoración del proyecto de dirección.
+3. Se seleccionará preferentemente entre los candidatos y candidatas del centro, que 
+cuenten con el mayor apoyo de la comunidad educativa.
+
+## Artículo 14. Comisiones de Selección.
+
+La selección entre las personas candidatas a la dirección de un centro docente públi­
+co, la realizará una Comisión de Selección constituida por representantes de la Admi ­
+nistración educativa y del centro correspondiente. Reglamentariamente se determinará 
+el número total de vocales de las Comisiones de Selección. Al menos un tercio de los 
+miembros de la Comisión será profesorado elegido por el Claustro y otro tercio será 
+elegido por y entre los miembros del Consejo Escolar que no correspondan a represen­
+tantes del profesorado.
+
+## Artículo 15. Programa de formación inicial.
+
+1. Las personas aspirantes seleccionadas deberán superar un programa de formación 
+inicial, consistente en un curso sobre las funciones y tareas atribuidas a la dirección, que 
+incluye un módulo teórico y un módulo de prácticas, y que se organizará por la Conse ­
+jería competente en materia de educación, estableciéndose por orden departamental el 
+contenido de los cursos de formación, los requisitos de superación del programa y los 
+calendarios de celebración de los mismos.
+2. Las personas aspirantes seleccionadas que acrediten una experiencia, de al me ­
+nos dos años en la función directiva, estarán exentas de la realización del programa de 
+formación inicial.
+
+ CENTROS DOCENTES PÚBLICOS: REGULACIÓN DE LA FUNCIÓN DIRECTIVA Decreto 106/2009
+11
+
+## Artículo 16. Nombramiento del director o de la directora.
+
+Se nombrará director o directora del centro docente correspondiente a la persona 
+candidata que haya sido propuesta por la Comisión de Selección y supere el programa 
+de formación inicial, al que se refiere el artículo anterior.
+
+## Artículo 17. Duración y renovación de los períodos de mandato.
+
+1. El nombramiento de director o directora se efectuará por un período de cuatro años.
+2. Los directores y directoras evaluados positivamente al final del primer período de 
+mandato podrán continuar ejerciendo el cargo por un período de igual duración.
+3. Superado el límite máximo de los dos períodos de mandato, para desempeñar el 
+cargo de director o directora se deberá participar de nuevo en un proceso de selección.
+4. Para cada período de mandato, el director o directora efectuará la correspondiente 
+propuesta de nombramiento de los otros miembros del equipo directivo, que se ajustará 
+a lo dispuesto en los artículos 3.3 y 20 del presente Decreto.
+
+## Artículo 18. Nombramiento con carácter extraordinario del director o directora.
+
+1. El órgano competente de la Administración educativa nombrará de oficio un director 
+o una directora, preferentemente de entre el profesorado funcionario del propio centro, 
+en los siguientes supuestos:
+a) En ausencia de candidaturas al cargo de director o directora.
+b) En los centros docentes de nueva creación.
+c) Cuando la Comisión correspondiente no haya seleccionado a ningún aspirante.
+d) Cuando el candidato o candidata propuesta por la Comisión de Selección no haya 
+superado el programa de formación inicial.
+2. El nombramiento con carácter extraordinario se realizará por un período de un año, 
+excepto en los centros de nueva creación que será por el período establecido en el ar ­
+tículo 17.1, a cuyo término, el cargo de director o directora será objeto de convocatoria 
+pública de concurso de méritos.
+
+## Artículo 19. Cese del director o directora.
+
+1. El cese del director o de la directora se producirá en los siguientes supuestos:
+a) Finalización del período para el que fue nombrado y, en su caso, de la prórroga del 
+mismo .
+b) Renuncia motivada aceptada por el órgano competente de la Administración edu ­
+cativa.
+c) Incapacidad física o psíquica sobrevenida, que impida o dificulte gravemente el 
+desempeño del cargo directivo.
+d) Revocación motivada por el órgano competente de la Administración educativa a 
+iniciativa propia o a propuesta motivada del Consejo Escolar, por incumplimiento grave 
+de las funciones inherentes al cargo. En todo caso, la resolución de revocación se emi­
+tirá tras la instrucción de un expediente contradictorio, previa audiencia al interesado y 
+oído el Consejo Escolar.
+e) Cuando pase a una situación administrativa distinta a la de servicio activo, a las 
+que se refieren las letras b), c), d) y e) del artículo 37 de la [Ley 2/1987](../01_marco_normativo_general_y_organico/L2_1987_funcion_publica_canaria.md), de 30 de marzo, 
+de la Función Pública Ca na ria.
+2. En el caso de instrucción de expediente disciplinario al director o a la directora, 
+la Consejería competente en materia de educación podrá acordar la suspensión pro ­
+visional de sus funciones en los términos previstos en la normativa vigente en materia 
+
+Decreto 106/2009 ENSEÑANZAS NO UNIVERSITARIAS
+12
+de régimen disciplinario. En este supuesto, la persona titular de la vicedirección, en los 
+centros que cuenten con este cargo, o de la jefatura de estudios asumirá las funciones 
+de la dirección mientras se mantenga dicha suspensión cautelar.
+3. Si el director o directora cesara antes de finalizar su mandato por las causas b), c), 
+d) o e) enumeradas en el apartado 1 de este artículo, en aquellos centros docentes que 
+no cuenten con una vicedirección, el órgano competente de la Admi nistración educativa 
+podrá nombrar a un director o directora en funciones, hasta que sea provisto el cargo de 
+dirección mediante la oportuna convocatoria pública.
+CAPÍTULO IV
+Nombramiento y cese de los otros miembros del equipo directivo (5)
+
+## Artículo 20. Nombramiento de los otros miembros del equipo directivo.
+
+1. Los miembros del equipo directivo serán propuestos por el director o directora del 
+centro y nombrados por el órgano competente, de entre el profesorado, de conformidad 
+con lo dispuesto en el artículo 3.3 del presente Decreto.
+2. El director o la directora formulará la propuesta de nombramiento, teniendo en 
+cuenta lo establecido en el artículo 3, puntos 1 y 2 del presente Decreto y previa comu­
+nicación al Claustro y al Consejo Escolar.
+3. La duración del mandato de los miembros del equipo directivo será la que corres ­
+ponda al director o a la directora que los hubiera propuesto.
+
+## Artículo 21. Cese de los otros miembros del equipo directivo
+
+1. El cese de los miembros del equipo directivo se producirá por las siguientes causas:
+a) Finalización del período para el que fueron nombrados o cuando se produzca el 
+cese del director o de la directora.
+b) Por las mismas causas recogidas en el artículo 19, letras b), c), d) y e).
+2. El órgano competente en materia educativa podrá también disponer el cese de las 
+personas titulares de la jefatura de estudios, de la secretaría, y de la vicedirección, an ­
+tes del fin de su mandato, a propuesta del director o de la directora del centro mediante 
+escrito razonado, previa comunicación al Claustro y al Consejo Escolar y trámite de 
+audiencia a la persona interesada.
+3. En caso de instrucción de expediente disciplinario a alguno de los miembros del 
+equipo directivo, la Consejería competente en materia de educación podrá acordar la 
+suspensión provisional de sus funciones, en los términos previstos en la normativa vi ­
+gente en materia de régimen disciplinario. En este supuesto, se atenderá a lo esta ­
+blecido en este Decreto en lo concerniente a la suplencia de los miembros del equipo 
+directivo.
+CAPÍTULO V
+Reconocimiento y evaluación de la función directiva (6)
+Sección 1ª
+Reconocimiento y apoyo a la función directiva
+
+## Artículo 22. Reconocimiento personal y profesional.
+
+Los directores y directoras serán evaluados al final de su mandato según lo estable ­
+cido en el artículo 26 y 27 del presente Decreto. Los que obtu vieren evaluación positiva 
+ (5) Téngase en cuenta la [Orden de 28 de septiembre de 2017](./O28_9_2017_procedimiento_seleccion_nombramiento_renovacion_directores_cifp_canarias.md), de la Consejería de Educación y Univer­
+sidades, por la que se aprueba el procedimiento para la selección, nombramiento y renovación de los 
+directores y de los equipos directivos de los centros integrados de formación profesional públicos de 
+la C.A.C.
+ (6) Véase nota anterior.
+
+ CENTROS DOCENTES PÚBLICOS: REGULACIÓN DE LA FUNCIÓN DIRECTIVA Decreto 106/2009
+13
+obtendrán un reconoci miento personal y profesional, en los términos que se establecen 
+en los artículos 23 y 24 del presente Decreto, sin perjuicio de otros reconocimientos de 
+carácter profesional que se determinen por la Consejería competente en materia de 
+educación.
+
+## Artículo 23. Efectos profesionales.
+
+1. El ejercicio de cargos directivos, y en especial del cargo de director o directora, será 
+especialmente valorado a los efectos de la provisión de puestos de trabajo en la función 
+pública docente, en los concursos de traslados, en el acceso a la Inspección Educativa 
+y a puestos de carácter docente en la Administración educativa.
+2. En consonancia con lo establecido en la Disposición Adicional Duodécima, apar ­
+tado 4, letra c), de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en las convo­
+catorias de acceso al cuerpo de inspectores, se podrá reservar hasta un tercio de las 
+plazas para la provisión mediante concurso de méritos destinado al profesorado que, 
+reuniendo los requisitos generales de acceso, hayan ejercido con evaluación positiva, al 
+menos durante tres mandatos, el cargo de director o directora.
+3. La Consejería competente en materia de educación potenciará la incorporación de 
+cargos directivos y, en especial, de los que ejerzan la dirección, a los diferentes órganos 
+de carácter consultivo y participativo dependientes de la misma.
+4. Los directores y directoras de los centros públicos podrán optar por cambiar de 
+centro educativo al final de su mandato, teniendo preferencia para elegir un destino 
+provisional en un centro docente público en los dos cursos escolares siguientes, con 
+ocasión de vacante, de acuerdo con lo que a tales efectos se establezca.
+5. Los demás miembros del equipo directivo, que tengan su destino definitivo en ese 
+centro, podrán optar por cambiar de centro educativo al final de su mandato, teniendo 
+preferencia para elegir un destino provisional en un centro docente público en los dos 
+cursos escolares siguientes, con ocasión de vacante, de acuerdo con lo que a tales 
+efectos se establezca.
+
+## Artículo 24. Efectos económicos.
+
+1. El ejercicio de cargos directivos y, en especial, de la dirección será retribuido de 
+forma diferenciada, en consideración a la responsabilidad y dedicación exigidas, de 
+acuerdo con las cuantías establecidas en las Leyes de Presupuestos Generales de la 
+Comunidad Autónoma de Canarias y demás normativa vigente, para los complementos 
+establecidos al efecto.
+2. Los directores y las directoras nombrados de acuerdo con lo dispuesto en este De­
+creto y que hayan ejercido su cargo con valoración positiva consolidarán, mientras per­
+manezcan en situación de servicio activo, la percepción de una parte del complemento 
+retributivo correspondiente en la proporción, condiciones y requisitos establecidos en la 
+legislación vigente.
+
+## Artículo 25. Apoyo al ejercicio de la función directiva.
+
+1. La Consejería competente en materia de educación, dentro del Plan Regional de 
+Formación Continua del Profesorado, convocará actividades de formación para equipos 
+directivos que potencien la actualización de conocimientos técnicos y profesio nales en 
+dirección y gestión educativa, a los que periódicamente deberán acudir el director o 
+directora y el resto del equipo directivo. La participación en estas actividades se inclui ­
+rá en la evaluación de la función directiva a efectos de renovación y consolidación del 
+complemento retributivo.
+2. La Consejería competente en materia de educación favorecerá el ejercicio de la 
+función directiva, dotando a la dirección de la necesaria autonomía de gestión para 
+
+Decreto 106/2009 ENSEÑANZAS NO UNIVERSITARIAS
+14
+impulsar y desarrollar proyectos de innovación y mejora de la organización y funciona ­
+miento de los centros y de mejora de la calidad educativa.
+3. Con el objeto de facilitar el ejercicio de la función directiva, por el o la titular de la 
+Consejería competente en materia de educación, se establecerán los criterios y con ­
+diciones que, en función de las características del centro y de su Proyecto Educativo 
+y Proyecto de Gestión, permitan eximir total o parcialmente a los miembros del equipo 
+directivo, y en especial al director o a la directora, de la docencia directa.
+Sección 2ª
+Evaluación de la función directiva
+
+## Artículo 26. Características de la evaluación.
+
+1. La evaluación de la función directiva consti tuye un factor esencial para su mejora 
+permanente, tiene un carácter continuo y formativo, atiende a los principios de eficacia, 
+eficiencia y responde a las necesidades institucionales y profesionales.
+2. Los procesos de evaluación de la función directiva se guiarán por la máxima obje ­
+tividad y transparencia de criterio. Con ese objeto, la Consejería competente en materia 
+de educación hará públicos los indicadores y procedimientos que constituyan la referen­
+cia de dichos procesos de evaluación.
+3. La evaluación del desempeño de la función directiva se realizará por una Comisión 
+de Eva luación constituida, a tal efecto, por la Consejería competente en materia educa­
+tiva teniendo en cuenta los informes que en cada caso aporte la Inspección Educativa, 
+oído el Consejo Escolar del centro correspondiente, y las personas titulares de los cen­
+tros directivos de la Consejería competente en materia educativa, cuando proceda.
+4. La Comisión de Evaluación del desempeño  de la función directiva estará presidida 
+por la perso na titular de la Dirección General de Personal o persona en quien delegue y 
+formarán parte de esta Comisión un Inspector o Inspectora de Educa ción, una persona 
+representante de cada una de las Direcciones Territoriales de Educación, una persona 
+representante de la Dirección General competente en materia de formación del profe ­
+sorado y evaluación y dos representantes de las Asociaciones de padres y madres de 
+alumnos y alumnas a determinar por cada una de las Direcciones Terri toriales de Edu­
+cación.
+
+## Artículo 27. Ámbito de la evaluación.
+
+1. La evaluación del desempeño de las tareas de dirección versará esencialmente 
+sobre las funciones directivas enunciadas en el artículo 4 del presente Decreto.
+2. En la evaluación específica de directores y directoras en ejercicio se tendrán en 
+cuenta, asimismo, los ámbitos derivados de las competencias específicas que se enu ­
+meran en los artículos 5 y 6 del presente Decreto.
+3. Los otros miembros del equipo directivo serán también evaluados, cuando ellos 
+mismos lo soliciten, con referencia a las funciones que específicamente les afectan, 
+enunciadas en los artículos 7, 8 y 9 del presente Decreto.
+4. En los procesos de evaluación de la función directiva se tendrá siempre en cuenta 
+tanto la dimensión del proceso como la de los resultados obtenidos, en el contexto sin ­
+gular de cada centro, considerando, como mínimo, los siguientes criterios:
+a) Dirección y coordinación de la actividad del centro.
+b) Dinamización de los órganos de participación en el control y gestión de los centros, 
+así como, los de coordinación docente del centro e impulso de la participación en éstos 
+de los diversos sectores de la comunidad educativa.
+
+ CENTROS DOCENTES PÚBLICOS: REGULACIÓN DE LA FUNCIÓN DIRECTIVA Decreto 106/2009
+15
+c) Impulso del clima de convivencia en el centro: atención a los miembros de la co ­
+munidad educativa, aplicación de la normativa reguladora de derechos y deberes del 
+alumnado, desarrollo de normas y procedimientos que enmarcan las relaciones entre 
+los miembros de la comunidad educativa y las estrategias para la mejora de la conviven­
+cia, y la prevención y el tratamiento de conflictos.
+d) Impulso y puesta en marcha de planes de mejora de los resultados escolares del 
+centro y del control del abandono escolar, así como proyectos de innovación e investi ­
+gación educativa que mejoren el funcionamiento del centro.
+e) Fomento de actividades que favorezcan la apertura del centro conectando éste con 
+su entorno.
+f) Coordinación de la planificación, desarrollo y seguimiento de la atención a la diver­
+sidad del alumnado con necesidades específicas de apoyo educativo.
+Para obtener una evaluación positiva será preciso alcanzar una puntuación mínima 
+conforme al baremo que se determine y de acuerdo con el procedimiento que, a tal efec­
+to, establezca la Consejería competente en materia educativa.
+
+## Artículo 28. Aplicación de la evaluación.
+
+1. La evaluación final del desempeño de la función directiva se realizará durante el 
+último año del período de mandato establecido en el artículo 17 del presente Decreto.
+2. La Consejería competente en materia educativa establecerá el calendario que ha 
+de regir la aplicación del procedimiento de evaluación previsto en el artículo 27 del pre­
+sente Decreto, de forma que se garantice la inclusión de todos los puestos de director 
+o directora, que puedan resultar vacantes como consecuencia de la aplicación de la 
+evaluación antes citada, en la próxima convocatoria pública de un concurso de méritos.
+
+## Artículo 29. Efectos de la evaluación.
+
+1. La valoración positiva del desempeño de la dirección en cada período de gestión 
+será requisito para la prórroga del mandato hasta el límite establecido reglamentaria ­
+mente y constituirá, asimismo, condición necesaria para la consolidación de la parte del 
+complemento retributivo, al que se alude en el artículo 24 del presente Decreto.
+2. La valoración negativa del desempeño de la dirección será causa de exclusión en 
+las convoca torias de selección de directores y directoras de centros docentes públicos, 
+por el período que esta blezca la Consejería competente en materia de educación.
+
+## Disposición Adicional Primera. Regulación específica de algunos centros docentes
+
+públicos.
+Debido al especial funcionamiento de los colectivos de escuelas rurales y a las pecu­
+liaridades organizativas de las residencias escolares, en lo referente a la composición 
+de los órganos de gobierno unipersonales, su selección, nombramiento y cese se re ­
+girán por su normativa específica vigente, en lo que no se oponga a la Ley Orgánica 
+2/2006, de 3 de mayo, de Educación.
+
+## Disposición Adicional Segunda. La administración de los centros.
+
+1. En los centros que la Consejería competente en materia de educación determine, 
+podrá existir un administrador o administradora bajo la dependencia directa del titular 
+de la Dirección.
+2. El puesto de trabajo de administrador o administradora tendrá carácter singular. Su 
+provisión, con carácter definitivo, se realizará por el sistema de concurso previa convo ­
+catoria del Departamento competente en materia de educación entre aquellos funcio ­
+narios docentes con una experiencia mínima de cuatro años y que posean el perfil y los 
+conocimientos que se determinen, acordes con la función que van a realizar.
+
+Decreto 106/2009 ENSEÑANZAS NO UNIVERSITARIAS
+16
+3. Son competencias del administrador o administradora:
+a) Asegurar la gestión de los materiales del centro docente público.
+b) Ordenar el régimen administrativo del centro docente público, de conformidad con 
+las directrices del o de la titular de la dirección.
+c) Ejercer de conformidad con las instrucciones del o de la titular de la dirección y 
+bajo su autoridad, la jefatura de todo el personal de administración y servicios adscrito 
+al centro docente, controlando su asistencia al trabajo y régimen disciplinario, así como 
+mantener las relaciones administrativas con los correspondientes Depar tamentos com­
+petentes en materia de educación.
+d) Realizar el inventario general del centro y mantenerlo actualizado, custodiar y dis ­
+poner la utilización de los medios audiovisuales e informáticos y del material didáctico, 
+así como del mobiliario o cualquier material inventariable, velando por el mantenimiento 
+material del centro en todos sus aspectos.
+e) Cualquier otra función que le encomiende la persona titular de la dirección dentro 
+de su ámbito de competencias o por la Consejería competente en materia educativa, 
+dentro de su ámbito de competencias, o por los correspondientes reglamentos orgáni ­
+cos y disposiciones vigentes.
+4. En los centros docentes públicos que cuenten con el cargo de Administrador, la 
+persona titular de la dirección determinará qué funciones, de aquellas que son comu ­
+nes con la Secretaría, desempeñarán cada uno de estos cargos, de forma individual o 
+coordinadamente.
+
+## Disposición Transitoria Única. Evaluación del cargo de director o directora.
+
+El profesorado que haya sido nombrado para el cargo de director o directora con an­
+terioridad a la entrada en vigor de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, 
+y cuyo mandato finalice con posterioridad a la entrada en vigor de este Decreto, y esté 
+pendiente de realizarse su evaluación, ésta se realizará según lo establecido en el Ca ­
+pítulo V de este Decreto.
+
+## Disposición Derogatoria Única. Derogación de normativa.
+
+1. Quedan derogadas las siguientes disposiciones:
+a) La Orden de 23 de abril de 2001, por la que se define la función directiva y el régi­
+men aplicable a su ejercicio en los centros docentes públicos no universitarios depen ­
+dientes de la Comunidad Autónoma de Canarias.
+b) El artículo 5, sobre los criterios de evaluación, del Decreto 129/2004, de 15 de 
+septiembre, por el que se regula la consolidación parcial del complemento específico de 
+especial responsabilidad de los directores de centros públicos docentes .
+c) Los artículos del 8 al 20, ambos inclusive, del Capítulo II, del Título II del Decreto 
+128/1998, de 6 de agosto, por el que se aprueba el Reglamento Orgánico de las escue­
+las de educación infantil y de los colegios de educación primaria.
+d) El Capítulo II, del Título II del Decreto 129/1998, de 6 de agosto, por el que se 
+aprueba el Reglamento Orgánico de los Institutos de Edu cación Secundaria.
+e) El Capítulo II, del Título I del [Decreto 93/1999](./D93_1999_regula_creacion_centros_educacion_obligatoria_aprueba_reglamento_organico.md), de 25 de mayo, por el que se regula 
+la creación de los centros de educación obligatoria de la Comunidad Autónoma de Ca ­
+narias y se aprueba su Reglamento orgánico.
+2. Asimismo, quedan derogadas cuantas disposiciones de igual o inferior rango se 
+opongan a lo dispuesto en el presente Decreto.
+
+ CENTROS DOCENTES PÚBLICOS: REGULACIÓN DE LA FUNCIÓN DIRECTIVA Decreto 106/2009
+17
+
+## Disposición Final Primera. Modificación del Decreto 276/1997, de 27 de noviembre,
+
+por el que se regula el procedimiento de gestión económica de los centros docentes 
+públicos no universitarios dependientes de la Consejería de Educación, Cultura y De ­
+portes.
+La Disposición Final Primera, apartado 2, del De creto 276/1997, de 27 de noviembre, 
+por el que se regula el procedimiento de gestión económica de los centros docentes 
+públicos no universitarios depen dientes de la Consejería de Educación, Cultura y De­
+portes, queda redactada de la siguiente mane ra: 
+“2. Los órganos de la Administración educativa competentes en materia de contra ­
+tación podrán delegar en los órganos de gobierno de los centros docentes públicos la 
+adquisición de bienes, contratación de obras, servicios y suministros, que no tengan la 
+consideración de contratos menores, hasta el límite cuantitativo máximo que resulte de 
+los fondos transferidos a cada centro para dichos fines.”
+
+## Disposición Final Segunda. Desarrollo normativo.
+
+Se autoriza al titular de la Consejería competente en materia de educación para dictar 
+cuantas disposiciones sean precisas para el desarrollo y aplicación de lo previsto en el 
+presente Decreto.
+
+## Disposición Final Tercera. Entrada en vigor.
+
+El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín 
+Oficial de Canarias.
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 9, Art. 1)
-- **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 3, Art. 1, Art. 13)
+### Relaciones Directas
+- **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamento de**: [**D81_2010 Reglamento Organico de Centros (ROC)**](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
 - **Fundamento de**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](./O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
 - **Fundamento de**: [**Resolucion BOC 95**](./R2_12_2025_convoca_procedimiento_seleccion_directores_directoras_centros.md)
@@ -454,4 +985,13 @@ Asimismo se estará a lo dispuesto en los preceptos básicos de la Ley 38/2003, 
 - **Fundamento de**: [**Resolucion BOC 57**](../03_ordenacion_curricular_y_ensenanzas/R27_6_2023_resoluci_n_junio_direcci_n_general.md)
 - **Fundamento de**: [**Resolucion BOC 139**](../08_personal_docente/R24_2_2026_dictan_instrucciones_regulacion_periodo_vacacional_regimen.md)
 - **Fundamento de**: [**Resolucion BOC 94**](./R12_1_2012_dictan_instrucciones_procedimiento_establecen_indicadores_evaluacion.md)
-- **Cita a**: `norm-es-c-1978` (Art. 31)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D93_1999 Creacion y ROC de Centros de Educacion Obligatoria CEO**](./D93_1999_regula_creacion_centros_educacion_obligatoria_aprueba_reglamento_organico.md)
+- [**L2_1987 Ley de la Funcion Publica Canaria**](../01_marco_normativo_general_y_organico/L2_1987_funcion_publica_canaria.md)
+- [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- [**O23/12/2009**](./O23_12_2009_procedimientos_seleccion_nombramiento_evaluacion_directores_centros_publicos.md)
+- [**O28/09/2017**](./O28_9_2017_procedimiento_seleccion_nombramiento_renovacion_directores_cifp_canarias.md)
+

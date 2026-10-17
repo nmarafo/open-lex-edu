@@ -46,7 +46,7 @@ fundamentos_derecho:
 
 DISPONGO:
 
-#### Artículo . #### Artículo . Primero Objeto y ámbito de aplicación La presente orden tiene por objeto establecer el calendario escolar para el curso 2026/2027. Su contenido será de aplicación en los centros sostenidos con fondos públicos que impartan enseñanzas de Educación Infantil, Educación Primaria, Educación Secundaria Obligatoria, Bachillerato, Formación Profesional, Enseñanzas de Idiomas, Enseñanzas Artísticas, Educación de Personas Adultas y etapas de Educación Especial en la Comunidad de Madrid.
+Primero Objeto y ámbito de aplicación La presente orden tiene por objeto establecer el calendario escolar para el curso 2026/2027. Su contenido será de aplicación en los centros sostenidos con fondos públicos que impartan enseñanzas de Educación Infantil, Educación Primaria, Educación Secundaria Obligatoria, Bachillerato, Formación Profesional, Enseñanzas de Idiomas, Enseñanzas Artísticas, Educación de Personas Adultas y etapas de Educación Especial en la Comunidad de Madrid.
 
 Segundo Educación Infantil, Educación Primaria y Educación Especial Actividades escolares. Las actividades escolares se realizarán entre los días 1 de septiembre de 2026 y 30 de junio de 2027, salvo en las Escuelas Infantiles, Casas de Niños, unidades de primer ciclo de Educación Infantil autorizadas en colegios públicos y Escuelas Infantiles privadas sostenidas con fondos públicos, que realizarán su actividad escolar entre los días 1 de septiembre de 2026 y 30 de julio de 2027, con excepción, en todos los casos, de las correspondientes vacaciones y días festivos. Actividades lectivas.
 
@@ -101,14 +101,15 @@ Octavo Cumplimiento y publicidad En los centros sostenidos con fondos públicos,
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
+### Relaciones Directas
 - **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**D36_2022 Ordenacion y Curriculo Educacion Infantil Madrid**](../03_ordenacion_curricular_y_ensenanzas/D36_2022_ordenacion_curriculo_educacion_infantil_madrid.md) (Art. 2, D. Adicional quinta)
-- **Fundamentado en**: [**D61_2022 Ordenacion y Curriculo Educacion Primaria Madrid**](../03_ordenacion_curricular_y_ensenanzas/D61_2022_ordenacion_curriculo_educacion_primaria_madrid.md) (Art. 2, D. Adicional quinta)
-- **Fundamentado en**: [**Decreto 65/2022, de 20 de julio, por el que se establece la ordenación y el**](../03_ordenacion_curricular_y_ensenanzas/D65_2022_ordenacion_curriculo_educacion_secundaria_obligatoria_madrid.md) (Art. 2, D. Adicional quinta)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 2, D. Adicional quinta)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 2, D. Adicional quinta)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 2, D. Adicional quinta)
-- **Fundamentado en**: [**D29_2013 Libertad Eleccion Centro Escolar Madrid**](../05_alumnado_y_servicios_escolares/D29_2013_libertad_eleccion_centro_escolar_madrid.md)
+- **Fundamentado en**: [**D36_2022 Ordenacion y Curriculo Educacion Infantil Madrid**](../03_ordenacion_curricular_y_ensenanzas/D36_2022_ordenacion_curriculo_educacion_infantil_madrid.md)
+- **Fundamentado en**: [**D61_2022 Ordenacion y Curriculo Educacion Primaria Madrid**](../03_ordenacion_curricular_y_ensenanzas/D61_2022_ordenacion_curriculo_educacion_primaria_madrid.md)
+- **Fundamentado en**: [Decreto 65/2022, de 20 de julio, por el que se establece la ordenación y el currículo d...](../03_ordenacion_curricular_y_ensenanzas/D65_2022_ordenacion_curriculo_educacion_secundaria_obligatoria_madrid.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+
+### Fundamentos de Derecho
+- [Decreto 65/2022, de 20 de julio, por el que se establece la ordenación y el currículo d...](../03_ordenacion_curricular_y_ensenanzas/D65_2022_ordenacion_curriculo_educacion_secundaria_obligatoria_madrid.md)
+

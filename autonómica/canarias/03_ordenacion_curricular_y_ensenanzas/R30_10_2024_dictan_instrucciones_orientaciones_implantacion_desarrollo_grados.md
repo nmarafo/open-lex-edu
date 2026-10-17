@@ -39,28 +39,7 @@ relaciones:
   - norma_id: norm-es-rd-659-2023
     articulos_destino:
     - Art. 11
-  - norma_id: norm-can-res-boc-2024-230-25
-    articulos_destino:
-    - Art. 51
-    - Art. 52
-    - Art. 7
-    - Art. 6
-    - Art. 20
-  - norma_id: norm-can-res-134
-    articulos_destino:
-    - Art. 51
-    - Art. 52
-    - Art. 7
-    - Art. 6
-    - Art. 20
   - norma_id: norm-es-lo-2-2006
-    articulos_destino:
-    - Art. 51
-    - Art. 52
-    - Art. 7
-    - Art. 6
-    - Art. 20
-  - norma_id: norm-es-lo-3-2022
     articulos_destino:
     - Art. 51
     - Art. 52
@@ -74,13 +53,6 @@ relaciones:
     - Art. 7
     - Art. 6
     - Art. 20
-  - norma_id: norm-es-rd-659-2023
-    articulos_destino:
-    - Art. 51
-    - Art. 52
-    - Art. 7
-    - Art. 6
-    - Art. 20
   - norma_id: norm-es-2010-12201
     articulos_destino:
     - Art. 51
@@ -88,21 +60,6 @@ relaciones:
     - Art. 7
     - Art. 6
     - Art. 20
-  - norma_id: norm-es-lo-2-2006
-  - norma_id: norm-es-2021-20113
-  - norma_id: norm-es-2010-12201
-  - norma_id: norm-can-res-boc-2024-230-25
-  - norma_id: norm-es-rd-659-2023
-  - norma_id: norm-can-res-boc-2024-230-25
-    articulos_destino:
-    - Art. 18
-    - Art. 93
-    - Art. 12
-  - norma_id: norm-es-rd-659-2023
-    articulos_destino:
-    - Art. 18
-    - Art. 93
-    - Art. 12
   cita:
   - norma_id: norm-can-res-134
     articulos_destino:
@@ -114,69 +71,14 @@ relaciones:
     - Art. 10
     disposiciones_destino:
     - D. Transitoria quinta
-  - norma_id: norm-can-res-134
-    articulos_destino:
-    - Art. 40
-  - norma_id: norm-es-lo-3-2022
-    articulos_destino:
-    - Art. 40
   - norma_id: norm-can-d-84-2024
   - norma_id: norm-can-res-boc-2024-230-25
   - norma_id: norm-es-rd-659-2023
   - norma_id: norm-es-2021-979
   - norma_id: norm-es-2020-17274
-  - norma_id: norm-can-res-boc-2024-230-25
-    articulos_destino:
-    - Art. 151
-    - Art. 152
-    - Art. 153
-    - Art. 154
-    - Art. 155
-    - Art. 156
-    - Art. 157
-    - Art. 158
-    - Art. 159
-    - Art. 160
-    - Art. 161
-    - Art. 162
-    - Art. 163
-    - Art. 164
-  - norma_id: norm-es-rd-659-2023
-    articulos_destino:
-    - Art. 151
-    - Art. 152
-    - Art. 153
-    - Art. 154
-    - Art. 155
-    - Art. 156
-    - Art. 157
-    - Art. 158
-    - Art. 159
-    - Art. 160
-    - Art. 161
-    - Art. 162
-    - Art. 163
-    - Art. 164
-  - norma_id: norm-can-res-134
-  - norma_id: norm-es-lo-3-2022
   - norma_id: norm-es-rd-217-2022
     articulos_destino:
     - Art. 25
-  - norma_id: norm-can-res-boc-2024-230-25
-    articulos_destino:
-    - Art. 18
-    - Art. 123
-  - norma_id: norm-es-rd-659-2023
-    articulos_destino:
-    - Art. 18
-    - Art. 123
-  - norma_id: norm-can-res-boc-2024-230-25
-    articulos_destino:
-    - Art. 124
-  - norma_id: norm-es-rd-659-2023
-    articulos_destino:
-    - Art. 124
-  - norma_id: norm-es-c-1978
   - norma_id: norm-es-rd-39-1997
   modifica:
   - norma_id: norm-can-l-6-2014
@@ -226,9 +128,6 @@ relaciones:
     - Art. 11
   - norma_id: norm-es-2024-10684
   - norma_id: norm-es-2024-10685
-  - norma_id: norm-es-lo-2-2006
-  - norma_id: norm-es-2021-20113
-  - norma_id: norm-es-2010-12201
   - norma_id: norm-es-2021-979
   - norma_id: norm-es-2020-17274
   - norma_id: norm-can-res-boc-2024-230-25
@@ -240,8 +139,6 @@ relaciones:
     - Art. 18
     - Art. 107
   - norma_id: norm-es-2024-10683
-  - norma_id: norm-can-res-boc-2024-230-25
-  - norma_id: norm-es-rd-659-2023
   fundamentado_en:
   - norma_id: norm-can-res-boc-2024-230-25
     articulos_destino:
@@ -249,12 +146,6 @@ relaciones:
   - norma_id: norm-es-rd-659-2023
     articulos_destino:
     - Art. 18
-  - norma_id: norm-can-res-boc-2024-230-25
-    articulos_destino:
-    - Art. 88
-  - norma_id: norm-es-rd-659-2023
-    articulos_destino:
-    - Art. 88
   - norma_id: norm-can-d-84-2024
   - norma_id: norm-can-l-6-2014
   - norma_id: norm-can-lo-1-2018
@@ -287,7 +178,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-can-d-84-2024
   - norma_id: norm-can-lo-1-2018
   - norma_id: norm-can-res-boc-2019-069-48
@@ -311,9 +201,8 @@ fundamentos_derecho:
 - norma_id: norm-can-lo-1-2018
 - norma_id: norm-can-o-2016-09-21-acreditacion-idiomas
 - norma_id: norm-can-res-boc-2024-230-25
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-can-res-134
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-can-res-134
 - norma_id: norm-es-rd-39-1997
 - norma_id: norm-es-lo-3-2022
 - norma_id: norm-es-2021-20113
@@ -325,15 +214,16 @@ fundamentos_derecho:
 - norma_id: norm-es-2024-10685
 - norma_id: norm-es-rd-659-2023
 - norma_id: norm-es-2010-12201
+- norma_id: norm-can-o-25-11-2022
 ---
 # Resolución de 30 de octubre de 2024, de la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial, por la que se dictan instrucciones y orientaciones para la implantación y desarrollo de los grados de formación D y E, a partir del curso escolar 2024/2025, y se establece la distribución horaria y modular de los currículos, en el ámbito de la Comunidad Autónoma de Canarias.
 
 ## Preámbulo
 
-Consejería de Educación, Formación Profesional, Actividad Física y Deportes Resolución de 30 de octubre de 2024, por la que se dictan instrucciones y orientaciones para la implantación y desarrollo de los grados de formación D y E, a partir del curso escolar 2024/2025, y se establece la distribución horaria y modular de los currículos, en el ámbito de la Comunidad Autónoma de Canarias. La [Ley Orgánica 3/2022](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de ordenación e integración de la Formación Profesional, concreta el compromiso asumido por España de modernización de nuestro país, facilitando la cualificación, la empleabilidad y, en consecuencia, la generación de riqueza. Pone en el centro de la acción política, respecto a la formación, a la persona y su necesidad de cualificarse y mantenerse actualizada a lo largo de toda su vida. Se abre así todo un amplio abanico de posibilidades formativas que necesitan de la articulación de una resolución transitoria que permita a los centros docentes de titularidad pública y privada, sostenidos con fondos públicos o no, que impartan Ciclos Formativos de Grado D en los niveles 1 (Ciclos Formativos de Grado Básico), 2 (Ciclos Formativos de Grado Medio) y 3 (Ciclos Formativos de Grado Superior), y los Cursos de especialización de nivel 2 (Especialista) y 3 (Máster) en el actual sistema canario de enseñanzas de formación profesional específica, disponer de un instrumento para su implantación y desarrollo, hasta que se publique un nuevo Decreto en la Comunidad Autónoma de Canarias que establezca el nuevo marco de ordenación del Sistema de Formación Profesional en nuestro ámbito educativo, teniendo como referente el [Real Decreto 659/2023](R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional que regula el carácter dual a estas enseñanzas. Vista la necesidad de establecer instrucciones para canalizar la oferta de los nuevos grados de formación en la Comunidad Autónoma de Canarias, en línea con lo establecido en la [Ley Orgánica 3/2022](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md) y el [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) que la desarrolla, y de acuerdo con los siguientes ANTECEDENTES DE HECHO
+Consejería de Educación, Formación Profesional, Actividad Física y Deportes Resolución de 30 de octubre de 2024, por la que se dictan instrucciones y orientaciones para la implantación y desarrollo de los grados de formación D y E, a partir del curso escolar 2024/2025, y se establece la distribución horaria y modular de los currículos, en el ámbito de la Comunidad Autónoma de Canarias. La [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de ordenación e integración de la Formación Profesional, concreta el compromiso asumido por España de modernización de nuestro país, facilitando la cualificación, la empleabilidad y, en consecuencia, la generación de riqueza. Pone en el centro de la acción política, respecto a la formación, a la persona y su necesidad de cualificarse y mantenerse actualizada a lo largo de toda su vida. Se abre así todo un amplio abanico de posibilidades formativas que necesitan de la articulación de una resolución transitoria que permita a los centros docentes de titularidad pública y privada, sostenidos con fondos públicos o no, que impartan Ciclos Formativos de Grado D en los niveles 1 (Ciclos Formativos de Grado Básico), 2 (Ciclos Formativos de Grado Medio) y 3 (Ciclos Formativos de Grado Superior), y los Cursos de especialización de nivel 2 (Especialista) y 3 (Máster) en el actual sistema canario de enseñanzas de formación profesional específica, disponer de un instrumento para su implantación y desarrollo, hasta que se publique un nuevo Decreto en la Comunidad Autónoma de Canarias que establezca el nuevo marco de ordenación del Sistema de Formación Profesional en nuestro ámbito educativo, teniendo como referente el [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional que regula el carácter dual a estas enseñanzas. Vista la necesidad de establecer instrucciones para canalizar la oferta de los nuevos grados de formación en la Comunidad Autónoma de Canarias, en línea con lo establecido en la [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md) y el [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) que la desarrolla, y de acuerdo con los siguientes ANTECEDENTES DE HECHO
 Primero.- En el curso 2024/2025 se completa la implantación del primer curso de todos los ciclos formativos de las ofertas de Grado D y, con carácter general, de las ofertas de Grado E, de conformidad con lo dispuesto en el artículo 11 l.
 
-Real Decreto 278/2023, de 11 de abril, por el que se establece el calendario de implantación del Sistema de Formación Profesional establecido por la [Ley Orgánica 3/2022](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de ordenación e integración de la Formación Profesional (en adelante LOOIFP). El mismo Real Decreto indica en el artículo 10 que "El 1 de enero de 2024 se completará la impartición de ofertas de Grado C, sin perjuicio del mantenimiento de la oferta de Certificados de Profesionalidad de acuerdo con lo previsto en la disposición transitoria quinta".
+Real Decreto 278/2023, de 11 de abril, por el que se establece el calendario de implantación del Sistema de Formación Profesional establecido por la [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de ordenación e integración de la Formación Profesional (en adelante LOOIFP). El mismo Real Decreto indica en el artículo 10 que "El 1 de enero de 2024 se completará la impartición de ofertas de Grado C, sin perjuicio del mantenimiento de la oferta de Certificados de Profesionalidad de acuerdo con lo previsto en la disposición transitoria quinta".
 Segundo.- Asimismo, continuarán en vigor las enseñanzas existentes correspondientes a los cursos de segundo de los ciclos formativos de grado básico, grado medio y superior, manteniéndose vigentes los currículos y planes de estudios, hasta su extinción gradual conforme al calendario de implantación del nuevo Sistema de Formación Profesional.
 
 Tercero.- Con la implantación del Sistema de Formación Profesional establecido por la LOOIFP, surge la necesidad de concretar determinados aspectos para la implantación y desarrollo de las ofertas de Grado D y E en la Comunidad Autónoma de Canarias. FUNDAMENTOS DE DERECHO
@@ -343,18 +233,18 @@ Tercero.- El artículo 39 de la [Ley Orgánica 2/2006](../../../estatal/01_marco
 Cuarto.- El Título III de la LOOIFP aborda y regula desde la norma básica el carácter dual de toda la formación profesional de nuestro país, respondiendo con ello al reto de convertir toda la formación profesional en una formación de excelencia, fruto de la corresponsabilidad y la colaboración de centros y empresas u organismos equiparados.
 Quinto.- De conformidad con lo dispuesto en el artículo 11 l.
 
-Real Decreto 278/2023, de 11 de abril, por el que se establece el calendario de implantación del Sistema de Formación Profesional, establecido por la [Ley Orgánica 3/2022](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de ordenación e integración de la Formación Profesional:
+Real Decreto 278/2023, de 11 de abril, por el que se establece el calendario de implantación del Sistema de Formación Profesional, establecido por la [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de ordenación e integración de la Formación Profesional:
 "1. En el año académico 2023-2024, comenzará la implantación gradual de las ofertas de Grado D, en los términos establecidos en el artículo 40 de la Ley Orgánica. A lo largo de los dos años siguientes, y en el marco temporal del calendario establecido por el presente
 
 real decreto, se completará su implantación, y se extinguirán los currículos correspondientes de los actuales ciclos formativos". En el mismo sentido, el artículo 12 l.
 
 citado Real Decreto 278/2023 establece:
 "2. En el año académico 2024-2025 se implantarán, con carácter general, las ofertas de Grado E, en los términos establecidos en los artículos 51 y 52 de la Ley Orgánica".
-Sexto.- De acuerdo con lo establecido en el artículo 7.2 del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional:
-"Las administraciones educativas establecerán los currículos correspondientes a los Grados D y E, respetando las atribuciones competenciales establecidas en el artículo 6 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y de acuerdo con lo prescrito por la [Ley Orgánica 3/2022](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de ordenación e integración de la Formación Profesional, esta disposición y el resto de desarrollos normativos del Sistema de Formación Profesional. (...)".
-Séptimo.- Los Reales Decretos 497/2024, de 21 de mayo, 498/2024, de 21 de mayo, 499/2024, de 21 de mayo, y 500/2024, de 21 de mayo, establecen los cambios de ordenación necesarios de los cursos de especialización de grado medio y superior, así como de los títulos de Formación Profesional de grado básico, medio y superior, para permitir su oferta en el marco de la nueva estructura establecida por el [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional. Por todo lo expuesto, de conformidad con lo establecido en el artículo 20 l [Decreto.
+Sexto.- De acuerdo con lo establecido en el artículo 7.2 del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional:
+"Las administraciones educativas establecerán los currículos correspondientes a los Grados D y E, respetando las atribuciones competenciales establecidas en el artículo 6 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y de acuerdo con lo prescrito por la [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de ordenación e integración de la Formación Profesional, esta disposición y el resto de desarrollos normativos del Sistema de Formación Profesional. (...)".
+Séptimo.- Los Reales Decretos 497/2024, de 21 de mayo, 498/2024, de 21 de mayo, 499/2024, de 21 de mayo, y 500/2024, de 21 de mayo, establecen los cambios de ordenación necesarios de los cursos de especialización de grado medio y superior, así como de los títulos de Formación Profesional de grado básico, medio y superior, para permitir su oferta en el marco de la nueva estructura establecida por el [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional. Por todo lo expuesto, de conformidad con lo establecido en el artículo 20 l Decreto.
 
-84/2024](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md), de 10 de junio, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes,
+84/2024, de 10 de junio, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes,
 RESUELVO:
 Primero.- Dictar las instrucciones específicas para la implantación y desarrollo de los grados de formación D (Anexo I y II) y E (Anexo III) a partir del curso 2024/2025, así como orientaciones referidas a la metodología y la adaptación del currículo al entorno socio-productivo de Canarias (Anexo IV) y el establecimiento de la distribución horaria y modular de los currículos de los Ciclos Formativos de Grado Básico (Anexo V), de Grado Medio y Superior (Anexo VI), y Cursos de Especialización (Anexo VII), en el ámbito de gestión de la Comunidad Autónoma de Canarias.
 Segundo.- Encomendar a la Inspección de Educación el asesoramiento sobre aquellos aspectos específicos que le soliciten los equipos directivos de los centros docentes y la supervisión del cumplimiento de esta Resolución.
@@ -384,19 +274,19 @@ INSTRUCCIONES PARA LA IMPLANTACIÓN Y DESARROLLO DE LOS GRADOS DE FORMACIÓN D, 
 
 #### Tercera. Módulos de Itinerario personal para la empleabilidad I y II.
 
-1. Todos los ciclos formativos de grado medio y superior incluyen en su plan de estudios los módulos de Itinerario personal para la empleabilidad I y II, cuyo currículo básico figura como Anexos V del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio.
+1. Todos los ciclos formativos de grado medio y superior incluyen en su plan de estudios los módulos de Itinerario personal para la empleabilidad I y II, cuyo currículo básico figura como Anexos V del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio.
 
 2. El profesorado que imparta dichos módulos deberá adaptar el currículo al sector productivo en el que se incardine cada ciclo formativo.
 
-3. En cumplimiento de lo establecido en el artículo 158 l [Real.
+3. En cumplimiento de lo establecido en el artículo 158 l Real.
 
-Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, antes de iniciar el periodo de formación en empresa, el alumnado deberá haber adquirido las competencias y los contenidos relativos a riesgos específicos y las medidas de prevención en las actividades profesionales correspondientes al perfil profesional de cada ciclo formativo. El profesorado garantizará que las actividades de enseñanza y aprendizaje encaminadas a la consecución del resultado de aprendizaje 2 se realizarán antes del inicio del periodo de formación en la empresa u organismo equiparado, por lo que resulta obligatoria su ubicación temporal en el primer trimestre del primer curso. Para ello, el profesorado de Itinerario personal para la empleabilidad I, en colaboración con el resto del equipo docente en sus respectivos módulos profesionales, deberá programar las actividades de enseñanza y aprendizaje, así como los sistemas de evaluación que garanticen dichas competencias.
+Decreto 659/2023, de 18 de julio, antes de iniciar el periodo de formación en empresa, el alumnado deberá haber adquirido las competencias y los contenidos relativos a riesgos específicos y las medidas de prevención en las actividades profesionales correspondientes al perfil profesional de cada ciclo formativo. El profesorado garantizará que las actividades de enseñanza y aprendizaje encaminadas a la consecución del resultado de aprendizaje 2 se realizarán antes del inicio del periodo de formación en la empresa u organismo equiparado, por lo que resulta obligatoria su ubicación temporal en el primer trimestre del primer curso. Para ello, el profesorado de Itinerario personal para la empleabilidad I, en colaboración con el resto del equipo docente en sus respectivos módulos profesionales, deberá programar las actividades de enseñanza y aprendizaje, así como los sistemas de evaluación que garanticen dichas competencias.
 
 4. La impartición de los módulos profesionales de itinerario personal para la empleabilidad I y II se atribuye al profesorado de la especialidad de Formación y Orientación Laboral.
 
 #### Cuarta. Módulo de Digitalización aplicada a los sectores productivos.
 
-1. Todos los ciclos formativos de grado medio y superior incluyen en su plan de estudios el módulo profesional de Digitalización aplicada a los sectores productivos, cuyos currículos básicos figuran como Anexos VI y VII del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio.
+1. Todos los ciclos formativos de grado medio y superior incluyen en su plan de estudios el módulo profesional de Digitalización aplicada a los sectores productivos, cuyos currículos básicos figuran como Anexos VI y VII del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio.
 
 2. El profesorado que imparta dichos módulos deberá adaptar los currículos al sector productivo en el que se incardine cada ciclo formativo.
 
@@ -404,7 +294,7 @@ Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual
 
 #### Quinta. Módulo de Inglés profesional.
 
-1. Todos los ciclos formativos de grado medio y superior incluyen en su plan de estudios el módulo de Inglés profesional, cuyos currículos básicos figuran como Anexos IX y X del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio.
+1. Todos los ciclos formativos de grado medio y superior incluyen en su plan de estudios el módulo de Inglés profesional, cuyos currículos básicos figuran como Anexos IX y X del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio.
 
 2. El profesorado que imparta dicho módulo deberá adaptar el currículo al sector productivo en el que se incardine cada ciclo formativo, especialmente en lo concerniente al vocabulario técnico y los intercambios comunicativos más frecuentes, facilitando con ello su dualización.
 
@@ -423,19 +313,19 @@ Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual
 9. La convalidación del módulo Inglés profesional en los ciclos formativos de Grados de Formación D (niveles 2 y 3) atenderá a las siguientes consideraciones:
 - Módulo Inglés profesional (código 0156):
 a) Una vez superado este módulo en cualquier Ciclo Formativo de Grado Medio (nivel 2), el módulo no será objeto de convalidación en otro Ciclo Formativo de Grado Medio. Se considerará el módulo como superado, trasladándose la calificación obtenida al nuevo Ciclo de nivel 2. b) En cualquier Ciclo Formativo de Grado Medio (nivel 2), el módulo será objeto de convalidación cuando se tenga superado el módulo profesional Inglés profesional (0179).
-c) El módulo se convalida cuando se aporte certificados de nivel B1 o superior que para el idioma Inglés ha establecido la Orden de 25 de noviembre de 2022, por la que se actualizan los títulos y certificados establecidos en el Anexo I de la [Orden de 21 de septiembre de 2016](./O21_9_2016_reconocimiento_acreditacion_competencia_linguistica_mcerl_canarias.md), que regula el reconocimiento de la acreditación de la competencia lingüística conforme al Marco Común Europeo de Referencia para las Lenguas en la Comunidad Autónoma de Canarias.
+c) El módulo se convalida cuando se aporte certificados de nivel B1 o superior que para el idioma Inglés ha establecido la [Orden de 25 de noviembre de 2022](./O25_11_2022_actualizan_titulos_certificados_formacion_profesional_canarias.md), por la que se actualizan los títulos y certificados establecidos en el Anexo I de la [Orden de 21 de septiembre de 2016](./O21_9_2016_reconocimiento_acreditacion_competencia_linguistica_mcerl_canarias.md), que regula el reconocimiento de la acreditación de la competencia lingüística conforme al Marco Común Europeo de Referencia para las Lenguas en la Comunidad Autónoma de Canarias.
 d) El módulo será convalidado cuando se aporte título de Grado o equivalente en Filología Inglesa o en Traducción e Interpretación (Inglés).
 e) El módulo será objeto de convalidación cuando se aporte módulos LOGSE de Lengua Extranjera, de acuerdo con lo dispuesto en el Anexo II del [Real Decreto 1085/2020](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1085_2020_establecen_convalidaciones_modulos_profesionales_titulos_formacion.md), de 9 de diciembre, por el que se establecen convalidaciones de módulos profesionales de los títulos
 
 de Formación Profesional del sistema educativo español y las medidas para su aplicación, y se modifica el Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo, siempre que la lengua extranjera cursada y superada sea Inglés.
 - Módulo Inglés profesional (código 0179):
-a) Una vez superado en cualquier Ciclo Formativo de Grado Superior (nivel 3), el módulo no será objeto de convalidación en otro Ciclo Formativo de Grado Superior. Se considera el módulo como superado, trasladando la calificación obtenida en dicho módulo al nuevo Ciclo de nivel 3. b) El módulo se convalida cuando se aporte certificados de nivel B2 o superior que para el idioma Inglés ha establecido la Orden de 25 de noviembre de 2022, por la que se actualizan los títulos y certificados establecidos en el Anexo I de la [Orden de 21 de septiembre de 2016](R26_3_2019_determina_acceso_distintos_cursos_ensenanzas_idiomas.md), que regula el reconocimiento de la acreditación de la competencia lingüística conforme al Marco Común Europeo de Referencia para las Lenguas en la Comunidad Autónoma de Canarias.
+a) Una vez superado en cualquier Ciclo Formativo de Grado Superior (nivel 3), el módulo no será objeto de convalidación en otro Ciclo Formativo de Grado Superior. Se considera el módulo como superado, trasladando la calificación obtenida en dicho módulo al nuevo Ciclo de nivel 3. b) El módulo se convalida cuando se aporte certificados de nivel B2 o superior que para el idioma Inglés ha establecido la [Orden de 25 de noviembre de 2022](./O25_11_2022_actualizan_titulos_certificados_formacion_profesional_canarias.md), por la que se actualizan los títulos y certificados establecidos en el Anexo I de la [Orden de 21 de septiembre de 2016](./O21_9_2016_reconocimiento_acreditacion_competencia_linguistica_mcerl_canarias.md), que regula el reconocimiento de la acreditación de la competencia lingüística conforme al Marco Común Europeo de Referencia para las Lenguas en la Comunidad Autónoma de Canarias.
 c) El módulo será convalidado cuando se aporte título de Grado o equivalente en Filología Inglesa o en Traducción e Interpretación (Inglés).
-d) El módulo será objeto de convalidación cuando se aporten módulos LOGSE de Lengua Extranjera de acuerdo con lo dispuesto en el Anexo II del [Real Decreto 1085/2020](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1085_2020_correccion_errores_real_decreto_establecen_convalidaciones.md), de 9 de diciembre, por el que se establecen convalidaciones de módulos profesionales de los títulos de Formación Profesional del sistema educativo español y las medidas para su aplicación, y se modifica el Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo, siempre que la lengua extranjera cursada y superada sea Inglés.
+d) El módulo será objeto de convalidación cuando se aporten módulos LOGSE de Lengua Extranjera de acuerdo con lo dispuesto en el Anexo II del [Real Decreto 1085/2020](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1085_2020_establecen_convalidaciones_modulos_profesionales_titulos_formacion.md), de 9 de diciembre, por el que se establecen convalidaciones de módulos profesionales de los títulos de Formación Profesional del sistema educativo español y las medidas para su aplicación, y se modifica el Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo, siempre que la lengua extranjera cursada y superada sea Inglés.
 
 #### Sexta. Módulo de Sostenibilidad aplicada al sistema productivo.
 
-1. Todos los ciclos formativos de grado medio y superior incluyen en su plan de estudios el módulo profesional de Sostenibilidad aplicada al sistema productivo, cuyo currículo de carácter básico y común para los ciclos formativos de grado medio y superior, figura como Anexo VIII del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio.
+1. Todos los ciclos formativos de grado medio y superior incluyen en su plan de estudios el módulo profesional de Sostenibilidad aplicada al sistema productivo, cuyo currículo de carácter básico y común para los ciclos formativos de grado medio y superior, figura como Anexo VIII del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio.
 
 2. El profesorado que imparta dicho módulo deberá adaptar el currículo al sector productivo en el que se incardine cada ciclo formativo.
 
@@ -532,9 +422,9 @@ Segunda lengua extranjera en ciclos de grado superior.
 **7.2.** Los centros podrán reconocer, a efectos de la superación parcial o total de la parte optativa del currículo, la realización y superación de cursos y actividades formativas no formales, por parte del alumnado.
 
 **7.3.** Dicho reconocimiento será competencia de los centros que impartan formación profesional y se ajustará a las siguientes especificaciones:
-a) La dirección del centro nombrará una comisión de reconocimiento que, de forma colegiada, evalúe las solicitudes presentadas por el alumnado y determine si el curso o actividad formativa presentada cumple con los requisitos prescritos en los apartados 4.b) y 4.c) del artículo 102 l [Real.
+a) La dirección del centro nombrará una comisión de reconocimiento que, de forma colegiada, evalúe las solicitudes presentadas por el alumnado y determine si el curso o actividad formativa presentada cumple con los requisitos prescritos en los apartados 4.b) y 4.c) del artículo 102 l Real.
 
-Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio. Dicha comisión estará constituida por la persona que ocupe la jefatura de la familia profesional correspondiente, la persona que ocupe la jefatura de estudios con competencias en Formación Profesional y el tutor o tutora del estudiante.
+Decreto 659/2023, de 18 de julio. Dicha comisión estará constituida por la persona que ocupe la jefatura de la familia profesional correspondiente, la persona que ocupe la jefatura de estudios con competencias en Formación Profesional y el tutor o tutora del estudiante.
 b) La comisión concluirá si dichos cursos o actividades formativas, en función de su duración y/o de otros parámetros que puedan resultar de relevancia, permiten el reconocimiento total o parcial del módulo optativo.
 c) Dicha comisión se convocará siempre que exista alguna solicitud por resolver y trasladará a los documentos oficiales de evaluación la calificación numérica de 5, si el reconocimiento es total, o el resultado de la nota media ponderada entre la parte reconocida por formación no formal (5) y la calificación obtenida en el resto del módulo cursado.
 d) El reconocimiento tendrá únicamente validez para la superación total o parcial del módulo optativo del ciclo formativo concreto para el que haya formulado la solicitud y por una sola vez.
@@ -549,17 +439,17 @@ d) El reconocimiento tendrá únicamente validez para la superación total o par
 
 4. En el expediente académico del alumnado se hará constar que ha cursado el ciclo formativo de grado medio y superior en modalidad bilingüe.
 
-5. El profesorado que asuma la docencia de los módulos profesionales en oferta bilingüe deberá contar con alguno de los certificados habilitantes reseñados en la Orden de 25 de noviembre de 2022, por la que se actualizan los títulos y certificados establecidos en el Anexo I de la [Orden de 21 de septiembre de 2016](./O21_9_2016_reconocimiento_acreditacion_competencia_linguistica_mcerl_canarias.md), que regula el reconocimiento de la acreditación de la competencia lingüística conforme al Marco Común Europeo de Referencia para las Lenguas en la Comunidad Autónoma de Canarias, que demuestren la competencia lingüística correspondiente al nivel B2 o superior del marco.
+5. El profesorado que asuma la docencia de los módulos profesionales en oferta bilingüe deberá contar con alguno de los certificados habilitantes reseñados en la [Orden de 25 de noviembre de 2022](./O25_11_2022_actualizan_titulos_certificados_formacion_profesional_canarias.md), por la que se actualizan los títulos y certificados establecidos en el Anexo I de la [Orden de 21 de septiembre de 2016](./O21_9_2016_reconocimiento_acreditacion_competencia_linguistica_mcerl_canarias.md), que regula el reconocimiento de la acreditación de la competencia lingüística conforme al Marco Común Europeo de Referencia para las Lenguas en la Comunidad Autónoma de Canarias, que demuestren la competencia lingüística correspondiente al nivel B2 o superior del marco.
 
 #### Duodécima. Periodo de formación en empresa u organismo equiparado.
 
-La formación en empresa u organismo equiparado se regirá por lo dispuesto en los artículos 106 y 151 al 164 del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio y por la Resolución que dicte la DGFPERE para tal fin.
+La formación en empresa u organismo equiparado se regirá por lo dispuesto en los artículos 106 y 151 al 164 del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio y por la Resolución que dicte la DGFPERE para tal fin.
 
 #### Decimotercera. Evaluación, promoción, permanencia y titulación.
 
 1. Aspectos generales de la evaluación.
 
-**1.1.** La evaluación del alumnado de ciclos formativos de grado medio y superior responderá a lo dispuesto en los artículos 18 y 107 del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, y en aquellos aspectos que no contradiga con el Real Decreto citado, lo establecido en la Orden de 20 de octubre de 2000, por la que se regulan los procesos de evaluación de las enseñanzas de la Formación Profesional Específica en el ámbito de la Comunidad Autónoma de Canarias y la Orden de 3 de diciembre de 2003, por la que se modifica y amplía esta Orden, así como por lo dictado en esta Resolución.
+**1.1.** La evaluación del alumnado de ciclos formativos de grado medio y superior responderá a lo dispuesto en los artículos 18 y 107 del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, y en aquellos aspectos que no contradiga con el Real Decreto citado, lo establecido en la Orden de 20 de octubre de 2000, por la que se regulan los procesos de evaluación de las enseñanzas de la Formación Profesional Específica en el ámbito de la Comunidad Autónoma de Canarias y la Orden de 3 de diciembre de 2003, por la que se modifica y amplía esta Orden, así como por lo dictado en esta Resolución.
 
 **1.2.** La evaluación del proceso de aprendizaje de los alumnos y las alumnas que cursan estudios de Formación Profesional en cualquiera de sus grados medio y superior será continua, formativa e integradora y deberá articularse, según la metodología del centro, del siguiente modo:
 a) En el caso de trabajar con metodologías activas de aprendizaje, sin diferenciar los módulos profesionales, la programación de la oferta formativa del centro habrá de recoger claramente todos los resultados de aprendizaje sujetos a evaluación. En todo caso, la calificación y registro en los documentos oficiales de evaluación deberá adecuarse a los módulos profesionales y, en su caso, proyecto.
@@ -573,9 +463,9 @@ b) En el caso de trabajar por módulos profesionales y proyecto intermodular, la
 • Alumnado que ha adquirido las competencias necesarias para el desempeño de las funciones de nivel básico en Prevención de Riesgos Laborales.
 • Alumnado que no ha adquirido las competencias necesarias, que no podrá acceder a la formación en la empresa u organismo equiparado y deberá continuar su formación en el centro.
 
-**1.7.** En las situaciones excepcionales en las que los contenidos relacionados con la prevención de riesgos laborales no hayan sido superados, el alumnado continuará la formación en el centro educativo conforme a lo establecido en el [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, y en la resolución que regula la formación en empresa u organismo equiparado en la Comunidad Autónoma de Canarias que dicte la DGFPERE.
+**1.7.** En las situaciones excepcionales en las que los contenidos relacionados con la prevención de riesgos laborales no hayan sido superados, el alumnado continuará la formación en el centro educativo conforme a lo establecido en el [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, y en la resolución que regula la formación en empresa u organismo equiparado en la Comunidad Autónoma de Canarias que dicte la DGFPERE.
 
-2. Calificación. La expresión de la calificación para cada módulo profesional responderá a lo establecido en el artículo 18.8 del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, y será, consecuentemente, numérica entre 1 y 10, sin decimales.
+2. Calificación. La expresión de la calificación para cada módulo profesional responderá a lo establecido en el artículo 18.8 del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, y será, consecuentemente, numérica entre 1 y 10, sin decimales.
 
 3. Promoción a segundo curso.
 
@@ -612,7 +502,7 @@ b) En el caso de trabajar por módulos profesionales y proyecto intermodular, la
 
 1. De acuerdo con el calendario establecido en el artículo 11 l.
 
-Real Decreto 278/2023, de 11 de abril, por el que se establece el calendario de implantación del Sistema de Formación Profesional, establecido por la [Ley Orgánica 3/2022](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de ordenación e integración de la Formación Profesional, en el curso 2024-2025 se completará la implantación del primer curso de todos los ciclos formativos. Durante dicho curso académico, para el
+Real Decreto 278/2023, de 11 de abril, por el que se establece el calendario de implantación del Sistema de Formación Profesional, establecido por la [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de ordenación e integración de la Formación Profesional, en el curso 2024-2025 se completará la implantación del primer curso de todos los ciclos formativos. Durante dicho curso académico, para el
 segundo curso permanecerá vigente la ordenación de los ciclos formativos de grado medio y superior previa a la entrada en vigor de la presente Resolución.
 
 2. En el curso académico 2024-2025, el alumnado matriculado en segundo curso con módulos pendientes de primero que tenga pendiente de superación los módulos de Formación y Orientación Laboral, Empresa e Iniciativa Emprendedora y/o Inglés, código 0156, en ciclos de grado medio; código 0179, en ciclos de grado superior; y Lengua extranjera (Inglés) en ciclos de grado superior, recibirá los planes de refuerzo que establezca el equipo docente y deberá superar las evaluaciones correspondientes a dicho(s) módulo(s), de acuerdo con el currículo que tuvieran en el plan de estudios a extinguir.
@@ -620,7 +510,7 @@ segundo curso permanecerá vigente la ordenación de los ciclos formativos de gr
 3. Quienes en el curso académico 2024-2025 estén repitiendo el primer curso, serán adaptados a la nueva ordenación académica. A estos efectos, si se tuviera superados los módulos de Formación y orientación laboral y/o Empresa e Iniciativa Emprendedora se considerarán superados Itinerario personal para la empleabilidad I y II, respectivamente; de igual forma, si se hubiera obtenido una evaluación positiva en los antiguos módulos de Inglés [código 0156, en ciclos de grado medio; código 0179, en ciclos de grado superior; y Lengua extranjera (Inglés) en ciclos de grado superior], se considerará superado el módulo de Inglés profesional (GM) y (GS) respectivamente. En estos casos, se trasladará la calificación obtenida a los nuevos módulos.
 
 4. Quienes, únicamente durante el curso 2025-2026, se encuentren repitiendo segundo curso y tengan pendiente de superación alguno de los módulos profesionales del sistema que se extingue y que no contaran con la misma codificación en la nueva ordenación, deberán superar las evaluaciones correspondientes a los planes de refuerzo del módulo profesional correspondiente al currículo del sistema a extinguir. Excepcionalmente, podrán cursar los siguientes nuevos módulos profesionales como equivalentes, de acuerdo con la tabla que figura a continuación. En tal caso, deberán estar matriculados en los módulos antiguos y la calificación obtenida se consignará en el expediente académico del alumnado y en los documentos oficiales de evaluación con la denominación y codificación del plan de estudios a extinguir:
-Ordenación de acuerdo con [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio Ordenación de acuerdo con Real Decreto 1147/2011, de 29 de julio
+Ordenación de acuerdo con [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio Ordenación de acuerdo con Real Decreto 1147/2011, de 29 de julio
 
 1079. Itinerario personal para la empleabilidad I Formación y orientación laboral
 
@@ -662,13 +552,13 @@ Las presentes instrucciones tienen por objeto la implantación y desarrollo de l
 
 1. Todos los ciclos formativos de grado básico incluyen en su plan de estudios el módulo profesional de Prevención y salud laboral en el primer curso. El currículo del módulo se recoge en el Decreto 9/2023, de 26 de enero, y es común para todos los ciclos formativos de grado básico, sin perjuicio de la obligatoriedad del profesorado que lo imparta de adaptarlo al sector productivo concreto en el que se incardine la especialidad del ciclo.
 
-2. En cumplimiento de lo establecido en el apartado 3 del artículo 88, del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, antes de iniciar el periodo de formación en empresa u organismo equiparado, el alumnado deberá haber adquirido las competencias y los contenidos relativos a riesgos específicos y las medidas de prevención en las actividades profesionales correspondientes al perfil profesional de cada ciclo formativo de grado básico. Para ello, el profesorado del módulo de Prevención y salud laboral, en colaboración con el resto del equipo docente, deberá programar las actividades de enseñanza y aprendizaje, así como los sistemas de evaluación que garanticen dichas competencias.
+2. En cumplimiento de lo establecido en el apartado 3 del artículo 88, del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, antes de iniciar el periodo de formación en empresa u organismo equiparado, el alumnado deberá haber adquirido las competencias y los contenidos relativos a riesgos específicos y las medidas de prevención en las actividades profesionales correspondientes al perfil profesional de cada ciclo formativo de grado básico. Para ello, el profesorado del módulo de Prevención y salud laboral, en colaboración con el resto del equipo docente, deberá programar las actividades de enseñanza y aprendizaje, así como los sistemas de evaluación que garanticen dichas competencias.
 
 3. La impartición del módulo profesional de Prevención y salud laboral se atribuye al profesorado de la especialidad de Formación y Orientación Laboral.
 
 #### Cuarta. Módulo de Itinerario personal para la empleabilidad.
 
-1. Todos los ciclos formativos de grado básico incluyen en su plan de estudios el módulo profesional de Itinerario personal para la empleabilidad en el segundo curso. El currículo del módulo se recoge en el Anexo III del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, y es común para todos los ciclos formativos de grado básico, sin perjuicio de la obligatoriedad del profesorado que lo imparta de adaptarlo al sector productivo concreto en el que se incardine la especialidad del ciclo.
+1. Todos los ciclos formativos de grado básico incluyen en su plan de estudios el módulo profesional de Itinerario personal para la empleabilidad en el segundo curso. El currículo del módulo se recoge en el Anexo III del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, y es común para todos los ciclos formativos de grado básico, sin perjuicio de la obligatoriedad del profesorado que lo imparta de adaptarlo al sector productivo concreto en el que se incardine la especialidad del ciclo.
 
 2. La impartición del módulo profesional de Itinerario personal para la empleabilidad se atribuye al profesorado de la especialidad de Formación y Orientación Laboral.
 
@@ -701,15 +591,15 @@ octavo del [Real Decreto 498/2024](../../../estatal/03_ordenacion_curricular_y_e
 
 #### Séptima. Periodo de formación en empresa u organismo equiparado.
 
-La formación en empresa u organismo equiparado se regirá por lo dispuesto en los artículos 88 y 151 al 164 del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, y por la Resolución que dicte la DGFPERE para tal fin.
+La formación en empresa u organismo equiparado se regirá por lo dispuesto en los artículos 88 y 151 al 164 del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, y por la Resolución que dicte la DGFPERE para tal fin.
 
 #### Octava. Evaluación.
 
-1. La evaluación del alumnado de ciclos formativos de grado básico responderá, con carácter general, a lo establecido en los artículo 18 y 93. del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, y en el artículo 12 del Decreto 9/2023, de 26 de enero, por el que se regula y establece el currículo de veintitrés ciclos formativos de grado básico en el ámbito de la Comunidad Autónoma de Canarias.
+1. La evaluación del alumnado de ciclos formativos de grado básico responderá, con carácter general, a lo establecido en los artículo 18 y 93. del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, y en el artículo 12 del Decreto 9/2023, de 26 de enero, por el que se regula y establece el currículo de veintitrés ciclos formativos de grado básico en el ámbito de la Comunidad Autónoma de Canarias.
 
 2. Las sesiones de evaluación, los criterios de promoción a 2.º curso y las normas de calificación de los ciclos formativos de grado básico, se regularán por lo establecido en la Resolución de la DGFPERE de 6 de marzo de 2024, por la que se dictan instrucciones transitorias para regular la evaluación, promoción y titulación del alumnado de los ciclos formativos de grado básico en la Comunidad Autónoma de Canarias, con las salvedades, en cuanto a calificación, expresadas en los párrafos siguientes.
 
-3. Para los ciclos formativos de Grado Básico con las modificaciones derivadas de la aplicación del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio:
+3. Para los ciclos formativos de Grado Básico con las modificaciones derivadas de la aplicación del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio:
 
 • La calificación de los módulos profesionales, continuará siendo numérica del 1 al 10 sin decimales, considerándose superado un módulo cuando se obtenga una calificación igual o superior a cinco.
 • Los resultados de la evaluación de los ámbitos de Comunicación y ciencias sociales y Ciencias aplicadas se expresarán en los términos "Insuficiente (IN)", para las calificaciones negativas; "Suficiente (SU)", "Bien (BI)", "Notable (NT)", o "Sobresaliente (SB)" para las calificaciones positivas. El procedimiento para determinar la calificación correspondiente continuará siendo la media ponderada de las materias que lo conforman. Esta media ponderada se obtiene considerando la proporción de la carga horaria de cada materia respecto a la carga horaria total del ámbito.
@@ -729,7 +619,7 @@ título de Técnico Básico en la especialidad correspondiente.
 
 1. De acuerdo con el calendario establecido en el artículo 11 l.
 
-Real Decreto 278/2023, de 11 de abril, por el que se establece el calendario de implantación del Sistema de Formación Profesional establecido por la [Ley Orgánica 3/2022](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de ordenación e integración de la Formación Profesional, en el curso 2024-2025 se completará la implantación del primer curso de todos los ciclos formativos. Durante dicho curso académico, para el segundo curso permanecerá vigente la ordenación de los ciclos formativos de grado básico previa a la entrada en vigor de la presente Resolución.
+Real Decreto 278/2023, de 11 de abril, por el que se establece el calendario de implantación del Sistema de Formación Profesional establecido por la [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de ordenación e integración de la Formación Profesional, en el curso 2024-2025 se completará la implantación del primer curso de todos los ciclos formativos. Durante dicho curso académico, para el segundo curso permanecerá vigente la ordenación de los ciclos formativos de grado básico previa a la entrada en vigor de la presente Resolución.
 
 2. Durante el curso académico 2024-2025, el alumnado que haya promocionado al
 segundo curso sin haber superado los ámbitos comunes (Comunicación y ciencias sociales y Ciencias aplicadas) o algún módulo profesional de primero, deberá seguir los planes de refuerzo que establezca el equipo docente y superar las evaluaciones correspondientes, conforme al currículo del plan de estudios a extinguir.
@@ -744,11 +634,11 @@ Cuando el alumnado no promocione deberá matricularse y cursar, nuevamente, todo
 
 #### Undécima. Certificados Profesionales de Grado C.
 
-Una vez establecida la normativa básica que desarrolle los Grados A, B y C del Sistema de Formación Profesional y su relación con los Grados D de las diferentes familias profesionales en el sistema educativo, en aplicación de lo establecido en el [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), la DGFPERE dictará resolución respecto a esta materia que será complementaria a las instrucciones desarrolladas en este anexo.
+Una vez establecida la normativa básica que desarrolle los Grados A, B y C del Sistema de Formación Profesional y su relación con los Grados D de las diferentes familias profesionales en el sistema educativo, en aplicación de lo establecido en el [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), la DGFPERE dictará resolución respecto a esta materia que será complementaria a las instrucciones desarrolladas en este anexo.
 
 #### Duodécima. Certificación de la formación de nivel básico en prevención de riesgos laborales.
 
-1. La superación del módulo de Prevención y Salud Laboral de un ciclo formativo derivado de la [Ley Orgánica 3/2022](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de ordenación e integración de la Formación Profesional dará derecho al alumnado a solicitar la certificación para el desempeño de las funciones de nivel básico en materia prevención de riesgos laborales, conforme al desarrollo del currículo autonómico en esta materia.
+1. La superación del módulo de Prevención y Salud Laboral de un ciclo formativo derivado de la [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de ordenación e integración de la Formación Profesional dará derecho al alumnado a solicitar la certificación para el desempeño de las funciones de nivel básico en materia prevención de riesgos laborales, conforme al desarrollo del currículo autonómico en esta materia.
 
 2. El centro en el que el alumnado haya superado el módulo profesional de Prevención y salud laboral, y en todo caso antes de su incorporación a la formación de empresa u organismo equiparado emitirá, previa solicitud de la persona interesada, la certificación de la formación en nivel básico de prevención de riesgos laborales de acuerdo con el modelo que se determina en el Anexo IX.
 
@@ -772,13 +662,13 @@ Las presentes instrucciones tienen por objeto la implantación y desarrollo de l
 
 #### Tercera. Periodo de formación en empresa u organismo equiparado.
 
-Los cursos de especialización cuyos currículos así lo tengan recogido, incorporarán un periodo de formación en empresa u organismo equiparado que se regirá por lo dispuesto en los artículos 151 al 164 del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, y por la Resolución que la DGFPERE dicte para tal fin.
+Los cursos de especialización cuyos currículos así lo tengan recogido, incorporarán un periodo de formación en empresa u organismo equiparado que se regirá por lo dispuesto en los artículos 151 al 164 del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, y por la Resolución que la DGFPERE dicte para tal fin.
 
 #### Cuarta. Evaluación, permanencia y titulación.
 
 1. Aspectos generales de la evaluación.
 
-**1.1.** La evaluación del alumnado de los cursos de especialización responderá a lo dispuesto en los artículos 18 y 123 del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio.
+**1.1.** La evaluación del alumnado de los cursos de especialización responderá a lo dispuesto en los artículos 18 y 123 del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio.
 
 **1.2.** En caso de no haber superado algún resultado de aprendizaje, el profesorado pondrá en marcha las medidas de refuerzo necesarias para resolver la carencia mostrada desde el momento en el que sea necesario. Este documento se revisará en la siguiente sesión de evaluación a fin de valorar la evolución realizada e introducir las propuestas de mejora que se estimen convenientes.
 
@@ -800,9 +690,9 @@ c) **Evaluación Final Extraordinaria.** Se realizará en junio, en las fechas d
 
 3. Calificación.
 
-**3.1.** La expresión de la calificación para cada módulo profesional responderá a lo establecido en el artículo 18.8 del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, y será, consecuentemente, numérica entre 1 y 10, sin decimales.
+**3.1.** La expresión de la calificación para cada módulo profesional responderá a lo establecido en el artículo 18.8 del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, y será, consecuentemente, numérica entre 1 y 10, sin decimales.
 
-**3.2.** La nota final del curso de especialización será la media aritmética de los módulos expresada con dos decimales, conforme a lo dispuesto en el artículo 124.2 del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio.
+**3.2.** La nota final del curso de especialización será la media aritmética de los módulos expresada con dos decimales, conforme a lo dispuesto en el artículo 124.2 del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio.
 
 4. Convocatorias y permanencia.
 
@@ -826,7 +716,7 @@ c) **Evaluación Final Extraordinaria.** Se realizará en junio, en las fechas d
 
 ORIENTACIONES REFERIDAS A LA ADAPTACIÓN DEL CURRÍCULO AL ENTORNO SOCIO-PRODUCTIVO DE CANARIAS Y LA METODOLOGÍA EN LAS OFERTAS DE FORMACIÓN PROFESIONAL DE GRADO D. Adaptación al entorno socio-productivo de Canarias.
 
-1. El currículo de los ciclos formativos que a partir del curso 2024-2025 se implanten bajo el amparo del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), se desarrollarán en los centros educativos de la Comunidad Autónoma de Canarias considerando la realidad socioeconómica y las características geográficas, socio-productivas y laborales propias del archipiélago canario.
+1. El currículo de los ciclos formativos que a partir del curso 2024-2025 se implanten bajo el amparo del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), se desarrollarán en los centros educativos de la Comunidad Autónoma de Canarias considerando la realidad socioeconómica y las características geográficas, socio-productivas y laborales propias del archipiélago canario.
 
 2. Los centros educativos que impartan formación profesional dispondrán de autonomía pedagógica, organizativa y de gestión suficiente para el desarrollo de las enseñanzas y su adaptación a las características del entorno socioeconómico, cultural y profesional de Canarias; así mismo, los centros deberán incluir ofertas formativas de los grados B y/o C del sistema de Formación Profesional, en los términos que establezca la DGFPERE.
 
@@ -1232,9 +1122,9 @@ c. Documentación: recogida, elaboración y archivo. Total horas: 5. V . Primero
 ## Anexo IX
 
 D./Dña. ______________________________________________________________ Secretario/Secretaria del centro _________________________________________________código ________________________ Localidad_______________________________provincia de ________________________________que imparte el Ciclo Formativo de Grado Básico (1)_________________________________________, regulado por el Real Decreto (2)_______________________________________________ y desarrollado por el Decreto 9/2023, de 26 de enero, por el que se regula y establece el currículo de veintitrés Ciclos Formativos de Grado Básico en el ámbito de la Comunidad Autónoma de Canarias. CERTIFICA:
-Que el/la alumno/alumna D/Dña. _______________________________________________________ con documento de identidad nº _________________, ha cursado con aprovechamiento la formación en prevención de riesgos laborales del título de (1) ____ ___________________________________ que le capacita para el desempeño de las FUNCIONES DE NIVEL BÁSICO EN PREVENCIÓN DE RIESGOS LABORALES, acorde a lo establecido en el artículo 35 l [Real.
+Que el/la alumno/alumna D/Dña. _______________________________________________________ con documento de identidad nº _________________, ha cursado con aprovechamiento la formación en prevención de riesgos laborales del título de (1) ____ ___________________________________ que le capacita para el desempeño de las FUNCIONES DE NIVEL BÁSICO EN PREVENCIÓN DE RIESGOS LABORALES, acorde a lo establecido en el artículo 35 l Real.
 
-Decreto 39/1997](../../../estatal/02_gestion_y_administracion_centros/RD39_1997_aprueba_reglamento_servicios_prevencion.md), de 17 de enero, por el que se aprueba el Reglamento de los Servicios de Prevención, con la duración y contenidos que se especifican en el reverso de la presente certificación. Y , para que conste y surta los efectos oportunos, expido el presente certificado en ______________________________, a _______ de ______________ de ____________________ Vº. Bº Director/Directora: Secretario/Secretaria:
+Decreto 39/1997, de 17 de enero, por el que se aprueba el Reglamento de los Servicios de Prevención, con la duración y contenidos que se especifican en el reverso de la presente certificación. Y , para que conste y surta los efectos oportunos, expido el presente certificado en ______________________________, a _______ de ______________ de ____________________ Vº. Bº Director/Directora: Secretario/Secretaria:
 Fdo: Fdo:
 (1) Especificar el título correspondiente, Técnico Básico en
 (2) Real Decreto por el que se establece el currículo
@@ -1262,104 +1152,95 @@ d. Respiración artificial.
 
 ### Relaciones Directas
 
-- **Desarrolla**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
-- **Fundamentado en**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
-- **Fundamentado en**: [**Resolucion BOC 48**](./R26_3_2019_determina_acceso_distintos_cursos_ensenanzas_idiomas.md)
-- **Fundamentado en**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2020-17274**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1085_2020_establecen_convalidaciones_modulos_profesionales_titulos_formacion.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**BOE-A-2021-979**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1085_2020_correccion_errores_real_decreto_establecen_convalidaciones.md)
-- **Fundamentado en**: [**BOE-A-2024-10683**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD498_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
-- **Fundamentado en**: [**BOE-A-2024-10684**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD499_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
-- **Fundamentado en**: [**BOE-A-2024-10685**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD500_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
-- **Fundamentado en**: [**RD39_1997 Reglamento de los Servicios de Prevencion**](../../../estatal/02_gestion_y_administracion_centros/RD39_1997_aprueba_reglamento_servicios_prevencion.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamento de**: [**Resolucion BOC 28**](./R17_4_2026_corrige_error_resolucion_amplian_resolucion_dicta.md)
-- **Fundamento de**: [**Resolucion BOC 32**](./R25_2_2026_niveles_ciclos_formativos_grado_medio_ciclos.md)
-- **Fundamento de**: [**Resolucion BOC 33**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados.md)
-- **Fundamento de**: [**Resolucion BOC 34**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_2.md)
-- **Fundamento de**: [**Resolucion BOC 35**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_3.md)
-- **Fundamento de**: [**Resolucion BOC 36**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_4.md)
-- **Fundamento de**: [**Resolucion BOC 37**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_5.md)
-- **Fundamento de**: [**Resolucion BOC 38**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_6.md)
-- **Fundamento de**: [**Resolucion BOC 39**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_7.md)
-- **Fundamento de**: [**Resolucion BOC 42**](./R26_11_2025_dictan_instrucciones_implantacion_desarrollo_oferta_dobles.md)
-- **Fundamento de**: [**Resolucion BOC 46**](./R9_6_2025_dictan_instrucciones_respecto_proceso_evaluacion_ciclos.md)
-- **Fundamento de**: [**Resolucion BOC 41**](./R26_3_2026_amplian_resolucion_dicta_instrucciones_orientaciones_implantacion.md)
+- **Desarrolla**: **LO3_2022 Ley de Ordenacion e Integracion de la FP**
+- **Desarrolla**: **RD659_2023 Ordenacion General de la Formacion Profesional**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **LO1_2018 Estatuto de Autonomia de Canarias**
+- **Fundamentado en**: **Resolucion BOC 134**
+- **Fundamentado en**: **Resolucion BOC 48**
+- **Fundamentado en**: **Resolucion BOC 25**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2020-17274**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **BOE-A-2021-979**
+- **Fundamentado en**: **BOE-A-2024-10683**
+- **Fundamentado en**: **BOE-A-2024-10684**
+- **Fundamentado en**: **BOE-A-2024-10685**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**
+- **Fundamentado en**: **RD39_1997 Reglamento de los Servicios de Prevencion**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamento de**: **Resolucion BOC 28**
+- **Fundamento de**: **Resolucion BOC 32**
+- **Fundamento de**: **Resolucion BOC 33**
+- **Fundamento de**: **Resolucion BOC 34**
+- **Fundamento de**: **Resolucion BOC 35**
+- **Fundamento de**: **Resolucion BOC 36**
+- **Fundamento de**: **Resolucion BOC 37**
+- **Fundamento de**: **Resolucion BOC 38**
+- **Fundamento de**: **Resolucion BOC 39**
+- **Fundamento de**: **Resolucion BOC 42**
+- **Fundamento de**: **Resolucion BOC 46**
+- **Fundamento de**: **Resolucion BOC 41**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
-- [**Resolucion BOC 48**](./R26_3_2019_determina_acceso_distintos_cursos_ensenanzas_idiomas.md)
-- [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
-- [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
-- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**RD39_1997 Reglamento de los Servicios de Prevencion**](../../../estatal/02_gestion_y_administracion_centros/RD39_1997_aprueba_reglamento_servicios_prevencion.md)
-- [**BOE-A-2020-17274**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1085_2020_establecen_convalidaciones_modulos_profesionales_titulos_formacion.md)
-- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2021-979**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1085_2020_correccion_errores_real_decreto_establecen_convalidaciones.md)
-- [**BOE-A-2024-10683**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD498_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
-- [**BOE-A-2024-10684**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD499_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
-- [**BOE-A-2024-10685**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD500_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
-- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
-- [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
-- [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **LO1_2018 Estatuto de Autonomia de Canarias**
+- **Resolucion BOC 48**
+- **Resolucion BOC 25**
+- **Resolucion BOC 134**
+- **LO2_2006 Ley Organica de Educacion**
+- **RD39_1997 Reglamento de los Servicios de Prevencion**
+- **BOE-A-2020-17274**
+- **BOE-A-2021-20113**
+- **BOE-A-2021-979**
+- **BOE-A-2024-10683**
+- **BOE-A-2024-10684**
+- **BOE-A-2024-10685**
+- **LO3_2022 Ley de Ordenacion e Integracion de la FP**
+- **RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**
+- **RD659_2023 Ordenacion General de la Formacion Profesional**
+- **BOE-A-2010-12201**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 11)
-- **Desarrolla**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md) (Art. 11)
-- **Desarrolla**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md) (Art. 11)
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 11)
-- **Desarrolla**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 51, Art. 52, Art. 7, Art. 6, Art. 20)
-- **Desarrolla**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md) (Art. 51, Art. 52, Art. 7, Art. 6, Art. 20)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 51, Art. 52, Art. 7, Art. 6, Art. 20)
-- **Desarrolla**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md) (Art. 51, Art. 52, Art. 7, Art. 6, Art. 20)
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 51, Art. 52, Art. 7, Art. 6, Art. 20)
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 51, Art. 52, Art. 7, Art. 6, Art. 20)
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 51, Art. 52, Art. 7, Art. 6, Art. 20)
+### Relaciones Directas
+- **Desarrolla**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- **Desarrolla**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
+- **Desarrolla**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
 - **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Desarrolla**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- **Desarrolla**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 18, Art. 93, Art. 12)
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 18, Art. 93, Art. 12)
-- **Modifica**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md) (Título III, Art. 133, Art. 33, Art. 39, Art. 40, Art. 42, Art. 11)
-- **Modifica**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md) (Título III, Art. 133, Art. 33, Art. 39, Art. 40, Art. 42, Art. 11)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título III, Art. 133, Art. 33, Art. 39, Art. 40, Art. 42, Art. 11)
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título III, Art. 133, Art. 33, Art. 39, Art. 40, Art. 42, Art. 11)
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título III, Art. 133, Art. 33, Art. 39, Art. 40, Art. 42, Art. 11)
-- **Modifica**: [**BOE-A-2024-10684**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD499_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
-- **Modifica**: [**BOE-A-2024-10685**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD500_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
+- **Cita**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
+- **Cita**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- **Cita**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Cita**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- **Cita**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- **Cita**: [**BOE-A-2021-979**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1085_2020_correccion_errores_real_decreto_establecen_convalidaciones.md)
+- **Cita**: [**BOE-A-2020-17274**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1085_2020_establecen_convalidaciones_modulos_profesionales_titulos_formacion.md)
+- **Cita**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
+- **Cita**: [**RD39_1997 Reglamento de los Servicios de Prevencion**](../../../estatal/02_gestion_y_administracion_centros/RD39_1997_aprueba_reglamento_servicios_prevencion.md)
+- **Modifica**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Modifica**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
 - **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Modifica**: [**BOE-A-2024-10684**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD499_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
+- **Modifica**: [**BOE-A-2024-10685**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD500_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
 - **Modifica**: [**BOE-A-2021-979**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1085_2020_correccion_errores_real_decreto_establecen_convalidaciones.md)
 - **Modifica**: [**BOE-A-2020-17274**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1085_2020_establecen_convalidaciones_modulos_profesionales_titulos_formacion.md)
-- **Modifica**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 18, Art. 107)
-- **Modifica**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 18, Art. 107)
-- **Modifica**: [**BOE-A-2024-10683**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD498_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
 - **Modifica**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
 - **Modifica**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- **Fundamentado en**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 18)
-- **Fundamentado en**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 18)
-- **Fundamentado en**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 88)
-- **Fundamentado en**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 88)
+- **Modifica**: [**BOE-A-2024-10683**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD498_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
+- **Fundamentado en**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- **Fundamentado en**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
 - **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - **Fundamentado en**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
@@ -1388,23 +1269,42 @@ d. Respiración artificial.
 - **Fundamento de**: [**Resolucion BOC 42**](./R26_11_2025_dictan_instrucciones_implantacion_desarrollo_oferta_dobles.md)
 - **Fundamento de**: [**Resolucion BOC 46**](./R9_6_2025_dictan_instrucciones_respecto_proceso_evaluacion_ciclos.md)
 - **Fundamento de**: [**Resolucion BOC 41**](./R26_3_2026_amplian_resolucion_dicta_instrucciones_orientaciones_implantacion.md)
-- **Cita a**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md) (Art. 10, D. Transitoria quinta)
-- **Cita a**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md) (Art. 10, D. Transitoria quinta)
-- **Cita a**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md) (Art. 40)
-- **Cita a**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md) (Art. 40)
-- **Cita a**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
-- **Cita a**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
-- **Cita a**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- **Cita a**: [**BOE-A-2021-979**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1085_2020_correccion_errores_real_decreto_establecen_convalidaciones.md)
-- **Cita a**: [**BOE-A-2020-17274**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1085_2020_establecen_convalidaciones_modulos_profesionales_titulos_formacion.md)
-- **Cita a**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 151, Art. 152, Art. 153, Art. 154, Art. 155, Art. 156, Art. 157, Art. 158, Art. 159, Art. 160, Art. 161, Art. 162, Art. 163, Art. 164)
-- **Cita a**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 151, Art. 152, Art. 153, Art. 154, Art. 155, Art. 156, Art. 157, Art. 158, Art. 159, Art. 160, Art. 161, Art. 162, Art. 163, Art. 164)
-- **Cita a**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
-- **Cita a**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
-- **Cita a**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md) (Art. 25)
-- **Cita a**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 18, Art. 123)
-- **Cita a**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 18, Art. 123)
-- **Cita a**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 124)
-- **Cita a**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 124)
-- **Cita a**: `norm-es-c-1978`
-- **Cita a**: [**RD39_1997 Reglamento de los Servicios de Prevencion**](../../../estatal/02_gestion_y_administracion_centros/RD39_1997_aprueba_reglamento_servicios_prevencion.md)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Articulos**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- **Articulos**: [**Resolucion BOC 48**](./R26_3_2019_determina_acceso_distintos_cursos_ensenanzas_idiomas.md)
+- **Articulos**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- **Articulos**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**RD39_1997 Reglamento de los Servicios de Prevencion**](../../../estatal/02_gestion_y_administracion_centros/RD39_1997_aprueba_reglamento_servicios_prevencion.md)
+- **Articulos**: [**BOE-A-2020-17274**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1085_2020_establecen_convalidaciones_modulos_profesionales_titulos_formacion.md)
+- **Articulos**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2021-979**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1085_2020_correccion_errores_real_decreto_establecen_convalidaciones.md)
+- **Articulos**: [**BOE-A-2024-10683**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD498_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
+- **Articulos**: [**BOE-A-2024-10684**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD499_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
+- **Articulos**: [**BOE-A-2024-10685**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD500_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
+- **Articulos**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- **Articulos**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
+- **Articulos**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- **Articulos**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+
+### Fundamentos de Derecho
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- [**O21_9_2016 Reconocimiento Acreditacion Competencia Linguistica MCERL Canarias**](./O21_9_2016_reconocimiento_acreditacion_competencia_linguistica_mcerl_canarias.md)
+- [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
+- [**RD39_1997 Reglamento de los Servicios de Prevencion**](../../../estatal/02_gestion_y_administracion_centros/RD39_1997_aprueba_reglamento_servicios_prevencion.md)
+- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2021-979**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1085_2020_correccion_errores_real_decreto_establecen_convalidaciones.md)
+- [**BOE-A-2020-17274**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1085_2020_establecen_convalidaciones_modulos_profesionales_titulos_formacion.md)
+- [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
+- [**BOE-A-2024-10683**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD498_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
+- [**BOE-A-2024-10684**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD499_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
+- [**BOE-A-2024-10685**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD500_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
+- [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**O25/11/2022**](./O25_11_2022_actualizan_titulos_certificados_formacion_profesional_canarias.md)
+

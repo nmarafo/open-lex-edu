@@ -35,150 +35,16 @@ relaciones:
   - norma_id: norm-es-2010-12201
     articulos_destino:
     - Art. 64
-  - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-2002-12018
-  - norma_id: norm-es-2021-20113
-  - norma_id: norm-es-2010-12201
-  - norma_id: norm-es-lo-2-2006
-    articulos_destino:
-    - Art. 6
-  - norma_id: norm-es-2021-20113
-    articulos_destino:
-    - Art. 6
-  - norma_id: norm-es-2010-12201
-    articulos_destino:
-    - Art. 6
   cita:
   - norma_id: norm-es-2007-19326
     articulos_destino:
     - Art. 4
-  - norma_id: norm-es-2007-19326
-    capitulo_origen: Capítulo V. Acceso a cada uno de los ciclos.
-    articulos_origen:
-    - Art. 20
-    articulos_destino:
-    - Art. 31
-  - norma_id: norm-es-2007-19326
-    capitulo_origen: Capítulo V. Acceso a cada uno de los ciclos.
-    articulos_origen:
-    - Art. 24
-    disposiciones_destino:
-    - D. Adicional tercera
-  - norma_id: norm-es-2007-19326
-    capitulo_origen: Capítulo V. Acceso a cada uno de los ciclos.
-    articulos_origen:
-    - Art. 26
-    disposiciones_destino:
-    - D. Adicional tercera
-  - norma_id: norm-es-2007-19326
-    capitulo_origen: Capítulo VII. Vinculación a otros estudios.
-    articulos_origen:
-    - Art. 32
-    disposiciones_destino:
-    - D. Transitoria primera
   - norma_id: norm-es-2002-4371
     capitulo_origen: Capítulo VII. Vinculación a otros estudios.
     articulos_origen:
     - Art. 32
     disposiciones_destino:
-    - D. Transitoria primera
-  - norma_id: norm-es-2007-19326
-    capitulo_origen: Capítulo VII. Vinculación a otros estudios.
-    articulos_origen:
-    - D. Adicional tercera. Clave identificativa de los certificados de superación
-      del ciclo inicial.
-    articulos_destino:
-    - Art. 15
-  - norma_id: norm-es-2002-4371
-    capitulo_origen: Capítulo VII. Vinculación a otros estudios.
-    articulos_origen:
-    - D. Adicional tercera. Clave identificativa de los certificados de superación
-      del ciclo inicial.
-  - norma_id: norm-es-2007-19326
-    capitulo_origen: Capítulo VII. Vinculación a otros estudios.
-    articulos_origen:
-    - D. Transitoria primera. Extinción de la formación del período transitorio en
-      Salvamento y Socorrismo en las modalidades o especialidades reguladas en el
-      presente real decreto.
-    disposiciones_destino:
-    - D. Transitoria primera
-    - D. Final segunda
-  - norma_id: norm-es-2007-19326
-    capitulo_origen: Capítulo VII. Vinculación a otros estudios.
-    articulos_origen:
-    - D. Transitoria segunda. Reconocimiento de las formaciones deportivas y plazo
-      para solicitar la homologación, convalidación y equivalencia de las formaciones
-      a las que se refieren la disposición adicional quinta y la disposición transitoria
-      primera del [Real Decreto 1363/2007](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md),
-      de 24 de octubre, y la disposición transitoria primera del [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md),
-      de 19 de diciembre, en la modalidad de salvamento y socorrismo.
-    disposiciones_destino:
-    - D. Transitoria segunda
-    - D. Adicional quinta
-    - D. Transitoria primera
-  - norma_id: norm-es-2002-4371
-    capitulo_origen: Capítulo VII. Vinculación a otros estudios.
-    articulos_origen:
-    - D. Transitoria segunda. Reconocimiento de las formaciones deportivas y plazo
-      para solicitar la homologación, convalidación y equivalencia de las formaciones
-      a las que se refieren la disposición adicional quinta y la disposición transitoria
-      primera del [Real Decreto 1363/2007](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md),
-      de 24 de octubre, y la disposición transitoria primera del [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md),
-      de 19 de diciembre, en la modalidad de salvamento y socorrismo.
-    disposiciones_destino:
-    - D. Transitoria segunda
-    - D. Adicional quinta
-    - D. Transitoria primera
-  - norma_id: norm-es-2007-19326
-    capitulo_origen: Capítulo VII. Vinculación a otros estudios.
-    articulos_origen:
-    - D. Transitoria segunda. Reconocimiento de las formaciones deportivas y plazo
-      para solicitar la homologación, convalidación y equivalencia de las formaciones
-      a las que se refieren la disposición adicional quinta y la disposición transitoria
-      primera del [Real Decreto 1363/2007](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md),
-      de 24 de octubre, y la disposición transitoria primera del [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md),
-      de 19 de diciembre, en la modalidad de salvamento y socorrismo.
-    disposiciones_destino:
-    - D. Adicional quinta
-  - norma_id: norm-es-2007-19326
-    capitulo_origen: Capítulo VII. Vinculación a otros estudios.
-    articulos_origen:
-    - D. Transitoria segunda. Reconocimiento de las formaciones deportivas y plazo
-      para solicitar la homologación, convalidación y equivalencia de las formaciones
-      a las que se refieren la disposición adicional quinta y la disposición transitoria
-      primera del [Real Decreto 1363/2007](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md),
-      de 24 de octubre, y la disposición transitoria primera del [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md),
-      de 19 de diciembre, en la modalidad de salvamento y socorrismo.
-    disposiciones_destino:
-    - D. Transitoria primera
-  - norma_id: norm-es-2002-4371
-    capitulo_origen: Capítulo VII. Vinculación a otros estudios.
-    articulos_origen:
-    - D. Transitoria segunda. Reconocimiento de las formaciones deportivas y plazo
-      para solicitar la homologación, convalidación y equivalencia de las formaciones
-      a las que se refieren la disposición adicional quinta y la disposición transitoria
-      primera del [Real Decreto 1363/2007](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md),
-      de 24 de octubre, y la disposición transitoria primera del [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md),
-      de 19 de diciembre, en la modalidad de salvamento y socorrismo.
-    disposiciones_destino:
-    - D. Transitoria primera
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo VII. Vinculación a otros estudios.
-    articulos_origen:
-    - D. Final cuarta. Entrada en vigor.
-  - norma_id: norm-es-2007-19326
-    capitulo_origen: Capítulo VII. Vinculación a otros estudios.
-    articulos_origen:
-    - D. Final cuarta. Entrada en vigor.
-    disposiciones_destino:
-    - D. Adicional quinta
-    - D. Transitoria primera
-  - norma_id: norm-es-2002-4371
-    capitulo_origen: Capítulo VII. Vinculación a otros estudios.
-    articulos_origen:
-    - D. Final cuarta. Entrada en vigor.
-    disposiciones_destino:
-    - D. Adicional quinta
     - D. Transitoria primera
   desarrolla:
   - norma_id: norm-es-2007-19326
@@ -196,13 +62,6 @@ relaciones:
     capitulo_origen: Capítulo VII. Vinculación a otros estudios.
     articulos_origen:
     - Art. 30
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo VII. Vinculación a otros estudios.
-    articulos_origen:
-    - D. Final primera. Título competencial.
-    articulos_destino:
-    - Art. 149
-    - Art. 27
   - norma_id: norm-es-2002-12018
   - norma_id: norm-es-2007-6115
   - norma_id: norm-es-2010-12201
@@ -211,8 +70,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-lo-2-2006
   articulos:
-  - norma_id: '1'
-  - norma_id: '2'
   - norma_id: norm-es-2001-7022
   - norma_id: norm-es-2002-12018
   - norma_id: norm-es-2002-4371
@@ -221,7 +78,6 @@ relaciones:
   - norma_id: norm-es-2010-12201
   - norma_id: norm-es-2007-6115
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2001-7022
 - norma_id: norm-es-2002-12018
@@ -239,11 +95,11 @@ La Ley 10/1990, de 15 de octubre, del Deporte, encomendó al Gobierno la regulac
 
 La [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, dispone en su artículo 64.6 que el Gobierno, previa consulta a las Comunidades Autónomas, establecerá las titulaciones correspondientes a los estudios de enseñanzas deportivas, los aspectos básicos del currículo y los requisitos mínimos de los centros.
 
-La [Ley Orgánica 5/2002](LO5_2002_cualificaciones_formacion_profesional.md), de 19 de junio, de las Cualificaciones y de la Formación Profesional, establece el Sistema Nacional de Cualificaciones y Formación Profesional como marco de las acciones formativas dirigidas a responder a las demandas del sector productivo. Algunas modalidades de las enseñanzas deportivas tienen características que permiten relacionarlas con el concepto genérico de formación profesional, sin que por ello se deba renunciar a su condición de oferta específica dirigida al sistema deportivo y diferenciada de la oferta que, dentro de la formación profesional del sistema educativo, realiza la familia profesional de Actividades Físicas y Deportivas para el resto del sector. Por ello, la citada [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) establece la posibilidad de que las enseñanzas deportivas se refieran al Catálogo Nacional de Cualificaciones Profesionales.
+La [Ley Orgánica 5/2002](./LO5_2002_cualificaciones_formacion_profesional.md), de 19 de junio, de las Cualificaciones y de la Formación Profesional, establece el Sistema Nacional de Cualificaciones y Formación Profesional como marco de las acciones formativas dirigidas a responder a las demandas del sector productivo. Algunas modalidades de las enseñanzas deportivas tienen características que permiten relacionarlas con el concepto genérico de formación profesional, sin que por ello se deba renunciar a su condición de oferta específica dirigida al sistema deportivo y diferenciada de la oferta que, dentro de la formación profesional del sistema educativo, realiza la familia profesional de Actividades Físicas y Deportivas para el resto del sector. Por ello, la citada [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) establece la posibilidad de que las enseñanzas deportivas se refieran al Catálogo Nacional de Cualificaciones Profesionales.
 
 Este marco normativo hace necesario que ahora el Gobierno, previa consulta a las comunidades autónomas, establezca cada uno de los títulos que formarán el Catálogo de las enseñanzas deportivas del sistema educativo, sus enseñanzas mínimas y aquellos otros aspectos de la ordenación académica que, sin perjuicio de las competencias atribuidas a las Administraciones educativas en esta materia, constituyan los aspectos básicos del currículo que aseguren una formación común y garanticen la validez de los títulos, en cumplimiento con lo dispuesto en el artículo 6.2 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
-El [Real Decreto 1363/2007](RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, ha establecido la ordenación general de las enseñanzas deportivas de régimen especial, y define en el artículo 4 la.
+El [Real Decreto 1363/2007](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, ha establecido la ordenación general de las enseñanzas deportivas de régimen especial, y define en el artículo 4 la.
 
 estructura de las enseñanzas deportivas.
 
@@ -559,9 +415,9 @@ Para iniciar los módulos de formación práctica de los ciclos inicial y final 
 
 #### Artículo 17. Determinación del currículo.
 
-Las Administraciones educativas establecerán los currículos correspondientes respetando, en todo caso, lo establecido en este real decreto y de acuerdo con lo dispuesto en el artículo 16 l [Real.
+Las Administraciones educativas establecerán los currículos correspondientes respetando, en todo caso, lo establecido en este real decreto y de acuerdo con lo dispuesto en el artículo 16 l Real.
 
-Decreto 1363/2007](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, por el que se establece la ordenación general de las enseñanzas deportivas de régimen especial.
+Decreto 1363/2007, de 24 de octubre, por el que se establece la ordenación general de las enseñanzas deportivas de régimen especial.
 
 #### Artículo 18. Espacios y equipamientos deportivos.
 
@@ -659,7 +515,7 @@ El título de Técnico Deportivo en Salvamento y Socorrismo permitirá el acceso
 
 #### Artículo 30. Convalidación de estas enseñanzas.
 
-1. El Ministerio de Educación establecerá las convalidaciones que proceda otorgar del bloque común de las enseñanzas reguladas en el presente real decreto, a aquellos que acrediten estudios o el título de Licenciado en Ciencias de la Actividad Física y el Deporte, regulado por el Real Decreto 1670/1993, de 24 de septiembre, de Diplomado en Educación Física y Licenciado en Educación Física, regulado por el Real Decreto 790/1981, de 24 de abril, de Maestro Especialista en Educación Física, regulado por el Real Decreto 1440/1991, de 30 de agosto, de Técnico Superior en Animación de Actividades Físicas y Deportivas, regulado por el Real Decreto 2048/1995, de 22 de diciembre, o el de Técnico en Conducción de Actividades Físico-Deportivas en el Medio Natural regulado por el Real Decreto 2049/1995, de 22 de diciembre, así como con las materias de bachillerato y los títulos establecidos al amparo del [Real Decreto 1913/1997](RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre.
+1. El Ministerio de Educación establecerá las convalidaciones que proceda otorgar del bloque común de las enseñanzas reguladas en el presente real decreto, a aquellos que acrediten estudios o el título de Licenciado en Ciencias de la Actividad Física y el Deporte, regulado por el Real Decreto 1670/1993, de 24 de septiembre, de Diplomado en Educación Física y Licenciado en Educación Física, regulado por el Real Decreto 790/1981, de 24 de abril, de Maestro Especialista en Educación Física, regulado por el Real Decreto 1440/1991, de 30 de agosto, de Técnico Superior en Animación de Actividades Físicas y Deportivas, regulado por el Real Decreto 2048/1995, de 22 de diciembre, o el de Técnico en Conducción de Actividades Físico-Deportivas en el Medio Natural regulado por el Real Decreto 2049/1995, de 22 de diciembre, así como con las materias de bachillerato y los títulos establecidos al amparo del Real Decreto 1913/1997, de 19 de diciembre.
 
 2. La correspondencia de los módulos de enseñanza deportiva que forman el presente título con las unidades de competencia para su acreditación, queda determinada en el Anexo XI A.
 
@@ -667,7 +523,7 @@ El título de Técnico Deportivo en Salvamento y Socorrismo permitirá el acceso
 
 4. Serán objeto de convalidación los módulos comunes y específicos de enseñanza deportiva con la misma denominación y código.
 
-5. La superación de la totalidad de los módulos del bloque común del 1.er o 2.º nivel, en cualquiera de las modalidades o especialidades deportivas de los títulos establecidos al amparo de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre de Ordenación General del Sistema Educativo, se convalidará por la totalidad de los módulos del bloque común del correspondiente ciclo inicial o final de enseñanza deportiva en salvamento y socorrismo. La superación de la totalidad de los módulos del bloque común de los ciclos inicial o final del título de Técnico Deportivo en Salvamento y Socorrismo, se convalidará por la totalidad de los módulos del bloque común, del correspondiente nivel, de los títulos establecidos al amparo de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo.
+5. La superación de la totalidad de los módulos del bloque común del 1.er o 2.º nivel, en cualquiera de las modalidades o especialidades deportivas de los títulos establecidos al amparo de la Ley Orgánica 1/1990, de 3 de octubre de Ordenación General del Sistema Educativo, se convalidará por la totalidad de los módulos del bloque común del correspondiente ciclo inicial o final de enseñanza deportiva en salvamento y socorrismo. La superación de la totalidad de los módulos del bloque común de los ciclos inicial o final del título de Técnico Deportivo en Salvamento y Socorrismo, se convalidará por la totalidad de los módulos del bloque común, del correspondiente nivel, de los títulos establecidos al amparo de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo.
 
 #### Artículo 31. Exención del módulo de formación práctica.
 
@@ -675,7 +531,7 @@ Podrán ser objeto de exención total o parcial del módulo de formación práct
 
 #### Artículo 32. Correspondencia formativa de los módulos de enseñanza deportiva con la experiencia docente.
 
-1. La correspondencia formativa entre los módulos de enseñanza deportiva de los ciclos inicial y final de grado medio en salvamento y socorrismo, y la experiencia docente acreditable de las formaciones anteriores de entrenadores deportivos a las que se refiere la disposición transitoria primera del [Real Decreto 1363/2007](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, por el que se establece la ordenación general de las enseñanzas deportivas de régimen especial, y las formaciones de entrenadores a las que se refiere la disposición transitoria primera del [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre, se establece en el Anexo XIII.
+1. La correspondencia formativa entre los módulos de enseñanza deportiva de los ciclos inicial y final de grado medio en salvamento y socorrismo, y la experiencia docente acreditable de las formaciones anteriores de entrenadores deportivos a las que se refiere la disposición transitoria primera del [Real Decreto 1363/2007](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, por el que se establece la ordenación general de las enseñanzas deportivas de régimen especial, y las formaciones de entrenadores a las que se refiere la disposición transitoria primera del Real Decreto 1913/1997, de 19 de diciembre, se establece en el Anexo XIII.
 
 2. La correspondencia formativa será aplicada por los centros, siguiendo el procedimiento establecido por la correspondiente Administración educativa.
 
@@ -693,7 +549,7 @@ La clave identificativa de los certificados oficiales acreditativos de la supera
 
 a) **Certificación académica oficial.** CA.
 
-b) **Dígito de la Comunidad Autónoma.** De acuerdo con lo establecido en el Anexo IV de la Orden ECD/454/2002, de 22 de febrero, por la que se establecen los elementos básicos de los informes de evaluación de las enseñanzas conducentes a la obtención de titulaciones de técnicos deportivos reguladas por el [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre, así como los requisitos formales derivados del proceso de evaluación que son necesarios para garantizar la movilidad de los alumnos.
+b) **Dígito de la Comunidad Autónoma.** De acuerdo con lo establecido en el Anexo IV de la Orden ECD/454/2002, de 22 de febrero, por la que se establecen los elementos básicos de los informes de evaluación de las enseñanzas conducentes a la obtención de titulaciones de técnicos deportivos reguladas por el Real Decreto 1913/1997, de 19 de diciembre, así como los requisitos formales derivados del proceso de evaluación que son necesarios para garantizar la movilidad de los alumnos.
 
 c) **Dígitos de modalidad deportiva.** SSSS.
 
@@ -709,11 +565,11 @@ Todas las referencias al alumnado, profesorado y a titulaciones para las que en 
 
 3. Los órganos competentes en materia de deportes o, en su caso, de formación deportiva de las Comunidades Autónomas y de las Ciudades de Ceuta y Melilla establecerán el procedimiento adecuado, en el territorio de su competencia, para que quienes hubieran iniciado formaciones reguladas en la mencionada Orden ECD/3310/2002, de 16 de diciembre, en la modalidad de salvamento y socorrismo puedan completarla hasta su tercer nivel, durante los dos cursos académicos siguientes al de la implantación de las enseñanzas de este real decreto.
 
-#### Disposición transitoria segunda. Reconocimiento de las formaciones deportivas y plazo para solicitar la homologación, convalidación y equivalencia de las formaciones a las que se refieren la disposición adicional quinta y la disposición transitoria primera del [Real Decreto 1363/2007](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, y la disposición transitoria primera del [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre, en la modalidad de salvamento y socorrismo.
+#### Disposición transitoria segunda. Reconocimiento de las formaciones deportivas y plazo para solicitar la homologación, convalidación y equivalencia de las formaciones a las que se refieren la disposición adicional quinta y la disposición transitoria primera del Real Decreto 1363/2007, de 24 de octubre, y la disposición transitoria primera del Real Decreto 1913/1997, de 19 de diciembre, en la modalidad de salvamento y socorrismo.
 
 1. El reconocimiento de las formaciones deportivas anteriores a las que se refiere la disposición adicional quinta del [Real Decreto 1363/2007](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, llevadas a cabo en la modalidad de salvamento y socorrismo por los órganos competentes de las comunidades autónomas y de las Ciudades de Ceuta y Melilla y las federaciones deportivas de la modalidad mencionada, podrá solicitarse ante el Consejo Superior Deportes por los órganos competentes de las comunidades autónomas y por la Federación Española de Salvamento y Socorrismo, dentro de los sesenta días naturales siguientes a la fecha de entrada en vigor del presente real decreto, conforme a lo que se dispone en la Orden de 30 de julio de 1999, por la que se regula el procedimiento para el reconocimiento de las formaciones de entrenadores deportivos y en la disposición adicional quinta del [Real Decreto 1363/2007](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre.
 
-2. El procedimiento de reconocimiento de las formaciones a las que se refieren la disposición transitoria primera del [Real Decreto 1363/2007](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, y la disposición transitoria primera del [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre, en la modalidad de salvamento y socorrismo, se efectuará en cuanto a la solicitud y la documentación, los plazos de subsanación, las prácticas de diligencias y el trámite de audiencia, conforme a lo previsto en la ya citada Orden de 30 de julio de 1999. El reconocimiento se iniciará a instancia del órgano competente en materia de deporte o, en su caso, competente en materia de formación deportiva, de la comunidad autónoma.
+2. El procedimiento de reconocimiento de las formaciones a las que se refieren la disposición transitoria primera del [Real Decreto 1363/2007](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, y la disposición transitoria primera del Real Decreto 1913/1997, de 19 de diciembre, en la modalidad de salvamento y socorrismo, se efectuará en cuanto a la solicitud y la documentación, los plazos de subsanación, las prácticas de diligencias y el trámite de audiencia, conforme a lo previsto en la ya citada Orden de 30 de julio de 1999. El reconocimiento se iniciará a instancia del órgano competente en materia de deporte o, en su caso, competente en materia de formación deportiva, de la comunidad autónoma.
 
 El plazo de presentación de las solicitudes de reconocimiento de formaciones deportivas a las que se refiere este apartado y que hayan finalizado antes de la publicación del presente real decreto, será de 90 días naturales a partir de su entrada en vigor. Para las formaciones realizadas durante el periodo de extinción marcado en la disposición transitoria primera de este real decreto el plazo de presentación será de 90 días naturales a partir de la finalización plazo de extinción establecido en la misma.
 
@@ -5267,7 +5123,7 @@ MED-SSSS104: Organización de eventos de iniciación en salvamento y socorrismo.
 
 MED-SSSS105: Seguridad e intervención en las Instalaciones Acuáticas.
 
-Al menos 100 horas de docencia acreditada en formación de entrenadores en el nivel 1, 2 ó 3 de salvamento y socorrismo en las formaciones a las que se refiere la disposición adicional quinta y la disposición transitoria primera del [Real Decreto 1363/2007](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, así como de la disposición transitoria primera del [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre.
+Al menos 100 horas de docencia acreditada en formación de entrenadores en el nivel 1, 2 ó 3 de salvamento y socorrismo en las formaciones a las que se refiere la disposición adicional quinta y la disposición transitoria primera del [Real Decreto 1363/2007](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, así como de la disposición transitoria primera del Real Decreto 1913/1997, de 19 de diciembre.
 
 Al menos 2 años de ejercicio deportivo-laboral relacionado con las competencias profesionales del ciclo inicial, realizado en los 4 años inmediatamente anteriores al nombramiento.
 
@@ -5283,7 +5139,7 @@ MED-SSSS-205: Espacios acuáticos y materiales.
 
 MED-SSSS-206: Seguridad e intervención en Espacios Acuáticos Naturales.
 
-Al menos 100 horas de docencia acreditada en formación de entrenadores en el nivel 2 ó 3 de salvamento y socorrismo en las formaciones a las que se refiere la disposición adicional quinta y la disposición transitoria primera del [Real Decreto 1363/2007](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, así como de la disposición transitoria primera del [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre.
+Al menos 100 horas de docencia acreditada en formación de entrenadores en el nivel 2 ó 3 de salvamento y socorrismo en las formaciones a las que se refiere la disposición adicional quinta y la disposición transitoria primera del [Real Decreto 1363/2007](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, así como de la disposición transitoria primera del Real Decreto 1913/1997, de 19 de diciembre.
 
 Al menos 2 años de ejercicio deportivo-laboral relacionado con las competencias profesionales del ciclo final, realizado en los 4 años inmediatamente anteriores al nombramiento
 
@@ -5747,66 +5603,63 @@ MED-SSSS-205: Espacios acuáticos y materiales.
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- **Fundamentado en**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
-- **Fundamentado en**: [**BOE-A-2002-4371**](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md)
-- **Fundamentado en**: [**BOE-A-2007-19326**](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md)
-- **Fundamentado en**: [**BOE-A-2007-6115**](../07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **BOE-A-2001-7022**
+- **Fundamentado en**: **BOE-A-2002-12018**
+- **Fundamentado en**: **BOE-A-2002-4371**
+- **Fundamentado en**: **BOE-A-2007-19326**
+- **Fundamentado en**: **BOE-A-2007-6115**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
-- [**BOE-A-2002-4371**](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md)
-- [**BOE-A-2007-19326**](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md)
-- [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- [**BOE-A-2007-6115**](../07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+- **LO2_2006 Ley Organica de Educacion**
+- **BOE-A-2001-7022**
+- **BOE-A-2002-12018**
+- **BOE-A-2002-4371**
+- **BOE-A-2007-19326**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
+- **BOE-A-2007-6115**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**BOE-A-2007-19326**](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md)
-- **Desarrolla**: [**BOE-A-2007-6115**](../07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 64)
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 64)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 64)
+### Relaciones Directas
 - **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Modifica**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
 - **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 6)
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 6)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 6)
-- **Fundamentado en**: [**BOE-A-2007-19326**](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md) desde *(Capítulo I. Objeto., Art. 1)*
-- **Fundamentado en**: [**BOE-A-2002-4371**](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md) desde *(Capítulo VII. Vinculación a otros estudios., Art. 30)*
-- **Fundamentado en**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) desde *(Capítulo VII. Vinculación a otros estudios., Art. 30)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, Art. 27) desde *(Capítulo VII. Vinculación a otros estudios., D. Final primera. Título competencial.)*
+- **Modifica**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
+- **Cita**: [**BOE-A-2007-19326**](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md)
+- **Cita**: [**BOE-A-2002-4371**](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md)
+- **Desarrolla**: [**BOE-A-2007-19326**](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md)
+- **Desarrolla**: [**BOE-A-2007-6115**](../07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+- **Fundamentado en**: [**BOE-A-2007-19326**](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md)
+- **Fundamentado en**: [**BOE-A-2002-4371**](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md)
+- **Fundamentado en**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
 - **Fundamentado en**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
 - **Fundamentado en**: [**BOE-A-2007-6115**](../07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
 - **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Cita a**: [**BOE-A-2007-19326**](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md) (Art. 4)
-- **Cita a**: [**BOE-A-2007-19326**](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md) (Art. 31) desde *(Capítulo V. Acceso a cada uno de los ciclos., Art. 20)*
-- **Cita a**: [**BOE-A-2007-19326**](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md) (D. Adicional tercera) desde *(Capítulo V. Acceso a cada uno de los ciclos., Art. 24)*
-- **Cita a**: [**BOE-A-2007-19326**](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md) (D. Adicional tercera) desde *(Capítulo V. Acceso a cada uno de los ciclos., Art. 26)*
-- **Cita a**: [**BOE-A-2007-19326**](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md) (D. Transitoria primera) desde *(Capítulo VII. Vinculación a otros estudios., Art. 32)*
-- **Cita a**: [**BOE-A-2002-4371**](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md) (D. Transitoria primera) desde *(Capítulo VII. Vinculación a otros estudios., Art. 32)*
-- **Cita a**: [**BOE-A-2007-19326**](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md) (Art. 15) desde *(Capítulo VII. Vinculación a otros estudios., D. Adicional tercera. Clave identificativa de los certificados de superación del ciclo inicial.)*
-- **Cita a**: [**BOE-A-2002-4371**](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md) desde *(Capítulo VII. Vinculación a otros estudios., D. Adicional tercera. Clave identificativa de los certificados de superación del ciclo inicial.)*
-- **Cita a**: [**BOE-A-2007-19326**](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md) (D. Transitoria primera, D. Final segunda) desde *(Capítulo VII. Vinculación a otros estudios., D. Transitoria primera. Extinción de la formación del período transitorio en Salvamento y Socorrismo en las modalidades o especialidades reguladas en el presente real decreto.)*
-- **Cita a**: [**BOE-A-2007-19326**](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md) (D. Transitoria segunda, D. Adicional quinta, D. Transitoria primera) desde *(Capítulo VII. Vinculación a otros estudios., D. Transitoria segunda. Reconocimiento de las formaciones deportivas y plazo para solicitar la homologación, convalidación y equivalencia de las formaciones a las que se refieren la disposición adicional quinta y la disposición transitoria primera del [Real Decreto 1363/2007](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, y la disposición transitoria primera del [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre, en la modalidad de salvamento y socorrismo.)*
-- **Cita a**: [**BOE-A-2002-4371**](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md) (D. Transitoria segunda, D. Adicional quinta, D. Transitoria primera) desde *(Capítulo VII. Vinculación a otros estudios., D. Transitoria segunda. Reconocimiento de las formaciones deportivas y plazo para solicitar la homologación, convalidación y equivalencia de las formaciones a las que se refieren la disposición adicional quinta y la disposición transitoria primera del [Real Decreto 1363/2007](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, y la disposición transitoria primera del [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre, en la modalidad de salvamento y socorrismo.)*
-- **Cita a**: [**BOE-A-2007-19326**](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md) (D. Adicional quinta) desde *(Capítulo VII. Vinculación a otros estudios., D. Transitoria segunda. Reconocimiento de las formaciones deportivas y plazo para solicitar la homologación, convalidación y equivalencia de las formaciones a las que se refieren la disposición adicional quinta y la disposición transitoria primera del [Real Decreto 1363/2007](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, y la disposición transitoria primera del [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre, en la modalidad de salvamento y socorrismo.)*
-- **Cita a**: [**BOE-A-2007-19326**](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md) (D. Transitoria primera) desde *(Capítulo VII. Vinculación a otros estudios., D. Transitoria segunda. Reconocimiento de las formaciones deportivas y plazo para solicitar la homologación, convalidación y equivalencia de las formaciones a las que se refieren la disposición adicional quinta y la disposición transitoria primera del [Real Decreto 1363/2007](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, y la disposición transitoria primera del [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre, en la modalidad de salvamento y socorrismo.)*
-- **Cita a**: [**BOE-A-2002-4371**](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md) (D. Transitoria primera) desde *(Capítulo VII. Vinculación a otros estudios., D. Transitoria segunda. Reconocimiento de las formaciones deportivas y plazo para solicitar la homologación, convalidación y equivalencia de las formaciones a las que se refieren la disposición adicional quinta y la disposición transitoria primera del [Real Decreto 1363/2007](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, y la disposición transitoria primera del [Real Decreto 1913/1997](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre, en la modalidad de salvamento y socorrismo.)*
-- **Cita a**: `norm-es-c-1978` desde *(Capítulo VII. Vinculación a otros estudios., D. Final cuarta. Entrada en vigor.)*
-- **Cita a**: [**BOE-A-2007-19326**](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md) (D. Adicional quinta, D. Transitoria primera) desde *(Capítulo VII. Vinculación a otros estudios., D. Final cuarta. Entrada en vigor.)*
-- **Cita a**: [**BOE-A-2002-4371**](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md) (D. Adicional quinta, D. Transitoria primera) desde *(Capítulo VII. Vinculación a otros estudios., D. Final cuarta. Entrada en vigor.)*
+- **Fundamentos derecho**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Articulos**: [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
+- **Articulos**: [**BOE-A-2002-4371**](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md)
+- **Articulos**: [**BOE-A-2007-19326**](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md)
+- **Articulos**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**BOE-A-2007-6115**](../07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- [**BOE-A-2002-12018**](./LO5_2002_cualificaciones_formacion_profesional.md)
+- [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2007-19326**](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md)
+- [**BOE-A-2002-4371**](./RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md)
+- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**BOE-A-2007-6115**](../07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+

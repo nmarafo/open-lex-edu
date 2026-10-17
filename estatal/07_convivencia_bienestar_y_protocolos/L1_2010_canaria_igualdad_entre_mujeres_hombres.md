@@ -24,47 +24,12 @@ tags:
 - personal-no-docente
 relaciones:
   cita:
-  - norma_id: norm-es-c-1978
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 30
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título Preliminar
-    articulos_origen:
-    - Art. 1
-    articulos_destino:
-    - Art. 9
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título III
-    articulos_origen:
-    - Art. 70
   - norma_id: norm-es-2007-6115
     titulo_origen: Título IV
     articulos_origen:
     - Art. 73
     articulos_destino:
     - Art. 69
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título IV
-    articulos_origen:
-    - D. Final segunda. Entrada en vigor.
-    articulos_destino:
-    - Art. 14
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título IV
-    articulos_origen:
-    - D. Final segunda. Entrada en vigor.
-    articulos_destino:
-    - Art. 9
-  desarrolla:
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 1
-    - Art. 14
-    - Art. 9
-    - Art. 10
-    - Art. 96
-    - Art. 93
   modifica:
   - norma_id: norm-es-2007-6115
   fundamentado_en:
@@ -75,24 +40,11 @@ relaciones:
       la Función Pública canaria
     articulos_origen:
     - Art. 30
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    capitulo_origen: Capítulo VII. Imagen y medios de comunicación.
-    articulos_origen:
-    - Art. 65
-    articulos_destino:
-    - Art. 18
   - norma_id: norm-es-lo-1-2004
     titulo_origen: Título II
     capitulo_origen: Capítulo VII. Imagen y medios de comunicación.
     articulos_origen:
     - Art. 65
-  - norma_id: norm-es-lo-1-2004
-    titulo_origen: Título IV
-    articulos_origen:
-    - Art. 74
-    articulos_destino:
-    - Art. 12
   - norma_id: norm-es-ce-1978
   concordancia:
   - norma_id: norm-es-2007-6115
@@ -105,11 +57,9 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-ce-1978
   articulos:
-  - norma_id: '27'
   - norma_id: norm-es-2007-6115
   - norma_id: norm-es-lo-1-2004
 fundamentos_derecho:
-- norma_id: norm-can-l-16-2003
 - norma_id: norm-es-lo-1-2004
 - norma_id: norm-es-2007-6115
 ---
@@ -139,7 +89,7 @@ Directiva 2006/54/CE del Parlamento Europeo y del Consejo, de 5 de julio de 2006
 
 La Constitución española, aunque responde a un momento en el que todavía no se había desarrollado la sensibilidad social presente, proclama en sus artículos 1 y 14, como valor superior del ordenamiento jurídico, la igualdad de toda la ciudadanía ante la ley, sin que pueda prevalecer discriminación alguna por razón de sexo. Por su parte, el artículo 9.2 establece la obligación de los poderes públicos de promover las condiciones para que la libertad y la igualdad del individuo y de los grupos en que se integra sean reales y efectivas. Fundamental es la inclusión en este artículo, no solo de la obligación de promover, sino también la de «remover los obstáculos». A estos preceptos constitucionales hay que unir la cláusula de apertura a las normas internacionales sobre derechos y libertades contenida en el artículo 10.2, las previsiones del artículo 96, integrando en el ordenamiento interno los tratados internacionales publicados oficialmente en España; y el artículo 93, autorizando las transferencias de competencias constitucionales a las organizaciones supranacionales mediante la aprobación de una ley orgánica.
 
-Hoy contamos en España con el mejor instrumento renovador e impulsor de la igualdad de oportunidades y de resultado entre mujeres y hombres, la [Ley Orgánica 3/2007](LO3_2007_igualdad_efectiva_mujeres_hombres.md), de 22 de marzo, para la igualdad efectiva de mujeres y hombres, constituyendo el marco de desarrollo del principio de igualdad de trato, ya que incorpora sustanciales modificaciones legislativas para avanzar en la igualdad real entre mujeres y hombres y en el ejercicio pleno de los derechos, e implementa medidas transversales que inciden en todos los órdenes de la vida política, jurídica y social, a fin de erradicar las discriminaciones contra las mujeres. Esta norma supone una obligación para que las administraciones asuman de una vez la protección, acompañamiento e impulso de las mujeres en todos sus ámbitos de desarrollo, en todas las relaciones y en todas las etapas de su vida.
+Hoy contamos en España con el mejor instrumento renovador e impulsor de la igualdad de oportunidades y de resultado entre mujeres y hombres, la [Ley Orgánica 3/2007](./LO3_2007_igualdad_efectiva_mujeres_hombres.md), de 22 de marzo, para la igualdad efectiva de mujeres y hombres, constituyendo el marco de desarrollo del principio de igualdad de trato, ya que incorpora sustanciales modificaciones legislativas para avanzar en la igualdad real entre mujeres y hombres y en el ejercicio pleno de los derechos, e implementa medidas transversales que inciden en todos los órdenes de la vida política, jurídica y social, a fin de erradicar las discriminaciones contra las mujeres. Esta norma supone una obligación para que las administraciones asuman de una vez la protección, acompañamiento e impulso de las mujeres en todos sus ámbitos de desarrollo, en todas las relaciones y en todas las etapas de su vida.
 
 El proceso de descentralización, que a partir del texto constitucional conduce al Estado autonómico, conlleva que sean diversos los poderes públicos que tienen que proyectar y desarrollar políticas de promoción de la igualdad de oportunidades. Es el caso de Canarias y de su Comunidad Autónoma, que recoge en su Estatuto de Autonomía, dentro del título preliminar, en el artículo 5 sobre.
 
@@ -157,7 +107,7 @@ También ha sido importante dentro de la evolución del concepto de igualdad, la
 
 La integración de la perspectiva de género en los debates en Canarias ha sido pareja a la realidad del resto de España. En cuanto a su inclusión y valoración en los discursos, documentos, informes y leyes, su incorporación es más reciente, aunque lo ha sido de forma enérgica y muy rápida, faltándole el impulso que supone una ley como ésta para colocar a nuestra Comunidad Autónoma en el lugar que se merece y que, sobre todo, se merece la ciudadanía en Canarias y de forma especial las mujeres.
 
-A partir de la creación del Instituto Canario de la Mujer por Ley 1/1994, se han aprobado en Canarias tres Planes de Igualdad: I Plan Canario de Igualdad 1995-1996, II Plan Canario de Igualdad 1997-2000, III Plan Canario de Igualdad 2003-2006; se han desarrollado diferentes programas europeos de impulso de la igualdad en sus diferentes facetas, como los Nows, el Equal Ariadna 2004-2007, Equal Futur@, Interreg IIIB Violeta; el Programa Canario de Violencia 2002-2006; la [Ley 16/2003](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/L16_2003_prevencion_proteccion_integral_mujeres_contra_violencia.md), de 8 de abril, de prevención y protección integral de las mujeres contra la violencia de género. Una gran cantidad de decretos y órdenes, así como publicaciones sobre el uso administrativo del lenguaje no sexista, la comisión interdepartamental de impulso de la igualdad y del enfoque de género, han sido aprobados por el Gobierno de Canarias para dinamizar la consecución de la igualdad y la protección de las mujeres víctimas de violencia.
+A partir de la creación del Instituto Canario de la Mujer por Ley 1/1994, se han aprobado en Canarias tres Planes de Igualdad: I Plan Canario de Igualdad 1995-1996, II Plan Canario de Igualdad 1997-2000, III Plan Canario de Igualdad 2003-2006; se han desarrollado diferentes programas europeos de impulso de la igualdad en sus diferentes facetas, como los Nows, el Equal Ariadna 2004-2007, Equal Futur@, Interreg IIIB Violeta; el Programa Canario de Violencia 2002-2006; la Ley 16/2003, de 8 de abril, de prevención y protección integral de las mujeres contra la violencia de género. Una gran cantidad de decretos y órdenes, así como publicaciones sobre el uso administrativo del lenguaje no sexista, la comisión interdepartamental de impulso de la igualdad y del enfoque de género, han sido aprobados por el Gobierno de Canarias para dinamizar la consecución de la igualdad y la protección de las mujeres víctimas de violencia.
 
 Reconociendo los pasos ya dados en diversos ámbitos normativos y territoriales, la Comunidad Autónoma de Canarias necesita dotarse, a través de esta ley, de instrumentos de variada naturaleza y desarrollos eficaces que sirvan al propósito común de una sociedad igualitaria, justa, solidaria y democrática en la que las mujeres y los hombres tengan, realmente, los mismos derechos y oportunidades, así como resultados.
 
@@ -807,7 +757,7 @@ Las candidaturas para las elecciones al Parlamento de Canarias garantizarán la 
 
 A tales efectos, se considerará ilícita, de conformidad con lo previsto en la legislación vigente en esta materia, la publicidad que atente contra la dignidad de la persona o vulnere los valores y derechos reconocidos en la Constitución, especialmente en sus artículos 18 y
 
-**20.4.** Se entenderán incluidos en la previsión anterior los anuncios que presenten a las mujeres de forma vejatoria, bien utilizando particular y directamente su cuerpo o partes del mismo como mero objeto desvinculado del producto que se pretende promocionar, bien su imagen asociada a comportamientos estereotipados que vulneren los fundamentos de nuestro ordenamiento, coadyuvando a generar la violencia a que se refiere la [Ley Orgánica 1/2004](LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
+**20.4.** Se entenderán incluidos en la previsión anterior los anuncios que presenten a las mujeres de forma vejatoria, bien utilizando particular y directamente su cuerpo o partes del mismo como mero objeto desvinculado del producto que se pretende promocionar, bien su imagen asociada a comportamientos estereotipados que vulneren los fundamentos de nuestro ordenamiento, coadyuvando a generar la violencia a que se refiere la [Ley Orgánica 1/2004](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
 
 2. El Consejo de Administración de la Radiotelevisión Canaria contribuirá a fomentar la igualdad de género y los comportamientos no sexistas en los contenidos de las programaciones ofrecidas por los medios de comunicación en Canarias, así como en la publicidad que emitan.
 
@@ -1127,43 +1077,42 @@ Santa Cruz de Tenerife, 26 de febrero de 2010.–El Presidente, Paulino Rivero B
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-2007-6115**](./LO3_2007_igualdad_efectiva_mujeres_hombres.md)
-- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **Fundamentado en**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
-- **Fundamento de**: [**BOE-A-2012-9282**](../08_personal_docente/L4_2012_medidas_administrativas_fiscales.md)
-- **Fundamento de**: [**BOE-A-2021-11382**](./L2_2021_igualdad_social_no_discriminacion_razon_identidad.md)
-- **Fundamento de**: [**O28_9_2023 Instrucciones de Organizacion y Funcionamiento de Centros**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/O28_9_2023_aprueban_instrucciones_organizacion_funcionamiento_centros_docentes.md)
-- **Fundamento de**: [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../../autonómica/canarias/01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- **Fundamento de**: [**L4_2023 Ley del Gobierno de Canarias**](../../autonómica/canarias/01_marco_normativo_general_y_organico/L4_2023_presidencia_gobierno_canarias.md)
-- **Fundamento de**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
-- **Fundamento de**: [**Resolucion BOC 126**](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/R21_6_2018_dictan_instrucciones_organizacion_funcionamiento_dirigidas_centros.md)
+- **Fundamentado en**: **BOE-A-2007-6115**
+- **Fundamentado en**: **CE_1978 Constitucion Espanola**
+- **Fundamentado en**: **LO1_2004 Proteccion Integral contra la Violencia de Genero**
+- **Fundamento de**: **BOE-A-2012-9282**
+- **Fundamento de**: **BOE-A-2021-11382**
+- **Fundamento de**: **O28_9_2023 Instrucciones de Organizacion y Funcionamiento de Centros**
+- **Fundamento de**: **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **Fundamento de**: **L4_2023 Ley del Gobierno de Canarias**
+- **Fundamento de**: **O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**
+- **Fundamento de**: **Resolucion BOC 126**
 
 ### Fundamentos de Derecho
 
-- [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- [**L16_2003 Prevencion y Proteccion de Mujeres contra la Violencia de Genero**](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/L16_2003_prevencion_proteccion_integral_mujeres_contra_violencia.md)
-- [**BOE-A-2007-6115**](./LO3_2007_igualdad_efectiva_mujeres_hombres.md)
-- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- **CE_1978 Constitucion Espanola**
+- **L16_2003 Prevencion y Proteccion de Mujeres contra la Violencia de Genero**
+- **BOE-A-2007-6115**
+- **LO1_2004 Proteccion Integral contra la Violencia de Genero**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: `norm-es-c-1978` (Art. 1, Art. 14, Art. 9, Art. 10, Art. 96, Art. 93)
+### Relaciones Directas
+- **Cita**: [**BOE-A-2007-6115**](./LO3_2007_igualdad_efectiva_mujeres_hombres.md)
 - **Modifica**: [**BOE-A-2007-6115**](./LO3_2007_igualdad_efectiva_mujeres_hombres.md)
-- **Fundamentado en**: [**BOE-A-2007-6115**](./LO3_2007_igualdad_efectiva_mujeres_hombres.md) desde *(Título II, Capítulo II. De la igualdad en el empleo., Art. 30)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 18) desde *(Título II, Capítulo VII. Imagen y medios de comunicación., Art. 65)*
-- **Fundamentado en**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md) desde *(Título II, Capítulo VII. Imagen y medios de comunicación., Art. 65)*
-- **Fundamentado en**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md) (Art. 12) desde *(Título IV, Art. 74)*
+- **Fundamentado en**: [**BOE-A-2007-6115**](./LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+- **Fundamentado en**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
 - **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Concordancia**: [**BOE-A-2007-6115**](./LO3_2007_igualdad_efectiva_mujeres_hombres.md)
 - **Fundamento de**: [**BOE-A-2012-9282**](../08_personal_docente/L4_2012_medidas_administrativas_fiscales.md)
 - **Fundamento de**: [**BOE-A-2021-11382**](./L2_2021_igualdad_social_no_discriminacion_razon_identidad.md)
-- **En concordancia con**: [**BOE-A-2007-6115**](./LO3_2007_igualdad_efectiva_mujeres_hombres.md) desde *(Título IV, D. Adicional segunda. Modificaciones en la legislación autonómica de Canarias.)*
-- **Cita a**: `norm-es-c-1978`
-- **Cita a**: `norm-es-c-1978` (Art. 30)
-- **Cita a**: `norm-es-c-1978` (Art. 9) desde *(Título Preliminar, Art. 1)*
-- **Cita a**: `norm-es-c-1978` desde *(Título III, Art. 70)*
-- **Cita a**: [**BOE-A-2007-6115**](./LO3_2007_igualdad_efectiva_mujeres_hombres.md) (Art. 69) desde *(Título IV, Art. 73)*
-- **Cita a**: `norm-es-c-1978` (Art. 14) desde *(Título IV, D. Final segunda. Entrada en vigor.)*
-- **Cita a**: `norm-es-c-1978` (Art. 9) desde *(Título IV, D. Final segunda. Entrada en vigor.)*
+- **Fundamentos derecho**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Articulos**: [**BOE-A-2007-6115**](./LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+- **Articulos**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+
+### Fundamentos de Derecho
+- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](./LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- [**BOE-A-2007-6115**](./LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+

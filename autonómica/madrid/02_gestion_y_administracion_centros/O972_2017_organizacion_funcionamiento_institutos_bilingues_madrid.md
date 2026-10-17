@@ -1,9 +1,9 @@
 ---
 id: norm-mad-o972-2017-organizacion-funcionamiento-institutos-bilingues-madrid
 codigo_sintetizado: O972 2017 Organizacion Funcionamiento Institutos Bilingues Madrid
-titulo: Regulación institutos bilingües– Orden 972/2017, de 7 de abril, de la Consejería
-  de Educación, Juventud y Deporte, por la que se regulan los institutos bilingües
-  español-inglés de la Comunidad de Madrid
+titulo: Orden 972/2017, de 7 de abril, de la Consejería de Educación, Juventud y Deporte,
+  por la que se regulan los institutos bilingües español-inglés de la Comunidad de
+  Madrid
 jurisdiccion: Madrid
 ambito: Autonómico
 organo_emisor: CONSEJERÍA DE EDUCACIÓN, JUVENTUD Y DEPORTE
@@ -25,14 +25,14 @@ tags:
 - bilinguismo
 - madrid
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-mad-l12-1999-creacion-consejo-escolar-comunidad-madrid
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-mad-l12-1999-creacion-consejo-escolar-comunidad-madrid
 - norma_id: norm-es-2016-3229
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+relaciones: {}
 ---
-# Regulación institutos bilingües– Orden 972/2017, de 7 de abril, de la Consejería de Educación, Juventud y Deporte, por la que se regulan los institutos bilingües español-inglés de la Comunidad de Madrid
+# Orden 972/2017, de 7 de abril, de la Consejería de Educación, Juventud y Deporte, por la que se regulan los institutos bilingües español-inglés de la Comunidad de Madrid
 
 ## Preámbulo
 
@@ -42,8 +42,8 @@ Consejería de Educación, Juventud y Deporte
 ORDEN 972/2017, de 7 de abril, de la Consejería de Educación, Juventud y
 Deporte, por la que se regulan los institutos bilingües español-inglés de la
 Comunidad de Madrid.
-Tras la reforma educativa llevada a cabo en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de
-Educación, modificada por la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de
+Tras la reforma educativa llevada a cabo en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de
+Educación, modificada por la Ley Orgánica 8/2013, de 9 de diciembre, para la Mejora de
 la Calidad Educativa, la Administración del Estado, de conformidad con lo preceptuado en
 dicha Ley, ha publicado el Real Decreto 1105/2014, de 26 de diciembre, por el que se es-
 tablece el currículo básico de la Educación Secundaria Obligatoria y el Bachillerato.
@@ -70,7 +70,7 @@ tículo 29 de la Ley 9/2010, de 23 de diciembre.
 En su virtud, y en uso de las atribuciones que me han sido conferidas,
 DISPONGO:
 
-#### Artículo . #### Artículo . #### Artículo 1
+#### Artículo 1
 
 Objeto
 Constituye el objeto de la presente Orden la regulación de determinados aspectos de la
@@ -578,3 +578,15 @@ Obligatoriamente una de ellas debe ser del bloque de asignaturas específicas.
 Esta hora semanal se impartirá de forma opcional y siempre que el centro tenga recursos suficientes.
 
 (03/13.353/17)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**Ley De Creacion Del Consejo Escolar De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L12_1999_creacion_consejo_escolar_comunidad_madrid.md)
+- [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

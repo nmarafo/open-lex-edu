@@ -26,8 +26,10 @@ tags:
 relaciones:
   desarrolla:
   - norma_id: norm-es-lo-2-2006
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-8-1985
 ---
-
 ## Preámbulo
 
 [Bloque 1: #preambulo]
@@ -36,7 +38,7 @@ Las Cortes de Castilla-La Mancha han aprobado y yo, en nombre del Rey, promulgo 
 
 ## EXPOSICIÓN DE MOTIVOS
 
-La participación efectiva de la sociedad en la programación general de la enseñanza a través de los distintos sectores que componen la comunidad educativa es un mandato de la Constitución Española de 1978 que recogen la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación, y la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+La participación efectiva de la sociedad en la programación general de la enseñanza a través de los distintos sectores que componen la comunidad educativa es un mandato de la Constitución Española de 1978 que recogen la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, y la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 Estas normas básicas definen la participación como uno de los principios del sistema educativo y desarrollan el marco, los órganos y los procedimientos que la hacen posible. Asimismo establecen la responsabilidad que las administraciones educativas tienen en su impulso y la posibilidad de establecer espacios de colaboración y cooperación con las corporaciones locales.
 
@@ -460,7 +462,7 @@ Subir
 
 ### Artículo 22. Consejo Escolar de Centro.
 
-El Consejo Escolar de Centro es el órgano colegiado de participación en el gobierno de los centros docentes de la comunidad educativa, de acuerdo con lo establecido en el artículo 119 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+El Consejo Escolar de Centro es el órgano colegiado de participación en el gobierno de los centros docentes de la comunidad educativa, de acuerdo con lo establecido en el artículo 119 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 Subir
 
@@ -468,7 +470,7 @@ Subir
 
 ### Artículo 23. Composición del Consejo Escolar de los centros públicos.
 
-1. La composición del Consejo Escolar de los centros públicos se ajustará a lo establecido en el artículo 126 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+1. La composición del Consejo Escolar de los centros públicos se ajustará a lo establecido en el artículo 126 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 2. En los centros docentes que imparten las enseñanzas de formación profesional o artes plásticas y diseño se incorporará un representante propuesto por las organizaciones empresariales o instituciones laborales presentes en el ámbito de acción del centro.
 
@@ -488,7 +490,7 @@ Subir
 
 ### Artículo 24. Composición del Consejo Escolar de los centros privados concertados.
 
-La composición del Consejo Escolar de los centros privados concertados tendrá la composición que determina el artículo 56 de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación, en la redacción dada por la disposición final primera, apartado 8, de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+La composición del Consejo Escolar de los centros privados concertados tendrá la composición que determina el artículo 56 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, en la redacción dada por la disposición final primera, apartado 8, de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 Subir
 
@@ -496,9 +498,9 @@ Subir
 
 ### Artículo 25. Atribuciones.
 
-1. El Consejo Escolar de los centros docentes públicos ejercerá las funciones establecidas en el artículo 127 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, y cuantas otras se determinen reglamentariamente por la Consejería competente en materia de educación.
+1. El Consejo Escolar de los centros docentes públicos ejercerá las funciones establecidas en el artículo 127 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y cuantas otras se determinen reglamentariamente por la Consejería competente en materia de educación.
 
-2. El Consejo Escolar de los centros privados concertados ejercerá las funciones establecidas en el artículo 57 de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación.
+2. El Consejo Escolar de los centros privados concertados ejercerá las funciones establecidas en el artículo 57 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación.
 
 Subir
 
@@ -608,7 +610,7 @@ Subir
 
 ### Disposición transitoria segunda. Constitución y continuidad de los Consejos Escolares de Centro.
 
-La continuidad en el mandato de los Consejos Escolares de Centro se ajustará a lo establecido en la disposición transitoria sexta de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+La continuidad en el mandato de los Consejos Escolares de Centro se ajustará a lo establecido en la disposición transitoria sexta de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 Subir
 
@@ -649,3 +651,15 @@ Subir
 Toledo, 8 de marzo de 2007.–El Presidente, José María Barreda Fontes.
 
 Subir
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+

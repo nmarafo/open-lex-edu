@@ -68,7 +68,6 @@ fundamentos_derecho:
 - norma_id: norm-can-o-24-4-2009
 - norma_id: norm-can-o-25-2-2003
 - norma_id: norm-can-d-114-2011
-- norma_id: norm-mad-r17-3-2026-programa-actividades-artisticas-culturales-centros-madrid
 - norma_id: norm-es-l-39-2015
 ---
 # Resolución de 6 de agosto de 2026, por la que se aprueban las instrucciones de organización y funcionamiento de los comedores escolares de los centros docentes públicos no universitarios para el curso escolar 2026-2027.
@@ -195,10 +194,10 @@ de Educación, Formación Profesional, Actividad Física y Deportes, mediante la
 de la DGACESC de aprobación del Calendario Escolar, no excediendo su puesta en marcha 
 transcurridos tres días del inicio lectivo. Su finalización coincidirá con el último día lectivo 
 del curso escolar.
-El periodo lectivo se fijó en la [Resolución de 17 de marzo de 2026](../../madrid/02_gestion_y_administracion_centros/R17_3_2026_programa_actividades_artisticas_culturales_centros_madrid.md), de la DGACESC, 
+El periodo lectivo se fijó en la Resolución de 17 de marzo de 2026, de la DGACESC, 
 por la que se establece el calendario escolar y se dictan instrucciones para la organización 
 y desarrollo de las actividades de comienzo y finalización del curso 2026-2027, modificada 
-por la [Resolución de 10 de abril de 2026](../03_ordenacion_curricular_y_ensenanzas/R10_4_2026_convocan_pruebas_certificacion_ensenanzas_idiomas_regimen.md), por la que se corrige error en la citada Resolución de 
+por la [Resolución de 10 de abril de 2026](../04_organizacion_escolar_y_funcionamiento/R10_4_2026_corrige_error_resolucion_mazo_establece_calendario.md), por la que se corrige error en la citada Resolución de 
 17 de marzo de 2026, relativa al calendario escolar y a las instrucciones para la organización 
 y desarrollo de las actividades de comienzo y finalización del curso 2026-2027, para los 
 centros de enseñanzas no universitarias de la Comunidad Autónoma de Canarias.
@@ -9920,10 +9919,22 @@ MELIÁN
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Modifica**: [**D123/2023 Estructura Organica del Gobierno de Canarias**](../01_marco_normativo_general_y_organico/D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md) (Art. 8, Art. 19, Art. 5, Art. 29)
-- **Modifica**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) (Art. 8, Art. 19, Art. 5, Art. 29)
-- **Modifica**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 8, Art. 19, Art. 5, Art. 29)
-- **Modifica**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md) (Art. 8, Art. 19, Art. 5, Art. 29)
-- **Fundamentado en**: [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md) (Art. 9)
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 14)
+### Relaciones Directas
+- **Modifica**: [**D123/2023 Estructura Organica del Gobierno de Canarias**](../01_marco_normativo_general_y_organico/D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md)
+- **Modifica**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- **Modifica**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Modifica**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- **Fundamentado en**: [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
+- **Cita**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+
+### Fundamentos de Derecho
+- [**D123/2023 Estructura Organica del Gobierno de Canarias**](../01_marco_normativo_general_y_organico/D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md)
+- [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- [**Resolucion BOC 49**](../03_ordenacion_curricular_y_ensenanzas/R10_4_2026_convocan_pruebas_certificacion_ensenanzas_idiomas_regimen.md)
+- [**Resolucion BOC 85**](../04_organizacion_escolar_y_funcionamiento/R10_4_2026_corrige_error_resolucion_mazo_establece_calendario.md)
+- [**O24_4_2009 Procedimiento y Subvenciones de Comedores Escolares en Canarias**](./O24_4_2009_procedimiento_subvenciones_comedores_escolares_canarias.md)
+- [**O25_2_2003 Organizacion y Funcionamiento de Comedores Escolares en Canarias**](./O25_2_2003_regula_organizacion_funcionamiento_comedores_escolares_centros.md)
+- [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+

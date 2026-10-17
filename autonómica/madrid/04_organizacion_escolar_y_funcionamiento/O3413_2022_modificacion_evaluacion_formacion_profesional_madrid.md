@@ -27,13 +27,6 @@ tags:
 relaciones:
   modifica:
   - norma_id: norm-mad-o893-2022
-  - norma_id: norm-mad-d-88-2021
-    articulos_destino:
-    - Art. 55
-    - Art. 9
-    - Art. 8
-    - Art. 121
-    - Art. 122
   - norma_id: norm-es-l-39-2015
     articulos_destino:
     - Art. 55
@@ -49,20 +42,18 @@ relaciones:
   - norma_id: norm-es-l-40-2015
   - norma_id: norm-mad-d-29-2013
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-can-res-134
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-d-52-2021
 - norma_id: norm-mad-l12-1999-creacion-consejo-escolar-comunidad-madrid
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-mad-d-63-2019
 - norma_id: norm-mad-o893-2022
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-3-2022
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 ---
-# Orden 3413/2022, de 15 de noviembre, de la Consejería de Educación, Universidades, Ciencia y Portavocía, por la que se modifica la [Orden 893/2022](./O893_2022_procedimientos_evaluacion_matricula_formacion_profesional_madrid.md) de evaluación y matrícula en Formación Profesional
+# Orden 3413/2022, de 15 de noviembre, de la Consejería de Educación, Universidades, Ciencia y Portavocía, por la que se modifica la Orden 893/2022 de evaluación y matrícula en Formación Profesional
 
 ## Preámbulo
 
@@ -75,7 +66,7 @@ abril, de la Consejería de Educación, Universidades, Ciencia y Portavocía, po
 la que se regulan los procedimientos relacionados con la organización, la ma-
 trícula, la evaluación y acreditación académica de las enseñanzas de formación
 profesional del sistema educativo en la Comunidad de Madrid.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, dedica el capítulo V de su títu-
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, dedica el capítulo V de su títu-
 lo I a las enseñanzas de formación profesional del sistema educativo. En su artículo 39 re-
 coge los principios generales y establece que la formación profesional en el sistema educa-
 tivo comprende los ciclos formativos de grado básico, de grado medio y de grado superior,
@@ -85,7 +76,7 @@ campos profesionales y el Gobierno podrá aprobar la inclusión en la formación
 del sistema educativo de otros programas formativos. Asimismo, en su artículo 42 estable-
 ce que corresponde a las Administraciones educativas, en el ámbito de sus competencias,
 programar la oferta de las enseñanzas de formación profesional.
-La [Ley Orgánica 3/2022](../../canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de Ordenación e Integración de la Forma-
+La [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de Ordenación e Integración de la Forma-
 ción Profesional, tiene por objeto la constitución y ordenación de un sistema único e inte-
 grado de formación profesional, y como finalidad, la regulación de un régimen de forma-
 ción y acompañamiento profesionales que, sirviendo al fortalecimiento, la competitividad
@@ -163,7 +154,7 @@ Educación y Universidades, así como en la disposición final primera del [Decr
 de 16 de julio,
 DISPONGO:
 
-#### Artículo . #### Artículo . #### Artículo único
+#### Artículo único
 
 Modificación de la [Orden 893/2022](./O893_2022_procedimientos_evaluacion_matricula_formacion_profesional_madrid.md), de 21 de abril, de la Consejería de Educación,
 Universidades, Ciencia y Portavocía, por la que se regulan los procedimientos
@@ -388,3 +379,29 @@ Madrid, a 15 de noviembre de 2022.
 El Vicepresidente, Consejero de Educación y Universidades,
 ENRIQUE OSSORIO CRESPO
 (03/22.262/22)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Modifica**: [Orden 893/2022, de 21 de abril, de la Consejería de Educación, Universidades, Ciencia y...](./O893_2022_procedimientos_evaluacion_matricula_formacion_profesional_madrid.md)
+- **Modifica**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Fundamentado en**: [**D29_2013 Libertad Eleccion Centro Escolar Madrid**](../05_alumnado_y_servicios_escolares/D29_2013_libertad_eleccion_centro_escolar_madrid.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D52_2021 Procedimiento Elaboracion Disposiciones Normativas en Madrid**](../01_marco_normativo_general_y_organico/D52_2021_procedimiento_elaboracion_disposiciones_normativas_madrid.md)
+- [**Ley De Creacion Del Consejo Escolar De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L12_1999_creacion_consejo_escolar_comunidad_madrid.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [**D63_2019 Ordenacion y Organizacion de Formacion Profesional en Madrid**](../03_ordenacion_curricular_y_ensenanzas/D63_2019_ordenacion_organizacion_formacion_profesional_madrid.md)
+- [Orden 893/2022, de 21 de abril, de la Consejería de Educación, Universidades, Ciencia y...](./O893_2022_procedimientos_evaluacion_matricula_formacion_profesional_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

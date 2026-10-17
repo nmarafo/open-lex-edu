@@ -1,5 +1,5 @@
 ---
-id: norm-and-o-30-5-2023-primaria
+id: norm-and-o-30-5-2023-pri
 codigo_sintetizado: O30_5_2023 Desarrollo Curriculo Evaluacion Primaria Andalucia
 titulo: Orden de 30 de mayo de 2023, por la que se desarrolla el currículo correspondiente
   a la etapa de Educación Primaria en la Comunidad Autónoma de Andalucía, se regulan
@@ -48,14 +48,19 @@ fundamentos_derecho:
 - norma_id: norm-and-o-30-5-2023-infantil
 - norma_id: norm-and-d328-2010
 - norma_id: norm-and-o15-1-2021-atencion-diversidad-orientacion-educativa-andalucia
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-rd-157-2022
 - norma_id: norm-es-2010-12201
+deroga:
+- norm-and-o-15-1-2021
+categoria: 03_ordenacion_curricular_y_ensenanzas
+fecha_promulgacion: '2023-06-02'
+comunidad_autonoma: Andalucía
 ---
-# [Orden de 30 de mayo de 2023](./O30_5_2023_desarrollo_curriculo_evaluacion_bachillerato_andalucia.md), por la que se desarrolla el currículo correspondiente a la etapa de Educación Primaria en la Comunidad Autónoma de Andalucía, se regulan determinados aspectos de la atención a la diversidad y a las diferencias individuales, se establece la ordenación de la evaluación del proceso de aprendizaje del alumnado y se determina el proceso de tránsito entre las diferentes etapas educativas.
+
+# Orden de 30 de mayo de 2023, por la que se desarrolla el currículo correspondiente a la etapa de Educación Primaria en la Comunidad Autónoma de Andalucía, se regulan determinados aspectos de la atención a la diversidad y a las diferencias individuales, se establece la ordenación de la evaluación del proceso de aprendizaje del alumnado y se determina el proceso de tránsito entre las diferentes etapas educativas.
 
 ## Preámbulo
 
@@ -80,7 +85,7 @@ materia.
 En el ejercicio de esta competencia se ha publicado el [Decreto 101/2023](./D101_2023_ordenacion_curriculo_educacion_primaria_andalucia.md), de 9 de 
 mayo, por el que se establece la ordenación y el currículo de la etapa de Educación 
 Primaria en la Comunidad Autónoma de Andalucía, de conformidad con lo dispuesto en 
-la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, y en el [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 
+la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y en el [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 
 de marzo, quedando derogado el Decreto 97/2015, de 3 de marzo, por el que se establece 
 la ordenación y el currículo de la Educación Primaria en la Comunidad Autónoma de 
 Andalucía.
@@ -1230,7 +1235,7 @@ o parcialmente, normas dictadas por el Estado al amparo del artículo 149.1.30.�
 Constitución Española, recogidas en los artículos 18.2, 18.3 de «Organización», 20.1, 
 20.3 de «Evaluación durante la etapa», 21 de la «Evaluación de diagnóstico», 75.2 de 
 «Inclusión educativa, social y laboral» y de la Disposición adicional Vigesimotercera de 
-los «Datos personales de los alumnos», de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+los «Datos personales de los alumnos», de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 2. El contenido de los artículos 4.1, 4.5, 5.1, 5.2, 5.3, 5.6, 8.3, 8.4, 9.4, 9.6, 10.7, 12.5, 
 14.1, 15.1, 15.4, 15.5, 15.6, 16.1, 16.4, 16.7, 16.9, 17.1, 17.2, 17.3, 18.2, 18.4, 18.6, 19.2, 
 19.3, 20.2, 20.3, 20.4, 22.3, 22.4, 23.1, 27.3, 28.2, 36.2, 37.1, 38 y 42 reproduce, total 
@@ -18581,7 +18586,25 @@ Fdo.: __________________________                                                
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)**](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
-- **Desarrolla**: [**LO2_2006 Ley Orgánica de Educación**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 
+### Fundamentos de Derecho
+- [Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía.](../01_marco_normativo_general_y_organico/L12_2007_promocion_igualdad_genero_andalucia.md)
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [Decreto 101/2023, de 9 de mayo, por el que se establece la ordenación y el currículo de...](./D101_2023_ordenacion_curriculo_educacion_primaria_andalucia.md)
+- [Decreto 102/2023, de 9 de mayo, por el que se establece la ordenación y el currículo de...](./D102_2023_ordenacion_curriculo_educacion_secundaria_obligatoria_andalucia.md)
+- [**O30_5_2023 Desarrollo Curriculo Evaluacion Bachillerato Andalucia**](./O30_5_2023_desarrollo_curriculo_evaluacion_bachillerato_andalucia.md)
+- [**O30_5_2023 Desarrollo Curriculo Evaluacion Eso Andalucia**](./O30_5_2023_desarrollo_curriculo_evaluacion_eso_andalucia.md)
+- [**O30_5_2023 Desarrollo Curriculo Evaluacion Infantil Andalucia**](./O30_5_2023_desarrollo_curriculo_evaluacion_infantil_andalucia.md)
+- [Decreto 328/2010, de 13 de julio, por el que se aprueba el Reglamento Orgánico de las e...](../04_organizacion_escolar_y_funcionamiento/D328_2010_reglamento_organico_escuelas_infantiles_colegios_primaria_andalucia.md)
+- [Orden de 15 de enero de 2021, por la que se desarrolla el currículo correspondiente a l...](../06_atencion_diversidad_y_orientacion/O15_1_2021_atencion_diversidad_orientacion_educativa_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**RD157_2022 Ensenanzas Minimas de Educacion Primaria**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

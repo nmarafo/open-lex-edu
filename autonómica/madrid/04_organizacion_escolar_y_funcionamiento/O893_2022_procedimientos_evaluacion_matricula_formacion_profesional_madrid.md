@@ -45,15 +45,13 @@ relaciones:
   - norma_id: norm-es-l-40-2015
   - norma_id: norm-mad-d-29-2013
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-can-res-134
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-d-52-2021
 - norma_id: norm-mad-l12-1999-creacion-consejo-escolar-comunidad-madrid
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-mad-d-63-2019
 - norma_id: norm-mad-d32-2019
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2001-7022
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-lo-3-2022
@@ -62,6 +60,7 @@ fundamentos_derecho:
 - norma_id: norm-es-2020-17274
 - norma_id: norm-es-2021-18812
 - norma_id: norm-es-2010-12201
+- norma_id: norm-mad-o2195-2017
 ---
 # Orden 893/2022, de 21 de abril, de la Consejería de Educación, Universidades, Ciencia y Portavocía, por la que se regulan los procedimientos de evaluación, matrícula y acreditación académica en las enseñanzas de Formación Profesional en la Comunidad de Madrid
 
@@ -307,20 +306,20 @@ académica de formación profesional.
 
 #### Disposición adicional cuarta. Procedimiento de extinción de ciclos formativos regu-
 
-lados al amparo de la [Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sis-
+lados al amparo de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sis-
 tema Educativo.
 
 #### Disposición transitoria primera. Modelos de impresos de solicitud y resolución.
 
 #### Disposición transitoria segunda. Aplicación de los procedimientos de evaluación en
 
-los ciclos formativos regulados al amparo de la [Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre.
+los ciclos formativos regulados al amparo de la Ley Orgánica 1/1990, de 3 de octubre.
 
 #### Disposición derogatoria única. #### Disposición final primera.—Habilitación.
 
 #### Disposición final segunda. Entrada en vigor.
 
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, dedica el capítulo V de su títu-
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, dedica el capítulo V de su títu-
 lo I a las enseñanzas de formación profesional del sistema educativo. En su artículo 39 re-
 coge los principios generales y establece que la formación profesional en el sistema educa-
 tivo comprende los ciclos formativos de grado básico, de grado medio y de grado superior,
@@ -329,7 +328,7 @@ duración variable, que integre los contenidos teórico-prácticos adecuados a l
 campos profesionales y el Gobierno podrá aprobar la inclusión en la formación profesional
 del sistema educativo de otros programas formativos. Asimismo, en su artículo 42 estable-
 ce que corresponde a las Administraciones educativas, en el ámbito de sus competencias,
-programar la oferta de las enseñanzas de formación profesional. La [Ley Orgánica 3/2022](../../canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md),
+programar la oferta de las enseñanzas de formación profesional. La [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md),
 de 31 de marzo, de ordenación e integración de la Formación Profesional tiene por objeto
 la constitución y ordenación de un sistema único e integrado de formación profesional.
 Actualmente, el desarrollo reglamentario básico de aplicación se encuentra, por un
@@ -341,10 +340,10 @@ Decreto 127/2014, de 28 de febrero, por el que se regulan aspectos específicos 
 ción Profesional Básica de las enseñanzas de formación profesional del sistema educativo,
 se aprueban catorce títulos profesionales básicos, se fijan sus currículos básicos y se modi-
 fica el Real Decreto 1850/2009, de 4 de diciembre, sobre expedición de títulos académicos
-y profesionales correspondientes a las enseñanzas establecidas en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md),
+y profesionales correspondientes a las enseñanzas establecidas en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
 de 3 de mayo de Educación, que recoge la ordenación de estas enseñanzas, no contemplada
 en el Real Decreto 1147/2011, de 29 de julio.
-Asimismo, el Gobierno ha promulgado el [Real Decreto 1085/2020](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1085_2020_correccion_errores_real_decreto_establecen_convalidaciones.md), de 9 de diciembre,
+Asimismo, el Gobierno ha promulgado el [Real Decreto 1085/2020](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1085_2020_establecen_convalidaciones_modulos_profesionales_titulos_formacion.md), de 9 de diciembre,
 por el que se establecen convalidaciones de módulos profesionales de los títulos de Forma-
 ción Profesional del sistema educativo español y las medidas para su aplicación, y se modi-
 fica el Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general
@@ -368,12 +367,12 @@ Actualmente, existe un cuerpo normativo disperso constituido, ente otras, por la
 den 2694/2009, de 9 de junio, por la que se regula el acceso, la matriculación, el proceso de
 evaluación y la acreditación académica de los alumnos que cursen en la Comunidad de
 Madrid la modalidad presencial de la formación profesional del sistema educativo estable-
-cida en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, la Orden 1406/2015, de 18
+cida en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, la Orden 1406/2015, de 18
 de mayo, de la Consejería de Educación, Juventud y Deporte, por la que se regulan en la
 Comunidad de Madrid las enseñanzas de formación profesional en régimen a distancia, la
 Orden 1409/2015, de 18 de mayo, de la Consejería de Educación, Juventud y Deporte, por
 la que se regulan aspectos específicos de la formación profesional básica en la Comunidad
-de Madrid y la Orden 2195/2017, de 15 de junio, de la consejería de Educación, Juventud
+de Madrid y la [Orden 2195/2017](./O2195_2017_formacion_profesional_dual_sistema_educativo_madrid.md), de 15 de junio, de la consejería de Educación, Juventud
 y Deporte, por la que se regulan determinados aspectos de la formación profesional dual del
 sistema educativo de la Comunidad de Madrid. Estas órdenes regulan diferentes aspectos
 de las enseñanzas de formación profesional, generalmente organizativas y procedimenta-
@@ -467,7 +466,7 @@ Educación, Universidades, Ciencia y Portavocía, así como en la disposición f
 del [Decreto 63/2019](../03_ordenacion_curricular_y_ensenanzas/D63_2019_ordenacion_organizacion_formacion_profesional_madrid.md), de 16 de julio,
 DISPONGO:
 
-#### Artículo . #### Artículo . #### Capítulo I
+#### Capítulo I
 
 Disposiciones generales y de organización de las enseñanzas
 de formación profesional
@@ -2325,7 +2324,7 @@ se calificará con la expresión “10-mh”. Para ello la programación didáct
 ma expresa los criterios objetivos que den lugar a esta calificación.
 5.
 En aquellos módulos profesionales en los que el alumno haya solicitado convali-
-dación aportando estudios anteriores a los derivados de la [Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de oc-
+dación aportando estudios anteriores a los derivados de la Ley Orgánica 1/1990, de 3 de oc-
 tubre, de Ordenación General del Sistema Educativo, estudios universitarios, acreditación
 de competencias profesionales o certificaciones académicas oficiales de nivel de idiomas y
 esta haya sido resuelta de forma estimatoria, se indicará en los documentos de evaluación
@@ -3464,7 +3463,7 @@ el que se regulan aspectos específicos de la Formación Profesional Básica de 
 zas de formación profesional del sistema educativo, se aprueban catorce títulos profesiona-
 les básicos, se fijan sus currículos básicos y se modifica el Real Decreto 1850/2009, de 4
 de diciembre, sobre expedición de títulos académicos y profesionales correspondientes a las
-enseñanzas establecidas en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+enseñanzas establecidas en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 2.
 Los módulos profesionales propios de la Comunidad de Madrid podrán ser obje-
 to de convalidación siempre quede garantizada la adquisición por parte del alumno de los
@@ -3521,7 +3520,7 @@ evaluación y acreditación de competencias profesionales establecido en el Real
 to 1224/2009, de 17 de julio, de reconocimiento de competencias profesionales adquiridas
 por experiencia laboral, certificación académica oficial de estudios universitarios cursados,
 certificación académica oficial de estudios de formación profesional correspondientes a tí-
-tulos anteriores a la [Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sis-
+tulos anteriores a la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sis-
 tema Educativo o certificados académicos oficiales de nivel en lengua extranjera.
 Para la convalidación de los módulos profesionales incorporados por la Comunidad de
 Madrid en los planes de estudios de enseñanzas de formación profesional únicamente se po-
@@ -3605,7 +3604,7 @@ resolución dictada al efecto.
 1.
 Las solicitudes de convalidación de los módulos profesionales cuya resolución co-
 rresponda al ministerio competente en materia de Educación, deberán remitirse al mismo,
-siguiendo el procedimiento establecido en el [Real Decreto 1085/2020](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1085_2020_correccion_errores_real_decreto_establecen_convalidaciones.md), de 9 de diciembre,
+siguiendo el procedimiento establecido en el [Real Decreto 1085/2020](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1085_2020_establecen_convalidaciones_modulos_profesionales_titulos_formacion.md), de 9 de diciembre,
 en la forma y los plazos previstos en dicha norma.
 En caso de que el Ministerio con competencia en materia de educación emita resolu-
 ción estimatoria de la convalidación solicitada, si el alumno desea hacer efectiva dicha con-
@@ -3693,7 +3692,7 @@ En caso de producirse silencio administrativo, este tendrá carácter desestimat
 #### Artículo 67. Exención del módulo profesional de FCT
 
 1.
-De conformidad con lo establecido en el artículo 3.4 del [Real Decreto 1085/2020](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1085_2020_correccion_errores_real_decreto_establecen_convalidaciones.md),
+De conformidad con lo establecido en el artículo 3.4 del [Real Decreto 1085/2020](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1085_2020_establecen_convalidaciones_modulos_profesionales_titulos_formacion.md),
 de 9 de diciembre, el módulo profesional de FCT nunca será objeto de convalidación, sino
 de exención total o parcial, que será determinada por su correspondencia con la experien-
 cia laboral.
@@ -3840,7 +3839,7 @@ para la adopción de las medidas que contribuyan a su perfeccionamiento.
 #### Disposición ADICIONAL TERCERA. Aplicabilidad de otras normas
 
 Aquellos aspectos no contemplados en esta Orden relativos a la modalidad dual se re-
-girán por lo dispuesto en la Orden 2195/2017, de 25 de junio, de la Consejería de Educa-
+girán por lo dispuesto en la [Orden 2195/2017](./O2195_2017_formacion_profesional_dual_sistema_educativo_madrid.md), de 25 de junio, de la Consejería de Educa-
 ción, Juventud y Deporte, por la que se regulan determinados aspectos de la Formación pro-
 fesional dual del sistema educativo de la Comunidad de Madrid.
 
@@ -3851,9 +3850,9 @@ BOCM
 Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo
 1.
 Tras la aprobación del Real Decreto por el que se establezca cada uno de los títu-
-los de formación profesional regulados al amparo de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo,
+los de formación profesional regulados al amparo de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo,
 de Educación, que sustituyan a uno o varios ciclos formativos regulados al amparo de la
-[Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema del Sistema Edu-
+Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema del Sistema Edu-
 cativo que formen parte de la oferta educativa de la Comunidad de Madrid, se establecerá
 por Decreto del Consejo de Gobierno de la Comunidad de Madrid el plan de estudios del
 nuevo ciclo formativo con indicación del curso académico en el que comenzará su implan-
@@ -3863,7 +3862,7 @@ micos dejará de impartirse el ciclo formativo que se extingue, regulado al ampa
 Orgánica 1/1990, de 3 de octubre.
 2.
 Una vez que deje de impartirse el ciclo formativo, objeto de extinción, regulado
-al amparo de la [Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, se garantizará que los alumnos que
+al amparo de la Ley Orgánica 1/1990, de 3 de octubre, se garantizará que los alumnos que
 hayan iniciado con anterioridad el ciclo formativo objeto de extinción y tengan aún módu-
 los profesionales pendientes de superar, puedan presentarse a las pruebas para la obtención
 de los títulos de Técnico y Técnico Superior durante los dos cursos académicos siguientes,
@@ -3880,7 +3879,7 @@ rridas las convocatorias de evaluación a las que se refieren los apartados ante
 permitan finalizar estas enseñanzas, ya no podrá ser propuesto para la obtención del título
 correspondiente al ciclo formativo extinguido. No obstante, podrá solicitar un certificado
 de estudios incompleto e incorporarse en el ciclo formativo que lo sustituye, regulado al
-amparo de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de tal forma que podrá acogerse al siste-
+amparo de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de tal forma que podrá acogerse al siste-
 ma de convalidaciones establecido.
 4.
 Al alumnado que curse un ciclo formativo regulado al amparo de la Ley Orgáni-
@@ -3965,7 +3964,7 @@ blecidos por vía reglamentaria.
 
 #### Disposición TRANSITORIA SEGUNDA. Aplicación de los procedimientos de evaluación en los ciclos formativos regulados
 
-al amparo de la [Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre
+al amparo de la Ley Orgánica 1/1990, de 3 de octubre
 1.
 Mientras mantengan su vigencia los títulos regulados al amparo de la Ley Orgá-
 nica 1/1990, de 3 de octubre, y formen parte de la oferta educativa de la Comunidad de Madrid,
@@ -4048,7 +4047,7 @@ a)
 Orden 2694/2009, de 9 de junio, por la que se regula el acceso, la matriculación, el
 proceso de evaluación y la acreditación académica de los alumnos que cursen en la
 Comunidad de Madrid la modalidad presencial de la formación profesional del sis-
-tema educativo establecida en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+tema educativo establecida en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 b)
 Orden 1409/2015, de 18 de mayo, de la Consejería de Educación, Juventud y De-
 porte, por la que se regulan aspectos específicos de la Formación Profesional Bá-
@@ -4058,7 +4057,7 @@ Orden 1406/2015, de 18 de mayo, de la Consejería de Educación, Juventud y De-
 porte, por la que se regulan en la Comunidad de Madrid las enseñanzas de Forma-
 ción Profesional en régimen a distancia.
 2.
-Se derogan los artículos 13, 19, 21, 22, 23 y 24 de la Orden 2195/2017, de 25 de
+Se derogan los artículos 13, 19, 21, 22, 23 y 24 de la [Orden 2195/2017](./O2195_2017_formacion_profesional_dual_sistema_educativo_madrid.md), de 25 de
 junio, de la Consejería de Educación, Juventud y Deporte, por la que se regulan determina-
 dos aspectos de la Formación profesional dual del sistema educativo de la Comunidad de
 Madrid.
@@ -4078,3 +4077,34 @@ El Consejero de Educación, Universidades, Ciencia
 y Portavoz del Gobierno,
 ENRIQUE OSSORIO CRESPO
 (03/8.286/22)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Fundamentado en**: [**D29_2013 Libertad Eleccion Centro Escolar Madrid**](../05_alumnado_y_servicios_escolares/D29_2013_libertad_eleccion_centro_escolar_madrid.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D52_2021 Procedimiento Elaboracion Disposiciones Normativas en Madrid**](../01_marco_normativo_general_y_organico/D52_2021_procedimiento_elaboracion_disposiciones_normativas_madrid.md)
+- [**Ley De Creacion Del Consejo Escolar De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L12_1999_creacion_consejo_escolar_comunidad_madrid.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [**D63_2019 Ordenacion y Organizacion de Formacion Profesional en Madrid**](../03_ordenacion_curricular_y_ensenanzas/D63_2019_ordenacion_organizacion_formacion_profesional_madrid.md)
+- [Decreto 32/2019, de 9 de abril, por el que se establece el marco regulador de la conviv...](../07_convivencia_bienestar_y_protocolos/D32_2019_marco_regulador_convivencia_centros_docentes_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2021-979**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1085_2020_correccion_errores_real_decreto_establecen_convalidaciones.md)
+- [**BOE-A-2020-17274**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1085_2020_establecen_convalidaciones_modulos_profesionales_titulos_formacion.md)
+- [**BOE-A-2021-18812**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**O2195_2017 Formacion Profesional Dual del Sistema Educativo Madrid**](./O2195_2017_formacion_profesional_dual_sistema_educativo_madrid.md)
+

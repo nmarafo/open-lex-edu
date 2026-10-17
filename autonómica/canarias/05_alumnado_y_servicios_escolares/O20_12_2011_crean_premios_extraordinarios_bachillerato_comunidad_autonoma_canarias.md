@@ -25,14 +25,14 @@ tags:
 - excelencia-academica
 - canarias
 fundamentos_derecho:
-- norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2001-7022
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 - norma_id: norm-es-2010-4518
+relaciones: {}
 ---
-# Orden de 20 de diciembre de 2011, por la que se crean los Premios Extraordinarios de Bachillerato, reconocidos por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en el ámbito de la Comunidad Autónoma de Canarias.
+# Orden de 20 de diciembre de 2011, por la que se crean los Premios Extraordinarios de Bachillerato, reconocidos por la Ley Orgánica 2/2006, de 3 de mayo, de Educación, en el ámbito de la Comunidad Autónoma de Canarias.
 
 ## Preámbulo
 
@@ -62,7 +62,7 @@ Hasta ahora la Comunidad Autónoma de Canarias y el propio Ministerio de Educaci
 
 La implantación del nuevo Bachillerato hace necesaria la creación de unos nuevos Premios Extraordinarios de Bachillerato que incentiven y reconozcan el esfuerzo y la dedicación del alumnado que curse estos estudios con una trayectoria académica cualificada.
 
-En tal sentido, la presente Orden desarrolla y actualiza el procedimiento en la Comunidad Autónoma de Canarias para optar a los Premios Extraordinarios de Bachillerato, reconocidos por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, la cual sustituye a la anterior regulación contenida en la Orden de 18 de enero de 2000, por la que se convocan los Premios Extraordinarios de las modalidades de Bachillerato, regulado por la [Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, en el ámbito de la Comunidad Autónoma de Canarias (BOC nº 23, de 23.2.00). Para ello, se establece el procedimiento para la participación del alumnado que haya obtenido el Premio Extraordinario de Bachillerato de Canarias en la convocatoria anual de los Premios Nacionales de Bachillerato regulados en la Orden EDU/2058/2010, de 13 de julio, por la que se regulan los Premios Nacionales de Bachillerato establecidos por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (BOE nº 183, de 29.7.10).
+En tal sentido, la presente Orden desarrolla y actualiza el procedimiento en la Comunidad Autónoma de Canarias para optar a los Premios Extraordinarios de Bachillerato, reconocidos por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, la cual sustituye a la anterior regulación contenida en la Orden de 18 de enero de 2000, por la que se convocan los Premios Extraordinarios de las modalidades de Bachillerato, regulado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, en el ámbito de la Comunidad Autónoma de Canarias (BOC nº 23, de 23.2.00). Para ello, se establece el procedimiento para la participación del alumnado que haya obtenido el Premio Extraordinario de Bachillerato de Canarias en la convocatoria anual de los Premios Nacionales de Bachillerato regulados en la Orden EDU/2058/2010, de 13 de julio, por la que se regulan los Premios Nacionales de Bachillerato establecidos por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (BOE nº 183, de 29.7.10).
 
 En dicha norma estatal se determina, entre otros aspectos, que podrá optar a dichos premios el alumnado que haya obtenido previamente Premio Extraordinario de Bachillerato en el ámbito de gestión directa del Ministerio de Educación o de la Comunidad Autónoma en que haya finalizado dichas enseñanzas y que, además cumplan los otros requisitos establecidos en la antedicha Orden. En concreto, su artículo 4 determina que las Administraciones educativas podrán convocar y conceder Premios Extraordinarios de Bachillerato en sus respectivos ámbitos de competencias, así como regular en sus correspondientes convocatorias todos los aspectos referidos a las pruebas para la concesión de estos premios.
 
@@ -70,7 +70,7 @@ En ese contexto, es necesario adecuar la regulación aplicada en Canarias para, 
 
 De acuerdo con el artículo 3 del Decreto 86/2011, de 8 de julio, del Presidente, por el que se determinan el número, denominación y competencias de las Consejerías, la Consejería de Educación, Universidades y Sostenibilidad asume las competencias que legal y reglamentariamente tenía atribuidas la Consejería de Educación, Universidades, Cultura y Deportes, excepto las correspondientes a las áreas competenciales de cultura y deportes que se encomiendan a la Consejería de Cultura, Deportes, Políticas Sociales y Vivienda.
 
-Por lo expuesto, en virtud de las competencias atribuidas en el artículo 32, apartado c), de la [Ley 1/1983](../../madrid/01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md), de 14 de abril, del Gobierno y de la Administración Pública de la Comunidad Autónoma de Canarias, el artículo 5, apartado 1, letra a), del Reglamento Orgánico de la Consejería de Educación, Cultura y Deportes (BOC nº 148, de 1 de agosto), aprobado por el Decreto 113/2006, de 26 de julio, previo informe preceptivo del Consejo Escolar de Canarias, a iniciativa del Director General de Centros e Infraestructura Educativa y a propuesta de la Viceconsejera de Educación y Universidades,
+Por lo expuesto, en virtud de las competencias atribuidas en el artículo 32, apartado c), de la Ley 1/1983, de 14 de abril, del Gobierno y de la Administración Pública de la Comunidad Autónoma de Canarias, el artículo 5, apartado 1, letra a), del Reglamento Orgánico de la Consejería de Educación, Cultura y Deportes (BOC nº 148, de 1 de agosto), aprobado por el Decreto 113/2006, de 26 de julio, previo informe preceptivo del Consejo Escolar de Canarias, a iniciativa del Director General de Centros e Infraestructura Educativa y a propuesta de la Viceconsejera de Educación y Universidades,
 
 D I S P O N G O:
 
@@ -176,7 +176,7 @@ La Dirección General competente en materia de organización y funcionamiento de
 #### Disposición derogatoria única.
 
 
-Queda derogada la Orden de 18 de enero de 2000, por la que se convocan los Premios Extraordinarios de las modalidades de Bachillerato, regulado por la [Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, en el ámbito de la Comunidad Autónoma de Canarias (BOC nº 23, de 23.2.00).
+Queda derogada la Orden de 18 de enero de 2000, por la que se convocan los Premios Extraordinarios de las modalidades de Bachillerato, regulado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, en el ámbito de la Comunidad Autónoma de Canarias (BOC nº 23, de 23.2.00).
 
 
 #### Disposición final primera.
@@ -197,3 +197,15 @@ EL CONSEJERO DE EDUCACIÓN,
 UNIVERSIDADES Y SOSTENIBILIDAD,
 
 José Miguel Pérez García.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**BOE-A-2010-4518**](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
+

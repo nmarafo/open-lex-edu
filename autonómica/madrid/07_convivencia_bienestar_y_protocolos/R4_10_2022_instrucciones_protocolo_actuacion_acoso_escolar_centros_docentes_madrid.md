@@ -26,15 +26,16 @@ tags:
 - convivencia
 - madrid
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-d61-2019-organizacion-estructura-funcionamiento-inspeccion-educativa-madrid
 - norma_id: norm-mad-o732-2021-desarrollo-decreto-inspeccion-educativa-madrid
 - norma_id: norm-mad-d32-2019
 - norma_id: norm-es-lo-1-1996
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 - norma_id: norm-es-lo-8-2021
+- norma_id: norm-mad-d60-2020
+relaciones: {}
 ---
 # Resolución de 4 de octubre de 2022, de la Viceconsejería de Organización Educativa, por la que se dictan instrucciones a los centros educativos para la aplicación de protocolos de actuación ante cualquier tipo de violencia
 
@@ -46,7 +47,7 @@ Vicepresidencia, Consejería de Educación y Universidades
 RESOLUCIÓN de 4 de octubre de 2022, de la Viceconsejería de Organización
 Educativa, por la que se dictan instrucciones a los centros educativos para la
 aplicación de protocolos de actuación ante cualquier tipo de violencia.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, considera como principio del
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, considera como principio del
 sistema educativo español, en su artículo 1.k), “la educación para la prevención de conflic-
 tos y la resolución pacífica de los mismos, así como para la no violencia en todos los ám-
 bitos de la vida personal, familiar y social, y en especial en el del acoso escolar”.
@@ -69,7 +70,7 @@ munidad educativa, detecten indicios de violencia o por la mera comunicación de
 hechos por parte de los niños o adolescentes.
 En la Comunidad de Madrid, el [Decreto 32/2019](./D32_2019_marco_regulador_convivencia_centros_docentes_madrid.md), de 9 de abril, del Consejo de Gobier-
 no, por el que se establece el marco regulador de la convivencia en los centros docentes de
-la Comunidad de Madrid, modificado por el Decreto 60/2020, de 29 de julio, asigna fun-
+la Comunidad de Madrid, modificado por el [Decreto 60/2020](./D60_2020_modificacion_decreto_marco_regulador_convivencia_centros_docentes_madrid.md), de 29 de julio, asigna fun-
 ciones específicas para la Inspección Educativa en el ámbito de la convivencia y regula las
 atribuciones de la Unidad de convivencia y contra el acoso escolar.
 Igualmente, la [Orden 732/2021](../04_organizacion_escolar_y_funcionamiento/O732_2021_desarrollo_decreto_inspeccion_educativa_madrid.md), de 24 de marzo, de la Consejería de Educación y Ju-
@@ -391,3 +392,19 @@ y será de aplicación a partir del curso 2022-23.
 Madrid, a 4 de octubre de 2022.—El Viceconsejero de Organización Educativa, Ma-
 nuel Bautista Monjón.
 (03/19.470/22)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**Reglamento Organico De La Inspeccion Educativa De La Comunidad De Madrid**](../04_organizacion_escolar_y_funcionamiento/D61_2019_organizacion_estructura_funcionamiento_inspeccion_educativa_madrid.md)
+- [**Desarrollo De La Organizacion Y Funcionamiento De La Inspeccion Educativa Madrid**](../04_organizacion_escolar_y_funcionamiento/O732_2021_desarrollo_decreto_inspeccion_educativa_madrid.md)
+- [Decreto 32/2019, de 9 de abril, por el que se establece el marco regulador de la conviv...](./D32_2019_marco_regulador_convivencia_centros_docentes_madrid.md)
+- [**LO1_1996 Proteccion Juridica del Menor**](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- [**D60_2020 Modificacion del Decreto 32_2019 de Convivencia Escolar Madrid**](./D60_2020_modificacion_decreto_marco_regulador_convivencia_centros_docentes_madrid.md)
+

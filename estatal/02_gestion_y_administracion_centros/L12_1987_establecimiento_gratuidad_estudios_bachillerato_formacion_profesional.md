@@ -32,13 +32,6 @@ tags:
 relaciones:
   cita:
   - norma_id: norm-es-lo-8-1985
-  - norma_id: norm-es-c-1978
-  - norma_id: norm-es-lo-8-1985
-    articulos_destino:
-    - Art. 27
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 27
   fundamentado_en:
   - norma_id: norm-es-ce-1978
   - norma_id: norm-es-lo-8-1985
@@ -46,9 +39,6 @@ relaciones:
   - norma_id: norm-es-lo-2-2006
   fundamentos_derecho:
   - norma_id: norm-es-ce-1978
-  articulos:
-  - norma_id: '1'
-  - norma_id: '6'
 fundamentos_derecho:
 - norma_id: norm-es-lo-8-1985
 ---
@@ -64,7 +54,7 @@ A todos lo que la presente vieren y entendieren.
 
 Sabed: Que las Cortes Generales han aprobado y Yo vengo en sancionar la siguiente Ley:
 
-La Constitución española, en su articulo 27.4, establece que «la enseñanza básica es obligatoria y gratuita». Aunque la plena escolarización de los niños comprendidos entre los seis y los catorce años es ya una realidad desde hace tiempo, la [Ley Orgánica 8/1985](LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, ha venido a garantizar la gratuidad de dicha enseñanza básica.
+La Constitución española, en su articulo 27.4, establece que «la enseñanza básica es obligatoria y gratuita». Aunque la plena escolarización de los niños comprendidos entre los seis y los catorce años es ya una realidad desde hace tiempo, la [Ley Orgánica 8/1985](./LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, ha venido a garantizar la gratuidad de dicha enseñanza básica.
 
 Paralelamente a lo anterior, se ha venido acentuando en los últimos años la tendencia a la generalización de la escolarización de los jóvenes hasta los dieciséis años, lo que aconseja la supresión de las tasas académicas para los alumnos que cursen estudios de Bachillerato, Formación Profesional y Artes Aplicadas y Oficios Artísticos en Centro públicos, así como la de aquéllas que vienen abonando los alumnos que cursan los mencionados estudios en Centros privados. Todo ello con el fin de hacer efectivo el derecho que todos tienen a acceder a niveles superiores de educación, según lo dispuesto en el artículo 1.°, 2, de la mencionada Ley Orgánica.
 
@@ -284,24 +274,26 @@ FELIPE GONZÁLEZ MÁRQUEZ
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md)
-- **Fundamento de**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **CE_1978 Constitucion Espanola**
+- **Fundamentado en**: **LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**
+- **Fundamento de**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md)
+- **CE_1978 Constitucion Espanola**
+- **LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
+### Relaciones Directas
+- **Cita**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md)
 - **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
 - **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md)
 - **Fundamento de**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md)
-- **Cita a**: `norm-es-c-1978`
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md) (Art. 27)
-- **Cita a**: `norm-es-c-1978` (Art. 27)
+- **Fundamentos derecho**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+
+### Fundamentos de Derecho
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md)
+

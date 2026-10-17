@@ -1,7 +1,9 @@
 ---
 id: norm-ast-d249-2007
 codigo_sintetizado: D249/2007
-titulo: Decreto 249/2007, de 26 de septiembre, por el que se regulan los derechos y deberes del alumnado y normas de convivencia en los centros docentes no universitarios sostenidos con fondos públicos del Principado de Asturias
+titulo: Decreto 249/2007, de 26 de septiembre, por el que se regulan los derechos
+  y deberes del alumnado y normas de convivencia en los centros docentes no universitarios
+  sostenidos con fondos públicos del Principado de Asturias
 jurisdiccion: Principado de Asturias
 ambito: Autonómico
 organo_emisor: Consejería de Educación y Ciencia
@@ -24,15 +26,12 @@ tags:
 - mediacion-escolar
 - comision-convivencia
 - Asturias
-relaciones:
-  fundamentado_en:
-  - norma_id: norm-est-lo-2-2006
-    tipo: Ley Orgánica
-    numero: 2/2006
-    titulo: Ley Orgánica 2/2006, de 3 de mayo, de Educación
-  desarrolla: []
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-8-1985
 ---
-
 # Decreto 249/2007, de 26 de septiembre, por el que se regulan los derechos y deberes del alumnado y normas de convivencia en los centros docentes no universitarios sostenidos con fondos públicos del Principado de Asturias
 
 ## Preámbulo
@@ -56,7 +55,7 @@ conocer y hacer el seguimiento del grado de satisfacción de los niños, niñas 
 de Asturias, de las políticas públicas desarrolladas, así como de la promoción de la 
 colaboración y coordinación entre l as distintas administraciones e instituciones públicas y 
 privadas que desarrollan actividades a favor de la infancia y la adolescencia. 
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación, señala como uno de los fines del 
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, señala como uno de los fines del 
 sistema educativo la educación en el respeto de los derechos y libertades fundamentales, en 
 la igualdad de derechos y oportunidades entre hombres y mujeres, en la igualdad de trato y 
 no discriminación de las personas con discapacidad, en el ejercicio de la tolerancia y de la 
@@ -89,7 +88,7 @@ orgánicas que, conforme al apartado 1  del artículo 81 de la misma, lo desarro
 perjuicio de las facultades que atribuye al Estado el número 30 del apartado 1 del artículo 
 149 y de la alta inspección para su cumplimiento y garantía. Más concretamente, la 
 disposición adicional sexta d e la Ley Orgánica de Educación y las disposiciones adicional 
-primera y final primera de la Ley Orgánica 8/1985, ya mencionada, establecen que el Estado 
+primera y final primera de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), ya mencionada, establecen que el Estado 
 y las Comunidades Autónomas desarrollarán ambas leyes, y reservan al Estado la 
 competencia para dicho de sarrollo en lo referente a determinadas materias, entre las cuales 
 no se encuentran las reguladas en el presente Decreto. 
@@ -140,7 +139,7 @@ requieran la presencia del profesorado.
 
 ### Artículo 2. Principios generales. 
 
-Además de los principios generales establecidos en el artículo 1 de la Ley Orgánica 2/2006, 
+Además de los principios generales establecidos en el artículo 1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), 
 de 3 de mayo, de Educación, y en el artíc ulo 3 de la Ley del Principado de Asturias 3/2013, 
 de 28 de junio, los principios generales que inspiran el presente decreto son: 
  
@@ -164,7 +163,7 @@ la mejora permanente de la convivencia.
 f) La participación de la comunidad educativa en la elaboración de las normas de convivencia 
 del centro docente.  
 g) El impulso desde la administración educativa de los mecanismos necesarios  para facilitar 
-las funciones del profesorado previstas en el artículo 91 de la Ley Orgánica 2/2006, de 3 de 
+las funciones del profesorado previstas en el artículo 91 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de 
 mayo, y su reconocimiento como un referente de autoridad. 
 h) La autonomía de los centros para dar respuesta propia a los problemas específicos de la 
 comunidad educativa en el marco de lo que establezca la legislación vigente. 
@@ -236,7 +235,7 @@ identidad del sujeto, hecho y fundamento.
 1. El alumnado tiene derecho a recibir una formación integral que contribuya al pleno 
 desarrollo de su personalidad. 
 2. La formación a que se refiere el apartado anterior se ajustará a los principios y fines del 
-sistema educativo establecidos en los artículos 1 y 2 de la Ley Orgánica 2/2006, de 3 de 
+sistema educativo establecidos en los artículos 1 y 2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de 
 mayo, de Educación. 
 3. Todo el alumnado tiene el derecho y el deber de conocer la Constitución Es pañola y el 
 Estatuto de Autonomía del Principado de Asturias. 
@@ -377,7 +376,7 @@ desarrollará de acuerdo con la legislación vigente y teniendo en cuenta el nor
 de las actividades docentes. 
 6. Los alumnos o alu mnas podrán asociarse, en función de su edad, creando organizaciones 
 de acuerdo con la Ley y con las normas reglamentariamente establecidas, y con los fines 
-previstos en el artículo 7.2 de la Ley Orgánica 8/1985, de 13 de julio, reguladora del Derecho 
+previstos en el artículo 7.2 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 13 de julio, reguladora del Derecho 
 a la Educación. La Administración Educativa favorecerá el ejercicio del derecho de asociación 
 del alumnado, así como la formación de federaciones y confederaciones. 
 7. En el reglamento de régimen interior de los centros se establecerán las previsiones 
@@ -534,7 +533,7 @@ consentimiento expreso.
 
 ### Artículo 20. Planes Integrales de Convivencia. 
 
-1. Conforme se establece en el artículo 124.1 de la Ley Orgánica 2/2006, de 3 de mayo, los 
+1. Conforme se establece en el artículo 124.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, los 
 centros docentes elaborarán un Plan Integral de Convivencia cuya concreción anual se 
 incorporará a la programación general anual. 
 2. El Plan Integral de Convivencia se inspirará en el ejercicio y el respeto de los derechos y 
@@ -1046,7 +1045,7 @@ o) Las conductas que puedan considerarse acoso escolar realizado por cualquier m
 cualquier soporte. 
 2. Cualquier conducta de las indicadas en el apartado anterior que afecte al profesorado 
 tendrá la consideración de conducta gravemente contraria a su autoridad. 
-3. Conforme se establece en el artículo 124.2 de la Ley Orgánica 2/2006, de 3 de mayo, 
+3. Conforme se establece en el artículo 124.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, 
 aquellas conductas que atenten contra la dignidad personal de otros miembros de la 
 comunidad educativa, que tengan como origen o consecuencia una discriminación o acoso 
 basado en el género, orientación o identidad sexual, o un origen racial, étnico, religioso, de 
@@ -1166,7 +1165,7 @@ para entenderla desestimada por silencio administrativo.
 2. Asimismo, las correcciones educativas adoptadas por el director o directora en relac ión 
 con las conductas del alumnado a que se refiere el artículo 39 del presente Decreto podrán 
 ser revisadas por el Consejo Escolar a instancia de los padres del alumnado, de acuerdo con 
-lo establecido en el artículo 127 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación. A 
+lo establecido en el artículo 127 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. A 
 tales efectos, el director o directora convocará una sesión extraordinaria del Consejo Escolar 
 en el plazo máximo de dos días lectivos, contados desde que se presentó la reclamación a la 
 que se refiere el apartado 1, para que este órg ano se pronuncie sobre la conveniencia o no 
@@ -1278,14 +1277,14 @@ f) Recursos o reclamaciones que procedan contra la resolución.
 3. El director o directora comunicará a la Dirección General competente en materia de 
 centros y al Servicio de Inspección Educativa la resolución adoptada y la notificará al alumno 
 o alumna y a su padre, madre o tutor y tutora legal de conformidad con lo establecido en el 
-artículo 40 de la Ley 39/2015, de 1 de octubre. 
+artículo 40 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre. 
 
 ### Artículo 49. Recursos y reclamaciones. 
 
 1. Contra la resolución dictada por el director o d irectora de un centro docente público se 
 podrá interponer recurso de alzada en el plazo de un mes, ante la persona titular de la 
 Consejería competente en materia de educación, de conformidad con lo establecido en los 
-artículos 121 y 122 de la Ley 39/2015, de 1 de octubre , del Procedimiento Administrativo 
+artículos 121 y 122 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre , del Procedimiento Administrativo 
 Común de las Administraciones Públicas. 
 2. Contra la resolución que haya sido dictada por el director o directora de un centro docente 
 privado concertado se podrá presentar, en el plazo de un mes, reclamación ante la persona 
@@ -1341,3 +1340,13 @@ este Decreto.
 Segunda. Entrada en vigor. 
 El presente Decreto entrará en vigor el día siguiente de su publicación en el BOLETÍN 
 OFICIAL del Principado de Asturias.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+

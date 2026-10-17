@@ -31,29 +31,32 @@ tags:
 relaciones:
   fundamentado_en:
   - norma_id: norm-es-lo-2-2006
-  - norma_id: norm-and-l-17-2007
 fundamentos_derecho:
 - norma_id: norm-and-l12-2007-promocion-igualdad-genero-andalucia
 - norma_id: norm-and-l17-2007
 - norma_id: norm-and-l6-2006-gobierno-comunidad-autonoma-andalucia
 - norma_id: norm-and-l9-2007-administracion-junta-andalucia-laja
 - norma_id: norm-and-d285-2010-regulacion-sistema-informacion-seneca-andalucia
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+categoria: 03_ordenacion_curricular_y_ensenanzas
+fecha_promulgacion: '2019-10-15'
+comunidad_autonoma: Andalucía
+fuente_pdf_oficial: http://www.juntadeandalucia.es/boja/2019/199/1
 ---
+
 # Orden de 16 de septiembre de 2019, por la que se regulan las pruebas para la obtención del título de Graduado en Educación Secundaria Obligatoria para personas mayores de dieciocho años y se determina el proceso específico de obtención de clave iANDE dirigido a las personas interesadas en la inscripción de las pruebas extraordinarias de obtención de títulos de FP.
 
 ## Preámbulo
 La Comunidad Autónoma de Andalucía ostenta la competencia compartida para el establecimiento de los planes de estudio, incluida la ordenación curricular, de conformidad con lo dispuesto en el artículo 52.2 del Estatuto de Autonomía para Andalucía, sin perjuicio de lo recogido en el artículo 149.1.30.ª de la Constitución Española, a tenor del cual corresponde al Estado dictar las normas básicas para el desarrollo del artículo 27 de la norma fundamental, a fin de garantizar el cumplimiento de las obligaciones de los poderes públicos en esta materia.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación en su título I dedica una especial atención a la educación de personas adultas, a quienes se debe ofrecer la posibilidad de formarse dentro y fuera del sistema educativo, a través de aprendizajes formales y no formales, de modo que puedan adquirir, actualizar, completar o ampliar sus conocimientos y aptitudes para su desarrollo profesional y personal.
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación en su título I dedica una especial atención a la educación de personas adultas, a quienes se debe ofrecer la posibilidad de formarse dentro y fuera del sistema educativo, a través de aprendizajes formales y no formales, de modo que puedan adquirir, actualizar, completar o ampliar sus conocimientos y aptitudes para su desarrollo profesional y personal.
 La educación, como servicio público, ha de dar respuesta a las necesidades cambiantes que plantea la ciudadanía. De ahí la importancia de fomentar un aprendizaje que se desarrolle durante toda la trayectoria vital.
 La [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de diciembre, de Educación en Andalucía dedica su Capítulo IX a la educación permanente de personas adultas, concebida como una educación de carácter flexible que dé respuesta a las necesidades formativas de la ciudadanía a lo largo de la vida.
 Desde esta perspectiva, es fundamental que las Administraciones Públicas promuevan ofertas no rígidas de aprendizaje que permitan la actualización de conocimientos necesarios para afrontar los retos de las nuevas sociedades, así como enseñanzas y pruebas que conlleven, en su caso, la obtención de titulaciones. Esto requiere de un diseño adaptable que establezca conexiones entre los distintos tipos de enseñanzas, facilite el paso de unas a otras, permita la configuración de itinerarios formativos en consonancia con los intereses personales y valide la experiencia adquirida por otras vías.
-En este sentido, el artículo 68.2 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, y el artículo 106.1 de la [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de diciembre, establecen que corresponde a las Administraciones educativas, en el ámbito de sus competencias, organizar periódicamente pruebas para que las personas mayores de dieciocho años puedan obtener directamente el título de Graduado en Educación Secundaria Obligatoria, siempre que hayan alcanzado los objetivos de la etapa y el adecuado grado de adquisición de las competencias correspondientes.
+En este sentido, el artículo 68.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, y el artículo 106.1 de la [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de diciembre, establecen que corresponde a las Administraciones educativas, en el ámbito de sus competencias, organizar periódicamente pruebas para que las personas mayores de dieciocho años puedan obtener directamente el título de Graduado en Educación Secundaria Obligatoria, siempre que hayan alcanzado los objetivos de la etapa y el adecuado grado de adquisición de las competencias correspondientes.
 De igual modo se estipula en la disposición adicional cuarta apartado 5, dedicada a la educación de personas adultas, del Real Decreto 1105/2014, de 26 de diciembre, por el que se establece el currículo básico de la Educación Secundaria Obligatoria y del Bachillerato. O en la disposición adicional segunda apartado 9 del Decreto 111/2016, de 14 de junio, por el que se establece la ordenación y el currículo de la Educación Secundaria Obligatoria en la Comunidad Autónoma de Andalucía, que añade además que estas pruebas se organizarán basándose en los tres ámbitos de conocimiento establecidos en el apartado 3 de la misma disposición: Ámbito científico-tecnológico, Ámbito de comunicación y Ámbito social, y que la calificación final de Educación Secundaria Obligatoria será la nota obtenida en dichas pruebas.
 La Orden de 28 de diciembre de 2017, por la que se establece la ordenación y el currículo de la Educación Secundaria Obligatoria para personas adultas en la Comunidad Autónoma de Andalucía, desarrolla el currículo de esas enseñanzas, la evaluación, la titulación, la valoración inicial de los conocimientos y experiencias adquiridos y el reconocimiento de las equivalencias con los estudios previos superados.
 La materia que se recoge en la presente Orden se encontraba establecida hasta ahora en la Orden de 8 de enero de 2009, por la que se regulan las pruebas para la obtención del título de Graduado en Educación Secundaria Obligatoria, para personas mayores de dieciocho años. El desarrollo de una nueva norma se justifica por la necesidad de adaptarse a lo establecido en la disposición adicional segunda del Decreto 111/2016, de 14 de junio y a lo estipulado en la Orden de 28 de diciembre de 2017. También la experiencia acumulada en tantos años de organización de estas pruebas aconseja una revisión y simplificación del procedimiento de admisión y de comunicación con la ciudadanía acorde con la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
@@ -206,7 +209,7 @@ Los listados y actuaciones a los que, de acuerdo con lo dispuesto en esta orden,
 Cada uno de los anexos correspondientes a esta orden contará con su equivalente en soporte electrónico, según establezca la normativa vigente al respecto. Para ello, la Administración educativa establecerá los mecanismos que garanticen la autenticidad de la información contenida en los mismos.
 
 ### Disposición adicional tercera. Datos personales.
-En la obtención, seguridad y confidencialidad de los datos personales se garantizarán los derechos de las personas interesadas conforme a lo dispuesto en la legislación vigente en materia de protección de datos de carácter personal y, en todo caso, a lo establecido en la disposición adicional vigesimotercera de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+En la obtención, seguridad y confidencialidad de los datos personales se garantizarán los derechos de las personas interesadas conforme a lo dispuesto en la legislación vigente en materia de protección de datos de carácter personal y, en todo caso, a lo establecido en la disposición adicional vigesimotercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 ### Disposición derogatoria única. Derogación normativa.
 Queda derogada la Orden de 8 de enero de 2009, por la que se regulan las pruebas para la obtención del título de Graduado en Educación Secundaria Obligatoria, para personas mayores de dieciocho años, así como todas aquellas normas de inferior o igual rango cuyo contenido se oponga a lo establecido en la presente Orden.
@@ -218,3 +221,21 @@ FRANCISCO JAVIER IMBRODA ORTIZ
 Consejero de Educación y Deporte
 Disposición siguiente
 
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía.](../01_marco_normativo_general_y_organico/L12_2007_promocion_igualdad_genero_andalucia.md)
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md)
+- [Decreto 285/2010, de 11 de mayo, por el que se regula el Sistema de Información Séneca ...](../02_gestion_y_administracion_centros/D285_2010_regulacion_sistema_informacion_seneca_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

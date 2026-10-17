@@ -25,10 +25,11 @@ tags:
 relaciones:
   desarrolla:
   - norma_id: norm-es-lo-2-2006
-  fundamentado_en:
-  - norma_id: norm-es-constitucion-1978
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-ext-l8-2001
 ---
-
 ## Preámbulo
 
 [Bloque 1: #preambulo]
@@ -43,9 +44,9 @@ I
 
 En una sociedad democrática avanzada la educación es esencial para garantizar la cohesión y la convivencia social, la igualdad de los individuos y de los grupos en que se integran y el libre desarrollo de la personalidad.
 
-La educación posee una dimensión individual, en cuanto derecho fundamental de todas las personas, tal como establece el artículo 27.1 de la Constitución Española, y también institucional y de prestación, precisamente a causa de su relevancia social. Ese reconocimiento se desarrolló de manera significativa en la Ley Orgánica 8/1985, de 3 de julio, Reguladora del Derecho a la Educación, que fija diversos fines, derechos y principios organizativos que deben regir la actividad educativa en todo el Estado, y que esta Ley de la Asamblea de Extremadura viene a completar.
+La educación posee una dimensión individual, en cuanto derecho fundamental de todas las personas, tal como establece el artículo 27.1 de la Constitución Española, y también institucional y de prestación, precisamente a causa de su relevancia social. Ese reconocimiento se desarrolló de manera significativa en la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, Reguladora del Derecho a la Educación, que fija diversos fines, derechos y principios organizativos que deben regir la actividad educativa en todo el Estado, y que esta Ley de la Asamblea de Extremadura viene a completar.
 
-En el sentido expuesto, el preámbulo de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, recuerda que la educación es «un instrumento para la mejora de la condición humana y de la vida colectiva». Esta Ley del Estado supuso una nueva y detallada ordenación del sistema educativo cuyas normas básicas demandan un desarrollo legislativo, adecuadamente diferenciado por parte de cada Comunidad Autónoma según su realidad específica. Procede, por tanto, la promulgación de una legislación extremeña que, asumiendo una dirección política autónoma, contribuya a satisfacer estas aspiraciones.
+En el sentido expuesto, el preámbulo de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, recuerda que la educación es «un instrumento para la mejora de la condición humana y de la vida colectiva». Esta Ley del Estado supuso una nueva y detallada ordenación del sistema educativo cuyas normas básicas demandan un desarrollo legislativo, adecuadamente diferenciado por parte de cada Comunidad Autónoma según su realidad específica. Procede, por tanto, la promulgación de una legislación extremeña que, asumiendo una dirección política autónoma, contribuya a satisfacer estas aspiraciones.
 
 La educación es un servicio público esencial para esta región, como se pone de manifiesto en el artículo 10.1.4 del Estatuto de Autonomía de Extremadura, al asumir competencias en materia de educación en toda su extensión, niveles y grados, y que está integrado por el conjunto de los centros sostenidos con fondos públicos, que forman un sistema con unos objetivos comunes, ampliamente compartidos por toda la sociedad extremeña.
 
@@ -3211,7 +3212,7 @@ Subir
 
 ### Disposición final primera. Modificación de la Ley 8/2001, de 14 de junio, por la que se regulan los Consejos Escolares de Extremadura.
 
-Se modifica el artículo 12.2 de la Ley 8/2001, de 14 de junio, por la que se regulan los Consejos Escolares de Extremadura, al que se añade una letra n) con el siguiente tenor literal:
+Se modifica el artículo 12.2 de la [Ley 8/2001](../02_gestion_y_administracion_centros/L8_2001_regulacion_consejos_escolares.md), de 14 de junio, por la que se regulan los Consejos Escolares de Extremadura, al que se añade una letra n) con el siguiente tenor literal:
 
 «n) Un representante del Instituto de la Mujer de Extremadura a propuesta de dicho organismo.»
 
@@ -3240,3 +3241,16 @@ Por tanto, ordeno a todos los ciudadanos, que sea de aplicación esta ley, que c
 Mérida, 7 de marzo de 2011.–El Presidente de la Junta de Extremadura, Guillermo Fernández Vara.
 
 Subir
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**L8/2001**](../02_gestion_y_administracion_centros/L8_2001_regulacion_consejos_escolares.md)
+

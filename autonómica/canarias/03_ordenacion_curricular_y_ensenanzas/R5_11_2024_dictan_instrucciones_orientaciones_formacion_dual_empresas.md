@@ -35,22 +35,12 @@ relaciones:
     articulos_destino:
     - Art. 133
     - Art. 42
-  - norma_id: norm-can-res-134
-    titulo_destino: Título III
-    articulos_destino:
-    - Art. 133
-    - Art. 42
   - norma_id: norm-es-lo-2-2006
     titulo_destino: Título III
     articulos_destino:
     - Art. 133
     - Art. 42
   - norma_id: norm-es-2001-7022
-    titulo_destino: Título III
-    articulos_destino:
-    - Art. 133
-    - Art. 42
-  - norma_id: norm-es-lo-3-2022
     titulo_destino: Título III
     articulos_destino:
     - Art. 133
@@ -95,42 +85,6 @@ relaciones:
     - Art. 10
     - Art. 35
     - Art. 33
-  - norma_id: norm-es-rd-659-2023
-    articulos_destino:
-    - Art. 11
-    - Art. 10
-    - Art. 35
-    - Art. 33
-  - norma_id: norm-es-lo-2-2006
-    articulos_destino:
-    - Art. 42
-    - Art. 27
-    - Art. 20
-  - norma_id: norm-es-2021-20113
-    articulos_destino:
-    - Art. 42
-    - Art. 27
-    - Art. 20
-  - norma_id: norm-es-rd-659-2023
-    articulos_destino:
-    - Art. 42
-    - Art. 27
-    - Art. 20
-  - norma_id: norm-es-2010-12201
-    articulos_destino:
-    - Art. 42
-    - Art. 27
-    - Art. 20
-  - norma_id: norm-es-rd-659-2023
-    articulos_destino:
-    - Art. 71
-    - Art. 72
-  - norma_id: norm-es-rd-659-2023
-    articulos_destino:
-    - Art. 152
-  - norma_id: norm-es-rd-659-2023
-    capitulo_destino: Capítulo IV
-    seccion_destino: Sección 6.ª
   cita:
   - norma_id: norm-can-d-84-2024
   - norma_id: norm-es-lo-3-2018
@@ -184,7 +138,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-can-d-84-2024
   - norma_id: norm-can-lo-1-2018
   - norma_id: norm-can-res-134
@@ -205,10 +158,9 @@ fundamentos_derecho:
 - norma_id: norm-can-d-84-2024
 - norma_id: norm-can-l-6-2014
 - norma_id: norm-can-lo-1-2018
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-can-res-134
 - norma_id: norm-es-lo-1-1996
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2001-7022
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-rd-132-2010
@@ -219,23 +171,24 @@ fundamentos_derecho:
 - norma_id: norm-es-2024-10685
 - norma_id: norm-es-rd-659-2023
 - norma_id: norm-es-2010-12201
+- norma_id: norm-can-o-1-3-2011
 ---
-# Resolución de 5 de noviembre de 2024,de la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial, por la que se dictan instrucciones y orientaciones para la formación dual en empresas u organismos equiparados en los Certificados Profesionales (Grado C), los Ciclos Formativos de Grado Básico, Medio y Superior (Grados D, niveles 1, 2 y 3) y Cursos de Especialización (Grado E, niveles 2 y 3), en aplicación del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, en los centros docentes no universitarios de la Comunidad Autónoma de Canarias.
+# Resolución de 5 de noviembre de 2024,de la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial, por la que se dictan instrucciones y orientaciones para la formación dual en empresas u organismos equiparados en los Certificados Profesionales (Grado C), los Ciclos Formativos de Grado Básico, Medio y Superior (Grados D, niveles 1, 2 y 3) y Cursos de Especialización (Grado E, niveles 2 y 3), en aplicación del Real Decreto 659/2023, de 18 de julio, en los centros docentes no universitarios de la Comunidad Autónoma de Canarias.
 
 ## Preámbulo
 
-Consejería de Educación, Formación Profesional, Actividad Física y Deportes Resolución de 5 de noviembre de 2024, por la que se dictan instrucciones y orientaciones para la formación dual en empresas u organismos equiparados en los Certificados Profesionales (Grado C), los Ciclos Formativos de Grado Básico, Medio y Superior (Grados D, niveles 1, 2 y 3) y Cursos de Especialización (Grado E, niveles 2 y 3), en aplicación del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, en los centros docentes no universitarios de la Comunidad Autónoma de Canarias. La [Ley Orgánica 3/2022](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de ordenación e integración de la Formación Profesional, da relevancia a la formación del individuo a lo largo de la vida profesional y personal, acompañándolo en la toma de decisiones en cuanto a formación se refiere, desde la enseñanza básica, pasando por la enseñanza postobligatoria y finalizando en el desarrollo personal, social y profesional, proporcionando la cualificación de calidad y la empleabilidad necesaria para el avance de nuestro país. Se abre así todo un amplio abanico de posibilidades formativas que necesitan de la articulación de una resolución transitoria que dicte instrucciones para cursar la formación en centros de trabajo u organismos equiparados, dirigidas a centros docentes de titularidad pública y privada que impartan Grados C (Certificados Profesionales), Ciclos Formativos de Grados D en los niveles 1 (Ciclos Formativos de Grado Básico), 2 (Ciclos Formativos de Grado Medio) y 3 (Ciclos Formativos de Grado Superior), y los Cursos de Especialización de nivel 2 (Especialista) y 3 (Máster) en el actual sistema canario de enseñanzas de formación profesional específica, hasta el desarrollo de un nuevo Decreto en la Comunidad Autónoma de Canarias que establezca el nuevo marco de ordenación del Sistema de Formación Profesional en nuestro ámbito educativo, teniendo como referente el [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, que regula el carácter dual a estas enseñanzas. Vista la necesidad de establecer instrucciones y orientaciones para la implantación y desarrollo de la formación de carácter dual en empresa u organismos equiparados en la Comunidad Autónoma de Canarias, y de acuerdo con los siguientes ANTECEDENTES DE HECHO
-Primero.- Con la publicación de la [Ley Orgánica 3/2022](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de ordenación e integración de la Formación Profesional, en adelante LOOIFP, se regula en España el carácter dual de toda la formación profesional, declarando este carácter a los grados C, D y, en su caso, E del Sistema de Formación Profesional Español. La citada ley ha dado un nuevo enfoque a la formación profesional, pues pone el foco en la corresponsabilidad y la colaboración que, respecto a la formación, tienen los centros y las empresas u organismos equiparados, poniendo de manifiesto la importancia de los derechos y deberes de estas entidades colaboradoras con el Sistema de Formación Profesional y su papel en la acción formativa.
+Consejería de Educación, Formación Profesional, Actividad Física y Deportes Resolución de 5 de noviembre de 2024, por la que se dictan instrucciones y orientaciones para la formación dual en empresas u organismos equiparados en los Certificados Profesionales (Grado C), los Ciclos Formativos de Grado Básico, Medio y Superior (Grados D, niveles 1, 2 y 3) y Cursos de Especialización (Grado E, niveles 2 y 3), en aplicación del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, en los centros docentes no universitarios de la Comunidad Autónoma de Canarias. La [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de ordenación e integración de la Formación Profesional, da relevancia a la formación del individuo a lo largo de la vida profesional y personal, acompañándolo en la toma de decisiones en cuanto a formación se refiere, desde la enseñanza básica, pasando por la enseñanza postobligatoria y finalizando en el desarrollo personal, social y profesional, proporcionando la cualificación de calidad y la empleabilidad necesaria para el avance de nuestro país. Se abre así todo un amplio abanico de posibilidades formativas que necesitan de la articulación de una resolución transitoria que dicte instrucciones para cursar la formación en centros de trabajo u organismos equiparados, dirigidas a centros docentes de titularidad pública y privada que impartan Grados C (Certificados Profesionales), Ciclos Formativos de Grados D en los niveles 1 (Ciclos Formativos de Grado Básico), 2 (Ciclos Formativos de Grado Medio) y 3 (Ciclos Formativos de Grado Superior), y los Cursos de Especialización de nivel 2 (Especialista) y 3 (Máster) en el actual sistema canario de enseñanzas de formación profesional específica, hasta el desarrollo de un nuevo Decreto en la Comunidad Autónoma de Canarias que establezca el nuevo marco de ordenación del Sistema de Formación Profesional en nuestro ámbito educativo, teniendo como referente el [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, que regula el carácter dual a estas enseñanzas. Vista la necesidad de establecer instrucciones y orientaciones para la implantación y desarrollo de la formación de carácter dual en empresa u organismos equiparados en la Comunidad Autónoma de Canarias, y de acuerdo con los siguientes ANTECEDENTES DE HECHO
+Primero.- Con la publicación de la [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de ordenación e integración de la Formación Profesional, en adelante LOOIFP, se regula en España el carácter dual de toda la formación profesional, declarando este carácter a los grados C, D y, en su caso, E del Sistema de Formación Profesional Español. La citada ley ha dado un nuevo enfoque a la formación profesional, pues pone el foco en la corresponsabilidad y la colaboración que, respecto a la formación, tienen los centros y las empresas u organismos equiparados, poniendo de manifiesto la importancia de los derechos y deberes de estas entidades colaboradoras con el Sistema de Formación Profesional y su papel en la acción formativa.
 Segundo.- La publicación del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, modificado por el Real
 
 Decreto 658/2024, de 9 de julio, conlleva el establecimiento de las reglas generales de la formación práctica, la formalización de los periodos en formación en empresa y todo lo relacionado con su puesta en práctica y las funciones de las tres entidades que en ella confieren: alumnado, centro y empresas u organismos equiparados. Este Real Decreto pone de relieve los requisitos que deben cumplir las personas que realicen este proceso formativo, los mecanismos necesarios que justifiquen su exención y los cometidos que debe llevar a cabo el tutor o tutora de empresa para el seguimiento y evaluación de esta fase con el fin de garantizar el aprovechamiento con éxito del alumnado.
 Tercero.- Con la implantación del nuevo sistema de formación dual, la enseñanza de formación profesional se extiende de manera teórica y de manera práctica en las empresas u organismos equiparados, lo que supone la práctica extinción del módulo de formación en centros de trabajo, denominado FCT, en el curso 2025-2026, establecido en el artículo 25 l.
 
-Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional. Sin embargo, el módulo de FCT seguirá impartiéndose en aquellos títulos de formación profesional aún vigentes y que fueron creados bajo el amparo de la [Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre ( LOGSE).
+Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional. Sin embargo, el módulo de FCT seguirá impartiéndose en aquellos títulos de formación profesional aún vigentes y que fueron creados bajo el amparo de la Ley Orgánica 1/1990, de 3 de octubre ( LOGSE).
 Cuarto.- El adelanto en la Comunidad Autónoma de Canarias de los ciclos formativos de grado básico [Grado D, nivel 1 (en adelante CFGB)], con el Decreto 9/2023, de 26 de enero, en el que se regula y establece el currículo de veintitrés CFGB en el ámbito de gestión de nuestra Comunidad, supone una trayectoria motivadora y accesible para todos los estudiantes que muestren interés desde la adolescencia media por las titulaciones de la Formación Profesional con una clara vocación profesional, permitiendo además el acceso a cualquier Ciclo de Grado Medio [Grado D, nivel 2 (en adelante CFGM)], teniendo preferencia para acceder a los títulos de la misma familia profesional. Al titular en un CFGB dará lugar a la obtención del título de Graduado en Educación Secundaria Obligatoria (ESO) y el título Profesional Básico. FUNDAMENTOS DE DERECHO
 Primero.- El artículo 133.3 de la [Ley Orgánica 1/2018](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md), de 5 de noviembre, de reforma del Estatuto de Autonomía de Canarias, indica que le corresponde a la Comunidad Autónoma de Canarias la competencia de desarrollo legislativo y de ejecución, entre otras, de la ordenación de las enseñanza y la actividad docente y educativa, así como el establecimiento de los correspondientes planes de estudio, incluida la ordenación curricular.
 Segundo.- El artículo 42.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en su redacción actual, indica que todos los ciclos formativos "incluirán una fase práctica dual de formación en los centros de trabajo, de la que podrán quedar exentos quienes acrediten una experiencia laboral que se corresponda con los estudios profesionales cursados. Las Administraciones educativas regularán esta fase y la mencionada exención".
-Tercero.- El Título III de la [Ley Orgánica 3/2022](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de ordenación e integración de la Formación Profesional, aborda y regula desde la norma básica el carácter dual de toda la formación profesional de nuestro país, respondiendo con ello al reto de convertir toda la formación profesional en una formación de excelencia, fruto de la corresponsabilidad y la colaboración de centros y empresas u organismos equiparados.
+Tercero.- El Título III de la [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de ordenación e integración de la Formación Profesional, aborda y regula desde la norma básica el carácter dual de toda la formación profesional de nuestro país, respondiendo con ello al reto de convertir toda la formación profesional en una formación de excelencia, fruto de la corresponsabilidad y la colaboración de centros y empresas u organismos equiparados.
 
 Cuarto.- El Real Decreto 278/2023, de 11 de abril, por el que se establece el calendario de implantación del nuevo Sistema de Formación Profesional correspondiente a la LOOIFP, indica en su artículo 11 (Ofertas de Grado D, niveles 1, 2 y 3), que en el año académico 2024-2025 se completará la implantación del primer curso de todos los ciclos formativos, lo que supone la necesidad de dictar instrucciones y directrices a los centros que imparten formación profesional para el desarrollo de la formación de carácter dual en empresa u organismo equiparado con el objetivo de desarrollar una formación práctica de excelencia, fruto de la corresponsabilidad y la colaboración de las entidades involucradas. Este Real Decreto también pone de manifiesto en su artículo 10 que la administración competente podrá implantar de manera anticipada la oferta de Grados C en los términos establecidos en el artículo 35 de la LOOIFP, derivados de las ofertas de Grado D y E en vigor en el momento de la anticipación.
 Quinto.- El [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, impulsa la dimensión dual de la Formación Profesional y de sus vínculos con el sistema productivo en un marco de colaboración público-privada entre administraciones, centros, empresas u organismos equiparados, organizaciones empresariales y sindicales, entidades y tercer sector para la creación conjunta de valor, el alineamiento de los objetivos y proyectos estratégicos comunes, la superación de la brecha urbano/rural a través de una adecuada adaptación territorial, y el uso eficaz de los recursos en entornos formativos y profesionales.
@@ -251,7 +204,7 @@ Unión Europea, a la vez que indica que el Gobierno de Canarias promoverá la co
 Octavo.- El Decreto 156/1996, de 20 junio, por el que se establece la Ordenación General de las Enseñanzas de Formación Profesional Específica en la Comunidad Autónoma de Canarias, cuyas referencias respecto a la formación en centros de trabajo deben entenderse realizadas al artículo 42.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece en su artículo 27 que la Consejería competente en materia educativa determinará en las correspondientes reglamentaciones específicas el momento de impartición de la formación en empresas, los requisitos exigidos para acceder a ellas y el momento de su evaluación, en concordancia con el [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md).
 Noveno.- El Decreto 9/2023, de 26 de enero, en el que se regula y establece el currículo de veintitrés CFGB en el ámbito de la Comunidad Autónoma de Canarias, distribuye el módulo profesional de formación en empresas u organismos equiparados en el segundo curso, impartido, con carácter general, en el último trimestre del año académico y lo define como formación práctica con carácter no laboral desarrollada en un entorno productivo real. Por todo lo expuesto, de conformidad con lo establecido en el artículo 20 l.
 
-Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, aprobado mediante [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md), de 10 de junio, por el que se asignan competencias generales y específicas a la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial,
+Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, aprobado mediante [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md), de 10 de junio, por el que se asignan competencias generales y específicas a la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial,
 RESUELVO:
 Primero.- Dictar instrucciones para la implantación y desarrollo de la formación de carácter dual en empresa u organismo equiparado y modelos documentales para el Plan de formación y la evaluación en las empresas u organismos equiparados, que figuran en los
 
@@ -488,9 +441,9 @@ derechos en relación con lo dispuesto en la normativa vigente en materia de acc
 
 #### Undécima. Seguimiento y evaluación de la formación en empresa u organismo equiparado.
 
-1. El seguimiento y la evaluación de los resultados de aprendizaje incorporados al Plan de formación serán coordinados por los tutores o tutoras del centro educativo y de la empresa, en colaboración directa con el profesorado responsable de los módulos profesionales, ajustándose a lo establecido en el artículo 163 l [Real.
+1. El seguimiento y la evaluación de los resultados de aprendizaje incorporados al Plan de formación serán coordinados por los tutores o tutoras del centro educativo y de la empresa, en colaboración directa con el profesorado responsable de los módulos profesionales, ajustándose a lo establecido en el artículo 163 l Real.
 
-Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio.
+Decreto 659/2023, de 18 de julio.
 
 2. El informe de evaluación será elaborado por el equipo educativo y se trasladará al tutor o tutora de empresa para su cumplimentación (Anexo II). El informe cualitativo de evaluación será único e individualizado para cada alumno o alumna en formación.
 
@@ -639,11 +592,11 @@ En relación con los ciclos LOGSE aún en vigor quedan, con la ordenación del S
 
 En cuanto al desarrollo de la formación profesional dual en las Gerencias de Atención Primaria, Gerencias de Servicios Sanitarios y Direcciones Gerencias Hospitalarias del Servicio Canario de la Salud, se atenderá a lo establecido en la normativa vigente, teniendo
 
-preferencia en primer lugar el alumnado procedente de los centros públicos y en segundo lugar el alumnado procedente de centros privados que hayan sido debidamente autorizados por la Administración educativa de la Comunidad Autónoma de Canarias. Decimosexta.- Formación de carácter dual en el ámbito penitenciario. El desarrollo de ofertas formativas que conlleve formación en empresas u organismos equiparados para personas en situación de privación de libertad, atenderá a lo establecido en el Real Decreto 190/1996, de 9 de febrero, por el que se aprueba el Reglamento Penitenciario, y en la Sección 6.ª del Capítulo IV del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md). La presente Resolución tendrá, en lo que afecte, carácter complementario. Decimoséptima.- Formación de carácter dual en el ámbito de los CIEMI. El desarrollo de ofertas educativas que conlleve formación en empresas u organismos equiparados para alumnado que se encuentre cumpliendo medidas de internamiento en Centros de Internamiento Educativo para menores infractores de Canarias ( CIEMI), atenderá, en lo que afecte, a lo establecido en la presente Resolución y en la Orden de 1 de marzo de 2011, por la que se aprueban las Normas de Funcionamiento Interno de los Centros de Internamiento Educativo para menores infractores de Canarias. La DGFPERE podrá dictar, en coordinación con la Dirección General de Protección a la Infancia y las Familias, instrucciones complementarias que faciliten y garanticen la formación de este alumnado. Decimoctava.- Transición entre la formación de carácter dual y el módulo de FCT
+preferencia en primer lugar el alumnado procedente de los centros públicos y en segundo lugar el alumnado procedente de centros privados que hayan sido debidamente autorizados por la Administración educativa de la Comunidad Autónoma de Canarias. Decimosexta.- Formación de carácter dual en el ámbito penitenciario. El desarrollo de ofertas formativas que conlleve formación en empresas u organismos equiparados para personas en situación de privación de libertad, atenderá a lo establecido en el Real Decreto 190/1996, de 9 de febrero, por el que se aprueba el Reglamento Penitenciario, y en la Sección 6.ª del Capítulo IV del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md). La presente Resolución tendrá, en lo que afecte, carácter complementario. Decimoséptima.- Formación de carácter dual en el ámbito de los CIEMI. El desarrollo de ofertas educativas que conlleve formación en empresas u organismos equiparados para alumnado que se encuentre cumpliendo medidas de internamiento en Centros de Internamiento Educativo para menores infractores de Canarias ( CIEMI), atenderá, en lo que afecte, a lo establecido en la presente Resolución y en la [Orden de 1 de marzo de 2011](../02_gestion_y_administracion_centros/O1_3_2011_normas_funcionamiento_interno_centros_internamiento_educativo_menores_infractores.md), por la que se aprueban las Normas de Funcionamiento Interno de los Centros de Internamiento Educativo para menores infractores de Canarias. La DGFPERE podrá dictar, en coordinación con la Dirección General de Protección a la Infancia y las Familias, instrucciones complementarias que faciliten y garanticen la formación de este alumnado. Decimoctava.- Transición entre la formación de carácter dual y el módulo de FCT
 
 1. De acuerdo con el calendario establecido en el artículo 11 l.
 
-Real Decreto 278/2023, de 11 de abril, por el que se establece el calendario de implantación del Sistema de Formación Profesional, establecido por la [Ley Orgánica 3/2022](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de ordenación e integración de la Formación Profesional, en el curso escolar 2024-2025 se implanta el primer curso de todos los ciclos formativos. Durante este curso académico, para el segundo curso permanece en vigor la ordenación de los Ciclos Formativos de Grado Básico, Medio y Superior previa a la entrada en vigor los Reales Decretos 498/2024, 499/2024 y 500/2024, respectivamente.
+Real Decreto 278/2023, de 11 de abril, por el que se establece el calendario de implantación del Sistema de Formación Profesional, establecido por la [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de ordenación e integración de la Formación Profesional, en el curso escolar 2024-2025 se implanta el primer curso de todos los ciclos formativos. Durante este curso académico, para el segundo curso permanece en vigor la ordenación de los Ciclos Formativos de Grado Básico, Medio y Superior previa a la entrada en vigor los Reales Decretos 498/2024, 499/2024 y 500/2024, respectivamente.
 
 2. De acuerdo con lo anterior, y en aplicación del nuevo marco jurídico aplicable para el primer curso lectivo, el módulo de FCT del segundo curso coexistirá con la formación en empresa del primer curso. En estos términos, la Resolución 50/2024 de la Viceconsejería de Educación y de la Viceconsejería de Formación Profesional y Cualificaciones Profesionales, por la que se dictan instrucciones de organización y funcionamiento dirigidas a los centros docentes públicos no universitarios de la Comunidad Autónoma de Canarias para el curso 2024-2025, ha establecido el tránsito adecuado entre ambos sistemas de formación en empresa, sin perjuicio de la facultad de la DGFPERE para dictar y remitir a los centros educativos, en el ámbito de sus competencias, orientaciones complementarias sobre esta materia.
 
@@ -695,97 +648,91 @@ SOLICITUD DE ALUMNADO CON INDICACIÓN DE PREFERENCIA DE RÉGIMEN Y ASIGNACIÓN D
 
 ### Relaciones Directas
 
-- **Desarrolla**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
-- **Fundamentado en**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
-- **Fundamentado en**: [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**BOE-A-2024-10683**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD498_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
-- **Fundamentado en**: [**BOE-A-2024-10684**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD499_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
-- **Fundamentado en**: [**BOE-A-2024-10685**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD500_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
-- **Fundamentado en**: [**LO1_1996 Proteccion Juridica del Menor**](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
-- **Fundamentado en**: [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamento de**: [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- **Fundamento de**: [**Resolucion BOC 27**](./R10_12_2024_dictan_instrucciones_orientaciones_implantacion_desarrollo_oferta.md)
-- **Fundamento de**: [**Resolucion BOC 30**](./R2_5_2025_resoluci_n_mayo_direcci_n_general.md)
-- **Fundamento de**: [**Resolucion BOC 32**](./R25_2_2026_niveles_ciclos_formativos_grado_medio_ciclos.md)
-- **Fundamento de**: [**Resolucion BOC 33**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados.md)
-- **Fundamento de**: [**Resolucion BOC 34**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_2.md)
-- **Fundamento de**: [**Resolucion BOC 35**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_3.md)
-- **Fundamento de**: [**Resolucion BOC 36**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_4.md)
-- **Fundamento de**: [**Resolucion BOC 37**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_5.md)
-- **Fundamento de**: [**Resolucion BOC 38**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_6.md)
-- **Fundamento de**: [**Resolucion BOC 39**](./R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_7.md)
-- **Fundamento de**: [**Resolucion BOC 40**](./R25_6_2026_dictan_instrucciones_organizacion_funcionamiento_cursos_acceso.md)
-- **Fundamento de**: [**Resolucion BOC 42**](./R26_11_2025_dictan_instrucciones_implantacion_desarrollo_oferta_dobles.md)
-- **Fundamento de**: [**Resolucion BOC 43**](./R29_7_2025_comunidad_autonoma_canarias_celebrar_curso_escolar.md)
-- **Fundamento de**: [**Resolucion BOC 44**](./R30_10_2024_dictan_instrucciones_orientaciones_implantacion_desarrollo_grados.md)
-- **Fundamento de**: [**Resolucion BOC 47**](./R21_2_2025_dictan_instrucciones_implantacion_itinerarios_formativos_formacion.md)
-- **Fundamento de**: [**Resolucion BOC 107**](../05_alumnado_y_servicios_escolares/R24_2_2025_convoca_procedimiento_admision_alumnado_ciclos_formativos.md)
-- **Fundamento de**: [**Resolucion BOC 108**](../05_alumnado_y_servicios_escolares/R24_2_2025_dictan_instrucciones_proceso_admision_alumnado_ciclos.md)
-- **Fundamento de**: [**Resolucion BOC 46**](./R9_6_2025_dictan_instrucciones_respecto_proceso_evaluacion_ciclos.md)
-- **Fundamento de**: [**Resolucion BOC 102**](../05_alumnado_y_servicios_escolares/R13_2_2026_convoca_procedimiento_admision_alumnado_ciclos_formativos.md)
-- **Fundamento de**: [**Resolucion BOC 103**](../05_alumnado_y_servicios_escolares/R13_2_2026_dictan_instrucciones_proceso_admision_alumnado_ciclos.md)
-- **Fundamento de**: [**Resolucion BOC 41**](./R26_3_2026_amplian_resolucion_dicta_instrucciones_orientaciones_implantacion.md)
-- **Fundamento de**: [**Resolucion BOC 113**](../05_alumnado_y_servicios_escolares/R8_4_2026_corrige_resolucion_dicta_instrucciones_proceso_admision.md)
-- **Fundamento de**: [**Resolucion BOC 26**](./R16_6_2026_ordena_publicacion_protocolo_general_actuacion_entre.md)
-- **Fundamento de**: [**Resolucion BOC 29**](./R2_7_2026_modifican_cuadros_horarios_establecidos_resoluciones_dictan.md)
+- **Desarrolla**: **LO3_2022 Ley de Ordenacion e Integracion de la FP**
+- **Desarrolla**: **RD659_2023 Ordenacion General de la Formacion Profesional**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **LO1_2018 Estatuto de Autonomia de Canarias**
+- **Fundamentado en**: **Resolucion BOC 134**
+- **Fundamentado en**: **BOE-A-2001-7022**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **BOE-A-2024-10683**
+- **Fundamentado en**: **BOE-A-2024-10684**
+- **Fundamentado en**: **BOE-A-2024-10685**
+- **Fundamentado en**: **LO1_1996 Proteccion Juridica del Menor**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **LO3_2018 Proteccion de Datos Personales (LOPDGDD)**
+- **Fundamentado en**: **RD132_2010 Requisitos Minimos de Centros Docentes**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamento de**: **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **Fundamento de**: **Resolucion BOC 27**
+- **Fundamento de**: **Resolucion BOC 30**
+- **Fundamento de**: **Resolucion BOC 32**
+- **Fundamento de**: **Resolucion BOC 33**
+- **Fundamento de**: **Resolucion BOC 34**
+- **Fundamento de**: **Resolucion BOC 35**
+- **Fundamento de**: **Resolucion BOC 36**
+- **Fundamento de**: **Resolucion BOC 37**
+- **Fundamento de**: **Resolucion BOC 38**
+- **Fundamento de**: **Resolucion BOC 39**
+- **Fundamento de**: **Resolucion BOC 40**
+- **Fundamento de**: **Resolucion BOC 42**
+- **Fundamento de**: **Resolucion BOC 43**
+- **Fundamento de**: **Resolucion BOC 44**
+- **Fundamento de**: **Resolucion BOC 47**
+- **Fundamento de**: **Resolucion BOC 107**
+- **Fundamento de**: **Resolucion BOC 108**
+- **Fundamento de**: **Resolucion BOC 46**
+- **Fundamento de**: **Resolucion BOC 102**
+- **Fundamento de**: **Resolucion BOC 103**
+- **Fundamento de**: **Resolucion BOC 41**
+- **Fundamento de**: **Resolucion BOC 113**
+- **Fundamento de**: **Resolucion BOC 26**
+- **Fundamento de**: **Resolucion BOC 29**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
-- [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
-- [**LO1_1996 Proteccion Juridica del Menor**](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
-- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
-- [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
-- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2024-10683**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD498_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
-- [**BOE-A-2024-10684**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD499_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
-- [**BOE-A-2024-10685**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD500_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
-- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
-- [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **LO1_2018 Estatuto de Autonomia de Canarias**
+- **Resolucion BOC 134**
+- **LO1_1996 Proteccion Juridica del Menor**
+- **LO2_2006 Ley Organica de Educacion**
+- **BOE-A-2001-7022**
+- **LO3_2018 Proteccion de Datos Personales (LOPDGDD)**
+- **RD132_2010 Requisitos Minimos de Centros Docentes**
+- **BOE-A-2021-20113**
+- **BOE-A-2024-10683**
+- **BOE-A-2024-10684**
+- **BOE-A-2024-10685**
+- **LO3_2022 Ley de Ordenacion e Integracion de la FP**
+- **RD659_2023 Ordenacion General de la Formacion Profesional**
+- **BOE-A-2010-12201**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
+### Relaciones Directas
 - **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
 - **Desarrolla**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
 - **Desarrolla**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
-- **Desarrolla**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md) (Título III, Art. 133, Art. 42)
-- **Desarrolla**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md) (Título III, Art. 133, Art. 42)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título III, Art. 133, Art. 42)
-- **Desarrolla**: [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) (Título III, Art. 133, Art. 42)
-- **Desarrolla**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md) (Título III, Art. 133, Art. 42)
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título III, Art. 133, Art. 42)
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título III, Art. 133, Art. 42)
-- **Desarrolla**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md) (Art. 11, Art. 10, Art. 35, Art. 33)
-- **Desarrolla**: [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md) (Art. 11, Art. 10, Art. 35, Art. 33)
-- **Desarrolla**: [**BOE-A-2024-10683**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD498_2024_modifican_determinados_reales_decretos_establecen_titulos.md) (Art. 11, Art. 10, Art. 35, Art. 33)
-- **Desarrolla**: [**BOE-A-2024-10684**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD499_2024_modifican_determinados_reales_decretos_establecen_titulos.md) (Art. 11, Art. 10, Art. 35, Art. 33)
-- **Desarrolla**: [**BOE-A-2024-10685**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD500_2024_modifican_determinados_reales_decretos_establecen_titulos.md) (Art. 11, Art. 10, Art. 35, Art. 33)
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 11, Art. 10, Art. 35, Art. 33)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 42, Art. 27, Art. 20)
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 42, Art. 27, Art. 20)
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 42, Art. 27, Art. 20)
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 42, Art. 27, Art. 20)
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 71, Art. 72)
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 152)
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Capítulo IV, Sección 6.ª)
+- **Desarrolla**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Desarrolla**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Desarrolla**: [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
+- **Desarrolla**: [**BOE-A-2024-10683**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD498_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
+- **Desarrolla**: [**BOE-A-2024-10684**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD499_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
+- **Desarrolla**: [**BOE-A-2024-10685**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD500_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
+- **Cita**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Cita**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- **Cita**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
+- **Cita**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
 - **Modifica**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
 - **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
 - **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
@@ -828,7 +775,39 @@ SOLICITUD DE ALUMNADO CON INDICACIÓN DE PREFERENCIA DE RÉGIMEN Y ASIGNACIÓN D
 - **Fundamento de**: [**Resolucion BOC 113**](../05_alumnado_y_servicios_escolares/R8_4_2026_corrige_resolucion_dicta_instrucciones_proceso_admision.md)
 - **Fundamento de**: [**Resolucion BOC 26**](./R16_6_2026_ordena_publicacion_protocolo_general_actuacion_entre.md)
 - **Fundamento de**: [**Resolucion BOC 29**](./R2_7_2026_modifican_cuadros_horarios_establecidos_resoluciones_dictan.md)
-- **Cita a**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
-- **Cita a**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
-- **Cita a**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
-- **Cita a**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Articulos**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- **Articulos**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
+- **Articulos**: [**LO1_1996 Proteccion Juridica del Menor**](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Articulos**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- **Articulos**: [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
+- **Articulos**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2024-10683**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD498_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
+- **Articulos**: [**BOE-A-2024-10684**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD499_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
+- **Articulos**: [**BOE-A-2024-10685**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD500_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
+- **Articulos**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- **Articulos**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- **Articulos**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+
+### Fundamentos de Derecho
+- [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
+- [**LO1_1996 Proteccion Juridica del Menor**](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+- [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
+- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2024-10683**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD498_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
+- [**BOE-A-2024-10684**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD499_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
+- [**BOE-A-2024-10685**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD500_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
+- [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**O01/03/2011**](../02_gestion_y_administracion_centros/O1_3_2011_normas_funcionamiento_interno_centros_internamiento_educativo_menores_infractores.md)
+

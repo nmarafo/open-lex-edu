@@ -26,6 +26,7 @@ tags:
 - madrid
 fundamentos_derecho:
 - norma_id: norm-es-2012-9282
+relaciones: {}
 ---
 # Ley 1/1983, de 13 de diciembre, del Gobierno y Administración de la Comunidad de Madrid
 
@@ -2996,3 +2997,11 @@ Total del programa 106
 3.128.145.345
 
 Subir
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-2012-9282**](../../../estatal/08_personal_docente/L4_2012_medidas_administrativas_fiscales.md)
+

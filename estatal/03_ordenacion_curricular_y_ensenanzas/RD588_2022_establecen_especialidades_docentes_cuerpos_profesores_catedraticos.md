@@ -37,57 +37,10 @@ relaciones:
   - norma_id: norm-es-2010-12201
     articulos_destino:
     - Art. 58
-  - norma_id: norm-es-lo-2-2006
-    articulos_destino:
-    - Art. 149
-    - Art. 27
-    - Art. 55
-    disposiciones_destino:
-    - D. Final quinta
-  - norma_id: norm-es-2021-20113
-    articulos_destino:
-    - Art. 149
-    - Art. 27
-    - Art. 55
-    disposiciones_destino:
-    - D. Final quinta
-  - norma_id: norm-es-2010-12201
-    articulos_destino:
-    - Art. 149
-    - Art. 27
-    - Art. 55
-    disposiciones_destino:
-    - D. Final quinta
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 149
-    - Art. 27
-    - Art. 55
-    disposiciones_destino:
-    - D. Final quinta
-  - norma_id: norm-es-lo-3-2020
-    articulos_destino:
-    - Art. 149
-    - Art. 27
-    - Art. 55
-    disposiciones_destino:
-    - D. Final quinta
   fundamentado_en:
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
-  - norma_id: norm-es-lo-3-2020
-    articulos_origen:
-    - D. Transitoria segunda. Docencia en las materias de Bachillerato de la modalidad
-      de Artes establecida en el Real Decreto 1105/2014, de 26 de diciembre, por el
-      que se establece el currículo básico de la Educación Secundaria Obligatoria
-      y del Bachillerato.
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final primera. Título competencial.
-    articulos_destino:
-    - Art. 149
-    - Art. 27
   - norma_id: norm-es-ce-1978
   - norma_id: norm-es-l-39-2015
   cita:
@@ -97,80 +50,15 @@ relaciones:
   - norma_id: norm-es-l-39-2015
     articulos_destino:
     - Art. 129
-  - norma_id: norm-es-lo-3-2020
-    articulos_origen:
-    - Art. 1
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - Art. 4
-    articulos_destino:
-    - Art. 4
-    - Art. 55
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - Art. 4
-    articulos_destino:
-    - Art. 4
-    - Art. 55
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - Art. 4
-    articulos_destino:
-    - Art. 4
-    - Art. 55
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - Art. 4
-    articulos_destino:
-    - Art. 55
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - Art. 4
-    articulos_destino:
-    - Art. 55
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - Art. 4
-    articulos_destino:
-    - Art. 55
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - Art. 7
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - Art. 7
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - Art. 7
-  - norma_id: norm-es-lo-3-2020
-    articulos_origen:
-    - Art. 7
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - D. Final segunda. Entrada en vigor.
-    articulos_destino:
-    - Art. 55
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - D. Final segunda. Entrada en vigor.
-    articulos_destino:
-    - Art. 55
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - D. Final segunda. Entrada en vigor.
-    articulos_destino:
-    - Art. 55
   fundamentos_derecho:
   - norma_id: norm-es-ce-1978
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 ---
@@ -180,15 +68,15 @@ fundamentos_derecho:
 
 La [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, señala en su artículo 58 que corresponde al Gobierno, previa consulta a las Comunidades Autónomas y al Consejo Superior de Enseñanzas Artísticas, definir la estructura y el contenido básicos de los diferentes estudios de enseñanzas artísticas superiores regulados en ella.
 
-De conformidad con lo anterior se dictan el Real Decreto 1614/2009, de 26 de octubre, por el que se establece la ordenación de las enseñanzas artísticas superiores reguladas por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, y el Real Decreto 630/2010, de 14 de mayo, por el que se regula el contenido básico de las enseñanzas artísticas superiores de Grado en Arte Dramático establecidas en la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación. De acuerdo con este último, las Administraciones educativas, vista la propuesta de los centros, establecerán el plan de estudios, organizando cada una de las materias establecidas en una o varias asignaturas. El plan de estudios se podrá completar con otras materias, además de las establecidas en dicho real decreto, que se concretarán, asimismo, en asignaturas. También se podrán establecer asignaturas optativas.
+De conformidad con lo anterior se dictan el Real Decreto 1614/2009, de 26 de octubre, por el que se establece la ordenación de las enseñanzas artísticas superiores reguladas por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y el Real Decreto 630/2010, de 14 de mayo, por el que se regula el contenido básico de las enseñanzas artísticas superiores de Grado en Arte Dramático establecidas en la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. De acuerdo con este último, las Administraciones educativas, vista la propuesta de los centros, establecerán el plan de estudios, organizando cada una de las materias establecidas en una o varias asignaturas. El plan de estudios se podrá completar con otras materias, además de las establecidas en dicho real decreto, que se concretarán, asimismo, en asignaturas. También se podrán establecer asignaturas optativas.
 
-Por otra parte, en los artículos comprendidos entre el 91 y el 99, la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, establece las funciones del profesorado, así como las condiciones de titulación y otros requisitos que se precisarán para impartir cada una de las distintas enseñanzas que se regulan en ella. Asimismo, en su disposición adicional séptima, en la que se regula la ordenación de la función pública docente y se establecen las funciones de los distintos cuerpos, determina que el Cuerpo de Profesores de Música y Artes Escénicas desempeñará sus funciones en las enseñanzas elementales y profesionales de Música y de Danza, en las enseñanzas de Arte Dramático y, en su caso, en aquellas materias de las enseñanzas superiores de Música y de Danza o de la modalidad de Artes del Bachillerato que se determinen, en tanto que el Cuerpo de Catedráticos de Música y Artes Escénicas lo hará en las enseñanzas superiores de Música y de Danza y en las de Arte Dramático. Esta misma disposición añade además que corresponde al Gobierno, previa consulta a las Comunidades Autónomas, la creación o supresión de las especialidades docentes de estos cuerpos.
+Por otra parte, en los artículos comprendidos entre el 91 y el 99, la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, establece las funciones del profesorado, así como las condiciones de titulación y otros requisitos que se precisarán para impartir cada una de las distintas enseñanzas que se regulan en ella. Asimismo, en su disposición adicional séptima, en la que se regula la ordenación de la función pública docente y se establecen las funciones de los distintos cuerpos, determina que el Cuerpo de Profesores de Música y Artes Escénicas desempeñará sus funciones en las enseñanzas elementales y profesionales de Música y de Danza, en las enseñanzas de Arte Dramático y, en su caso, en aquellas materias de las enseñanzas superiores de Música y de Danza o de la modalidad de Artes del Bachillerato que se determinen, en tanto que el Cuerpo de Catedráticos de Música y Artes Escénicas lo hará en las enseñanzas superiores de Música y de Danza y en las de Arte Dramático. Esta misma disposición añade además que corresponde al Gobierno, previa consulta a las Comunidades Autónomas, la creación o supresión de las especialidades docentes de estos cuerpos.
 
 En desarrollo de la normativa citada en el párrafo anterior, se promulgan el Real Decreto 428/2013, de 14 de junio, por el que se establecen las especialidades docentes del Cuerpo de Profesores de Música y Artes Escénicas vinculadas a las enseñanzas de Música y de Danza, y el Real Decreto 427/2013, de 14 de junio, por el que se establecen las especialidades docentes del Cuerpo de Catedráticos de Música y Artes Escénicas vinculadas a las enseñanzas superiores de Música y Danza.
 
 En coherencia con el contexto normativo en que se encuadran las enseñanzas artísticas superiores y con lo previamente indicado en la parte expositiva de los Reales Decretos 428/2013 y 427/2013, de 14 de junio, citados en el párrafo anterior, sobre la conveniencia de establecer en distintas normas las diferentes especialidades del Cuerpo de Profesores de Música y Artes Escénicas y del Cuerpo de Catedráticos de Música y Artes Escénicas, se establecen en el presente real decreto tanto las especialidades de los mencionados cuerpos que están vinculadas exclusivamente a las enseñanzas de Arte Dramático como aquellas que, de acuerdo con la normativa ya existente, se vinculan además a las enseñanzas de Música y Danza. En este último caso se encuentran, dentro del primero de los cuerpos citados, las especialidades de Lenguaje musical y Piano, y, dentro del segundo, la de Producción y gestión de música y artes escénicas.
 
-Así pues, en virtud de la competencia estatal reconocida por el artículo 149.1.18.ª y 30.ª de la Constitución Española para establecer las bases del régimen jurídico de las Administraciones públicas y el régimen estatutario de los funcionarios, para la regulación de las condiciones de obtención, expedición y homologación de títulos académicos y profesionales y para establecer normas básicas para el desarrollo del artículo 27 de la Constitución, de acuerdo con la disposición adicional séptima de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, que atribuye al Gobierno la creación o supresión de las especialidades de los cuerpos docentes, y con el fin de garantizar una enseñanza común de calidad impartida por el profesorado más idóneo, procede establecer las especialidades docentes de los Cuerpos de Profesores y de Catedráticos de Música y Artes Escénicas vinculadas a las enseñanzas de Arte Dramático y definir la asignación de materias que deberá impartir dicho profesorado en las enseñanzas de Arte Dramático establecidas en el artículo 55 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo. Asimismo, teniendo en cuenta que, conforme a lo establecido en la disposición final quinta de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, las modificaciones introducidas en el currículo y la organización de Bachillerato deberán implantarse para el primer curso de la etapa en el curso escolar 2022-2023 y, para el segundo, en el curso siguiente, procede determinar la normativa en la que deberán recogerse las materias de la nueva ordenación que podrán ser impartidas en la modalidad de Artes del Bachillerato por el Cuerpo de Profesores de Música y Artes Escénicas vinculadas a las enseñanzas de Arte Dramático, estableciendo al mismo tiempo con carácter transitorio las que, conforme al currículo aún en vigor, corresponderán hasta ese momento a alguna de las especialidades establecidas en este real decreto.
+Así pues, en virtud de la competencia estatal reconocida por el artículo 149.1.18.ª y 30.ª de la Constitución Española para establecer las bases del régimen jurídico de las Administraciones públicas y el régimen estatutario de los funcionarios, para la regulación de las condiciones de obtención, expedición y homologación de títulos académicos y profesionales y para establecer normas básicas para el desarrollo del artículo 27 de la Constitución, de acuerdo con la disposición adicional séptima de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, que atribuye al Gobierno la creación o supresión de las especialidades de los cuerpos docentes, y con el fin de garantizar una enseñanza común de calidad impartida por el profesorado más idóneo, procede establecer las especialidades docentes de los Cuerpos de Profesores y de Catedráticos de Música y Artes Escénicas vinculadas a las enseñanzas de Arte Dramático y definir la asignación de materias que deberá impartir dicho profesorado en las enseñanzas de Arte Dramático establecidas en el artículo 55 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo. Asimismo, teniendo en cuenta que, conforme a lo establecido en la disposición final quinta de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, las modificaciones introducidas en el currículo y la organización de Bachillerato deberán implantarse para el primer curso de la etapa en el curso escolar 2022-2023 y, para el segundo, en el curso siguiente, procede determinar la normativa en la que deberán recogerse las materias de la nueva ordenación que podrán ser impartidas en la modalidad de Artes del Bachillerato por el Cuerpo de Profesores de Música y Artes Escénicas vinculadas a las enseñanzas de Arte Dramático, estableciendo al mismo tiempo con carácter transitorio las que, conforme al currículo aún en vigor, corresponderán hasta ese momento a alguna de las especialidades establecidas en este real decreto.
 
 El presente real decreto se adecua a los principios de buena regulación previstos en el artículo 129 de la [Ley 39/2015](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas. En lo que se refiere a los principios de necesidad y eficacia, se trata de una norma necesaria para la regulación de las especialidades docentes de los Cuerpos de Profesores y de Catedráticos de Música y Artes Escénicas vinculadas a las enseñanzas de Arte Dramático, y pretende garantizar la calidad de la enseñanza a través del profesorado más idóneo. De acuerdo con el principio de proporcionalidad contiene la regulación imprescindible de la estructura de estas enseñanzas al no existir ninguna alternativa regulatoria menos restrictiva de derechos. Conforme a los principios de seguridad jurídica y eficiencia resulta coherente con el ordenamiento jurídico y permite una gestión más eficiente de los recursos públicos. Cumple también con el principio de transparencia, ya que identifica claramente su propósito y durante el procedimiento de elaboración de la norma se ha permitido la participación activa de los potenciales destinatarios a través del trámite de audiencia e información pública.
 
@@ -216,9 +104,9 @@ Los funcionarios y funcionarias de los Cuerpos de Profesores y de Catedráticos 
 
 Quienes fueran titulares de alguna de las antiguas especialidades para las que, conforme a los citados anexos, se hubiera establecido más de una correspondencia, quedarán adscritos a todas ellas y podrán acceder indistintamente a las plazas correspondientes a las mismas a través de los mecanismos establecidos para la provisión de puestos de trabajo del personal funcionario docente.
 
-#### Artículo 4. Asignación de materias en las enseñanzas de Arte Dramático establecidas en el artículo 55 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de Educación.
+#### Artículo 4. Asignación de materias en las enseñanzas de Arte Dramático establecidas en el artículo 55 de la Ley Orgánica 2/2006, de Educación.
 
-El personal funcionario de los Cuerpos de Profesores y de Catedráticos de Música y Artes Escénicas de las especialidades establecidas en el presente real decreto impartirá las materias correspondientes a las enseñanzas de Arte Dramático establecidas en el artículo 55 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de acuerdo con los anexos V y VI.
+El personal funcionario de los Cuerpos de Profesores y de Catedráticos de Música y Artes Escénicas de las especialidades establecidas en el presente real decreto impartirá las materias correspondientes a las enseñanzas de Arte Dramático establecidas en el artículo 55 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de acuerdo con los anexos V y VI.
 
 #### Artículo 5. Asignación del trabajo de fin de estudios.
 
@@ -230,7 +118,7 @@ Las Administraciones educativas, en su desarrollo curricular, determinarán la a
 
 #### Artículo 7. Docencia en el Bachillerato.
 
-Tras la implantación de la nueva ordenación establecida por la Ley Orgánica 3/2020, de 29 de diciembre, y en aplicación de lo previsto en la disposición adicional séptima de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, el personal funcionario del Cuerpo de Profesores de Música y Artes Escénicas podrá impartir las materias de la modalidad de Artes del Bachillerato conforme a lo establecido en los desarrollos reglamentarios correspondientes con relación al ejercicio de la docencia en dicha etapa. Las Administraciones educativas, en el ámbito de sus competencias, conforme a sus necesidades y en uso de su facultad de organización de centros docentes, podrán determinar la conveniencia de aplicar dicha asignación, sin que esta posibilidad tenga efectos en las plantillas orgánicas de los centros.
+Tras la implantación de la nueva ordenación establecida por la Ley Orgánica 3/2020, de 29 de diciembre, y en aplicación de lo previsto en la disposición adicional séptima de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, el personal funcionario del Cuerpo de Profesores de Música y Artes Escénicas podrá impartir las materias de la modalidad de Artes del Bachillerato conforme a lo establecido en los desarrollos reglamentarios correspondientes con relación al ejercicio de la docencia en dicha etapa. Las Administraciones educativas, en el ámbito de sus competencias, conforme a sus necesidades y en uso de su facultad de organización de centros docentes, podrán determinar la conveniencia de aplicar dicha asignación, sin que esta posibilidad tenga efectos en las plantillas orgánicas de los centros.
 
 #### Disposición adicional única. Creación de nuevas especialidades.
 
@@ -404,7 +292,7 @@ Sociología del teatro.
 
 ## Anexo V
 
-Materias que impartirá el Cuerpo de Profesores de Música y Artes Escénicas en las enseñanzas de Arte Dramático establecidas en el artículo 55 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación
+Materias que impartirá el Cuerpo de Profesores de Música y Artes Escénicas en las enseñanzas de Arte Dramático establecidas en el artículo 55 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 Diseño del personaje.
 
@@ -508,7 +396,7 @@ Historia de las artes del espectáculo.
 
 ## Anexo VI
 
-Materias que impartirá el Cuerpo de Catedráticos de Música y Artes Escénicas en las enseñanzas de Arte Dramático establecidos en el artículo 55 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación
+Materias que impartirá el Cuerpo de Catedráticos de Música y Artes Escénicas en las enseñanzas de Arte Dramático establecidos en el artículo 55 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 Diseño del personaje.
 
@@ -612,55 +500,45 @@ Asignación de materias de la modalidad de Artes del Bachillerato establecida en
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **CE_1978 Constitucion Espanola**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **CE_1978 Constitucion Espanola**
+- **L39_2015 Procedimiento Administrativo Comun**
+- **LO2_2006 Ley Organica de Educacion**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 58)
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 58)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 58)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 149, Art. 27, Art. 55, D. Final quinta)
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 149, Art. 27, Art. 55, D. Final quinta)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 149, Art. 27, Art. 55, D. Final quinta)
-- **Modifica**: `norm-es-c-1978` (Art. 149, Art. 27, Art. 55, D. Final quinta)
-- **Modifica**: `norm-es-lo-3-2020` (Art. 149, Art. 27, Art. 55, D. Final quinta)
+### Relaciones Directas
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: `norm-es-lo-3-2020` desde *(D. Transitoria segunda. Docencia en las materias de Bachillerato de la modalidad de Artes establecida en el Real Decreto 1105/2014, de 26 de diciembre, por el que se establece el currículo básico de la Educación Secundaria Obligatoria y del Bachillerato.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, Art. 27) desde *(D. Final primera. Título competencial.)*
 - **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 129)
-- **Cita a**: `norm-es-lo-3-2020` desde *(Art. 1)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 4, Art. 55) desde *(Art. 4)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 4, Art. 55) desde *(Art. 4)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 4, Art. 55) desde *(Art. 4)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 55) desde *(Art. 4)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 55) desde *(Art. 4)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 55) desde *(Art. 4)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Art. 7)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Art. 7)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Art. 7)*
-- **Cita a**: `norm-es-lo-3-2020` desde *(Art. 7)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 55) desde *(D. Final segunda. Entrada en vigor.)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 55) desde *(D. Final segunda. Entrada en vigor.)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 55) desde *(D. Final segunda. Entrada en vigor.)*
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Fundamentos derecho**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

@@ -1,7 +1,8 @@
 ---
 id: norm-cat-l8-2022
 codigo_sintetizado: L 8/2022
-titulo: Ley 8/2022, de 9 de junio, sobre el uso y el aprendizaje de las lenguas oficiales en la enseñanza no universitaria.
+titulo: Ley 8/2022, de 9 de junio, sobre el uso y el aprendizaje de las lenguas oficiales
+  en la enseñanza no universitaria.
 jurisdiccion: Cataluña
 ambito: Autonómico
 tipo_disposicion: Ley
@@ -22,8 +23,11 @@ tags:
 - lenguas oficiales
 - catalán
 - cataluña
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-cat-l12-2009
 ---
-
 ## Preámbulo
 
 Ley 8/2022, de 9 de junio, sobre el uso y el aprendizaje de las lenguas oficiales en la enseñanza no universitaria.
@@ -38,7 +42,7 @@ Desde el Estatuto de autonomía de Cataluña de 1979, que fija el régimen de of
 
 Desde la aprobación, en 1998, de la Ley de política lingüística, se han producido varios cambios en los contextos jurídico, social, educativo y tecnológico que afectan la gestión de las lenguas en el ámbito de la enseñanza.
 
-Por una parte, y desde un punto de vista jurídico, es necesario empezar indicando la aprobación del Estatuto de autonomía de 2006, que en el artículo 6.5 determina la oficialidad de la lengua occitana –denominada aranés en Arán– en Cataluña, de acuerdo con el propio Estatuto y las leyes de normalización lingüística, y en el artículo 35 regula los derechos lingüísticos en el ámbito de la enseñanza. Dentro de la legislación sectorial, la Ley 12/2009, de 10 de julio, de educación, en el título II despliega el régimen lingüístico del sistema educativo de Cataluña y establece que debe concretarse en el proyecto educativo de los centros, como máxima expresión de su autonomía, y más específicamente en el proyecto lingüístico, como parte del primero. Con posterioridad a esta ley, hay que tener en cuenta los cambios introducidos en la legislación básica mediante la Ley orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley orgánica 2/2006, de 3 de mayo, de educación, que incluye varias referencias al papel de las administraciones educativas y de los centros, mediante el proyecto educativo, en relación con la garantía del uso en la enseñanza y de la consecución de la competencia en comunicación lingüística en las dos lenguas oficiales, de acuerdo con el nuevo enfoque competencial del currículo, y a la aplicación de los instrumentos de control, evaluación y mejora del sistema educativo a tal efecto, así como la jurisprudencia más reciente del Tribunal Constitucional. Por último, cabe mencionar los compromisos contraídos en el marco de la Carta europea de las lenguas regionales o minoritarias, ratificada el 9 de abril de 2001, y parte del ordenamiento jurídico, tanto en lo que se refiere a la protección que confiere el artículo 8 al catalán y el occitano en la educación, como por la referencia a la necesidad de que esta protección no sea en detrimento del aprendizaje de la lengua oficial del Estado, sin hacer mención alguna al uso de la misma en la enseñanza.
+Por una parte, y desde un punto de vista jurídico, es necesario empezar indicando la aprobación del Estatuto de autonomía de 2006, que en el artículo 6.5 determina la oficialidad de la lengua occitana –denominada aranés en Arán– en Cataluña, de acuerdo con el propio Estatuto y las leyes de normalización lingüística, y en el artículo 35 regula los derechos lingüísticos en el ámbito de la enseñanza. Dentro de la legislación sectorial, la [Ley 12/2009](../01_marco_normativo_general_y_organico/L12_2009_educacion_cataluna.md), de 10 de julio, de educación, en el título II despliega el régimen lingüístico del sistema educativo de Cataluña y establece que debe concretarse en el proyecto educativo de los centros, como máxima expresión de su autonomía, y más específicamente en el proyecto lingüístico, como parte del primero. Con posterioridad a esta ley, hay que tener en cuenta los cambios introducidos en la legislación básica mediante la Ley orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación, que incluye varias referencias al papel de las administraciones educativas y de los centros, mediante el proyecto educativo, en relación con la garantía del uso en la enseñanza y de la consecución de la competencia en comunicación lingüística en las dos lenguas oficiales, de acuerdo con el nuevo enfoque competencial del currículo, y a la aplicación de los instrumentos de control, evaluación y mejora del sistema educativo a tal efecto, así como la jurisprudencia más reciente del Tribunal Constitucional. Por último, cabe mencionar los compromisos contraídos en el marco de la Carta europea de las lenguas regionales o minoritarias, ratificada el 9 de abril de 2001, y parte del ordenamiento jurídico, tanto en lo que se refiere a la protección que confiere el artículo 8 al catalán y el occitano en la educación, como por la referencia a la necesidad de que esta protección no sea en detrimento del aprendizaje de la lengua oficial del Estado, sin hacer mención alguna al uso de la misma en la enseñanza.
 
 Por otra parte, los cambios sociales, educativos y tecnológicos han introducido nuevos condicionantes que plantean retos que hay que afrontar. En primer lugar, los flujos migratorios ocurridos durante el siglo XXI han cambiado sustancialmente la composición de los centros educativos. El actual alumnado de las aulas catalanas es portador de una gran diversidad de lenguas iniciales o habituales, lo que ha convertido a muchas aulas en realidades multilingües. En segundo lugar, la metodología docente ha experimentado una renovación profunda, tanto en lo que se refiere a las enseñanzas lingüísticas como en relación con los métodos pedagógicos. Los enfoques contemporáneos están dejando atrás la concepción tradicional de la enseñanza como una actividad organizada en asignaturas estancas y cerradas en sí mismas en favor de un enfoque mucho más competencial, en el que los contenidos y las habilidades se adquieren mediante materias y áreas competenciales y transversales. Esto es especialmente evidente en los aprendizajes lingüísticos, fuertemente dependientes del contexto sociolingüístico del alumnado y que desbordan las organizaciones curriculares basadas en parámetros numéricos y exigen visiones holísticas y transversales. Por último, la irrupción creciente de las nuevas tecnologías también en las actividades educativas ha convertido en obsoleta la idea de una docencia centrada solo en los libros de texto. Todos estos cambios están transformando las escuelas catalanas en unas realidades no solo multilingües sino incluso heteroglósicas, en las que el alumnado a menudo se sirve de más de una lengua para llevar a cabo una misma actividad, por lo que se hace imprescindible una aproximación holística al tratamiento de las lenguas en el marco de los procesos comunicativos y de aprendizaje que tienen lugar en el ámbito educativo.
 
@@ -77,3 +81,12 @@ La presente ley entra en vigor el mismo día de su publicación en el «Diari Of
 Por tanto, ordeno que todos los ciudadanos a los que sea de aplicación esta ley cooperen en su cumplimiento y que los tribunales y autoridades a los que corresponda la hagan cumplir.
 
 Palau de la Generalitat, 9 de junio de 2022.–El President de la Generalitat de Catalunya, Pere Aragonès i Garcia.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L 12/2009**](../01_marco_normativo_general_y_organico/L12_2009_educacion_cataluna.md)
+

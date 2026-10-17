@@ -1,37 +1,36 @@
 ---
 id: norm-cat-r-2025-09-18-pla-general-inspeccio
-codigo_sintetizado: "R18_09_2025 Pla General Actuacio Inspeccio Educacio Catalunya"
-titulo: "Resolució de 18 de setembre de 2025, de la Secretaria General d'Educació, per la qual s'aprova el Pla General d'Actuació de la Inspecció d'Educació per al curs escolar 2025-2026 a Catalunya."
-jurisdiccion: "Cataluña"
-ambito: "Autonómico"
-organo_emisor: "Departament d'Educació"
-tipo_disposicion: "Resolución"
-numero_disposicion: "s/n"
-fecha_disposicion: "2025-09-18"
-fecha_publicacion: "2025-09-24"
-boletin: "DOGC"
-numero_boletin: "9498"
-estado: "Vigente"
-redaccion: "oficial"
-fuente_oficial: "https://portaldogc.gencat.cat/utilsEZA/dogc/2025/9498/25261014.pdf"
-
+codigo_sintetizado: R18_09_2025 Pla General Actuacio Inspeccio Educacio Catalunya
+titulo: Resolució de 18 de setembre de 2025, de la Secretaria General d'Educació,
+  per la qual s'aprova el Pla General d'Actuació de la Inspecció d'Educació per al
+  curs escolar 2025-2026 a Catalunya.
+jurisdiccion: Cataluña
+ambito: Autonómico
+organo_emisor: Departament d'Educació
+tipo_disposicion: Resolución
+numero_disposicion: s/n
+fecha_disposicion: '2025-09-18'
+fecha_publicacion: '2025-09-24'
+boletin: DOGC
+numero_boletin: '9498'
+estado: Vigente
+redaccion: oficial
+fuente_oficial: https://portaldogc.gencat.cat/utilsEZA/dogc/2025/9498/25261014.pdf
 clasificacion:
-  categoria_canonica: "04_organizacion_escolar_y_funcionamiento"
-  subcategoria: "Inspección educativa"
-
+  categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+  subcategoria: Inspección educativa
 tags:
-  - inspeccio-educacio
-  - pga-inspeccio
-  - supervision
-  - catalunya
-
+- inspeccio-educacio
+- pga-inspeccio
+- supervision
+- catalunya
 relaciones:
   desarrolla:
-    - norma_id: "norm-cat-l12-2009"
+  - norma_id: norm-cat-l12-2009
   fundamentado_en:
-    - norma_id: "norm-es-lo-2-2006"
+  - norma_id: norm-es-lo-2-2006
+fundamentos_derecho: []
 ---
-
 # Resolució de 18 de setembre de 2025, de la Secretaria General d'Educació, per la qual s'aprova el Pla General d'Actuació de la Inspecció d'Educació per al curs escolar 2025-2026 a Catalunya.
 
 ## Preàmbul
@@ -61,3 +60,12 @@ Els inspectors i inspectores de zona mantindran visites regulars als centres edu
 ## Disposició final única. Difusió
 
 Aquesta resolució es publicarà en el Diari Oficial de la Generalitat de Catalunya (DOGC) i produirà efectes des de la data de la seua signatura.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**L 12/2009**](../01_marco_normativo_general_y_organico/L12_2009_educacion_cataluna.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+

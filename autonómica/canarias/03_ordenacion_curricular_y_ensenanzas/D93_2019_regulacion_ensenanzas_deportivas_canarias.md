@@ -1,7 +1,8 @@
 ---
 id: norm-can-d-93-2019
 codigo_sintetizado: Decreto Enseñanzas Deportivas Canarias 2019
-titulo: Decreto 93/2019, de 22 de mayo, por el que se regulan las enseñanzas deportivas de régimen especial en la Comunidad Autónoma de Canarias.
+titulo: Decreto 93/2019, de 22 de mayo, por el que se regulan las enseñanzas deportivas
+  de régimen especial en la Comunidad Autónoma de Canarias.
 jurisdiccion: Canarias
 ambito: Autonómico
 organo_emisor: Consejería de Educación del Gobierno de Canarias
@@ -20,8 +21,19 @@ tags:
 - ordenacion-curricular
 anexos_extraidos_pdf: true
 ocr_procesado: true
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-2002-12018
+- norma_id: norm-es-2007-19326
+- norma_id: norm-es-2007-6115
+- norma_id: norm-es-2010-4518
+- norma_id: norm-es-2013-12632
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-can-d-81-2010
+- norma_id: norm-can-l-6-2014
+- norma_id: norm-can-lo-1-2018
 ---
-
 # Decreto 93/2019, de 22 de mayo, por el que se regulan las enseñanzas deportivas de régimen especial en la Comunidad Autónoma de Canarias.
 
 ## Preámbulo
@@ -33,14 +45,14 @@ I. Disposiciones generales
 Consejería de Educación y Universidades
 2898 DECRETO 93/2019, de 22 de mayo, por el que se regulan las enseñanzas deportivas 
 de régimen especial en la Comunidad Autónoma de Canarias.
-La Ley Orgánica 1/2018, de 5 de noviembre, de reforma del Estatuto de Autonomía de 
+La [Ley Orgánica 1/2018](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md), de 5 de noviembre, de reforma del Estatuto de Autonomía de 
 Canarias, determina en su artículo 133.1 que corresponde a la Comunidad Autónoma de 
 Canarias la competencia de desarrollo legislativo y de ejecución, en materia de enseñanza 
 no universitaria, con relación a las enseñanzas obligatorias y no obligatorias que conducen 
 a la obtención de un título académico o profesional con validez en todo el Estado y a las 
 enseñanzas de educación infantil, dejando a salvo lo dispuesto en los artículos 27 y 149.1.30ª 
 de la Constitución.
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación, modificada por la Ley Orgánica 
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por la Ley Orgánica 
 8/2013, de 9 de diciembre, para la mejora de la calidad educativa, define las enseñanzas 
 deportivas como aquellas de régimen especial que tienen como finalidad preparar al alumnado 
 para la actividad profesional en relación con una modalidad o especialidad deportiva, así 
@@ -49,7 +61,7 @@ activa, y las regula en los artículos 63 a 65, estableciendo que se organizará
 base las modalidades deportivas y, en su caso, sus especialidades, y se estructurarán en dos 
 grados, grado medio y grado superior, pudiendo estar referidas al Catálogo Nacional de 
 Cualificaciones Profesionales.
-En el ámbito autonómico, la Ley 6/2014, de 25 de julio, Canaria de Educación no 
+En el ámbito autonómico, la [Ley 6/2014](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md), de 25 de julio, Canaria de Educación no 
 Universitaria, complementa esta definición de las enseñanzas de régimen especial, a las que 
 dedica el capítulo III del título II, en el que establece que los objetivos de estas enseñanzas, 
 su organización y el acceso, la evaluación y la obtención del título correspondiente se 
@@ -64,7 +76,7 @@ aspectos básicos del currículo, la obtención, la estructura, la expedición, 
 efectos de los títulos y de las certificaciones, la oferta, el acceso, la promoción y la admisión, 
 las correspondencias, las convalidaciones y las exenciones, así como los requisitos de los 
 centros y del profesorado, garantizando los niveles de calidad y homogeneidad de las 
-formaciones de técnicos. En aplicación de lo dispuesto en la citada Ley Orgánica 2/2006, 
+formaciones de técnicos. En aplicación de lo dispuesto en la citada [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), 
 de 3 de mayo, se han ido publicando los reales decretos por los que se establecen los 
 títulos de técnico deportivo y de técnico deportivo superior en diferentes modalidades y 
 especialidades deportivas, se fijan sus enseñanzas mínimas y los requisitos de acceso. En la 
@@ -74,13 +86,13 @@ Página
 https://sede.gobcan.es/boc
 Martes 11 de junio de 2019
 22597
-De acuerdo con lo establecido en el artículo 6 bis de la Ley Orgánica 2/2006, de 3 de 
+De acuerdo con lo establecido en el artículo 6 bis de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de 
 mayo, de Educación, y una vez que han sido fijados la ordenación general y los aspectos 
-básicos del currículo por el Real Decreto 1363/2007, de 24 de octubre, procede desarrollar 
+básicos del currículo por el [Real Decreto 1363/2007](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, procede desarrollar 
 para el ámbito de la Comunidad Autónoma de Canarias la ordenación, el currículo, la oferta, 
 el acceso y la evaluación de las Enseñanzas Deportivas de Régimen Especial en consonancia 
 con lo establecido en la normativa anteriormente citada. 
-La Ley 6/2014, de 25 de julio, Canaria de Educación no Universitaria, establece que la 
+La [Ley 6/2014](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md), de 25 de julio, Canaria de Educación no Universitaria, establece que la 
 consejería competente en materia educativa debe programar y desplegar la oferta formativa 
 de las Enseñanzas Deportivas con participación de las administraciones competentes en 
 materia de deporte y con la colaboración de las entidades deportivas, así como de las 
@@ -93,7 +105,7 @@ Autónoma de Canarias que permita adaptar las titulaciones y su oferta a las pec
 de nuestro sistema productivo relacionado con el sector, flexibilizando las vías para acceder 
 a las enseñanzas, de manera que se haga posible el aprendizaje a lo largo de la vida. 
 En la tramitación de este decreto se ha dado cumplimiento a los principios de buena regulación 
-a los que se refiere el artículo 129.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento 
+a los que se refiere el artículo 129.1 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento 
 Administrativo Común de las Administraciones Públicas. Así, la disposición es respetuosa 
 con los principios de necesidad, eficacia y proporcionalidad, en tanto que con ella se consigue 
 el fin perseguido de establecer y regular la ordenación general de las Enseñanzas Deportivas 
@@ -105,14 +117,14 @@ marco normativo estable, predecible, integrado, claro y de certidumbre para toda
 educativa, evitando las cargas administrativas innecesarias o accesorias y procurando 
 racionalizar la gestión de los recursos públicos; y su objetivo se encuentra claramente definido, 
 cumpliendo así los principios de seguridad jurídica, transparencia y eficiencia.
-Por otro lado, de conformidad con lo establecido en la Ley Orgánica 3/2007, de 22 
+Por otro lado, de conformidad con lo establecido en la [Ley Orgánica 3/2007](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md), de 22 
 de marzo, para la igualdad efectiva de mujeres y hombres, en la elaboración del presente 
 Decreto se ha realizado la correspondiente evaluación de impacto de género. Los centros 
 educativos velarán por la igualdad de oportunidades y no discriminación por razones de 
 sexo en la admisión a las enseñanzas deportivas de régimen especial de acuerdo con lo 
-establecido en el artículo 84.1 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación. 
+establecido en el artículo 84.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. 
 Igualmente, tendrán presente lo dispuesto en el artículo 10, Lenguaje no sexista e imagen 
-pública en medios de comunicación social y publicidad, de la Ley 1/2010, de 26 de febrero, 
+pública en medios de comunicación social y publicidad, de la [Ley 1/2010](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md), de 26 de febrero, 
 canaria de igualdad entre mujeres y hombres.
 En virtud de todo ello, a propuesta de la Consejera de Educación y Universidades, previo 
 informe del Consejo Escolar de Canarias, de acuerdo con el dictamen del Consejo Consultivo 
@@ -190,7 +202,7 @@ CURRÍCULO Y ORDENACIÓN
 El currículo de las enseñanzas deportivas se ajustará a los aspectos básicos establecidos 
 para cada modalidad o especialidad deportiva y, conforme con lo dispuesto en la legislación 
 básica, a las exigencias derivadas del Sistema Nacional de Cualificaciones y Formación 
-Profesional y a lo establecido en el apartado 3 del artículo 6 bis de la Ley Orgánica 2/2006, 
+Profesional y a lo establecido en el apartado 3 del artículo 6 bis de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), 
 de 3 de mayo, de Educación.
 
 ## Artículo 7.- Determinación del currículo.
@@ -203,7 +215,7 @@ que regule el currículo de cada título, los centros desarrollarán y concretar
 en las correspondientes programaciones didácticas, adaptándolo a las características del 
 alumnado, a las posibilidades formativas de su entorno y a las necesidades del mercado 
 laboral. Esta concreción formará parte del proyecto educativo al que se refiere el artículo 61 
-de la Ley 6/2014, de 25 de julio, Canaria de Educación no Universitaria.
+de la [Ley 6/2014](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md), de 25 de julio, Canaria de Educación no Universitaria.
 https://sede.gobcan.es/boc
 Martes 11 de junio de 2019
 22600
@@ -277,7 +289,7 @@ b) Las enseñanzas deportivas de grado superior se organizan en un único ciclo 
 superior.
 3. La duración de las enseñanzas conducentes a títulos de grado medio y grado superior 
 será la establecida en la normativa que desarrolle el currículo en Canarias, atendiendo a lo 
-dispuesto en el artículo 7 del Real Decreto 1363/2007, de 24 de octubre, o normativa que 
+dispuesto en el artículo 7 del [Real Decreto 1363/2007](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, o normativa que 
 la sustituya. Los ciclos inicial y final de grado medio se organizarán con carácter general 
 en un solo curso académico. Excepcionalmente, previa solicitud del centro, la consejería 
 competente en materia educativa podrá autorizar la impartición anual de los citados ciclos 
@@ -413,7 +425,7 @@ para facilitar que las personas que cursan estas enseñanzas las puedan compatib
 realización de otras actividades deportivas, laborales o de otra índole.
 4. La consejería competente en materia de educación podrá autorizar que el bloque 
 común de las actividades de formación deportiva a las que se refiere la disposición transitoria 
-primera del Real Decreto 1363/2007, de 24 de octubre, o norma que la sustituya, se imparta 
+primera del [Real Decreto 1363/2007](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, o norma que la sustituya, se imparta 
 en un centro docente público, sea cual fuere la modalidad o especialidad que se curse.
 https://sede.gobcan.es/boc
 Martes 11 de junio de 2019
@@ -466,10 +478,10 @@ Martes 11 de junio de 2019
 22606
 4. En las pruebas de acceso a las enseñanzas deportivas en las que participen personas con 
 discapacidad se tendrán en cuenta las prescripciones establecidas en la disposición adicional 
-tercera del Real Decreto 1363/2007, de 24 de octubre, o norma que la sustituya, estableciendo 
+tercera del [Real Decreto 1363/2007](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, o norma que la sustituya, estableciendo 
 las medidas de acción positiva señaladas en el artículo 68 del texto refundido de la Ley 
 General de derechos de las personas con discapacidad y de su inclusión social, aprobado por 
-el Real Decreto Legislativo 1/2013, de 29 de noviembre, o norma que la sustituya.
+el [Real Decreto Legislativo 1/2013](../../../estatal/07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md), de 29 de noviembre, o norma que la sustituya.
 5. Estarán exentos de cumplir los requisitos de carácter específico para tener acceso a las 
 enseñanzas deportivas en la modalidad o especialidad correspondiente, quienes acrediten la 
 condición de deportista de alto nivel o de alto rendimiento. 
@@ -544,7 +556,7 @@ sustitutoria de los títulos de Graduado en Educación Secundaria Obligatoria y 
 para el acceso a las enseñanzas de grado medio y de grado superior.
 d) Un 10% de las plazas ofertadas para quienes acrediten, según el caso, la homologación 
 de su diploma federativo, la convalidación o la correspondencia a las que se refieren la 
-disposición adicional cuarta y la disposición transitoria primera del Real Decreto 1363/2007, 
+disposición adicional cuarta y la disposición transitoria primera del [Real Decreto 1363/2007](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), 
 de 24 de octubre.
 https://sede.gobcan.es/boc
 Martes 11 de junio de 2019
@@ -556,7 +568,7 @@ Martes 11 de junio de 2019
 aspirantes deben acreditar los requisitos generales y específicos o mérito deportivo 
 establecidos para dicho ciclo según el real decreto que establece el título.
 2. El alumnado de formaciones deportivas que cursen el bloque común conforme 
-a lo previsto en la disposición transitoria primera del Real Decreto 1363/2007, de 24 de 
+a lo previsto en la disposición transitoria primera del [Real Decreto 1363/2007](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de 
 octubre, deberán acreditar tener los requisitos generales y específicos para el acceso a dichas 
 formaciones deportivas en los correspondientes planes formativos.
 3. El alumnado podrá matricularse en una segunda modalidad o especialidad deportiva, 
@@ -588,7 +600,7 @@ inasistencia continuada a las mismas.
 
 1. La baja de matrícula podrá realizarse de oficio por el centro educativo o a petición 
 del alumnado por circunstancias debidamente justificadas, conforme a lo dispuesto en 
-las órdenes que desarrollen el Decreto 81/2010, de 8 de julio, por el que se aprueba el 
+las órdenes que desarrollen el [Decreto 81/2010](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md), de 8 de julio, por el que se aprueba el 
 Reglamento Orgánico de los centros docentes públicos no universitarios de la Comunidad 
 Autónoma de Canarias, en lo referente a su organización y funcionamiento.
 https://sede.gobcan.es/boc
@@ -653,7 +665,7 @@ en términos de “Apto” o “No Apto”.
 de “Apto” o “No Apto”, salvo en las modalidades y especialidades que se hayan establecido 
 al amparo del Real Decreto 1913/1997, de 19 de diciembre, en las que, de acuerdo con la 
 regulación contenida en los reales decretos que crearon los títulos y enseñanzas mínimas, y 
-en aplicación de lo previsto en la disposición transitoria segunda del Real Decreto 1363/2007, 
+en aplicación de lo previsto en la disposición transitoria segunda del [Real Decreto 1363/2007](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), 
 de 24 de octubre, será calificado siguiendo la escala numérica de uno a diez puntos, sin 
 decimales, hasta que se implanten los nuevos títulos y enseñanzas.
 3. Para la superación de un ciclo de enseñanza deportiva se requerirá la evaluación 
@@ -722,7 +734,7 @@ contenidos en los documentos oficiales de evaluación a los que se refiere este 
 cesión de unos centros a otros y la adopción de medidas que garanticen la seguridad y 
 confidencialidad de dichos datos, se someten a lo dispuesto en la legislación vigente en 
 materia de protección de datos de carácter personal y en la Disposición adicional vigésimo 
-tercera de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+tercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 ## Artículo 29.- El expediente académico personal.
 
@@ -801,7 +813,7 @@ adquiridas en relación con el Sistema Nacional de Cualificaciones y Formación 
 2. El real decreto que establezca el título y las enseñanzas mínimas de una modalidad 
 o especialidad deportiva determinará la clave identificativa de los certificados oficiales 
 acreditativos de la superación del ciclo inicial de grado medio a la que hace referencia el 
-artículo 15 del Real Decreto 1363/2007, de 24 de octubre.
+artículo 15 del [Real Decreto 1363/2007](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre.
 
 ## Artículo 35.- Certificación académica parcial de módulos superados.
 
@@ -871,7 +883,7 @@ que la unidad de competencia se acredite con:
 - Cualquier otro título de las enseñanzas deportivas o de formación profesional.
 - Certificado de profesionalidad.
 - Acreditación parcial conforme a lo que se establezca en cumplimiento de lo previsto 
-en el artículo 8.3 de la Ley Orgánica 5/2002, de 19 de junio, de las Cualificaciones y de la 
+en el artículo 8.3 de la [Ley Orgánica 5/2002](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md), de 19 de junio, de las Cualificaciones y de la 
 Formación Profesional, o norma que la sustituya.
 d) Convalidación de módulos de enseñanza deportiva del bloque específico que sean 
 comunes a varios ciclos de enseñanzas deportivas mediante la acreditación de haber superado 
@@ -938,7 +950,7 @@ reales decretos por los que se establecen los títulos y enseñanzas mínimas.
 ## Disposición final primera.- Supletoriedad.
 
 En tanto no se apruebe la normativa autonómica de desarrollo prevista en el artículo 16.3 
-del Real Decreto 1363/2007, de 27 de marzo, se aplicará supletoriamente la normativa del 
+del [Real Decreto 1363/2007](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 27 de marzo, se aplicará supletoriamente la normativa del 
 ministerio competente en materia de educación.
 
 ## Disposición final segunda.- Desarrollo reglamentario.
@@ -961,3 +973,20 @@ Fernando Clavijo Batlle.
 LA CONSEJERA DE EDUCACIÓN
 Y UNIVERSIDADES,
  Soledad Monzón Cabrera.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-2002-12018**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md)
+- [**BOE-A-2007-19326**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md)
+- [**BOE-A-2007-6115**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+- [**BOE-A-2010-4518**](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
+- [**BOE-A-2013-12632**](../../../estatal/07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+

@@ -23,37 +23,38 @@ tags:
 - currículo
 - LOMLOE
 - Educación Primaria
-relaciones:
-  desarrolla:
-  - norma_id: norm-es-lo2-2006
-    titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-    descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos
-      de la etapa
+relaciones: {}
 fundamentos_derecho:
-- norma_id: norm-es-lo2-2006
-  titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-  descripcion: Marco orgánico estatal de las enseñanzas mínimas
+- norma_id: norm-es-2007-6115
+- norma_id: norm-es-2021-18812
+- norma_id: norm-es-l-19-2013
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-1-2004
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-es-lo-8-2021
+- norma_id: norm-es-rd-157-2022
 ---
-
 # Decreto 57/2022, de 5 de agosto, por el que se regula la ordenación y se establece el currículo de la Educación Primaria en el Principado de Asturias
 
 Véase Res. de 26 de junio de 2023, de la Consejería de Educación, por la que se regulan aspectos de la ordenación académica de las enseñanzas de la Educación Primaria y de la evaluación del aprendizaje del alumnado («B.O.P.A.» 4 julio). LE0000766725_20230705
 
 ## Preámbulo
 
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación , regula la Educación Primaria en el capítulo II del título I y establece en su artículo 19 que en esta etapa se pondrá especial énfasis en garantizar la inclusión educativa; en la atención personalizada al alumnado y a sus necesidades de aprendizaje, participación y convivencia; en la prevención de las dificultades de aprendizaje y en la puesta en práctica de mecanismos de refuerzo y flexibilización, alternativas metodológicas u otras medidas adecuadas tan pronto como se detecte cualquiera de estas situaciones.
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación , regula la Educación Primaria en el capítulo II del título I y establece en su artículo 19 que en esta etapa se pondrá especial énfasis en garantizar la inclusión educativa; en la atención personalizada al alumnado y a sus necesidades de aprendizaje, participación y convivencia; en la prevención de las dificultades de aprendizaje y en la puesta en práctica de mecanismos de refuerzo y flexibilización, alternativas metodológicas u otras medidas adecuadas tan pronto como se detecte cualquiera de estas situaciones.
 
-Tras la modificación operada por la Ley Orgánica 3/2020, de 29 de diciembre , el currículo se define en el apartado 1 del artículo 6 de la Ley Orgánica 2/2006, de 3 de mayo , como el conjunto de objetivos, competencias, contenidos, métodos pedagógicos y criterios de evaluación de cada una de las enseñanzas reguladas en dicha Ley.
+Tras la modificación operada por la Ley Orgánica 3/2020, de 29 de diciembre , el currículo se define en el apartado 1 del artículo 6 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , como el conjunto de objetivos, competencias, contenidos, métodos pedagógicos y criterios de evaluación de cada una de las enseñanzas reguladas en dicha Ley.
 
 Asimismo, de acuerdo con lo que se establece en el apartado 3 de dicho artículo 6 de la Ley, el Gobierno, previa consulta a las Comunidades Autónomas, fijará, en relación con los objetivos, competencias, contenidos y criterios de evaluación, los aspectos básicos del currículo, que constituyen las enseñanzas mínimas. Por su parte, en el apartado 5 se dispone que las Administraciones educativas establecerán el currículo de las distintas enseñanzas reguladas en la presente Ley, del que formarán parte los aspectos básicos, y que los centros docentes desarrollarán y completarán, en su caso, el currículo de las diferentes etapas y ciclos en el uso de su autonomía y tal como se recoge en el capítulo II del título V de la Ley orgánica.
 
-Mediante Real Decreto 157/2022, de 1 de marzo , se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria. En su artículo 6 se exponen los principios pedagógicos en los que se inspira, indicando que, sin perjuicio de su tratamiento específico en algunas de las áreas de la etapa, la comprensión lectora, la expresión oral y escrita, la comunicación audiovisual, la competencia digital, el fomento de la creatividad, del espíritu científico y del emprendimiento se trabajarán en todas las áreas. Además, desde todas las áreas se promoverá la igualdad entre hombres y mujeres, la educación para la paz, la educación para el consumo responsable y el desarrollo sostenible y la educación para la salud, incluida la afectivo-sexual; y se prestará especial atención a la orientación educativa, la acción tutorial y la educación emocional y en valores.
+Mediante [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo , se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria. En su artículo 6 se exponen los principios pedagógicos en los que se inspira, indicando que, sin perjuicio de su tratamiento específico en algunas de las áreas de la etapa, la comprensión lectora, la expresión oral y escrita, la comunicación audiovisual, la competencia digital, el fomento de la creatividad, del espíritu científico y del emprendimiento se trabajarán en todas las áreas. Además, desde todas las áreas se promoverá la igualdad entre hombres y mujeres, la educación para la paz, la educación para el consumo responsable y el desarrollo sostenible y la educación para la salud, incluida la afectivo-sexual; y se prestará especial atención a la orientación educativa, la acción tutorial y la educación emocional y en valores.
 
 Esta etapa educativa comprende seis cursos académicos, organizados en tres ciclos de dos años cada uno y su finalidad es facilitar a los alumnos y alumnas los aprendizajes de la expresión y comprensión oral, la lectura, la escritura, el cálculo, las habilidades lógicas y matemáticas, la adquisición de nociones básicas de la cultura y el hábito de convivencia, así como los de estudio y trabajo, el sentido artístico, la creatividad y la afectividad, con el fin de garantizar una formación integral que contribuya al pleno desarrollo de la personalidad de los alumnos y las alumnas y con el objeto de prepararlos para cursar con aprovechamiento la Educación Secundaria Obligatoria.
 
 El Estatuto de Autonomía del Principado de Asturias, en su artículo 18 , atribuye a la Comunidad Autónoma la competencia de desarrollo legislativo y ejecución de la enseñanza en toda su extensión, niveles y grados, modalidades y especialidades, de acuerdo con lo dispuesto en el artículo 27 de la Constitución y las leyes orgánicas que, conforme al apartado 1 del artículo 81 de la misma, lo desarrollen y sin perjuicio de las facultades que atribuye al Estado el número 30 del apartado 1 del artículo 149 y de la alta inspección para su cumplimiento y garantía.
 
-Una vez que han sido establecidas las enseñanzas mínimas de la Educación Primaria por Real Decreto 157/2022, de 1 de marzo , corresponde al Gobierno del Principado de Asturias, de acuerdo con el citado artículo 18 del Estatuto de Autonomía, regular la ordenación y el currículo de las enseñanzas de Educación Primaria, a efectos de su implantación en el año académico 2022-2023 para los cursos primero, tercero y quinto y, en el año académico 2023-2024, para los cursos segundo, cuarto y sexto, de acuerdo con lo establecido en la disposición final tercera de dicho Real Decreto y en la disposición final quinta de la Ley Orgánica 3/2020, de 29 de diciembre , por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo de Educación .
+Una vez que han sido establecidas las enseñanzas mínimas de la Educación Primaria por [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo , corresponde al Gobierno del Principado de Asturias, de acuerdo con el citado artículo 18 del Estatuto de Autonomía, regular la ordenación y el currículo de las enseñanzas de Educación Primaria, a efectos de su implantación en el año académico 2022-2023 para los cursos primero, tercero y quinto y, en el año académico 2023-2024, para los cursos segundo, cuarto y sexto, de acuerdo con lo establecido en la disposición final tercera de dicho Real Decreto y en la disposición final quinta de la Ley Orgánica 3/2020, de 29 de diciembre , por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo de Educación .
 
 En el marco de la legislación básica estatal, el Principado de Asturias desarrolla la Educación Primaria y adapta estas enseñanzas a las peculiaridades de la Comunidad Autónoma, destacando la importancia de los objetivos europeos de educación, de la equidad, la inclusión, la coeducación y el incremento de los niveles de calidad educativa para todos los alumnos y las alumnas.
 
@@ -75,17 +76,17 @@ Finalmente, se prevé que los centros docentes, en el ejercicio de su autonomía
 
 Por lo demás, se atenderán los derechos de la infancia, según lo establecido en la Convención sobre los Derechos de Niño de Naciones Unidas (1989), facilitando el acceso a los apoyos que el alumnado requiera para adquirir las competencias propias de la enseñanza básica.
 
-En el presente decreto se ha pretendido superar estereotipos, prejuicios y discriminaciones por razón de género, así como fomentar el aprendizaje de la resolución pacífica de conflictos, tal y como se prescribe en el artículo 4 de la Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género .
+En el presente decreto se ha pretendido superar estereotipos, prejuicios y discriminaciones por razón de género, así como fomentar el aprendizaje de la resolución pacífica de conflictos, tal y como se prescribe en el artículo 4 de la [Ley Orgánica 1/2004](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género .
 
-También se atiende a lo establecido en el artículo 24 de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres y en el artículo 15 de la Ley del Principado de Asturias 2/2011, de 11 de marzo , para la igualdad de mujeres y hombres y la erradicación de la violencia de género, que establecen la integración del principio de igualdad entre hombres y mujeres en la educación.
+También se atiende a lo establecido en el artículo 24 de la [Ley Orgánica 3/2007](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md), de 22 de marzo, para la igualdad efectiva de mujeres y hombres y en el artículo 15 de la Ley del Principado de Asturias 2/2011, de 11 de marzo , para la igualdad de mujeres y hombres y la erradicación de la violencia de género, que establecen la integración del principio de igualdad entre hombres y mujeres en la educación.
 
 Asimismo, se promoverá la implantación de planes y programas institucionales de coeducación y de educación para la salud, como desarrollo de los principios y líneas de actuación previstas en la precitada Ley del Principado de Asturias 2/2011, de 11 de marzo , para la igualdad de mujeres y hombres y la erradicación de la violencia de género; en la Ley del Principado de Asturias 11/1984, de 15 de octubre , de salud escolar, y su normativa de desarrollo y en el Plan de Salud del Principado de Asturias 2019-2030.
 
-El presente decreto se inspira en los principios establecidos en el artículo 30 de la Ley Orgánica 8/2021, de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia .
+El presente decreto se inspira en los principios establecidos en el artículo 30 de la [Ley Orgánica 8/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md), de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia .
 
-En la elaboración de este decreto se ha atendido a los principios de buena regulación establecidos en el artículo 129 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas . En su tramitación se da cumplimiento al principio de transparencia, sometiéndose a la debida publicación en los términos previstos la Ley 19/2013, de 9 de diciembre de Transparencia, acceso a la información pública y buen gobierno y en la Ley del Principado de Asturias 8/2018, de 14 de septiembre de Transparencia, buen gobierno y grupos de interés.
+En la elaboración de este decreto se ha atendido a los principios de buena regulación establecidos en el artículo 129 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas . En su tramitación se da cumplimiento al principio de transparencia, sometiéndose a la debida publicación en los términos previstos la [Ley 19/2013](../../../estatal/01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md), de 9 de diciembre de Transparencia, acceso a la información pública y buen gobierno y en la Ley del Principado de Asturias 8/2018, de 14 de septiembre de Transparencia, buen gobierno y grupos de interés.
 
-De conformidad con lo previsto en el artículo 133 de la Ley 39/2015, de 1 de octubre , con carácter previo a la elaboración del proyecto de decreto, con el fin de recabar la opinión de los sujetos y de las organizaciones más representativas potencialmente afectados por esta norma, se ha sustanciado una consulta pública a través del portal de transparencia del Principado de Asturias. Asimismo, se ha cumplimentado el trámite de información pública/el trámite de audiencia, de conformidad con lo establecido en el artículo 33.2 de la Ley 2/1995, de 13 de marzo , de Régimen Jurídico de la Administración del Principado de Asturias.
+De conformidad con lo previsto en el artículo 133 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre , con carácter previo a la elaboración del proyecto de decreto, con el fin de recabar la opinión de los sujetos y de las organizaciones más representativas potencialmente afectados por esta norma, se ha sustanciado una consulta pública a través del portal de transparencia del Principado de Asturias. Asimismo, se ha cumplimentado el trámite de información pública/el trámite de audiencia, de conformidad con lo establecido en el artículo 33.2 de la Ley 2/1995, de 13 de marzo , de Régimen Jurídico de la Administración del Principado de Asturias.
 
 Habiendo sido declarada la urgencia en la tramitación de la presente disposición de carácter general y siendo necesaria la pronta ejecución de su contenido, se ha establecido su entrada en vigor el día siguiente al de su publicación en el Boletín Oficial del Principado de Asturias.
 
@@ -103,11 +104,11 @@ DISPONGO
 
 El objeto del presente decreto es regular la ordenación y establecer el currículo de la Educación Primaria de acuerdo con lo establecido en el
 
-artículo 6 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 6 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , y en el
 
-Real Decreto 157/2022, de 1 de marzo
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 
 , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria.
 
@@ -379,7 +380,7 @@ La agrupación en ámbitos se realizará con los recursos propios del correspond
 
 Las competencias clave del currículo son las siguientes, de acuerdo con el
 
-artículo 9.1 del Real Decreto 157/2022, de 1 de marzo
+artículo 9.1 del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 
 :
 
@@ -469,7 +470,7 @@ El currículo está constituido por el conjunto de objetivos, competencias, cont
 
 El currículo de la Educación Primaria de aplicación en el Principado de Asturias será el establecido en los anexos I y II del presente decreto, en los que están incluidas las enseñanzas mínimas fijadas en el
 
-Real Decreto 157/2022, de 1 de marzo
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 
 .
 
@@ -549,7 +550,7 @@ Con independencia del seguimiento realizado a lo largo del curso, el equipo doce
 
 En dicha evaluación final se emitirán calificaciones de acuerdo con el
 
-artículo 26 del Real Decreto 157/2022, de 1 de marzo
+artículo 26 del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 
 : «Insuficiente (IN)», para las calificaciones negativas y «Suficiente (SU)», «Bien (BI)», «Notable (NT)», o «Sobresaliente (SB)», para las calificaciones positivas. Además se hará constar cualquier otra información que el profesorado considere oportuno consignar respecto a la evolución del alumno o de la alumna. Asimismo se adoptarán las decisiones que correspondan, a la vista de los resultados de la evaluación.
 
@@ -607,7 +608,7 @@ artículo 6 del Decreto 249/2007, de 26 de septiembre
 
 Las madres, los padres, las tutoras o los tutores legales deberán participar y apoyar la evolución del proceso educativo de sus hijos, hijas, tutelados o tuteladas, colaborando en las medidas de apoyo o refuerzo que adopten los centros para facilitar su progreso. Tendrán, además, derecho a conocer las decisiones relativas a su evaluación y promoción, así como al acceso a los documentos oficiales de su evaluación y a las pruebas y documentos de las evaluaciones que se les realicen, en la parte referida al alumno o la alumna de que se trate, sin perjuicio del respeto a las garantías establecidas en la
 
-Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
+[Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
 
 , y demás normativa aplicable en materia de protección de datos de carácter personal.
 
@@ -633,7 +634,7 @@ La Consejería proporcionará al profesorado de los centros docentes las orienta
 
 En el cuarto curso de Educación Primaria, todos los centros realizarán una evaluación de diagnóstico de las competencias adquiridas por su alumnado. Esta evaluación tendrá carácter informativo, formativo y orientador para los centros, para el profesorado, para el alumnado y sus madres, padres, tutoras o tutores legales y para el conjunto de la comunidad educativa. Esta evaluación, de carácter censal, tendrá como marco de referencia el establecido en el
 
-artículo 144.1 de la Ley Orgánica 2/2006, de 3 de mayo
+artículo 144.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 .
 
@@ -641,7 +642,7 @@ artículo 144.1 de la Ley Orgánica 2/2006, de 3 de mayo
 
 A partir de las pruebas de diagnóstico, y tal como establece el
 
-artículo 21 de la Ley Orgánica 2/2006, de 3 de mayo
+artículo 21 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , los centros docentes elaborarán propuestas de actuación, dentro del marco de los planes de mejora referidos en el artículo 121 de la misma ley, que contribuirán a que el alumnado alcance las competencias establecidas, permitiendo adoptar medidas de mejora de la calidad y de la equidad en la educación y que permitan orientar la práctica docente.
 
@@ -767,7 +768,7 @@ La acción tutorial favorecerá la atención individualizada y personalizada del
 
 El tutor o la tutora mantendrá una relación permanente con las madres, los padres, las tutoras o los tutores legales a fin de facilitar el ejercicio de los derechos a estar informados sobre el progreso del aprendizaje e integración socio-educativa, y a ser oídos en aquellas decisiones que afecten a la orientación educativa, en ambos casos respecto a sus hijos, hijas, tutelados o tuteladas, reconocidos en el
 
-artículo 4.1 d) y g) de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación
+artículo 4.1 d) y g) de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación
 
 .
 
@@ -779,7 +780,7 @@ artículo 4.1 d) y g) de la Ley Orgánica 8/1985, de 3 de julio, reguladora del 
 
 La Consejería facilitará a los centros el ejercicio de su autonomía pedagógica, de organización y de gestión, en los términos recogidos en la
 
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , en las normas que la desarrollan, en el presente decreto y demás normativa aplicable al efecto.
 
@@ -907,23 +908,23 @@ En el ejercicio de la autonomía pedagógica, los centros docentes acordarán lo
 
 De acuerdo con la
 
-disposición adicional cuarta de la Ley Orgánica 2/2006, de 3 de mayo
+disposición adicional cuarta de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , la edición y adopción de los materiales curriculares, incluidos, en su caso, los libros de texto, en sus diferentes soportes, no requerirán la previa autorización de la Consejería. En todo caso, éstos deberán adaptarse al rigor científico adecuado a las edades de los alumnos y las alumnas y al currículo establecido en el presente decreto. Asimismo, deberán reflejar y fomentar el respeto a los principios, valores, libertades, derechos y deberes constitucionales, así como a los principios y valores recogidos en la
 
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , en el presente decreto, en la
 
-Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género
+[Ley Orgánica 1/2004](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género
 
 , en la
 
-Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres
+[Ley Orgánica 3/2007](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md), de 22 de marzo, para la igualdad efectiva de mujeres y hombres
 
 y en la
 
-Ley Orgánica 8/2021, de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia
+[Ley Orgánica 8/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md), de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia
 
 , a los que ha de ajustarse toda la actividad educativa.
 
@@ -939,7 +940,7 @@ Constitución Española
 
 y a lo dispuesto en la
 
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 y en el presente decreto.
 
@@ -951,7 +952,7 @@ y en el presente decreto.
 
 En la Educación Primaria, los documentos oficiales de evaluación son las actas de evaluación, el expediente académico, el historial académico, el informe de final de etapa y, en su caso, el informe personal por traslado. Estos documentos deberán recoger siempre la referencia al
 
-Real Decreto 157/2022, de 1 de marzo
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 
 , y al presente decreto de currículo.
 
@@ -969,13 +970,13 @@ La Consejería establecerá las características y el diseño básico de los doc
 
 artículos 26 a
 
-29 del Real Decreto 157/2022, de 1 de marzo
+29 del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 
 , así como de los informes finales de ciclo y del informe de final de etapa a que se refiere el artículo 17.4 y 17.5 del presente decreto.
 
 Asimismo, establecerá los procedimientos oportunos para garantizar la autenticidad de los documentos oficiales de evaluación, la integridad de los datos recogidos en los mismos y su supervisión y custodia, así como su conservación y traslado en caso de supresión o extinción del centro, de acuerdo con lo establecido en el
 
-artículo 30 del Real Decreto 157/2022, de 1 de marzo
+artículo 30 del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 
 .
 
@@ -983,9 +984,9 @@ artículo 30 del Real Decreto 157/2022, de 1 de marzo
 
 Disposición adicional primera Enseñanzas de religión 1. El alumnado de Educación Primaria podrá cursar o no las enseñanzas de religión. 2. Todos los centros docentes incluirán en sus impresos o formularios de matrícula que se cumplimentan antes del inicio de cada curso la posibilidad de que las madres, los padres, las tutoras o los tutores de los alumnos y las alumnas puedan manifestar su voluntad de que estos reciban o no enseñanzas de religión. 3. Los centros docentes dispondrán las medidas organizativas para que los alumnos y las alumnas cuyas madres, padres, tutoras o tutores no hayan optado por que cursen enseñanzas de religión reciban la debida atención educativa. Esta atención se planificará y programará por los centros de modo que se dirijan al desarrollo de las competencias clave a través de la realización de proyectos significativos para el alumnado y de la resolución colaborativa de problemas, reforzando la autoestima, la autonomía, la reflexión y la responsabilidad. En todo caso, las actividades propuestas irán dirigidas a reforzar los aspectos más transversales del currículo, favoreciendo la interdisciplinariedad y la conexión entre los diferentes saberes. Las actividades a las que se refiere este apartado en ningún caso comportarán el aprendizaje de contenidos curriculares asociados al conocimiento del hecho religioso ni a cualquier área de la etapa. 4. En el anexo IV del presente decreto figura el horario asignado en cada ciclo a las enseñanzas de religión o, en su caso, a las actividades de atención educativa. 5. La determinación del currículo de la enseñanza de religión católica y de las diferentes confesiones religiosas con las que el Estado ha suscrito acuerdos de cooperación en materia educativa será competencia, respectivamente, de la jerarquía eclesiástica y de las correspondientes autoridades religiosas. 6. La evaluación de la enseñanza de la religión católica se realizará en los mismos términos y con los mismos efectos que la de las otras áreas de la Educación Primaria. La evaluación de la enseñanza de las diferentes confesiones religiosas se ajustará a lo establecido en los acuerdos de cooperación suscritos por el Estado. 7. Con el fin de garantizar el principio de igualdad y la libre concurrencia entre todo el alumnado, las calificaciones que se hubieran obtenido en la evaluación de las enseñanzas de religión no se computarán en las convocatorias en las que deban entrar en concurrencia los expedientes académicos.
 
-Disposición adicional segunda Enseñanzas del sistema educativo español impartidas en lenguas extranjeras 1. La Consejería establecerá el procedimiento de autorización para que los centros docentes puedan impartir una parte de las áreas del currículo en una o más lenguas extranjeras, sin que ello suponga modificación de los aspectos básicos del currículo regulados en el presente decreto, conforme a lo dispuesto en la Disposición adicional segunda del Real Decreto 157/2022, de 1 de marzo . 2. Los centros autorizados para impartir una parte de las áreas del currículo en lenguas extranjeras aplicarán, en todo caso, los criterios para la admisión del alumnado que regule la Consejería, conforme a los establecidos en la Ley Orgánica 2/2006, de 3 de mayo . Entre tales criterios no se incluirán requisitos lingüísticos. Véase Res. de 14 de junio de 2023, de la Consejería de Educación, por la que se regulan los programas de enseñanzas del sistema educativo impartidas en lenguas extranjeras en centros docentes sostenidos con fondos públicos del Principado de Asturias que impartan enseñanzas no universitarias («B.O.P.A.» 19 junio). LE0000762207_20230620
+Disposición adicional segunda Enseñanzas del sistema educativo español impartidas en lenguas extranjeras 1. La Consejería establecerá el procedimiento de autorización para que los centros docentes puedan impartir una parte de las áreas del currículo en una o más lenguas extranjeras, sin que ello suponga modificación de los aspectos básicos del currículo regulados en el presente decreto, conforme a lo dispuesto en la Disposición adicional segunda del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo . 2. Los centros autorizados para impartir una parte de las áreas del currículo en lenguas extranjeras aplicarán, en todo caso, los criterios para la admisión del alumnado que regule la Consejería, conforme a los establecidos en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo . Entre tales criterios no se incluirán requisitos lingüísticos. Véase Res. de 14 de junio de 2023, de la Consejería de Educación, por la que se regulan los programas de enseñanzas del sistema educativo impartidas en lenguas extranjeras en centros docentes sostenidos con fondos públicos del Principado de Asturias que impartan enseñanzas no universitarias («B.O.P.A.» 19 junio). LE0000762207_20230620
 
-Disposición adicional tercera Documentos e informes de evaluación 1. Los documentos de evaluación serán los establecidos en el artículo 25 del Real Decreto 157/2022, de 1 de marzo , y se ajustarán a lo dispuesto en los artículos 25 a 30 del precitado real decreto. 2. En los centros docentes sostenidos con fondos públicos los documentos e informes de evaluación se emitirán desde la aplicación corporativa SAUCE, que contendrá el expediente electrónico del alumnado, conforme a lo establecido en el artículo 30 del Real Decreto 157/2022, de 1 de marzo . 3. Los centros docentes que no accedan a la aplicación corporativa SAUCE emitirán los documentos de evaluación en los modelos y con el procedimiento que establezca la Consejería. 4. La Consejería establecerá el procedimiento aplicable cuando los documentos e informes de evaluación deban ser impresos por cualquier causa y para cualquier efecto. En todo caso, el historial académico a que se refiere el artículo 28 del Real Decreto 157/2022, de 1 de marzo , se imprimirá en papel oficial de seguridad, conforme al protocolo para la cumplimentación de los historiales académicos y para el uso de papel oficial de seguridad que establezca la Consejería.
+Disposición adicional tercera Documentos e informes de evaluación 1. Los documentos de evaluación serán los establecidos en el artículo 25 del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo , y se ajustarán a lo dispuesto en los artículos 25 a 30 del precitado real decreto. 2. En los centros docentes sostenidos con fondos públicos los documentos e informes de evaluación se emitirán desde la aplicación corporativa SAUCE, que contendrá el expediente electrónico del alumnado, conforme a lo establecido en el artículo 30 del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo . 3. Los centros docentes que no accedan a la aplicación corporativa SAUCE emitirán los documentos de evaluación en los modelos y con el procedimiento que establezca la Consejería. 4. La Consejería establecerá el procedimiento aplicable cuando los documentos e informes de evaluación deban ser impresos por cualquier causa y para cualquier efecto. En todo caso, el historial académico a que se refiere el artículo 28 del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo , se imprimirá en papel oficial de seguridad, conforme al protocolo para la cumplimentación de los historiales académicos y para el uso de papel oficial de seguridad que establezca la Consejería.
 
 Disposición adicional cuarta Calendario escolar El calendario escolar, que fijará anualmente la Consejería, comprenderá un mínimo de 175 días lectivos para las enseñanzas obligatorias.
 
@@ -995,7 +996,7 @@ Disposición adicional quinta Planes y programas institucionales de coeducación
 
 Disposición transitoria primera Aplicabilidad del Decreto 82/2014, de 28 de agosto, por el que se regula la ordenación y establece el currículo de la Educación Primaria en el Principado de Asturias 1. El Decreto 82/2014, de 28 de agosto , será de aplicación en los cursos segundo, cuarto y sexto de la Educación Primaria durante el año académico 2022-2023 en el que se dejarán de impartir las enseñanzas correspondientes a los cursos primero, tercero y quinto de la Educación Primaria regulados en dicho decreto. 2. En el año académico 2023-2024 se dejarán de impartir las enseñanzas correspondientes a los cursos segundo, cuarto y sexto regulados en el Decreto 82/2014, de 28 de agosto . 3. Los estándares de aprendizaje evaluables que figuran en los anexos del Decreto 82/2014, de 28 de agosto , tendrán carácter meramente orientativo para los cursos segundo, cuarto y sexto de Educación Primaria durante el año académico 2022-2023.
 
-Disposición transitoria segunda Aplicabilidad del Real Decreto 984/2021, de 16 de noviembre, por el que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional De acuerdo con lo establecido en la disposición transitoria segunda del Real Decreto 157/2022, de 1 de marzo ; el Real Decreto 984/2021, de 16 de noviembre , por el que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional, se aplicará durante el año académico 2022-2023.
+Disposición transitoria segunda Aplicabilidad del [Real Decreto 984/2021](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md), de 16 de noviembre, por el que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional De acuerdo con lo establecido en la disposición transitoria segunda del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo ; el [Real Decreto 984/2021](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md), de 16 de noviembre , por el que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional, se aplicará durante el año académico 2022-2023.
 
 Disposición transitoria tercera Revisión del Proyecto Educativo, de la concreción curricular y de las programaciones didácticas Los centros docentes adaptarán el Proyecto Educativo, la concreción curricular y las programaciones didácticas al contenido de este decreto en un proceso de dos años académicos a contar desde el año académico 2022-2023.
 
@@ -1016,3 +1017,20 @@ Anexo  II Áreas de Educación Primaria Conocimiento del Medio Natural, Social y
 Anexo  III Situaciones de aprendizaje El desarrollo de las competencias clave del Perfil de salida del alumnado al término de la enseñanza básica, que se concretan en las competencias específicas de área de la etapa, se ve favorecido por el desarrollo de una metodología didáctica que reconozca al alumnado como agente de su propio aprendizaje. Para ello es imprescindible la implementación de propuestas pedagógicas que, partiendo de los centros de interés de, las alumnas y alumnos, les permitan construir el conocimiento con autonomía y creatividad desde sus propios aprendizajes y experiencias. Las situaciones de aprendizaje representan una herramienta eficaz para integrar los elementos curriculares de las distintas áreas mediante tareas y actividades significativas y relevantes para resolver problemas de manera creativa y cooperativa, igualitaria, reforzando la autoestima, la autonomía, la reflexión y la responsabilidad. Para que la adquisición de las competencias sea efectiva, las situaciones de aprendizaje deben estar bien contextualizadas y ser respetuosas con las experiencias del alumnado y sus diferentes formas de comprender la realidad. Estas situaciones concretan y evalúan las experiencias de aprendizaje del alumnado, en función de su nivel psicoevolutivo, cuya resolución conlleve la construcción de nuevos aprendizajes. Con ellas se busca ofrecer al alumnado la oportunidad de conectar sus aprendizajes y aplicarlos en contextos cercanos a su vida cotidiana, favoreciendo su compromiso con el aprendizaje propio. Las situaciones de aprendizaje deben fomentar aspectos relacionados con el interés común, la sostenibilidad, la prevención de la violencia de género o la convivencia democrática, esenciales para que el alumnado se prepare para responder con eficacia a los retos del siglo XXI. El diseño de las situaciones de aprendizaje debe suponer la transferencia de los aprendizajes adquiridos por parte del alumnado, posibilitando la articulación coherente y eficaz de distintos conocimientos, destrezas y actitudes propios de esta etapa. Su diseño y planificación tendrá en cuenta las pautas que, con carácter orientativo, se relacionan a continuación: - Partir de los intereses de las alumnas y los alumnos, permitiéndoles construir el conocimiento con autonomía y creatividad, ofreciendo la oportunidad de conectar y aplicar lo aprendido en contextos cercanos a la vida real, con un enfoque crítico, igualitario y reflexivo. - Contextualizar los escenarios, siendo respetuosos con las experiencias del alumnado y sus diferentes formas de comprender la realidad. - Plantear claramente la intención del aprendizaje que debe integrar diversos saberes básicos y describir con detalle la experiencia de aprendizaje final y los desempeños del alumnado (investigar, analizar, interpretar, interactuar, desarrollar, crear, presentar...) - Diseñar tareas de creciente complejidad cuya resolución conlleve la construcción de nuevos aprendizajes y permitan múltiples soluciones, propuestas o producciones variadas cuya puesta en práctica implique la producción y la interacción verbal no estereotipada e incluyan el uso de recursos reales en distintos soportes y formatos, tanto analógicos como digitales. - Combinar diferentes metodologías en una misma situación de aprendizaje y favorecer diferentes tipos de agrupamientos, desde el trabajo individual al trabajo en equipos, permitiendo que el alumnado asuma responsabilidades personales y actúe de forma colaborativa en la resolución creativa del reto planteado. - Aplicar variados y diversos instrumentos de evaluación adaptados a las distintas situaciones de aprendizaje y a la evaluación por competencias. Así planteadas, las situaciones de aprendizaje constituyen un componente que, alineado con los principios del Diseño Universal para el Aprendizaje (DUA), permite aprender a aprender y sentar las bases para el aprendizaje durante toda la vida fomentando procesos pedagógicos flexibles y accesibles que se ajusten a las necesidades, las características y los diferentes ritmos de aprendizaje del alumnado. El diseño de una situación de aprendizaje, y su contextualización, debe tener como referencia una o varias competencias específicas y los criterios de evaluación necesarios para evaluar el nivel de desempeño alcanzado en las tareas o actividades significativas diseñadas a través de las evidencias y producciones generadas de manera individual o colaborativa. Las programaciones de aula, que se planificarán atendiendo a las directrices de la propuesta pedagógica del centro, concretarán las situaciones de aprendizaje que se vayan a llevar a cabo en el aula. Elementos de una situación de aprendizaje 1. Identificación y datos técnicos - Título (podría ser sugerente y motivador). - Los ciclos y cursos en los que se va a implementar. - Las áreas a través de las que se trabajará la situación de aprendizaje. - La temporalización, es decir, el periodo (anual, trimestral, mensual...) necesario para la implementación de la situación de aprendizaje. - La intención educativa que la situación pretende abordar, incluyendo las acciones singulares que servirán de escaparate y permitirán mostrar a la comunidad educativa el beneficio que la situación reporta, por ejemplo talleres, exposiciones, campañas solidarias, etc. - La contribución a los planes o proyectos del centro indicando en qué medida la situación de aprendizaje realiza aportaciones al desarrollo e implementación de las diferentes líneas de actuación definidas en los mismos. 2. Fundamentación curricular Se deben concretar las intenciones del aprendizaje, es decir, las competencias específicas que se van a trabajar, los saberes que se van a movilizar, los criterios de evaluación que se van a utilizar para valorar el nivel de desempeño alcanzado por el alumnado y los productos generados en las diferentes tareas o actividades significativas diseñadas que servirán para determinar dichos niveles de desempeño. Por tanto, en este apartado quedarán reflejados lo siguientes aspectos: - Las competencias específicas a las que la situación colabora en su desarrollo. - Los saberes básicos movilizados en las diferentes tareas o actividades significativas diseñadas. - Los productos resultantes de las diferentes tareas o actividades significativas, generados tanto durante el proceso como al final de la situación de aprendizaje, que representan las evidencias de aprendizaje, necesarias para intervenir y reconducir el proceso de enseñanza- aprendizaje, abordando las dificultades y favoreciendo la autorregulación del aprendizaje por parte del alumnado. - La ponderación o peso específico que otorgamos a cada producto en esa situación de aprendizaje y que nos permitirá evaluar el nivel de desempeño alcanzado por el alumnado. Un producto puede ser evaluado a través de uno o varios criterios de evaluación y por tanto movilizará varios descriptores operativos, atendiendo también a su implementación metodológica. También puede darse el caso de que varios productos puedan evaluarse mediante un solo criterio. - Los criterios de evaluación que son los elementos necesarios para valorar el nivel de desempeño alcanzado por el alumnado en las diferentes tareas y que nos permitirán inferir la contribución de la situación al desarrollo de las competencias específicas y de las competencias clave. Se aplicarán tanto durante el proceso de desarrollo de la secuencia didáctica (retroalimentación formativa) como al final de la secuencia didáctica (evaluación continua), estableciendo un ciclo de mejora continua que atienda siempre a las diferencias individuales. - Los descriptores de las competencias clave vinculadas a los criterios de evaluación que se vayan a trabajar. - Las adaptaciones de acceso o significativas, para aquellos casos en los que sea necesario realizarlas, así como las acciones singulares que se requieran. 3. Concreción metodológica y secuencia didáctica Dado que una situación puede necesitar del diseño de varias tareas dependiendo del grado de complejidad y desempeño competencial en este apartado se procederá a la concreción de la intervención didáctica y a la secuenciación de las tareas. En cada una de las tareas se especificarán las actividades significativas que se llevarán a cabo para lograr los resultados de aprendizaje deseados. - Título de cada tarea (podría ser sugerente y motivador). - El número de sesiones necesarias para implementar cada tarea. - La descripción de cada tarea indicando brevemente los aprendizajes deseables y los pasos a seguir en la secuenciación didáctica, la metodología, los agrupamientos, los materiales y espacios necesarios, teniendo en cuenta la perspectiva de género. - La descripción de las actividades significativas que se van a llevar a cabo para implementar cada una de las tareas. - La intervención del alumnado y del profesorado con la descripción de las acciones requeridas para ambos en cada actividad. - El producto obtenido en cada actividad, elaborado por el alumnado de manera individual o colaborativa, que permitirá la evaluación de los aprendizajes obtenidos para determinar su nivel de logro. El producto puede presentar múltiples formatos: taller, vídeo, infografía, mural, folleto, performance, composición musical, objeto, etc. Estas producciones permiten recoger evidencias durante el proceso de enseñanza-aprendizaje del alumnado. La vinculación previa de dichos productos con los saberes básicos y criterios de evaluación, realizada en el punto «fundamentación curricular», nos permitirá colegir la aportación al desarrollo y adquisición de las competencias específicas y clave relacionadas - Los instrumentos de evaluación que permitirán la valoración de los productos generados atendiendo a los criterios de éxito definidos. Estos instrumentos deben ser variados y permitir la valoración objetiva del nivel de desempeño de los aprendizajes adquiridos. Entre otros instrumentos se pueden utilizar: rúbricas, listados de control, escalas de observación, dianas de aprendizaje, semáforo, escalera de la metacognición, etcétera.
 
 Anexo  IV Horario de las áreas de Educación Primaria Áreas Horas lectivas semanales en cada ciclo Primer ciclo 1º y 2º Segundo ciclo 3º y 4º Tercer ciclo 5º y 6º Ciencias de la Naturaleza 3 3 3 Ciencias Sociales 3 3 3 Educación Artística 4 4 3,5 Educación Física 4 4 4,5 Educación en Valores Cívicos y Éticos - - 1,5 Lengua Castellana y Literatura 11 9,5 8,5 Lengua Extranjera 6 8 8 Matemáticas 9 8,5 8 Elegir una (1) Lengua Asturiana y Literatura 3 3 3 Cultura Asturiana 3 3 3 Elegir una (1) Religión 2 2 2 Atención educativa 2 2 2 Total horas lectivas semanales 45 45 45 Recreo 5 5 5 TOTAL 50 50 50
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-2007-6115**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+- [**BOE-A-2021-18812**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md)
+- [**L19_2013 Transparencia y Buen Gobierno**](../../../estatal/01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- [**RD157_2022 Ensenanzas Minimas de Educacion Primaria**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
+

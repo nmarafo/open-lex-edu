@@ -41,17 +41,8 @@ relaciones:
     capitulo_destino: Capítulo II
     articulos_destino:
     - Art. 22
-  - norma_id: norm-es-c-1978
-    titulo_destino: Título V
-    capitulo_destino: Capítulo II
-    articulos_destino:
-    - Art. 22
   fundamentado_en:
   - norma_id: norm-can-l-14-1990
-    articulos_destino:
-    - Art. 29
-    - Art. 17
-  - norma_id: norm-es-c-1978
     articulos_destino:
     - Art. 29
     - Art. 17
@@ -59,22 +50,14 @@ relaciones:
     articulos_destino:
     - Art. 29
     - Art. 17
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 16
   - norma_id: norm-can-d-109-1999
   - norma_id: norm-can-l-6-2014
   - norma_id: norm-es-2010-12201
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-l-39-2015
-  cita:
-  - norma_id: norm-es-c-1978
   concordancia:
   - norma_id: norm-can-d-109-1999
-    articulos_destino:
-    - Art. 22
-  - norma_id: norm-es-c-1978
     articulos_destino:
     - Art. 22
   desarrolla:
@@ -83,7 +66,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-can-l-14-1990
   - norma_id: norm-can-d-109-1999
@@ -94,7 +76,6 @@ fundamentos_derecho:
 - norma_id: norm-can-l-14-1990
 - norma_id: norm-can-d-109-1999
 - norma_id: norm-can-o-2016-05-12
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
@@ -106,9 +87,9 @@ fundamentos_derecho:
 Primero.- La organización de cada CER se fundamenta, entre otros pilares, en su Consejo, órgano de participación democrática donde se hallan representados los distintos sectores de la comunidad educativa. En atención a la inminente conclusión del periodo previsto para la renovación parcial o la nueva constitución de los actuales miembros de dichos Consejos, procede efectuar la convocatoria para la renovación, a fin de completar el proceso y garantizar, de este modo, el efectivo funcionamiento de los Consejos de los CER, una vez conformados los consejos escolares de los centros de su ámbito.
 Segundo.- La última convocatoria para la renovación parcial de los Consejos de los CER fue en el curso 2020/2021. A estos antecedentes les son de aplicación los siguientes FUNDAMENTOS DE DERECHO
 Primero.- El Título V de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en su redacción actual, está dedicado a la participación, autonomía y gobierno de los centros; y el Capítulo II de dicho título se refiere específicamente a la autonomía de los centros, en particular, para elaborar, aprobar y ejecutar el proyecto educativo y el proyecto de gestión de los mismos, y las normas de organización y funcionamiento. El principal órgano colegiado de gobierno de los CER es su Consejo, que es también responsable, en gran medida, de impulsar y dinamizar esa autonomía. De ahí deriva la importancia y la trascendencia que tienen las elecciones a miembro del Consejo, toda vez que tal órgano, junto con la figura del coordinador o coordinadora de los CER y los distintos equipos educativos de los centros que lo integran, conforman el eje de la organización y funcionamiento de dichos CER.
-Segundo.- La necesidad de convocar elecciones para la renovación o nueva constitución de los representantes de los distintos sectores de la comunidad educativa en los Consejos de los CER viene determinada en el artículo 22 l [Decreto.
+Segundo.- La necesidad de convocar elecciones para la renovación o nueva constitución de los representantes de los distintos sectores de la comunidad educativa en los Consejos de los CER viene determinada en el artículo 22 l Decreto.
 
-109/1999](D109_1999_regula_regimen_creacion_funcionamiento_colectivos_escuelas.md), de 25 de mayo, por el que se regula el régimen de creación y funcionamiento de los Colectivos de Escuelas Rurales.
+109/1999, de 25 de mayo, por el que se regula el régimen de creación y funcionamiento de los Colectivos de Escuelas Rurales.
 
 Tercero.- La [Orden de 12 de mayo de 2016](./O12_5_2016_regulan_composicion_procedimiento_constitucion_renovacion_consejos_escolares.md), por la que se regulan la composición y el procedimiento para la constitución y la renovación de los Consejos Escolares de los centros educativos sostenidos con fondos públicos del ámbito de la Comunidad Autónoma de Canarias, actualiza el marco normativo para el procedimiento de la elección, renovación y constitución de este órgano colegiado, incluyendo los Consejos de los CER.
 Cuarto.- La Resolución de 13 de junio de 2022, por la que se convoca el proceso y se aprueba el calendario para la renovación parcial o la nueva constitución de los Consejos Escolares de los centros educativos sostenidos con fondos públicos del ámbito de la Comunidad Autónoma de Canarias, a celebrar en el curso escolar 2022/2023, especifica en el resuelvo primero, apartado 3, que los Consejos de los CER atenderán a lo que su propia normativa establezca sobre su constitución y renovación, aplicándose la [Orden de 12 de mayo de 2016](./O12_5_2016_regulan_composicion_procedimiento_constitucion_renovacion_consejos_escolares.md) con carácter supletorio, en lo relativo al procedimiento. Por ello, en virtud de las competencias atribuidas en el artículo 29, apartado 1, letra a), de la [Ley 14/1990](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md), de 26 de julio, de Régimen Jurídico de las Administraciones Públicas de Canarias; y en el artículo 17.2.a) del Reglamento Orgánico de la Consejería de Educación, Universidades, Cultura y Deportes, aprobado por Decreto 7/2021, de 18 de febrero,
@@ -126,9 +107,9 @@ La presente Resolución tiene por objeto convocar el proceso de renovación parc
 
 #### Tercero. Composición de los Consejos de los CER.
 
-1. El Consejo de los CER tendrá la composición que viene determinada en el artículo 22 l [Decreto.
+1. El Consejo de los CER tendrá la composición que viene determinada en el artículo 22 l Decreto.
 
-109/1999](./D109_1999_regula_regimen_creacion_funcionamiento_colectivos_escuelas.md), de 25 de mayo, por el que se regula el régimen de creación y funcionamiento de los Colectivos de Escuelas Rurales, en función de su tipología y de las unidades asignadas por la Consejería de Educación, Universidades, Cultura y Deportes para su funcionamiento en el curso escolar 2022/2023. 2. Los CER que, com o consecuencia del aumento o disminución de sus unidades en funcionamiento, deban modificar la actual composición de sus consejos, procederán del modo siguiente para realizar su renovación parcial: una vez calculada la mitad de miembros que debe renovarse de su actual composición, el Consejo del CER se adecuará a la nueva composición que le corresponda, sumando o restando, según el caso, al número de miembros salientes los necesarios para ajustarse a la nueva composición; el número resultante será el de miembros a elegir.
+109/1999, de 25 de mayo, por el que se regula el régimen de creación y funcionamiento de los Colectivos de Escuelas Rurales, en función de su tipología y de las unidades asignadas por la Consejería de Educación, Universidades, Cultura y Deportes para su funcionamiento en el curso escolar 2022/2023. 2. Los CER que, com o consecuencia del aumento o disminución de sus unidades en funcionamiento, deban modificar la actual composición de sus consejos, procederán del modo siguiente para realizar su renovación parcial: una vez calculada la mitad de miembros que debe renovarse de su actual composición, el Consejo del CER se adecuará a la nueva composición que le corresponda, sumando o restando, según el caso, al número de miembros salientes los necesarios para ajustarse a la nueva composición; el número resultante será el de miembros a elegir.
 
 #### Cuarto. Renovación o nueva constitución.
 
@@ -309,46 +290,56 @@ Hasta el viernes 3 de febrero
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**D109_1999 Colectivos de Escuelas Rurales (CER)**](./D109_1999_regula_regimen_creacion_funcionamiento_colectivos_escuelas.md)
-- **Fundamentado en**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Desarrolla**: [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
+- **Fundamentado en**: **D109_1999 Colectivos de Escuelas Rurales (CER)**
+- **Fundamentado en**: **L14_1990 Regimen Juridico Administraciones Canarias**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
+- **Desarrolla**: **RD132_2010 Requisitos Minimos de Centros Docentes**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
-- [**D109_1999 Colectivos de Escuelas Rurales (CER)**](./D109_1999_regula_regimen_creacion_funcionamiento_colectivos_escuelas.md)
-- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **LO2_2006 Ley Organica de Educacion**
+- **L14_1990 Regimen Juridico Administraciones Canarias**
+- **D109_1999 Colectivos de Escuelas Rurales (CER)**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Desarrolla**: [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título V, Capítulo II, Art. 22)
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título V, Capítulo II, Art. 22)
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título V, Capítulo II, Art. 22)
-- **Modifica**: `norm-es-c-1978` (Título V, Capítulo II, Art. 22)
-- **Fundamentado en**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md) (Art. 29, Art. 17)
-- **Fundamentado en**: `norm-es-c-1978` (Art. 29, Art. 17)
-- **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 29, Art. 17)
-- **Fundamentado en**: `norm-es-c-1978` (Art. 16)
+### Relaciones Directas
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Fundamentado en**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
 - **Fundamentado en**: [**D109_1999 Colectivos de Escuelas Rurales (CER)**](./D109_1999_regula_regimen_creacion_funcionamiento_colectivos_escuelas.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **En concordancia con**: [**D109_1999 Colectivos de Escuelas Rurales (CER)**](./D109_1999_regula_regimen_creacion_funcionamiento_colectivos_escuelas.md) (Art. 22)
-- **En concordancia con**: `norm-es-c-1978` (Art. 22)
-- **Cita a**: `norm-es-c-1978`
+- **Concordancia**: [**D109_1999 Colectivos de Escuelas Rurales (CER)**](./D109_1999_regula_regimen_creacion_funcionamiento_colectivos_escuelas.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- **Articulos**: [**D109_1999 Colectivos de Escuelas Rurales (CER)**](./D109_1999_regula_regimen_creacion_funcionamiento_colectivos_escuelas.md)
+- **Articulos**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+
+### Fundamentos de Derecho
+- [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- [**D109_1999 Colectivos de Escuelas Rurales (CER)**](./D109_1999_regula_regimen_creacion_funcionamiento_colectivos_escuelas.md)
+- [**Orden Consejos Escolares 2016**](./O12_5_2016_regulan_composicion_procedimiento_constitucion_renovacion_consejos_escolares.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

@@ -27,12 +27,10 @@ fundamentos_derecho:
 - norma_id: norm-and-l17-2007
 - norma_id: norm-and-l9-2007-administracion-junta-andalucia-laja
 - norma_id: norm-and-115-2002
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-mad-r23-7-2026-clasificacion-centros-puestos-especial-dificultad-madrid
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-1984-17387
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-rdl-5-2015
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-2021-20113
@@ -40,7 +38,12 @@ fundamentos_derecho:
 - norma_id: norm-es-rd-1364-2010
 - norma_id: norm-es-rd-276-2007
 - norma_id: norm-es-2007-5478
+relaciones: {}
+categoria: 08_personal_docente
+fecha_promulgacion: '2025-11-07'
+comunidad_autonoma: Andalucía
 ---
+
 # Resolución de 30 de octubre de 2025, de la Dirección General del Profesorado y Gestión de Recursos Humanos, por la que se convoca concurso de traslados de personal funcionario docente perteneciente a los Cuerpos de Inspectores al servicio de la Administración educativa e Inspectores de Educación para la provisión de puestos de trabajo vacantes en la Comunidad Autónoma de Andalucía.
 
 ## Preámbulo
@@ -53,7 +56,7 @@ de personal funcionario docente perteneciente a los Cuerpos de Inspectores
 al servicio de la Administración educativa e Inspectores de Educación para 
 la provisión de puestos de trabajo vacantes en la Comunidad Autónoma de 
 Andalucía.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, establece en su disposición 
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece en su disposición 
 adicional sexta que durante los cursos escolares en los que no se celebre concurso de 
 ámbito estatal a los que se refiere la misma, las diferentes Administraciones educativas 
 podrán organizar procedimientos de provisión referidos al ámbito territorial cuya gestión 
@@ -71,7 +74,7 @@ Asimismo, en el artículo 16.1 de la [Ley 17/2007](../01_marco_normativo_general
 Andalucía se establece que, con carácter general, los puestos de trabajo docentes en los 
 centros, zonas y servicios educativos se ocuparán por profesorado funcionario de carrera 
 mediante el sistema ordinario de concurso de traslados.
-En su virtud, de acuerdo con lo previsto en el citado [Real Decreto 1364/2010](../../madrid/08_personal_docente/R23_7_2026_clasificacion_centros_puestos_especial_dificultad_madrid.md), de 
+En su virtud, de acuerdo con lo previsto en el citado [Real Decreto 1364/2010](../../../estatal/08_personal_docente/RD1364_2010_regula_concurso_traslados_ambito_estatal_entre.md), de 
 29 de octubre, esta Dirección General, en uso de las competencias atribuidas en 
 el artículo 8.2.b) del [Decreto 164/2024](../01_marco_normativo_general_y_organico/D164_2024_estructura_organica_consejeria_desarrollo_educativo_andalucia.md), de 26 de agosto, por el que se establece la 
 estructura orgánica de la Consejería de Desarrollo Educativo y Formación Profesional, 
@@ -101,7 +104,7 @@ Segunda. Normativa aplicable.
 Al presente procedimiento de provisión de destinos definitivos le serán de aplicación 
 las bases contenidas en esta convocatoria, la normativa que a continuación se relaciona, 
 así como las demás disposiciones de carácter general que sean de aplicación:
-- [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, modificada por la Ley Orgánica 
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por la Ley Orgánica 
 3/2020, de 29 de diciembre.
 - Ley Orgánica 2/2007, de 19 de marzo, por la que se aprueba la reforma del Estatuto 
 de Autonomía para Andalucía.
@@ -116,12 +119,12 @@ Refundido de la Ley del Estatuto Básico del Empleado Público (en adelante TREB
 del Ministerio de Educación, Cultura y Deporte en el exterior.
 - [Real Decreto 276/2007](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md), de 23 de febrero, por el que se aprueba el Reglamento de 
 ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que 
-se refiere la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, y se regula el régimen 
+se refiere la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y se regula el régimen 
 transitorio de ingreso a que se refiere la disposición transitoria decimoséptima de la 
 citada ley.
-- [Real Decreto 1364/2010](../../madrid/08_personal_docente/R23_7_2026_clasificacion_centros_puestos_especial_dificultad_madrid.md), de 29 de octubre, por el que se regula el concurso 
+- [Real Decreto 1364/2010](../../../estatal/08_personal_docente/RD1364_2010_regula_concurso_traslados_ambito_estatal_entre.md), de 29 de octubre, por el que se regula el concurso 
 de traslados de ámbito estatal entre personal funcionario de los cuerpos docentes 
-contemplados en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación y otros 
+contemplados en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación y otros 
 procedimientos de provisión de plazas a cubrir por los mismos, modificado por el Real 
 Decreto 677/2024, de 16 de julio.
 - [Ley 12/2007](../01_marco_normativo_general_y_organico/L12_2007_promocion_igualdad_genero_andalucia.md), de 26 de noviembre, para la Promoción de la Igualdad de Género en 
@@ -414,9 +417,9 @@ Gestión de Recursos Humanos en el plazo de un mes, contado a partir de la final
 del plazo establecido para la interposición de recurso contencioso-administrativo.
 Décima. Carácter de los destinos y toma de posesión.
 10.1. Los destinos adjudicados, con carácter definitivo, son irrenunciables, de 
-conformidad con lo dispuesto en el artículo 19.3 del [Real Decreto 1364/2010](../../madrid/08_personal_docente/R23_7_2026_clasificacion_centros_puestos_especial_dificultad_madrid.md), de 29 de 
+conformidad con lo dispuesto en el artículo 19.3 del [Real Decreto 1364/2010](../../../estatal/08_personal_docente/RD1364_2010_regula_concurso_traslados_ambito_estatal_entre.md), de 29 de 
 octubre, por el que se regula el concurso de traslados de ámbito estatal entre personal 
-funcionario de los cuerpos docentes contemplados en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 
+funcionario de los cuerpos docentes contemplados en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 
 de mayo, de Educación y otros procedimientos de provisión de plazas a cubrir por los 
 mismos.
 10.2. Los traslados que se deriven de los destinos adjudicados en el presente concurso 
@@ -1235,3 +1238,25 @@ de aseguramiento de su calidad, sean expedidos por las universidades en uso de s
 autonomía.
 Tercera. Valoración del trabajo desarrollado. 
 Solo se valorará su desempeño como personal funcionario de carrera.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**D164_2024 Estructura Organica Consejeria Desarrollo Educativo Andalucia**](../01_marco_normativo_general_y_organico/D164_2024_estructura_organica_consejeria_desarrollo_educativo_andalucia.md)
+- [Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía.](../01_marco_normativo_general_y_organico/L12_2007_promocion_igualdad_genero_andalucia.md)
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md)
+- [DECRETO 115/2002, de 25 de marzo, por el que se regula la organización y el funcionamie...](../04_organizacion_escolar_y_funcionamiento/D115_2002_reglamento_inspeccion_educativa_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-1984-17387**](../../../estatal/01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**RD1364_2010 Regulacion del Concurso de Traslados Docente**](../../../estatal/08_personal_docente/RD1364_2010_regula_concurso_traslados_ambito_estatal_entre.md)
+- [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- [**BOE-A-2007-5478**](../../../estatal/08_personal_docente/RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)

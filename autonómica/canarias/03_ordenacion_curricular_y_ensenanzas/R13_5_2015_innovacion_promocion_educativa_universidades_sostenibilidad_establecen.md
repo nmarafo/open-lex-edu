@@ -49,7 +49,6 @@ relaciones:
     - Art. 15
     - Art. 3
     - Art. 6
-  - norma_id: norm-es-c-1978
   - norma_id: norm-es-lo-2-2006
   fundamentado_en:
   - norma_id: norm-es-2014-2222
@@ -61,12 +60,9 @@ relaciones:
   - norma_id: norm-can-o-2013-10-09
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-l-39-2015
-  cita:
-  - norma_id: norm-es-c-1978
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-can-d-81-2010
   - norma_id: norm-can-o-2013-10-09
   - norma_id: norm-es-2014-2222
@@ -75,7 +71,6 @@ fuente_juriscan: http://www.gobiernodecanarias.org/juriscan/ficha.jsp?id=72788
 fundamentos_derecho:
 - norma_id: norm-can-d-81-2010
 - norma_id: norm-can-o-2013-10-09
-- norma_id: norm-mad-d-126-2014
 - norma_id: norm-es-2014-2222
 ---
 # Resolución de 13 de mayo de 2015, de la Dirección General de Ordenación, Innovación y Promoción Educativa de la Consejería de Educación, Universidades y Sostenibilidad, por la que se establecen las rúbricas de los criterios de evaluación del segundo ciclo de la Educación Infantil y de la Educación Primaria para orientar y facilitar la evaluación objetiva del alumnado en la Comunidad Autónoma de Canarias (BOC n.º 100, de 27 de mayo).
@@ -88,7 +83,7 @@ Tercero.- El marco pedagógico centra el foco en la dimensión formativa de la e
 Cuarto.- El desarrollo de este marco pedagógico se ha reforzado a través de un plan de formación y acompañamiento a los centros educativos, por medio de la labor de apoyo de los Centros del Profesorado y las líneas de formación desarrolladas por el Servicio de Perfeccionamiento del Profesorado, cuya finalidad ha sido implementar los objetivos plan teados en el mencionado marco de ProIDEAC.
 
 Quinto.- La concreción del marco pedagógico se ha reforzado asimismo con el desarrollo de una aplicación informática, también denominada ProIDEAC, facilitadora de la planifica ción del proceso de enseñanza, del diseño de situaciones de aprendizaje, de la evaluación y de la calificación de estas, así como de la calificación conjunta de las competencias, en su caso.
-Sexto.- En el ejercicio de las competencias de esta Dirección General para elaborar y renovar los currículos, para establecer normas y orientaciones para su implantación, y para orientar la acción educativa, se veló por que los currículos del Decreto 89/2014, de 1 de agos to, elaborados a partir del currículo básico establecido para la Educación Primaria por el Real [Decreto 126/2014](../../madrid/05_alumnado_y_servicios_escolares/D126_2014_precios_publicos_servicios_comedor_escuelas_infantiles_madrid.md), de 28 de febrero, constituyeran la consolidación de este marco pedagógico al vincular al criterio de evaluación, no solo los contenidos y los estándares de aprendizaje evaluables, sino también las orientaciones metodológicas, todo ello orientado al desarrollo y adquisición de las competencias y al logro de los objetivos de la etapa en el alumnado.
+Sexto.- En el ejercicio de las competencias de esta Dirección General para elaborar y renovar los currículos, para establecer normas y orientaciones para su implantación, y para orientar la acción educativa, se veló por que los currículos del Decreto 89/2014, de 1 de agos to, elaborados a partir del currículo básico establecido para la Educación Primaria por el [Real Decreto 126/2014](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD126_2014_establece_curriculo_basico_educacion_primaria.md), de 28 de febrero, constituyeran la consolidación de este marco pedagógico al vincular al criterio de evaluación, no solo los contenidos y los estándares de aprendizaje evaluables, sino también las orientaciones metodológicas, todo ello orientado al desarrollo y adquisición de las competencias y al logro de los objetivos de la etapa en el alumnado.
 Séptimo.- La finalidad de la Educación Infantil es contribuir al desarrollo físico, afecti vo, social e intelectual del alumnado. En esta etapa educativa, con entidad propia, se sientan las bases para el desarrollo personal y social, y se integran aprendizajes que son el funda mento del posterior desarrollo de las competencias consideradas imprescindibles para todo el alumnado. Se trata de dotarlo de las capacidades, las destrezas, los hábitos y las actitudes que puedan facilitar su desarrollo integral y su adaptación a las siguientes etapas educativas. El referente para valorar este proceso de aprendizaje en el alumnado son los criterios de evaluación establecidos en el currículo de la etapa.
 Octavo.- La Educación Primaria es la primera etapa del sistema educativo con carácter obligatorio y constituye el periodo escolar en el que el alumnado comienza a desarrollar las competencias, cuyo proceso de adquisición debe continuar en las siguientes etapas educati vas y consolidarse a lo largo de toda la vida. Los criterios de evaluación y los estándares de aprendizaje evaluables de las áreas del currículo son el referente para la evaluación de las áreas y para la comprobación conjunta del logro del grado de desarrollo y adquisición de las competencias de la etapa.
 Noveno.- Dentro del marco pedagógico descrito en los antecedentes segundo y tercero, uno de los objetivos estratégicos de esta Dirección General, en el ámbito de sus competen cias, es dotar a los centros de herramientas que encaucen la práctica educativa hacia el desa rrollo de las competencias en el alumnado, que supongan una guía para que el profesorado evalúe de manera conjunta los criterios de evaluación y el grado de desarrollo y adquisición de estas competencias, en su caso, de manera que se oriente el proceso por el que se ha de garantizar el derecho del alumnado a una evaluación objetiva y formativa.
@@ -18724,36 +18719,44 @@ redefinición, determinación, capacidad de adaptación y tolerancia frente a lo
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
-- **Fundamentado en**: [**BOE-A-2014-2222**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD126_2014_establece_curriculo_basico_educacion_primaria.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **D81_2010 Reglamento Organico de Centros (ROC)**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**
+- **Fundamentado en**: **BOE-A-2014-2222**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
-- [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
-- [**BOE-A-2014-2222**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD126_2014_establece_curriculo_basico_educacion_primaria.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **D81_2010 Reglamento Organico de Centros (ROC)**
+- **O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**
+- **BOE-A-2014-2222**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
+### Relaciones Directas
 - **Desarrolla**: [**BOE-A-2014-2222**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD126_2014_establece_curriculo_basico_educacion_primaria.md)
-- **Desarrolla**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) (Art. 44, Art. 15, Art. 3, Art. 6)
-- **Desarrolla**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md) (Art. 44, Art. 15, Art. 3, Art. 6)
-- **Desarrolla**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 44, Art. 15, Art. 3, Art. 6)
-- **Desarrolla**: `norm-es-c-1978`
+- **Desarrolla**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- **Desarrolla**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- **Desarrolla**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
 - **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**BOE-A-2014-2222**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD126_2014_establece_curriculo_basico_educacion_primaria.md) (Art. 7, Art. 12)
+- **Fundamentado en**: [**BOE-A-2014-2222**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD126_2014_establece_curriculo_basico_educacion_primaria.md)
 - **Fundamentado en**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - **Fundamentado en**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Cita a**: `norm-es-c-1978`
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- **Articulos**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- **Articulos**: [**BOE-A-2014-2222**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD126_2014_establece_curriculo_basico_educacion_primaria.md)
+
+### Fundamentos de Derecho
+- [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- [**BOE-A-2014-2222**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD126_2014_establece_curriculo_basico_educacion_primaria.md)
+

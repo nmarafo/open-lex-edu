@@ -37,37 +37,7 @@ relaciones:
   - norma_id: norm-es-2010-12201
     articulos_destino:
     - Art. 94
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - Art. 2
-    articulos_destino:
-    - Art. 100
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - Art. 2
-    articulos_destino:
-    - Art. 100
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - Art. 2
-    articulos_destino:
-    - Art. 100
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - Art. 3
-    articulos_destino:
-    - Art. 21
   - norma_id: norm-es-rd-1834-2008
-    articulos_origen:
-    - Art. 3
-    articulos_destino:
-    - Art. 21
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - Art. 3
-    articulos_destino:
-    - Art. 21
-  - norma_id: norm-es-2010-12201
     articulos_origen:
     - Art. 3
     articulos_destino:
@@ -82,160 +52,7 @@ relaciones:
     - Art. 3
     articulos_destino:
     - Art. 21
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - Art. 4
-    articulos_destino:
-    - Art. 100
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - Art. 4
-    articulos_destino:
-    - Art. 100
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - Art. 4
-    articulos_destino:
-    - Art. 100
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - Art. 5
-    articulos_destino:
-    - Art. 2
-    - Art. 3
-    - Art. 100
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - Art. 5
-    articulos_destino:
-    - Art. 2
-    - Art. 3
-    - Art. 100
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - Art. 5
-    articulos_destino:
-    - Art. 2
-    - Art. 3
-    - Art. 100
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - Art. 7
-    articulos_destino:
-    - Art. 30
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - Art. 7
-    articulos_destino:
-    - Art. 30
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - Art. 7
-    articulos_destino:
-    - Art. 30
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - D. Adicional segunda. Docencia de maestros en la Educación Secundaria Obligatoria.
-    disposiciones_destino:
-    - D. Transitoria primera
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - D. Adicional segunda. Docencia de maestros en la Educación Secundaria Obligatoria.
-    disposiciones_destino:
-    - D. Transitoria primera
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - D. Adicional segunda. Docencia de maestros en la Educación Secundaria Obligatoria.
-    disposiciones_destino:
-    - D. Transitoria primera
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - D. Adicional tercera. Enseñanza de lengua extranjera en educación primaria.
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - D. Adicional tercera. Enseñanza de lengua extranjera en educación primaria.
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - D. Adicional tercera. Enseñanza de lengua extranjera en educación primaria.
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - D. Transitoria primera. Acreditación mediante actividades de formación.
-    articulos_destino:
-    - Art. 100
-    disposiciones_destino:
-    - D. Transitoria octava
-    - D. Transitoria tercera
-  - norma_id: norm-es-rd-1834-2008
-    articulos_origen:
-    - D. Transitoria primera. Acreditación mediante actividades de formación.
-    articulos_destino:
-    - Art. 100
-    disposiciones_destino:
-    - D. Transitoria octava
-    - D. Transitoria tercera
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - D. Transitoria primera. Acreditación mediante actividades de formación.
-    articulos_destino:
-    - Art. 100
-    disposiciones_destino:
-    - D. Transitoria octava
-    - D. Transitoria tercera
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - D. Transitoria primera. Acreditación mediante actividades de formación.
-    articulos_destino:
-    - Art. 100
-    disposiciones_destino:
-    - D. Transitoria octava
-    - D. Transitoria tercera
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - D. Transitoria primera. Acreditación mediante actividades de formación.
-    articulos_destino:
-    - Art. 100
-    disposiciones_destino:
-    - D. Transitoria cuarta
-  - norma_id: norm-es-rd-1834-2008
-    articulos_origen:
-    - D. Transitoria primera. Acreditación mediante actividades de formación.
-    articulos_destino:
-    - Art. 100
-    disposiciones_destino:
-    - D. Transitoria cuarta
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - D. Transitoria primera. Acreditación mediante actividades de formación.
-    articulos_destino:
-    - Art. 100
-    disposiciones_destino:
-    - D. Transitoria cuarta
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - D. Transitoria primera. Acreditación mediante actividades de formación.
-    articulos_destino:
-    - Art. 100
-    disposiciones_destino:
-    - D. Transitoria cuarta
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - D. Final tercera. Entrada en vigor.
-    articulos_destino:
-    - Art. 42
-    - Art. 50
   - norma_id: norm-es-2001-7022
-    articulos_origen:
-    - D. Final tercera. Entrada en vigor.
-    articulos_destino:
-    - Art. 42
-    - Art. 50
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - D. Final tercera. Entrada en vigor.
-    articulos_destino:
-    - Art. 42
-    - Art. 50
-  - norma_id: norm-es-2010-12201
     articulos_origen:
     - D. Final tercera. Entrada en vigor.
     articulos_destino:
@@ -252,23 +69,7 @@ relaciones:
       y adscripción de titulaciones a ramas o áreas de conocimientos.
     articulos_destino:
     - Art. 42
-  - norma_id: norm-es-2001-7022
-    articulos_origen:
-    - D. Final tercera. Entrada en vigor.
-    articulos_destino:
-    - Art. 42
-  - norma_id: norm-es-2001-7022
-    articulos_origen:
-    - D. Final tercera. Entrada en vigor.
-    articulos_destino:
-    - Art. 45
   fundamentado_en:
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final primera. Carácter básico y título competencial.
-    articulos_destino:
-    - Art. 149
-    - Art. 27
   - norma_id: norm-es-2001-7022
   - norma_id: norm-es-2007-5478
   - norma_id: norm-es-2010-12201
@@ -282,8 +83,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-lo-2-2006
   articulos:
-  - norma_id: '1'
-  - norma_id: '2'
   - norma_id: norm-es-2001-7022
   - norma_id: norm-es-rd-1834-2008
   - norma_id: norm-es-2021-20113
@@ -291,7 +90,6 @@ relaciones:
   - norma_id: norm-es-2007-5478
   - norma_id: norm-es-rd-276-2007
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2001-7022
 - norma_id: norm-es-rd-1834-2008
@@ -306,7 +104,7 @@ fundamentos_derecho:
 
 El artículo 94 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, supedita el ejercicio de la docencia en las enseñanzas de Educación Secundaria Obligatoria y de Bachillerato a dos requisitos de formación. En primer lugar, será necesario tener un título oficial de Licenciado, Ingeniero o Arquitecto, o un título de Educación superior de Graduado, sin perjuicio de la habilitación de otras titulaciones que, a efectos de docencia pudiera establecerse. Además, será necesario estar en posesión de un título oficial de Máster que acredite la formación pedagógica y didáctica de acuerdo con lo exigido por el artículos 94 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
-Las condiciones de formación para el ejercicio de la docencia en la Educación Secundaria Obligatoria y el Bachillerato en los centros públicos quedaron establecidas mediante el [Real Decreto 1834/2008](RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md), de 8 de noviembre, por el que se definen las condiciones de formación para el ejercicio de la docencia en la Educación Secundaria Obligatoria, el Bachillerato, la formación profesional y las enseñanzas de régimen especial y se establecen las especialidades de los cuerpos docentes de enseñanza secundaria. La disposición transitoria primera de este Real Decreto preveía que, mientras tanto no se actualicen las exigencias de titulación, continuarán siendo de aplicación las contenidas en la Orden de 24 de julio de 1995, por la que se regulan las titulaciones mínimas que deben poseer los profesores de los centros privados de Educación Secundaria Obligatoria y Bachillerato, y en la Orden ECI/759/2008, de 19 de febrero, que la complementa.
+Las condiciones de formación para el ejercicio de la docencia en la Educación Secundaria Obligatoria y el Bachillerato en los centros públicos quedaron establecidas mediante el [Real Decreto 1834/2008](./RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md), de 8 de noviembre, por el que se definen las condiciones de formación para el ejercicio de la docencia en la Educación Secundaria Obligatoria, el Bachillerato, la formación profesional y las enseñanzas de régimen especial y se establecen las especialidades de los cuerpos docentes de enseñanza secundaria. La disposición transitoria primera de este Real Decreto preveía que, mientras tanto no se actualicen las exigencias de titulación, continuarán siendo de aplicación las contenidas en la Orden de 24 de julio de 1995, por la que se regulan las titulaciones mínimas que deben poseer los profesores de los centros privados de Educación Secundaria Obligatoria y Bachillerato, y en la Orden ECI/759/2008, de 19 de febrero, que la complementa.
 
 Son varias las razones que recomiendan la revisión de la normativa citada. Por un lado, la adecuación a la doctrina reiterada del Tribunal Constitucional sobre la vertiente formal de las bases estatales, que recomienda la elevación del rango de la regulación estatal sobre formación inicial del profesorado que revista carácter básico. Por otra parte, el proceso europeo de convergencia educativa conlleva la necesidad de revisar las exigencias de formación inicial del profesorado, para avanzar en su adecuación a las nuevas titulaciones derivadas de la implantación progresiva del Espacio Europeo de Educación Superior.
 
@@ -338,7 +136,7 @@ c) Tener la formación pedagógica y didáctica a la que hace referencia el art�
 
 a) La acreditación de alguna de las condiciones de formación inicial exigidas para impartir la correspondiente materia que se encuentran recogidas en el anexo de este Real Decreto.
 
-b) La certificación de haber superado la prueba a que hace referencia el artículo 21.1 del [Real Decreto 276/2007](../08_personal_docente/RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md), de 23 de febrero, por el que se aprueba el Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y se regula el régimen transitorio de ingreso a que se refiere la disposición transitoria decimoséptima de la citada Ley, de la especialidad a la que está asignada la materia correspondiente en los anexos III, IV y V del [Real Decreto 1834/2008](./RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md), de 8 de noviembre, por el que se definen las condiciones de formación para el ejercicio de la docencia en la Educación Secundaria Obligatoria, el Bachillerato, la formación profesional y las enseñanzas de régimen especial y se establecen las especialidades de los cuerpos docentes de enseñanza secundaria.
+b) La certificación de haber superado la prueba a que hace referencia el artículo 21.1 del [Real Decreto 276/2007](../08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md), de 23 de febrero, por el que se aprueba el Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y se regula el régimen transitorio de ingreso a que se refiere la disposición transitoria decimoséptima de la citada Ley, de la especialidad a la que está asignada la materia correspondiente en los anexos III, IV y V del [Real Decreto 1834/2008](./RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md), de 8 de noviembre, por el que se definen las condiciones de formación para el ejercicio de la docencia en la Educación Secundaria Obligatoria, el Bachillerato, la formación profesional y las enseñanzas de régimen especial y se establecen las especialidades de los cuerpos docentes de enseñanza secundaria.
 
 2. La experiencia docente o de la formación de educación superior adecuada para impartir el currículo de la materia podrá acreditarse mediante alguno de los siguientes procedimientos:
 
@@ -392,7 +190,7 @@ El profesorado que reúna los requisitos para impartir docencia de lenguas extra
 
 2. Las referencias contenidas en el anexo de este real decreto a las distintas áreas de los títulos de la anterior ordenación, se entenderán referidas a la correspondiente clasificación contenida en el anexo del Real Decreto 1954/1994, de 30 de septiembre, sobre homologación de títulos a los del Catálogo de Títulos Universitarios Oficiales.
 
-3. En las referencias que se hacen en el anexo de este real decreto a cualquier título de Licenciado del área de Humanidades o de Ciencias Sociales y Jurídicas o a cualquier título oficial de Graduado de la rama de conocimiento de Artes y Humanidades o de Ciencias Sociales y Jurídicas, deben entenderse incluidos los títulos superiores de Música, de Danza o de Arte Dramático (artículos 42.3 y 45.1 de la [Ley Orgánica 1/1990](LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre) o los títulos de Graduado en: Música, Danza, Arte Dramático, Conservación y Restauración de Bienes Culturales, Diseño o Artes Plásticas, así como los títulos de Ciencias eclesiásticas de nivel universitario equivalentes a Licenciado o Doctor, reconocidos a efectos civiles y debidamente diligenciados por el Ministerio de Educación, todo ello de acuerdo con lo dispuesto en el Real Decreto 3/1995, de 13 de enero, por el que se da cumplimiento a lo dispuesto en el Acuerdo entre el Estado Español y la Santa Sede sobre enseñanza y asuntos culturales en materia de estudios y titulaciones de Ciencias Eclesiásticas.
+3. En las referencias que se hacen en el anexo de este real decreto a cualquier título de Licenciado del área de Humanidades o de Ciencias Sociales y Jurídicas o a cualquier título oficial de Graduado de la rama de conocimiento de Artes y Humanidades o de Ciencias Sociales y Jurídicas, deben entenderse incluidos los títulos superiores de Música, de Danza o de Arte Dramático (artículos 42.3 y 45.1 de la Ley Orgánica 1/1990, de 3 de octubre) o los títulos de Graduado en: Música, Danza, Arte Dramático, Conservación y Restauración de Bienes Culturales, Diseño o Artes Plásticas, así como los títulos de Ciencias eclesiásticas de nivel universitario equivalentes a Licenciado o Doctor, reconocidos a efectos civiles y debidamente diligenciados por el Ministerio de Educación, todo ello de acuerdo con lo dispuesto en el Real Decreto 3/1995, de 13 de enero, por el que se da cumplimiento a lo dispuesto en el Acuerdo entre el Estado Español y la Santa Sede sobre enseñanza y asuntos culturales en materia de estudios y titulaciones de Ciencias Eclesiásticas.
 
 #### Disposición adicional quinta. Profesorado de otros centros.
 
@@ -452,7 +250,7 @@ Análisis Musical.
 
 BTO
 
-Título superior de Música (artículo 42.3 de la [Ley Orgánica 1/1990](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre) o titulaciones declaradas equivalentes a efectos de docencia. Título de Graduado en Música. Licenciado en Musicología o en Historia y Ciencia de la Música.
+Título superior de Música (artículo 42.3 de la Ley Orgánica 1/1990, de 3 de octubre) o titulaciones declaradas equivalentes a efectos de docencia. Título de Graduado en Música. Licenciado en Musicología o en Historia y Ciencia de la Música.
 
 Lenguaje y Práctica Musical.
 
@@ -460,25 +258,25 @@ Historia de la Música y de la Danza.
 
 BTO
 
-Título superior de Música o de Danza (artículo 42.3 de la [Ley Orgánica 1/1990](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre) o titulaciones declaradas equivalentes a efectos de docencia. Título de Graduado en Música o en Danza. Licenciado en Musicología o en Historia y Ciencia de la Música.
+Título superior de Música o de Danza (artículo 42.3 de la Ley Orgánica 1/1990, de 3 de octubre) o titulaciones declaradas equivalentes a efectos de docencia. Título de Graduado en Música o en Danza. Licenciado en Musicología o en Historia y Ciencia de la Música.
 
 Anatomía Aplicada.
 
 BTO
 
-Título superior de Danza (artículo 42.3 de la [Ley Orgánica 1/1990](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre) o enseñanzas declaradas equivalentes a efectos de docencia. Título de Graduado en Danza. Cualquier titulo de Licenciado del área de Ciencias Experimentales y de la Salud o cualquier título oficial de Graduado de la rama de conocimiento de Ciencias de la Salud, y acreditar una experiencia docente o una formación superior adecuada para impartir el currículo de la materia.
+Título superior de Danza (artículo 42.3 de la Ley Orgánica 1/1990, de 3 de octubre) o enseñanzas declaradas equivalentes a efectos de docencia. Título de Graduado en Danza. Cualquier titulo de Licenciado del área de Ciencias Experimentales y de la Salud o cualquier título oficial de Graduado de la rama de conocimiento de Ciencias de la Salud, y acreditar una experiencia docente o una formación superior adecuada para impartir el currículo de la materia.
 
 Artes Escénicas.
 
 BTO
 
-Título superior de Arte Dramático (artículo 45.1 de la [Ley Orgánica 1/1990](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre) o titulaciones declaradas equivalentes a efectos de docencia. Título de Graduado en Arte Dramático. Cualquier título de Licenciado del área de Humanidades o de las Ciencias Sociales y Jurídicas o cualquier título oficial de Graduado de la rama de conocimiento de Artes y Humanidades o de Ciencias Sociales y Jurídicas, y acreditar una experiencia docente o una formación superior adecuada para impartir el currículo de la materia.
+Título superior de Arte Dramático (artículo 45.1 de la Ley Orgánica 1/1990, de 3 de octubre) o titulaciones declaradas equivalentes a efectos de docencia. Título de Graduado en Arte Dramático. Cualquier título de Licenciado del área de Humanidades o de las Ciencias Sociales y Jurídicas o cualquier título oficial de Graduado de la rama de conocimiento de Artes y Humanidades o de Ciencias Sociales y Jurídicas, y acreditar una experiencia docente o una formación superior adecuada para impartir el currículo de la materia.
 
 Música.
 
 ESO
 
-Licenciado en Historia y Ciencias de la Música. Título superior de Música (artículo 42.3 de la [Ley Orgánica 1/1990](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre), o titulaciones declaradas equivalentes a efectos de docencia. Título de Graduado en Música. Cualquier titulación de Licenciado, Ingeniero, Arquitecto o Graduado, y acreditar estar en posesión del Título Profesional de Música (artículo 42.2 de la [Ley Orgánica 1/1990](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, o artículo 50.1 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo) o el Título de Profesor regulado en el Decreto 2618/1966, de 10 de septiembre, de Reglamentación General de los Conservatorios de Música.
+Licenciado en Historia y Ciencias de la Música. Título superior de Música (artículo 42.3 de la Ley Orgánica 1/1990, de 3 de octubre), o titulaciones declaradas equivalentes a efectos de docencia. Título de Graduado en Música. Cualquier titulación de Licenciado, Ingeniero, Arquitecto o Graduado, y acreditar estar en posesión del Título Profesional de Música (artículo 42.2 de la Ley Orgánica 1/1990, de 3 de octubre, o artículo 50.1 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo) o el Título de Profesor regulado en el Decreto 2618/1966, de 10 de septiembre, de Reglamentación General de los Conservatorios de Música.
 
 Cultura Audiovisual.
 
@@ -696,71 +494,40 @@ c) Cualquier certificado que acredite el dominio de las competencias correspondi
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-2001-7022**](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- **Fundamentado en**: [**BOE-A-2007-5478**](../08_personal_docente/RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**](./RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md)
-- **Fundamentado en**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
-- **Fundamento de**: [**BOE-A-2011-13117**](./RD1146_2011_modifica_real_decreto_esteblecen_ensenanzas_minimas.md)
-- **Fundamento de**: [**BOE-A-2015-8043**](./RD665_2015_desarrollan_determinadas_disposiciones_relativas_ejercicio_docencia.md)
+- **Fundamentado en**: **BOE-A-2001-7022**
+- **Fundamentado en**: **BOE-A-2007-5478**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**
+- **Fundamentado en**: **RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**
+- **Fundamento de**: **BOE-A-2011-13117**
+- **Fundamento de**: **BOE-A-2015-8043**
 
 ### Fundamentos de Derecho
 
-- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**BOE-A-2001-7022**](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- [**RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**](./RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md)
-- [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- [**BOE-A-2007-5478**](../08_personal_docente/RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
-- [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- **LO2_2006 Ley Organica de Educacion**
+- **BOE-A-2001-7022**
+- **RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
+- **BOE-A-2007-5478**
+- **RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 94)
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 94)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 94)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 100) desde *(Art. 2)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 100) desde *(Art. 2)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 100) desde *(Art. 2)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 21) desde *(Art. 3)*
-- **Modifica**: [**RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**](./RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md) (Art. 21) desde *(Art. 3)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 21) desde *(Art. 3)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 21) desde *(Art. 3)*
-- **Modifica**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md) (Art. 21) desde *(Art. 3)*
-- **Modifica**: [**BOE-A-2007-5478**](../08_personal_docente/RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md) (Art. 21) desde *(Art. 3)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 100) desde *(Art. 4)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 100) desde *(Art. 4)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 100) desde *(Art. 4)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 2, Art. 3, Art. 100) desde *(Art. 5)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 2, Art. 3, Art. 100) desde *(Art. 5)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 2, Art. 3, Art. 100) desde *(Art. 5)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 30) desde *(Art. 7)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 30) desde *(Art. 7)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 30) desde *(Art. 7)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Transitoria primera) desde *(D. Adicional segunda. Docencia de maestros en la Educación Secundaria Obligatoria.)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Transitoria primera) desde *(D. Adicional segunda. Docencia de maestros en la Educación Secundaria Obligatoria.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Transitoria primera) desde *(D. Adicional segunda. Docencia de maestros en la Educación Secundaria Obligatoria.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(D. Adicional tercera. Enseñanza de lengua extranjera en educación primaria.)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(D. Adicional tercera. Enseñanza de lengua extranjera en educación primaria.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(D. Adicional tercera. Enseñanza de lengua extranjera en educación primaria.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 100, D. Transitoria octava, D. Transitoria tercera) desde *(D. Transitoria primera. Acreditación mediante actividades de formación.)*
-- **Modifica**: [**RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**](./RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md) (Art. 100, D. Transitoria octava, D. Transitoria tercera) desde *(D. Transitoria primera. Acreditación mediante actividades de formación.)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 100, D. Transitoria octava, D. Transitoria tercera) desde *(D. Transitoria primera. Acreditación mediante actividades de formación.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 100, D. Transitoria octava, D. Transitoria tercera) desde *(D. Transitoria primera. Acreditación mediante actividades de formación.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 100, D. Transitoria cuarta) desde *(D. Transitoria primera. Acreditación mediante actividades de formación.)*
-- **Modifica**: [**RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**](./RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md) (Art. 100, D. Transitoria cuarta) desde *(D. Transitoria primera. Acreditación mediante actividades de formación.)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 100, D. Transitoria cuarta) desde *(D. Transitoria primera. Acreditación mediante actividades de formación.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 100, D. Transitoria cuarta) desde *(D. Transitoria primera. Acreditación mediante actividades de formación.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 42, Art. 50) desde *(D. Final tercera. Entrada en vigor.)*
-- **Modifica**: [**BOE-A-2001-7022**](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) (Art. 42, Art. 50) desde *(D. Final tercera. Entrada en vigor.)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 42, Art. 50) desde *(D. Final tercera. Entrada en vigor.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 42, Art. 50) desde *(D. Final tercera. Entrada en vigor.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, Art. 27) desde *(D. Final primera. Carácter básico y título competencial.)*
+### Relaciones Directas
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Modifica**: [**RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**](./RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md)
+- **Modifica**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- **Modifica**: [**BOE-A-2007-5478**](../08_personal_docente/RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
+- **Modifica**: [**BOE-A-2001-7022**](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Concordancia**: [**RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**](./RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md)
+- **Cita**: [**BOE-A-2001-7022**](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
 - **Fundamentado en**: [**BOE-A-2001-7022**](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
 - **Fundamentado en**: [**BOE-A-2007-5478**](../08_personal_docente/RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
 - **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
@@ -770,7 +537,20 @@ c) Cualquier certificado que acredite el dominio de las competencias correspondi
 - **Fundamentado en**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
 - **Fundamento de**: [**BOE-A-2011-13117**](./RD1146_2011_modifica_real_decreto_esteblecen_ensenanzas_minimas.md)
 - **Fundamento de**: [**BOE-A-2015-8043**](./RD665_2015_desarrollan_determinadas_disposiciones_relativas_ejercicio_docencia.md)
-- **En concordancia con**: [**RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**](./RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md) (D. Transitoria primera)
-- **Cita a**: [**BOE-A-2001-7022**](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) (Art. 42) desde *(D. Adicional cuarta. Referencia a títulos de Licenciado, Ingeniero o Arquitecto y adscripción de titulaciones a ramas o áreas de conocimientos.)*
-- **Cita a**: [**BOE-A-2001-7022**](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) (Art. 42) desde *(D. Final tercera. Entrada en vigor.)*
-- **Cita a**: [**BOE-A-2001-7022**](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) (Art. 45) desde *(D. Final tercera. Entrada en vigor.)*
+- **Fundamentos derecho**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**BOE-A-2001-7022**](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Articulos**: [**RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**](./RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md)
+- **Articulos**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**BOE-A-2007-5478**](../08_personal_docente/RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
+- **Articulos**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2001-7022**](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- [**RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**](./RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md)
+- [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- [**BOE-A-2007-5478**](../08_personal_docente/RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
+

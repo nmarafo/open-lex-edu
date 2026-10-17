@@ -1,7 +1,9 @@
 ---
 id: norm-can-d-48-1998
 codigo_sintetizado: Decreto Provisión Puestos Docentes Canarias 1998
-titulo: Decreto 48/1998, de 17 de abril, por el que se regula la provisión de puestos de trabajo del personal docente que presta servicios en los centros docentes públicos dependientes de la Comunidad Autónoma de Canarias.
+titulo: Decreto 48/1998, de 17 de abril, por el que se regula la provisión de puestos
+  de trabajo del personal docente que presta servicios en los centros docentes públicos
+  dependientes de la Comunidad Autónoma de Canarias.
 jurisdiccion: Canarias
 ambito: Autonómico
 organo_emisor: Consejería de Educación del Gobierno de Canarias
@@ -21,8 +23,13 @@ tags:
 - centros-publicos
 anexos_extraidos_pdf: true
 ocr_procesado: true
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-1984-17387
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-can-d-123-2023
+- norma_id: norm-can-l-2-1987
 ---
-
 # Decreto 48/1998, de 17 de abril, por el que se regula la provisión de puestos de trabajo del personal docente que presta servicios en los centros docentes públicos dependientes de la Comunidad Autónoma de Canarias.
 
 ## Preámbulo
@@ -33,7 +40,7 @@ Decreto 48/1998, de 17 de abril, por el que se regula la provisión de puestos d
 trabajo del perso nal funcionario de la Administración de la Comu nidad Autónoma 
 de Canarias (BOC 53, de 1.5.1998) (1)
 En el marco de las bases del régimen de los funcionarios públicos establecidas por 
-la Ley 30/1984, de 2 de agosto , de Medidas para la Re for ma de la Función Pública, el 
+la [Ley 30/1984](../../../estatal/01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md), de 2 de agosto , de Medidas para la Re for ma de la Función Pública, el 
 Parlamento de Cana rias aprobó la Ley Territorial 2/1987, de 30 de mar  zo, de la Función 
 Pública Canaria, que en su artículo 77.1 atribuye a la Consejería de Pre si den  cia y Rela-
 ciones Institucionales (2), en concordancia con su carácter de órgano superior en materia 
@@ -42,7 +49,7 @@ concurso como por libre designación.
 El Gobierno de Canarias dictó el Decreto 41/1989, de 16 de marzo, regulando la pro-
 visión de pues tos de trabajo de funcionarios en la Adminis tración de esta Comunidad 
 Autónoma, con el objeto de adaptar los sistemas de provisión a la Ley 23/1988, de 28 de 
-julio, y a su vez desarrollar lo dispuesto en los artículos 77 y 78 de la Ley 2/1987, sobre 
+julio, y a su vez desarrollar lo dispuesto en los artículos 77 y 78 de la [Ley 2/1987](../01_marco_normativo_general_y_organico/L2_1987_funcion_publica_canaria.md), sobre 
 provisión de puestos de trabajo.
 La modificación de la legislación básica en materia de función pública, que afecta a 
 la regulación de los sistemas de provisión, llevada a cabo por la Ley 22/1993, de 29 de 
@@ -76,7 +83,7 @@ siguientes disposiciones:
 - Decreto 41/2023, de 14 de julio , del Presidente, por el que se determinan las competencias de la 
 Presidencia y Vicepresidencia, así como el número, denominación, competencias y orden de prece-
 dencias de las Consejerías.
-- Decreto 123/2023, de 17 de julio, por el que se determina la estructura orgánica y las sedes de las 
+- [Decreto 123/2023](../01_marco_normativo_general_y_organico/D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md), de 17 de julio, por el que se determina la estructura orgánica y las sedes de las 
 Consejerías del Gobierno de Canarias..
 
 Decreto 48/1998 FUNCIÓN PÚBLICA
@@ -95,7 +102,7 @@ sean aplicables, sin perjuicio de la supletoriedad de este Decreto.
 
 ## Artículo 2. Planificación de recursos humanos.
 
-1. Los Planes de Empleo previstos en el artículo 18 de la Ley 30/1984, de 2 de agosto, 
+1. Los Planes de Empleo previstos en el artículo 18 de la [Ley 30/1984](../../../estatal/01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md), de 2 de agosto, 
 de Me  didas para la Reforma de la Función Pública, tanto si tienen carácter departamen-
 tal como interdepartamental, podrán adoptar las modalidades de Planes Integrales de 
 Recursos Humanos y Planes Operativos de Recursos Humanos.
@@ -513,7 +520,7 @@ el mismo plazo. Final mente, la autoridad que efectuó el nombramiento resolver�
 solución, que pondrá fin a la vía administrativa, será motivada y notificada al interesado 
 en el plazo de diez días hábiles y comportará, en su caso, el cese del funcionario en el 
 puesto de trabajo.
- (13) Derogada. Véanse artículos 21 y 71 de la Ley 39/2015, de 1 de octubre, del Procedimiento Adminis-
+ (13) Derogada. Véanse artículos 21 y 71 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Adminis-
 trativo Común de las Administraciones Públicas (BOE 236, de 2.10.2015).
 
 Decreto 48/1998 FUNCIÓN PÚBLICA
@@ -696,7 +703,7 @@ b) El puesto asignado con carácter provisional se convocará para su provisión
 nitiva en el plazo máximo de un año y el funcionario tendrá obligación de participar en 
 la convocatoria, solicitando el puesto que ocupa provisionalmente, entre otros. Si no 
 obtuviere destino definitivo se le aplicará lo dispuesto en el artículo 21, apartado 2º, 
-letra b), párrafo 1º de la Ley 30/1984, de 2 de agosto , de Medidas para la Reforma de 
+letra b), párrafo 1º de la [Ley 30/1984](../../../estatal/01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md), de 2 de agosto , de Medidas para la Reforma de 
 la Función Pública.
 3.a) Los funcionarios que ocupando puestos de trabajo con carácter definitivo pasen 
 a las situaciones administrativas de servicios especiales, o excedencia para el cuidado 
@@ -739,7 +746,7 @@ dieciocho meses.
 drán conferirse comisiones de servicios para cubrir los puestos de trabajo reservados a 
 personal relevado de trabajar con derecho a remuneración, para dedicarse íntegramen-
 te a funciones de representación sindical, o en el supuesto previsto en el artículo 42 de 
-la Ley 2/1987, de 30 de marzo, de la Función Pública Canaria, así como en los casos de 
+la [Ley 2/1987](../01_marco_normativo_general_y_organico/L2_1987_funcion_publica_canaria.md), de 30 de marzo, de la Función Pública Canaria, así como en los casos de 
 incapacidad temporal o licencia por enfermedad, estimada de larga duración.
 
 Decreto 48/1998 FUNCIÓN PÚBLICA
@@ -1117,3 +1124,14 @@ como cualquier otra disposición necesaria de aplicación y desarrollo del prese
 creto (22).
  (22) La Disposición Final bis ha sido añadida por el Decreto 22/2011, de 10 de febrero ( BOC 36, de 
 18.2.2011).
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-1984-17387**](../../../estatal/01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**D123/2023 Estructura Organica del Gobierno de Canarias**](../01_marco_normativo_general_y_organico/D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md)
+- [**L2_1987 Ley de la Funcion Publica Canaria**](../01_marco_normativo_general_y_organico/L2_1987_funcion_publica_canaria.md)
+

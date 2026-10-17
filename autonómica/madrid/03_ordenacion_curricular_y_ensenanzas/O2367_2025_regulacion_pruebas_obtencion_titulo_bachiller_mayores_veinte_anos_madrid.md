@@ -25,18 +25,15 @@ tags:
 - personas_adultas
 - obtencion_titulo_bachiller
 - comunidad_de_madrid
-relaciones:
-  fundamenta:
-  - norma_id: norm-mad-r20-1-2026
+relaciones: {}
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-d248-2023
 - norma_id: norm-mad-d-52-2021
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-mad-d64-2022
 - norma_id: norm-mad-o2067-2023
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2001-7022
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-2016-3229
@@ -52,7 +49,7 @@ Consejería de Educación, Ciencia y Universidades
 22 ORDEN 2367/2025, de 2 de julio, de la Consejería de Educación, Ciencia y Univer-
 sidades, por la que se regulan las pruebas para la obtención del título de Bachiller
 destinadas a personas mayores de veinte años en la Comunidad de Madrid.
-El artículo 69.4 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, establece que
+El artículo 69.4 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece que
 corresponde a las administraciones educativas, en el ámbito de sus competencias, organi-
 zar periódicamente pruebas para que las personas mayores de veinte años puedan obtener
 directamente el título de Bachiller. Además, las administraciones educativas velarán por
@@ -154,9 +151,9 @@ cualquiera de los títulos de Técnico o Técnico Superior de Formación Profesi
 o de Artes Plásticas y Diseño o Técnico Deportivo o Técnico Deportivo Superior,
 así como de aquellos títulos declarados equivalentes a efectos académicos.
 
-b) No estar en posesión del título de Bachiller regulado en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md),
+b) No estar en posesión del título de Bachiller regulado en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
 de 3 de mayo, de Educación, ni en posesión del título de Bachiller regulado por la
-[Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Edu-
+Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Edu-
 cativo, o haber superado el Curso de Orientación Universitaria (COU) regulado en
 la Ley 14/1970, de 4 de agosto, General de Educación y Financiamiento de la Re-
 forma Educativa.
@@ -366,7 +363,7 @@ en las pruebas conforme al calendario establecido en la resolución anual de con
 las mismas.
 #### Artículo 10
 Adaptaciones en las condiciones de realización de las pruebas
-1. De conformidad con lo dispuesto en el artículo 74.5 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md),
+1. De conformidad con lo dispuesto en el artículo 74.5 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
 de 3 de mayo, se adoptarán las medidas oportunas para adaptar las condiciones de realiza-
 ción de las pruebas para quienes acrediten debidamente alguna discapacidad o necesidad
 específica de apoyo educativo que les impida realizarlas de modo ordinario.
@@ -553,7 +550,7 @@ nota media que figure en la credencial de convalidación y homologación de estu
 y títulos extranjeros del primer curso y la media aritmética de las calificaciones co-
 rrespondientes a cada una de las materias cursadas del segundo curso.
 d) Para los alumnos que acrediten, como consecuencia de haber cursado enseñanzas
-anteriores a la [Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del
+anteriores a la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del
 Sistema Educativo, la equivalencia de sus estudios con el primer curso del Bachi-
 llerato, la media se obtendrá exclusivamente con las materias superadas del segun-
 do curso de Bachillerato.
@@ -615,7 +612,7 @@ dalidad de Bachillerato elegida, sin perjuicio de otras posibles convalidaciones
 Obtención del título de Bachiller en una nueva modalidad
 Quienes se encuentren en posesión de un título de Bachiller obtenido en el marco de las
 modificaciones introducidas por la Ley Orgánica 3/2020, de 29 de diciembre, por la que se
-modifica la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, en una determinada modali-
+modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en una determinada modali-
 dad, podrán obtenerlo por cualquiera de las otras modalidades mediante la superación de las
 materias de modalidad de primer y segundo curso requeridas para conformar un itinerario vá-
 lido en la modalidad elegida y que no hubieran superado anteriormente. Para ello podrán ser
@@ -623,11 +620,11 @@ admitidos en las pruebas para la obtención del título de Bachiller destinadas 
 yores de veinte años si reúnen los requisitos establecidos en el artículo 3.1.a) y c).
 #### DISPOSICIÓN ADICIONAL QUINTA
 Obtención del título de Bachiller por personas que cursaron el segundo curso
-del Bachillerato en el marco de la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre,
+del Bachillerato en el marco de la Ley Orgánica 8/2013, de 9 de diciembre,
 para la Mejora de la Calidad Educativa, en cualquiera de sus modalidades
 en el año escolar 2023-2024 o anteriores
 Aquellos aspirantes que acrediten haber cursado el segundo curso del Bachillerato
-conforme a la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, completo el año escolar 2023-2024
+conforme a la Ley Orgánica 8/2013, de 9 de diciembre, completo el año escolar 2023-2024
 o anteriores, sin haber obtenido el título de Bachiller, y siempre que no soliciten examinar-
 se de una modalidad diferente a la cursada, podrán solicitar presentarse en las pruebas a las
 materias que tengan pendientes de superar del primer y segundo curso del Bachiller, pu-
@@ -680,7 +677,7 @@ hubieran sido superadas por los aspirantes y tengan idéntica denominación LOML
 Asimismo, se tendrán en cuenta las siguientes correspondencias:
 Conforme a lo dispuesto en el Real Decreto 205/2023, de 28 de marzo, por el que se establecen medidas
 relativas a la transición entre planes de estudios, como consecuencia de la aplicación de la Ley Orgánica
-3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación:
+3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación:
 Bachillerato (todas las modalidades)
 Materia superada del bloque de asignaturas
 troncales LOMCE Correspondencia con materia común LOMLOE
@@ -801,18 +798,18 @@ modalidad LOMLOE
 Economía de la Empresa Empresa y Diseño de Modelos de Negocio
 Conforme a lo dispuesto en la Orden ECD/462/2016, de 31 de marzo, por la que se regula el procedimiento
 de incorporación del alumnado a un curso de Educación Secundaria Obligatoria o de Bachillerato definido
-en la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la mejora de la calidad educativa, con materias no
+en la Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa, con materias no
 superadas del currículo anterior a su implantación, o bien con la disposición transitoria única de la Orden
 2582/2016, de 17 de agosto, de la Consejería de Educación, Juventud y Deporte de la Comunidad de
 Madrid, por la que se regulan determinados aspectos de organización, funcionamiento y evaluación en el
 Bachillerato:
 Materias anteriores a la implantación de las
-modificaciones introducidas en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de
-3 de mayo, de Educación, por la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de
+modificaciones introducidas en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de
+3 de mayo, de Educación, por la Ley Orgánica 8/2013, de
 9 de diciembre, para la mejora de la calidad educativa,
 según su disposición final quinta
 Materias posteriores a la implantación de las
-modificaciones introducidas en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md),
+modificaciones introducidas en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
 de 3 de mayo, de Educación, por la Ley Orgánica
 8/2013, de 9 de diciembre, para la mejora de la calidad
 educativa, según su disposición final quinta
@@ -826,8 +823,8 @@ Ciencias de la tierra y medioambientales Ciencias de la Tierra y del Medio Ambie
 Ciencias para el mundo contemporáneo Cultura Científica
 Tecnologías de la Información y la Comunicación Tecnologías de la Información y la Comunicación I
 Conforme a lo dispuesto en la Orden EDU/2395/2009, de 9 de septiembre, por la que se regula la promoción
-de un curso incompleto del sistema educativo definido por la [Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de
-Ordenación General del Sistema Educativo, a otro de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación:
+de un curso incompleto del sistema educativo definido por la Ley Orgánica 1/1990, de 3 de octubre, de
+Ordenación General del Sistema Educativo, a otro de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación:
 Materia del Bachillerato LOGSE Materia del Bachillerato LOE
 Economía y organización de empresas Economía de la empresa
 Filosofía I Filosofía y ciudadanía
@@ -838,3 +835,23 @@ Historia de la música Historia de la música y de la danza
 Imagen Cultura audiovisual
 Materia optativa Materia optativa
 (03/11.131/25)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D248_2023 Estructura Organica Consejeria Educacion Ciencia Universidades Madrid**](../01_marco_normativo_general_y_organico/D248_2023_estructura_organica_consejeria_educacion_ciencia_universidades_madrid.md)
+- [**D52_2021 Procedimiento Elaboracion Disposiciones Normativas en Madrid**](../01_marco_normativo_general_y_organico/D52_2021_procedimiento_elaboracion_disposiciones_normativas_madrid.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [Decreto 64/2022, de 20 de julio, por el que se establece la ordenación y el currículo d...](./D64_2022_ordenacion_curriculo_bachillerato_madrid.md)
+- [Orden 2067/2023, de 11 de junio, de la Consejería de Educación, Universidades, Ciencia ...](./O2067_2023_organizacion_funcionamiento_evaluacion_bachillerato_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

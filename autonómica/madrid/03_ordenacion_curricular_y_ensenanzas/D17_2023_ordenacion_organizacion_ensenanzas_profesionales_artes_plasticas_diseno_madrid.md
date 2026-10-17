@@ -27,15 +27,15 @@ tags:
 - ciclos_formativos
 - comunidad_de_madrid
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-d-52-2021
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-mad-d-187-2021
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 - norma_id: norm-es-2007-10487
+relaciones: {}
 ---
 # Decreto 17/2023, de 15 de marzo, del Consejo de Gobierno, por el que se regula la ordenación y la organización general de las enseñanzas profesionales de artes plásticas y diseño en la Comunidad de Madrid
 
@@ -47,13 +47,13 @@ ción de la enseñanza en toda su extensión, niveles y grados, modalidades y es
 de acuerdo con lo dispuesto en el artículo 27 de la Constitución española y leyes orgánicas
 que, conforme al apartado 1 del artículo 81 de la misma lo desarrollen, y sin perjuicio de
 las facultades que el artículo 149.1.30 de la Constitución española atribuye al Estado.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, establece en su capítulo VI del
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece en su capítulo VI del
 título I los principios generales y la ordenación de las enseñanzas artísticas, señalando que
 estas tienen como finalidad proporcionar al alumnado una formación artística de calidad y
 garantizar la cualificación de los futuros profesionales de la música, danza, el arte dramáti-
 co, las artes plásticas y diseño, además de establecer la organización, los requisitos de ac-
 ceso y la obtención de las titulaciones correspondientes de estas enseñanzas.
-De acuerdo con el artículo 45 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, dentro de la
+De acuerdo con el artículo 45 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, dentro de la
 ordenación de las enseñanzas artísticas se incorporan las enseñanzas profesionales de artes
 plásticas y diseño. Y en su artículo 3 incluye, dentro de la educación secundaria postobli-
 gatoria, las enseñanzas artísticas profesionales de artes plásticas y diseño de grado medio
@@ -70,7 +70,7 @@ decreto concreta aspectos básicos relacionados con la ordenación y la organiza
 de las enseñanzas artísticas profesionales de artes plásticas y diseño, la regulación en ma-
 teria de títulos y el régimen de convalidaciones y exenciones.
 Posteriormente, la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la
-[Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, introduce algunas modificaciones en re-
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, introduce algunas modificaciones en re-
 lación con el acceso a las enseñanzas artísticas.
 Como consecuencia de esta modificación, se aprobó una adaptación del Real Decre-
 to 596/2007, de 4 de mayo, mediante el Real Decreto 628/2022, de 26 de julio, por el que se
@@ -520,7 +520,7 @@ neral para la obtención del título correspondiente.
 2.
 En ningún caso los proyectos de autonomía supondrán discriminación de ningún
 tipo, ni impondrán aportaciones a las familias, ni exigencias a la Administración educativa,
-conforme a lo dispuesto en el artículo 120.4 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo. En
+conforme a lo dispuesto en el artículo 120.4 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo. En
 los centros sostenidos con fondos públicos, tampoco supondrán incremento de profesorado
 ni de las ratios generales fijadas para cada ejercicio en los Presupuestos Generales de la Co-
 munidad de Madrid.
@@ -902,13 +902,13 @@ Acceso y admisión
 #### Artículo 30
 Requisitos de acceso a las enseñanzas profesionales de artes plásticas y diseño
 1.
-Conforme al artículo 52.1 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, para acceder
+Conforme al artículo 52.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, para acceder
 al grado medio de las enseñanzas profesionales de artes plásticas y diseño será necesario
 estar en posesión del título de Graduado en Educación Secundaria Obligatoria o título de-
 clarado equivalente y, además, acreditar las aptitudes necesarias mediante la superación de
 una prueba específica.
 2.
-Conforme al artículo 52.2 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, para acceder al
+Conforme al artículo 52.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, para acceder al
 grado superior de las enseñanzas profesionales de artes plásticas y diseño será necesario estar
 en posesión del título de Bachiller o el título de Técnico de Formación Profesional o título de-
 
@@ -1614,3 +1614,18 @@ ENRIQUE OSSORIO CRESPO
 La Presidenta,
 ISABEL DÍAZ AYUSO
 (03/4.557/23)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D52_2021 Procedimiento Elaboracion Disposiciones Normativas en Madrid**](../01_marco_normativo_general_y_organico/D52_2021_procedimiento_elaboracion_disposiciones_normativas_madrid.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [**D187/2021**](./D187_2021_pruebas_acceso_ciclos_formativos_fp_artes_plasticas_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**BOE-A-2007-10487**](../../../estatal/05_alumnado_y_servicios_escolares/RD596_2007_establece_ordenacion_general_ensenanzas_profesionales_artes.md)
+

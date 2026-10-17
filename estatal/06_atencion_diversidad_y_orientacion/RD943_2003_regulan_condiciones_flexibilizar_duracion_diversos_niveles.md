@@ -32,23 +32,8 @@ tags:
 - profesorado
 - superdotacion
 relaciones:
-  concordancia:
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 3
   fundamentado_en:
   - norma_id: norm-es-lo-8-1985
-    capitulo_origen: Capítulo III. Enseñanzas de régimen especial.
-    articulos_origen:
-    - D. Final primera. Título competencial.
-    articulos_destino:
-    - Art. 149
-    - Art. 43
-    - Art. 3
-    - Art. 4
-    disposiciones_destino:
-    - D. Adicional primera
-  - norma_id: norm-es-c-1978
     capitulo_origen: Capítulo III. Enseñanzas de régimen especial.
     articulos_origen:
     - D. Final primera. Título competencial.
@@ -65,7 +50,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-lo-2-2006
   articulos:
-  - norma_id: '27'
   - norma_id: norm-es-lo-8-1985
 fundamentos_derecho:
 - norma_id: norm-es-lo-8-1985
@@ -168,23 +152,27 @@ PILAR DEL CASTILLO VERA
 
 ### Relaciones Directas
 
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **CE_1978 Constitucion Espanola**
+- **Fundamentado en**: **LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**
 
 ### Fundamentos de Derecho
 
-- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **LO2_2006 Ley Organica de Educacion**
+- **CE_1978 Constitucion Espanola**
+- **LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 149, Art. 43, Art. 3, Art. 4, D. Adicional primera) desde *(Capítulo III. Enseñanzas de régimen especial., D. Final primera. Título competencial.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, Art. 43, Art. 3, Art. 4, D. Adicional primera) desde *(Capítulo III. Enseñanzas de régimen especial., D. Final primera. Título competencial.)*
+### Relaciones Directas
+- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
 - **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **En concordancia con**: `norm-es-c-1978` (Art. 3)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentos derecho**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+
+### Fundamentos de Derecho
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+

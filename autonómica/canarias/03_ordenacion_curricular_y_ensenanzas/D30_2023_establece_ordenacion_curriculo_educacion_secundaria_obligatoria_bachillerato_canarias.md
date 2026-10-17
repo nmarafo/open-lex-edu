@@ -35,7 +35,6 @@ tags:
 - lomloe
 relaciones:
   fundamentado_en:
-  - norma_id: norm-es-c-1978
   - norma_id: norm-can-lo-1-2018
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-can-l-6-2014
@@ -45,14 +44,11 @@ relaciones:
   - norma_id: norm-es-rd-243-2022
   - norma_id: norm-es-lo-2-2006
 fundamentos_derecho:
-- norma_id: norm-and-dl2-2021-procedimientos-admision-alumnado-centros-docentes-andalucia
 - norma_id: norm-can-l-1-1997
 - norma_id: norm-can-l-6-2014
 - norma_id: norm-can-lo-1-2018
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
-- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-lo-8-1985
 - norma_id: norm-es-2021-20113
@@ -73,7 +69,7 @@ La [Ley Orgánica 1/2018](../01_marco_normativo_general_y_organico/LO1_2018_refo
 
 Consecuentemente, el presente Decreto está en consonancia con la [Ley 6/2014](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md), de 25 de julio, Canaria de Educación no Universitaria, conforme se contempla en el artículo 31 relativo a la Educación Secundaria Obligatoria, y en el artículo 32 concerniente al Bachillerato; con el [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo, por el que se establece la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria, y con el [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril, por el que se establecen la ordenación y las enseñanzas mínimas del Bachillerato; con la Estrategia Canaria de Infancia, Adolescencia y Familia, en la que se definen las líneas de política social de la Comunidad Autónoma de Canarias en materia de Infancia y Familia para el periodo de 2019-2023, con la finalidad de promover e impulsar el bienestar de la infancia y la adolescencia en Canarias con la colaboración de las familias y de todos los agentes e instituciones implicadas, y cuyo antecedente fue el Plan Integral del Menor de Canarias (PIMC), tras publicarse la [Ley 1/1997](../01_marco_normativo_general_y_organico/L1_1997_atencion_integral_menores.md), de 7 de febrero, de Atención Integral a los Menores; y con la Agenda Canaria de Desarrollo Sostenible 2030, al buscar el logro de una vida digna y feliz del alumnado de la Educación Secundaria que le permita desarrollarse en un entorno seguro, sano, justo y que propicie la igualdad de oportunidades.
 
-La [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación (en lo sucesivo, LOE), modificada por la Ley Orgánica 3/2020, de 29 de diciembre (en adelante, LOMLOE), determina en su artículo 6 que corresponde a las Comunidades Autónomas que no tengan lengua cooficial establecer el 40% de los horarios escolares para la impartición de sus incorporaciones propias; asimismo, se indica que las Administraciones educativas establecerán el currículo de las distintas enseñanzas reguladas en la dicha Ley del que formarán parte los aspectos básicos del currículo que constituyen las enseñanzas mínimas. De esta forma, teniendo en cuenta la actual distribución de competencias, la Comunidad Autónoma de Canarias es la responsable de establecer la ordenación específica y el currículo para Canarias, del que forman parte los objetivos, las competencias clave, los saberes básicos y los criterios de evaluación, que constituyen las enseñanzas mínimas. Por otro lado, corresponderá a los centros educativos, dentro de su autonomía pedagógica y de acuerdo a su proyecto y entorno educativo, desarrollarlo y completarlo, en su caso.
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (en lo sucesivo, LOE), modificada por la Ley Orgánica 3/2020, de 29 de diciembre (en adelante, LOMLOE), determina en su artículo 6 que corresponde a las Comunidades Autónomas que no tengan lengua cooficial establecer el 40% de los horarios escolares para la impartición de sus incorporaciones propias; asimismo, se indica que las Administraciones educativas establecerán el currículo de las distintas enseñanzas reguladas en la dicha Ley del que formarán parte los aspectos básicos del currículo que constituyen las enseñanzas mínimas. De esta forma, teniendo en cuenta la actual distribución de competencias, la Comunidad Autónoma de Canarias es la responsable de establecer la ordenación específica y el currículo para Canarias, del que forman parte los objetivos, las competencias clave, los saberes básicos y los criterios de evaluación, que constituyen las enseñanzas mínimas. Por otro lado, corresponderá a los centros educativos, dentro de su autonomía pedagógica y de acuerdo a su proyecto y entorno educativo, desarrollarlo y completarlo, en su caso.
 
 La LOMLOE introduce, además, en la anterior redacción de la norma, importantes cambios, muchos de ellos derivados, tal y como indica la propia ley, en su exposición de motivos, de la conveniencia de revisar las medidas previstas en el texto original con objeto de adaptar el sistema educativo a los retos y desafíos del siglo XXI, de acuerdo con los objetivos fijados por la Unión Europea y la UNESCO para la década 2020/2030. Teniendo en cuenta este enfoque, el nuevo texto de la LOE incorpora entre los principios y fines de la educación el cumplimiento efectivo de los derechos de la infancia según lo establecido en la Convención sobre los Derechos del Niño de Naciones Unidas, la inclusión educativa y la aplicación de los principios del Diseño Universal para el Aprendizaje (en adelante, DUA).
 
@@ -122,7 +118,7 @@ Las tres disposiciones transitorias atienden al calendario de implantación; a l
 
 La disposición derogatoria única afecta a cuantas disposiciones de igual o inferior rango se opongan a lo regulado en este Decreto; y, por último, las dos disposiciones finales, atienden, respectivamente, a la habilitación para el desarrollo reglamentario y a la entrada en vigor de la norma.
 
-En cuanto a la redacción del presente Decreto y en lo que respecta a la igualdad de género y de expresión de género, se ha dado cumplimiento, respectivamente, a la [Ley 1/2010](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md), de 26 de febrero, canaria de igualdad entre mujeres y hombres, y a la [Ley 2/2021](../../andalucía/05_alumnado_y_servicios_escolares/DL2_2021_procedimientos_admision_alumnado_centros_docentes_andalucia.md), de 7 de junio, de igualdad social y no discriminación por razón de identidad de género, expresión de género y características sexuales.
+En cuanto a la redacción del presente Decreto y en lo que respecta a la igualdad de género y de expresión de género, se ha dado cumplimiento, respectivamente, a la [Ley 1/2010](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md), de 26 de febrero, canaria de igualdad entre mujeres y hombres, y a la [Ley 2/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/L2_2021_igualdad_social_no_discriminacion_razon_identidad.md), de 7 de junio, de igualdad social y no discriminación por razón de identidad de género, expresión de género y características sexuales.
 
 El presente Decreto se adecúa a los principios de buena regulación previstos en el artículo 129 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
 
@@ -1282,7 +1278,7 @@ Dado en Canarias, a 16 de marzo de 2023.
 EL PRESIDENTE
 DEL GOBIERNO,
 p.s. EL VICEPRESIDENTE
-(artículo 10 de la [Ley 1/1983](../../madrid/01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md), de 14 de abril,
+(artículo 10 de la Ley 1/1983, de 14 de abril,
 del Gobierno y de la Administración
 Pública de la Comunidad de Canarias),
 Román Rodríguez Rodríguez.
@@ -1293,4 +1289,32 @@ Manuela de Armas Rodríguez.
 
 Ver anexo en las páginas 15372-17274 del documento
                         Descargar
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Desarrolla**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
+- **Desarrolla**: [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**L1_1997 Ley de Atencion Integral a los Menores de Canarias**](../01_marco_normativo_general_y_organico/L1_1997_atencion_integral_menores.md)
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
+- [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**BOE-A-2010-4518**](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
+- [**BOE-A-2021-11382**](../../../estatal/07_convivencia_bienestar_y_protocolos/L2_2021_igualdad_social_no_discriminacion_razon_identidad.md)
 

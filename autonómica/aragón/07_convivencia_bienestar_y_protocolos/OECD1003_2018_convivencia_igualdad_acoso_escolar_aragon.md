@@ -1,7 +1,9 @@
 ---
 id: norm-ara-oecd1003-2018
 codigo_sintetizado: Orden ECD/1003/2018
-titulo: Orden ECD/1003/2018, de 7 de junio, por la que se determinan las actuaciones que contribuyen a promocionar la convivencia, igualdad y la lucha contra el acoso escolar en las comunidades educativas aragonesas
+titulo: Orden ECD/1003/2018, de 7 de junio, por la que se determinan las actuaciones
+  que contribuyen a promocionar la convivencia, igualdad y la lucha contra el acoso
+  escolar en las comunidades educativas aragonesas
 jurisdiccion: Aragón
 ambito: Autonómico
 organo_emisor: Departamento de Educación, Cultura y Deporte
@@ -29,15 +31,16 @@ relaciones:
   - norma_id: norm-ara-d188-2017
     tipo: Decreto
     numero: 188/2017
-    titulo: Decreto 188/2017, de 28 de noviembre, del Gobierno de Aragón, por el que se regula la respuesta educativa inclusiva y la convivencia en las comunidades educativas de la Comunidad Autónoma de Aragón
-  - norma_id: norm-est-lo-2-2006
-    tipo: Ley Orgánica
-    numero: 2/2006
-    titulo: Ley Orgánica 2/2006, de 3 de mayo, de Educación
+    titulo: Decreto 188/2017, de 28 de noviembre, del Gobierno de Aragón, por el que
+      se regula la respuesta educativa inclusiva y la convivencia en las comunidades
+      educativas de la Comunidad Autónoma de Aragón
   desarrolla:
   - norma_id: norm-ara-d188-2017
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-ara-d188-2017
+- norma_id: norm-ara-d73-2011
 ---
-
 # Orden ECD/1003/2018, de 7 de junio, por la que se determinan las actuaciones que contribuyen a promocionar la convivencia, igualdad y la lucha contra el acoso escolar en las comunidades educativas aragonesas
 
 ## Preámbulo
@@ -65,7 +68,7 @@ Desde el ámbito educativo, se promoverá la elaboración de un Plan de igualdad
 centros educativos en los que queden recogidas las acciones orientadas a una transformación social hacia la equidad de género, el respeto a la diversidad y la inclusión de la interseccionalidad.
 La sociedad entiende que a través de la educación es posible fomentar la convivencia 
 democrática y el respeto a las diferencias individuales, tal y como se recoge en el Preámbulo 
-de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 En su artículo 17, referido a los objetivos de la etapa de Educación Primaria, se establece 
 que se contribuirá a desarrollar en los niños y niñas las capacidades que les permitan conocer 
 y apreciar los valores y las normas de convivencia, aprender a obrar de acuerdo con ellas, 
@@ -90,14 +93,14 @@ Esta misma Ley, en el artículo 121 señala que el proyecto educativo del centro
 los valores, los objetivos y las prioridades de actuación que establezca el Consejo Escolar e 
 incorporará, entre otros documentos, el Plan de Convivencia respetando el principio de no 
 discriminación y de inclusión educativa como valores fundamentales.
-El Decreto 73/2011, de 22 de marzo, del Gobierno de Aragón, por el que se establece la 
+El [Decreto 73/2011](./D73_2011_carta_derechos_deberes_normas_convivencia.md), de 22 de marzo, del Gobierno de Aragón, por el que se establece la 
 Carta de derechos y deberes de los miembros de la comunidad educativa y las bases de las 
 normas de convivencia en los centros educativos no universitarios de la Comunidad Autónoma de Aragón, establece en el Título II el modelo de convivencia escolar así como los 
 principios que la rigen, entre los que se destaca: la igualdad de derechos de todas las personas y colectivos, la valoración de las diferencias y el rechazo de los prejuicios, la impor -
 tancia y valor de las actuaciones de carácter preventivo que contribuyen al desarrollo de la 
 educación en valores, la participación, la comunicación, el encuentro y el diálogo entre los 
 miembros de la comunidad educativa.
-El Decreto 188/2017, de 28 de noviembre, del Gobierno de Aragón, por el que se regula la 
+El [Decreto 188/2017](../06_atencion_diversidad_y_orientacion/D188_2017_respuesta_educativa_inclusiva_convivencia.md), de 28 de noviembre, del Gobierno de Aragón, por el que se regula la 
 respuesta educativa inclusiva y la convivencia en las comunidades educativas de la Comu -
 nidad Autónoma de Aragón, contempla la convivencia como una dimensión fundamental en la 
 dinámica de los centros educativos, que influye poderosamente en los procesos de ense -
@@ -466,7 +469,7 @@ f) Otros protocolos que se d eterminen en función de la problemática existente
 
 En relación con la protección de datos personales del alumnado relacionados con los as -
 pectos regulados en la presente orden, se aplicará lo dispuesto en la Disposición adicional 
-vigesimotercera de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, modificada por la 
+vigesimotercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por la 
 Ley 8/2013, de 9 de diciembre, para la mejora de la calidad educativa, en su redacción vigente.
 
 ### Disposición adicional segunda. Referencia de género.
@@ -495,3 +498,17 @@ La presente orden entrará en vigor el día siguiente al de su publicación en e
 Zaragoza, 7 de junio de 2018.
 La Consejera de Educación, Cultura y Deporte,
 MARÍA TERESA PÉREZ ESTEBAN
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**D188/2017**](../06_atencion_diversidad_y_orientacion/D188_2017_respuesta_educativa_inclusiva_convivencia.md)
+- **Desarrolla**: [**D188/2017**](../06_atencion_diversidad_y_orientacion/D188_2017_respuesta_educativa_inclusiva_convivencia.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D188/2017**](../06_atencion_diversidad_y_orientacion/D188_2017_respuesta_educativa_inclusiva_convivencia.md)
+- [**D73/2011**](./D73_2011_carta_derechos_deberes_normas_convivencia.md)
+

@@ -27,15 +27,15 @@ tags:
 - titulacion
 - madrid
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-d64-2022
 - norma_id: norm-mad-o2067-2023
 - norma_id: norm-mad-o-2367-2025
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+relaciones: {}
 ---
 # Resolución de 20 de enero de 2026, de la Dirección General de Educación Secundaria, Formación Profesional y Régimen Especial, por la que se convocan para el año 2026 las pruebas para la obtención del título de Bachiller destinadas a personas mayores de veinte años en la Comunidad de Madrid
 
@@ -205,7 +205,7 @@ académicos de acceso al Bachillerato. El incumplimiento de estos requisitos con
 anulación de la inscripción y, en su caso, de los resultados obtenidos en las mismas.
 2.
 Los egresados de Bachillerato al amparo de la Ley Orgánica 3/2020, de 29 de di-
-ciembre, por la que se modifica la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, po-
+ciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, po-
 drán participar en estas pruebas para la obtención de una nueva modalidad, conforme a lo
 dispuesto en la disposición adicional sexta del [Decreto 64/2022](./D64_2022_ordenacion_curriculo_bachillerato_madrid.md), de 11 de junio, de la Vice-
 presidencia, Consejería de Educación y universidades, por la que se regulan determinados
@@ -266,7 +266,7 @@ de junio.
 5.
 Si el aspirante solicita el reconocimiento de los resultados obtenidos en una mate-
 ria anteriormente superada al amparo de algún sistema educativo anterior a la Ley Orgánica
-3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo,
+3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo,
 de Educación (LOMLOE), deberá consultar la correspondencia entre materias que estará
 disponible en el portal de internet de la Comunidad de Madrid www.comunidad.madrid , en
 la dirección electrónica: https://www.comunidad.madrid/servicios/educacion/regulacion-
@@ -667,3 +667,18 @@ Una materia de modalidad no cursada / Materia específica del segundo curso de c
 
 Una materia optativa que forme parte de la oferta educativa del centro examinador.
 (03/1.104/26)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Decreto 64/2022, de 20 de julio, por el que se establece la ordenación y el currículo d...](./D64_2022_ordenacion_curriculo_bachillerato_madrid.md)
+- [Orden 2067/2023, de 11 de junio, de la Consejería de Educación, Universidades, Ciencia ...](./O2067_2023_organizacion_funcionamiento_evaluacion_bachillerato_madrid.md)
+- [**O2367_2025 Pruebas Titulo Bachiller Mayores Veinte Años Madrid**](./O2367_2025_regulacion_pruebas_obtencion_titulo_bachiller_mayores_veinte_anos_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

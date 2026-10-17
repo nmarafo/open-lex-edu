@@ -43,106 +43,12 @@ relaciones:
     articulos_destino:
     - Art. 95
     - Art. 100
-  - norma_id: norm-es-lo-2-2006
-    disposiciones_destino:
-    - D. Adicional única
-  - norma_id: norm-es-2021-20113
-    disposiciones_destino:
-    - D. Adicional única
-  - norma_id: norm-es-2010-12201
-    disposiciones_destino:
-    - D. Adicional única
   - norma_id: norm-es-rd-276-2007
     disposiciones_destino:
     - D. Adicional única
   - norma_id: norm-es-2007-5478
     disposiciones_destino:
     - D. Adicional única
-  - norma_id: norm-es-lo-2-2006
-    articulos_destino:
-    - Art. 94
-    - Art. 95
-    - Art. 97
-    - Art. 100
-    - Art. 9
-    - Art. 98
-    disposiciones_destino:
-    - D. Adicional primera
-  - norma_id: norm-es-2021-20113
-    articulos_destino:
-    - Art. 94
-    - Art. 95
-    - Art. 97
-    - Art. 100
-    - Art. 9
-    - Art. 98
-    disposiciones_destino:
-    - D. Adicional primera
-  - norma_id: norm-es-2010-12201
-    articulos_destino:
-    - Art. 94
-    - Art. 95
-    - Art. 97
-    - Art. 100
-    - Art. 9
-    - Art. 98
-    disposiciones_destino:
-    - D. Adicional primera
-  - norma_id: norm-es-lo-2-2006
-    articulos_destino:
-    - Art. 100
-  - norma_id: norm-es-2021-20113
-    articulos_destino:
-    - Art. 100
-  - norma_id: norm-es-2010-12201
-    articulos_destino:
-    - Art. 100
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - Art. 1
-    articulos_destino:
-    - Art. 100
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - Art. 1
-    articulos_destino:
-    - Art. 100
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - Art. 1
-    articulos_destino:
-    - Art. 100
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - Art. 2
-    articulos_destino:
-    - Art. 100
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - Art. 2
-    articulos_destino:
-    - Art. 100
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - Art. 2
-    articulos_destino:
-    - Art. 100
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - D. Transitoria única. Equivalencia de la docencia impartida a la formación pedagógica
-      y didáctica.
-    articulos_destino:
-    - Art. 100
-    disposiciones_destino:
-    - D. Transitoria primera
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - D. Transitoria única. Equivalencia de la docencia impartida a la formación pedagógica
-      y didáctica.
-    articulos_destino:
-    - Art. 100
-    disposiciones_destino:
-    - D. Transitoria primera
   - norma_id: norm-es-2007-19326
     articulos_origen:
     - D. Transitoria única. Equivalencia de la docencia impartida a la formación pedagógica
@@ -152,14 +58,6 @@ relaciones:
     disposiciones_destino:
     - D. Transitoria primera
   - norma_id: norm-es-2002-4371
-    articulos_origen:
-    - D. Transitoria única. Equivalencia de la docencia impartida a la formación pedagógica
-      y didáctica.
-    articulos_destino:
-    - Art. 100
-    disposiciones_destino:
-    - D. Transitoria primera
-  - norma_id: norm-es-2010-12201
     articulos_origen:
     - D. Transitoria única. Equivalencia de la docencia impartida a la formación pedagógica
       y didáctica.
@@ -184,12 +82,6 @@ relaciones:
     articulos_destino:
     - Art. 100
   fundamentado_en:
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final primera. Título competencial.
-    articulos_destino:
-    - Art. 149
-    - Art. 27
   - norma_id: norm-es-2002-4371
   - norma_id: norm-es-2007-19326
   - norma_id: norm-es-2007-5478
@@ -201,8 +93,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-lo-2-2006
   articulos:
-  - norma_id: '1'
-  - norma_id: '2'
   - norma_id: norm-es-rd-1834-2008
   - norma_id: norm-es-2002-4371
   - norma_id: norm-es-2007-19326
@@ -211,7 +101,6 @@ relaciones:
   - norma_id: norm-es-2007-5478
   - norma_id: norm-es-rd-276-2007
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2007-19326
@@ -230,15 +119,15 @@ Asimismo en el artículo 98.1 se establece que para ejercer la docencia en las e
 
 Por otra parte en la regulación posterior de la formación profesional, en la Disposición adicional décima del Real Decreto 1538/2006, de 15 de diciembre, por el que se establece la ordenación general de la formación profesional del sistema educativo, se especifica que en la norma por la que se regule cada título de formación profesional se establecerá a qué especialidades del profesorado del sector público se atribuye la impartición de los módulos profesionales correspondientes, así como las equivalencias a efectos de docencia que en cada caso procedan.
 
-Igualmente para las enseñanzas deportivas, en el artículo 49 l [Real.
+Igualmente para las enseñanzas deportivas, en el artículo 49 l Real.
 
-Decreto 1363/2007](../03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, por el que se establece la ordenación general de las enseñanzas deportivas de régimen especial, se regulan los requisitos de titulación del profesorado para los módulos de enseñanza deportiva del bloque común y del bloque específico, considerando las titulaciones que, a efectos de esta docencia, se declaren equivalentes. Junto con la regulación de las correspondientes enseñanzas mínimas de cada modalidad y, en su caso, especialidad deportiva, se indicará la concordancia de titulación del profesorado con el módulo que vaya a impartir, entendiéndose a tales efectos la relación existente entre la titulación que se requiera al profesorado y los contenidos del módulo. Asimismo, se establecerán las titulaciones que a estos efectos se declaren equivalentes.
+Decreto 1363/2007, de 24 de octubre, por el que se establece la ordenación general de las enseñanzas deportivas de régimen especial, se regulan los requisitos de titulación del profesorado para los módulos de enseñanza deportiva del bloque común y del bloque específico, considerando las titulaciones que, a efectos de esta docencia, se declaren equivalentes. Junto con la regulación de las correspondientes enseñanzas mínimas de cada modalidad y, en su caso, especialidad deportiva, se indicará la concordancia de titulación del profesorado con el módulo que vaya a impartir, entendiéndose a tales efectos la relación existente entre la titulación que se requiera al profesorado y los contenidos del módulo. Asimismo, se establecerán las titulaciones que a estos efectos se declaren equivalentes.
 
-Además en la disposición adicional única del Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos de funcionarios docentes a los que se refiere la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, aprobado por el [Real Decreto 276/2007](RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md), por el que se aprueba el Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y se regula el régimen transitorio de ingreso a que se refiere la disposición transitoria decimoséptima de la citada ley se especifican las titulaciones declaradas equivalentes a efectos de docencia para el ingreso en determinados cuerpos para las especialidades que se detallan en el anexo VI del citado Real Decreto.
+Además en la disposición adicional única del Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos de funcionarios docentes a los que se refiere la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, aprobado por el [Real Decreto 276/2007](./RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md), por el que se aprueba el Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y se regula el régimen transitorio de ingreso a que se refiere la disposición transitoria decimoséptima de la citada ley se especifican las titulaciones declaradas equivalentes a efectos de docencia para el ingreso en determinados cuerpos para las especialidades que se detallan en el anexo VI del citado Real Decreto.
 
-Finalmente en el artículo 9 l [Real.
+Finalmente en el artículo 9 l Real.
 
-Decreto 1834/2008](../02_gestion_y_administracion_centros/RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md), de 8 de noviembre, por el que se definen las condiciones de formación para el ejercicio de la docencia en la educación secundaria obligatoria, el bachillerato, la formación profesional y las enseñanzas de régimen especial y se establecen las especialidades de los cuerpos docentes de enseñanza secundaria, se especifica que para ejercer la docencia en la educación secundara obligatoria, el bachillerato, la formación profesional y la enseñanza de idiomas, será necesario estar en posesión de un título oficial de Máster que acredite la formación pedagógica y didáctica de acuerdo con lo exigido por los artículos 94, 95 y 97 de la citada Ley Orgánica, y en la disposición adicional primera se establece que la formación pedagógica y didáctica del profesorado que, por razones derivadas de su titulación, no pueda acceder a los estudios de máster a los que se refiere dicho real decreto, se acreditará mediante una formación equivalente a la exigida en el artículo 100 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, en las condiciones que establezca el Ministerio de Educación. Asimismo en la disposición adicional séptima se establece que los títulos universitarios oficiales de Máster a los que se refiere el artículo 9, acreditan asimismo la formación pedagógica y didáctica que en el artículo 98 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, se exige para ejercer la docencia en las enseñanzas deportivas.
+Decreto 1834/2008, de 8 de noviembre, por el que se definen las condiciones de formación para el ejercicio de la docencia en la educación secundaria obligatoria, el bachillerato, la formación profesional y las enseñanzas de régimen especial y se establecen las especialidades de los cuerpos docentes de enseñanza secundaria, se especifica que para ejercer la docencia en la educación secundara obligatoria, el bachillerato, la formación profesional y la enseñanza de idiomas, será necesario estar en posesión de un título oficial de Máster que acredite la formación pedagógica y didáctica de acuerdo con lo exigido por los artículos 94, 95 y 97 de la citada Ley Orgánica, y en la disposición adicional primera se establece que la formación pedagógica y didáctica del profesorado que, por razones derivadas de su titulación, no pueda acceder a los estudios de máster a los que se refiere dicho real decreto, se acreditará mediante una formación equivalente a la exigida en el artículo 100 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, en las condiciones que establezca el Ministerio de Educación. Asimismo en la disposición adicional séptima se establece que los títulos universitarios oficiales de Máster a los que se refiere el artículo 9, acreditan asimismo la formación pedagógica y didáctica que en el artículo 98 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, se exige para ejercer la docencia en las enseñanzas deportivas.
 
 Por todo ello, resulta procedente establecer los requisitos a los que deberán adecuarse los estudios conducentes a la obtención de una certificación oficial que acredite poseer la formación pedagógica y didáctica a la que se refiere el artículo 100.2 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación para aquellas personas que, por razones derivadas de su titulación, no puedan acceder a los estudios de Máster.
 
@@ -256,7 +145,7 @@ Esta orden tiene por objeto establecer la formación equivalente a la formación
 
 3. Las Administraciones educativas determinarán las instituciones educativas que pueden ofertar estos estudios.
 
-4. Al superar dichos estudios la Administración educativa correspondiente emitirá un certificado oficial, con validez en todo el territorio nacional, según las especificaciones indicadas en el Anexo I, en el que conste expresamente la posesión de la formación pedagógica y didáctica equivalente a la exigida en el artículo 100.2 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+4. Al superar dichos estudios la Administración educativa correspondiente emitirá un certificado oficial, con validez en todo el territorio nacional, según las especificaciones indicadas en el Anexo I, en el que conste expresamente la posesión de la formación pedagógica y didáctica equivalente a la exigida en el artículo 100.2 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 
 #### Artículo 3. Objetivos.
 
@@ -320,7 +209,7 @@ Las Administraciones educativas adoptarán las medidas necesarias para que las p
 
 1. Tendrán reconocido el requisito de formación pedagógica y didáctica a que se refiere la presente Orden, quienes acrediten que con anterioridad al 1 de septiembre de 2012 han impartido docencia durante dos cursos académicos completos o 2 ciclos de enseñanzas deportivas completos o, en su defecto, 12 meses en períodos continuos o discontinuos, en centros públicos o privados de enseñanza reglada debidamente autorizados, en los niveles y enseñanzas correspondientes.
 
-2. Además, en el caso de las titulaciones de enseñanzas deportivas, aquellos profesores que acrediten que, durante el periodo transitorio y hasta la fecha del establecimiento del título correspondiente, han impartido docencia en tres actividades formativas autorizadas de acuerdo con lo establecido en la disposición transitoria primera del [Real Decreto 1363/2007](../03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, y la disposición transitoria primera del [Real Decreto 1913/1997](../03_ordenacion_curricular_y_ensenanzas/RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md), de 19 de diciembre, en la correspondiente modalidad deportiva o, en su defecto, durante 12 meses en períodos continuos o discontinuos, se les reconocerá dicha docencia como equivalente al certificado oficial que acredita la formación pedagógica y didáctica equivalente a la exigida en el artículo 100 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
+2. Además, en el caso de las titulaciones de enseñanzas deportivas, aquellos profesores que acrediten que, durante el periodo transitorio y hasta la fecha del establecimiento del título correspondiente, han impartido docencia en tres actividades formativas autorizadas de acuerdo con lo establecido en la disposición transitoria primera del [Real Decreto 1363/2007](../03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md), de 24 de octubre, y la disposición transitoria primera del Real Decreto 1913/1997, de 19 de diciembre, en la correspondiente modalidad deportiva o, en su defecto, durante 12 meses en períodos continuos o discontinuos, se les reconocerá dicha docencia como equivalente al certificado oficial que acredita la formación pedagógica y didáctica equivalente a la exigida en el artículo 100 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 #### Disposición final primera. Título competencial.
 
@@ -520,57 +409,41 @@ Estas competencias, junto con las propias del resto de materias, quedarán refle
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-2002-4371**](../03_ordenacion_curricular_y_ensenanzas/RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md)
-- **Fundamentado en**: [**BOE-A-2007-19326**](../03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md)
-- **Fundamentado en**: [**BOE-A-2007-5478**](./RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**](../02_gestion_y_administracion_centros/RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md)
-- **Fundamentado en**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](./RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- **Fundamentado en**: **BOE-A-2002-4371**
+- **Fundamentado en**: **BOE-A-2007-19326**
+- **Fundamentado en**: **BOE-A-2007-5478**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**
+- **Fundamentado en**: **RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**
 
 ### Fundamentos de Derecho
 
-- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**](../02_gestion_y_administracion_centros/RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md)
-- [**BOE-A-2002-4371**](../03_ordenacion_curricular_y_ensenanzas/RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md)
-- [**BOE-A-2007-19326**](../03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md)
-- [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- [**BOE-A-2007-5478**](./RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
-- [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](./RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- **LO2_2006 Ley Organica de Educacion**
+- **RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**
+- **BOE-A-2002-4371**
+- **BOE-A-2007-19326**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
+- **BOE-A-2007-5478**
+- **RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 95, Art. 100)
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 95, Art. 100)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 95, Art. 100)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Adicional única)
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Adicional única)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Adicional única)
-- **Modifica**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](./RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md) (D. Adicional única)
-- **Modifica**: [**BOE-A-2007-5478**](./RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md) (D. Adicional única)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 94, Art. 95, Art. 97, Art. 100, Art. 9, Art. 98, D. Adicional primera)
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 94, Art. 95, Art. 97, Art. 100, Art. 9, Art. 98, D. Adicional primera)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 94, Art. 95, Art. 97, Art. 100, Art. 9, Art. 98, D. Adicional primera)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 100)
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 100)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 100)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 100) desde *(Art. 1)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 100) desde *(Art. 1)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 100) desde *(Art. 1)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 100) desde *(Art. 2)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 100) desde *(Art. 2)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 100) desde *(Art. 2)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 100, D. Transitoria primera) desde *(D. Transitoria única. Equivalencia de la docencia impartida a la formación pedagógica y didáctica.)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 100, D. Transitoria primera) desde *(D. Transitoria única. Equivalencia de la docencia impartida a la formación pedagógica y didáctica.)*
-- **Modifica**: [**BOE-A-2007-19326**](../03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md) (Art. 100, D. Transitoria primera) desde *(D. Transitoria única. Equivalencia de la docencia impartida a la formación pedagógica y didáctica.)*
-- **Modifica**: [**BOE-A-2002-4371**](../03_ordenacion_curricular_y_ensenanzas/RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md) (Art. 100, D. Transitoria primera) desde *(D. Transitoria única. Equivalencia de la docencia impartida a la formación pedagógica y didáctica.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 100, D. Transitoria primera) desde *(D. Transitoria única. Equivalencia de la docencia impartida a la formación pedagógica y didáctica.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, Art. 27) desde *(D. Final primera. Título competencial.)*
+### Relaciones Directas
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Modifica**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](./RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- **Modifica**: [**BOE-A-2007-5478**](./RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
+- **Modifica**: [**BOE-A-2007-19326**](../03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md)
+- **Modifica**: [**BOE-A-2002-4371**](../03_ordenacion_curricular_y_ensenanzas/RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md)
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**BOE-A-2002-4371**](../03_ordenacion_curricular_y_ensenanzas/RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md)
 - **Fundamentado en**: [**BOE-A-2007-19326**](../03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md)
 - **Fundamentado en**: [**BOE-A-2007-5478**](./RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
@@ -579,6 +452,21 @@ Estas competencias, junto con las propias del resto de materias, quedarán refle
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**](../02_gestion_y_administracion_centros/RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md)
 - **Fundamentado en**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](./RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 100) desde *(Art. 2)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 100) desde *(Art. 2)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 100) desde *(Art. 2)*
+- **Fundamentos derecho**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**](../02_gestion_y_administracion_centros/RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md)
+- **Articulos**: [**BOE-A-2002-4371**](../03_ordenacion_curricular_y_ensenanzas/RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md)
+- **Articulos**: [**BOE-A-2007-19326**](../03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md)
+- **Articulos**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**BOE-A-2007-5478**](./RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
+- **Articulos**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](./RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2007-19326**](../03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md)
+- [**BOE-A-2002-4371**](../03_ordenacion_curricular_y_ensenanzas/RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md)
+- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](./RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- [**BOE-A-2007-5478**](./RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
+

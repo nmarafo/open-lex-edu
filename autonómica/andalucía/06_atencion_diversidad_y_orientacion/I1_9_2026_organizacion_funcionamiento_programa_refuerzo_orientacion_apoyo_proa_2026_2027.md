@@ -32,22 +32,24 @@ tags:
 - andalucia
 relaciones:
   fundamentado_en:
-  - norm-and-l17-2007
-  - norm-es-lo-2-2006
-  - norm-and-o-15-1-2021
+  - norma_id: norm-and-l17-2007
+  - norma_id: norm-es-lo-2-2006
 fundamentos_derecho:
 - norma_id: norm-and-d-194-2026
 - norma_id: norm-and-l17-2007
 - norma_id: norm-and-d327-2010
 - norma_id: norm-and-d328-2010
 - norma_id: norm-and-o15-1-2021-atencion-diversidad-orientacion-educativa-andalucia
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-l-9-2017
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 - norma_id: norm-es-lo-8-2021
+categoria: 06_atencion_diversidad_y_orientacion
+fecha_promulgacion: '2026-09-01'
+comunidad_autonoma: Andalucía
 ---
+
 # Instrucciones de 1 de septiembre de 2026 de la Dirección General de Inclusión, Convivencia y Participación por las que se establece la organización y el funcionamiento del Programa de Refuerzo, Orientación y Apoyo en los centros docentes públicos dependientes de la Consejería de Educación de la Junta de Andalucía (PROA Andalucía) para el curso 2026/2027.
 
 ## Preámbulo
@@ -1248,7 +1250,7 @@ datos que se estimen oportunos, las razones por las que el alumno o la alumna ti
 permanecer en su domicilio. Dicho informe solo será requerido en caso de que el destinatario no 
 haya recibido atención domiciliaria con anterioridad. Estará recogido en el expediente del 
 alumnado, manteniendo la privacidad de los datos según lo establecido en la disposición 
-adicional vigésimo tercera de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+adicional vigésimo tercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
  22
 Puede verificar la integridad de este documento mediante la lectura del código QR adjunto o mediante el acceso
 a la dirección https://ws050.juntadeandalucia.es/verificarFirma indicando el código de VERIFICACIÓN
@@ -2364,7 +2366,18 @@ PÁG. 47/47
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)**](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
-- **Fundamentado en**: [**LO2_2006 Ley Orgánica de Educación**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**Orden de 15 de enero de 2021 Atención a la Diversidad Andalucía**](O15_1_2021_atencion_diversidad_orientacion_educativa_andalucia.md)
+### Relaciones Directas
+- **Fundamentado en**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**D194_2026 Estructura Organica Consejeria Educacion Andalucia**](../01_marco_normativo_general_y_organico/D194_2026_estructura_organica_consejeria_educacion_andalucia.md)
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Decreto 327/2010, de 13 de julio, por el que se aprueba el Reglamento Orgánico de los I...](../04_organizacion_escolar_y_funcionamiento/D327_2010_reglamento_organico_institutos_educacion_secundaria_andalucia.md)
+- [Decreto 328/2010, de 13 de julio, por el que se aprueba el Reglamento Orgánico de las e...](../04_organizacion_escolar_y_funcionamiento/D328_2010_reglamento_organico_escuelas_infantiles_colegios_primaria_andalucia.md)
+- [Orden de 15 de enero de 2021, por la que se desarrolla el currículo correspondiente a l...](./O15_1_2021_atencion_diversidad_orientacion_educativa_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L9_2017 Contratos del Sector Publico (LCSP)**](../../../estatal/02_gestion_y_administracion_centros/L9_2017_contratos_sector_publico_transponen_ordenamiento_juridico.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)

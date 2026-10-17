@@ -28,38 +28,15 @@ tags:
 - andalucia
 relaciones:
   cita:
-  - norma_id: norm-and-d-328-2010
-  - norma_id: norm-es-c-1978
-  - norma_id: norm-and-d-327-2010
-    articulos_origen:
-    - D. Final segunda. Entrada en vigor.
-    articulos_destino:
-    - Art. 52
   - norma_id: norm-and-d327-2010
     articulos_origen:
     - D. Final segunda. Entrada en vigor.
     articulos_destino:
     - Art. 52
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Transitoria tercera. Consejos Escolares.
   - norma_id: norm-and-l17-2007
     articulos_origen:
     - D. Adicional tercera. y el primer párrafo de la disposición adicional cuarta
       del presente Decreto reproducen normas.
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título I
-    capitulo_origen: Capítulo I. Deberes y derechos.
-    articulos_origen:
-    - Art. 2
-  - norma_id: norm-and-l17-2007
-    titulo_origen: Título I
-    capitulo_origen: Capítulo I. Deberes y derechos.
-    articulos_origen:
-    - Art. 3
-    articulos_destino:
-    - Art. 7
-    - Art. 8
   - norma_id: norm-es-lo-8-1985
     titulo_origen: Título I
     capitulo_origen: Capítulo I. Deberes y derechos.
@@ -68,24 +45,6 @@ relaciones:
     articulos_destino:
     - Art. 7
     - Art. 8
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título I
-    capitulo_origen: Capítulo I. Deberes y derechos.
-    articulos_origen:
-    - Art. 3
-    articulos_destino:
-    - Art. 7
-    - Art. 8
-  - norma_id: norm-es-lo-8-1985
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 18
-  - norma_id: norm-and-l17-2007
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo II. Autonomía pedagógica, organizativa y de gestión.
-    articulos_origen:
-    - Art. 21
   - norma_id: norm-es-lo-2-2006
     titulo_origen: Título IV
     capitulo_origen: Capítulo II. Autonomía pedagógica, organizativa y de gestión.
@@ -101,108 +60,7 @@ relaciones:
     capitulo_origen: Capítulo II. Autonomía pedagógica, organizativa y de gestión.
     articulos_origen:
     - Art. 21
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo IV. Órganos colegiados de gobierno.
-    seccion_origen: Sección 1. ª El Consejo Escolar
-    articulos_origen:
-    - Art. 57
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo IV. Órganos colegiados de gobierno.
-    seccion_origen: Sección 1. ª El Consejo Escolar
-    articulos_origen:
-    - Art. 59
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo IV. Órganos colegiados de gobierno.
-    seccion_origen: Sección 1. ª El Consejo Escolar
-    articulos_origen:
-    - Art. 60
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo IV. Órganos colegiados de gobierno.
-    seccion_origen: Sección 1. ª El Consejo Escolar
-    articulos_origen:
-    - Art. 64
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo IV. Órganos colegiados de gobierno.
-    seccion_origen: Sección 1. ª El Consejo Escolar
-    articulos_origen:
-    - Art. 65
-    articulos_destino:
-    - Art. 65
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo IV. Órganos colegiados de gobierno.
-    seccion_origen: Sección 1. ª El Consejo Escolar
-    articulos_origen:
-    - Art. 65
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo IV. Órganos colegiados de gobierno.
-    seccion_origen: Sección 2. ª El Claustro de Profesorado
-    articulos_origen:
-    - Art. 68
-    articulos_destino:
-    - Art. 22
-    - Art. 28
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo IV. Órganos colegiados de gobierno.
-    seccion_origen: Sección 2. ª El Claustro de Profesorado
-    articulos_origen:
-    - Art. 68
-    articulos_destino:
-    - Art. 22
-    - Art. 28
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo IV. Órganos colegiados de gobierno.
-    seccion_origen: Sección 2. ª El Claustro de Profesorado
-    articulos_origen:
-    - Art. 68
-    articulos_destino:
-    - Art. 22
-    - Art. 28
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo V. El equipo directivo.
-    articulos_origen:
-    - Art. 74
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo V. El equipo directivo.
-    articulos_origen:
-    - Art. 74
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo V. El equipo directivo.
-    articulos_origen:
-    - Art. 74
-  - norma_id: norm-and-l17-2007
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo VI. Órganos de coordinación docente.
-    articulos_origen:
-    - Art. 92
-    articulos_destino:
-    - Art. 60
-    - Art. 71
-  - norma_id: norm-and-d-328-2010
-    titulo_origen: Título VI
-    capitulo_origen: Capítulo Único
-    articulos_origen:
-    - Art. 97
-    articulos_destino:
-    - Art. 52
   concordancia:
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final segunda. Entrada en vigor.
-    articulos_destino:
-    - Art. 52
-    - Art. 149
   - norma_id: norm-es-lo-2-2006
     articulos_origen:
     - D. Adicional tercera. Comisión delegada del.
@@ -241,88 +99,7 @@ relaciones:
     articulos_destino:
     - Art. 45
     - Art. 27
-  - norma_id: norm-and-l17-2007
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo II. Autonomía pedagógica, organizativa y de gestión.
-    articulos_origen:
-    - Art. 23
-    articulos_destino:
-    - Art. 24
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo II. Autonomía pedagógica, organizativa y de gestión.
-    articulos_origen:
-    - Art. 23
-    articulos_destino:
-    - Art. 24
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo II. Autonomía pedagógica, organizativa y de gestión.
-    articulos_origen:
-    - Art. 23
-    articulos_destino:
-    - Art. 24
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo II. Autonomía pedagógica, organizativa y de gestión.
-    articulos_origen:
-    - Art. 23
-    articulos_destino:
-    - Art. 24
-  - norma_id: norm-and-l17-2007
-    titulo_origen: Título VI
-    capitulo_origen: Capítulo Único
-    articulos_origen:
-    - Art. 97
-    titulo_destino: Título I
-    articulos_destino:
-    - Art. 52
-    - Art. 149
-    - Art. 27
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título VI
-    capitulo_origen: Capítulo Único
-    articulos_origen:
-    - Art. 97
-    titulo_destino: Título I
-    articulos_destino:
-    - Art. 52
-    - Art. 149
-    - Art. 27
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título VI
-    capitulo_origen: Capítulo Único
-    articulos_origen:
-    - Art. 97
-    titulo_destino: Título I
-    articulos_destino:
-    - Art. 52
-    - Art. 149
-    - Art. 27
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título VI
-    capitulo_origen: Capítulo Único
-    articulos_origen:
-    - Art. 97
-    titulo_destino: Título I
-    articulos_destino:
-    - Art. 52
-    - Art. 149
-    - Art. 27
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título VI
-    capitulo_origen: Capítulo Único
-    articulos_origen:
-    - Art. 97
-    titulo_destino: Título I
-    articulos_destino:
-    - Art. 52
-    - Art. 149
-    - Art. 27
   deroga:
-  - norma_id: norm-and-d-19-2007
-    articulos_origen:
-    - D. Derogatoria única. Derogación normativa.
   - norma_id: norm-and-d19-2007
     articulos_origen:
     - D. Derogatoria única. Derogación normativa.
@@ -357,74 +134,6 @@ relaciones:
     articulos_destino:
     - Art. 9
     - Art. 149
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final tercera. Reproducción de la normativa.
-    articulos_destino:
-    - Art. 9
-    - Art. 149
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo III. Normas de convivencia.
-    seccion_origen: Sección 4. ª Procedimiento para la imposición
-    articulos_origen:
-    - Art. 41
-    articulos_destino:
-    - Art. 37
-    - Art. 127
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo III. Normas de convivencia.
-    seccion_origen: Sección 4. ª Procedimiento para la imposición
-    articulos_origen:
-    - Art. 41
-    articulos_destino:
-    - Art. 37
-    - Art. 127
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo III. Normas de convivencia.
-    seccion_origen: Sección 4. ª Procedimiento para la imposición
-    articulos_origen:
-    - Art. 41
-    articulos_destino:
-    - Art. 37
-    - Art. 127
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo IV. Órganos colegiados de gobierno.
-    seccion_origen: Sección 1. ª El Consejo Escolar
-    articulos_origen:
-    - Art. 51
-    articulos_destino:
-    - Art. 68
-    - Art. 27
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo IV. Órganos colegiados de gobierno.
-    seccion_origen: Sección 1. ª El Consejo Escolar
-    articulos_origen:
-    - Art. 51
-    articulos_destino:
-    - Art. 68
-    - Art. 27
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo IV. Órganos colegiados de gobierno.
-    seccion_origen: Sección 1. ª El Consejo Escolar
-    articulos_origen:
-    - Art. 51
-    articulos_destino:
-    - Art. 68
-    - Art. 27
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo IV. Órganos colegiados de gobierno.
-    seccion_origen: Sección 1. ª El Consejo Escolar
-    articulos_origen:
-    - Art. 56
-    articulos_destino:
-    - Art. 53
   - norma_id: norm-es-l-39-2015
   - norma_id: norm-es-l-40-2015
   - norma_id: norm-and-l17-2007
@@ -436,12 +145,16 @@ fundamentos_derecho:
 - norma_id: norm-and-d-329-2010
 - norma_id: norm-and-d-71-2009
 - norma_id: norm-and-d25-2007-prevencion-riesgos-laborales-salud-trabajo-centros-docentes-andalucia
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-8-1985
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+categoria: 04_organizacion_escolar_y_funcionamiento
+fecha_promulgacion: '2010-07-16'
+comunidad_autonoma: Andalucía
+fuente_pdf_oficial: http://www.juntadeandalucia.es/boja/2010/139/3
 ---
+
 # Decreto 328/2010, de 13 de julio, por el que se aprueba el Reglamento Orgánico de las escuelas infantiles de segundo grado, de los colegios de educación primaria, de los colegios de educación infantil y primaria, y de los centros públicos específicos de educación especial.
 
 ## Preámbulo
@@ -483,7 +196,7 @@ nuestros centros, tienen hoy. Idéntica consideración hay que
 hacer de los centros públicos específicos de educación espe-
 cial a los que también resulta de aplicación el Reglamento que 
 se aprueba por el presente Decreto.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, 
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, 
 ha introducido importantes novedades en la organización, fun-
 cionamiento y gobierno de los colegios de educación infantil y 
 primaria, profundizando en los conceptos de participación de 
@@ -1284,7 +997,7 @@ primaria y de educación especial que se estimen necesarias
 para la atención de poblaciones con especiales características 
 sociodemográficas o escolares.
 3. De conformidad con lo establecido en el artículo 107.5 
-de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, la persona titular 
+de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, la persona titular 
 de la Consejería competente en materia de educación podrá 
 autorizar la agrupación de las unidades creadas, con arreglo a 
 lo dispuesto en el apartado anterior, de forma que entre ellas 
@@ -1322,7 +1035,7 @@ de educación primaria, los colegios de educación infantil y
 primaria y los centros públicos específicos de educación es-
 pecial contarán con autonomía pedagógica, de organización 
 y de gestión para poder llevar a cabo modelos de funciona-
-miento propios, en el marco de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 
+miento propios, en el marco de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 
 3 de mayo, de la [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de diciembre, en los 
 términos recogidos en este Reglamento y en las normas que 
 lo desarrollen.
@@ -1391,7 +1104,7 @@ tural, hacen del centro un elemento dinamizador de la zona
 donde está ubicado.
 2. El proyecto educativo definirá los objetivos particulares 
 que el centro se propone alcanzar, partiendo de su realidad y 
-tomando como referencia la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de 
+tomando como referencia la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de 
 mayo, y la [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de diciembre, acerca de los 
 principios que orientan cada una de las etapas educativas que 
 se imparten en el mismo y las correspondientes prescripcio-
@@ -2077,7 +1790,7 @@ director o directora en relación con las conductas del de los
 alumnos y alumnas a que se refiere el artículo 36, podrán ser 
 revisadas por el Consejo Escolar a instancia de los padres, ma-
 dres o representantes legales del alumnado, de acuerdo con 
-lo establecido en el artículo 127 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), 
+lo establecido en el artículo 127 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), 
 de 3 de mayo, de Educación. A tales efectos, el director o di-
 rectora convocará una sesión extraordinaria del Consejo Esco-
 lar en el plazo máximo de dos días lectivos, contados desde 
@@ -2321,7 +2034,7 @@ tificación de la cuenta de gestión.
 c) Conocer las candidaturas a la dirección y los proyectos 
 de dirección presentados por las personas candidatas.
 d) Participar en la selección del director o directora del 
-centro en los términos que establece la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), 
+centro en los términos que establece la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), 
 de 3 de mayo. Ser informado del nombramiento y cese de 
 los demás miembros del equipo directivo. En su caso, previo 
 acuerdo de sus miembros, adoptado por mayoría de dos ter-
@@ -2332,7 +2045,7 @@ Sevilla, 16 de julio 2010
 cios, proponer la revocación del nombramiento del director o 
 directora.
 e) Decidir sobre la admisión del alumnado con sujeción 
-a lo establecido en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, y 
+a lo establecido en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, y 
 disposiciones que la desarrollen.
 f) Realizar el seguimiento de los compromisos educati-
 vos y de convivencia suscritos en el centro, para garantizar su 
@@ -2784,7 +2497,7 @@ ción, de la innovación y de la investigación pedagógica y en la
 formación del profesorado del centro.
 f) Elegir sus representantes en el Consejo Escolar del cen-
 tro y participar en la selección del director o directora en los 
-términos establecidos en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de 
+términos establecidos en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de 
 mayo, y demás normativa de aplicación.
 g) Conocer las candidaturas a la dirección y los proyectos 
 de dirección presentados por las personas candidatas.
@@ -3036,7 +2749,7 @@ La selección, nombramiento y cese de la dirección de las
 escuelas infantiles de segundo ciclo, de los colegios de educa-
 ción primaria, de los colegios de educación infantil y primaria 
 y de los centros específicos de educación especial se reali-
-zará según lo establecido en La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de 
+zará según lo establecido en La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de 
 mayo, y en las disposiciones que la desarrollan.
 Artículo 73. Competencias de la jefatura de estudios. 
 Son competencias de la jefatura de estudios: 
@@ -3693,3 +3406,45 @@ de 21 de diciembre, señala que los precios públicos y derechos
 los fijará la Comunidad Autónoma, dentro de los límites que 
 establezca la Conferencia General de Política Universitaria y es-
 tarán relacionados con los costes de prestación del servicio.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Cita**: [Decreto 327/2010, de 13 de julio, por el que se aprueba el Reglamento Orgánico de los I...](./D327_2010_reglamento_organico_institutos_educacion_secundaria_andalucia.md)
+- **Cita**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- **Cita**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Concordancia**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Concordancia**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Concordancia**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Desarrolla**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Deroga**: [Decreto 19/2007, de 23 de enero, por el que se adoptan medidas para la promoción de la ...](../07_convivencia_bienestar_y_protocolos/D19_2007_promocion_cultura_paz_mejora_convivencia_centros_andalucia.md)
+- **Deroga**: [**D85_1999 Derechos y Deberes Alumnado Andalucía**](../07_convivencia_bienestar_y_protocolos/D85_1999_derechos_deberes_alumnado_andalucia.md)
+- **Deroga**: [Decreto 327/2010, de 13 de julio, por el que se aprueba el Reglamento Orgánico de los I...](./D327_2010_reglamento_organico_institutos_educacion_secundaria_andalucia.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Fundamentado en**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+
+### Fundamentos de Derecho
+- [Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía.](../01_marco_normativo_general_y_organico/L12_2007_promocion_igualdad_genero_andalucia.md)
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md)
+- [**D329_2010 ROC Centros Educacion Especial Andalucia**](../02_gestion_y_administracion_centros/D329_2010_reglamento_organico_centros_especificos_educacion_especial_andalucia.md)
+- [**D71_2009 Censo de Entidades Colaboradoras de la Ensenanza Andalucia**](../02_gestion_y_administracion_centros/D71_2009_regula_censo_entidades_colaboradoras_ensenanza_andalucia.md)
+- [Decreto 25/2007, de 6 de febrero, por el que se establecen medidas para el fomento, la ...](./D25_2007_prevencion_riesgos_laborales_salud_trabajo_centros_docentes_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

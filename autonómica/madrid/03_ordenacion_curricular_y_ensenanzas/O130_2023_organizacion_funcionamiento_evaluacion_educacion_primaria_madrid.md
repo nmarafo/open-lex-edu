@@ -35,14 +35,12 @@ relaciones:
   desarrolla:
   - norma_id: norm-es-lo-2-2006
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-d-52-2021
 - norma_id: norm-mad-l12-1999-creacion-consejo-escolar-comunidad-madrid
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-mad-d-61-2022
-- norma_id: norm-mad-d-126-2014
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2014-2222
@@ -60,7 +58,7 @@ ORDEN 130/2023, de 23 de enero, de la Vicepresidencia, Consejería de Educa-
 ción y Universidades, por la que se regulan aspectos de organización y funcio-
 namiento, evaluación y autonomía pedagógica en la etapa de Educación Prima-
 ria en la Comunidad de Madrid.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, define la Educación Primaria
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, define la Educación Primaria
 como una etapa educativa que comprende seis cursos académicos que se cursarán ordinaria-
 mente entre los seis y los doce años de edad. En su artículo 18.1 establece que esta etapa com-
 prende tres ciclos de dos años académicos cada uno y dispone una organización en áreas de
@@ -156,7 +154,7 @@ démicos cada uno.
 La intervención educativa en esta etapa buscará desarrollar y asentar las bases que
 contribuyan a una adecuada adquisición de las competencias, según lo dispuesto en el
 
-## Anexo I. del [Decreto 61/2022](./D61_2022_ordenacion_curriculo_educacion_primaria_madrid.md), de 13 de julio, del Consejo de Gobierno, por el que se esta-
+## Anexo I. del Decreto 61/2022, de 13 de julio, del Consejo de Gobierno, por el que se esta-
 
 blece para la Comunidad de Madrid la ordenación y el currículo de la etapa de Educación
 Primaria.
@@ -1138,7 +1136,7 @@ presente orden.
 Sin perjuicio de lo dispuesto en el apartado anterior, los centros podrán modificar
 el horario lectivo de las áreas, siempre que se respete el horario mínimo establecido en el
 
-## Anexo IV. del [Decreto 61/2022](./D61_2022_ordenacion_curriculo_educacion_primaria_madrid.md), de 13 de julio, y el horario mínimo semanal establecido en
+## Anexo IV. del Decreto 61/2022, de 13 de julio, y el horario mínimo semanal establecido en
 
 el artículo 7.4 de la presente orden. La citada modificación horaria requerirá autorización
 de la dirección general competente en materia de ordenación académica de Educación Pri-
@@ -1154,7 +1152,7 @@ Corresponde a los centros docentes, en virtud de su autonomía pedagógica, deci
 los materiales educativos y, en su caso, los libros de texto que hayan de utilizarse en el pro-
 ceso de enseñanza y aprendizaje. En todo caso, esa decisión estará sujeta al hecho de que se
 adapten al currículo normativamente dispuesto en el [Decreto 61/2022](./D61_2022_ordenacion_curriculo_educacion_primaria_madrid.md), de 13 de julio, de
-acuerdo con lo establecido en la disposición adicional cuarta de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md),
+acuerdo con lo establecido en la disposición adicional cuarta de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
 de 3 de mayo.
 5.
 No podrá acordarse la sustitución de libros de texto en un curso escolar determi-
@@ -1286,7 +1284,7 @@ y tratamiento de datos personales del alumnado
 La obtención y tratamiento de los datos personales del alumnado y, en particular, los
 contenidos en los documentos oficiales de evaluación, su cesión de unos centros a otros y
 la adopción de medidas que garanticen la seguridad y confidencialidad de dichos datos, es-
-tará a lo dispuesto en la disposición adicional vigesimotercera de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md),
+tará a lo dispuesto en la disposición adicional vigesimotercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
 de 3 de mayo, así como en la Ley 3/2018, de 5 de diciembre, de Protección de Datos Per-
 sonales y garantía de los derechos digitales y disposiciones normativas que se dicten en su
 desarrollo.
@@ -4125,10 +4123,10 @@ Y UNIVERSIDADES
 Diligencia para el cierre del Expediente Académico y del Historial Académico de Educación Primaria
 
 Diligencia por la que se hace constar que el presente Expediente Académico/Historial Académico (según
-proceda), abierto en el marco del Real [Decreto 126/2014](../05_alumnado_y_servicios_escolares/D126_2014_precios_publicos_servicios_comedor_escuelas_infantiles_madrid.md), de 28 de febrero (BOE del 1 de marzo de 2014), del
+proceda), abierto en el marco del [Real Decreto 126/2014](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD126_2014_establece_curriculo_basico_educacion_primaria.md), de 28 de febrero (BOE del 1 de marzo de 2014), del
 Decreto 89/2014, de 24 de julio (BOCM de 25 de julio de 2014) y de la Orden 3622/2014, de 3 de diciembre (BOCM
 de 10 de diciembre de 2014) QUEDA CERRADO por la entrada en vigor de la nueva ordenación académica de
-acuerdo con la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de
+acuerdo con la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de
 mayo, de Educación (BOE del 30 de diciembre de 2020) y su normativa de desarrollo.
 
 ____ de___________________ de 20 ____
@@ -4136,3 +4134,27 @@ VºBº El/la Director/a
 El/la secretario/a
 
 (03/1.176/23)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**D29_2013 Libertad Eleccion Centro Escolar Madrid**](../05_alumnado_y_servicios_escolares/D29_2013_libertad_eleccion_centro_escolar_madrid.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D52_2021 Procedimiento Elaboracion Disposiciones Normativas en Madrid**](../01_marco_normativo_general_y_organico/D52_2021_procedimiento_elaboracion_disposiciones_normativas_madrid.md)
+- [**Ley De Creacion Del Consejo Escolar De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L12_1999_creacion_consejo_escolar_comunidad_madrid.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [**D61_2022 Ordenacion y Curriculo Educacion Primaria Madrid**](./D61_2022_ordenacion_curriculo_educacion_primaria_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2014-2222**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD126_2014_establece_curriculo_basico_educacion_primaria.md)
+- [**RD157_2022 Ensenanzas Minimas de Educacion Primaria**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

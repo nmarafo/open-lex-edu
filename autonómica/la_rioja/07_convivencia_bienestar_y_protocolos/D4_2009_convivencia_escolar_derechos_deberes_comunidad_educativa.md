@@ -13,7 +13,7 @@ fecha_disposicion: '2009-01-23'
 fecha_publicacion: '2009-01-28'
 boletin: BOR
 numero_boletin: '13'
-estado: Vigente
+estado: Derogada
 redaccion: consolidada
 fuente_oficial: https://noticias.juridicas.com/base_datos/CCAA/lr-d4-2009.html
 clasificacion:
@@ -29,7 +29,13 @@ relaciones:
   - norma_id: norm-es-lo-2-2006
   fundamentado_en:
   - norma_id: norm-rio-l-2-2011
+  derogada_por:
+  - norm-rio-d39-2025
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
 ---
+
+# Decreto 4/2009, de 23 de enero, por el que se regula la convivencia escolar y los derechos y deberes de la comunidad educativa en la Comunidad Autónoma de La Rioja.
 
 ## Preámbulo
 
@@ -43,7 +49,7 @@ Téngase en cuenta que el presente Decreto queda derogado parcialmente, permanec
 
 El conocido informe de la U.N.E.S.C.O. «La educación encierra un tesoro», también llamado Informe Delors, señala como los cuatro pilares fundamentales de la educación: «aprender a hacer, a conocer, a vivir juntos y a ser». Por ello, la educación se concibe como un proceso dialéctico de construcción del propio individuo inserto en un entorno social con el que interactúa de modo permanente. Por ello, educar en el siglo XXI debe interpretarse desde esta misma perspectiva, considerando todas las vertientes de la persona, así como la sociedad en la que vive y en la que debe participar de modo activo y responsable. En este sentido, educar para convivir en contextos multiculturales y cambiantes se convierte en objetivo básico de los sistemas educativos.
 
-El artículo uno de la Ley Orgánica 2/2006, de 3 de mayo, de Educación , establece que el sistema educativo español se configura por los valores de la Constitución Española y se asienta en el respeto a los derechos y libertades reconocidos en ella. Asimismo, se inspira -entre otros- en los principios de esfuerzo individual del alumno, de esfuerzo compartido por alumnado, familias, profesores, y centros, de respeto a la igualdad de oportunidades y de fomento de la igualdad efectiva de hombres y mujeres. Paralelamente, señala la importancia de la prevención de conflictos, su resolución pacífica y el fomento de la no violencia en todos los ámbitos de la vida personal, familiar y social.
+El artículo uno de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación , establece que el sistema educativo español se configura por los valores de la Constitución Española y se asienta en el respeto a los derechos y libertades reconocidos en ella. Asimismo, se inspira -entre otros- en los principios de esfuerzo individual del alumno, de esfuerzo compartido por alumnado, familias, profesores, y centros, de respeto a la igualdad de oportunidades y de fomento de la igualdad efectiva de hombres y mujeres. Paralelamente, señala la importancia de la prevención de conflictos, su resolución pacífica y el fomento de la no violencia en todos los ámbitos de la vida personal, familiar y social.
 
 Asimismo la citada Ley, determina que la mejor vía para dar una respuesta adecuada a las necesidades educativas, sea la contextualización de lo dispuesto en las diferentes normativas a través de los propios proyectos de los centros, recogiendo expresamente el papel y el valor del Plan de Convivencia, en el marco del Proyecto Educativo de Centro.
 
@@ -69,9 +75,9 @@ También, en este Decreto se dedican también algunos apartados referidos al pro
 
 El presente Decreto proporciona un marco equilibrado de convivencia para garantizar el ejercicio de los derechos de los profesores, alumnos y familias, así como para promover el cumplimiento de sus respectivas obligaciones. Igualmente se refuerza el carácter educativo que deben tener todos los procesos y las acciones que se emprendan para prevenir, corregir o sancionar las actuaciones inadecuadas o irrespetuosas con los derechos de otros miembros de la comunidad escolar.
 
-Paralelamente y con el fin de adecuar estos principios a cada una de las realidades de los centros educativos, individualmente considerados, se considera clave la contextualización de lo dispuesto en este Decreto mediante el ejercicio de la autonomía de los centros, principio consagrado por la Ley Orgánica 2/2006, de 3 de mayo de Educación. Por ello, tanto su Proyecto Educativo, que contemplará el Plan de Convivencia, como su Reglamento de Organización y Funcionamiento, permitirán precisar y concretar la mayoría de las cuestiones procedimentales que se realicen en desarrollo de lo dispuesto en este Decreto.
+Paralelamente y con el fin de adecuar estos principios a cada una de las realidades de los centros educativos, individualmente considerados, se considera clave la contextualización de lo dispuesto en este Decreto mediante el ejercicio de la autonomía de los centros, principio consagrado por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo de Educación. Por ello, tanto su Proyecto Educativo, que contemplará el Plan de Convivencia, como su Reglamento de Organización y Funcionamiento, permitirán precisar y concretar la mayoría de las cuestiones procedimentales que se realicen en desarrollo de lo dispuesto en este Decreto.
 
-Finalmente, el Decreto, en desarrollo de lo establecido en el Capítulo XI de la Ley 5/2008, de 23 de diciembre, de Medidas Fiscales y Administrativas para el año 2009 , procede a tipificar las conductas que afectan a la convivencia del centro, establecido las correspondientes sanciones y regulando el procedimiento sancionador, ultimando con ello, en lo que se refiere a este sector material, el marco general que permita a los centros elaborar sus proyectos educativos, tal como dispone el artículo 121.3 de la Ley Orgánica 2/2006, de 3 de mayo , de Educación.
+Finalmente, el Decreto, en desarrollo de lo establecido en el Capítulo XI de la Ley 5/2008, de 23 de diciembre, de Medidas Fiscales y Administrativas para el año 2009 , procede a tipificar las conductas que afectan a la convivencia del centro, establecido las correspondientes sanciones y regulando el procedimiento sancionador, ultimando con ello, en lo que se refiere a este sector material, el marco general que permita a los centros elaborar sus proyectos educativos, tal como dispone el artículo 121.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , de Educación.
 
 En su virtud, el Consejo de Gobierno, a propuesta del Consejero de Educación, Cultura y Deporte, conforme con el Consejo Consultivo de La Rioja y previa deliberación de sus miembros, en su reunión celebrada el día 23 de enero de 2009, acuerda aprobar el siguiente
 
@@ -517,7 +523,7 @@ Todo el procedimiento debe resolverse en el plazo máximo de 18 días lectivos, 
 
 De acuerdo con el
 
-artículo 127, letra f), de la Ley Orgánica 2/2006, de 3 de mayo
+artículo 127, letra f), de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , de Educación, cuando las medidas disciplinarias correspondan a conductas que perjudiquen gravemente la convivencia del centro, el Consejo Escolar, o por delegación- la Comisión de Convivencia, a instancia de los padres o tutores, podrá revisar la decisión adoptada y proponer al órgano competente las medidas oportunas.
 
@@ -670,3 +676,14 @@ Disposición Final Primera Desarrollo ...
 LE0000729908_20220604 Disposición Final Primera derogada conforme establece la disposición derogatoria única del D. 31/2022, de 1 de junio, por el que se regula la convivencia en los centros educativos sostenidos con fondos públicos en la Comunidad Autónoma de La Rioja («B.O.L.R.» 3 junio). Vigencia: 4 junio 2022
 
 Disposición Final Segunda Entrada en vigor El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial de La Rioja.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L2_2011 Autoridad Profesor Convivencia Centros Docentes**](../08_personal_docente/L2_2011_autoridad_profesor_convivencia_centros_docentes.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)

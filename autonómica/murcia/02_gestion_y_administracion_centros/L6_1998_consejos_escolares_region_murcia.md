@@ -25,10 +25,9 @@ tags:
 relaciones:
   desarrolla:
   - norma_id: norm-es-lo-2-2006
-  fundamentado_en:
-  - norma_id: norm-es-constitucion-1978
+fundamentos_derecho:
+- norma_id: norm-es-lo-8-1985
 ---
-
 ## Preámbulo
 
 Ley 6/1998, de 30 de noviembre, de Consejos Escolares de la Región de Murcia.
@@ -49,7 +48,7 @@ El apartado 5 del artículo 27 de la Constitución establece que los poderes pú
 
 En virtud del artículo 16 del Estatuto de Autonomía, reformado por la Ley Orgánica 4/1994, de 24 de marzo , a la Comunidad Autónoma de Murcia le corresponde la competencia de desarrollo legislativo y ejecución de la enseñanza en toda su extensión, niveles y grados, modalidades y especialidades, de acuerdo con el artículo 27 de la Constitución .
 
-Además, la Ley Orgánica 8/1985, de 3 de julio , reguladora del Derecho a la Educación, en su título II establece y regula la participación en la programación general de la enseñanza, determinando en su artículo 34 que en cada Comunidad Autónoma existirá un Consejo Escolar para su ámbito territorial, cuya composición y funciones serán reguladas por una Ley de su Asamblea que, a efectos de la programación de la enseñanza, garantizará en todo caso la adecuada participación de los sectores afectados.
+Además, la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio , reguladora del Derecho a la Educación, en su título II establece y regula la participación en la programación general de la enseñanza, determinando en su artículo 34 que en cada Comunidad Autónoma existirá un Consejo Escolar para su ámbito territorial, cuya composición y funciones serán reguladas por una Ley de su Asamblea que, a efectos de la programación de la enseñanza, garantizará en todo caso la adecuada participación de los sectores afectados.
 
 De los anteriores preceptos legales trae su causa la presente Ley, cuyo objetivo es la instrumentación de unos órganos colegiados a través de los cuales quede adecuadamente encauzada la necesaria participación de la sociedad en la programación general de la enseñanza en el ámbito de la Comunidad Autónoma de la Región de Murcia.
 
@@ -360,3 +359,14 @@ La presente Ley entrará en vigor al día siguiente de su publicación en el «B
 Por tanto, ordeno a todos los ciudadanos a los que sea de aplicación esta Ley que la cumplan y a los Tribunales y Autoridades que correspondan que la hagan cumplir.
 
 Murcia, 30 de noviembre de 1998.–El Presidente, Ramón Luis Valcárcel Siso.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+

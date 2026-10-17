@@ -52,22 +52,6 @@ relaciones:
     - Art. 6 bis
     - Art. 102
     - Art. 111 bis
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 133
-    - Art. 106
-    - Art. 149
-    - Art. 6 bis
-    - Art. 102
-    - Art. 111 bis
-  - norma_id: norm-es-lo-3-2020
-    articulos_destino:
-    - Art. 133
-    - Art. 106
-    - Art. 149
-    - Art. 6 bis
-    - Art. 102
-    - Art. 111 bis
   - norma_id: norm-can-lo-1-2018
     articulos_destino:
     - Art. 133
@@ -121,16 +105,6 @@ relaciones:
     - D. Derogatoria única
     - D. Final única
   - norma_id: norm-es-l-39-2015
-    capitulo_destino: Capítulo I
-    seccion_destino: Sección 1.ª
-    articulos_destino:
-    - Art. 129
-    - Art. 66
-    - Art. 80
-    disposiciones_destino:
-    - D. Derogatoria única
-    - D. Final única
-  - norma_id: norm-es-c-1978
     capitulo_destino: Capítulo I
     seccion_destino: Sección 1.ª
     articulos_destino:
@@ -201,36 +175,6 @@ relaciones:
     - Art. 58
     - Art. 1
     - Art. 2
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo II
-    articulos_origen:
-    - Art. 5
-    capitulo_destino: Capítulo II
-    seccion_destino: Sección 1.ª
-    articulos_destino:
-    - Art. 3
-    - Art. 4
-    - Art. 5
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo II
-    articulos_origen:
-    - Art. 5
-    capitulo_destino: Capítulo II
-    seccion_destino: Sección 1.ª
-    articulos_destino:
-    - Art. 3
-    - Art. 4
-    - Art. 5
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo II
-    articulos_origen:
-    - Art. 5
-    capitulo_destino: Capítulo II
-    seccion_destino: Sección 1.ª
-    articulos_destino:
-    - Art. 3
-    - Art. 4
-    - Art. 5
   - norma_id: norm-es-l-40-2015
     capitulo_origen: Capítulo II
     articulos_origen:
@@ -242,26 +186,12 @@ relaciones:
     - Art. 9
     - Art. 10
     - Art. 11
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo II
-    articulos_origen:
-    - Art. 11
-    titulo_destino: Título PRELIMINAR
-    capitulo_destino: Capítulo II
-    seccion_destino: Sección 2.ª
-    articulos_destino:
-    - Art. 9
-    - Art. 10
-    - Art. 11
 fundamentos_derecho:
-- norma_id: norm-and-dl2-2021-procedimientos-admision-alumnado-centros-docentes-andalucia
 - norma_id: norm-can-l-4-2023
 - norma_id: norm-can-l-6-2014
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-mad-l4-2023
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
@@ -331,7 +261,7 @@ en el artículo 149.1.18.ª de la Constitución, que incluye, en todo caso, la a
 normas de procedimiento administrativo que deriven de las particularidades del derecho 
 sustantivo de Canarias o de las especialidades de la organización de la Administración 
 Pública canaria.
-Asimismo, el apartado 3 del artículo 6 bis de la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, 
+Asimismo, el apartado 3 del artículo 6 bis de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, 
 de Educación (LOE), tras la modificación introducida por la Ley Orgánica 3/2020, de 
 29 de diciembre (LOMLOE), establece que “Corresponde a las comunidades autónomas 
 el ejercicio de sus competencias estatutarias en materia de educación y el desarrollo de las 
@@ -457,7 +387,7 @@ Justicia y Seguridad.
 Conforme a lo dispuesto en la [Ley 1/2010](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md), de 26 de febrero, Canaria de Igualdad entre 
 Mujeres y Hombres, se realiza una evaluación previa del impacto de género para garantizar 
 la integración del principio de igualdad entre mujeres y hombres garantizando un desarrollo 
-profesional no sesgado por el género. Además, en cumplimiento de la [Ley 2/2021](../../andalucía/05_alumnado_y_servicios_escolares/DL2_2021_procedimientos_admision_alumnado_centros_docentes_andalucia.md), de 7 de 
+profesional no sesgado por el género. Además, en cumplimiento de la [Ley 2/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/L2_2021_igualdad_social_no_discriminacion_razon_identidad.md), de 7 de 
 junio, de igualdad social y no discriminación por razón de identidad de genero, expresión 
 de género y características sexuales, se realiza una evaluación del impacto sobre identidad 
 y expresión de género y de diversidad sexual, concluyéndose en ambos que, del contenido 
@@ -482,7 +412,7 @@ establecidos en el Acuerdo de 23 de junio de 2022 de la Conferencia Sectorial 
 sobre la certificación, acreditación y reconocimiento de la competencia digital docente.
 ### Artículo 2.- Ámbito de aplicación.
 La regulación contenida en este Decreto será de aplicación al personal docente no 
-universitario de enseñanzas reguladas por la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3  de mayo, de 
+universitario de enseñanzas reguladas por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3  de mayo, de 
 Educación, o normativa legal que la sustituya, en el ámbito de la Comunidad Autónoma de 
 Canarias.
 
@@ -512,7 +442,7 @@ profesorado convocará los distintos procedimientos de acreditación, atendiendo
 establecido en los siguientes artículos.
 ### Artículo 5.- Requisitos de participación.
 1. Podrá participar en los procedimientos regulados por el presente Decreto el personal 
-docente no universitario de enseñanzas reguladas por la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de 
+docente no universitario de enseñanzas reguladas por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de 
 mayo, de Educación, o normativa legal que la sustituya, en el ámbito de la Comunidad 
 Autónoma de Canarias.
 2. En aquellos procedimientos que convoquen los niveles A1 y A2 de competencia 
@@ -978,27 +908,34 @@ id=BOE-A-2022-8042
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md) (Art. 83, Art. 33, Art. 24, Art. 40, Art. 64, Art. 65, D. Derogatoria única, D. Final única)
-- **Desarrolla**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md) (Art. 83, Art. 33, Art. 24, Art. 40, Art. 64, Art. 65, D. Derogatoria única, D. Final única)
-- **Desarrolla**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md) (Art. 83, Art. 33, Art. 24, Art. 40, Art. 64, Art. 65, D. Derogatoria única, D. Final única)
-- **Desarrolla**: [**L4_2023 Ley del Gobierno de Canarias**](../01_marco_normativo_general_y_organico/L4_2023_presidencia_gobierno_canarias.md) (Capítulo I, Sección 1.ª, Art. 129, Art. 66, Art. 80, D. Derogatoria única, D. Final única)
-- **Desarrolla**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Capítulo I, Sección 1.ª, Art. 129, Art. 66, Art. 80, D. Derogatoria única, D. Final única)
-- **Desarrolla**: `norm-es-c-1978` (Capítulo I, Sección 1.ª, Art. 129, Art. 66, Art. 80, D. Derogatoria única, D. Final única)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 133, Art. 106, Art. 149, Art. 6 bis, Art. 102, Art. 111 bis)
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 133, Art. 106, Art. 149, Art. 6 bis, Art. 102, Art. 111 bis)
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 133, Art. 106, Art. 149, Art. 6 bis, Art. 102, Art. 111 bis)
-- **Modifica**: `norm-es-c-1978` (Art. 133, Art. 106, Art. 149, Art. 6 bis, Art. 102, Art. 111 bis)
-- **Modifica**: `norm-es-lo-3-2020` (Art. 133, Art. 106, Art. 149, Art. 6 bis, Art. 102, Art. 111 bis)
-- **Modifica**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md) (Art. 133, Art. 106, Art. 149, Art. 6 bis, Art. 102, Art. 111 bis)
-- **Fundamentado en**: [**L4_2023 Ley del Gobierno de Canarias**](../01_marco_normativo_general_y_organico/L4_2023_presidencia_gobierno_canarias.md) (Capítulo I, Art. 28, Art. 58, Art. 1, Art. 2) desde *(Capítulo I, Art. 2)*
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Capítulo I, Art. 28, Art. 58, Art. 1, Art. 2) desde *(Capítulo I, Art. 2)*
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Capítulo I, Art. 28, Art. 58, Art. 1, Art. 2) desde *(Capítulo I, Art. 2)*
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Capítulo I, Art. 28, Art. 58, Art. 1, Art. 2) desde *(Capítulo I, Art. 2)*
-- **Fundamentado en**: [**BOE-A-2010-4518**](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md) (Capítulo I, Art. 28, Art. 58, Art. 1, Art. 2) desde *(Capítulo I, Art. 2)*
-- **Fundamentado en**: [**BOE-A-2021-11382**](../../../estatal/07_convivencia_bienestar_y_protocolos/L2_2021_igualdad_social_no_discriminacion_razon_identidad.md) (Capítulo I, Art. 28, Art. 58, Art. 1, Art. 2) desde *(Capítulo I, Art. 2)*
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Capítulo II, Sección 1.ª, Art. 3, Art. 4, Art. 5) desde *(Capítulo II, Art. 5)*
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Capítulo II, Sección 1.ª, Art. 3, Art. 4, Art. 5) desde *(Capítulo II, Art. 5)*
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Capítulo II, Sección 1.ª, Art. 3, Art. 4, Art. 5) desde *(Capítulo II, Art. 5)*
-- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Título PRELIMINAR, Capítulo II, Sección 2.ª, Art. 9, Art. 10, Art. 11) desde *(Capítulo II, Art. 11)*
-- **Fundamentado en**: `norm-es-c-1978` (Título PRELIMINAR, Capítulo II, Sección 2.ª, Art. 9, Art. 10, Art. 11) desde *(Capítulo II, Art. 11)*
+### Relaciones Directas
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Modifica**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- **Desarrolla**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Desarrolla**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- **Desarrolla**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- **Desarrolla**: [**L4_2023 Ley del Gobierno de Canarias**](../01_marco_normativo_general_y_organico/L4_2023_presidencia_gobierno_canarias.md)
+- **Desarrolla**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Fundamentado en**: [**L4_2023 Ley del Gobierno de Canarias**](../01_marco_normativo_general_y_organico/L4_2023_presidencia_gobierno_canarias.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Fundamentado en**: [**BOE-A-2010-4518**](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
+- **Fundamentado en**: [**BOE-A-2021-11382**](../../../estatal/07_convivencia_bienestar_y_protocolos/L2_2021_igualdad_social_no_discriminacion_razon_identidad.md)
+- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+
+### Fundamentos de Derecho
+- [**L4_2023 Ley del Gobierno de Canarias**](../01_marco_normativo_general_y_organico/L4_2023_presidencia_gobierno_canarias.md)
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**BOE-A-2010-4518**](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
+- [**BOE-A-2021-11382**](../../../estatal/07_convivencia_bienestar_y_protocolos/L2_2021_igualdad_social_no_discriminacion_razon_identidad.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+

@@ -31,31 +31,11 @@ relaciones:
   modifica:
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
-  - norma_id: norm-es-c-1978
-    disposiciones_destino:
-    - D. Derogatoria única
   - norma_id: norm-es-1984-17387
     titulo_origen: Título VII
     capitulo_origen: Capítulo II. Inspección educativa.
     articulos_origen:
     - Art. 152
-  - norma_id: norm-es-1984-17387
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Adicional decimotercera. Desempeño de la función inspectora por funcionarios
-      no pertenecientes al cuerpo de inspectores de educación.
-  - norma_id: norm-es-1984-17387
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Transitoria segunda. Jubilación voluntaria anticipada.
-    articulos_destino:
-    - Art. 29
-  - norma_id: norm-es-1984-17387
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Transitoria segunda. Jubilación voluntaria anticipada.
-    disposiciones_destino:
-    - D. Adicional decimoquinta
   - norma_id: norm-es-lo-8-1985
     titulo_origen: Título VIII
     articulos_origen:
@@ -63,58 +43,18 @@ relaciones:
       de 3 de julio, reguladora del Derecho a la Educación.
     disposiciones_destino:
     - D. Final primera
-  - norma_id: norm-es-lo-8-1985
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Final primera. Modificación de la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md),
-      de 3 de julio, reguladora del Derecho a la Educación.
-    articulos_destino:
-    - Art. 4
-  - norma_id: norm-es-lo-8-1985
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Final primera. Modificación de la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md),
-      de 3 de julio, reguladora del Derecho a la Educación.
-    articulos_destino:
-    - Art. 5
-  - norma_id: norm-es-lo-8-1985
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Final primera. Modificación de la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md),
-      de 3 de julio, reguladora del Derecho a la Educación.
-    articulos_destino:
-    - Art. 6
-  - norma_id: norm-es-1984-17387
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Final segunda. Modificación de la [Ley 30/1984](./L30_1984_medidas_reforma_funcion_publica.md),
-      de 2 de agosto, de Medidas para la Reforma de la Función Pública.
-    disposiciones_destino:
-    - D. Final segunda
   - norma_id: norm-es-1987-15278
     titulo_origen: Título VIII
     articulos_origen:
     - D. Final cuarta. Autonomía de gestión económica de los centros docentes públicos
       no universitarios.
   desarrolla:
-  - norma_id: norm-es-c-1978
   - norma_id: norm-es-lo-8-1985
     titulo_origen: Título V
     capitulo_origen: Capítulo I. Participación en el funcionamiento y el gobierno
       de los centros.
     articulos_origen:
     - Art. 118
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título VII
-    capitulo_origen: Capítulo I. Alta Inspección artículo 149 Ámbito. Corresponde
-      al Estado la alta inspección educativa, para garantizar el cumplimento de las
-      facultades que le están atribuidas en materia de enseñanza y la observancia
-      de los principios y normas constitucionales aplicables y demás normas básicas
-      que desarrollan el artículo 27 de la Constitución.
-    capitulo_destino: Capítulo I
-    articulos_destino:
-    - Art. 149
-    - Art. 27
   - norma_id: norm-es-1984-17387
     titulo_origen: Título VIII
     articulos_origen:
@@ -123,34 +63,13 @@ relaciones:
     titulo_origen: Título VIII
     articulos_origen:
     - D. Adicional decimoquinta. Municipios, corporaciones o entidades locales.
-  - norma_id: norm-es-lo-8-1985
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Final sexta. Desarrollo de la presente Ley.
-    disposiciones_destino:
-    - D. Adicional primera
   - norma_id: norm-es-lo-8-2021
     titulo_origen: Título VIII
     articulos_origen:
     - D. Final octava. Entrada en vigor.
   cita:
-  - norma_id: norm-es-c-1978
   - norma_id: norm-es-lo-8-1985
   - norma_id: norm-es-lo-1-2004
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título Preliminar
-    capitulo_origen: Capítulo I. Principios y fines de la educación artículo 1 Principios.
-      El sistema educativo español, configurado de acuerdo con los valores de la Constitución
-      y asentado en el respeto a los derechos y libertades reconocidos en ella, se
-      inspira en los siguientes principios:.
-    capitulo_destino: Capítulo I
-    articulos_destino:
-    - Art. 1
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título I
-    capitulo_origen: Capítulo IV
-    articulos_origen:
-    - Art. 33
   - norma_id: norm-es-2002-12018
     titulo_origen: Título I
     capitulo_origen: Capítulo V. Formación profesional.
@@ -165,152 +84,11 @@ relaciones:
     - Art. 96
     articulos_destino:
     - Art. 9
-  - norma_id: norm-es-2000-544
-    titulo_origen: Título III
-    capitulo_origen: Capítulo II. Profesorado de las distintas enseñanzas.
-    articulos_origen:
-    - Art. 97
-    articulos_destino:
-    - Art. 9
-  - norma_id: norm-es-lo-1-2004
-    titulo_origen: Título III
-    capitulo_origen: Capítulo III. Formación del profesorado.
-    articulos_origen:
-    - Art. 102
-  - norma_id: norm-es-lo-8-1985
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo I. Principios generales.
-    articulos_origen:
-    - Art. 107
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo III. Centros privados artículo 114 Denominación. Los
-      centros privados podrán adoptar cualquier denominación, excepto la que corresponde
-      a centros públicos o pueda inducir a confusión con ellos.
-    articulos_origen:
-    - Art. 115
-  - norma_id: norm-es-lo-8-1985
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo IV. Centros privados concertados.
-    articulos_origen:
-    - Art. 116
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo IV. Centros privados concertados.
-    articulos_origen:
-    - Art. 116
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título V
-    capitulo_origen: Capítulo I. Participación en el funcionamiento y el gobierno
-      de los centros.
-    articulos_origen:
-    - Art. 118
-  - norma_id: norm-es-lo-8-1985
-    titulo_origen: Título V
-    capitulo_origen: Capítulo II. Autonomía de los centros.
-    articulos_origen:
-    - Art. 121
-  - norma_id: norm-es-lo-1-2004
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Adicional cuarta. Libros de texto y demás materiales curriculares.
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Adicional cuarta. Libros de texto y demás materiales curriculares.
   - norma_id: norm-es-2001-7022
     titulo_origen: Título VIII
     articulos_origen:
     - D. Adicional séptima. Ordenación de la función pública docente y funciones de
       los cuerpos docentes.
-  - norma_id: norm-es-2002-12018
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Adicional octava. Cuerpos de catedráticos.
-    disposiciones_destino:
-    - D. Adicional primera
-  - norma_id: norm-es-lo-8-1985
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Adicional decimoquinta. Municipios, corporaciones o entidades locales.
-  - norma_id: norm-es-2001-7022
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Adicional decimoquinta. Municipios, corporaciones o entidades locales.
-  - norma_id: norm-es-2001-7022
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Transitoria primera. Maestros adscritos a los cursos primero y segundo de
-      la educación secundaria obligatoria.
-    disposiciones_destino:
-    - D. Transitoria octava
-  - norma_id: norm-es-2001-7022
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Transitoria decimoquinta. Maestros con plaza en los servicios de orientación
-      o de asesoramiento psicopedagógico.
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Final primera. Modificación de la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md),
-      de 3 de julio, reguladora del Derecho a la Educación.
-  - norma_id: norm-es-lo-8-1985
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Final primera. Modificación de la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md),
-      de 3 de julio, reguladora del Derecho a la Educación.
-    articulos_destino:
-    - Art. 7
-  - norma_id: norm-es-lo-8-1985
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Final primera. Modificación de la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md),
-      de 3 de julio, reguladora del Derecho a la Educación.
-    articulos_destino:
-    - Art. 8
-  - norma_id: norm-es-lo-8-1985
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Final primera. Modificación de la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md),
-      de 3 de julio, reguladora del Derecho a la Educación.
-    articulos_destino:
-    - Art. 25
-  - norma_id: norm-es-lo-8-1985
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Final primera. Modificación de la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md),
-      de 3 de julio, reguladora del Derecho a la Educación.
-    articulos_destino:
-    - Art. 31
-  - norma_id: norm-es-lo-8-1985
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Final primera. Modificación de la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md),
-      de 3 de julio, reguladora del Derecho a la Educación.
-    articulos_destino:
-    - Art. 56
-  - norma_id: norm-es-lo-8-1985
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Final primera. Modificación de la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md),
-      de 3 de julio, reguladora del Derecho a la Educación.
-    articulos_destino:
-    - Art. 57
-  - norma_id: norm-es-lo-8-1985
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Final primera. Modificación de la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md),
-      de 3 de julio, reguladora del Derecho a la Educación.
-    articulos_destino:
-    - Art. 62
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Final primera. Modificación de la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md),
-      de 3 de julio, reguladora del Derecho a la Educación.
-    articulos_destino:
-    - Art. 16
-    - Art. 20
   - norma_id: norm-es-1984-17387
     titulo_origen: Título VIII
     articulos_origen:
@@ -326,24 +104,11 @@ relaciones:
     - Art. 6
     disposiciones_destino:
     - D. Adicional primera
-  - norma_id: norm-es-lo-8-1985
-    titulo_origen: Título II
-    capitulo_origen: Capítulo III. Escolarización en centros públicos y privados concertados.
-    articulos_origen:
-    - Art. 88
-    articulos_destino:
-    - Art. 51
   - norma_id: norm-es-2002-12018
     titulo_origen: Título IV
     capitulo_origen: Capítulo I. Principios generales.
     articulos_origen:
     - Art. 107
-  - norma_id: norm-es-2002-12018
-    titulo_origen: Título V
-    capitulo_origen: Capítulo I. Participación en el funcionamiento y el gobierno
-      de los centros.
-    articulos_origen:
-    - Art. 118
   - norma_id: norm-es-2001-7022
     titulo_origen: Título VIII
     articulos_origen:
@@ -365,16 +130,6 @@ relaciones:
     - D. Transitoria octava. Formación pedagógica y didáctica.
     articulos_destino:
     - Art. 100
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título VIII
-    articulos_origen:
-    - D. Final quinta. Título competencial.
-    articulos_destino:
-    - Art. 149
-    - Art. 5
-    disposiciones_destino:
-    - D. Adicional decimoquinta
-    - D. Final cuarta
   - norma_id: norm-es-1984-17387
   - norma_id: norm-es-1987-15278
   - norma_id: norm-es-2000-544
@@ -395,31 +150,6 @@ relaciones:
   - norma_id: norm-es-rd-943-2003
   - norma_id: norm-es-rd-95-2022
   - norma_id: norm-es-2010-10321
-  - norma_id: norm-can-r-calendario-escolar-2025-2026
-  - norma_id: norm-mad-d29-2013
-  - norma_id: norm-and-o-18-6-2020
-  - norma_id: norm-mad-d-32-2019
-  - norma_id: norm-mad-d-23-2023
-  - norma_id: norm-mad-d-64-2022
-  - norma_id: norm-and-d147-2002
-  - norma_id: norm-mad-o-123-2015
-  - norma_id: norm-and-d-285-2023
-  - norma_id: norm-mad-d-149-2000
-  - norma_id: norm-mad-d-65-2022
-  - norma_id: norm-mad-d-43-2024
-  - norma_id: norm-mad-o-190-2023
-  - norma_id: norm-mad-d-126-2017
-  - norma_id: norm-mad-o-893-2022
-  - norma_id: norm-mad-o-1312-2021
-  - norma_id: norm-mad-d-43-2022
-  - norma_id: norm-mad-o-2808-2023
-  - norma_id: norm-mad-d-21-2025
-  - norma_id: norm-mad-o-1338-2023
-  - norma_id: norm-mad-l-2-2010
-  - norma_id: norm-mad-o-6116-2025
-  - norma_id: norm-mad-d-15-2016
-  - norma_id: norm-mad-o-1493-2015
-  - norma_id: norm-mad-o-1240-2013
   fundamento_de:
   - norma_id: norm-es-1889-4763
   - norma_id: norm-es-1971-1198
@@ -502,36 +232,9 @@ relaciones:
   - norma_id: norm-es-rd-443-2001
   - norma_id: norm-es-rd-659-2023
   - norma_id: norm-es-2010-10321
-  - norma_id: norm-can-r-calendario-escolar-2025-2026
-  - norma_id: norm-mad-d29-2013
-  - norma_id: norm-and-o-18-6-2020
-  - norma_id: norm-mad-d-32-2019
-  - norma_id: norm-mad-d-23-2023
-  - norma_id: norm-mad-d-64-2022
-  - norma_id: norm-and-d147-2002
-  - norma_id: norm-mad-o-123-2015
-  - norma_id: norm-and-d-285-2023
-  - norma_id: norm-mad-d-149-2000
-  - norma_id: norm-mad-d-65-2022
-  - norma_id: norm-mad-d-43-2024
-  - norma_id: norm-mad-o-190-2023
-  - norma_id: norm-mad-d-126-2017
-  - norma_id: norm-mad-o-893-2022
-  - norma_id: norm-mad-o-1312-2021
-  - norma_id: norm-mad-d-43-2022
-  - norma_id: norm-mad-o-2808-2023
-  - norma_id: norm-mad-d-21-2025
-  - norma_id: norm-mad-o-1338-2023
-  - norma_id: norm-mad-l-2-2010
-  - norma_id: norm-mad-o-6116-2025
-  - norma_id: norm-mad-d-15-2016
-  - norma_id: norm-mad-o-1493-2015
-  - norma_id: norm-mad-o-1240-2013
   fundamentos_derecho:
   - norma_id: norm-es-ce-1978
   articulos:
-  - norma_id: '1'
-  - norma_id: '6'
   - norma_id: norm-es-1984-17387
   - norma_id: norm-es-2000-544
   - norma_id: norm-es-1987-15278
@@ -541,7 +244,6 @@ relaciones:
   - norma_id: norm-es-2010-12201
   - norma_id: norm-es-lo-1-2004
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-1984-17387
 - norma_id: norm-es-2000-544
 - norma_id: norm-es-1987-15278
@@ -552,7 +254,7 @@ fundamentos_derecho:
 - norma_id: norm-es-2010-12201
 - norma_id: norm-es-lo-1-2004
 ---
-# [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación (Texto Consolidado con modificaciones de la LOMLOE 3/2020).
+# Ley Orgánica 2/2006, de 3 de mayo, de Educación (Texto Consolidado con modificaciones de la LOMLOE 3/2020).
 
 ## Preámbulo
 
@@ -1940,7 +1642,7 @@ Para impartir las enseñanzas de educación secundaria obligatoria y de bachille
 
 3. Excepcionalmente, para determinados módulos o materias, se podrá incorporar como profesores especialistas, atendiendo a su cualificación y a las necesidades del sistema educativo, a profesionales, no necesariamente titulados, que desarrollen su actividad en el ámbito laboral. Dicha incorporación se realizará en régimen laboral o administrativo, de acuerdo con la normativa que resulte de aplicación.
 
-4. Para las enseñanzas artísticas superiores, excepcionalmente, se podrá incorporar como profesores especialistas, atendiendo a su cualificación y a las necesidades del sistema educativo, a profesionales, no necesariamente titulados, de nacionalidad extranjera. Dicha incorporación se realizará en régimen laboral o administrativo, de acuerdo con la normativa que resulte de aplicación y deberá cumplirse el contenido de los artículos 9.5 y 36 de la [Ley Orgánica 4/2000](LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md), de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social, salvo en el caso de nacionales de los Estados miembros de la Unión Europea o de aquellos a quienes sea de aplicación el régimen comunitario de extranjería. Para estas enseñanzas el Gobierno, previa consulta a las Comunidades Autónomas, establecerá la figura de profesor emérito.
+4. Para las enseñanzas artísticas superiores, excepcionalmente, se podrá incorporar como profesores especialistas, atendiendo a su cualificación y a las necesidades del sistema educativo, a profesionales, no necesariamente titulados, de nacionalidad extranjera. Dicha incorporación se realizará en régimen laboral o administrativo, de acuerdo con la normativa que resulte de aplicación y deberá cumplirse el contenido de los artículos 9.5 y 36 de la [Ley Orgánica 4/2000](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md), de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social, salvo en el caso de nacionales de los Estados miembros de la Unión Europea o de aquellos a quienes sea de aplicación el régimen comunitario de extranjería. Para estas enseñanzas el Gobierno, previa consulta a las Comunidades Autónomas, establecerá la figura de profesor emérito.
 
 #### Artículo 97. Profesorado de enseñanzas de idiomas.
 
@@ -2596,7 +2298,7 @@ h) Cualesquiera otras que le sean atribuidas por las Administraciones educativas
 
 #### Artículo 152. Inspectores de Educación.
 
-La inspección educativa será ejercida por las Administraciones educativas a través de funcionarios públicos del Cuerpo de Inspectores de Educación, así como los pertenecientes al extinguido Cuerpo de Inspectores al servicio de la Administración educativa creado por la [Ley 30/1984](L30_1984_medidas_reforma_funcion_publica.md), de 2 de agosto, de Medidas para la Reforma de la Función Pública, modificada por la Ley 23/1988, de 28 de julio, que no hubieran optado en su momento por su incorporación al de Inspectores de Educación.
+La inspección educativa será ejercida por las Administraciones educativas a través de funcionarios públicos del Cuerpo de Inspectores de Educación, así como los pertenecientes al extinguido Cuerpo de Inspectores al servicio de la Administración educativa creado por la [Ley 30/1984](./L30_1984_medidas_reforma_funcion_publica.md), de 2 de agosto, de Medidas para la Reforma de la Función Pública, modificada por la Ley 23/1988, de 28 de julio, que no hubieran optado en su momento por su incorporación al de Inspectores de Educación.
 
 #### Artículo 153. Atribuciones de los inspectores.
 
@@ -2724,7 +2426,7 @@ i) El cuerpo de inspectores de educación, que realizará las funciones recogida
 
 El Gobierno, previa consulta a las Comunidades Autónomas, podrá establecer las condiciones y los requisitos para que los funcionarios pertenecientes a alguno de los cuerpos docentes recogidos en el apartado anterior puedan excepcionalmente desempeñar funciones en una etapa o, en su caso, enseñanza distintas de las asignadas a su cuerpo con carácter general. Para tal desempeño se determinará la titulación, formación o experiencia que se consideren necesarias.
 
-Los cuerpos y escalas declarados a extinguir por las normas anteriores a la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, se regirán por lo establecido en aquellas disposiciones, siéndoles de aplicación lo señalado a efectos de movilidad en la disposición adicional duodécima de esta Ley.
+Los cuerpos y escalas declarados a extinguir por las normas anteriores a la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, se regirán por lo establecido en aquellas disposiciones, siéndoles de aplicación lo señalado a efectos de movilidad en la disposición adicional duodécima de esta Ley.
 
 2. Corresponde al Gobierno, previa consulta a las Comunidades Autónomas, la creación o supresión de las especialidades docentes de los cuerpos a los que se refiere esta disposición, a excepción de la letra i) del apartado anterior, y la asignación de áreas, materias y módulos que deberán impartir los funcionarios adscritos a cada una de ellas, sin perjuicio de lo dispuesto en el artículo 93.2 de esta Ley.
 
@@ -2928,7 +2630,7 @@ Disposición adicional trigesimoprimera.... Vigencias de titulaciones.
 
 1. El título de Graduado Escolar de la Ley 14/1970, de 4 de agosto, General de Educación y Financiamiento de la Reforma Educativa y el título de Graduado en Educación Secundaria de la Ley Orgánica 3/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, tendrán los mismos efectos profesionales que el título de Graduado en Educación Secundaria Obligatoria establecido en la presente Ley.
 
-2. Los títulos de Bachiller de la Ley 14/1970, de 4 de agosto, General de Educación y Financiamiento de la Reforma Educativa y de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, tendrán los mismos efectos profesionales que el nuevo título de Bachiller establecido en la presente Ley.
+2. Los títulos de Bachiller de la Ley 14/1970, de 4 de agosto, General de Educación y Financiamiento de la Reforma Educativa y de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, tendrán los mismos efectos profesionales que el nuevo título de Bachiller establecido en la presente Ley.
 
 3. El título de Técnico Auxiliar de la Ley 14/1970, de 4 de agosto, General de Educación y Financiamiento de la Reforma Educativa tendrá los mismos efectos académicos que el título de Graduado en Educación Secundaria y los mismos efectos profesionales que el título de Técnico de la correspondiente profesión.
 
@@ -2940,9 +2642,9 @@ En el periodo de aplicación de esta Ley el Gobierno, según lo dispuesto en el 
 
 #### Disposición transitoria primera. Maestros adscritos a los cursos primero y segundo de la educación secundaria obligatoria.
 
-1. Los funcionarios del cuerpo de maestros adscritos con carácter definitivo, en aplicación de la disposición transitoria cuarta de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, a puestos de los dos primeros cursos de la educación secundaria obligatoria, podrán continuar en dichos puestos indefinidamente, así como ejercer su movilidad en relación con las vacantes que a tal fin determine cada Administración educativa. En el supuesto de que accedieran al cuerpo de profesores de enseñanza secundaria conforme a lo previsto en la disposición adicional duodécima de esta Ley, podrán permanecer en su mismo destino en los términos que se establezcan.
+1. Los funcionarios del cuerpo de maestros adscritos con carácter definitivo, en aplicación de la disposición transitoria cuarta de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, a puestos de los dos primeros cursos de la educación secundaria obligatoria, podrán continuar en dichos puestos indefinidamente, así como ejercer su movilidad en relación con las vacantes que a tal fin determine cada Administración educativa. En el supuesto de que accedieran al cuerpo de profesores de enseñanza secundaria conforme a lo previsto en la disposición adicional duodécima de esta Ley, podrán permanecer en su mismo destino en los términos que se establezcan.
 
-2. Los maestros que, en aplicación a la disposición transitoria octava de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, vengan impartiendo los dos primeros cursos de la educación secundaria obligatoria en centros docentes privados, podrán continuar realizando la misma función en los puestos que vienen ocupando.
+2. Los maestros que, en aplicación a la disposición transitoria octava de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, vengan impartiendo los dos primeros cursos de la educación secundaria obligatoria en centros docentes privados, podrán continuar realizando la misma función en los puestos que vienen ocupando.
 
 #### Disposición transitoria segunda. Jubilación voluntaria anticipada.
 
@@ -3006,7 +2708,7 @@ Los profesores que estando acreditados para el ejercicio de la dirección de los
 
 #### Disposición transitoria octava. Formación pedagógica y didáctica.
 
-Los títulos Profesionales de Especialización Didáctica y el Certificado de Cualificación Pedagógica que a la entrada en vigor de esta Ley hubieran organizado las universidades al amparo de lo establecido en la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, el Certificado de Aptitud Pedagógica y otras certificaciones que el Gobierno pueda establecer serán equivalentes a la formación establecida en el artículo 100.2 de esta Ley, hasta tanto se regule para cada enseñanza. Estarán exceptuados de la exigencia de este título los maestros y los licenciados en pedagogía y psicopedagogía y quienes estén en posesión de licenciatura o titulación equivalente que incluya formación pedagógica y didáctica.
+Los títulos Profesionales de Especialización Didáctica y el Certificado de Cualificación Pedagógica que a la entrada en vigor de esta Ley hubieran organizado las universidades al amparo de lo establecido en la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, el Certificado de Aptitud Pedagógica y otras certificaciones que el Gobierno pueda establecer serán equivalentes a la formación establecida en el artículo 100.2 de esta Ley, hasta tanto se regule para cada enseñanza. Estarán exceptuados de la exigencia de este título los maestros y los licenciados en pedagogía y psicopedagogía y quienes estén en posesión de licenciatura o titulación equivalente que incluya formación pedagógica y didáctica.
 
 #### Disposición transitoria novena. Adaptación de los centros.
 
@@ -3066,7 +2768,7 @@ Los procedimientos de admisión de alumnos se adaptarán a lo previsto en el cap
 
 a) Ley 14/1970, de 4 de agosto, General de Educación y Financiamiento de la Reforma Educativa.
 
-b) [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo.
+b) Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo.
 
 c) Ley Orgánica 9/1995, de 20 de noviembre, de Participación, Evaluación y Gobierno de los Centros Docentes.
 
@@ -3076,7 +2778,7 @@ e) Ley 24/1994, de 12 de julio, por la que se establecen normas sobre concursos 
 
 2. Asimismo, quedan derogadas cuantas disposiciones de igual o inferior rango se opongan a lo dispuesto en la presente Ley.
 
-#### Disposición final primera. Modificación de la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación.
+#### Disposición final primera. Modificación de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación.
 
 1. El artículo 4 de la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, queda redactado de la siguiente manera:
 
@@ -3264,7 +2966,7 @@ b) Si el titular no subsanase el incumplimiento leve, la administración impondr
 
 7. El incumplimiento y la sanción muy grave prescribirán a los tres años, el grave a los dos años y el leve al año. El plazo de prescripción se interrumpirá con la constitución de la Comisión de Conciliación para la corrección del incumplimiento cometido por el centro concertado.»
 
-#### Disposición final segunda. Modificación de la [Ley 30/1984](./L30_1984_medidas_reforma_funcion_publica.md), de 2 de agosto, de Medidas para la Reforma de la Función Pública.
+#### Disposición final segunda. Modificación de la Ley 30/1984, de 2 de agosto, de Medidas para la Reforma de la Función Pública.
 
 Se añade una nueva letra al artículo 29.2 de la [Ley 30/1984](./L30_1984_medidas_reforma_funcion_publica.md), de 2 de agosto, de Medidas para la Reforma de la Función Pública, con la siguiente redacción:
 
@@ -3306,6 +3008,494 @@ JOSÉ LUIS RODRÍGUEZ ZAPATERO
 
 ### Relaciones Directas
 
+- **Desarrollado por**: **RD132_2010 Requisitos Minimos de Centros Docentes**
+- **Desarrollado por**: **RD1364_2010 Regulacion del Concurso de Traslados Docente**
+- **Desarrollado por**: **RD157_2022 Ensenanzas Minimas de Educacion Primaria**
+- **Desarrollado por**: **RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**
+- **Desarrollado por**: **RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**
+- **Desarrollado por**: **RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**
+- **Desarrollado por**: **RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**
+- **Desarrollado por**: **RD476_2013 Cualificacion del Profesorado en Centros Privados**
+- **Desarrollado por**: **RD943_2003 Flexibilizacion para Alumnado con Altas Capacidades**
+- **Desarrollado por**: **RD95_2022 Ensenanzas Minimas de Educacion Infantil**
+- **Desarrollado por**: **Resolucion BOC 66**
+- **Desarrollado por**: **BOE-A-2010-10321**
+- **Desarrollado por**: **Resolucion BOC 94**
+- **Desarrollado por**: **Resolucion BOC 15**
+- **Desarrollado por**: **Resolucion BOC 77**
+- **Desarrollado por**: **Resolucion BOC 138**
+- **Desarrollado por**: **Resolucion BOC 112**
+- **Desarrollado por**: **D9_2022 Admision del Alumnado en Canarias**
+- **Desarrollado por**: **Resolucion BOC 44**
+- **Desarrollado por**: **LO1_2018 Estatuto de Autonomia de Canarias**
+- **Desarrollado por**: **Resolucion BOC 20**
+- **Desarrollado por**: **Resolucion BOC 72**
+- **Desarrollado por**: **Resolucion BOC 41**
+- **Desarrollado por**: **Resolucion BOC 85**
+- **Desarrollado por**: **Resolucion BOC 96**
+- **Desarrollado por**: **Resolucion BOC 67**
+- **Desarrollado por**: **D81_2010 Reglamento Organico de Centros (ROC)**
+- **Desarrollado por**: **Resolucion BOC 120**
+- **Desarrollado por**: **Resolucion BOC 135**
+- **Desarrollado por**: **D74_2010 Seleccion de Personal Interino Docente**
+- **Desarrollado por**: **D40_2005 Ordenacion de Residencias Escolares**
+- **Desarrollado por**: **Resolucion BOC 28**
+- **Desarrollado por**: **L14_1990 Regimen Juridico Administraciones Canarias**
+- **Desarrollado por**: **Resolucion BOC 55**
+- **Desarrollado por**: **Resolucion BOC 69**
+- **Desarrollado por**: **Resolucion BOC 118**
+- **Desarrollado por**: **Resolucion BOC 52**
+- **Desarrollado por**: **Resolucion BOC 10**
+- **Desarrollado por**: **D23_1995 Regulacion de la Orientacion Educativa en Canarias**
+- **Desarrollado por**: **D102_2023 Ordenacion y Curriculo de la ESO en Canarias**
+- **Desarrollado por**: **Resolucion BOC 33**
+- **Desarrollado por**: **Resolucion BOC 60**
+- **Desarrollado por**: **Resolucion BOC 68**
+- **Desarrollado por**: **Resolucion BOC 47**
+- **Desarrollado por**: **Resolucion BOC 102**
+- **Desarrollado por**: **Resolucion BOC 29**
+- **Desarrollado por**: **Resolucion BOC 131**
+- **Desarrollado por**: **Resolucion BOC 98**
+- **Desarrollado por**: **Resolucion BOC 21**
+- **Desarrollado por**: **Resolucion BOC 32**
+- **Desarrollado por**: **Resolucion BOC 27**
+- **Desarrollado por**: **O7_6_2007 Medidas de Atencion a la Diversidad en la Ensenanza Basica**
+- **Desarrollado por**: **D82_1994 Regulacion de los Centros del Profesorado (CEP)**
+- **Desarrollado por**: **Resolucion BOC 38**
+- **Desarrollado por**: **Resolucion BOC 14**
+- **Desarrollado por**: **Resolucion BOC 42**
+- **Desarrollado por**: **Resolucion BOC 89**
+- **Desarrollado por**: **Resolucion BOC 25**
+- **Desarrollado por**: **Resolucion BOC 63**
+- **Desarrollado por**: **Resolucion BOC 18**
+- **Desarrollado por**: **Resolucion BOC 86**
+- **Desarrollado por**: **L1_1997 Ley de Atencion Integral a los Menores de Canarias**
+- **Desarrollado por**: **Resolucion BOC 58**
+- **Desarrollado por**: **Resolucion BOC 16**
+- **Desarrollado por**: **Resolucion BOC 91**
+- **Desarrollado por**: **Resolucion BOC 129**
+- **Desarrollado por**: **Resolucion BOC 48**
+- **Desarrollado por**: **Resolucion BOC 107**
+- **Desarrollado por**: **Resolucion BOC 116**
+- **Desarrollado por**: **Resolucion BOC 97**
+- **Desarrollado por**: **Resolucion BOC 95**
+- **Desarrollado por**: **Resolucion BOC 7**
+- **Desarrollado por**: **L6_2014 Ley Canaria de Educacion**
+- **Desarrollado por**: **O25_2_2003 Regulacion de Comedores Escolares**
+- **Desarrollado por**: **Resolucion BOC 130**
+- **Desarrollado por**: **Resolucion BOC 84**
+- **Desarrollado por**: **Resolucion BOC 8**
+- **Desarrollado por**: **Resolucion BOC 101**
+- **Desarrollado por**: **Resolucion BOC 13**
+- **Desarrollado por**: **Resolucion BOC 71**
+- **Desarrollado por**: **Resolucion BOC 56**
+- **Desarrollado por**: **Resolucion BOC 103**
+- **Desarrollado por**: **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **Desarrollado por**: **Resolucion BOC 59**
+- **Desarrollado por**: **D52_2009 Reglamento de Ordenacion de la Inspeccion de Educacion**
+- **Desarrollado por**: **Resolucion BOC 123**
+- **Desarrollado por**: **Resolucion BOC 31**
+- **Desarrollado por**: **L16_2003 Prevencion y Proteccion de Mujeres contra la Violencia de Genero**
+- **Desarrollado por**: **Resolucion BOC 79**
+- **Desarrollado por**: **Decreto BOC 212/1991**
+- **Desarrollado por**: **Resolucion BOC 57**
+- **Desarrollado por**: **Resolucion BOC 110**
+- **Desarrollado por**: **Resolucion BOC 139**
+- **Desarrollado por**: **Resolucion BOC 30**
+- **Desarrollado por**: **D114_2011 Decreto de Convivencia Escolar**
+- **Desarrollado por**: **Resolucion BOC 4**
+- **Desarrollado por**: **D106_2009 Funcion Directiva en Centros Docentes Publicos**
+- **Desarrollado por**: **Resolucion BOC 121**
+- **Desarrollado por**: **D234_1996 Regulacion de AMPAS y Federaciones en Canarias**
+- **Desarrollado por**: **D276_1997 Gestion Economica de Centros Docentes Publicos**
+- **Desarrollado por**: **Resolucion BOC 61**
+- **Desarrollado por**: **Resolucion BOC 132**
+- **Desarrollado por**: **Resolucion BOC 114**
+- **Desarrollado por**: **Resolucion BOC 34**
+- **Desarrollado por**: **D123/2023 Estructura Organica del Gobierno de Canarias**
+- **Desarrollado por**: **Resolucion BOC 62**
+- **Desarrollado por**: **Resolucion BOC 75**
+- **Desarrollado por**: **Resolucion BOC 104**
+- **Desarrollado por**: **Resolucion BOC 54**
+- **Desarrollado por**: **D109_1999 Colectivos de Escuelas Rurales (CER)**
+- **Desarrollado por**: **Resolucion BOC 125**
+- **Desarrollado por**: **Resolucion BOC 88**
+- **Desarrollado por**: **O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**
+- **Desarrollado por**: **Resolucion BOC 49**
+- **Desarrollado por**: **Resolucion BOC 108**
+- **Desarrollado por**: **Resolucion BOC 136**
+- **Desarrollado por**: **Resolucion BOC 40**
+- **Desarrollado por**: **Resolucion BOC 93**
+- **Desarrollado por**: **Resolucion BOC 53**
+- **Desarrollado por**: **Resolucion BOC 2**
+- **Desarrollado por**: **Resolucion BOC 119**
+- **Desarrollado por**: **L4_2023 Ley del Gobierno de Canarias**
+- **Desarrollado por**: **Resolucion BOC 39**
+- **Desarrollado por**: **Resolucion BOC 76**
+- **Desarrollado por**: **D101_2023 Ordenacion y Curriculo de Educacion Primaria en Canarias**
+- **Desarrollado por**: **Resolucion BOC 22**
+- **Desarrollado por**: **Resolucion BOC 99**
+- **Desarrollado por**: **Resolucion BOC 17**
+- **Desarrollado por**: **Resolucion BOC 87**
+- **Desarrollado por**: **Resolucion BOC 109**
+- **Desarrollado por**: **Resolucion BOC 113**
+- **Desarrollado por**: **Resolucion BOC 128**
+- **Desarrollado por**: **O28_9_2023 Instrucciones de Organizacion y Funcionamiento de Centros**
+- **Desarrollado por**: **Resolucion BOC 51**
+- **Desarrollado por**: **Resolucion BOC 83**
+- **Desarrollado por**: **Decreto BOC 135/2016**
+- **Desarrollado por**: **Resolucion BOC 6**
+- **Desarrollado por**: **Resolucion BOC 78**
+- **Desarrollado por**: **Resolucion BOC 46**
+- **Desarrollado por**: **Resolucion BOC 117**
+- **Desarrollado por**: **Resolucion BOC 3**
+- **Desarrollado por**: **Resolucion BOC 70**
+- **Desarrollado por**: **Resolucion BOC 111**
+- **Desarrollado por**: **D25_2018 Regulacion de la Atencion a la Diversidad en Canarias**
+- **Desarrollado por**: **D168_2009 Prevencion de Riesgos Laborales en la Administracion Canaria**
+- **Desarrollado por**: **Resolucion BOC 23**
+- **Desarrollado por**: **Resolucion BOC 100**
+- **Desarrollado por**: **Resolucion BOC 122**
+- **Desarrollado por**: **Resolucion BOC 126**
+- **Desarrollado por**: **Resolucion BOC 127**
+- **Desarrollado por**: **Resolucion BOC 24**
+- **Desarrollado por**: **Resolucion BOC 81**
+- **Desarrollado por**: **Resolucion BOC 43**
+- **Desarrollado por**: **Resolucion BOC 137**
+- **Desarrollado por**: **Resolucion BOC 26**
+- **Desarrollado por**: **Resolucion BOC 5**
+- **Desarrollado por**: **Resolucion BOC 115**
+- **Desarrollado por**: **Resolucion BOC 90**
+- **Desarrollado por**: **Resolucion BOC 9**
+- **Desarrollado por**: **L2_1987 Ley de la Funcion Publica Canaria**
+- **Desarrollado por**: **Resolucion BOC 134**
+- **Desarrollado por**: **Resolucion BOC 12**
+- **Desarrollado por**: **D196_2022 Ordenacion y Curriculo de Educacion Infantil en Canarias**
+- **Desarrollado por**: **Resolucion BOC 65**
+- **Desarrollado por**: **Resolucion BOC 37**
+- **Desarrollado por**: **Resolucion BOC 80**
+- **Desarrollado por**: **Resolucion BOC 19**
+- **Desarrollado por**: **Resolucion BOC 11**
+- **Desarrollado por**: **Resolucion BOC 50**
+- **Desarrollado por**: **Resolucion BOC 36**
+- **Desarrollado por**: **Resolucion BOC 105**
+- **Desarrollado por**: **Resolucion BOC 92**
+- **Desarrollado por**: **O1_9_2010 Organizacion y Funcionamiento de los EOEP en Canarias**
+- **Desarrollado por**: **Resolucion BOC 1**
+- **Desarrollado por**: **Resolucion BOC 106**
+- **Desarrollado por**: **O2_8_2006 Regulacion del Transporte Escolar en Canarias**
+- **Desarrollado por**: **Resolucion BOC 82**
+- **Desarrollado por**: **Resolucion BOC 35**
+- **Desarrollado por**: **Resolucion BOC 74**
+- **Desarrollado por**: **D103_2023 Ordenacion y Curriculo del Bachillerato en Canarias**
+- **Fundamentado en**: **BOE-A-1984-17387**
+- **Fundamentado en**: **BOE-A-1987-15278**
+- **Fundamentado en**: **BOE-A-2000-544**
+- **Fundamentado en**: **BOE-A-2001-7022**
+- **Fundamentado en**: **BOE-A-2002-12018**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **CE_1978 Constitucion Espanola**
+- **Fundamentado en**: **LO1_2004 Proteccion Integral contra la Violencia de Genero**
+- **Fundamentado en**: **LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**
+- **Fundamento de**: **BOE-A-1889-4763**
+- **Fundamento de**: **BOE-A-1971-1198**
+- **Fundamento de**: **BOE-A-1985-19457**
+- **Fundamento de**: **BOE-A-1987-11341**
+- **Fundamento de**: **BOE-A-1987-13494**
+- **Fundamento de**: **BOE-A-1988-6938**
+- **Fundamento de**: **BOE-A-1991-342**
+- **Fundamento de**: **BOE-A-1995-8730**
+- **Fundamento de**: **BOE-A-1996-10210**
+- **Fundamento de**: **BOE-A-1999-23750**
+- **Fundamento de**: **BOE-A-2000-5990**
+- **Fundamento de**: **BOE-A-2001-7022**
+- **Fundamento de**: **BOE-A-2002-4371**
+- **Fundamento de**: **BOE-A-2004-15601**
+- **Fundamento de**: **BOE-A-2005-21534**
+- **Fundamento de**: **BOE-A-2006-21648**
+- **Fundamento de**: **BOE-A-2007-10487**
+- **Fundamento de**: **BOE-A-2007-19326**
+- **Fundamento de**: **BOE-A-2007-22017**
+- **Fundamento de**: **BOE-A-2007-22450**
+- **Fundamento de**: **BOE-A-2007-5478**
+- **Fundamento de**: **BOE-A-2009-20550**
+- **Fundamento de**: **BOE-A-2009-3424**
+- **Fundamento de**: **BOE-A-2010-11426**
+- **Fundamento de**: **BOE-A-2010-12201**
+- **Fundamento de**: **BOE-A-2010-12706**
+- **Fundamento de**: **BOE-A-2010-13564**
+- **Fundamento de**: **BOE-A-2010-4130**
+- **Fundamento de**: **BOE-A-2011-12632**
+- **Fundamento de**: **BOE-A-2011-13117**
+- **Fundamento de**: **BOE-A-2011-15628**
+- **Fundamento de**: **BOE-A-2011-16923**
+- **Fundamento de**: **BOE-A-2011-2615**
+- **Fundamento de**: **BOE-A-2012-5337**
+- **Fundamento de**: **BOE-A-2012-8745**
+- **Fundamento de**: **BOE-A-2012-9282**
+- **Fundamento de**: **BOE-A-2013-10219**
+- **Fundamento de**: **BOE-A-2013-12632**
+- **Fundamento de**: **BOE-A-2013-6281**
+- **Fundamento de**: **BOE-A-2014-2222**
+- **Fundamento de**: **BOE-A-2014-5591**
+- **Fundamento de**: **BOE-A-2014-6008**
+- **Fundamento de**: **BOE-A-2015-738**
+- **Fundamento de**: **BOE-A-2015-8043**
+- **Fundamento de**: **BOE-A-2015-8470**
+- **Fundamento de**: **BOE-A-2015-8702**
+- **Fundamento de**: **BOE-A-2015-9453**
+- **Fundamento de**: **BOE-A-2015-9462**
+- **Fundamento de**: **BOE-A-2016-3229**
+- **Fundamento de**: **BOE-A-2018-16287**
+- **Fundamento de**: **BOE-A-2018-5111**
+- **Fundamento de**: **BOE-A-2018-6348**
+- **Fundamento de**: **BOE-A-2019-317**
+- **Fundamento de**: **BOE-A-2019-3307**
+- **Fundamento de**: **BOE-A-2020-17274**
+- **Fundamento de**: **BOE-A-2021-18189**
+- **Fundamento de**: **BOE-A-2021-18812**
+- **Fundamento de**: **BOE-A-2021-20113**
+- **Fundamento de**: **BOE-A-2021-979**
+- **Fundamento de**: **BOE-A-2022-12014**
+- **Fundamento de**: **BOE-A-2022-1274**
+- **Fundamento de**: **BOE-A-2022-15953**
+- **Fundamento de**: **BOE-A-2022-16194**
+- **Fundamento de**: **BOE-A-2023-3846**
+- **Fundamento de**: **BOE-A-2023-9553**
+- **Fundamento de**: **BOE-A-2024-10683**
+- **Fundamento de**: **BOE-A-2024-10684**
+- **Fundamento de**: **BOE-A-2024-10685**
+- **Fundamento de**: **BOE-A-2024-11613**
+- **Fundamento de**: **BOE-A-2025-16039**
+- **Fundamento de**: **BOE-A-2025-2039**
+- **Fundamento de**: **BOE-A-2026-12038**
+- **Fundamento de**: **BOE-A-2026-15301**
+- **Fundamento de**: **BOE-A-2026-2622**
+- **Fundamento de**: **CE_1978 Constitucion Espanola**
+- **Fundamento de**: **LO3_2018 Proteccion de Datos Personales (LOPDGDD)**
+- **Fundamento de**: **LO3_2022 Ley de Ordenacion e Integracion de la FP**
+- **Fundamento de**: **LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**
+- **Fundamento de**: **RD443_2001 Condiciones de Seguridad en el Transporte Escolar**
+- **Fundamento de**: **RD659_2023 Ordenacion General de la Formacion Profesional**
+- **Fundamento de**: **Resolucion BOC 66**
+- **Fundamento de**: **BOE-A-2010-10321**
+- **Fundamento de**: **Resolucion BOC 94**
+- **Fundamento de**: **Resolucion BOC 15**
+- **Fundamento de**: **Resolucion BOC 77**
+- **Fundamento de**: **Resolucion BOC 138**
+- **Fundamento de**: **Resolucion BOC 112**
+- **Fundamento de**: **D9_2022 Admision del Alumnado en Canarias**
+- **Fundamento de**: **Resolucion BOC 44**
+- **Fundamento de**: **LO1_2018 Estatuto de Autonomia de Canarias**
+- **Fundamento de**: **Resolucion BOC 20**
+- **Fundamento de**: **Resolucion BOC 72**
+- **Fundamento de**: **Resolucion BOC 41**
+- **Fundamento de**: **Resolucion BOC 85**
+- **Fundamento de**: **Resolucion BOC 96**
+- **Fundamento de**: **Resolucion BOC 67**
+- **Fundamento de**: **D81_2010 Reglamento Organico de Centros (ROC)**
+- **Fundamento de**: **Resolucion BOC 120**
+- **Fundamento de**: **Resolucion BOC 135**
+- **Fundamento de**: **D74_2010 Seleccion de Personal Interino Docente**
+- **Fundamento de**: **D40_2005 Ordenacion de Residencias Escolares**
+- **Fundamento de**: **Resolucion BOC 28**
+- **Fundamento de**: **L14_1990 Regimen Juridico Administraciones Canarias**
+- **Fundamento de**: **Resolucion BOC 55**
+- **Fundamento de**: **Resolucion BOC 69**
+- **Fundamento de**: **Resolucion BOC 118**
+- **Fundamento de**: **Resolucion BOC 52**
+- **Fundamento de**: **Resolucion BOC 10**
+- **Fundamento de**: **D23_1995 Regulacion de la Orientacion Educativa en Canarias**
+- **Fundamento de**: **D102_2023 Ordenacion y Curriculo de la ESO en Canarias**
+- **Fundamento de**: **Resolucion BOC 33**
+- **Fundamento de**: **Resolucion BOC 60**
+- **Fundamento de**: **Resolucion BOC 68**
+- **Fundamento de**: **Resolucion BOC 47**
+- **Fundamento de**: **Resolucion BOC 102**
+- **Fundamento de**: **Resolucion BOC 29**
+- **Fundamento de**: **Resolucion BOC 131**
+- **Fundamento de**: **Resolucion BOC 98**
+- **Fundamento de**: **Resolucion BOC 21**
+- **Fundamento de**: **Resolucion BOC 32**
+- **Fundamento de**: **Resolucion BOC 27**
+- **Fundamento de**: **O7_6_2007 Medidas de Atencion a la Diversidad en la Ensenanza Basica**
+- **Fundamento de**: **D82_1994 Regulacion de los Centros del Profesorado (CEP)**
+- **Fundamento de**: **Resolucion BOC 38**
+- **Fundamento de**: **Resolucion BOC 14**
+- **Fundamento de**: **Resolucion BOC 42**
+- **Fundamento de**: **Resolucion BOC 89**
+- **Fundamento de**: **Resolucion BOC 25**
+- **Fundamento de**: **Resolucion BOC 63**
+- **Fundamento de**: **Resolucion BOC 18**
+- **Fundamento de**: **Resolucion BOC 86**
+- **Fundamento de**: **L1_1997 Ley de Atencion Integral a los Menores de Canarias**
+- **Fundamento de**: **Resolucion BOC 58**
+- **Fundamento de**: **Resolucion BOC 16**
+- **Fundamento de**: **Resolucion BOC 91**
+- **Fundamento de**: **Resolucion BOC 129**
+- **Fundamento de**: **Resolucion BOC 48**
+- **Fundamento de**: **Resolucion BOC 107**
+- **Fundamento de**: **Resolucion BOC 116**
+- **Fundamento de**: **Resolucion BOC 97**
+- **Fundamento de**: **Resolucion BOC 95**
+- **Fundamento de**: **Resolucion BOC 7**
+- **Fundamento de**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamento de**: **O25_2_2003 Regulacion de Comedores Escolares**
+- **Fundamento de**: **Resolucion BOC 130**
+- **Fundamento de**: **Resolucion BOC 84**
+- **Fundamento de**: **Resolucion BOC 8**
+- **Fundamento de**: **Resolucion BOC 101**
+- **Fundamento de**: **Resolucion BOC 13**
+- **Fundamento de**: **Resolucion BOC 71**
+- **Fundamento de**: **Resolucion BOC 56**
+- **Fundamento de**: **Resolucion BOC 103**
+- **Fundamento de**: **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **Fundamento de**: **Resolucion BOC 59**
+- **Fundamento de**: **D52_2009 Reglamento de Ordenacion de la Inspeccion de Educacion**
+- **Fundamento de**: **Resolucion BOC 123**
+- **Fundamento de**: **Resolucion BOC 31**
+- **Fundamento de**: **L16_2003 Prevencion y Proteccion de Mujeres contra la Violencia de Genero**
+- **Fundamento de**: **Resolucion BOC 79**
+- **Fundamento de**: **Decreto BOC 212/1991**
+- **Fundamento de**: **Resolucion BOC 57**
+- **Fundamento de**: **Resolucion BOC 110**
+- **Fundamento de**: **Resolucion BOC 139**
+- **Fundamento de**: **Resolucion BOC 30**
+- **Fundamento de**: **D114_2011 Decreto de Convivencia Escolar**
+- **Fundamento de**: **Resolucion BOC 4**
+- **Fundamento de**: **D106_2009 Funcion Directiva en Centros Docentes Publicos**
+- **Fundamento de**: **Resolucion BOC 121**
+- **Fundamento de**: **D234_1996 Regulacion de AMPAS y Federaciones en Canarias**
+- **Fundamento de**: **D276_1997 Gestion Economica de Centros Docentes Publicos**
+- **Fundamento de**: **Resolucion BOC 61**
+- **Fundamento de**: **Resolucion BOC 132**
+- **Fundamento de**: **Resolucion BOC 114**
+- **Fundamento de**: **Resolucion BOC 34**
+- **Fundamento de**: **D123/2023 Estructura Organica del Gobierno de Canarias**
+- **Fundamento de**: **Resolucion BOC 62**
+- **Fundamento de**: **Resolucion BOC 75**
+- **Fundamento de**: **Resolucion BOC 104**
+- **Fundamento de**: **Resolucion BOC 54**
+- **Fundamento de**: **D109_1999 Colectivos de Escuelas Rurales (CER)**
+- **Fundamento de**: **Resolucion BOC 125**
+- **Fundamento de**: **Resolucion BOC 88**
+- **Fundamento de**: **O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**
+- **Fundamento de**: **Resolucion BOC 49**
+- **Fundamento de**: **Resolucion BOC 108**
+- **Fundamento de**: **Resolucion BOC 136**
+- **Fundamento de**: **Resolucion BOC 40**
+- **Fundamento de**: **Resolucion BOC 93**
+- **Fundamento de**: **Resolucion BOC 53**
+- **Fundamento de**: **Resolucion BOC 2**
+- **Fundamento de**: **Resolucion BOC 119**
+- **Fundamento de**: **L4_2023 Ley del Gobierno de Canarias**
+- **Fundamento de**: **Resolucion BOC 39**
+- **Fundamento de**: **Resolucion BOC 76**
+- **Fundamento de**: **D101_2023 Ordenacion y Curriculo de Educacion Primaria en Canarias**
+- **Fundamento de**: **Resolucion BOC 22**
+- **Fundamento de**: **Resolucion BOC 99**
+- **Fundamento de**: **Resolucion BOC 17**
+- **Fundamento de**: **Resolucion BOC 87**
+- **Fundamento de**: **Resolucion BOC 109**
+- **Fundamento de**: **Resolucion BOC 113**
+- **Fundamento de**: **Resolucion BOC 128**
+- **Fundamento de**: **O28_9_2023 Instrucciones de Organizacion y Funcionamiento de Centros**
+- **Fundamento de**: **Resolucion BOC 51**
+- **Fundamento de**: **Resolucion BOC 83**
+- **Fundamento de**: **Decreto BOC 135/2016**
+- **Fundamento de**: **Resolucion BOC 6**
+- **Fundamento de**: **Resolucion BOC 78**
+- **Fundamento de**: **Resolucion BOC 46**
+- **Fundamento de**: **Resolucion BOC 117**
+- **Fundamento de**: **Resolucion BOC 3**
+- **Fundamento de**: **Resolucion BOC 70**
+- **Fundamento de**: **Resolucion BOC 111**
+- **Fundamento de**: **D25_2018 Regulacion de la Atencion a la Diversidad en Canarias**
+- **Fundamento de**: **D168_2009 Prevencion de Riesgos Laborales en la Administracion Canaria**
+- **Fundamento de**: **Resolucion BOC 23**
+- **Fundamento de**: **Resolucion BOC 100**
+- **Fundamento de**: **Resolucion BOC 122**
+- **Fundamento de**: **Resolucion BOC 126**
+- **Fundamento de**: **Resolucion BOC 127**
+- **Fundamento de**: **Resolucion BOC 24**
+- **Fundamento de**: **Resolucion BOC 81**
+- **Fundamento de**: **Resolucion BOC 43**
+- **Fundamento de**: **Resolucion BOC 137**
+- **Fundamento de**: **Resolucion BOC 26**
+- **Fundamento de**: **Resolucion BOC 5**
+- **Fundamento de**: **Resolucion BOC 115**
+- **Fundamento de**: **Resolucion BOC 90**
+- **Fundamento de**: **Resolucion BOC 9**
+- **Fundamento de**: **L2_1987 Ley de la Funcion Publica Canaria**
+- **Fundamento de**: **Resolucion BOC 134**
+- **Fundamento de**: **Resolucion BOC 12**
+- **Fundamento de**: **D196_2022 Ordenacion y Curriculo de Educacion Infantil en Canarias**
+- **Fundamento de**: **Resolucion BOC 65**
+- **Fundamento de**: **Resolucion BOC 37**
+- **Fundamento de**: **Resolucion BOC 80**
+- **Fundamento de**: **Resolucion BOC 19**
+- **Fundamento de**: **Resolucion BOC 11**
+- **Fundamento de**: **Resolucion BOC 50**
+- **Fundamento de**: **Resolucion BOC 36**
+- **Fundamento de**: **Resolucion BOC 105**
+- **Fundamento de**: **Resolucion BOC 92**
+- **Fundamento de**: **O1_9_2010 Organizacion y Funcionamiento de los EOEP en Canarias**
+- **Fundamento de**: **Resolucion BOC 1**
+- **Fundamento de**: **Resolucion BOC 106**
+- **Fundamento de**: **O2_8_2006 Regulacion del Transporte Escolar en Canarias**
+- **Fundamento de**: **Resolucion BOC 82**
+- **Fundamento de**: **Resolucion BOC 35**
+- **Fundamento de**: **Resolucion BOC 74**
+- **Fundamento de**: **D103_2023 Ordenacion y Curriculo del Bachillerato en Canarias**
+
+### Fundamentos de Derecho
+
+- **CE_1978 Constitucion Espanola**
+- **CE_1978 Constitucion Espanola**
+- **LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**
+- **BOE-A-1984-17387**
+- **BOE-A-2000-544**
+- **BOE-A-1987-15278**
+- **BOE-A-2001-7022**
+- **BOE-A-2002-12018**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
+- **LO1_2004 Proteccion Integral contra la Violencia de Genero**
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Modifica**: [**BOE-A-1984-17387**](./L30_1984_medidas_reforma_funcion_publica.md)
+- **Modifica**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Modifica**: [**BOE-A-1987-15278**](../02_gestion_y_administracion_centros/L12_1987_establecimiento_gratuidad_estudios_bachillerato_formacion_profesional.md)
+- **Desarrolla**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Desarrolla**: [**BOE-A-1984-17387**](./L30_1984_medidas_reforma_funcion_publica.md)
+- **Desarrolla**: [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
+- **Desarrolla**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- **Cita**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Cita**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- **Cita**: [**BOE-A-2002-12018**](../03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md)
+- **Cita**: [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
+- **Cita**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Cita**: [**BOE-A-1984-17387**](./L30_1984_medidas_reforma_funcion_publica.md)
+- **Concordancia**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Concordancia**: [**BOE-A-2002-12018**](../03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md)
+- **Concordancia**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Fundamentado en**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Fundamentado en**: [**BOE-A-1984-17387**](./L30_1984_medidas_reforma_funcion_publica.md)
+- **Fundamentado en**: [**BOE-A-1987-15278**](../02_gestion_y_administracion_centros/L12_1987_establecimiento_gratuidad_estudios_bachillerato_formacion_profesional.md)
+- **Fundamentado en**: [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
+- **Fundamentado en**: [**BOE-A-2002-12018**](../03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md)
+- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](./DOC1_constitucion_espanola.md)
+- **Fundamentado en**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
 - **Desarrollado por**: [**RD132_2010 Requisitos Minimos de Centros Docentes**](../02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
 - **Desarrollado por**: [**RD1364_2010 Regulacion del Concurso de Traslados Docente**](../08_personal_docente/RD1364_2010_regula_concurso_traslados_ambito_estatal_entre.md)
 - **Desarrollado por**: [**RD157_2022 Ensenanzas Minimas de Educacion Primaria**](../03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
@@ -3316,191 +3506,12 @@ JOSÉ LUIS RODRÍGUEZ ZAPATERO
 - **Desarrollado por**: [**RD476_2013 Cualificacion del Profesorado en Centros Privados**](../02_gestion_y_administracion_centros/RD476_2013_regulan_condiciones_cualificacion_formacion_profesorado_centros.md)
 - **Desarrollado por**: [**RD943_2003 Flexibilizacion para Alumnado con Altas Capacidades**](../06_atencion_diversidad_y_orientacion/RD943_2003_regulan_condiciones_flexibilizar_duracion_diversos_niveles.md)
 - **Desarrollado por**: [**RD95_2022 Ensenanzas Minimas de Educacion Infantil**](../03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md)
-- **Desarrollado por**: [**Resolucion BOC 66**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R2_6_2011_corrigen_errores_materiales_resolucion_dicta_instrucciones.md)
 - **Desarrollado por**: [**BOE-A-2010-10321**](../05_alumnado_y_servicios_escolares/RD828_2010_traspaso_comunidad_autonoma_canarias_medios_adscritos.md)
-- **Desarrollado por**: [**Resolucion BOC 94**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R12_1_2012_dictan_instrucciones_procedimiento_establecen_indicadores_evaluacion.md)
-- **Desarrollado por**: [**Resolucion BOC 15**](../../autonómica/canarias/02_gestion_y_administracion_centros/R9_5_1995_autorizan_determinados_ingresos_fijan_precios_maximos.md)
-- **Desarrollado por**: [**Resolucion BOC 77**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R14_10_2002_dictan_instrucciones_realizacion_horas_lectivas_extraordinarias.md)
-- **Desarrollado por**: [**Resolucion BOC 138**](../../autonómica/canarias/08_personal_docente/R10_8_2005_relativa_deposito_registro_publicacion_acuerdo_ratifica.md)
-- **Desarrollado por**: [**Resolucion BOC 112**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R6_3_2026_corrige_error_resolucion_convoca_procedimiento_admision.md)
-- **Desarrollado por**: [**D9_2022 Admision del Alumnado en Canarias**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/D9_2022_regula_admision_alumnado_centros_docentes_publicos.md)
-- **Desarrollado por**: [**Resolucion BOC 44**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R30_10_2024_dictan_instrucciones_orientaciones_implantacion_desarrollo_grados.md)
-- **Desarrollado por**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../../autonómica/canarias/01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
-- **Desarrollado por**: [**Resolucion BOC 20**](../../autonómica/canarias/02_gestion_y_administracion_centros/R28_7_2010_modifica_modelo_ha_ajustarse_certificacion_acuerdo.md)
-- **Desarrollado por**: [**Resolucion BOC 72**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R12_5_2011_ver_resolucion_correccion_errores.md)
-- **Desarrollado por**: [**Resolucion BOC 41**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R26_3_2026_amplian_resolucion_dicta_instrucciones_orientaciones_implantacion.md)
-- **Desarrollado por**: [**Resolucion BOC 85**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R10_4_2026_corrige_error_resolucion_mazo_establece_calendario.md)
-- **Desarrollado por**: [**Resolucion BOC 96**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/Rsn_de2026_convoca_sistema_libre_designacion_provision.md)
-- **Desarrollado por**: [**Resolucion BOC 67**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R20_4_2016_dictan_instrucciones_realizacion_practicas_externas_estudiantes.md)
-- **Desarrollado por**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
-- **Desarrollado por**: [**Resolucion BOC 120**](../../autonómica/canarias/06_atencion_diversidad_y_orientacion/R19_12_2013_resolucion_dic_innovacion_promocion_educativa_universidades.md)
-- **Desarrollado por**: [**Resolucion BOC 135**](../../autonómica/canarias/08_personal_docente/R15_2_2024_determina_procedimiento_acceso_listas_empleo_abiertas.md)
-- **Desarrollado por**: [**D74_2010 Seleccion de Personal Interino Docente**](../../autonómica/canarias/08_personal_docente/D74_2010_establece_procedimiento_seleccion_personal_funcionario_interino.md)
-- **Desarrollado por**: [**D40_2005 Ordenacion de Residencias Escolares**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/D40_2005_ordenacion_residencias_escolares_comunidad_autonoma_canarias.md)
-- **Desarrollado por**: [**Resolucion BOC 28**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R17_4_2026_corrige_error_resolucion_amplian_resolucion_dicta.md)
-- **Desarrollado por**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../../autonómica/canarias/01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
-- **Desarrollado por**: [**Resolucion BOC 55**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R26_6_2025_dictan_instrucciones_especificas_complementarias_curso_organizacion.md)
-- **Desarrollado por**: [**Resolucion BOC 69**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R27_11_2015_dictan_instrucciones_realizacion_trabajo_fin_estudios.md)
-- **Desarrollado por**: [**Resolucion BOC 118**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R30_4_2026_extracto_resolucion_establece_calendario_instrucciones_complementarias.md)
-- **Desarrollado por**: [**Resolucion BOC 52**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R18_11_2019_dictan_instrucciones_evaluacion_pruebas_certificacion_ensenanzas.md)
-- **Desarrollado por**: [**Resolucion BOC 10**](../../autonómica/canarias/02_gestion_y_administracion_centros/R28_2_2011_justicia_seguridad_actualiza_direccion_electronica_acceso.md)
-- **Desarrollado por**: [**D23_1995 Regulacion de la Orientacion Educativa en Canarias**](../../autonómica/canarias/06_atencion_diversidad_y_orientacion/D23_1995_regula_orientacion_educativa_comunidad_autonoma_canarias.md)
-- **Desarrollado por**: [**D102_2023 Ordenacion y Curriculo de la ESO en Canarias**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/D102_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria.md)
-- **Desarrollado por**: [**Resolucion BOC 33**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R25_2_2026_establece_distribucion_horaria_estructura_modular_grados.md)
-- **Desarrollado por**: [**Resolucion BOC 60**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R13_5_2015_innovacion_promocion_educativa_universidades_sostenibilidad_establecen.md)
-- **Desarrollado por**: [**Resolucion BOC 68**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R25_5_2011_dictan_instrucciones_organizacion_desarrollo_pruebas_acceso.md)
-- **Desarrollado por**: [**Resolucion BOC 47**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R21_2_2025_dictan_instrucciones_implantacion_itinerarios_formativos_formacion.md)
-- **Desarrollado por**: [**Resolucion BOC 102**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R13_2_2026_convoca_procedimiento_admision_alumnado_ciclos_formativos.md)
-- **Desarrollado por**: [**Resolucion BOC 29**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R2_7_2026_modifican_cuadros_horarios_establecidos_resoluciones_dictan.md)
-- **Desarrollado por**: [**Resolucion BOC 131**](../../autonómica/canarias/08_personal_docente/R11_6_2020_dictan_instrucciones_organizacion_funcionamiento_curso_especifico.md)
-- **Desarrollado por**: [**Resolucion BOC 98**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R23_2_2026_dictan_instrucciones_tramitacion_electronica_titulos_academicos.md)
-- **Desarrollado por**: [**Resolucion BOC 21**](../../autonómica/canarias/02_gestion_y_administracion_centros/R28_7_2022_modifica_parcialmente_resolucion_aprueba_publica_normas.md)
-- **Desarrollado por**: [**Resolucion BOC 32**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R25_2_2026_niveles_ciclos_formativos_grado_medio_ciclos.md)
-- **Desarrollado por**: [**Resolucion BOC 27**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R10_12_2024_dictan_instrucciones_orientaciones_implantacion_desarrollo_oferta.md)
-- **Desarrollado por**: [**O7_6_2007 Medidas de Atencion a la Diversidad en la Ensenanza Basica**](../../autonómica/canarias/06_atencion_diversidad_y_orientacion/O7_6_2007_regulan_medidas_atencion_diversidad_ensenanza_basica.md)
-- **Desarrollado por**: [**D82_1994 Regulacion de los Centros del Profesorado (CEP)**](../../autonómica/canarias/08_personal_docente/D82_1994_regulan_creacion_organizacion_funcionamiento_centros_profesorado.md)
-- **Desarrollado por**: [**Resolucion BOC 38**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_6.md)
-- **Desarrollado por**: [**Resolucion BOC 14**](../../autonómica/canarias/02_gestion_y_administracion_centros/R27_10_2021_ordena_publicacion_convenio_marco_cooperacion_entre.md)
-- **Desarrollado por**: [**Resolucion BOC 42**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R26_11_2025_dictan_instrucciones_implantacion_desarrollo_oferta_dobles.md)
-- **Desarrollado por**: [**Resolucion BOC 89**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R20_2_2025_escolarizacion_servicios_complementarios_establece_calendario_escolar.md)
-- **Desarrollado por**: [**Resolucion BOC 25**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
-- **Desarrollado por**: [**Resolucion BOC 63**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R7_4_2025_dictan_instrucciones_planificacion_realizacion_gestion_ambito.md)
-- **Desarrollado por**: [**Resolucion BOC 18**](../../autonómica/canarias/02_gestion_y_administracion_centros/R2_11_2018_innovacion_promocion_educativa_dictan_instrucciones_tramitacion.md)
-- **Desarrollado por**: [**Resolucion BOC 86**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R26_1_2026_modifica_resolucion_establece_calendario_escolar_dicta.md)
-- **Desarrollado por**: [**L1_1997 Ley de Atencion Integral a los Menores de Canarias**](../../autonómica/canarias/01_marco_normativo_general_y_organico/L1_1997_atencion_integral_menores.md)
-- **Desarrollado por**: [**Resolucion BOC 58**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R3_2_2012_dictan_instrucciones_elaboracion_pruebas_comunes_obtencion.md)
-- **Desarrollado por**: [**Resolucion BOC 16**](../../autonómica/canarias/02_gestion_y_administracion_centros/R11_9_2014_infancia_familia_resolucion_establecen_instrucciones_ordenes.md)
-- **Desarrollado por**: [**Resolucion BOC 91**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R20_6_2024_resoluci_n_junio.md)
-- **Desarrollado por**: [**Resolucion BOC 129**](../../autonómica/canarias/08_personal_docente/R14_10_2002_dictan_instrucciones_realizacion_horas_lectivas_extraordinarias.md)
-- **Desarrollado por**: [**Resolucion BOC 48**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R26_3_2019_determina_acceso_distintos_cursos_ensenanzas_idiomas.md)
-- **Desarrollado por**: [**Resolucion BOC 107**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R24_2_2025_convoca_procedimiento_admision_alumnado_ciclos_formativos.md)
-- **Desarrollado por**: [**Resolucion BOC 116**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R26_3_2026_convocan_premios_extraordinarios_educacion_secundaria_obligatoria.md)
-- **Desarrollado por**: [**Resolucion BOC 97**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R11_4_2025_escolarizacion_servicios_complementarios_aprueba_instruccion_ayudas.md)
-- **Desarrollado por**: [**Resolucion BOC 95**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R2_12_2025_convoca_procedimiento_seleccion_directores_directoras_centros.md)
-- **Desarrollado por**: [**Resolucion BOC 7**](../../autonómica/canarias/02_gestion_y_administracion_centros/R30_6_2022_agencia_canaria_calidad_universitaria_evaluacion_educativa.md)
-- **Desarrollado por**: [**L6_2014 Ley Canaria de Educacion**](../../autonómica/canarias/01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Desarrollado por**: [**O25_2_2003 Regulacion de Comedores Escolares**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O25_2_2003_regula_organizacion_funcionamiento_comedores_escolares_centros.md)
-- **Desarrollado por**: [**Resolucion BOC 130**](../../autonómica/canarias/08_personal_docente/R10_1_2018_dispone_publicacion_boletin_oficial_canarias_acuerdo.md)
-- **Desarrollado por**: [**Resolucion BOC 84**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R9_7_2004_hace_publico_reglamento_regula_universidad_palmas.md)
-- **Desarrollado por**: [**Resolucion BOC 8**](../../autonómica/canarias/02_gestion_y_administracion_centros/R20_11_2007_inspeccion_general_servicios_resolucion_publica_protocolo.md)
-- **Desarrollado por**: [**Resolucion BOC 101**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R24_6_2026_corrige_resolucion_dicta_instrucciones_proceso_admision.md)
-- **Desarrollado por**: [**Resolucion BOC 13**](../../autonómica/canarias/02_gestion_y_administracion_centros/R9_1_2019_resolucion_crea_sello_electronico_2.md)
-- **Desarrollado por**: [**Resolucion BOC 71**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R8_2_2017_dictan_instrucciones_proceso_evaluacion_ensenanzas_artisticas.md)
-- **Desarrollado por**: [**Resolucion BOC 56**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R27_2_2018_determinan_caracteristicas_pruebas_obtencion_certificado_nivel.md)
-- **Desarrollado por**: [**Resolucion BOC 103**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R13_2_2026_dictan_instrucciones_proceso_admision_alumnado_ciclos.md)
-- **Desarrollado por**: [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../../autonómica/canarias/01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- **Desarrollado por**: [**Resolucion BOC 59**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/Rsn_numero_convocan_pruebas_obtencion_certificados_nivel.md)
-- **Desarrollado por**: [**D52_2009 Reglamento de Ordenacion de la Inspeccion de Educacion**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/D52_2009_aprueba_reglamento_ordenacion_inspeccion_educacion_comunidad.md)
-- **Desarrollado por**: [**Resolucion BOC 123**](../../autonómica/canarias/06_atencion_diversidad_y_orientacion/R28_5_2015_ordena_publicacion_convenio_colaboracion_entre_universidades.md)
-- **Desarrollado por**: [**Resolucion BOC 31**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R21_4_2022_dictan_instrucciones_organizacion_funcionamiento_curso_especifico.md)
-- **Desarrollado por**: [**L16_2003 Prevencion y Proteccion de Mujeres contra la Violencia de Genero**](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/L16_2003_prevencion_proteccion_integral_mujeres_contra_violencia.md)
-- **Desarrollado por**: [**Resolucion BOC 79**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R19_5_2021_dictan_instrucciones_organizacion_funcionamiento_curso_especifico.md)
-- **Desarrollado por**: [**Decreto BOC 212/1991**](../../autonómica/canarias/01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
-- **Desarrollado por**: [**Resolucion BOC 57**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R27_6_2023_resoluci_n_junio_direcci_n_general.md)
-- **Desarrollado por**: [**Resolucion BOC 110**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R27_2_2026_corrige_error_resolucion_convoca_procedimiento_admision.md)
-- **Desarrollado por**: [**Resolucion BOC 139**](../../autonómica/canarias/08_personal_docente/R24_2_2026_dictan_instrucciones_regulacion_periodo_vacacional_regimen.md)
-- **Desarrollado por**: [**Resolucion BOC 30**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R2_5_2025_resoluci_n_mayo_direcci_n_general.md)
-- **Desarrollado por**: [**D114_2011 Decreto de Convivencia Escolar**](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
-- **Desarrollado por**: [**Resolucion BOC 4**](../../autonómica/canarias/01_marco_normativo_general_y_organico/R16_3_2017_delega_competencia_materia_contratos_menores_material.md)
-- **Desarrollado por**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
-- **Desarrollado por**: [**Resolucion BOC 121**](../../autonómica/canarias/06_atencion_diversidad_y_orientacion/R9_2_2011_dictan_instrucciones_procedimientos_plazos_atencion_educativa.md)
-- **Desarrollado por**: [**D234_1996 Regulacion de AMPAS y Federaciones en Canarias**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/D234_1996_regulan_asociaciones_madres_padres_alumnos_federaciones.md)
-- **Desarrollado por**: [**D276_1997 Gestion Economica de Centros Docentes Publicos**](../../autonómica/canarias/02_gestion_y_administracion_centros/D276_1997_regula_procedimiento_gestion_economica_centros_docentes.md)
-- **Desarrollado por**: [**Resolucion BOC 61**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R_e_innovacion_dictan_instrucciones_regular.md)
-- **Desarrollado por**: [**Resolucion BOC 132**](../../autonómica/canarias/08_personal_docente/R27_7_2022_aprueban_nuevos_criterios_dotacion_profesorado_conformidad.md)
-- **Desarrollado por**: [**Resolucion BOC 114**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R22_5_2018_dictan_instrucciones_concesion_premios_extraordinarios_ensenanzas.md)
-- **Desarrollado por**: [**Resolucion BOC 34**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_2.md)
-- **Desarrollado por**: [**D123/2023 Estructura Organica del Gobierno de Canarias**](../../autonómica/canarias/01_marco_normativo_general_y_organico/D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md)
-- **Desarrollado por**: [**Resolucion BOC 62**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R14_4_2026_dictan_instrucciones_planificacion_realizacion_gestion_ambito.md)
-- **Desarrollado por**: [**Resolucion BOC 75**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R4_2_2017_dictan_instrucciones_proceso_evaluacion_ensenanzas_deportivas.md)
-- **Desarrollado por**: [**Resolucion BOC 104**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R17_2_2025_escolarizacion_servicios_complementarios_dictan_instrucciones_especificas.md)
-- **Desarrollado por**: [**Resolucion BOC 54**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R23_7_2004_dictan_instrucciones_organizacion_funcionamiento_escuelas_oficiales.md)
-- **Desarrollado por**: [**D109_1999 Colectivos de Escuelas Rurales (CER)**](../../autonómica/canarias/02_gestion_y_administracion_centros/D109_1999_regula_regimen_creacion_funcionamiento_colectivos_escuelas.md)
-- **Desarrollado por**: [**Resolucion BOC 125**](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/R19_2_2025_establece_protocolo_actuacion_ante_situaciones_acoso.md)
-- **Desarrollado por**: [**Resolucion BOC 88**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R19_3_2025_escolarizacion_servicios_complementarios_corrige_error_resolucion.md)
-- **Desarrollado por**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
-- **Desarrollado por**: [**Resolucion BOC 49**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R10_4_2026_convocan_pruebas_certificacion_ensenanzas_idiomas_regimen.md)
-- **Desarrollado por**: [**Resolucion BOC 108**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R24_2_2025_dictan_instrucciones_proceso_admision_alumnado_ciclos.md)
-- **Desarrollado por**: [**Resolucion BOC 136**](../../autonómica/canarias/08_personal_docente/R25_5_2017_regula_programa_mejora_estabilidad_claustros_docentes.md)
-- **Desarrollado por**: [**Resolucion BOC 40**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R25_6_2026_dictan_instrucciones_organizacion_funcionamiento_cursos_acceso.md)
-- **Desarrollado por**: [**Resolucion BOC 93**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R3_6_2024_resoluci_n_junio.md)
-- **Desarrollado por**: [**Resolucion BOC 53**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R19_11_2025_dictan_instrucciones_organizacion_aplicacion_curso.md)
-- **Desarrollado por**: [**Resolucion BOC 2**](../../autonómica/canarias/01_marco_normativo_general_y_organico/R20_1_2017_innovacion_promocion_educativa_delega_directora_agencia.md)
-- **Desarrollado por**: [**Resolucion BOC 119**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R8_8_2025_escolarizacion_servicios_complementarios_aprueban_instrucciones_organizacion.md)
-- **Desarrollado por**: [**L4_2023 Ley del Gobierno de Canarias**](../../autonómica/canarias/01_marco_normativo_general_y_organico/L4_2023_presidencia_gobierno_canarias.md)
-- **Desarrollado por**: [**Resolucion BOC 39**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_7.md)
-- **Desarrollado por**: [**Resolucion BOC 76**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R14_7_2004_dictan_instrucciones_funcionamiento_aulas_mentor.md)
-- **Desarrollado por**: [**D101_2023 Ordenacion y Curriculo de Educacion Primaria en Canarias**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/D101_2023_establece_ordenacion_curriculo_educacion_primaria_comunidad.md)
-- **Desarrollado por**: [**Resolucion BOC 22**](../../autonómica/canarias/02_gestion_y_administracion_centros/R29_1_2019_aprueba_convocatoria_reconocimiento_trayectoria_proyeccion_internacional.md)
-- **Desarrollado por**: [**Resolucion BOC 99**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R25_3_2026_aprueba_instruccion_ayudas_prestamo_libros_texto.md)
-- **Desarrollado por**: [**Resolucion BOC 17**](../../autonómica/canarias/02_gestion_y_administracion_centros/R2_3_2017_innovacion_promocion_educativa_establecen_procedimientos_administrativos.md)
-- **Desarrollado por**: [**Resolucion BOC 87**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R29_5_2026_dictan_instrucciones_especificas_complementarias_curso_organizacion.md)
-- **Desarrollado por**: [**Resolucion BOC 109**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R27_2_2024_dgacesc_dictan_instrucciones_proceso_admision_alumnado.md)
-- **Desarrollado por**: [**Resolucion BOC 113**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R8_4_2026_corrige_resolucion_dicta_instrucciones_proceso_admision.md)
-- **Desarrollado por**: [**Resolucion BOC 128**](../../autonómica/canarias/08_personal_docente/R23_3_2009_determinan_zonas_actuacion_red_publica_centros.md)
-- **Desarrollado por**: [**O28_9_2023 Instrucciones de Organizacion y Funcionamiento de Centros**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/O28_9_2023_aprueban_instrucciones_organizacion_funcionamiento_centros_docentes.md)
-- **Desarrollado por**: [**Resolucion BOC 51**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R18_4_2023_dictan_instrucciones_organizacion_cursos_especializacion_idiomas.md)
-- **Desarrollado por**: [**Resolucion BOC 83**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R7_11_2006_hacen_publicas_modificaciones_reglamento_regula_universidad.md)
-- **Desarrollado por**: [**Decreto BOC 135/2016**](../../autonómica/canarias/01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
-- **Desarrollado por**: [**Resolucion BOC 6**](../../autonómica/canarias/02_gestion_y_administracion_centros/R24_2_2017_resolucion_crea_sello_electronico_innovacion_promocion.md)
-- **Desarrollado por**: [**Resolucion BOC 78**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R18_2_2015_dispone_publicacion_reglamento_acceso_universidad_laguna.md)
-- **Desarrollado por**: [**Resolucion BOC 46**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R9_6_2025_dictan_instrucciones_respecto_proceso_evaluacion_ciclos.md)
-- **Desarrollado por**: [**Resolucion BOC 117**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R15_7_1992_dictan_instrucciones_organizacion_funcionamiento_residencias_escolares.md)
-- **Desarrollado por**: [**Resolucion BOC 3**](../../autonómica/canarias/01_marco_normativo_general_y_organico/R12_2_2021_delega_direcciones_territoriales_educacion_determinada_competencia.md)
-- **Desarrollado por**: [**Resolucion BOC 70**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R6_11_2017_dictan_instrucciones_organizacion_evaluacion_modulos_obra.md)
-- **Desarrollado por**: [**Resolucion BOC 111**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R5_2_2026_dgacesc_convoca_procedimiento_admision_alumnado_centros.md)
-- **Desarrollado por**: [**D25_2018 Regulacion de la Atencion a la Diversidad en Canarias**](../../autonómica/canarias/06_atencion_diversidad_y_orientacion/D25_2018_regula_atencion_diversidad_ambito_ensenanzas_no.md)
-- **Desarrollado por**: [**D168_2009 Prevencion de Riesgos Laborales en la Administracion Canaria**](../../autonómica/canarias/02_gestion_y_administracion_centros/D168_2009_adapta_normativa_prevencion_riesgos_laborales_ambito.md)
-- **Desarrollado por**: [**Resolucion BOC 23**](../../autonómica/canarias/02_gestion_y_administracion_centros/R10_6_2021_universidades_deportes_establece_composicion_comision_seguimiento.md)
-- **Desarrollado por**: [**Resolucion BOC 100**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R28_8_2017_innovacion_promocion_educativa_dictan_instrucciones_tramitacion.md)
-- **Desarrollado por**: [**Resolucion BOC 122**](../../autonómica/canarias/06_atencion_diversidad_y_orientacion/R8_2_2018_ordena_publicacion_convenio_colaboracion_entre.md)
-- **Desarrollado por**: [**Resolucion BOC 126**](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/R21_6_2018_dictan_instrucciones_organizacion_funcionamiento_dirigidas_centros.md)
-- **Desarrollado por**: [**Resolucion BOC 127**](../../autonómica/canarias/08_personal_docente/R15_5_1998_establecen_criterios_reconocimiento_certificacion_actividades_formacion.md)
-- **Desarrollado por**: [**Resolucion BOC 24**](../../autonómica/canarias/02_gestion_y_administracion_centros/R13_3_2015_dictan_instrucciones_oferta_educativa_recursos_escuelas.md)
-- **Desarrollado por**: [**Resolucion BOC 81**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R28_11_2022_adaptan_documentos_oficiales_evaluacion_educacion_basica.md)
-- **Desarrollado por**: [**Resolucion BOC 43**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R29_7_2025_comunidad_autonoma_canarias_celebrar_curso_escolar.md)
-- **Desarrollado por**: [**Resolucion BOC 137**](../../autonómica/canarias/08_personal_docente/R29_4_2025_adoptan_medidas_necesarias_aplicacion_acuerdo_modifica.md)
-- **Desarrollado por**: [**Resolucion BOC 26**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R16_6_2026_ordena_publicacion_protocolo_general_actuacion_entre.md)
-- **Desarrollado por**: [**Resolucion BOC 5**](../../autonómica/canarias/02_gestion_y_administracion_centros/R15_3_2016_resolucion_ordena_publicacion_convenio_colaboracion_entre.md)
-- **Desarrollado por**: [**Resolucion BOC 115**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R26_3_2026_convocan_premios_extraordinarios_bachillerato_ambito_comunidad.md)
-- **Desarrollado por**: [**Resolucion BOC 90**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R15_6_2026_convoca_proceso_aprueba_calendario_renovacion_parcial.md)
-- **Desarrollado por**: [**Resolucion BOC 9**](../../autonómica/canarias/02_gestion_y_administracion_centros/R25_6_2018_dispone_publicacion_acuerdo_aprueba_instrucciones_conforman.md)
-- **Desarrollado por**: [**L2_1987 Ley de la Funcion Publica Canaria**](../../autonómica/canarias/01_marco_normativo_general_y_organico/L2_1987_funcion_publica_canaria.md)
-- **Desarrollado por**: [**Resolucion BOC 134**](../../autonómica/canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
-- **Desarrollado por**: [**Resolucion BOC 12**](../../autonómica/canarias/02_gestion_y_administracion_centros/R9_1_2019_resolucion_crea_sello_electronico.md)
-- **Desarrollado por**: [**D196_2022 Ordenacion y Curriculo de Educacion Infantil en Canarias**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/D196_2022_establece_ordenacion_curriculo_educacion_infantil_comunidad.md)
-- **Desarrollado por**: [**Resolucion BOC 65**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R27_7_2004_resolucion_hacen_publicas_instrucciones_dictadas_organizacion.md)
-- **Desarrollado por**: [**Resolucion BOC 37**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_5.md)
-- **Desarrollado por**: [**Resolucion BOC 80**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R24_5_2021_actualizan_instrucciones_imparticion_cursos_preparacion_pruebas.md)
-- **Desarrollado por**: [**Resolucion BOC 19**](../../autonómica/canarias/02_gestion_y_administracion_centros/R2_11_2018_innovacion_promocion_educativa_dictan_instrucciones_tramitacion_2.md)
-- **Desarrollado por**: [**Resolucion BOC 11**](../../autonómica/canarias/02_gestion_y_administracion_centros/R21_3_2019_resolucion_crea_sello_electronico.md)
-- **Desarrollado por**: [**Resolucion BOC 50**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R14_1_2014_determinan_caracteristicas_pruebas_comunes_obtencion_certificado.md)
-- **Desarrollado por**: [**Resolucion BOC 36**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_4.md)
-- **Desarrollado por**: [**Resolucion BOC 105**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R18_2_2026_dgacesc_corrige_error_resolucion_convoca_procedimiento.md)
-- **Desarrollado por**: [**Resolucion BOC 92**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R26_5_2026_resoluci_n_mayo.md)
-- **Desarrollado por**: [**O1_9_2010 Organizacion y Funcionamiento de los EOEP en Canarias**](../../autonómica/canarias/06_atencion_diversidad_y_orientacion/O1_9_2010_desarrolla_organizacion_funcionamiento_equipos_orientacion_educativa.md)
-- **Desarrollado por**: [**Resolucion BOC 1**](../../autonómica/canarias/01_marco_normativo_general_y_organico/R30_6_2017_dictan_instrucciones_actuacion_centros_docentes_sostenidos.md)
-- **Desarrollado por**: [**Resolucion BOC 106**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R18_3_2025_corrigen_errores_instrucciones_proceso_admision_alumnado.md)
-- **Desarrollado por**: [**O2_8_2006 Regulacion del Transporte Escolar en Canarias**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O2_8_2006_aprueban_bases_regulan_prestacion_servicio_transporte.md)
-- **Desarrollado por**: [**Resolucion BOC 82**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R5_11_2020_dictan_instrucciones_organizacion_funcionamiento_niveles_basico.md)
-- **Desarrollado por**: [**Resolucion BOC 35**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_3.md)
-- **Desarrollado por**: [**Resolucion BOC 74**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R10_7_2019_dictan_instrucciones_relativas_procedimiento_reconocimiento_correspondencias.md)
-- **Desarrollado por**: [**D103_2023 Ordenacion y Curriculo del Bachillerato en Canarias**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/D103_2023_establece_ordenacion_curriculo_bachillerato_comunidad_autonoma.md)
-- **Fundamentado en**: [**BOE-A-1984-17387**](./L30_1984_medidas_reforma_funcion_publica.md)
-- **Fundamentado en**: [**BOE-A-1987-15278**](../02_gestion_y_administracion_centros/L12_1987_establecimiento_gratuidad_estudios_bachillerato_formacion_profesional.md)
-- **Fundamentado en**: [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
-- **Fundamentado en**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- **Fundamentado en**: [**BOE-A-2002-12018**](../03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](./DOC1_constitucion_espanola.md)
-- **Fundamentado en**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
-- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
 - **Fundamento de**: [**BOE-A-1889-4763**](./RDsn_publica_codigo_civil.md)
 - **Fundamento de**: [**BOE-A-1971-1198**](../05_alumnado_y_servicios_escolares/D2078_1971_extiende_campo_aplicacion_seguro_escolar_alumnos.md)
 - **Fundamento de**: [**BOE-A-1985-19457**](../05_alumnado_y_servicios_escolares/RD1633_1985_fija_cuantia_cuota_seguro_escolar.md)
 - **Fundamento de**: [**BOE-A-1987-11341**](../02_gestion_y_administracion_centros/RD605_1987_regula_procedimiento_autorizacion_previa_desafectacion_edificios.md)
-- **Fundamento de**: [**BOE-A-1987-13494**](../02_gestion_y_administracion_centros/RD605_1987_desarrollo_real_decreto_regula_procedimiento_autorizacion.md)
+- **Fundamento de**: [**BOE-A-1987-13494**](../02_gestion_y_administracion_centros/O4_6_1987_desarrollo_real_decreto_regula_procedimiento_autorizacion.md)
 - **Fundamento de**: [**BOE-A-1988-6938**](../02_gestion_y_administracion_centros/RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md)
 - **Fundamento de**: [**BOE-A-1991-342**](./L1_1991_modificacion_codigos_civil_penal_materia_responsabilidad.md)
 - **Fundamento de**: [**BOE-A-1995-8730**](./RD365_1995_aprueba_reglamento_situaciones_administrativas_funcionarios_civiles.md)
@@ -3551,7 +3562,7 @@ JOSÉ LUIS RODRÍGUEZ ZAPATERO
 - **Fundamento de**: [**BOE-A-2019-317**](../03_ordenacion_curricular_y_ensenanzas/RD1_2019_establecen_principios_basicos_comunes_evaluacion_aplicables.md)
 - **Fundamento de**: [**BOE-A-2019-3307**](../08_personal_docente/L4_2019_mejora_condiciones_desempeno_docencia_ensenanza_ambito.md)
 - **Fundamento de**: [**BOE-A-2020-17274**](../03_ordenacion_curricular_y_ensenanzas/RD1085_2020_establecen_convalidaciones_modulos_profesionales_titulos_formacion.md)
-- **Fundamento de**: [**BOE-A-2021-18189**](../03_ordenacion_curricular_y_ensenanzas/Osn_efp_establece_equivalencia_efectos_acceso_ensenanzas.md)
+- **Fundamento de**: [**BOE-A-2021-18189**](../03_ordenacion_curricular_y_ensenanzas/O2_11_2021_establece_equivalencia_efectos_acceso_ensenanzas.md)
 - **Fundamento de**: [**BOE-A-2021-18812**](../03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md)
 - **Fundamento de**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Fundamento de**: [**BOE-A-2021-979**](../03_ordenacion_curricular_y_ensenanzas/RD1085_2020_correccion_errores_real_decreto_establecen_convalidaciones.md)
@@ -3576,368 +3587,25 @@ JOSÉ LUIS RODRÍGUEZ ZAPATERO
 - **Fundamento de**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
 - **Fundamento de**: [**RD443_2001 Condiciones de Seguridad en el Transporte Escolar**](../05_alumnado_y_servicios_escolares/RD443_2001_condiciones_seguridad_transporte_escolar_menores.md)
 - **Fundamento de**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- **Fundamento de**: [**Resolucion BOC 66**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R2_6_2011_corrigen_errores_materiales_resolucion_dicta_instrucciones.md)
 - **Fundamento de**: [**BOE-A-2010-10321**](../05_alumnado_y_servicios_escolares/RD828_2010_traspaso_comunidad_autonoma_canarias_medios_adscritos.md)
-- **Fundamento de**: [**Resolucion BOC 94**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R12_1_2012_dictan_instrucciones_procedimiento_establecen_indicadores_evaluacion.md)
-- **Fundamento de**: [**Resolucion BOC 15**](../../autonómica/canarias/02_gestion_y_administracion_centros/R9_5_1995_autorizan_determinados_ingresos_fijan_precios_maximos.md)
-- **Fundamento de**: [**Resolucion BOC 77**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R14_10_2002_dictan_instrucciones_realizacion_horas_lectivas_extraordinarias.md)
-- **Fundamento de**: [**Resolucion BOC 138**](../../autonómica/canarias/08_personal_docente/R10_8_2005_relativa_deposito_registro_publicacion_acuerdo_ratifica.md)
-- **Fundamento de**: [**Resolucion BOC 112**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R6_3_2026_corrige_error_resolucion_convoca_procedimiento_admision.md)
-- **Fundamento de**: [**D9_2022 Admision del Alumnado en Canarias**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/D9_2022_regula_admision_alumnado_centros_docentes_publicos.md)
-- **Fundamento de**: [**Resolucion BOC 44**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R30_10_2024_dictan_instrucciones_orientaciones_implantacion_desarrollo_grados.md)
-- **Fundamento de**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../../autonómica/canarias/01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
-- **Fundamento de**: [**Resolucion BOC 20**](../../autonómica/canarias/02_gestion_y_administracion_centros/R28_7_2010_modifica_modelo_ha_ajustarse_certificacion_acuerdo.md)
-- **Fundamento de**: [**Resolucion BOC 72**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R12_5_2011_ver_resolucion_correccion_errores.md)
-- **Fundamento de**: [**Resolucion BOC 41**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R26_3_2026_amplian_resolucion_dicta_instrucciones_orientaciones_implantacion.md)
-- **Fundamento de**: [**Resolucion BOC 85**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R10_4_2026_corrige_error_resolucion_mazo_establece_calendario.md)
-- **Fundamento de**: [**Resolucion BOC 96**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/Rsn_de2026_convoca_sistema_libre_designacion_provision.md)
-- **Fundamento de**: [**Resolucion BOC 67**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R20_4_2016_dictan_instrucciones_realizacion_practicas_externas_estudiantes.md)
-- **Fundamento de**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
-- **Fundamento de**: [**Resolucion BOC 120**](../../autonómica/canarias/06_atencion_diversidad_y_orientacion/R19_12_2013_resolucion_dic_innovacion_promocion_educativa_universidades.md)
-- **Fundamento de**: [**Resolucion BOC 135**](../../autonómica/canarias/08_personal_docente/R15_2_2024_determina_procedimiento_acceso_listas_empleo_abiertas.md)
-- **Fundamento de**: [**D74_2010 Seleccion de Personal Interino Docente**](../../autonómica/canarias/08_personal_docente/D74_2010_establece_procedimiento_seleccion_personal_funcionario_interino.md)
-- **Fundamento de**: [**D40_2005 Ordenacion de Residencias Escolares**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/D40_2005_ordenacion_residencias_escolares_comunidad_autonoma_canarias.md)
-- **Fundamento de**: [**Resolucion BOC 28**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R17_4_2026_corrige_error_resolucion_amplian_resolucion_dicta.md)
-- **Fundamento de**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../../autonómica/canarias/01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
-- **Fundamento de**: [**Resolucion BOC 55**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R26_6_2025_dictan_instrucciones_especificas_complementarias_curso_organizacion.md)
-- **Fundamento de**: [**Resolucion BOC 69**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R27_11_2015_dictan_instrucciones_realizacion_trabajo_fin_estudios.md)
-- **Fundamento de**: [**Resolucion BOC 118**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R30_4_2026_extracto_resolucion_establece_calendario_instrucciones_complementarias.md)
-- **Fundamento de**: [**Resolucion BOC 52**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R18_11_2019_dictan_instrucciones_evaluacion_pruebas_certificacion_ensenanzas.md)
-- **Fundamento de**: [**Resolucion BOC 10**](../../autonómica/canarias/02_gestion_y_administracion_centros/R28_2_2011_justicia_seguridad_actualiza_direccion_electronica_acceso.md)
-- **Fundamento de**: [**D23_1995 Regulacion de la Orientacion Educativa en Canarias**](../../autonómica/canarias/06_atencion_diversidad_y_orientacion/D23_1995_regula_orientacion_educativa_comunidad_autonoma_canarias.md)
-- **Fundamento de**: [**D102_2023 Ordenacion y Curriculo de la ESO en Canarias**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/D102_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria.md)
-- **Fundamento de**: [**Resolucion BOC 33**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R25_2_2026_establece_distribucion_horaria_estructura_modular_grados.md)
-- **Fundamento de**: [**Resolucion BOC 60**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R13_5_2015_innovacion_promocion_educativa_universidades_sostenibilidad_establecen.md)
-- **Fundamento de**: [**Resolucion BOC 68**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R25_5_2011_dictan_instrucciones_organizacion_desarrollo_pruebas_acceso.md)
-- **Fundamento de**: [**Resolucion BOC 47**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R21_2_2025_dictan_instrucciones_implantacion_itinerarios_formativos_formacion.md)
-- **Fundamento de**: [**Resolucion BOC 102**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R13_2_2026_convoca_procedimiento_admision_alumnado_ciclos_formativos.md)
-- **Fundamento de**: [**Resolucion BOC 29**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R2_7_2026_modifican_cuadros_horarios_establecidos_resoluciones_dictan.md)
-- **Fundamento de**: [**Resolucion BOC 131**](../../autonómica/canarias/08_personal_docente/R11_6_2020_dictan_instrucciones_organizacion_funcionamiento_curso_especifico.md)
-- **Fundamento de**: [**Resolucion BOC 98**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R23_2_2026_dictan_instrucciones_tramitacion_electronica_titulos_academicos.md)
-- **Fundamento de**: [**Resolucion BOC 21**](../../autonómica/canarias/02_gestion_y_administracion_centros/R28_7_2022_modifica_parcialmente_resolucion_aprueba_publica_normas.md)
-- **Fundamento de**: [**Resolucion BOC 32**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R25_2_2026_niveles_ciclos_formativos_grado_medio_ciclos.md)
-- **Fundamento de**: [**Resolucion BOC 27**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R10_12_2024_dictan_instrucciones_orientaciones_implantacion_desarrollo_oferta.md)
-- **Fundamento de**: [**O7_6_2007 Medidas de Atencion a la Diversidad en la Ensenanza Basica**](../../autonómica/canarias/06_atencion_diversidad_y_orientacion/O7_6_2007_regulan_medidas_atencion_diversidad_ensenanza_basica.md)
-- **Fundamento de**: [**D82_1994 Regulacion de los Centros del Profesorado (CEP)**](../../autonómica/canarias/08_personal_docente/D82_1994_regulan_creacion_organizacion_funcionamiento_centros_profesorado.md)
-- **Fundamento de**: [**Resolucion BOC 38**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_6.md)
-- **Fundamento de**: [**Resolucion BOC 14**](../../autonómica/canarias/02_gestion_y_administracion_centros/R27_10_2021_ordena_publicacion_convenio_marco_cooperacion_entre.md)
-- **Fundamento de**: [**Resolucion BOC 42**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R26_11_2025_dictan_instrucciones_implantacion_desarrollo_oferta_dobles.md)
-- **Fundamento de**: [**Resolucion BOC 89**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R20_2_2025_escolarizacion_servicios_complementarios_establece_calendario_escolar.md)
-- **Fundamento de**: [**Resolucion BOC 25**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
-- **Fundamento de**: [**Resolucion BOC 63**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R7_4_2025_dictan_instrucciones_planificacion_realizacion_gestion_ambito.md)
-- **Fundamento de**: [**Resolucion BOC 18**](../../autonómica/canarias/02_gestion_y_administracion_centros/R2_11_2018_innovacion_promocion_educativa_dictan_instrucciones_tramitacion.md)
-- **Fundamento de**: [**Resolucion BOC 86**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R26_1_2026_modifica_resolucion_establece_calendario_escolar_dicta.md)
-- **Fundamento de**: [**L1_1997 Ley de Atencion Integral a los Menores de Canarias**](../../autonómica/canarias/01_marco_normativo_general_y_organico/L1_1997_atencion_integral_menores.md)
-- **Fundamento de**: [**Resolucion BOC 58**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R3_2_2012_dictan_instrucciones_elaboracion_pruebas_comunes_obtencion.md)
-- **Fundamento de**: [**Resolucion BOC 16**](../../autonómica/canarias/02_gestion_y_administracion_centros/R11_9_2014_infancia_familia_resolucion_establecen_instrucciones_ordenes.md)
-- **Fundamento de**: [**Resolucion BOC 91**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R20_6_2024_resoluci_n_junio.md)
-- **Fundamento de**: [**Resolucion BOC 129**](../../autonómica/canarias/08_personal_docente/R14_10_2002_dictan_instrucciones_realizacion_horas_lectivas_extraordinarias.md)
-- **Fundamento de**: [**Resolucion BOC 48**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R26_3_2019_determina_acceso_distintos_cursos_ensenanzas_idiomas.md)
-- **Fundamento de**: [**Resolucion BOC 107**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R24_2_2025_convoca_procedimiento_admision_alumnado_ciclos_formativos.md)
-- **Fundamento de**: [**Resolucion BOC 116**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R26_3_2026_convocan_premios_extraordinarios_educacion_secundaria_obligatoria.md)
-- **Fundamento de**: [**Resolucion BOC 97**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R11_4_2025_escolarizacion_servicios_complementarios_aprueba_instruccion_ayudas.md)
-- **Fundamento de**: [**Resolucion BOC 95**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R2_12_2025_convoca_procedimiento_seleccion_directores_directoras_centros.md)
-- **Fundamento de**: [**Resolucion BOC 7**](../../autonómica/canarias/02_gestion_y_administracion_centros/R30_6_2022_agencia_canaria_calidad_universitaria_evaluacion_educativa.md)
-- **Fundamento de**: [**L6_2014 Ley Canaria de Educacion**](../../autonómica/canarias/01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamento de**: [**O25_2_2003 Regulacion de Comedores Escolares**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O25_2_2003_regula_organizacion_funcionamiento_comedores_escolares_centros.md)
-- **Fundamento de**: [**Resolucion BOC 130**](../../autonómica/canarias/08_personal_docente/R10_1_2018_dispone_publicacion_boletin_oficial_canarias_acuerdo.md)
-- **Fundamento de**: [**Resolucion BOC 84**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R9_7_2004_hace_publico_reglamento_regula_universidad_palmas.md)
-- **Fundamento de**: [**Resolucion BOC 8**](../../autonómica/canarias/02_gestion_y_administracion_centros/R20_11_2007_inspeccion_general_servicios_resolucion_publica_protocolo.md)
-- **Fundamento de**: [**Resolucion BOC 101**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R24_6_2026_corrige_resolucion_dicta_instrucciones_proceso_admision.md)
-- **Fundamento de**: [**Resolucion BOC 13**](../../autonómica/canarias/02_gestion_y_administracion_centros/R9_1_2019_resolucion_crea_sello_electronico_2.md)
-- **Fundamento de**: [**Resolucion BOC 71**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R8_2_2017_dictan_instrucciones_proceso_evaluacion_ensenanzas_artisticas.md)
-- **Fundamento de**: [**Resolucion BOC 56**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R27_2_2018_determinan_caracteristicas_pruebas_obtencion_certificado_nivel.md)
-- **Fundamento de**: [**Resolucion BOC 103**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R13_2_2026_dictan_instrucciones_proceso_admision_alumnado_ciclos.md)
-- **Fundamento de**: [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../../autonómica/canarias/01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- **Fundamento de**: [**Resolucion BOC 59**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/Rsn_numero_convocan_pruebas_obtencion_certificados_nivel.md)
-- **Fundamento de**: [**D52_2009 Reglamento de Ordenacion de la Inspeccion de Educacion**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/D52_2009_aprueba_reglamento_ordenacion_inspeccion_educacion_comunidad.md)
-- **Fundamento de**: [**Resolucion BOC 123**](../../autonómica/canarias/06_atencion_diversidad_y_orientacion/R28_5_2015_ordena_publicacion_convenio_colaboracion_entre_universidades.md)
-- **Fundamento de**: [**Resolucion BOC 31**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R21_4_2022_dictan_instrucciones_organizacion_funcionamiento_curso_especifico.md)
-- **Fundamento de**: [**L16_2003 Prevencion y Proteccion de Mujeres contra la Violencia de Genero**](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/L16_2003_prevencion_proteccion_integral_mujeres_contra_violencia.md)
-- **Fundamento de**: [**Resolucion BOC 79**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R19_5_2021_dictan_instrucciones_organizacion_funcionamiento_curso_especifico.md)
-- **Fundamento de**: [**Decreto BOC 212/1991**](../../autonómica/canarias/01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
-- **Fundamento de**: [**Resolucion BOC 57**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R27_6_2023_resoluci_n_junio_direcci_n_general.md)
-- **Fundamento de**: [**Resolucion BOC 110**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R27_2_2026_corrige_error_resolucion_convoca_procedimiento_admision.md)
-- **Fundamento de**: [**Resolucion BOC 139**](../../autonómica/canarias/08_personal_docente/R24_2_2026_dictan_instrucciones_regulacion_periodo_vacacional_regimen.md)
-- **Fundamento de**: [**Resolucion BOC 30**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R2_5_2025_resoluci_n_mayo_direcci_n_general.md)
-- **Fundamento de**: [**D114_2011 Decreto de Convivencia Escolar**](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
-- **Fundamento de**: [**Resolucion BOC 4**](../../autonómica/canarias/01_marco_normativo_general_y_organico/R16_3_2017_delega_competencia_materia_contratos_menores_material.md)
-- **Fundamento de**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
-- **Fundamento de**: [**Resolucion BOC 121**](../../autonómica/canarias/06_atencion_diversidad_y_orientacion/R9_2_2011_dictan_instrucciones_procedimientos_plazos_atencion_educativa.md)
-- **Fundamento de**: [**D234_1996 Regulacion de AMPAS y Federaciones en Canarias**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/D234_1996_regulan_asociaciones_madres_padres_alumnos_federaciones.md)
-- **Fundamento de**: [**D276_1997 Gestion Economica de Centros Docentes Publicos**](../../autonómica/canarias/02_gestion_y_administracion_centros/D276_1997_regula_procedimiento_gestion_economica_centros_docentes.md)
-- **Fundamento de**: [**Resolucion BOC 61**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R_e_innovacion_dictan_instrucciones_regular.md)
-- **Fundamento de**: [**Resolucion BOC 132**](../../autonómica/canarias/08_personal_docente/R27_7_2022_aprueban_nuevos_criterios_dotacion_profesorado_conformidad.md)
-- **Fundamento de**: [**Resolucion BOC 114**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R22_5_2018_dictan_instrucciones_concesion_premios_extraordinarios_ensenanzas.md)
-- **Fundamento de**: [**Resolucion BOC 34**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_2.md)
-- **Fundamento de**: [**D123/2023 Estructura Organica del Gobierno de Canarias**](../../autonómica/canarias/01_marco_normativo_general_y_organico/D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md)
-- **Fundamento de**: [**Resolucion BOC 62**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R14_4_2026_dictan_instrucciones_planificacion_realizacion_gestion_ambito.md)
-- **Fundamento de**: [**Resolucion BOC 75**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R4_2_2017_dictan_instrucciones_proceso_evaluacion_ensenanzas_deportivas.md)
-- **Fundamento de**: [**Resolucion BOC 104**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R17_2_2025_escolarizacion_servicios_complementarios_dictan_instrucciones_especificas.md)
-- **Fundamento de**: [**Resolucion BOC 54**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R23_7_2004_dictan_instrucciones_organizacion_funcionamiento_escuelas_oficiales.md)
-- **Fundamento de**: [**D109_1999 Colectivos de Escuelas Rurales (CER)**](../../autonómica/canarias/02_gestion_y_administracion_centros/D109_1999_regula_regimen_creacion_funcionamiento_colectivos_escuelas.md)
-- **Fundamento de**: [**Resolucion BOC 125**](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/R19_2_2025_establece_protocolo_actuacion_ante_situaciones_acoso.md)
-- **Fundamento de**: [**Resolucion BOC 88**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R19_3_2025_escolarizacion_servicios_complementarios_corrige_error_resolucion.md)
-- **Fundamento de**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
-- **Fundamento de**: [**Resolucion BOC 49**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R10_4_2026_convocan_pruebas_certificacion_ensenanzas_idiomas_regimen.md)
-- **Fundamento de**: [**Resolucion BOC 108**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R24_2_2025_dictan_instrucciones_proceso_admision_alumnado_ciclos.md)
-- **Fundamento de**: [**Resolucion BOC 136**](../../autonómica/canarias/08_personal_docente/R25_5_2017_regula_programa_mejora_estabilidad_claustros_docentes.md)
-- **Fundamento de**: [**Resolucion BOC 40**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R25_6_2026_dictan_instrucciones_organizacion_funcionamiento_cursos_acceso.md)
-- **Fundamento de**: [**Resolucion BOC 93**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R3_6_2024_resoluci_n_junio.md)
-- **Fundamento de**: [**Resolucion BOC 53**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R19_11_2025_dictan_instrucciones_organizacion_aplicacion_curso.md)
-- **Fundamento de**: [**Resolucion BOC 2**](../../autonómica/canarias/01_marco_normativo_general_y_organico/R20_1_2017_innovacion_promocion_educativa_delega_directora_agencia.md)
-- **Fundamento de**: [**Resolucion BOC 119**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R8_8_2025_escolarizacion_servicios_complementarios_aprueban_instrucciones_organizacion.md)
-- **Fundamento de**: [**L4_2023 Ley del Gobierno de Canarias**](../../autonómica/canarias/01_marco_normativo_general_y_organico/L4_2023_presidencia_gobierno_canarias.md)
-- **Fundamento de**: [**Resolucion BOC 39**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_7.md)
-- **Fundamento de**: [**Resolucion BOC 76**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R14_7_2004_dictan_instrucciones_funcionamiento_aulas_mentor.md)
-- **Fundamento de**: [**D101_2023 Ordenacion y Curriculo de Educacion Primaria en Canarias**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/D101_2023_establece_ordenacion_curriculo_educacion_primaria_comunidad.md)
-- **Fundamento de**: [**Resolucion BOC 22**](../../autonómica/canarias/02_gestion_y_administracion_centros/R29_1_2019_aprueba_convocatoria_reconocimiento_trayectoria_proyeccion_internacional.md)
-- **Fundamento de**: [**Resolucion BOC 99**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R25_3_2026_aprueba_instruccion_ayudas_prestamo_libros_texto.md)
-- **Fundamento de**: [**Resolucion BOC 17**](../../autonómica/canarias/02_gestion_y_administracion_centros/R2_3_2017_innovacion_promocion_educativa_establecen_procedimientos_administrativos.md)
-- **Fundamento de**: [**Resolucion BOC 87**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R29_5_2026_dictan_instrucciones_especificas_complementarias_curso_organizacion.md)
-- **Fundamento de**: [**Resolucion BOC 109**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R27_2_2024_dgacesc_dictan_instrucciones_proceso_admision_alumnado.md)
-- **Fundamento de**: [**Resolucion BOC 113**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R8_4_2026_corrige_resolucion_dicta_instrucciones_proceso_admision.md)
-- **Fundamento de**: [**Resolucion BOC 128**](../../autonómica/canarias/08_personal_docente/R23_3_2009_determinan_zonas_actuacion_red_publica_centros.md)
-- **Fundamento de**: [**O28_9_2023 Instrucciones de Organizacion y Funcionamiento de Centros**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/O28_9_2023_aprueban_instrucciones_organizacion_funcionamiento_centros_docentes.md)
-- **Fundamento de**: [**Resolucion BOC 51**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R18_4_2023_dictan_instrucciones_organizacion_cursos_especializacion_idiomas.md)
-- **Fundamento de**: [**Resolucion BOC 83**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R7_11_2006_hacen_publicas_modificaciones_reglamento_regula_universidad.md)
-- **Fundamento de**: [**Decreto BOC 135/2016**](../../autonómica/canarias/01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
-- **Fundamento de**: [**Resolucion BOC 6**](../../autonómica/canarias/02_gestion_y_administracion_centros/R24_2_2017_resolucion_crea_sello_electronico_innovacion_promocion.md)
-- **Fundamento de**: [**Resolucion BOC 78**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R18_2_2015_dispone_publicacion_reglamento_acceso_universidad_laguna.md)
-- **Fundamento de**: [**Resolucion BOC 46**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R9_6_2025_dictan_instrucciones_respecto_proceso_evaluacion_ciclos.md)
-- **Fundamento de**: [**Resolucion BOC 117**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R15_7_1992_dictan_instrucciones_organizacion_funcionamiento_residencias_escolares.md)
-- **Fundamento de**: [**Resolucion BOC 3**](../../autonómica/canarias/01_marco_normativo_general_y_organico/R12_2_2021_delega_direcciones_territoriales_educacion_determinada_competencia.md)
-- **Fundamento de**: [**Resolucion BOC 70**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R6_11_2017_dictan_instrucciones_organizacion_evaluacion_modulos_obra.md)
-- **Fundamento de**: [**Resolucion BOC 111**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R5_2_2026_dgacesc_convoca_procedimiento_admision_alumnado_centros.md)
-- **Fundamento de**: [**D25_2018 Regulacion de la Atencion a la Diversidad en Canarias**](../../autonómica/canarias/06_atencion_diversidad_y_orientacion/D25_2018_regula_atencion_diversidad_ambito_ensenanzas_no.md)
-- **Fundamento de**: [**D168_2009 Prevencion de Riesgos Laborales en la Administracion Canaria**](../../autonómica/canarias/02_gestion_y_administracion_centros/D168_2009_adapta_normativa_prevencion_riesgos_laborales_ambito.md)
-- **Fundamento de**: [**Resolucion BOC 23**](../../autonómica/canarias/02_gestion_y_administracion_centros/R10_6_2021_universidades_deportes_establece_composicion_comision_seguimiento.md)
-- **Fundamento de**: [**Resolucion BOC 100**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R28_8_2017_innovacion_promocion_educativa_dictan_instrucciones_tramitacion.md)
-- **Fundamento de**: [**Resolucion BOC 122**](../../autonómica/canarias/06_atencion_diversidad_y_orientacion/R8_2_2018_ordena_publicacion_convenio_colaboracion_entre.md)
-- **Fundamento de**: [**Resolucion BOC 126**](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/R21_6_2018_dictan_instrucciones_organizacion_funcionamiento_dirigidas_centros.md)
-- **Fundamento de**: [**Resolucion BOC 127**](../../autonómica/canarias/08_personal_docente/R15_5_1998_establecen_criterios_reconocimiento_certificacion_actividades_formacion.md)
-- **Fundamento de**: [**Resolucion BOC 24**](../../autonómica/canarias/02_gestion_y_administracion_centros/R13_3_2015_dictan_instrucciones_oferta_educativa_recursos_escuelas.md)
-- **Fundamento de**: [**Resolucion BOC 81**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R28_11_2022_adaptan_documentos_oficiales_evaluacion_educacion_basica.md)
-- **Fundamento de**: [**Resolucion BOC 43**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R29_7_2025_comunidad_autonoma_canarias_celebrar_curso_escolar.md)
-- **Fundamento de**: [**Resolucion BOC 137**](../../autonómica/canarias/08_personal_docente/R29_4_2025_adoptan_medidas_necesarias_aplicacion_acuerdo_modifica.md)
-- **Fundamento de**: [**Resolucion BOC 26**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R16_6_2026_ordena_publicacion_protocolo_general_actuacion_entre.md)
-- **Fundamento de**: [**Resolucion BOC 5**](../../autonómica/canarias/02_gestion_y_administracion_centros/R15_3_2016_resolucion_ordena_publicacion_convenio_colaboracion_entre.md)
-- **Fundamento de**: [**Resolucion BOC 115**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R26_3_2026_convocan_premios_extraordinarios_bachillerato_ambito_comunidad.md)
-- **Fundamento de**: [**Resolucion BOC 90**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R15_6_2026_convoca_proceso_aprueba_calendario_renovacion_parcial.md)
-- **Fundamento de**: [**Resolucion BOC 9**](../../autonómica/canarias/02_gestion_y_administracion_centros/R25_6_2018_dispone_publicacion_acuerdo_aprueba_instrucciones_conforman.md)
-- **Fundamento de**: [**L2_1987 Ley de la Funcion Publica Canaria**](../../autonómica/canarias/01_marco_normativo_general_y_organico/L2_1987_funcion_publica_canaria.md)
-- **Fundamento de**: [**Resolucion BOC 134**](../../autonómica/canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
-- **Fundamento de**: [**Resolucion BOC 12**](../../autonómica/canarias/02_gestion_y_administracion_centros/R9_1_2019_resolucion_crea_sello_electronico.md)
-- **Fundamento de**: [**D196_2022 Ordenacion y Curriculo de Educacion Infantil en Canarias**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/D196_2022_establece_ordenacion_curriculo_educacion_infantil_comunidad.md)
-- **Fundamento de**: [**Resolucion BOC 65**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R27_7_2004_resolucion_hacen_publicas_instrucciones_dictadas_organizacion.md)
-- **Fundamento de**: [**Resolucion BOC 37**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_5.md)
-- **Fundamento de**: [**Resolucion BOC 80**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R24_5_2021_actualizan_instrucciones_imparticion_cursos_preparacion_pruebas.md)
-- **Fundamento de**: [**Resolucion BOC 19**](../../autonómica/canarias/02_gestion_y_administracion_centros/R2_11_2018_innovacion_promocion_educativa_dictan_instrucciones_tramitacion_2.md)
-- **Fundamento de**: [**Resolucion BOC 11**](../../autonómica/canarias/02_gestion_y_administracion_centros/R21_3_2019_resolucion_crea_sello_electronico.md)
-- **Fundamento de**: [**Resolucion BOC 50**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R14_1_2014_determinan_caracteristicas_pruebas_comunes_obtencion_certificado.md)
-- **Fundamento de**: [**Resolucion BOC 36**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_4.md)
-- **Fundamento de**: [**Resolucion BOC 105**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R18_2_2026_dgacesc_corrige_error_resolucion_convoca_procedimiento.md)
-- **Fundamento de**: [**Resolucion BOC 92**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R26_5_2026_resoluci_n_mayo.md)
-- **Fundamento de**: [**O1_9_2010 Organizacion y Funcionamiento de los EOEP en Canarias**](../../autonómica/canarias/06_atencion_diversidad_y_orientacion/O1_9_2010_desarrolla_organizacion_funcionamiento_equipos_orientacion_educativa.md)
-- **Fundamento de**: [**Resolucion BOC 1**](../../autonómica/canarias/01_marco_normativo_general_y_organico/R30_6_2017_dictan_instrucciones_actuacion_centros_docentes_sostenidos.md)
-- **Fundamento de**: [**Resolucion BOC 106**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R18_3_2025_corrigen_errores_instrucciones_proceso_admision_alumnado.md)
-- **Fundamento de**: [**O2_8_2006 Regulacion del Transporte Escolar en Canarias**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O2_8_2006_aprueban_bases_regulan_prestacion_servicio_transporte.md)
-- **Fundamento de**: [**Resolucion BOC 82**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R5_11_2020_dictan_instrucciones_organizacion_funcionamiento_niveles_basico.md)
-- **Fundamento de**: [**Resolucion BOC 35**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_3.md)
-- **Fundamento de**: [**Resolucion BOC 74**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R10_7_2019_dictan_instrucciones_relativas_procedimiento_reconocimiento_correspondencias.md)
-- **Fundamento de**: [**D103_2023 Ordenacion y Curriculo del Bachillerato en Canarias**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/D103_2023_establece_ordenacion_curriculo_bachillerato_comunidad_autonoma.md)
+- **Fundamentos derecho**: [**CE_1978 Constitucion Espanola**](./DOC1_constitucion_espanola.md)
+- **Articulos**: [**BOE-A-1984-17387**](./L30_1984_medidas_reforma_funcion_publica.md)
+- **Articulos**: [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
+- **Articulos**: [**BOE-A-1987-15278**](../02_gestion_y_administracion_centros/L12_1987_establecimiento_gratuidad_estudios_bachillerato_formacion_profesional.md)
+- **Articulos**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Articulos**: [**BOE-A-2002-12018**](../03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md)
+- **Articulos**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
 
 ### Fundamentos de Derecho
-
-- [**CE_1978 Constitucion Espanola**](./DOC1_constitucion_espanola.md)
-- [**CE_1978 Constitucion Espanola**](./DOC1_constitucion_espanola.md)
-- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
 - [**BOE-A-1984-17387**](./L30_1984_medidas_reforma_funcion_publica.md)
 - [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
 - [**BOE-A-1987-15278**](../02_gestion_y_administracion_centros/L12_1987_establecimiento_gratuidad_estudios_bachillerato_formacion_profesional.md)
 - [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
 - [**BOE-A-2002-12018**](../03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md)
 - [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
 
----
-
-## Relaciones Normativas y Fundamentos de Derecho
-
-### Estructura y Concordancias Granulares
-- **Desarrolla**: `norm-es-c-1978`
-- **Desarrolla**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) desde *(Título V, Capítulo I. Participación en el funcionamiento y el gobierno de los centros., Art. 118)*
-- **Desarrolla**: `norm-es-c-1978` (Capítulo I, Art. 149, Art. 27) desde *(Título VII, Capítulo I. Alta Inspección artículo 149 Ámbito. Corresponde al Estado la alta inspección educativa, para garantizar el cumplimento de las facultades que le están atribuidas en materia de enseñanza y la observancia de los principios y normas constitucionales aplicables y demás normas básicas que desarrollan el artículo 27 de la Constitución.)*
-- **Desarrolla**: [**BOE-A-1984-17387**](./L30_1984_medidas_reforma_funcion_publica.md) desde *(Título VIII, D. Adicional sexta. Bases del régimen estatutario de la función pública docente.)*
-- **Desarrolla**: [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md) desde *(Título VIII, D. Adicional decimoquinta. Municipios, corporaciones o entidades locales.)*
-- **Desarrolla**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (D. Adicional primera) desde *(Título VIII, D. Final sexta. Desarrollo de la presente Ley.)*
-- **Desarrolla**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md) desde *(Título VIII, D. Final octava. Entrada en vigor.)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Modifica**: `norm-es-c-1978` (D. Derogatoria única)
-- **Modifica**: [**BOE-A-1984-17387**](./L30_1984_medidas_reforma_funcion_publica.md) desde *(Título VII, Capítulo II. Inspección educativa., Art. 152)*
-- **Modifica**: [**BOE-A-1984-17387**](./L30_1984_medidas_reforma_funcion_publica.md) desde *(Título VIII, D. Adicional decimotercera. Desempeño de la función inspectora por funcionarios no pertenecientes al cuerpo de inspectores de educación.)*
-- **Modifica**: [**BOE-A-1984-17387**](./L30_1984_medidas_reforma_funcion_publica.md) (Art. 29) desde *(Título VIII, D. Transitoria segunda. Jubilación voluntaria anticipada.)*
-- **Modifica**: [**BOE-A-1984-17387**](./L30_1984_medidas_reforma_funcion_publica.md) (D. Adicional decimoquinta) desde *(Título VIII, D. Transitoria segunda. Jubilación voluntaria anticipada.)*
-- **Modifica**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (D. Final primera) desde *(Título VIII, D. Final primera. Modificación de la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación.)*
-- **Modifica**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 4) desde *(Título VIII, D. Final primera. Modificación de la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación.)*
-- **Modifica**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 5) desde *(Título VIII, D. Final primera. Modificación de la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación.)*
-- **Modifica**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 6) desde *(Título VIII, D. Final primera. Modificación de la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación.)*
-- **Modifica**: [**BOE-A-1984-17387**](./L30_1984_medidas_reforma_funcion_publica.md) (D. Final segunda) desde *(Título VIII, D. Final segunda. Modificación de la [Ley 30/1984](./L30_1984_medidas_reforma_funcion_publica.md), de 2 de agosto, de Medidas para la Reforma de la Función Pública.)*
-- **Modifica**: [**BOE-A-1987-15278**](../02_gestion_y_administracion_centros/L12_1987_establecimiento_gratuidad_estudios_bachillerato_formacion_profesional.md) desde *(Título VIII, D. Final cuarta. Autonomía de gestión económica de los centros docentes públicos no universitarios.)*
-- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 4) desde *(Título IV, Capítulo I. Principios generales., Art. 108)*
-- **Fundamentado en**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) (Art. 100) desde *(Título VIII, D. Transitoria octava. Formación pedagógica y didáctica.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, Art. 5, D. Adicional decimoquinta, D. Final cuarta) desde *(Título VIII, D. Final quinta. Título competencial.)*
-- **Fundamentado en**: [**BOE-A-1984-17387**](./L30_1984_medidas_reforma_funcion_publica.md)
-- **Fundamentado en**: [**BOE-A-1987-15278**](../02_gestion_y_administracion_centros/L12_1987_establecimiento_gratuidad_estudios_bachillerato_formacion_profesional.md)
-- **Fundamentado en**: [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
-- **Fundamentado en**: [**BOE-A-2002-12018**](../03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](./DOC1_constitucion_espanola.md)
-- **Fundamentado en**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
-- **Fundamento de**: [**BOE-A-1889-4763**](./RDsn_publica_codigo_civil.md)
-- **Fundamento de**: [**BOE-A-1971-1198**](../05_alumnado_y_servicios_escolares/D2078_1971_extiende_campo_aplicacion_seguro_escolar_alumnos.md)
-- **Fundamento de**: [**BOE-A-1985-19457**](../05_alumnado_y_servicios_escolares/RD1633_1985_fija_cuantia_cuota_seguro_escolar.md)
-- **Fundamento de**: [**BOE-A-1987-11341**](../02_gestion_y_administracion_centros/RD605_1987_regula_procedimiento_autorizacion_previa_desafectacion_edificios.md)
-- **Fundamento de**: [**BOE-A-1987-13494**](../02_gestion_y_administracion_centros/RD605_1987_desarrollo_real_decreto_regula_procedimiento_autorizacion.md)
-- **Fundamento de**: [**BOE-A-1988-6938**](../02_gestion_y_administracion_centros/RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md)
-- **Fundamento de**: [**BOE-A-1991-342**](./L1_1991_modificacion_codigos_civil_penal_materia_responsabilidad.md)
-- **Fundamento de**: [**BOE-A-1995-8730**](./RD365_1995_aprueba_reglamento_situaciones_administrativas_funcionarios_civiles.md)
-- **Fundamento de**: [**BOE-A-1996-10210**](../02_gestion_y_administracion_centros/O30_4_1996_adecuan_nueva_ordenacion_educativa_determinados_criterios.md)
-- **Fundamento de**: [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
-- **Fundamento de**: [**BOE-A-2000-5990**](../03_ordenacion_curricular_y_ensenanzas/RD320_2000_establecen_titulos_tecnico_deportivo_tecnico_deportivo.md)
-- **Fundamento de**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- **Fundamento de**: [**BOE-A-2002-4371**](../03_ordenacion_curricular_y_ensenanzas/RD454_2002_ecd_establecen_elementos_basicos_informes_evaluacion.md)
-- **Fundamento de**: [**BOE-A-2004-15601**](./LO1774_2004_aprueba_reglamento_ley_organica_reguladora_responsabilidad.md)
-- **Fundamento de**: [**BOE-A-2005-21534**](../03_ordenacion_curricular_y_ensenanzas/RD1558_2005_regulan_requisitos_basicos_centros_integrados_formacion.md)
-- **Fundamento de**: [**BOE-A-2006-21648**](../02_gestion_y_administracion_centros/DOC1_instruccion_agencia_espanola_proteccion_datos_tratamiento.md)
-- **Fundamento de**: [**BOE-A-2007-10487**](../05_alumnado_y_servicios_escolares/RD596_2007_establece_ordenacion_general_ensenanzas_profesionales_artes.md)
-- **Fundamento de**: [**BOE-A-2007-19326**](../03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md)
-- **Fundamento de**: [**BOE-A-2007-22017**](../08_personal_docente/R17_12_2007_secretaria_estado_universidades_e_investigacion_publica.md)
-- **Fundamento de**: [**BOE-A-2007-22450**](../08_personal_docente/Osn_eci_establecen_requisitos_verificacion_titulos_universitarios.md)
-- **Fundamento de**: [**BOE-A-2007-5478**](../08_personal_docente/RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
-- **Fundamento de**: [**BOE-A-2009-20550**](../08_personal_docente/Osn_edu_aprueba_temario_fase_oposicion_procedimiento.md)
-- **Fundamento de**: [**BOE-A-2009-3424**](../03_ordenacion_curricular_y_ensenanzas/RD242_2009_establecen_convalidaciones_entre_ensenanzas_profesionales_musica.md)
-- **Fundamento de**: [**BOE-A-2010-11426**](../02_gestion_y_administracion_centros/RD860_2010_regulan_condiciones_formacion_inicial_profesorado_centros.md)
-- **Fundamento de**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamento de**: [**BOE-A-2010-12706**](../03_ordenacion_curricular_y_ensenanzas/Osn_edu_regula_curriculo_mixto_ensenanzas_acogidas.md)
-- **Fundamento de**: [**BOE-A-2010-13564**](../03_ordenacion_curricular_y_ensenanzas/RD935_2010_establecen_titulos_tecnico_deportivo_vela_aparejo.md)
-- **Fundamento de**: [**BOE-A-2010-4130**](../03_ordenacion_curricular_y_ensenanzas/RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md)
-- **Fundamento de**: [**BOE-A-2011-12632**](../03_ordenacion_curricular_y_ensenanzas/RD878_2011_establece_titulo_tecnico_deportivo_salvamento_socorrismo.md)
-- **Fundamento de**: [**BOE-A-2011-13117**](../02_gestion_y_administracion_centros/RD1146_2011_modifica_real_decreto_esteblecen_ensenanzas_minimas.md)
-- **Fundamento de**: [**BOE-A-2011-15628**](../08_personal_docente/Osn_edu_establece_formacion_equivalente_formacion_pedagogica.md)
-- **Fundamento de**: [**BOE-A-2011-16923**](../08_personal_docente/Osn_edu_regula_convocatoria_reconocimiento_certificacion_registro.md)
-- **Fundamento de**: [**BOE-A-2011-2615**](../03_ordenacion_curricular_y_ensenanzas/Osn_edu_establece_procedimiento_reconocimiento_formaciones_entrenadores.md)
-- **Fundamento de**: [**BOE-A-2012-5337**](../08_personal_docente/RD14_2012_real_decreto_ley_medidas_urgentes_racionalizacion.md)
-- **Fundamento de**: [**BOE-A-2012-8745**](../08_personal_docente/L2_2012_presupuestos_generales_estado_ano.md)
-- **Fundamento de**: [**BOE-A-2012-9282**](../08_personal_docente/L4_2012_medidas_administrativas_fiscales.md)
-- **Fundamento de**: [**BOE-A-2013-10219**](../03_ordenacion_curricular_y_ensenanzas/RD669_2013_establece_titulo_tecnico_deportivo_atletismo_fijan.md)
-- **Fundamento de**: [**BOE-A-2013-12632**](../07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
-- **Fundamento de**: [**BOE-A-2013-6281**](../08_personal_docente/Osn_ecd_modifica_orden_edu_establece_formacion.md)
-- **Fundamento de**: [**BOE-A-2014-2222**](../03_ordenacion_curricular_y_ensenanzas/RD126_2014_establece_curriculo_basico_educacion_primaria.md)
-- **Fundamento de**: [**BOE-A-2014-5591**](../03_ordenacion_curricular_y_ensenanzas/RD356_2014_establecen_siete_titulos_formacion_profesional_basica.md)
-- **Fundamento de**: [**BOE-A-2014-6008**](../03_ordenacion_curricular_y_ensenanzas/RD412_2014_establece_normativa_basica_procedimientos_admision_ensenanzas.md)
-- **Fundamento de**: [**BOE-A-2015-738**](../03_ordenacion_curricular_y_ensenanzas/Osn_ecd_describen_relaciones_entre_competencias_contenidos.md)
-- **Fundamento de**: [**BOE-A-2015-8043**](../02_gestion_y_administracion_centros/RD665_2015_desarrollan_determinadas_disposiciones_relativas_ejercicio_docencia.md)
-- **Fundamento de**: [**BOE-A-2015-8470**](./L26_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
-- **Fundamento de**: [**BOE-A-2015-8702**](../05_alumnado_y_servicios_escolares/Osn_ecd_crean_regulan_premios_nacionales_rendimiento.md)
-- **Fundamento de**: [**BOE-A-2015-9453**](../08_personal_docente/Osn_ecd_aprueban_temarios_han_regir_procedimientos_2.md)
-- **Fundamento de**: [**BOE-A-2015-9462**](../03_ordenacion_curricular_y_ensenanzas/RD774_2015_establecen_seis_titulos_formacion_profesional_basica.md)
-- **Fundamento de**: [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
-- **Fundamento de**: [**BOE-A-2018-16287**](./R7_11_2018_ayuntamiento_zaragoza_referente_convocatoria_proveer_varias.md)
-- **Fundamento de**: [**BOE-A-2018-5111**](../02_gestion_y_administracion_centros/R9_4_2018_secretaria_estado_educacion_formacion_profesional_universidades.md)
-- **Fundamento de**: [**BOE-A-2018-6348**](../05_alumnado_y_servicios_escolares/Osn_ecd_regulan_premios_nacionales_bachillerato.md)
-- **Fundamento de**: [**BOE-A-2019-317**](../03_ordenacion_curricular_y_ensenanzas/RD1_2019_establecen_principios_basicos_comunes_evaluacion_aplicables.md)
-- **Fundamento de**: [**BOE-A-2019-3307**](../08_personal_docente/L4_2019_mejora_condiciones_desempeno_docencia_ensenanza_ambito.md)
-- **Fundamento de**: [**BOE-A-2020-17274**](../03_ordenacion_curricular_y_ensenanzas/RD1085_2020_establecen_convalidaciones_modulos_profesionales_titulos_formacion.md)
-- **Fundamento de**: [**BOE-A-2021-18189**](../03_ordenacion_curricular_y_ensenanzas/Osn_efp_establece_equivalencia_efectos_acceso_ensenanzas.md)
-- **Fundamento de**: [**BOE-A-2021-18812**](../03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md)
-- **Fundamento de**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamento de**: [**BOE-A-2021-979**](../03_ordenacion_curricular_y_ensenanzas/RD1085_2020_correccion_errores_real_decreto_establecen_convalidaciones.md)
-- **Fundamento de**: [**BOE-A-2022-12014**](../03_ordenacion_curricular_y_ensenanzas/RD588_2022_establecen_especialidades_docentes_cuerpos_profesores_catedraticos.md)
-- **Fundamento de**: [**BOE-A-2022-1274**](../03_ordenacion_curricular_y_ensenanzas/RD62_2022_flexibilizacion_requisitos_exigibles_impartir_ofertas_formacion.md)
-- **Fundamento de**: [**BOE-A-2022-15953**](../03_ordenacion_curricular_y_ensenanzas/Osn_efp_modifica_orden_edu_regula_curriculo.md)
-- **Fundamento de**: [**BOE-A-2022-16194**](../08_personal_docente/RD800_2022_regula_integracion_profesorado_cuerpo_extinguir_profesores.md)
-- **Fundamento de**: [**BOE-A-2023-3846**](../02_gestion_y_administracion_centros/R13_2_2023_subsecretaria_publica_resolucion_conjunta_secretaria_estado.md)
-- **Fundamento de**: [**BOE-A-2023-9553**](../08_personal_docente/RD286_2023_regula_asignacion_materias_educacion_secundaria_obligatoria.md)
-- **Fundamento de**: [**BOE-A-2024-10683**](../03_ordenacion_curricular_y_ensenanzas/RD498_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
-- **Fundamento de**: [**BOE-A-2024-10684**](../03_ordenacion_curricular_y_ensenanzas/RD499_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
-- **Fundamento de**: [**BOE-A-2024-10685**](../03_ordenacion_curricular_y_ensenanzas/RD500_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
-- **Fundamento de**: [**BOE-A-2024-11613**](../03_ordenacion_curricular_y_ensenanzas/L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md)
-- **Fundamento de**: [**BOE-A-2025-16039**](../03_ordenacion_curricular_y_ensenanzas/R24_7_2025_secretaria_estado_educacion_dictan_instrucciones_relativas.md)
-- **Fundamento de**: [**BOE-A-2025-2039**](../03_ordenacion_curricular_y_ensenanzas/RD69_2025_desarrollan_elementos_integrantes_instrumentos_gestion_sistema.md)
-- **Fundamento de**: [**BOE-A-2026-12038**](../03_ordenacion_curricular_y_ensenanzas/RD452_2026_establece_ordenacion_ensenanzas_profesionales_artes_plasticas.md)
-- **Fundamento de**: [**BOE-A-2026-15301**](../03_ordenacion_curricular_y_ensenanzas/RD452_2026_correccion_errores_real_decreto_establece_ordenacion.md)
-- **Fundamento de**: [**BOE-A-2026-2622**](../04_organizacion_escolar_y_funcionamiento/RD68_2026_regula_inspeccion_educativa.md)
-- **Fundamento de**: [**CE_1978 Constitucion Espanola**](./DOC1_constitucion_espanola.md)
-- **Fundamento de**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
-- **Fundamento de**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
-- **Fundamento de**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
-- **Fundamento de**: [**RD443_2001 Condiciones de Seguridad en el Transporte Escolar**](../05_alumnado_y_servicios_escolares/RD443_2001_condiciones_seguridad_transporte_escolar_menores.md)
-- **Fundamento de**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- **Fundamento de**: [**BOE-A-2010-10321**](../05_alumnado_y_servicios_escolares/RD828_2010_traspaso_comunidad_autonoma_canarias_medios_adscritos.md)
-- **Fundamento de**: `norm-can-r-calendario-escolar-2025-2026`
-- **Fundamento de**: `norm-mad-d29-2013`
-- **Fundamento de**: `norm-and-o-18-6-2020`
-- **Fundamento de**: `norm-mad-d-32-2019`
-- **Fundamento de**: `norm-mad-d-23-2023`
-- **Fundamento de**: `norm-mad-d-64-2022`
-- **Fundamento de**: `norm-and-d147-2002`
-- **Fundamento de**: `norm-mad-o-123-2015`
-- **Fundamento de**: `norm-and-d-285-2023`
-- **Fundamento de**: `norm-mad-d-149-2000`
-- **Fundamento de**: `norm-mad-d-65-2022`
-- **Fundamento de**: `norm-mad-d-43-2024`
-- **Fundamento de**: `norm-mad-o-190-2023`
-- **Fundamento de**: `norm-mad-d-126-2017`
-- **Fundamento de**: `norm-mad-o-893-2022`
-- **Fundamento de**: `norm-mad-o-1312-2021`
-- **Fundamento de**: `norm-mad-d-43-2022`
-- **Fundamento de**: `norm-mad-o-2808-2023`
-- **Fundamento de**: `norm-mad-d-21-2025`
-- **Fundamento de**: `norm-mad-o-1338-2023`
-- **Fundamento de**: `norm-mad-l-2-2010`
-- **Fundamento de**: `norm-mad-o-6116-2025`
-- **Fundamento de**: `norm-mad-d-15-2016`
-- **Fundamento de**: `norm-mad-o-1493-2015`
-- **Fundamento de**: `norm-mad-o-1240-2013`
-- **En concordancia con**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (D. Adicional primera) desde *(Título Preliminar, Capítulo III. Currículo., Art. 6)*
-- **En concordancia con**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 51) desde *(Título II, Capítulo III. Escolarización en centros públicos y privados concertados., Art. 88)*
-- **En concordancia con**: [**BOE-A-2002-12018**](../03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md) desde *(Título IV, Capítulo I. Principios generales., Art. 107)*
-- **En concordancia con**: [**BOE-A-2002-12018**](../03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md) desde *(Título V, Capítulo I. Participación en el funcionamiento y el gobierno de los centros., Art. 118)*
-- **En concordancia con**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) (D. Transitoria cuarta) desde *(Título VIII, D. Transitoria primera. Maestros adscritos a los cursos primero y segundo de la educación secundaria obligatoria.)*
-- **Cita a**: `norm-es-c-1978`
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
-- **Cita a**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
-- **Cita a**: `norm-es-c-1978` (Capítulo I, Art. 1) desde *(Título Preliminar, Capítulo I. Principios y fines de la educación artículo 1 Principios. El sistema educativo español, configurado de acuerdo con los valores de la Constitución y asentado en el respeto a los derechos y libertades reconocidos en ella, se inspira en los siguientes principios:.)*
-- **Cita a**: `norm-es-c-1978` desde *(Título I, Capítulo IV, Art. 33)*
-- **Cita a**: [**BOE-A-2002-12018**](../03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md) (Art. 11) desde *(Título I, Capítulo V. Formación profesional., Art. 39)*
-- **Cita a**: [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md) (Art. 9) desde *(Título III, Capítulo II. Profesorado de las distintas enseñanzas., Art. 96)*
-- **Cita a**: [**BOE-A-2000-544**](./LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md) (Art. 9) desde *(Título III, Capítulo II. Profesorado de las distintas enseñanzas., Art. 97)*
-- **Cita a**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md) desde *(Título III, Capítulo III. Formación del profesorado., Art. 102)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) desde *(Título IV, Capítulo I. Principios generales., Art. 107)*
-- **Cita a**: `norm-es-c-1978` desde *(Título IV, Capítulo III. Centros privados artículo 114 Denominación. Los centros privados podrán adoptar cualquier denominación, excepto la que corresponde a centros públicos o pueda inducir a confusión con ellos., Art. 115)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) desde *(Título IV, Capítulo IV. Centros privados concertados., Art. 116)*
-- **Cita a**: `norm-es-c-1978` desde *(Título IV, Capítulo IV. Centros privados concertados., Art. 116)*
-- **Cita a**: `norm-es-c-1978` desde *(Título V, Capítulo I. Participación en el funcionamiento y el gobierno de los centros., Art. 118)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) desde *(Título V, Capítulo II. Autonomía de los centros., Art. 121)*
-- **Cita a**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md) desde *(Título VIII, D. Adicional cuarta. Libros de texto y demás materiales curriculares.)*
-- **Cita a**: `norm-es-c-1978` desde *(Título VIII, D. Adicional cuarta. Libros de texto y demás materiales curriculares.)*
-- **Cita a**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) desde *(Título VIII, D. Adicional séptima. Ordenación de la función pública docente y funciones de los cuerpos docentes.)*
-- **Cita a**: [**BOE-A-2002-12018**](../03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md) (D. Adicional primera) desde *(Título VIII, D. Adicional octava. Cuerpos de catedráticos.)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) desde *(Título VIII, D. Adicional decimoquinta. Municipios, corporaciones o entidades locales.)*
-- **Cita a**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) desde *(Título VIII, D. Adicional decimoquinta. Municipios, corporaciones o entidades locales.)*
-- **Cita a**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) (D. Transitoria octava) desde *(Título VIII, D. Transitoria primera. Maestros adscritos a los cursos primero y segundo de la educación secundaria obligatoria.)*
-- **Cita a**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) desde *(Título VIII, D. Transitoria decimoquinta. Maestros con plaza en los servicios de orientación o de asesoramiento psicopedagógico.)*
-- **Cita a**: `norm-es-c-1978` desde *(Título VIII, D. Final primera. Modificación de la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación.)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 7) desde *(Título VIII, D. Final primera. Modificación de la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación.)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 8) desde *(Título VIII, D. Final primera. Modificación de la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación.)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 25) desde *(Título VIII, D. Final primera. Modificación de la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación.)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 31) desde *(Título VIII, D. Final primera. Modificación de la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación.)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 56) desde *(Título VIII, D. Final primera. Modificación de la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación.)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 57) desde *(Título VIII, D. Final primera. Modificación de la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación.)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 62) desde *(Título VIII, D. Final primera. Modificación de la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación.)*
-- **Cita a**: `norm-es-c-1978` (Art. 16, Art. 20) desde *(Título VIII, D. Final primera. Modificación de la [Ley Orgánica 8/1985](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación.)*
-- **Cita a**: [**BOE-A-1984-17387**](./L30_1984_medidas_reforma_funcion_publica.md) (Art. 29) desde *(Título VIII, D. Final segunda. Modificación de la [Ley 30/1984](./L30_1984_medidas_reforma_funcion_publica.md), de 2 de agosto, de Medidas para la Reforma de la Función Pública.)*

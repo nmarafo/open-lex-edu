@@ -25,13 +25,17 @@ fundamentos_derecho:
 - norma_id: norm-and-l6-2006-gobierno-comunidad-autonoma-andalucia
 - norma_id: norm-and-d285-2010-regulacion-sistema-informacion-seneca-andalucia
 - norma_id: norm-and-d328-2010
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-rd-95-2022
 - norma_id: norm-es-2010-12201
+relaciones: {}
+categoria: 03_ordenacion_curricular_y_ensenanzas
+fecha_promulgacion: '2023-05-15'
+comunidad_autonoma: Andalucía
 ---
+
 # Decreto 100/2023, de 9 de mayo, por el que se establece la ordenación y el currículo de la etapa de Educación Infantil en la Comunidad Autónoma de Andalucía.
 
 ## Preámbulo
@@ -440,7 +444,7 @@ educación como centros bilingües, se iniciará el uso de las lenguas extranjer
 términos que determine por Orden la Consejería competente en materia de educación.
 3. Los centros docentes que impartan una parte de las áreas del currículo en 
 lenguas extranjeras aplicarán, en todo caso, los criterios para la admisión del alumnado 
-establecidos en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación y en la normativa 
+establecidos en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación y en la normativa 
 específica de aplicación en Andalucía. Entre tales criterios no se incluirán requisitos 
 lingüísticos.
 
@@ -507,7 +511,7 @@ protección de datos de carácter personal y en materia de documentos y archivos
 los mismos de unos centros a otros y a la seguridad y confidencialidad de estos, se estará 
 a lo dispuesto en la legislación vigente en materia de protección de datos de carácter 
 personal y, en todo caso, a lo establecido en la disposición adicional vigesimotercera de 
-la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 3. De conformidad con lo establecido en el artículo 13.1 del [Decreto 285/2010](../02_gestion_y_administracion_centros/D285_2010_regulacion_sistema_informacion_seneca_andalucia.md), de 
 11 de mayo, por el que se regula el Sistema de Información Séneca y se establece su 
 utilización para la gestión del Sistema Educativo Andaluz, los centros docentes sostenidos 
@@ -628,7 +632,7 @@ a) Desarrollar las actividades previstas en el plan de acción tutorial.
 b) Realizar la atención educativa y asistencial del alumnado a su cargo. Esta función 
 será ejercida por el personal educador que posea una titulación distinta a la de Grado de 
 maestro de Educación Infantil o equivalente, sin perjuicio de lo dispuesto en el artículo 
-92.1 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+92.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 c) Organizar las actividades del aula.
 d) Coordinar sus acciones con las de los demás tutores y tutoras del ciclo, ofreciendo 
 un marco educativo coherente para el alumnado.
@@ -731,7 +735,7 @@ reproduce, total o parcialmente, normas dictadas por el Estado al amparo del art
 149.1.30.ª de la Constitución Española, recogidas en los artículos 12 de los «Principios 
 generales», 13 de los «Objetivos», 14 de la «Ordenación y principios pedagógicos», 15 
 de la «Oferta de plazas y gratuidad», así como de la «Disposición adicional segunda. 
-Enseñanza de la Religión», de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+Enseñanza de la Religión», de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 2. El contenido de los artículos 2, 4.a, 4.b, 4.c, 5, 6.a, 6.b, 6.c, 6.e, 6.f, 8.1, 8.2, 8.3, 
 9.1., 9.2, 10.3, 11.3, 12, reproduce, total o parcialmente, normas dictadas por el Estado al 
 amparo del artículo 149.1. 30.ª de la Constitución Española, recogidas en los artículos 3 
@@ -1438,3 +1442,19 @@ instrumentos y técnicas básicas y sencillas (plásticas,
 musicales y expresión corporal), disfrutando del 
 proceso creativo y respetando las creaciones propias 
 y ajenas.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía.](../01_marco_normativo_general_y_organico/L12_2007_promocion_igualdad_genero_andalucia.md)
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [Decreto 285/2010, de 11 de mayo, por el que se regula el Sistema de Información Séneca ...](../02_gestion_y_administracion_centros/D285_2010_regulacion_sistema_informacion_seneca_andalucia.md)
+- [Decreto 328/2010, de 13 de julio, por el que se aprueba el Reglamento Orgánico de las e...](../04_organizacion_escolar_y_funcionamiento/D328_2010_reglamento_organico_escuelas_infantiles_colegios_primaria_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**RD95_2022 Ensenanzas Minimas de Educacion Infantil**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

@@ -24,15 +24,7 @@ tags:
 - orientacion-educativa
 relaciones:
   cita:
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 27
-    - Art. 40
   - norma_id: norm-es-2001-7022
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título Preliminar
-    articulos_origen:
-    - Art. 3
   - norma_id: norm-es-l-53-1984
     titulo_origen: Título IV
     articulos_origen:
@@ -40,9 +32,6 @@ relaciones:
     articulos_destino:
     - Art. 3
   deroga:
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 36
   - norma_id: norm-es-2001-7022
   modifica:
   - norma_id: norm-es-lo-8-1985
@@ -53,30 +42,10 @@ relaciones:
     - Art. 30
     - Art. 32
   fundamentado_en:
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    articulos_origen:
-    - Art. 10
-    articulos_destino:
-    - Art. 149
   - norma_id: norm-es-2001-7022
     titulo_origen: Título IV
     articulos_origen:
     - D. Adicional primera. Habilitación del profesorado de formación profesional.
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título IV
-    articulos_origen:
-    - D. Final primera. Título competencial.
-    articulos_destino:
-    - Art. 149
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título IV
-    articulos_origen:
-    - D. Final primera. Título competencial.
-    articulos_destino:
-    - Art. 149
-    disposiciones_destino:
-    - D. Adicional cuarta
   - norma_id: norm-es-ce-1978
   - norma_id: norm-es-l-31-1995
   - norma_id: norm-es-l-53-1984
@@ -99,7 +68,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-ce-1978
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-l-53-1984
   - norma_id: norm-es-2001-7022
   - norma_id: norm-es-lo-8-1985
@@ -126,7 +94,7 @@ El derecho a la educación, que el artículo 27 de la Constitución reconoce a t
 
 En el actual panorama de globalización de los mercados y de continuo avance de la sociedad de la información, las estrategias coordinadas para el empleo que postula la Unión Europea se orientan con especial énfasis hacia la obtención de una población activa cualificada y apta para la movilidad y libre circulación, cuya importancia se resalta expresamente en el Tratado de la Unión Europea.
 
-En este contexto, es necesaria la renovación permanente de las instituciones y, consiguientemente, del marco normativo de la formación profesional, de tal modo que se garantice en todo momento la deseable correspondencia entre las cualificaciones profesionales y las necesidades del mercado de trabajo, línea ésta en la que ya se venía situando la Ley 51/1980, de 8 de octubre, Básica de Empleo, que señala como objetivo de la política de empleo lograr el mayor grado de transparencia del mercado de trabajo mediante la orientación y la formación profesional ; la Ley 8/1980, de 10 de marzo, Estatuto de los Trabajadores (en el mismo sentido el actual texto refundido del Estatuto de los Trabajadores), que considera un derecho de los trabajadores la formación profesional ; la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, que se propuso adecuar la formación a las nuevas exigencias del sistema productivo, y el Nuevo Programa Nacional de Formación Profesional, elaborado por el Consejo General de Formación Profesional y aprobado por el Gobierno para 1998-2002, que define las directrices básicas que han de conducir a un sistema integrado de las distintas ofertas de formación profesional: reglada, ocupacional y continua. En esta misma línea aparecen los Acuerdos de Formación Continua y los Planes Anuales de Acción para el Empleo.
+En este contexto, es necesaria la renovación permanente de las instituciones y, consiguientemente, del marco normativo de la formación profesional, de tal modo que se garantice en todo momento la deseable correspondencia entre las cualificaciones profesionales y las necesidades del mercado de trabajo, línea ésta en la que ya se venía situando la Ley 51/1980, de 8 de octubre, Básica de Empleo, que señala como objetivo de la política de empleo lograr el mayor grado de transparencia del mercado de trabajo mediante la orientación y la formación profesional ; la Ley 8/1980, de 10 de marzo, Estatuto de los Trabajadores (en el mismo sentido el actual texto refundido del Estatuto de los Trabajadores), que considera un derecho de los trabajadores la formación profesional ; la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, que se propuso adecuar la formación a las nuevas exigencias del sistema productivo, y el Nuevo Programa Nacional de Formación Profesional, elaborado por el Consejo General de Formación Profesional y aprobado por el Gobierno para 1998-2002, que define las directrices básicas que han de conducir a un sistema integrado de las distintas ofertas de formación profesional: reglada, ocupacional y continua. En esta misma línea aparecen los Acuerdos de Formación Continua y los Planes Anuales de Acción para el Empleo.
 
 En esta tendencia de modernización y mejora, que se corresponde con las políticas de similar signo emprendidas en otros países de la Unión Europea, se inscribe decididamente la presente Ley, cuya finalidad es la creación de un Sistema Nacional de Cualificaciones y Formación Profesional que, en el ámbito de la competencia exclusiva atribuida al Estado por el artículo 149.1.1.a y 30.a, con la cooperación de las Comunidades Autónomas, dote de unidad, coherencia y eficacia a la planificación, ordenación y administración de esta realidad, con el fin de facilitar la integración de las distintas formas de certificación y acreditación de las competencias y de las cualificaciones profesionales.
 
@@ -146,7 +114,7 @@ Por otra parte, el aprendizaje permanente es un elemento esencial en la sociedad
 
 En el marco del Sistema Nacional de Cualificaciones y Formación Profesional se contemplan dos aspectos fundamentales, la información y la orientación profesional, así como la permanente evaluación del sistema para garantizar su calidad. Dentro de la orientación se destaca la necesidad de asesorar sobre las oportunidades de acceso al empleo y sobre las ofertas de formación para facilitar la inserción y reinserción laboral. La evaluación de la calidad del sistema debe conseguir su adecuación permanente a las necesidades del mercado de trabajo.
 
-Finalmente con esta Ley, que no deroga el actual marco legal de la formación profesional establecido por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, se pretende conseguir el mejor aprovechamiento de la experiencia y conocimientos de todos los profesionales en la impartición de las distintas modalidades de formación profesional y con tal finalidad se posibilita a los funcionarios de los Cuerpos de Profesores de Enseñanza Secundaria y Profesores Técnicos de Formación Profesional el desempeño de funciones en las diferentes ofertas de formación profesional reguladas en la presente Ley.
+Finalmente con esta Ley, que no deroga el actual marco legal de la formación profesional establecido por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, se pretende conseguir el mejor aprovechamiento de la experiencia y conocimientos de todos los profesionales en la impartición de las distintas modalidades de formación profesional y con tal finalidad se posibilita a los funcionarios de los Cuerpos de Profesores de Enseñanza Secundaria y Profesores Técnicos de Formación Profesional el desempeño de funciones en las diferentes ofertas de formación profesional reguladas en la presente Ley.
 
 ## Título Preliminar
 
@@ -350,7 +318,7 @@ La evaluación del Sistema Nacional de Cualificaciones y Formación Profesional 
 
 #### Disposición adicional primera. Habilitación del profesorado de formación profesional.
 
-1. Los funcionarios de los Cuerpos de Profesores de Enseñanza Secundaria y de Profesores Técnicos de Formación Profesional, sin perjuicio de seguir desempeñando sus funciones en la formación profesional específica, de acuerdo con lo establecido en la disposición adicional décima, apartado 1, de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, y de conformidad con lo que establezcan las normas básicas que determinan la atribución de la competencia docente a los profesores de dichos Cuerpos, podrán desempeñar funciones en los demás ámbitos de la formación profesional regulada en esta Ley, de conformidad con su perfil académico y profesional y con lo que al efecto determinen las Administraciones competentes.
+1. Los funcionarios de los Cuerpos de Profesores de Enseñanza Secundaria y de Profesores Técnicos de Formación Profesional, sin perjuicio de seguir desempeñando sus funciones en la formación profesional específica, de acuerdo con lo establecido en la disposición adicional décima, apartado 1, de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, y de conformidad con lo que establezcan las normas básicas que determinan la atribución de la competencia docente a los profesores de dichos Cuerpos, podrán desempeñar funciones en los demás ámbitos de la formación profesional regulada en esta Ley, de conformidad con su perfil académico y profesional y con lo que al efecto determinen las Administraciones competentes.
 
 2. A los efectos previstos en el artículo 3 de la [Ley 53/1984](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md), de 26 de diciembre, de Incompatibilidades del Personal Laboral al Servicio de las Administraciones Públicas, la impartición de la formación, en sus distintos ámbitos, tendrá la consideración de interés público.
 
@@ -408,6 +376,45 @@ JOSÉ MARÍA AZNAR LÓPEZ
 
 ### Relaciones Directas
 
+- **Fundamentado en**: **BOE-A-2001-7022**
+- **Fundamentado en**: **CE_1978 Constitucion Espanola**
+- **Fundamentado en**: **L31_1995 Prevencion de Riesgos Laborales (LPRL)**
+- **Fundamentado en**: **L53_1984 Incompatibilidades del Personal Publico**
+- **Fundamentado en**: **LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**
+- **Fundamento de**: **BOE-A-2005-21534**
+- **Fundamento de**: **BOE-A-2007-19326**
+- **Fundamento de**: **BOE-A-2010-13564**
+- **Fundamento de**: **BOE-A-2011-12632**
+- **Fundamento de**: **BOE-A-2013-10219**
+- **Fundamento de**: **BOE-A-2014-5591**
+- **Fundamento de**: **BOE-A-2015-9462**
+- **Fundamento de**: **BOE-A-2022-1274**
+- **Fundamento de**: **BOE-A-2025-2039**
+- **Fundamento de**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamento de**: **LO3_2022 Ley de Ordenacion e Integracion de la FP**
+- **Fundamento de**: **RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**
+- **Fundamento de**: **RD659_2023 Ordenacion General de la Formacion Profesional**
+- **Fundamento de**: **RDL2_2015 Texto Refundido del Estatuto de los Trabajadores (ET)**
+- **Fundamento de**: **Resolucion BOC 103**
+- **Fundamento de**: **Resolucion BOC 74**
+
+### Fundamentos de Derecho
+
+- **CE_1978 Constitucion Espanola**
+- **L31_1995 Prevencion de Riesgos Laborales (LPRL)**
+- **L53_1984 Incompatibilidades del Personal Publico**
+- **BOE-A-2001-7022**
+- **LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Cita**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Cita**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md)
+- **Deroga**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Modifica**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
 - **Fundamentado en**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
 - **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
 - **Fundamentado en**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](../02_gestion_y_administracion_centros/L31_1995_prevencion_riesgos_laborales.md)
@@ -427,48 +434,13 @@ JOSÉ MARÍA AZNAR LÓPEZ
 - **Fundamento de**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](./RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
 - **Fundamento de**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](./RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
 - **Fundamento de**: [**RDL2_2015 Texto Refundido del Estatuto de los Trabajadores (ET)**](../09_personal_laboral_y_no_docente/RDL2_2015_aprueba_texto_refundido_ley_estatuto_trabajadores.md)
-- **Fundamento de**: [**Resolucion BOC 103**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R13_2_2026_dictan_instrucciones_proceso_admision_alumnado_ciclos.md)
-- **Fundamento de**: [**Resolucion BOC 74**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R10_7_2019_dictan_instrucciones_relativas_procedimiento_reconocimiento_correspondencias.md)
+- **Fundamentos derecho**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Articulos**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md)
+- **Articulos**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Articulos**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
 
 ### Fundamentos de Derecho
-
-- [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](../02_gestion_y_administracion_centros/L31_1995_prevencion_riesgos_laborales.md)
 - [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md)
 - [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
 - [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
 
----
-
-## Relaciones Normativas y Fundamentos de Derecho
-
-### Estructura y Concordancias Granulares
-- **Modifica**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 30, Art. 32) desde *(Título Preliminar, Art. 5)*
-- **Deroga**: `norm-es-c-1978` (Art. 36)
-- **Deroga**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149) desde *(Título II, Art. 10)*
-- **Fundamentado en**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) desde *(Título IV, D. Adicional primera. Habilitación del profesorado de formación profesional.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149) desde *(Título IV, D. Final primera. Título competencial.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, D. Adicional cuarta) desde *(Título IV, D. Final primera. Título competencial.)*
-- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **Fundamentado en**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](../02_gestion_y_administracion_centros/L31_1995_prevencion_riesgos_laborales.md)
-- **Fundamentado en**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md)
-- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
-- **Fundamento de**: [**BOE-A-2005-21534**](./RD1558_2005_regulan_requisitos_basicos_centros_integrados_formacion.md)
-- **Fundamento de**: [**BOE-A-2007-19326**](./RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md)
-- **Fundamento de**: [**BOE-A-2010-13564**](./RD935_2010_establecen_titulos_tecnico_deportivo_vela_aparejo.md)
-- **Fundamento de**: [**BOE-A-2011-12632**](./RD878_2011_establece_titulo_tecnico_deportivo_salvamento_socorrismo.md)
-- **Fundamento de**: [**BOE-A-2013-10219**](./RD669_2013_establece_titulo_tecnico_deportivo_atletismo_fijan.md)
-- **Fundamento de**: [**BOE-A-2014-5591**](./RD356_2014_establecen_siete_titulos_formacion_profesional_basica.md)
-- **Fundamento de**: [**BOE-A-2015-9462**](./RD774_2015_establecen_seis_titulos_formacion_profesional_basica.md)
-- **Fundamento de**: [**BOE-A-2022-1274**](./RD62_2022_flexibilizacion_requisitos_exigibles_impartir_ofertas_formacion.md)
-- **Fundamento de**: [**BOE-A-2025-2039**](./RD69_2025_desarrollan_elementos_integrantes_instrumentos_gestion_sistema.md)
-- **Fundamento de**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamento de**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](./LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
-- **Fundamento de**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](./RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
-- **Fundamento de**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](./RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- **Fundamento de**: [**RDL2_2015 Texto Refundido del Estatuto de los Trabajadores (ET)**](../09_personal_laboral_y_no_docente/RDL2_2015_aprueba_texto_refundido_ley_estatuto_trabajadores.md)
-- **Cita a**: `norm-es-c-1978` (Art. 27, Art. 40)
-- **Cita a**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- **Cita a**: `norm-es-c-1978` desde *(Título Preliminar, Art. 3)*
-- **Cita a**: [**L53_1984 Incompatibilidades del Personal Publico**](../01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md) (Art. 3) desde *(Título IV, D. Adicional primera. Habilitación del profesorado de formación profesional.)*

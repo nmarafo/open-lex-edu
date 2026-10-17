@@ -1,7 +1,11 @@
 ---
 id: norm-cyl-r28-7-2026
-codigo_sintetizado: R28_07_2026 Regulacion fase de practicas cuerpos docentes Castilla y Leon
-titulo: Resolución de 28 de julio de 2026, de la Dirección General de Recursos Humanos, por la que se regula la fase de prácticas de las personas aspirantes seleccionadas en los procedimientos selectivos para ingreso a los cuerpos docentes en Castilla y León
+codigo_sintetizado: R28_07_2026 Regulacion fase de practicas cuerpos docentes Castilla
+  y Leon
+titulo: Resolución de 28 de julio de 2026, de la Dirección General de Recursos Humanos,
+  por la que se regula la fase de prácticas de las personas aspirantes seleccionadas
+  en los procedimientos selectivos para ingreso a los cuerpos docentes en Castilla
+  y León
 jurisdiccion: Castilla y León
 ambito: Autonómico
 organo_emisor: Dirección General de Recursos Humanos
@@ -27,13 +31,15 @@ tags:
 relaciones:
   fundamentado_en:
   - norma_id: norm-es-rd-276-2007
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-rd-276-2007
 ---
-
 # Resolución de 28 de julio de 2026, de la Dirección General de Recursos Humanos, por la que se regula la fase de prácticas de las personas aspirantes seleccionadas en los procedimientos selectivos para ingreso a los cuerpos docentes en Castilla y León
 
 ## Preámbulo
 
-El artículo 29 del Real Decreto 276/2007, de 23 de febrero, por el que se aprueba el Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la Ley Orgánica 2/2006, de 3 de mayo, de Educación, preceptúa que los procedimientos de selección concluirán con una fase de prácticas tutelada que formará parte del proceso selectivo.
+El artículo 29 del [Real Decreto 276/2007](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md), de 23 de febrero, por el que se aprueba el Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, preceptúa que los procedimientos de selección concluirán con una fase de prácticas tutelada que formará parte del proceso selectivo.
 
 Una vez finalizadas las fases de oposición y concurso de los procedimientos selectivos convocados en Castilla y León, y nombrados los aspirantes funcionarios en prácticas, procede dictar las normas organizativas y evaluadoras que regirán la fase tutelada de docencia.
 
@@ -86,3 +92,15 @@ Finalizada la calificación, la Dirección General de Recursos Humanos elevará 
 ## Disposición final única. Entrada en vigor
 
 La presente resolución entrará en vigor el día siguiente al de su publicación en el Boletín Oficial de Castilla y León.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+

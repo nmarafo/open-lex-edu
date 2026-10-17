@@ -27,7 +27,6 @@ tags:
 - andalucia
 relaciones:
   fundamentado_en:
-  - norma_id: norm-and-l-17-2007
   - norma_id: norm-es-lo-2-2006
 fundamentos_derecho:
 - norma_id: norm-and-d204-1995
@@ -35,7 +34,12 @@ fundamentos_derecho:
 - norma_id: norm-and-l17-2007
 - norma_id: norm-and-l6-2006-gobierno-comunidad-autonoma-andalucia
 - norma_id: norm-es-1999-23750
+categoria: 02_gestion_y_administracion_centros
+fecha_promulgacion: '2009-04-17'
+comunidad_autonoma: Andalucía
+fuente_pdf_oficial: https://www.juntadeandalucia.es/boja/2009/73/5
 ---
+
 # Decreto 71/2009, de 31 de marzo, por el que se regula el Censo de Entidades Colaboradoras de la Enseñanza.
 
 ## Preámbulo
@@ -201,3 +205,16 @@ Consejera de Educación
 Disposición anterior
 Disposición siguiente
 
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [Decreto 204/1995, de 29 de agosto, por el que se establecen medidas organizativas para ...](../01_marco_normativo_general_y_organico/D204_1995_medidas_organizativas_servicios_atencion_ciudadanos_andalucia.md)
+- [Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía.](../01_marco_normativo_general_y_organico/L12_2007_promocion_igualdad_genero_andalucia.md)
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)

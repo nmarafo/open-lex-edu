@@ -40,34 +40,16 @@ relaciones:
     - Art. 33
     - Art. 29
     - Art. 6
-  - norma_id: norm-can-d-2026-88-oep-docente-2026
-    articulos_destino:
-    - Art. 33
-    - Art. 29
-    - Art. 6
   - norma_id: norm-es-l-39-2015
     articulos_destino:
     - Art. 33
     - Art. 29
     - Art. 6
-  - norma_id: norm-es-l-39-2015
-    articulos_destino:
-    - Art. 33
-    - Art. 16
   - norma_id: norm-es-2026-2622
     articulos_destino:
     - Art. 33
     - Art. 16
-  - norma_id: norm-can-d-52-2009
-    disposiciones_destino:
-    - D. Adicional única
   - norma_id: norm-es-l-40-2015
-    titulo_destino: Título PRELIMINAR
-    capitulo_destino: Capítulo II
-    seccion_destino: Sección 3
-    articulos_destino:
-    - Art. 19
-  - norma_id: norm-es-2026-2622
     titulo_destino: Título PRELIMINAR
     capitulo_destino: Capítulo II
     seccion_destino: Sección 3
@@ -160,87 +142,8 @@ relaciones:
     - Art. 17
     disposiciones_destino:
     - D. Adicional única
-  - norma_id: norm-es-c-1978
-    capitulo_destino: Capítulo II
-    articulos_destino:
-    - Art. 63
-    - Art. 62
-    - Art. 17
-    disposiciones_destino:
-    - D. Adicional única
-  - norma_id: norm-es-lo-3-2020
-    capitulo_destino: Capítulo II
-    articulos_destino:
-    - Art. 63
-    - Art. 62
-    - Art. 17
-    disposiciones_destino:
-    - D. Adicional única
-  - norma_id: norm-es-rdleg-5-2015
-    capitulo_destino: Capítulo II
-    articulos_destino:
-    - Art. 63
-    - Art. 62
-    - Art. 17
-    disposiciones_destino:
-    - D. Adicional única
-  - norma_id: norm-es-lo-2-2006
-    articulos_destino:
-    - Art. 91
-    - Art. 25
-  - norma_id: norm-es-2021-20113
-    articulos_destino:
-    - Art. 91
-    - Art. 25
-  - norma_id: norm-es-2026-2622
-    articulos_destino:
-    - Art. 91
-    - Art. 25
-  - norma_id: norm-es-2010-12201
-    articulos_destino:
-    - Art. 91
-    - Art. 25
-  - norma_id: norm-es-lo-2-2006
-    titulo_destino: Título IV
-    capitulo_destino: Capítulo II
-    articulos_destino:
-    - Art. 87
-    - Art. 89
-  - norma_id: norm-es-rdl-5-2015
-    titulo_destino: Título IV
-    capitulo_destino: Capítulo II
-    articulos_destino:
-    - Art. 87
-    - Art. 89
-  - norma_id: norm-es-2021-20113
-    titulo_destino: Título IV
-    capitulo_destino: Capítulo II
-    articulos_destino:
-    - Art. 87
-    - Art. 89
-  - norma_id: norm-es-2010-12201
-    titulo_destino: Título IV
-    capitulo_destino: Capítulo II
-    articulos_destino:
-    - Art. 87
-    - Art. 89
-  - norma_id: norm-es-rdleg-5-2015
-    titulo_destino: Título IV
-    capitulo_destino: Capítulo II
-    articulos_destino:
-    - Art. 87
-    - Art. 89
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 3
-  - norma_id: norm-es-lo-2-2006
-    articulos_destino:
-    - Art. 3
   cita:
   - norma_id: norm-es-rdl-5-2015
-    articulos_destino:
-    - Art. 57
-  - norma_id: norm-es-rdleg-5-2015
     articulos_destino:
     - Art. 57
   - norma_id: norm-es-lo-8-2021
@@ -248,9 +151,6 @@ relaciones:
     - Art. 32
     - Art. 57
   - norma_id: norm-es-l-40-2015
-    articulos_destino:
-    - Art. 23
-  - norma_id: norm-es-c-1978
     articulos_destino:
     - Art. 23
   - norma_id: norm-es-lo-2-2006
@@ -263,8 +163,6 @@ relaciones:
     articulos_destino:
     - Art. 121
     - Art. 122
-  modifica:
-  - norma_id: norm-es-c-1978
   concordancia:
   - norma_id: norm-es-2026-2622
     articulos_destino:
@@ -275,11 +173,10 @@ fundamentos_derecho:
 - norma_id: norm-can-l-2-1987
 - norma_id: norm-can-l-6-2014
 - norma_id: norm-can-d-52-2009
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-can-d-2026-88-oep-docente-2026
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-rdl-5-2015
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2026-2622
@@ -343,7 +240,7 @@ competente, que será publicado en el Diario Oficial correspondiente, c) Acto de
 de la Constitución y, en su caso, del Estatuto de Autonomía correspondiente y del resto del 
 Ordenamiento Jurídico, d) Toma de posesión dentro del plazo que se establezca”.
 Tercero.- La disposición adicional décima, apartado quinto, y disposición adicional 
-duodécima, apartado cuarto, de la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, 
+duodécima, apartado cuarto, de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, 
 modificada por la Ley Orgánica 3/2020, de 29 de diciembre, establece los requisitos para el 
 acceso al Cuerpo de Inspectores de Educación.
 Cuarto.- El Capítulo II del [Real Decreto 68/2026](../../../estatal/04_organizacion_escolar_y_funcionamiento/RD68_2026_regula_inspeccion_educativa.md), de 4 de febrero, por el que se regula 
@@ -532,7 +429,7 @@ personal funcionario de carrera, con al menos una antigüedad de ocho años.
 b) Acreditar una experiencia docente de ocho años como personal funcionario de carrera. 
 Se entiende por experiencia docente la desempeñada por el personal docente, en situación 
 administrativa de servicio activo, en el ejercicio de cualquiera de las funciones previstas 
-en el artículo 91 de la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, así como en la realización de 
+en el artículo 91 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, así como en la realización de 
 funciones propias del personal docente con dispensa de asistencia al puesto de trabajo 
 por representación sindical, en la participación en actividades docentes desarrolladas en 
 servicios y programas educativos y de formación profesional, en la prestación de servicios 
@@ -996,7 +893,7 @@ b) Fase de concurso.
 En esta fase se valorarán la trayectoria profesional de las personas candidatas y sus 
 méritos específicos como docentes, el desempeño de cargos directivos y de coordinación 
 didáctica con evaluación positiva, la pertenencia a alguno de los cuerpos de catedráticos 
-a los que se refiere la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, el ejercicio, en su caso, de la 
+a los que se refiere la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, el ejercicio, en su caso, de la 
 función inspectora, así como la preparación científica y didáctica y otros méritos conforme 
 al baremo y las especificaciones que figuran en el Anexo II.
 c) Fase de prácticas.
@@ -2284,7 +2181,7 @@ siempre que el trabajo se haya desarrollado durante un mínimo de 6 meses.
 NOTAS ACLARATORIAS REFERENTES AL APARTADO III “EJERCICIO DE 
 CARGOS DIRECTIVOS Y DE COORDINACIÓN DIDÁCTICA”.
 Primera.- Se entiende por centros públicos los centros a los que se refiere el Capítulo II 
-del Título IV de la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo de Educación, en su redacción 
+del Título IV de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo de Educación, en su redacción 
 actual, integrados en la red pública de centros creados y sostenidos por las Administraciones 
 Educativas, entre las que se encuentran incluidas las Escuelas Oficiales de Idiomas 
 dependientes de estas Administraciones.
@@ -2415,52 +2312,49 @@ por lo cual el valor posible de este subapartado es 0 o 0,4 puntos.
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**L2_1987 Ley de la Funcion Publica Canaria**](../01_marco_normativo_general_y_organico/L2_1987_funcion_publica_canaria.md) (Capítulo II, Art. 63, Art. 62, Art. 17, D. Adicional única)
-- **Desarrolla**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md) (Capítulo II, Art. 63, Art. 62, Art. 17, D. Adicional única)
-- **Desarrolla**: [**D52_2009 Reglamento de Ordenacion de la Inspeccion de Educacion**](../04_organizacion_escolar_y_funcionamiento/D52_2009_aprueba_reglamento_ordenacion_inspeccion_educacion_comunidad.md) (Capítulo II, Art. 63, Art. 62, Art. 17, D. Adicional única)
-- **Desarrolla**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Capítulo II, Art. 63, Art. 62, Art. 17, D. Adicional única)
-- **Desarrolla**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Capítulo II, Art. 63, Art. 62, Art. 17, D. Adicional única)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Capítulo II, Art. 63, Art. 62, Art. 17, D. Adicional única)
-- **Desarrolla**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md) (Capítulo II, Art. 63, Art. 62, Art. 17, D. Adicional única)
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Capítulo II, Art. 63, Art. 62, Art. 17, D. Adicional única)
-- **Desarrolla**: [**BOE-A-2026-2622**](../../../estatal/04_organizacion_escolar_y_funcionamiento/RD68_2026_regula_inspeccion_educativa.md) (Capítulo II, Art. 63, Art. 62, Art. 17, D. Adicional única)
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Capítulo II, Art. 63, Art. 62, Art. 17, D. Adicional única)
-- **Desarrolla**: `norm-es-c-1978` (Capítulo II, Art. 63, Art. 62, Art. 17, D. Adicional única)
-- **Desarrolla**: `norm-es-lo-3-2020` (Capítulo II, Art. 63, Art. 62, Art. 17, D. Adicional única)
-- **Desarrolla**: `norm-es-rdleg-5-2015` (Capítulo II, Art. 63, Art. 62, Art. 17, D. Adicional única)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 91, Art. 25)
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 91, Art. 25)
-- **Desarrolla**: [**BOE-A-2026-2622**](../../../estatal/04_organizacion_escolar_y_funcionamiento/RD68_2026_regula_inspeccion_educativa.md) (Art. 91, Art. 25)
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 91, Art. 25)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título IV, Capítulo II, Art. 87, Art. 89)
-- **Desarrolla**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md) (Título IV, Capítulo II, Art. 87, Art. 89)
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título IV, Capítulo II, Art. 87, Art. 89)
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título IV, Capítulo II, Art. 87, Art. 89)
-- **Desarrolla**: `norm-es-rdleg-5-2015` (Título IV, Capítulo II, Art. 87, Art. 89)
-- **Desarrolla**: `norm-es-c-1978` (Art. 3)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 3)
-- **Modifica**: `norm-es-c-1978`
+### Relaciones Directas
 - **Fundamentado en**: [**D52_2009 Reglamento de Ordenacion de la Inspeccion de Educacion**](../04_organizacion_escolar_y_funcionamiento/D52_2009_aprueba_reglamento_ordenacion_inspeccion_educacion_comunidad.md)
 - **Fundamentado en**: [**D88_2026 Oferta Empleo Publico Personal Docente 2026**](./D88_2026_aprueba_oferta_empleo_publico_personal_docente_no_universitario_2026.md)
-- **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 33, Art. 29, Art. 6)
-- **Fundamentado en**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md) (Art. 33, Art. 29, Art. 6)
-- **Fundamentado en**: [**D88_2026 Oferta Empleo Publico Personal Docente 2026**](./D88_2026_aprueba_oferta_empleo_publico_personal_docente_no_universitario_2026.md) (Art. 33, Art. 29, Art. 6)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 33, Art. 29, Art. 6)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 33, Art. 16)
-- **Fundamentado en**: [**BOE-A-2026-2622**](../../../estatal/04_organizacion_escolar_y_funcionamiento/RD68_2026_regula_inspeccion_educativa.md) (Art. 33, Art. 16)
-- **Fundamentado en**: [**D52_2009 Reglamento de Ordenacion de la Inspeccion de Educacion**](../04_organizacion_escolar_y_funcionamiento/D52_2009_aprueba_reglamento_ordenacion_inspeccion_educacion_comunidad.md) (D. Adicional única)
-- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Título PRELIMINAR, Capítulo II, Sección 3, Art. 19)
-- **Fundamentado en**: [**BOE-A-2026-2622**](../../../estatal/04_organizacion_escolar_y_funcionamiento/RD68_2026_regula_inspeccion_educativa.md) (Título PRELIMINAR, Capítulo II, Sección 3, Art. 19)
-- **Fundamentado en**: [**BOE-A-2007-6115**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md) (Título PRELIMINAR, Capítulo II, Sección 3, Art. 19)
-- **En concordancia con**: [**BOE-A-2026-2622**](../../../estatal/04_organizacion_escolar_y_funcionamiento/RD68_2026_regula_inspeccion_educativa.md) (Art. 25)
-- **Cita a**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md) (Art. 57)
-- **Cita a**: `norm-es-rdleg-5-2015` (Art. 57)
-- **Cita a**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md) (Art. 32, Art. 57)
-- **Cita a**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Art. 23)
-- **Cita a**: `norm-es-c-1978` (Art. 23)
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Cita a**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Cita a**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Cita a**: [**BOE-A-2026-2622**](../../../estatal/04_organizacion_escolar_y_funcionamiento/RD68_2026_regula_inspeccion_educativa.md) (Art. 21)
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 121, Art. 122)
+- **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Fundamentado en**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Fundamentado en**: [**BOE-A-2026-2622**](../../../estatal/04_organizacion_escolar_y_funcionamiento/RD68_2026_regula_inspeccion_educativa.md)
+- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Fundamentado en**: [**BOE-A-2007-6115**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+- **Desarrolla**: [**L2_1987 Ley de la Funcion Publica Canaria**](../01_marco_normativo_general_y_organico/L2_1987_funcion_publica_canaria.md)
+- **Desarrolla**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Desarrolla**: [**D52_2009 Reglamento de Ordenacion de la Inspeccion de Educacion**](../04_organizacion_escolar_y_funcionamiento/D52_2009_aprueba_reglamento_ordenacion_inspeccion_educacion_comunidad.md)
+- **Desarrolla**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Desarrolla**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2026-2622**](../../../estatal/04_organizacion_escolar_y_funcionamiento/RD68_2026_regula_inspeccion_educativa.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+- **Cita**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- **Cita**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**BOE-A-2026-2622**](../../../estatal/04_organizacion_escolar_y_funcionamiento/RD68_2026_regula_inspeccion_educativa.md)
+- **Cita**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Concordancia**: [**BOE-A-2026-2622**](../../../estatal/04_organizacion_escolar_y_funcionamiento/RD68_2026_regula_inspeccion_educativa.md)
+
+### Fundamentos de Derecho
+- [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- [**L2_1987 Ley de la Funcion Publica Canaria**](../01_marco_normativo_general_y_organico/L2_1987_funcion_publica_canaria.md)
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**D52_2009 Reglamento de Ordenacion de la Inspeccion de Educacion**](../04_organizacion_escolar_y_funcionamiento/D52_2009_aprueba_reglamento_ordenacion_inspeccion_educacion_comunidad.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D88_2026 Oferta Empleo Publico Personal Docente 2026**](./D88_2026_aprueba_oferta_empleo_publico_personal_docente_no_universitario_2026.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2026-2622**](../../../estatal/04_organizacion_escolar_y_funcionamiento/RD68_2026_regula_inspeccion_educativa.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**BOE-A-2007-6115**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+

@@ -94,20 +94,6 @@ relaciones:
     - Art. 115
     - Art. 120
     - Art. 122
-  - norma_id: norm-can-res-boc-2024-230-25
-    articulos_origen:
-    - D. Adicional tercera. de la Orden de 3 de marzo de 2022, por la que se desarrolla
-      el.
-    articulos_destino:
-    - Art. 111
-    - Art. 115
-  - norma_id: norm-es-rd-659-2023
-    articulos_origen:
-    - D. Adicional tercera. de la Orden de 3 de marzo de 2022, por la que se desarrolla
-      el.
-    articulos_destino:
-    - Art. 111
-    - Art. 115
   cita:
   - norma_id: norm-can-d-84-2024
     articulos_origen:
@@ -156,7 +142,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-can-d-84-2024
   - norma_id: norm-can-lo-1-2018
   - norma_id: norm-can-res-boc-2024-230-25
@@ -177,17 +162,16 @@ fundamentos_derecho:
 - norma_id: norm-can-res-boc-2024-230-25
 - norma_id: norm-can-res-boc-2025-061-88
 - norma_id: norm-can-d-9-2022
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-can-o-2022-03-03-desarrollo-admision
 - norma_id: norm-can-res-boc-2026-039-103
 - norma_id: norm-can-res-134
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-3-2022
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-rd-659-2023
 - norma_id: norm-es-2010-12201
 ---
-# [Resolución de 13 de febrero de 2026](./R13_2_2026_dictan_instrucciones_proceso_admision_alumnado_ciclos.md), por la que se convoca el procedimiento de admisión del alumnado a los Ciclos Formativos de Grado Básico, Medio y Superior (Grado D, niveles 1, 2 y 3, respectivamente) y de los cursos de especialización de Grado Medio y Superior (Grados E, niveles 2 y 3, respectivamente) de todas las Enseñanzas de Formación Profesional autorizadas, Enseñanzas Profesionales de Artes Plásticas y Diseño, Enseñanzas Deportivas, Enseñanzas Elementales y Profesionales de Música y Enseñanzas de Idiomas en centros docentes sostenidos con fondos públicos en la Comunidad Autónoma de Canarias para el curso escolar 2026-2027. ## Preámbulo
+# Resolución de 13 de febrero de 2026, por la que se convoca el procedimiento de admisión del alumnado a los Ciclos Formativos de Grado Básico, Medio y Superior (Grado D, niveles 1, 2 y 3, respectivamente) y de los cursos de especialización de Grado Medio y Superior (Grados E, niveles 2 y 3, respectivamente) de todas las Enseñanzas de Formación Profesional autorizadas, Enseñanzas Profesionales de Artes Plásticas y Diseño, Enseñanzas Deportivas, Enseñanzas Elementales y Profesionales de Música y Enseñanzas de Idiomas en centros docentes sostenidos con fondos públicos en la Comunidad Autónoma de Canarias para el curso escolar 2026-2027. ## Preámbulo
 
 Consejería de Educación, Formación Profesional, Actividad Física y Deportes [Resolución de 13 de febrero de 2026](./R13_2_2026_dictan_instrucciones_proceso_admision_alumnado_ciclos.md), por la que se convoca el procedimiento de admisión del alumnado a los Ciclos Formativos de Grado Básico, Medio y Superior (Grado D, niveles 1, 2 y 3, respectivamente) y de los cursos de especialización de Grado Medio y Superior (Grados E, niveles 2 y 3, respectivamente) de todas las Enseñanzas de Formación Profesional autorizadas, Enseñanzas Profesionales de Artes Plásticas y Diseño, Enseñanzas Deportivas, Enseñanzas Elementales y Profesionales de Música y Enseñanzas de Idiomas en centros docentes sostenidos con fondos públicos en la Comunidad Autónoma de Canarias para el curso escolar 2026-2027. Vista la necesidad de convocar el procedimiento de admisión del alumnado y publicar el calendario del mismo para cursar, en centros docentes sostenidos con fondos públicos, las enseñanzas de Formación Profesional tales como los ciclos formativos de Grado Básico, Medio y Superior (niveles 1, 2 y 3, respectivamente), las dobles titulaciones de formación profesional de los Grados D (niveles 2 y 3), los cursos de especialización denominados Grados E, en sus niveles 2 y 3, los cambios de centro o de modalidad en los segundos (2.º) o terceros (3.º) cursos de cada una de las enseñanzas, la modalidad bilingüe en los Grados D, niveles 2 y 3, Itinerarios Formativos de Formación Profesional Adaptada (IF+16/IF+21), Enseñanzas Profesionales de Artes Plásticas y Diseño, Enseñanzas Deportivas, Enseñanzas Elementales y Profesionales de Música y Enseñanzas de Idiomas en la Comunidad Autónoma de Canarias para el curso escolar 2026-2027, y teniendo en cuenta el siguiente ANTECEDENTE DE HECHO Único.- La Administración educativa debe convocar, para el curso 2026-2027, el procedimiento de admisión de aquel alumnado que se encuentre en los siguientes supuestos:
 a) Incorporación por primera vez a un centro para iniciar o continuar alguna de las enseñanzas no universitarias del sistema educativo.
@@ -202,16 +186,16 @@ h) Para aquellas personas que opten por una especialización de Grado Medio, con
 Primero.- La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, señala en su artículo 84.1 que "Las Administraciones educativas regularán la admisión de alumnos y alumnas en centros públicos y privados concertados de tal forma que garantice el derecho a la educación, el acceso en condiciones de igualdad y la libertad de elección de centro por padres, madres o tutores legales. En dicha regulación se dispondrán las medidas necesarias para evitar la segregación del alumnado por motivos socioeconómicos o de otra naturaleza. En todo caso, se atenderá a una adecuada y equilibrada distribución entre los centros escolares del alumnado con necesidad específica de apoyo educativo".
 Segundo.- La [Ley 6/2014](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md), de 25 de julio, Canaria de Educación no Universitaria, en su artículo 51, prevé que el Gobierno de Canarias regulará la admisión del alumnado en centros públicos y privados concertados, de tal forma que se garantice el derecho a la educación y el acceso en condiciones de igualdad. En todo caso, se atenderá a una adecuada y equilibrada distribución entre los centros escolares del alumnado con necesidad específica de apoyo educativo.
 Tercero.- El artículo 133.3 de la [Ley Orgánica 1/2018](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md), de 5 de noviembre, de reforma del Estatuto de Autonomía de Canarias, indica que le corresponde a la Comunidad Autónoma de Canarias la competencia de desarrollo legislativo y de ejecución, entre otras, de la ordenación de las enseñanza y la actividad docente y educativa, así como el establecimiento de los correspondientes planes de estudio, incluida la ordenación curricular.
-Cuarto.- El [Decreto 9/2022](D9_2022_regula_admision_alumnado_centros_docentes_publicos.md), de 20 de enero, por el que se regula la admisión del alumnado en centros docentes que oferten enseñanzas no universitarias sostenidas con fondos públicos en la Comunidad Autónoma de Canarias, garantiza el derecho a la educación, el acceso en condiciones de igualdad y la libertad de elección de centro por padres, madres, tutores o tutoras legales o por el alumno o alumna mayor de edad.
+Cuarto.- El [Decreto 9/2022](./D9_2022_regula_admision_alumnado_centros_docentes_publicos.md), de 20 de enero, por el que se regula la admisión del alumnado en centros docentes que oferten enseñanzas no universitarias sostenidas con fondos públicos en la Comunidad Autónoma de Canarias, garantiza el derecho a la educación, el acceso en condiciones de igualdad y la libertad de elección de centro por padres, madres, tutores o tutoras legales o por el alumno o alumna mayor de edad.
 Quinto.- La [Orden de 3 de marzo de 2022](./O3_3_2022_desarrollo_procedimiento_admision_alumnado_centros_docentes_canarias.md), por la que se desarrolla el [Decreto 9/2022](./D9_2022_regula_admision_alumnado_centros_docentes_publicos.md), de 20 de enero, que regula la admisión del alumnado en centros docentes que oferten
 
 enseñanzas no universitarias sostenidas con fondos públicos en la Comunidad Autónoma de Canarias, en su artículo 7.1 dispone que la dirección general competente en materia de escolarización dictará las instrucciones necesarias y convocará anualmente el procedimiento de admisión, con el calendario de cada una de las enseñanzas.
-Sexto.- El [Real Decreto 659/2023](../03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se desarrolla la ordenación del sistema de Formación Profesional, definido por la [Ley Orgánica 3/2022](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de ordenación e integración de la Formación Profesional, señala en su artículo 4 que entre las ofertas formativas del Sistema de Formación Profesional se encuentran los denominados Grados D de los que forman parte los ciclos formativos de Grado Básico, Medio y Superior (niveles 1, 2 y 3, respectivamente) y los Grados E, denominados Cursos de especialización de Grado Medio y Grado Superior (niveles 2 o 3, respectivamente). Por otro lado, el mismo Real Decreto indica en sus artículos 111 y 115 que "el proceso de admisión para cursar ciclos formativos de Grados D, niveles 1, 2 y 3, en centros sostenidos con fondos públicos deberá organizarse y resolverse por las administraciones educativas. Dado que existen diferentes vías de acceso para los distintos Grados, las administraciones educativas resolverán, atendiendo a las diferentes vías de acceso, a los ciclos formativos mediante el establecimiento de reservas de plazas y su gestión conforme a los criterios establecidos para cada uno de ellos". Así mismo, es también la Administración educativa quien debe de regular el proceso de admisión a los Grados E, niveles 2 y 3, tal como se indica en los artículos 120 y 122 del citado Real Decreto para los cursos de especialización de Grado Medio y para los cursos de especialización de Grado Superior, respectivamente.
+Sexto.- El [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se desarrolla la ordenación del sistema de Formación Profesional, definido por la [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de ordenación e integración de la Formación Profesional, señala en su artículo 4 que entre las ofertas formativas del Sistema de Formación Profesional se encuentran los denominados Grados D de los que forman parte los ciclos formativos de Grado Básico, Medio y Superior (niveles 1, 2 y 3, respectivamente) y los Grados E, denominados Cursos de especialización de Grado Medio y Grado Superior (niveles 2 o 3, respectivamente). Por otro lado, el mismo Real Decreto indica en sus artículos 111 y 115 que "el proceso de admisión para cursar ciclos formativos de Grados D, niveles 1, 2 y 3, en centros sostenidos con fondos públicos deberá organizarse y resolverse por las administraciones educativas. Dado que existen diferentes vías de acceso para los distintos Grados, las administraciones educativas resolverán, atendiendo a las diferentes vías de acceso, a los ciclos formativos mediante el establecimiento de reservas de plazas y su gestión conforme a los criterios establecidos para cada uno de ellos". Así mismo, es también la Administración educativa quien debe de regular el proceso de admisión a los Grados E, niveles 2 y 3, tal como se indica en los artículos 120 y 122 del citado Real Decreto para los cursos de especialización de Grado Medio y para los cursos de especialización de Grado Superior, respectivamente.
 Séptimo.- Las Resoluciones de la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial, por las que se dictan instrucciones sobre los procesos de admisión del alumnado en centros docentes con enseñanzas no universitarias sostenidas con fondos públicos en la Comunidad Autónoma de Canarias que impartan las enseñanzas de Formación Profesional de Grado D (niveles 1, 2 y 3), dobles titulaciones, 2.º o 3.º cursos para cambios de centro de la misma modalidad o cambios de modalidad en el mismo u otro centro, modalidad bilingüe en los Grados D (niveles 2 y 3), Itinerarios Formativos de Formación Profesional Adaptada (IF+16/IF+21), cursos de especialización (Grado E, niveles 2 y 3), Enseñanzas Profesionales de Artes Plásticas y Diseño, Enseñanzas Deportivas, Enseñanzas Elementales y Profesionales de Música y Enseñanzas de Idiomas. En atención a lo anteriormente indicado, y de acuerdo con la atribución prevista en la
 
-#### Disposición adicional tercera. de la [Orden de 3 de marzo de 2022](./O3_3_2022_desarrollo_procedimiento_admision_alumnado_centros_docentes_canarias.md), por la que se desarrolla el.
+#### Disposición adicional tercera. de la Orden de 3 de marzo de 2022, por la que se desarrolla el.
 
-[Decreto 9/2022](./D9_2022_regula_admision_alumnado_centros_docentes_publicos.md), de 20 de enero, por el que se regula la admisión del alumnado en centros docentes que oferten enseñanzas no universitarias sostenidas con fondos públicos, en la Comunidad Autónoma de Canarias, y en ejercicio de las competencias atribuidas en el artículo 20.2.d) del Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, aprobado por [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md), de 10 de junio,
+[Decreto 9/2022](./D9_2022_regula_admision_alumnado_centros_docentes_publicos.md), de 20 de enero, por el que se regula la admisión del alumnado en centros docentes que oferten enseñanzas no universitarias sostenidas con fondos públicos, en la Comunidad Autónoma de Canarias, y en ejercicio de las competencias atribuidas en el artículo 20.2.d) del Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, aprobado por [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md), de 10 de junio,
 RESUELVO:
 Primero.- Aprobar las presentes instrucciones contenidas en esta Resolución que tiene por objeto publicar el procedimiento de admisión del alumnado, el calendario de aplicación y sus instrucciones básicas, en los centros docentes sostenidos con fondos públicos de
 
@@ -259,9 +243,9 @@ Los centros de referencia, a efectos de prioridad, en las Enseñanzas de Educaci
 
 #### Cuarta. Nota media para el acceso a Formación Profesional y criterios de desempate.
 
-1. En Formación Profesional se tendrá en cuenta como criterio prioritario la nota media del expediente académico de los títulos que dan acceso a las enseñanzas de Grado D, niveles 2 y 3, atendiendo a lo establecido en los artículos 111 y 115 del [Real Decreto 659/2023](../03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md). El calendario para la admisión de estas enseñanzas atenderá para el curso 2025/2026 a lo establecido en la [Resolución de 20 de febrero de 2025](../04_organizacion_escolar_y_funcionamiento/R19_3_2025_escolarizacion_servicios_complementarios_corrige_error_resolucion.md), por la que se establece el calendario escolar y se dictan instrucciones para la organización y desarrollo de las actividades de comienzo y finalización del curso 2025-2026, para los centros de enseñanzas no universitarias de la Comunidad Autónoma de Canarias, con el fin de asegurar que por parte de los centros educativos que imparten Educación Secundaria Obligatoria, Bachillerato y Formación Profesional calculen la nota media del expediente académico en su totalidad.
+1. En Formación Profesional se tendrá en cuenta como criterio prioritario la nota media del expediente académico de los títulos que dan acceso a las enseñanzas de Grado D, niveles 2 y 3, atendiendo a lo establecido en los artículos 111 y 115 del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md). El calendario para la admisión de estas enseñanzas atenderá para el curso 2025/2026 a lo establecido en la Resolución de 20 de febrero de 2025, por la que se establece el calendario escolar y se dictan instrucciones para la organización y desarrollo de las actividades de comienzo y finalización del curso 2025-2026, para los centros de enseñanzas no universitarias de la Comunidad Autónoma de Canarias, con el fin de asegurar que por parte de los centros educativos que imparten Educación Secundaria Obligatoria, Bachillerato y Formación Profesional calculen la nota media del expediente académico en su totalidad.
 
-2. En el caso de los ciclos formativos de Grado Medio, de haber más solicitudes que plazas ofertadas, y existir empate en los cupos de reserva para los graduados en Educación Secundaria Obligatoria o Técnico Básico de Formación Profesional, se actuará atendiendo a lo establecido en el artículo 111.2 del [Real Decreto 659/2023](../03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), empleando la media aritmética de las materias que figuren en el expediente académico de 3.º y 4.º de la ESO o de los ámbitos, los módulos profesionales y proyecto incluidos en el ciclo formativo de Grado Básico. De persistir esta situación, en este caso, se actuará de acuerdo a lo establecido en el siguiente párrafo.
+2. En el caso de los ciclos formativos de Grado Medio, de haber más solicitudes que plazas ofertadas, y existir empate en los cupos de reserva para los graduados en Educación Secundaria Obligatoria o Técnico Básico de Formación Profesional, se actuará atendiendo a lo establecido en el artículo 111.2 del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), empleando la media aritmética de las materias que figuren en el expediente académico de 3.º y 4.º de la ESO o de los ámbitos, los módulos profesionales y proyecto incluidos en el ciclo formativo de Grado Básico. De persistir esta situación, en este caso, se actuará de acuerdo a lo establecido en el siguiente párrafo.
 
 3. La letra que se aplicará para los supuestos de empate durante la admisión en los Grados D, de niveles 2 y 3, de Formación Profesional y en las Enseñanzas de Régimen Especial, será la "C", de acuerdo con el resultado del sorteo efectuado el 26 de enero de 2026 en la sede de la Dirección General de Administración de Centros, Escolarización y Servicios Complementarios. La prioridad en el orden de lista vendrá dada aplicando como
 
@@ -376,63 +360,63 @@ Folio 22 de 22 PRUEBA DE CLASIFICACIÓN DE ENSEÑANZAS DE IDIOMAS DE RÉGIMEN ES
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- **Fundamentado en**: [**D9_2022 Admision del Alumnado en Canarias**](./D9_2022_regula_admision_alumnado_centros_docentes_publicos.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
-- **Fundamentado en**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
-- **Fundamentado en**: [**Resolucion BOC 25**](../03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
-- **Fundamentado en**: [**Resolucion BOC 88**](../04_organizacion_escolar_y_funcionamiento/R19_3_2025_escolarizacion_servicios_complementarios_corrige_error_resolucion.md)
-- **Fundamentado en**: [**Resolucion BOC 103**](./R13_2_2026_dictan_instrucciones_proceso_admision_alumnado_ciclos.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
-- **Fundamentado en**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamento de**: [**Resolucion BOC 99**](../04_organizacion_escolar_y_funcionamiento/R25_3_2026_aprueba_instruccion_ayudas_prestamo_libros_texto.md)
-- **Fundamento de**: [**Resolucion BOC 112**](./R6_3_2026_corrige_error_resolucion_convoca_procedimiento_admision.md)
-- **Fundamento de**: [**Resolucion BOC 103**](./R13_2_2026_dictan_instrucciones_proceso_admision_alumnado_ciclos.md)
-- **Fundamento de**: [**Resolucion BOC 111**](./R5_2_2026_dgacesc_convoca_procedimiento_admision_alumnado_centros.md)
-- **Fundamento de**: [**Resolucion BOC 113**](./R8_4_2026_corrige_resolucion_dicta_instrucciones_proceso_admision.md)
-- **Fundamento de**: [**Resolucion BOC 101**](./R24_6_2026_corrige_resolucion_dicta_instrucciones_proceso_admision.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **Fundamentado en**: **D9_2022 Admision del Alumnado en Canarias**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **LO1_2018 Estatuto de Autonomia de Canarias**
+- **Fundamentado en**: **Resolucion BOC 134**
+- **Fundamentado en**: **Resolucion BOC 25**
+- **Fundamentado en**: **Resolucion BOC 88**
+- **Fundamentado en**: **Resolucion BOC 103**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **LO3_2022 Ley de Ordenacion e Integracion de la FP**
+- **Fundamentado en**: **RD659_2023 Ordenacion General de la Formacion Profesional**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamento de**: **Resolucion BOC 99**
+- **Fundamento de**: **Resolucion BOC 112**
+- **Fundamento de**: **Resolucion BOC 103**
+- **Fundamento de**: **Resolucion BOC 111**
+- **Fundamento de**: **Resolucion BOC 113**
+- **Fundamento de**: **Resolucion BOC 101**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
-- [**Resolucion BOC 25**](../03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
-- [**D9_2022 Admision del Alumnado en Canarias**](./D9_2022_regula_admision_alumnado_centros_docentes_publicos.md)
-- [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
-- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
-- [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- [**Resolucion BOC 88**](../04_organizacion_escolar_y_funcionamiento/R19_3_2025_escolarizacion_servicios_complementarios_corrige_error_resolucion.md)
-- [**Resolucion BOC 103**](./R13_2_2026_dictan_instrucciones_proceso_admision_alumnado_ciclos.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **LO1_2018 Estatuto de Autonomia de Canarias**
+- **Resolucion BOC 25**
+- **D9_2022 Admision del Alumnado en Canarias**
+- **Resolucion BOC 134**
+- **LO2_2006 Ley Organica de Educacion**
+- **BOE-A-2021-20113**
+- **LO3_2022 Ley de Ordenacion e Integracion de la FP**
+- **RD659_2023 Ordenacion General de la Formacion Profesional**
+- **BOE-A-2010-12201**
+- **Resolucion BOC 88**
+- **Resolucion BOC 103**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md) (Art. 84, Art. 51, Art. 133)
-- **Desarrolla**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md) (Art. 84, Art. 51, Art. 133)
-- **Desarrolla**: [**D9_2022 Admision del Alumnado en Canarias**](./D9_2022_regula_admision_alumnado_centros_docentes_publicos.md) (Art. 84, Art. 51, Art. 133)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 84, Art. 51, Art. 133)
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 84, Art. 51, Art. 133)
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 84, Art. 51, Art. 133)
-- **Desarrolla**: [**Resolucion BOC 25**](../03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 7, Art. 4, Art. 111, Art. 115, Art. 120, Art. 122)
-- **Desarrolla**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md) (Art. 7, Art. 4, Art. 111, Art. 115, Art. 120, Art. 122)
-- **Desarrolla**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md) (Art. 7, Art. 4, Art. 111, Art. 115, Art. 120, Art. 122)
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 7, Art. 4, Art. 111, Art. 115, Art. 120, Art. 122)
-- **Desarrolla**: [**Resolucion BOC 25**](../03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 111, Art. 115) desde *(D. Adicional tercera. de la [Orden de 3 de marzo de 2022](./O3_3_2022_desarrollo_procedimiento_admision_alumnado_centros_docentes_canarias.md), por la que se desarrolla el.)*
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 111, Art. 115) desde *(D. Adicional tercera. de la [Orden de 3 de marzo de 2022](./O3_3_2022_desarrollo_procedimiento_admision_alumnado_centros_docentes_canarias.md), por la que se desarrolla el.)*
-- **Fundamentado en**: [**Resolucion BOC 25**](../03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 111) desde *(D. Adicional tercera. de la [Orden de 3 de marzo de 2022](./O3_3_2022_desarrollo_procedimiento_admision_alumnado_centros_docentes_canarias.md), por la que se desarrolla el.)*
-- **Fundamentado en**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 111) desde *(D. Adicional tercera. de la [Orden de 3 de marzo de 2022](./O3_3_2022_desarrollo_procedimiento_admision_alumnado_centros_docentes_canarias.md), por la que se desarrolla el.)*
+### Relaciones Directas
+- **Desarrolla**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Desarrolla**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- **Desarrolla**: [**D9_2022 Admision del Alumnado en Canarias**](./D9_2022_regula_admision_alumnado_centros_docentes_publicos.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Desarrolla**: [**Resolucion BOC 25**](../03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- **Desarrolla**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
+- **Desarrolla**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- **Cita**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Cita**: [**D9_2022 Admision del Alumnado en Canarias**](./D9_2022_regula_admision_alumnado_centros_docentes_publicos.md)
+- **Fundamentado en**: [**Resolucion BOC 25**](../03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- **Fundamentado en**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
 - **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
 - **Fundamentado en**: [**D9_2022 Admision del Alumnado en Canarias**](./D9_2022_regula_admision_alumnado_centros_docentes_publicos.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
@@ -451,5 +435,33 @@ Folio 22 de 22 PRUEBA DE CLASIFICACIÓN DE ENSEÑANZAS DE IDIOMAS DE RÉGIMEN ES
 - **Fundamento de**: [**Resolucion BOC 111**](./R5_2_2026_dgacesc_convoca_procedimiento_admision_alumnado_centros.md)
 - **Fundamento de**: [**Resolucion BOC 113**](./R8_4_2026_corrige_resolucion_dicta_instrucciones_proceso_admision.md)
 - **Fundamento de**: [**Resolucion BOC 101**](./R24_6_2026_corrige_resolucion_dicta_instrucciones_proceso_admision.md)
-- **Cita a**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 20) desde *(D. Adicional tercera. de la [Orden de 3 de marzo de 2022](./O3_3_2022_desarrollo_procedimiento_admision_alumnado_centros_docentes_canarias.md), por la que se desarrolla el.)*
-- **Cita a**: [**D9_2022 Admision del Alumnado en Canarias**](./D9_2022_regula_admision_alumnado_centros_docentes_publicos.md) (Art. 20) desde *(D. Adicional tercera. de la [Orden de 3 de marzo de 2022](./O3_3_2022_desarrollo_procedimiento_admision_alumnado_centros_docentes_canarias.md), por la que se desarrolla el.)*
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Articulos**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- **Articulos**: [**Resolucion BOC 25**](../03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- **Articulos**: [**D9_2022 Admision del Alumnado en Canarias**](./D9_2022_regula_admision_alumnado_centros_docentes_publicos.md)
+- **Articulos**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- **Articulos**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- **Articulos**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**Resolucion BOC 88**](../04_organizacion_escolar_y_funcionamiento/R19_3_2025_escolarizacion_servicios_complementarios_corrige_error_resolucion.md)
+- **Articulos**: [**Resolucion BOC 103**](./R13_2_2026_dictan_instrucciones_proceso_admision_alumnado_ciclos.md)
+
+### Fundamentos de Derecho
+- [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- [**Resolucion BOC 25**](../03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- [**Resolucion BOC 88**](../04_organizacion_escolar_y_funcionamiento/R19_3_2025_escolarizacion_servicios_complementarios_corrige_error_resolucion.md)
+- [**D9_2022 Admision del Alumnado en Canarias**](./D9_2022_regula_admision_alumnado_centros_docentes_publicos.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**O3_3_2022 Desarrollo Admision Alumnado Canarias**](./O3_3_2022_desarrollo_procedimiento_admision_alumnado_centros_docentes_canarias.md)
+- [**Resolucion BOC 103**](./R13_2_2026_dictan_instrucciones_proceso_admision_alumnado_ciclos.md)
+- [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
+- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

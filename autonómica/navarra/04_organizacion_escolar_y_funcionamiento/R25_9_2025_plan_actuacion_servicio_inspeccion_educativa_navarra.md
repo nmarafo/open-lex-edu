@@ -1,37 +1,36 @@
 ---
 id: norm-nav-r-2025-09-25-plan-actuacion-inspeccion
-codigo_sintetizado: "R25_09_2025 Plan Actuacion Servicio Inspeccion Educativa Navarra"
-titulo: "Resolución 380/2025, de 25 de septiembre, del Director General de Educación, por la que se aprueba el Plan de Actuación del Servicio de Inspección Educativa para el curso 2025-2026 en la Comunidad Foral de Navarra."
-jurisdiccion: "Comunidad Foral de Navarra"
-ambito: "Autonómico"
-organo_emisor: "Departamento de Educación"
-tipo_disposicion: "Resolución"
-numero_disposicion: "380/2025"
-fecha_disposicion: "2025-09-25"
-fecha_publicacion: "2025-10-02"
-boletin: "BON"
-numero_boletin: "198"
-estado: "Vigente"
-redaccion: "oficial"
-fuente_oficial: "https://bon.navarra.es/es/anuncio/-/texto/2025/198/08"
-
+codigo_sintetizado: R25_09_2025 Plan Actuacion Servicio Inspeccion Educativa Navarra
+titulo: Resolución 380/2025, de 25 de septiembre, del Director General de Educación,
+  por la que se aprueba el Plan de Actuación del Servicio de Inspección Educativa
+  para el curso 2025-2026 en la Comunidad Foral de Navarra.
+jurisdiccion: Comunidad Foral de Navarra
+ambito: Autonómico
+organo_emisor: Departamento de Educación
+tipo_disposicion: Resolución
+numero_disposicion: 380/2025
+fecha_disposicion: '2025-09-25'
+fecha_publicacion: '2025-10-02'
+boletin: BON
+numero_boletin: '198'
+estado: Vigente
+redaccion: oficial
+fuente_oficial: https://bon.navarra.es/es/anuncio/-/texto/2025/198/08
 clasificacion:
-  categoria_canonica: "04_organizacion_escolar_y_funcionamiento"
-  subcategoria: "Inspección educativa"
-
+  categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+  subcategoria: Inspección educativa
 tags:
-  - inspeccion-educativa
-  - pga-inspeccion
-  - supervision
-  - comunidad-foral-de-navarra
-
+- inspeccion-educativa
+- pga-inspeccion
+- supervision
+- comunidad-foral-de-navarra
 relaciones:
   desarrolla:
-    - norma_id: "norm-es-lo-2-2006"
+  - norma_id: norm-es-lo-2-2006
   fundamentado_en:
-    - norma_id: "norm-nav-df-245-2023"
+  - norma_id: norm-nav-df-245-2023
+fundamentos_derecho: []
 ---
-
 # Resolución 380/2025, de 25 de septiembre, del Director General de Educación, por la que se aprueba el Plan de Actuación del Servicio de Inspección Educativa para el curso 2025-2026 en la Comunidad Foral de Navarra.
 
 ## Preámbulo
@@ -61,3 +60,12 @@ Los inspectores e inspectoras asignados a las zonas escolares orientarán a los 
 ## Disposición final única. Efectos
 
 La presente resolución surtirá efectos a partir de la fecha de su firma.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**DF245_2023 Estructura Organica Departamento Educacion**](../01_marco_normativo_general_y_organico/DF245_2023_estructura_organica_departamento_educacion.md)
+

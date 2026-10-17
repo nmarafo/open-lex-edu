@@ -25,14 +25,11 @@ tags:
 - tutorias
 relaciones:
   fundamentado_en:
-  - norm-es-lo-2-2006
-  - norm-mad-d-32-2019
-  - norm-es-lo-8-2021
+  - norma_id: norm-es-lo-2-2006
+  - norma_id: norm-es-lo-8-2021
 fuente_pdf_oficial: https://www.comunidad.madrid/docs/2026-07/instrucciones-inicio-de-curso-2026-2027.pdf
 fundamentos_derecho:
-- norma_id: norm-can-l-4-2023
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-can-res-134
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-d248-2023
 - norma_id: norm-mad-d-28-2024
 - norma_id: norm-mad-l1-2022
@@ -47,7 +44,6 @@ fundamentos_derecho:
 - norma_id: norm-mad-d23-2023
 - norma_id: norm-mad-d32-2019
 - norma_id: norm-mad-r26-11-2024-instrucciones-protocolo-prevencion-conductas-autolesivas-suicidio-centros-educativos-madrid
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-2024-11613
 - norma_id: norm-es-lo-3-2022
@@ -56,6 +52,9 @@ fundamentos_derecho:
 - norma_id: norm-es-lo-8-2021
 - norma_id: norm-es-2012-9282
 - norma_id: norm-es-1998-10720
+- norma_id: norm-es-rd-82-1996
+- norma_id: norm-es-rd-83-1996
+- norma_id: norm-mad-d63-2004
 ---
 # Instrucciones de la Viceconsejería de Política y Organización Educativa sobre comienzo del curso escolar 2026-2027 en centros docentes públicos no universitarios de la Comunidad de Madrid.
 
@@ -542,11 +541,11 @@ cuerpos, es decir, profesores de enseñanza secundaria y profesores del cuerpo, 
 profesores técnicos de formación profesional, la elección de horario se realizará de manera 
 unificada según la antigüedad de ingreso como funcionario de carrera en el cuerpo de procedencia.  
 Los funcionarios del cuerpo de catedráticos ostentarán la jefatura de departamento de conformidad 
-con lo dispuesto en el artículo 50 del Real Decreto 83/1996, de 26 de enero, por el que se aprueba 
+con lo dispuesto en el artículo 50 del [Real Decreto 83/1996](../../../estatal/02_gestion_y_administracion_centros/RD83_1996_reglamento_organico_institutos_educacion_secundaria.md), de 26 de enero, por el que se aprueba 
 el Reglamento orgánico de los institutos de educación secundaria. 
 3.3. Sustitución de horario lectivo por otras actividades a docentes mayores de 55 años. 
 Los funcionarios docentes que estén prestando servicios en centros escolares que impartan 
-enseñanzas derivadas de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, (en adelante, LOE) 
+enseñanzas derivadas de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, (en adelante, LOE) 
 y que tengan una edad de entre 55 y 59 años, ambos i nclusive, a 31 de agosto de 2026, podrán 
 acogerse a una sustitución parcial del horario lecti vo por otras actividades en el curso 2026-2027, 
 en las condiciones que se reflejan a continuación, y siempre que ello no suponga un incremento de 
@@ -999,7 +998,7 @@ aquellas familias cuya preferencia sea que sus hijos sean escolarizados en grupo
 Primaria. 
 Los grupos de referencia tendrán una ratio máxima de veinte alumnos, sin perjuicio de los supuestos 
 de incremento de ratio que pudieran producirse en aplicación de lo dispuesto en el artículo 87.2 de 
-la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación. 
+la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. 
 De conformidad con el apartado 2 de la disposición sexta de la Resolución de 24 de noviembre de 
 La autenticidad de este documento se puede comprobar en 
 https://gestiona.comunidad.madrid/csv
@@ -1069,7 +1068,7 @@ para los centros educativos públicos de la Comunidad de Madrid.
 5.6. Otros aspectos de funcionamiento. 
 En lo relativo a otros aspectos de funcionamiento de los centros, tales como el ejercicio de la función 
 directiva, el ejercicio de la función docente, en materia de seguridad, asignación de carga lectiva, 
-etc., que no se contemplen en la [Orden 2808/2023](../05_alumnado_y_servicios_escolares/O2808_2023_proceso_admision_alumnado_infantil_primaria_eso_bachillerato_madrid.md), d e 30 de julio, los colegios de Educación 
+etc., que no se contemplen en la [Orden 2808/2023](../06_atencion_diversidad_y_orientacion/O2808_2023_escolarizacion_atencion_diferencias_individuales_centros_educacion_especial_madrid.md), d e 30 de julio, los colegios de Educación 
 Especial seguirán lo establecido en las presentes instrucciones para el funcionamiento de los 
 colegios públicos de Educación Infantil y Primaria. 
 Todos los colegios de Educación Especial y aquellos centros ordinarios que cuenten con profesional 
@@ -1640,7 +1639,7 @@ establecida con carácter general.
 Módulos profesionales adscritos a una única especialidad: 
 Cuando los módulos profesionales tengan la competencia docente atribuida únicamente a docentes 
 adscritos a una especialidad, la elección de dichos módulos se realizará de acuerdo con el orden 
-de prioridad que se dispone en el Real Decreto 83/1996, de 26 de enero, por el que se aprueba el 
+de prioridad que se dispone en el [Real Decreto 83/1996](../../../estatal/02_gestion_y_administracion_centros/RD83_1996_reglamento_organico_institutos_educacion_secundaria.md), de 26 de enero, por el que se aprueba el 
 reglamento orgánico de los institutos de Educación Secundaria, y la Orden de 29 de junio de 1994, 
 que regula la organización y funcionamiento de los institutos de Educación Secundaria, modificada 
 por la Orden de 29 de febrero de 1996. 
@@ -1668,7 +1667,7 @@ con carácter general en la Orden de 29 de junio de 1994, que regula la organiza
 funcionamiento de los institutos de Educación Secundaria, modificada por la Orden de 29 
 de febrero de 1996. 
 − Títulos derivados de la LOE: 
-La prioridad es la que se determina en el Real Decreto 83/1996, de 26 de enero y la Orden 
+La prioridad es la que se determina en el [Real Decreto 83/1996](../../../estatal/02_gestion_y_administracion_centros/RD83_1996_reglamento_organico_institutos_educacion_secundaria.md), de 26 de enero y la Orden 
 La autenticidad de este documento se puede comprobar en 
 https://gestiona.comunidad.madrid/csv
 1296114637980242828349
@@ -1697,7 +1696,7 @@ su vez, realizar la programación didáctica y cuantas actuaciones se requieran 
 evaluación y los datos estadísticos. En el caso de que en el centro no haya departamentos de familia 
 profesional, los docentes se adscribirán al departamento de orientación. 
 Los docentes de los ámbitos de Comunicación y Ciencias Sociales y de Ciencias Aplicadas 
-establecidos en el artículo 85.2 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de los ciclos formativos 
+establecidos en el artículo 85.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de los ciclos formativos 
 de grado básico impartidos en centros que solo cuenten con enseñanzas de Formación Profesional, 
 formarán parte del departamento de orientación. 
 7.6.1.1. Horario lectivo.  
@@ -2074,7 +2073,7 @@ dirección: https://www.educa2.madrid.org/web/convivencia
 12.1. Protocolos de actuación ante situaciones de violencia. 
 Mediante la [Resolución de 26 de noviembre de 2024](../07_convivencia_bienestar_y_protocolos/R26_11_2024_instrucciones_protocolo_prevencion_conductas_autolesivas_suicidio_centros_educativos_madrid.md) , de la Viceconsejería de Política y 
 Organización Educativa, se da publicidad a los protocolos de actuación ante cualquier tipo de 
-violencia en los centros educativos, conforme al artículo 35.3 de la [Ley 4/2023](../../canarias/01_marco_normativo_general_y_organico/L4_2023_presidencia_gobierno_canarias.md), de 22 de marzo, de 
+violencia en los centros educativos, conforme al artículo 35.3 de la [Ley 4/2023](../01_marco_normativo_general_y_organico/L4_2023_derechos_garantias_proteccion_integral_infancia_adolescencia_madrid.md), de 22 de marzo, de 
 Derechos, Garantías y Protección Integral de la Infancia y la Adolescencia de la Comunidad de 
 Madrid. La dirección o titularidad de los centros educativos tienen la responsabilidad de que la 
 comunidad educativa esté informada de los protocolos existentes, así como de la ejecución y el 
@@ -2180,7 +2179,7 @@ https://www.educa2.madrid.org/web/convivencia/materiales-programa-enlace-salud-m
 13.1. Deber de colaboración. 
 En el desarrollo de sus actuaciones, los inspectores de educación recibirán de los restantes 
 funcionarios y responsables de los centros y servicios educativos, públicos y privados, la necesaria 
-colaboración, de acuerdo con lo establecido en el artículo 153.c de la [Ley orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de 
+colaboración, de acuerdo con lo establecido en el artículo 153.c de la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de 
 mayo, de Educación. 
 13.2. Plan de actuación. 
 Las actuaciones de la Inspección Educativa se desarrollarán dentro del marco establecido en  su 
@@ -2414,8 +2413,8 @@ Plan de Formación 2026-2027 se llevará a cabo a través de la plataforma de in
 https://innovacionyformacion.educa.madrid.org/ 
 17. NORMATIVA SOBRE ORGANIZACIÓN Y FUNCIONAMIENTO DE LOS CENTROS. 
 17.1 Normativa básica. 
-− [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación. 
-− [Ley Orgánica 3/2022](../../canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de ordenación e integración de la Formación Profesional. 
+− [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. 
+− [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de ordenación e integración de la Formación Profesional. 
 − [Ley 1/2024](../../../estatal/03_ordenacion_curricular_y_ensenanzas/L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md), de 7 de junio, por la que se regulan las enseñanzas artísticas superiores y se 
 establece la organización y equivalencias de las enseñanzas artísticas profesionales. 
 − Reglamento (UE) 2016/679, del Parlamento Europeo y del Consejo, de 27 de abril de 2016. 
@@ -2440,7 +2439,7 @@ CONSEJERÍA DE EDUCACIÓN,
 51 
 de Economía, Formación y Orientación Laboral y de Religión en Institutos de Educación  
 Secundaria. 
-− Decreto 63/2004, de 15 de abril, del Consejo de Gobierno, por el que se aprueba el 
+− [Decreto 63/2004](../02_gestion_y_administracion_centros/D63_2004_seleccion_nombramiento_cese_directores_centros_docentes_publicos_madrid.md), de 15 de abril, del Consejo de Gobierno, por el que se aprueba el 
 procedimiento para la selección, nombramiento y cese de directores de centros docentes 
 públicos de la Comunidad de Madrid en los que se impartan enseñanzas escolares. 
 − Decreto 5/2026, de 21 de enero, del Consejo de Gobierno, por el que se regula la organización 
@@ -2468,11 +2467,11 @@ como para combatir el abandono escolar
 17.3 Normativa de aplicación con carácter supletorio. 
 En todo lo que no se oponga a la normativa de carácter general anteriormente citada y a las 
 presentes instrucciones, serán de aplicación las siguientes disposiciones: 
-− Real Decreto 82/1996, de 26 de enero por el que se aprueba el Reglamento Orgánico de las 
+− [Real Decreto 82/1996](../../../estatal/02_gestion_y_administracion_centros/RD82_1996_reglamento_organico_escuelas_educacion_infantil_colegios_educacion_primaria.md), de 26 de enero por el que se aprueba el Reglamento Orgánico de las 
 escuelas de Educación Infantil y de los colegios de Educación Primaria, excepción hecha, en 
 particular, de todo lo relativo a elección, nombramiento y cese del director y competencias de 
 los órganos unipersonales y colegiados de gobierno de los centros. 
-− Real Decreto 83/1996, de 26 de enero, por el que se aprueba el Reglamento Orgánico de los 
+− [Real Decreto 83/1996](../../../estatal/02_gestion_y_administracion_centros/RD83_1996_reglamento_organico_institutos_educacion_secundaria.md), de 26 de enero, por el que se aprueba el Reglamento Orgánico de los 
 institutos de Educación Secundaria, excepción hecha, en particular, de todo lo relativo a la 
 elección, nombramiento y cese del director y competencias de los órganos unipersonales y 
 colegiados de gobierno de los centros. 
@@ -2793,3 +2792,40 @@ TMVM05 MOTORES  1º 4 3
 La autenticidad de este documento se puede comprobar en 
 https://gestiona.comunidad.madrid/csv
 1296114637980242828349
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D248_2023 Estructura Organica Consejeria Educacion Ciencia Universidades Madrid**](../01_marco_normativo_general_y_organico/D248_2023_estructura_organica_consejeria_educacion_ciencia_universidades_madrid.md)
+- [**D28_2024 Modificacion Estructura Organica Consejeria Educacion**](../01_marco_normativo_general_y_organico/D28_2024_modificacion_estructura_organica_consejeria_educacion_ciencia_universidades_madrid.md)
+- [Ley 1/2022, de 10 de febrero, Maestra de Libertad de Elección Educativa de la Comunidad...](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md)
+- [**L4_2023 Derechos Garantias Proteccion Integral Infancia Adolescencia Madrid**](../01_marco_normativo_general_y_organico/L4_2023_derechos_garantias_proteccion_integral_infancia_adolescencia_madrid.md)
+- [Decreto 149/2000, de 22 de junio, por el que se regula el régimen jurídico de la autono...](../02_gestion_y_administracion_centros/D149_2000_regimen_juridico_autonomia_gestion_centros_docentes_madrid.md)
+- [**D36_2022 Ordenacion y Curriculo Educacion Infantil Madrid**](../03_ordenacion_curricular_y_ensenanzas/D36_2022_ordenacion_curriculo_educacion_infantil_madrid.md)
+- [Decreto 64/2022, de 20 de julio, por el que se establece la ordenación y el currículo d...](../03_ordenacion_curricular_y_ensenanzas/D64_2022_ordenacion_curriculo_bachillerato_madrid.md)
+- [Decreto 65/2022, de 20 de julio, por el que se establece la ordenación y el currículo d...](../03_ordenacion_curricular_y_ensenanzas/D65_2022_ordenacion_curriculo_educacion_secundaria_obligatoria_madrid.md)
+- [Orden 130/2023, de 23 de enero, de la Viceconsejería de Política Educativa, por la que ...](../03_ordenacion_curricular_y_ensenanzas/O130_2023_organizacion_funcionamiento_evaluacion_educacion_primaria_madrid.md)
+- [Orden 1712/2023, de 19 de mayo, de organización, funcionamiento y evaluación en Educaci...](../03_ordenacion_curricular_y_ensenanzas/O1712_2023_organizacion_funcionamiento_evaluacion_eso_madrid.md)
+- [**O2808_2023 Proceso de Admision de Alumnado en Madrid**](../06_atencion_diversidad_y_orientacion/O2808_2023_escolarizacion_atencion_diferencias_individuales_centros_educacion_especial_madrid.md)
+- [Decreto 23/2023, de 22 de marzo, por el que se regula la atención a las diferencias ind...](../06_atencion_diversidad_y_orientacion/D23_2023_atencion_diferencias_individuales_alumnos_madrid.md)
+- [Decreto 32/2019, de 9 de abril, por el que se establece el marco regulador de la conviv...](../07_convivencia_bienestar_y_protocolos/D32_2019_marco_regulador_convivencia_centros_docentes_madrid.md)
+- [**R26 11 2024 Instrucciones Protocolo Prevencion Conductas Autolesivas Suicidio Centros Educativos Madrid**](../07_convivencia_bienestar_y_protocolos/R26_11_2024_instrucciones_protocolo_prevencion_conductas_autolesivas_suicidio_centros_educativos_madrid.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**BOE-A-2024-11613**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md)
+- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- [**BOE-A-2012-9282**](../../../estatal/08_personal_docente/L4_2012_medidas_administrativas_fiscales.md)
+- [**BOE-A-1998-10720**](../../../estatal/08_personal_docente/RD777_1998_desarrollan_determinados_aspectos_ordenacion_formacion_profesional.md)
+- [**RD82_1996 Reglamento Organico de Escuelas de Educacion Infantil y Colegios de Educacion Primaria**](../../../estatal/02_gestion_y_administracion_centros/RD82_1996_reglamento_organico_escuelas_educacion_infantil_colegios_educacion_primaria.md)
+- [**RD83_1996 Reglamento Organico de los Institutos de Educacion Secundaria**](../../../estatal/02_gestion_y_administracion_centros/RD83_1996_reglamento_organico_institutos_educacion_secundaria.md)
+- [**D63_2004 Seleccion Nombramiento y Cese de Directores de Centros Publicos Madrid**](../02_gestion_y_administracion_centros/D63_2004_seleccion_nombramiento_cese_directores_centros_docentes_publicos_madrid.md)
+

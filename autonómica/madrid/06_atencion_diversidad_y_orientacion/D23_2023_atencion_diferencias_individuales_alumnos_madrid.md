@@ -14,7 +14,7 @@ boletin: BOCM
 numero_boletin: '71'
 estado: Vigente
 redaccion: original
-fuente_oficial: https://www.bocm.es/boletin/CM_Orden_BOCM/2023/02/24/BOCM-20230224-4.PDF
+fuente_oficial: https://www.bocm.es/boletin/CM_Orden_BOCM/2023/03/24/BOCM-20230324-1.PDF
 fuente_pdf_oficial: https://www.bocm.es/boletin/CM_Orden_BOCM/2023/02/24/BOCM-20230224-4.PDF
 clasificacion:
   categoria_canonica: 06_atencion_diversidad_y_orientacion
@@ -138,88 +138,6 @@ relaciones:
     - Art. 21
     disposiciones_destino:
     - D. Final segunda
-  - norma_id: norm-es-c-1978
-    titulo_destino: Título II
-    capitulo_destino: Capítulo I
-    articulos_destino:
-    - Art. 27
-    - Art. 71
-    - Art. 24
-    - Art. 121
-    - Art. 129
-    - Art. 2
-    - Art. 29
-    - Art. 81
-    - Art. 149
-    - Art. 21
-    disposiciones_destino:
-    - D. Final segunda
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título Preliminar. Disposiciones de carácter general
-    articulos_origen:
-    - Art. 2
-    articulos_destino:
-    - Art. 3
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título Preliminar. Disposiciones de carácter general
-    articulos_origen:
-    - Art. 2
-    articulos_destino:
-    - Art. 3
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título Preliminar. Disposiciones de carácter general
-    articulos_origen:
-    - Art. 2
-    articulos_destino:
-    - Art. 3
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título I
-    capitulo_origen: Capítulo II. Atención educativa al alumnado.
-    articulos_origen:
-    - Art. 9
-    articulos_destino:
-    - Art. 71
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título I
-    capitulo_origen: Capítulo II. Atención educativa al alumnado.
-    articulos_origen:
-    - Art. 9
-    articulos_destino:
-    - Art. 71
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título I
-    capitulo_origen: Capítulo II. Atención educativa al alumnado.
-    articulos_origen:
-    - Art. 9
-    articulos_destino:
-    - Art. 71
-  - norma_id: norm-mad-l1-2022
-    titulo_origen: Título I
-    capitulo_origen: Capítulo II. Atención educativa al alumnado.
-    seccion_origen: Sección 1. a
-    articulos_origen:
-    - Art. 13
-    articulos_destino:
-    - Art. 16
-    - Art. 18
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título IV
-    articulos_origen:
-    - Art. 32
-    articulos_destino:
-    - Art. 121
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título IV
-    articulos_origen:
-    - Art. 32
-    articulos_destino:
-    - Art. 121
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título IV
-    articulos_origen:
-    - Art. 32
-    articulos_destino:
-    - Art. 121
   cita:
   - norma_id: norm-es-lo-2-2006
     titulo_origen: Título Preliminar. Disposiciones de carácter general
@@ -249,54 +167,6 @@ relaciones:
     articulos_destino:
     - Art. 6
     - Art. 91
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título I
-    capitulo_origen: Capítulo II. Atención educativa al alumnado.
-    seccion_origen: Sección 3. a
-    articulos_origen:
-    - Art. 17
-    articulos_destino:
-    - Art. 78
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título I
-    capitulo_origen: Capítulo II. Atención educativa al alumnado.
-    seccion_origen: Sección 3. a
-    articulos_origen:
-    - Art. 17
-    articulos_destino:
-    - Art. 78
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título I
-    capitulo_origen: Capítulo II. Atención educativa al alumnado.
-    seccion_origen: Sección 3. a
-    articulos_origen:
-    - Art. 17
-    articulos_destino:
-    - Art. 78
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título V
-    articulos_origen:
-    - D. Adicional primera. Centros privados.
-    titulo_destino: Título I
-    capitulo_destino: Capítulo III
-  - norma_id: norm-es-lo-8-1985
-    titulo_origen: Título V
-    articulos_origen:
-    - D. Adicional primera. Centros privados.
-    titulo_destino: Título I
-    capitulo_destino: Capítulo III
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título V
-    articulos_origen:
-    - D. Adicional primera. Centros privados.
-    titulo_destino: Título I
-    capitulo_destino: Capítulo III
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título V
-    articulos_origen:
-    - D. Adicional primera. Centros privados.
-    titulo_destino: Título I
-    capitulo_destino: Capítulo III
   - norma_id: norm-es-1995-25444
     titulo_origen: Título V
     articulos_origen:
@@ -321,23 +191,6 @@ relaciones:
     capitulo_destino: Capítulo II
     articulos_destino:
     - Art. 21
-  - norma_id: norm-mad-l1-2022
-    titulo_origen: Título I
-    capitulo_origen: Capítulo I. Identificación de barreras para el aprendizaje y
-      la participación y determinación de necesidades educativas.
-    articulos_origen:
-    - Art. 6
-    capitulo_destino: Capítulo II
-    articulos_destino:
-    - Art. 22
-  - norma_id: norm-mad-l1-2022
-    titulo_origen: Título I
-    capitulo_origen: Capítulo II. Atención educativa al alumnado.
-    seccion_origen: Sección 1. a
-    articulos_origen:
-    - Art. 11
-    articulos_destino:
-    - Art. 23
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-lo-1-1996
   - norma_id: norm-mad-d-29-2013
@@ -367,15 +220,10 @@ relaciones:
     titulo_origen: Título V
     articulos_origen:
     - D. Adicional segunda.
-  - norma_id: norm-mad-o1493-2015
-    titulo_origen: Título V
-    articulos_origen:
-    - D. Derogatoria única.
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-l1-2022
 - norma_id: norm-es-1995-25444
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-lo-8-1985
 - norma_id: norm-es-2021-20113
@@ -388,7 +236,7 @@ fundamentos_derecho:
 ## Preámbulo
 
 **I**
-El reconocimiento a las diferencias individuales del alumnado caracteriza a una sociedad plural y constituye un valor positivo en términos educativos. Las capacidades, habilidades, fortalezas, ritmos, intereses de aprendizaje, cultura, edad y competencia curricular, así como otras circunstancias sociales o personales de los alumnos, constituyen una realidad educativa única que debe ser analizada y atendida desde el respeto y la comprensión de las diferencias. Una respuesta equitativa y ajustada a las diferencias individuales del alumnado requiere contemplar distintos escenarios de aprendizaje, tales como adaptaciones del currículo, la aplicación de metodologías didácticas abiertas y participativas que incorporen el diseño y la utilización de materiales diversos, una organización de espacios que permita diferentes agrupamientos del alumnado, modalidades de escolarización más ajustadas a las necesidades individuales y a la condición del alumno y flexibilización de tiempos escolares o de duración de las enseñanzas, en el marco de actuaciones coordinadas entre los distintos profesionales que desempeñen su labor en un centro educativo. Con el objeto de proporcionar una educación adecuada a todo el alumnado, la atención a las diferencias individuales deberá constituir el marco de referencia en todos los procesos de enseñanza y aprendizaje, pues todo alumno es susceptible de manifestar, en algún momento de su escolaridad, diferentes necesidades educativas. Se deben generar por parte de los centros propuestas organizativas, curriculares y metodológicas con la finalidad de que cada alumno pueda recibir a lo largo de su trayectoria formativa las medidas de atención educativa ordinarias y, en su caso, específicas, que le permitan alcanzar el máximo desarrollo de sus competencias. Las proposiciones anteriores se fundamentan en el artículo 27 de la Constitución española. En él se dispone que la educación tendrá por objeto el pleno desarrollo de la personalidad humana en el respeto a los principios democráticos de convivencia y a los derechos y libertades, y que serán los poderes públicos los que garantizarán ese derecho. En desarrollo de ese artículo, la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, insiste en que todos los españoles tienen derecho a una educación básica que les permita el desarrollo de su propia personalidad y la realización de una actividad útil a la sociedad. Asimismo, indica que todos tienen derecho a acceder a niveles superiores de educación, en función de sus aptitudes y vocación, sin que en ningún caso el ejercicio de ese derecho esté sujeto a discriminaciones debidas a la capacidad económica, nivel social o lugar de residencia del alumno. La actividad educativa, orientada por los principios y declaraciones de la Constitución, tendrá como uno de sus fines el pleno desarrollo de la personalidad del alumno, afirma esta ley. Por su parte, la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, dedica el título II a la equidad educativa. A fin de garantizar la atención a las diferencias individuales, refiere en el artículo 71.2 grupos de alumnos que requieren una atención educativa diferente a la ordinaria por presentar alguna necesidad específica de apoyo educativo, y establece los recursos precisos para acometer esta tarea con el objetivo de lograr su plena participación en el sistema educativo. La atención a la diversidad es una necesidad que abarca a todas las etapas educativas y a todos los alumnos. Se debe contemplar la diversidad del alumnado como principio y no como una medida que corresponde a las necesidades de unos pocos. También es necesario recordar que el [Real Decreto Legislativo 1/2013](../../../estatal/07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md), de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, dispone que corresponde a las administraciones educativas asegurar un sistema educativo inclusivo en todos los niveles educatiBOCM vos, así como la enseñanza a lo largo de la vida y garantizar un puesto escolar a los alumnos con discapacidad en la educación básica, prestando atención a la diversidad de necesidades educativas del alumnado con discapacidad mediante la regulación de apoyos y ajustes razonables para la atención de quienes precisen una atención especial de aprendizaje o de inclusión. La Convención sobre los derechos de las personas con discapacidad, celebrada en Nueva York el 13 de diciembre de 2006 y ratificada por España el 23 de noviembre de 2007, insiste en ese mismo planteamiento. Así, el artículo 24 de la Convención, en su apartado 2, letra e), al referirse a la educación de las personas con discapacidad, establece que los Estados Partes asegurarán que se faciliten medidas de apoyo personalizadas y efectivas en entornos que fomenten al máximo el desarrollo académico y social. En la Comunidad de Madrid, la [Ley 1/2022](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md), de 10 de febrero, Maestra de Libertad de Elección Educativa de la Comunidad de Madrid, garantiza la libre elección de centro educativo recogida en el artículo 27 de la Constitución española, de manera específica, por parte del alumnado que presenta necesidades educativas especiales. Cada escolar es único y precisa una u otra respuesta educativa que depende de una alta variedad de factores. La inclusión de los alumnos con necesidades educativas especiales debe tener una consideración específica en cada una de las enseñanzas, capaz de proporcionarles la educación más ajustada a su condición personal y necesidades en cualquier modalidad educativa, principios que enmarca esta norma con rango de ley. La disposición final segunda de la citada [Ley 1/2022](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md), de 10 de febrero, determina que la educación inclusiva en los centros docentes de la Comunidad de Madrid se desarrollará reglamentariamente por el Consejo de Gobierno. Hasta la fecha, el plan de atención a la diversidad, incluido en el proyecto educativo conforme a lo dispuesto en el artículo 121 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, enmarcaba la atención a las diferencias individuales del alumnado en los centros educativos de la Comunidad de Madrid, y contextualizaba lo dispuesto en numerosas normas, de diferente rango, dictadas al efecto. A partir de la aprobación de este decreto, el Plan Incluyo lo sustituirá, y pasará a enmarcar dichas actuaciones que respetarán, en todo caso, lo establecido en este decreto y en la normativa de inferior rango que no se oponga al anterior hasta nueva reglamentación. Este decreto atiende, por tanto, a los requerimientos constitucionales y los derivados de la normativa básica, y pretende recoger en una única norma el régimen autonómico de la atención educativa a las diferencias individuales que hasta ahora se encuentra disperso en la normativa de ordenación académica de las diferentes enseñanzas y en otras disposiciones que abordan la cuestión.
+El reconocimiento a las diferencias individuales del alumnado caracteriza a una sociedad plural y constituye un valor positivo en términos educativos. Las capacidades, habilidades, fortalezas, ritmos, intereses de aprendizaje, cultura, edad y competencia curricular, así como otras circunstancias sociales o personales de los alumnos, constituyen una realidad educativa única que debe ser analizada y atendida desde el respeto y la comprensión de las diferencias. Una respuesta equitativa y ajustada a las diferencias individuales del alumnado requiere contemplar distintos escenarios de aprendizaje, tales como adaptaciones del currículo, la aplicación de metodologías didácticas abiertas y participativas que incorporen el diseño y la utilización de materiales diversos, una organización de espacios que permita diferentes agrupamientos del alumnado, modalidades de escolarización más ajustadas a las necesidades individuales y a la condición del alumno y flexibilización de tiempos escolares o de duración de las enseñanzas, en el marco de actuaciones coordinadas entre los distintos profesionales que desempeñen su labor en un centro educativo. Con el objeto de proporcionar una educación adecuada a todo el alumnado, la atención a las diferencias individuales deberá constituir el marco de referencia en todos los procesos de enseñanza y aprendizaje, pues todo alumno es susceptible de manifestar, en algún momento de su escolaridad, diferentes necesidades educativas. Se deben generar por parte de los centros propuestas organizativas, curriculares y metodológicas con la finalidad de que cada alumno pueda recibir a lo largo de su trayectoria formativa las medidas de atención educativa ordinarias y, en su caso, específicas, que le permitan alcanzar el máximo desarrollo de sus competencias. Las proposiciones anteriores se fundamentan en el artículo 27 de la Constitución española. En él se dispone que la educación tendrá por objeto el pleno desarrollo de la personalidad humana en el respeto a los principios democráticos de convivencia y a los derechos y libertades, y que serán los poderes públicos los que garantizarán ese derecho. En desarrollo de ese artículo, la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, insiste en que todos los españoles tienen derecho a una educación básica que les permita el desarrollo de su propia personalidad y la realización de una actividad útil a la sociedad. Asimismo, indica que todos tienen derecho a acceder a niveles superiores de educación, en función de sus aptitudes y vocación, sin que en ningún caso el ejercicio de ese derecho esté sujeto a discriminaciones debidas a la capacidad económica, nivel social o lugar de residencia del alumno. La actividad educativa, orientada por los principios y declaraciones de la Constitución, tendrá como uno de sus fines el pleno desarrollo de la personalidad del alumno, afirma esta ley. Por su parte, la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, dedica el título II a la equidad educativa. A fin de garantizar la atención a las diferencias individuales, refiere en el artículo 71.2 grupos de alumnos que requieren una atención educativa diferente a la ordinaria por presentar alguna necesidad específica de apoyo educativo, y establece los recursos precisos para acometer esta tarea con el objetivo de lograr su plena participación en el sistema educativo. La atención a la diversidad es una necesidad que abarca a todas las etapas educativas y a todos los alumnos. Se debe contemplar la diversidad del alumnado como principio y no como una medida que corresponde a las necesidades de unos pocos. También es necesario recordar que el [Real Decreto Legislativo 1/2013](../../../estatal/07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md), de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, dispone que corresponde a las administraciones educativas asegurar un sistema educativo inclusivo en todos los niveles educatiBOCM vos, así como la enseñanza a lo largo de la vida y garantizar un puesto escolar a los alumnos con discapacidad en la educación básica, prestando atención a la diversidad de necesidades educativas del alumnado con discapacidad mediante la regulación de apoyos y ajustes razonables para la atención de quienes precisen una atención especial de aprendizaje o de inclusión. La Convención sobre los derechos de las personas con discapacidad, celebrada en Nueva York el 13 de diciembre de 2006 y ratificada por España el 23 de noviembre de 2007, insiste en ese mismo planteamiento. Así, el artículo 24 de la Convención, en su apartado 2, letra e), al referirse a la educación de las personas con discapacidad, establece que los Estados Partes asegurarán que se faciliten medidas de apoyo personalizadas y efectivas en entornos que fomenten al máximo el desarrollo académico y social. En la Comunidad de Madrid, la [Ley 1/2022](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md), de 10 de febrero, Maestra de Libertad de Elección Educativa de la Comunidad de Madrid, garantiza la libre elección de centro educativo recogida en el artículo 27 de la Constitución española, de manera específica, por parte del alumnado que presenta necesidades educativas especiales. Cada escolar es único y precisa una u otra respuesta educativa que depende de una alta variedad de factores. La inclusión de los alumnos con necesidades educativas especiales debe tener una consideración específica en cada una de las enseñanzas, capaz de proporcionarles la educación más ajustada a su condición personal y necesidades en cualquier modalidad educativa, principios que enmarca esta norma con rango de ley. La disposición final segunda de la citada [Ley 1/2022](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md), de 10 de febrero, determina que la educación inclusiva en los centros docentes de la Comunidad de Madrid se desarrollará reglamentariamente por el Consejo de Gobierno. Hasta la fecha, el plan de atención a la diversidad, incluido en el proyecto educativo conforme a lo dispuesto en el artículo 121 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, enmarcaba la atención a las diferencias individuales del alumnado en los centros educativos de la Comunidad de Madrid, y contextualizaba lo dispuesto en numerosas normas, de diferente rango, dictadas al efecto. A partir de la aprobación de este decreto, el Plan Incluyo lo sustituirá, y pasará a enmarcar dichas actuaciones que respetarán, en todo caso, lo establecido en este decreto y en la normativa de inferior rango que no se oponga al anterior hasta nueva reglamentación. Este decreto atiende, por tanto, a los requerimientos constitucionales y los derivados de la normativa básica, y pretende recoger en una única norma el régimen autonómico de la atención educativa a las diferencias individuales que hasta ahora se encuentra disperso en la normativa de ordenación académica de las diferentes enseñanzas y en otras disposiciones que abordan la cuestión.
 **II**
 De acuerdo con los supuestos anteriores, el decreto se estructura en un título preliminar y cinco títulos. El título preliminar se dedica a las disposiciones generales y contiene el objeto y ámbito de aplicación, los principios generales de atención a las diferencias individuales del alumnado, la orientación en el sistema educativo y las referencias al centro docente como unidad organizativa básica para atender a esas diferencias. El título I consta de dos capítulos. En el capítulo I se determinan las necesidades educativas del alumnado y se aborda la identificación de barreras para el aprendizaje y la participación, eje vertebrador de este decreto, pues contribuye al análisis de los factores que favorecen y dificultan la atención educativa de calidad en los centros docentes. Las medidas educativas ordinarias y específicas de atención a las diferencias individuales del alumnado se recogen en el capítulo II, que se presenta organizado en seis secciones en las que se definen las necesidades educativas especiales, las necesidades educativas asociadas a altas capacidades intelectuales, a integración tardía en el sistema educativo español, a retraso madurativo, a las dificultades de aprendizaje por trastorno del desarrollo del lenguaje y la comunicación, trastorno de atención o trastorno de aprendizaje, necesidades de compensación educativa, o por condiciones personales de salud o prematuridad. Asimismo, se abordan en este capítulo los programas institucionales, según corresponda. El título II se organiza en dos capítulos, en el primero de ellos se detallan los recursos que favorecen una educación de calidad y en el segundo se concreta la estructura de los servicios y profesionales especializados en orientación educativa. Por su parte, el título III hace referencia a la necesaria participación y colaboración entre todas las personas, entidaBOCM des, consejerías, asociaciones y organizaciones sin ánimo de lucro que participan en la atención educativa a las diferencias individuales del alumnado y, en conjunto, a la diversidad característica del sistema educativo. El título IV se dedica al Plan Incluyo, contiene su objeto y finalidad, su estructura, y los criterios para su elaboración, revisión y actualización. A su vez, establece a quién corresponde su aplicación y supervisión. Finalmente, el título V se centra en los aspectos de formación, investigación e innovación en el marco de una educación de calidad y de atención efectiva a las necesidades de todos.
 **III**
@@ -404,14 +252,14 @@ De acuerdo con los supuestos anteriores, el decreto se estructura en un título 
 #### Artículo 2. Principios generales de atención educativa a las diferencias individuales del alumnado.
 
 La atención educativa al alumnado se atendrá a los siguientes principios:
-a) Normalización de la respuesta educativa que garantice entornos accesibles, al proveer al alumnado de condiciones, apoyos y recursos tan próximos como sea posible al entorno en el que se relaciona. b) Inclusión educativa, como proceso más apropiado para atender a las diferencias individuales del alumnado. La modalidad de educación más inclusiva es aquella que favorece y permite alcanzar el máximo desarrollo posible de sus capacidades y su inserción más adecuada en la sociedad. c) Igualdad de oportunidades para que las enseñanzas se adapten a las necesidades educativas del alumnado y garanticen su acceso, permanencia y progresión en el sistema educativo, de conformidad con lo establecido en el artículo 3.8 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación. d) Flexibilidad, para adecuar la educación a la diversidad de aptitudes, intereses y necesidades de todo el alumnado, así como a los cambios que se produzcan. e) Orientación educativa y profesional, necesaria para el logro de una formación integral que contribuya al pleno desarrollo del alumnado. f) Prevención, como garantía de la detección temprana de barreras para el aprendizaje y la participación en el sistema educativo. Las medidas preventivas que se establezcan y los procesos relacionados con la detección temprana de esas barreras tendrán carácter prioritario, para lo que se asegurará la colaboración de toda la comunidad educativa. g) Personalización de los procesos de enseñanza y aprendizaje. Se tendrá en consideración, además de la condición del alumnado, las características de los entornos educativos en los que se desarrollan las distintas actividades docentes. En especial, el reconocimiento de actitudes, intereses, motivaciones, capacidades, experiencias previas y estilos de aprendizaje de cada alumno permitirá definir sus necesidades educativas e identificar las medidas educativas ordinarias o específicas que, en función de los recursos, se pudieran aplicar. h) Equilibrio en la respuesta educativa que, teniendo como referente las necesidades educativas del alumnado, proporcione un amplio abanico de actuaciones, diferentes escenarios de experiencias y opciones de aprendizaje. i) Accesibilidad de entornos, bienes, productos y servicios relacionados con los procesos educativos, de tal manera que se favorezca la participación y el aprendizaje de todo el alumnado. j) Autonomía de los centros docentes para facilitar una estructura y organización flexible, tanto del proceso de enseñanza y aprendizaje como de la gestión de los recursos humanos y materiales asignados, y que, en cada caso, procedan dentro del marco legal establecido. k) Colaboración entre los profesionales del centro docente, asentada en la responsabilidad de un análisis compartido para favorecer el desarrollo global de cada alumno y que, a su vez, aumente la competencia del propio centro para atender a la diversidad. l) Participación de la comunidad educativa. La coherencia y continuidad del proceso educativo deberá asegurar el intercambio de información entre los profesionales de la educación en las distintas etapas educativas y la participación de los padres o representantes legales en el proceso educativo de sus hijos o tutelados.
+a) Normalización de la respuesta educativa que garantice entornos accesibles, al proveer al alumnado de condiciones, apoyos y recursos tan próximos como sea posible al entorno en el que se relaciona. b) Inclusión educativa, como proceso más apropiado para atender a las diferencias individuales del alumnado. La modalidad de educación más inclusiva es aquella que favorece y permite alcanzar el máximo desarrollo posible de sus capacidades y su inserción más adecuada en la sociedad. c) Igualdad de oportunidades para que las enseñanzas se adapten a las necesidades educativas del alumnado y garanticen su acceso, permanencia y progresión en el sistema educativo, de conformidad con lo establecido en el artículo 3.8 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. d) Flexibilidad, para adecuar la educación a la diversidad de aptitudes, intereses y necesidades de todo el alumnado, así como a los cambios que se produzcan. e) Orientación educativa y profesional, necesaria para el logro de una formación integral que contribuya al pleno desarrollo del alumnado. f) Prevención, como garantía de la detección temprana de barreras para el aprendizaje y la participación en el sistema educativo. Las medidas preventivas que se establezcan y los procesos relacionados con la detección temprana de esas barreras tendrán carácter prioritario, para lo que se asegurará la colaboración de toda la comunidad educativa. g) Personalización de los procesos de enseñanza y aprendizaje. Se tendrá en consideración, además de la condición del alumnado, las características de los entornos educativos en los que se desarrollan las distintas actividades docentes. En especial, el reconocimiento de actitudes, intereses, motivaciones, capacidades, experiencias previas y estilos de aprendizaje de cada alumno permitirá definir sus necesidades educativas e identificar las medidas educativas ordinarias o específicas que, en función de los recursos, se pudieran aplicar. h) Equilibrio en la respuesta educativa que, teniendo como referente las necesidades educativas del alumnado, proporcione un amplio abanico de actuaciones, diferentes escenarios de experiencias y opciones de aprendizaje. i) Accesibilidad de entornos, bienes, productos y servicios relacionados con los procesos educativos, de tal manera que se favorezca la participación y el aprendizaje de todo el alumnado. j) Autonomía de los centros docentes para facilitar una estructura y organización flexible, tanto del proceso de enseñanza y aprendizaje como de la gestión de los recursos humanos y materiales asignados, y que, en cada caso, procedan dentro del marco legal establecido. k) Colaboración entre los profesionales del centro docente, asentada en la responsabilidad de un análisis compartido para favorecer el desarrollo global de cada alumno y que, a su vez, aumente la competencia del propio centro para atender a la diversidad. l) Participación de la comunidad educativa. La coherencia y continuidad del proceso educativo deberá asegurar el intercambio de información entre los profesionales de la educación en las distintas etapas educativas y la participación de los padres o representantes legales en el proceso educativo de sus hijos o tutelados.
 m) Colaboración de los centros docentes con distintas entidades, organizaciones e instituciones del entorno a fin de coordinar, definir proyectos y actuaciones educativas, y optimizar recursos.
 
 n) **Colaboración entre administraciones públicas.** Los titulares de las consejerías competentes en materia de educación, sanidad y políticas sociales establecerán los mecanismos de coordinación oportunos que faciliten la detección, identificación y atención educativa al alumnado que requiera, por sus características y necesidades individuales, una respuesta interdisciplinar.
 
 #### Artículo 3. La orientación en el sistema educativo.
 
-1. La orientación en el sistema educativo, reconocida entre los derechos del alumnado en el artículo 6 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, constituye un componente esencial del proceso educativo y su mejora, y contribuye a la creación de entornos accesibles de aprendizaje, desde el diseño universal, al favorecer la disminución o eliminación de barreras para el aprendizaje y la participación. 2. La orientación, como elemento preventivo, participará en todas las estructuras de coordinación de los centros docentes, asegurará el desarrollo continuo de procesos de innovación que afectan al currículo, a la organización y al clima de relación en los propios centros y con el entorno, desde una visión interdisciplinar y coordinada, y se dirigirá al desarrollo del alumnado en todas sus dimensiones. 3. Entre las funciones del profesorado se reconoce la orientación educativa, académica y profesional de los alumnos, en colaboración, en su caso, con los servicios o profesionales especializados, conforme al artículo 91 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo. 4. Los servicios o profesionales especializados en orientación aportarán un asesoramiento técnico. Sus ámbitos de actuación se centrarán en el apoyo al proceso de enseñanza y aprendizaje, a la acción tutorial, a la decisión y aplicación de medidas relacionadas con las necesidades educativas del alumnado o a la orientación profesional, ejes principales sobre los que se asienta, de manera integrada, la atención a la diversidad en los centros docentes. La orientación que compete a los servicios o profesionales especializados de orientación constituye un proceso de carácter técnico y experto de ayuda y acompañamiento al alumno y sus familias, así como al resto de profesionales de la educación, encaminado a favorecer el aprendizaje y el desarrollo a lo largo de la vida con especial atención a las transiciones dentro del sistema educativo y a las necesidades de madurez personal y vocacional del alumnado.
+1. La orientación en el sistema educativo, reconocida entre los derechos del alumnado en el artículo 6 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, constituye un componente esencial del proceso educativo y su mejora, y contribuye a la creación de entornos accesibles de aprendizaje, desde el diseño universal, al favorecer la disminución o eliminación de barreras para el aprendizaje y la participación. 2. La orientación, como elemento preventivo, participará en todas las estructuras de coordinación de los centros docentes, asegurará el desarrollo continuo de procesos de innovación que afectan al currículo, a la organización y al clima de relación en los propios centros y con el entorno, desde una visión interdisciplinar y coordinada, y se dirigirá al desarrollo del alumnado en todas sus dimensiones. 3. Entre las funciones del profesorado se reconoce la orientación educativa, académica y profesional de los alumnos, en colaboración, en su caso, con los servicios o profesionales especializados, conforme al artículo 91 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo. 4. Los servicios o profesionales especializados en orientación aportarán un asesoramiento técnico. Sus ámbitos de actuación se centrarán en el apoyo al proceso de enseñanza y aprendizaje, a la acción tutorial, a la decisión y aplicación de medidas relacionadas con las necesidades educativas del alumnado o a la orientación profesional, ejes principales sobre los que se asienta, de manera integrada, la atención a la diversidad en los centros docentes. La orientación que compete a los servicios o profesionales especializados de orientación constituye un proceso de carácter técnico y experto de ayuda y acompañamiento al alumno y sus familias, así como al resto de profesionales de la educación, encaminado a favorecer el aprendizaje y el desarrollo a lo largo de la vida con especial atención a las transiciones dentro del sistema educativo y a las necesidades de madurez personal y vocacional del alumnado.
 
 #### Artículo 4. El centro docente, marco organizativo básico de atención a las diferencias individuales.
 
@@ -445,7 +293,7 @@ a) La cultura y tradición escolar (valores, creencias y actitudes negativas). b
 #### Artículo 9. Medidas educativas específicas.
 
 1. Sin perjuicio de la aplicación de medidas educativas ordinarias a todo el alumnado, en desarrollo de lo establecido en el artículo 71 de la Ley 2/2006, de 3 de mayo, se arBOCM bitrarán por parte de los centros medidas educativas específicas que podrán aplicarse al alumnado que requiera una atención diferente a la ordinaria por presentar:
-a) **Necesidades educativas especiales.** b) Retraso madurativo. c) Trastornos del desarrollo del lenguaje y la comunicación. d) Trastorno de atención. e) Trastorno de aprendizaje. f) Desconocimiento grave de la lengua de aprendizaje. g) Necesidades de compensación educativa. h) Altas capacidades intelectuales. i) Incorporación tardía al sistema educativo español. j) Otras condiciones personales o de historia escolar. 2. Las medidas específicas que podrán arbitrarse por parte de los centros para atender adecuadamente al alumnado con necesidad específica de apoyo educativo se detallan en cada una de las secciones de este capítulo. 3. Los padres o representantes legales de ese alumnado recibirán, de acuerdo con el artículo 71 4. de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, un asesoramiento individualizado y la información necesaria que les ayude en la educación de sus hijos, por lo que serán informados de las medidas educativas específicas más adecuadas. 4. A las medidas específicas determinadas en las secciones de este capítulo se añaden las que, de manera concreta, se expliciten en la ordenación de cada una de las enseñanzas y le sean propias.
+a) **Necesidades educativas especiales.** b) Retraso madurativo. c) Trastornos del desarrollo del lenguaje y la comunicación. d) Trastorno de atención. e) Trastorno de aprendizaje. f) Desconocimiento grave de la lengua de aprendizaje. g) Necesidades de compensación educativa. h) Altas capacidades intelectuales. i) Incorporación tardía al sistema educativo español. j) Otras condiciones personales o de historia escolar. 2. Las medidas específicas que podrán arbitrarse por parte de los centros para atender adecuadamente al alumnado con necesidad específica de apoyo educativo se detallan en cada una de las secciones de este capítulo. 3. Los padres o representantes legales de ese alumnado recibirán, de acuerdo con el artículo 71 4. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, un asesoramiento individualizado y la información necesaria que les ayude en la educación de sus hijos, por lo que serán informados de las medidas educativas específicas más adecuadas. 4. A las medidas específicas determinadas en las secciones de este capítulo se añaden las que, de manera concreta, se expliciten en la ordenación de cada una de las enseñanzas y le sean propias.
 
 #### Sección 1. a
 
@@ -493,7 +341,7 @@ Atención al alumnado con necesidades educativas asociadas a integración tardí
 
 #### Artículo 17. Determinación de necesidades educativas asociadas a integración tardía.
 
-1. El alumnado con integración tardía se identifica con el que se escolariza en la enseñanza básica del sistema educativo español con posterioridad a la fecha de inicio del curso académico en el que debe comenzar la etapa de Educación Primaria. 2. La incorporación al sistema educativo se garantizará en la edad de escolarización obligatoria. Atenderá a sus circunstancias, conocimientos, edad e historial académico, conforme a lo dispuesto en el artículo 78 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+1. El alumnado con integración tardía se identifica con el que se escolariza en la enseñanza básica del sistema educativo español con posterioridad a la fecha de inicio del curso académico en el que debe comenzar la etapa de Educación Primaria. 2. La incorporación al sistema educativo se garantizará en la edad de escolarización obligatoria. Atenderá a sus circunstancias, conocimientos, edad e historial académico, conforme a lo dispuesto en el artículo 78 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 
 3. Se considerará que un alumno tiene necesidades educativas específicas asociadas a integración tardía si, como consecuencia de esta, afronta barreras que limitan su aprendizaje o participación en el sistema educativo español. Las barreras se pueden concretar en el desconocimiento del idioma español, en un desfase curricular respecto al nivel competencial del curso que le correspondería por edad, o en ambas, y se observarán tras la realización de una evaluación inicial. 4. Los centros que impartan enseñanzas de Educación Primaria y Educación Secundaria Obligatoria consignarán en el expediente académico del alumno la circunstancia de su escolarización por incorporación tardía al sistema educativo español, situación de la que estará informado el equipo docente a los efectos de proponer y aplicar las medidas educativas que correspondan. 5. El alumnado que se reincorpore al sistema educativo español lo será a los mismos efectos que el de incorporación tardía, y tendrá idénticos derechos, observadas sus condiciones personales y académicas tras la reincorporación, sin perjuicio de la realización de la evaluación inicial correspondiente.
 
@@ -583,7 +431,7 @@ se establezcan con diferentes entidades e instituciones sin ánimo de lucro rela
 
 #### Artículo 32. Objeto y finalidad del plan de atención a las diferencias individuales del alumnado.
 
-1. En desarrollo del artículo 121.2. de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, los centros determinarán la forma de atención a la diversidad en un plan específico de atención a las diferencias individuales del alumnado que incorporarán a su proyecto educativo. 2. Se elaborará, al objeto de aunar en un único documento institucional con carácter de permanencia en el tiempo, el planteamiento general del centro relativo a la atención a la diversidad de su alumnado, así como el compromiso adquirido con diferentes programas institucionales relacionados con la atención a las diferencias individuales. De manera específica, la elaboración de este plan responderá a las siguientes finalidades:
+1. En desarrollo del artículo 121.2. de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, los centros determinarán la forma de atención a la diversidad en un plan específico de atención a las diferencias individuales del alumnado que incorporarán a su proyecto educativo. 2. Se elaborará, al objeto de aunar en un único documento institucional con carácter de permanencia en el tiempo, el planteamiento general del centro relativo a la atención a la diversidad de su alumnado, así como el compromiso adquirido con diferentes programas institucionales relacionados con la atención a las diferencias individuales. De manera específica, la elaboración de este plan responderá a las siguientes finalidades:
 a) Regular la atención educativa de un centro consideradas las enseñanzas que imparte, a fin de conseguir la plena participación y un óptimo desarrollo de todos y cada uno de los alumnos en él escolarizados, dentro de los límites establecidos en la normativa. b) Planificar procesos de enseñanza-aprendizaje, establecer criterios en la organización y gestión, determinar medidas de atención a las diferencias individuales, ordinarias y específicas, y los recursos necesarios para asegurar la participación efectiva de todo el alumnado. c) Diseñar entornos de aprendizaje ajustados al alumnado, de tal manera que se detecten y minimicen las barreras para el aprendizaje y la participación de todos. d) Facilitar un marco de referencia estable para la mejora de la práctica educativa. e) Recoger medidas que impulsen la participación de la comunidad educativa en los procesos de transformación hacia una educación de calidad.
 
 #### Artículo 33. Estructura del plan de atención a las diferencias individuales del alumnado.
@@ -611,11 +459,11 @@ transferencia de sus conocimientos específicos (metodología, elaboración de m
 
 #### Disposición adicional primera. Centros privados.
 
-El contenido de esta ley será de aplicación a los centros privados no sostenidos con fondos públicos, siempre que no contravenga lo dispuesto en el articulado del título I de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, y las exigencias del capítulo III del título IV y del capítulo II del título V de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+El contenido de esta ley será de aplicación a los centros privados no sostenidos con fondos públicos, siempre que no contravenga lo dispuesto en el articulado del título I de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, y las exigencias del capítulo III del título IV y del capítulo II del título V de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 
-#### Disposición adicional segunda. Datos de carácter personal 1. La obtención y el tratamiento de los datos de carácter personal del alumnado y sus familias se someterá a lo dispuesto en la disposición adicional vigésimo tercera de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo. 2. A su vez, en todo caso se dará cumplimiento a las previsiones contenidas en la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, así como al Reglamento (UE) del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos y por el que se deroga la Directiva 95/46/CE (Reglamento General de Protección de Datos), así como la normativa posterior que la desarrolle o modifique.
+#### Disposición adicional segunda. Datos de carácter personal 1. La obtención y el tratamiento de los datos de carácter personal del alumnado y sus familias se someterá a lo dispuesto en la disposición adicional vigésimo tercera de la Ley Orgánica 2/2006, de 3 de mayo. 2. A su vez, en todo caso se dará cumplimiento a las previsiones contenidas en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, así como al Reglamento (UE) del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos y por el que se deroga la Directiva 95/46/CE (Reglamento General de Protección de Datos), así como la normativa posterior que la desarrolle o modifique.
 
-#### Disposición adicional tercera. Protección del menor De acuerdo con el artículo 57.1 de la [Ley Orgánica 8/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md), de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia, será requisito para el acceso y ejercicio de cualesquiera profesiones, oficios y actividades que impliquen contacto habitual con personas menores de edad, el no haber sido condenado por sentencia firme por cualquier delito contra la libertad e indemnidad sexuales tipificados en el título VIII de la [Ley Orgánica 10/1995](../../../estatal/01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md), de 23 de noviembre, del Código Penal, así como por cualquier delito de trata de seres humanos tipificado en el título VII bis del Código Penal. A tal efecto, quien pretenda el acceso a tales profesiones, oficios o actividades deberá acreditar esta circunstancia mediante la aportación de una certificación negativa del Registro Central de delincuentes sexuales.
+#### Disposición adicional tercera. Protección del menor De acuerdo con el artículo 57.1 de la Ley Orgánica 8/2021, de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia, será requisito para el acceso y ejercicio de cualesquiera profesiones, oficios y actividades que impliquen contacto habitual con personas menores de edad, el no haber sido condenado por sentencia firme por cualquier delito contra la libertad e indemnidad sexuales tipificados en el título VIII de la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal, así como por cualquier delito de trata de seres humanos tipificado en el título VII bis del Código Penal. A tal efecto, quien pretenda el acceso a tales profesiones, oficios o actividades deberá acreditar esta circunstancia mediante la aportación de una certificación negativa del Registro Central de delincuentes sexuales.
 
 #### Disposición adicional cuarta. Atención educativa para la reeducación y reinserción de los menores y jóvenes infractores.
 
@@ -744,47 +592,38 @@ ______________________________ Nota: Este documento se firmará por ambos padres
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**Ley 1/2022, de 10 de febrero, Maestra de Libertad de Elección Educativa de **](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md) (Título II, Capítulo I, Art. 27, Art. 71, Art. 24, Art. 121, Art. 129, Art. 2, Art. 29, Art. 81, Art. 149, Art. 21, D. Final segunda)
-- **Desarrolla**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Título II, Capítulo I, Art. 27, Art. 71, Art. 24, Art. 121, Art. 129, Art. 2, Art. 29, Art. 81, Art. 149, Art. 21, D. Final segunda)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título II, Capítulo I, Art. 27, Art. 71, Art. 24, Art. 121, Art. 129, Art. 2, Art. 29, Art. 81, Art. 149, Art. 21, D. Final segunda)
-- **Desarrolla**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Título II, Capítulo I, Art. 27, Art. 71, Art. 24, Art. 121, Art. 129, Art. 2, Art. 29, Art. 81, Art. 149, Art. 21, D. Final segunda)
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título II, Capítulo I, Art. 27, Art. 71, Art. 24, Art. 121, Art. 129, Art. 2, Art. 29, Art. 81, Art. 149, Art. 21, D. Final segunda)
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título II, Capítulo I, Art. 27, Art. 71, Art. 24, Art. 121, Art. 129, Art. 2, Art. 29, Art. 81, Art. 149, Art. 21, D. Final segunda)
-- **Desarrolla**: [**BOE-A-2013-12632**](../../../estatal/07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md) (Título II, Capítulo I, Art. 27, Art. 71, Art. 24, Art. 121, Art. 129, Art. 2, Art. 29, Art. 81, Art. 149, Art. 21, D. Final segunda)
-- **Desarrolla**: `norm-es-c-1978` (Título II, Capítulo I, Art. 27, Art. 71, Art. 24, Art. 121, Art. 129, Art. 2, Art. 29, Art. 81, Art. 149, Art. 21, D. Final segunda)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 3) desde *(Título Preliminar. Disposiciones de carácter general, Art. 2)*
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 3) desde *(Título Preliminar. Disposiciones de carácter general, Art. 2)*
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 3) desde *(Título Preliminar. Disposiciones de carácter general, Art. 2)*
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 71) desde *(Título I, Capítulo II. Atención educativa al alumnado., Art. 9)*
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 71) desde *(Título I, Capítulo II. Atención educativa al alumnado., Art. 9)*
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 71) desde *(Título I, Capítulo II. Atención educativa al alumnado., Art. 9)*
-- **Desarrolla**: [**Ley 1/2022, de 10 de febrero, Maestra de Libertad de Elección Educativa de **](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md) (Art. 16, Art. 18) desde *(Título I, Capítulo II. Atención educativa al alumnado., Art. 13)*
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 121) desde *(Título IV, Art. 32)*
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 121) desde *(Título IV, Art. 32)*
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 121) desde *(Título IV, Art. 32)*
-- **Modifica**: [**Ley 1/2022, de 10 de febrero, Maestra de Libertad de Elección Educativa de **](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md) (Art. 15) desde *(Título I, Capítulo II. Atención educativa al alumnado., Art. 12)*
-- **Deroga**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título V, D. Adicional segunda.)*
-- **Deroga**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md) desde *(Título V, D. Adicional segunda.)*
-- **Deroga**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título V, D. Adicional segunda.)*
-- **Deroga**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título V, D. Adicional segunda.)*
-- **Deroga**: [**Orden 1493/2015, de 22 de mayo, de la Consejería de Educación, Juventud y D**](./O1493_2015_evaluacion_alumnado_necesidades_especificas_apoyo_educativo_madrid.md) desde *(Título V, D. Derogatoria única.)*
-- **Fundamentado en**: [**Ley 1/2022, de 10 de febrero, Maestra de Libertad de Elección Educativa de **](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md) (Capítulo II, Art. 21) desde *(Título I, Capítulo I. Identificación de barreras para el aprendizaje y la participación y determinación de necesidades educativas., Art. 6)*
-- **Fundamentado en**: [**Ley 1/2022, de 10 de febrero, Maestra de Libertad de Elección Educativa de **](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md) (Capítulo II, Art. 22) desde *(Título I, Capítulo I. Identificación de barreras para el aprendizaje y la participación y determinación de necesidades educativas., Art. 6)*
-- **Fundamentado en**: [**Ley 1/2022, de 10 de febrero, Maestra de Libertad de Elección Educativa de **](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md) (Art. 23) desde *(Título I, Capítulo II. Atención educativa al alumnado., Art. 11)*
+### Relaciones Directas
+- **Desarrolla**: [Ley 1/2022, de 10 de febrero, Maestra de Libertad de Elección Educativa de la Comunidad...](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md)
+- **Desarrolla**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Desarrolla**: [**BOE-A-2013-12632**](../../../estatal/07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Cita**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**BOE-A-1995-25444**](../../../estatal/01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md)
+- **Cita**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- **Fundamentado en**: [Ley 1/2022, de 10 de febrero, Maestra de Libertad de Elección Educativa de la Comunidad...](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**LO1_1996 Proteccion Juridica del Menor**](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
 - **Fundamentado en**: [**D29_2013 Libertad Eleccion Centro Escolar Madrid**](../05_alumnado_y_servicios_escolares/D29_2013_libertad_eleccion_centro_escolar_madrid.md)
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 6, Art. 91) desde *(Título Preliminar. Disposiciones de carácter general, Art. 3)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 6, Art. 91) desde *(Título Preliminar. Disposiciones de carácter general, Art. 3)*
-- **Cita a**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 6, Art. 91) desde *(Título Preliminar. Disposiciones de carácter general, Art. 3)*
-- **Cita a**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 6, Art. 91) desde *(Título Preliminar. Disposiciones de carácter general, Art. 3)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 78) desde *(Título I, Capítulo II. Atención educativa al alumnado., Art. 17)*
-- **Cita a**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 78) desde *(Título I, Capítulo II. Atención educativa al alumnado., Art. 17)*
-- **Cita a**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 78) desde *(Título I, Capítulo II. Atención educativa al alumnado., Art. 17)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título I, Capítulo III) desde *(Título V, D. Adicional primera. Centros privados.)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Título I, Capítulo III) desde *(Título V, D. Adicional primera. Centros privados.)*
-- **Cita a**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título I, Capítulo III) desde *(Título V, D. Adicional primera. Centros privados.)*
-- **Cita a**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título I, Capítulo III) desde *(Título V, D. Adicional primera. Centros privados.)*
-- **Cita a**: [**BOE-A-1995-25444**](../../../estatal/01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md) (Título VIII, Art. 57) desde *(Título V, D. Adicional tercera.)*
-- **Cita a**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md) (Título VIII, Art. 57) desde *(Título V, D. Adicional tercera.)*
+- **Modifica**: [Ley 1/2022, de 10 de febrero, Maestra de Libertad de Elección Educativa de la Comunidad...](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md)
+- **Deroga**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Deroga**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- **Deroga**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Deroga**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley 1/2022, de 10 de febrero, Maestra de Libertad de Elección Educativa de la Comunidad...](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md)
+- [**BOE-A-1995-25444**](../../../estatal/01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- [**BOE-A-2013-12632**](../../../estatal/07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
+

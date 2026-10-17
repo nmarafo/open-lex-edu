@@ -23,16 +23,11 @@ tags:
 - currículo
 - LOMLOE
 - Educación Infantil
-relaciones:
-  desarrolla:
-  - norma_id: norm-es-lo2-2006
-    titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-    descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos
-      de la etapa
+relaciones: {}
 fundamentos_derecho:
-- norma_id: norm-es-lo2-2006
-  titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-  descripcion: Marco orgánico estatal de las enseñanzas mínimas
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-es-rd-95-2022
 ---
 
 # Decreto Foral 61/2022, de 1 de junio, por el que se establece el currículo de las enseñanzas de la etapa de Educación Infantil en la Comunidad Foral de Navarra
@@ -41,7 +36,7 @@ fundamentos_derecho:
 
 La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación, introduce en la anterior redacción de la norma importantes cambios, muchos de ellos derivados, tal y como indica la propia ley en su exposición de motivos, de la conveniencia de revisar las medidas previstas en el texto original con objeto de adaptar el sistema educativo a los retos y desafíos del siglo XXI de acuerdo con los objetivos fijados por la Unión Europea y la UNESCO para la década 2020-2030.
 
-Atendiendo a este enfoque, el título preliminar de la Ley Orgánica 3/2020, de 29 de diciembreincluye entre los principios y fines de la educación el cumplimiento efectivo de los derechos de la infancia según lo establecido en la Convención sobre los Derechos del Niño de Naciones Unidas, la inclusión educativa y la aplicación de los principios del Diseño Universal para el Aprendizaje.
+Atendiendo a este enfoque, el título preliminar de la Ley Orgánica 3/2020, de 29 de diciembre incluye entre los principios y fines de la educación el cumplimiento efectivo de los derechos de la infancia según lo establecido en la Convención sobre los Derechos del Niño de Naciones Unidas, la inclusión educativa y la aplicación de los principios del Diseño Universal para el Aprendizaje.
 
 Con relación a la Educación Infantil, el nuevo texto de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, incorpora a la ordenación y los principios pedagógicos de la etapa el respeto a la específica cultura de la infancia que definen la Convención sobre los Derechos del Niño y las Observaciones Generales de su Comité.
 
@@ -57,11 +52,11 @@ Por último, se recogen en esta norma otras disposiciones referidas a aspectos e
 
 En su virtud, previo informe del Consejo Escolar de Navarra, a propuesta del Consejero de Educación, y de conformidad con la decisión adoptada por el Gobierno de Navarra en sesión celebrada el día 1 de junio de dos mil veintidós,decreto:
 
-### Artículo 1.Objeto y ámbito de aplicación.
+## Artículo 1. Objeto y ámbito de aplicación.
 
 El presente decreto foral, cuyo objeto es establecer el currículo de la etapa de Educación Infantil, será de aplicación en los centros públicos, centros privados y centros privados concertados de la Comunidad Foral de Navarra que, debidamente autorizados por el Departamento de Educación, impartan enseñanzas de Educación Infantil.
 
-### Artículo 2.Currículo.
+## Artículo 2. Currículo.
 
 1. A los efectos de lo dispuesto en el presente decreto foral, se entiende por currículo el conjunto de objetivos, competencias (clave y específicas), contenidos enunciados en forma de saberes básicos, métodos pedagógicos y criterios de evaluación que regulan la práctica educativa.
 
@@ -71,7 +66,7 @@ El presente decreto foral, cuyo objeto es establecer el currículo de la etapa d
 
 4. El Departamento de Educación contribuirá al desarrollo del currículo favoreciendo la elaboración de modelos abiertos de propuestas pedagógicas y de materiales didácticos que atiendan a las distintas necesidades del alumnado y del personal educativo.
 
-### Artículo 3.Definiciones.
+## Artículo 3. Definiciones.
 
 A efectos de este decreto foral, se entenderá por:
 
@@ -89,7 +84,7 @@ f) Criterios de evaluación: referentes que indican los niveles de desempeño es
 
 g) Situaciones de aprendizaje: situaciones y actividades que implican el despliegue por parte del alumnado de actuaciones asociadas a competencias clave y competencias específicas, y que contribuyen a la adquisición y desarrollo de las mismas.
 
-### Artículo 4.La Educación Infantil en el marco del sistema educativo.
+## Artículo 4. La Educación Infantil en el marco del sistema educativo.
 
 1. La Educación Infantil constituye la etapa educativa con identidad propia que atiende a niñas y niños desde el nacimiento hasta el año natural que cumplen los seis años de edad.
 
@@ -97,21 +92,21 @@ g) Situaciones de aprendizaje: situaciones y actividades que implican el desplie
 
 3. El primer ciclo de Educación Infantil podrá ofertarse en centros que abarquen el ciclo completo o, al menos, un año completo del mismo.
 
-### Artículo 5.Fines.
+## Artículo 5. Fines.
 
 La finalidad de la Educación Infantil es contribuir al desarrollo integral y armónico del alumnado en todas sus dimensiones: física, emocional, sexual, afectiva, social, cognitiva y artística, potenciando la autonomía personal y la creación progresiva de una imagen positiva y equilibrada de sí mismas y de sí mismos, así como a la educación en valores cívicos para la convivencia.
 
-### Artículo 6.Principios generales.
+## Artículo 6. Principios generales.
 
 1. La Educación Infantil tiene carácter voluntario.
 
-2. El segundo ciclo de esta etapa educativa será gratuito. De conformidad con lo dispuesto en el artículo 5.2del Real Decreto 95/2022, de 1 de febrero, en el marco del plan que, conforme a lo previsto en la disposición adicional tercerade la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación, el Gobierno deberá establecer en colaboración con las administraciones educativas, se tenderá a la progresiva implantación del primer ciclo mediante una oferta pública suficiente y a la extensión de su gratuidad, priorizando el acceso del alumnado en situación de riesgo de pobreza y exclusión social y la situación de baja tasa de escolarización.
+2. El segundo ciclo de esta etapa educativa será gratuito. De conformidad con lo dispuesto en el artículo 5.2 del Real Decreto 95/2022, de 1 de febrero, en el marco del plan que, conforme a lo previsto en la disposición adicional tercera de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación, el Gobierno deberá establecer en colaboración con las administraciones educativas, se tenderá a la progresiva implantación del primer ciclo mediante una oferta pública suficiente y a la extensión de su gratuidad, priorizando el acceso del alumnado en situación de riesgo de pobreza y exclusión social y la situación de baja tasa de escolarización.
 
 3. Con el objetivo de garantizar los principios de equidad e inclusión, la programación, la gestión y el desarrollo de la Educación Infantil atenderán a la compensación de los efectos que las desigualdades de origen cultural, social y económico tienen en el aprendizaje y en la evolución infantil, así como a la detección precoz y atención temprana de necesidades específicas de apoyo educativo.
 
 4. Con este mismo objetivo, las medidas organizativas, metodológicas y curriculares que se adopten se regirán por los principios del Diseño Universal para el Aprendizaje: formas de implicación (el porqué del aprendizaje), medios de representación (el qué del aprendizaje) y medios de acción y expresión (el cómo del aprendizaje).
 
-### Artículo 7.Principios pedagógicos.
+## Artículo 7. Principios pedagógicos.
 
 1. La práctica educativa en esta etapa buscará desarrollar y asentar progresivamente las bases que faciliten el máximo desarrollo de cada niña y de cada niño.
 
@@ -129,7 +124,7 @@ La finalidad de la Educación Infantil es contribuir al desarrollo integral y ar
 
 8. Desde el primer ciclo, según se determine reglamentariamente por el Departamento de Educación, se podrá realizar una primera aproximación a la lengua extranjera.
 
-### Artículo 8.Objetivos.
+## Artículo 8. Objetivos.
 
 La Educación Infantil contribuirá a desarrollar en las niñas y los niños las capacidades que les permitan:
 
@@ -149,7 +144,7 @@ g) Iniciarse en las habilidades lógico-matemáticas, en la lectura y la escritu
 
 h) Promover, aplicar y desarrollar las normas sociales que fomentan la igualdad entre mujeres y hombres.
 
-### Artículo 9.Áreas.
+## Artículo 9. Áreas.
 
 1. Los contenidos educativos de la Educación Infantil se organizan en áreas correspondientes a ámbitos propios de la experiencia y del desarrollo infantil y se abordarán por medio de propuestas globalizadas de aprendizaje que tengan interés y significado para las niñas y los niños.
 
@@ -169,7 +164,7 @@ h) Promover, aplicar y desarrollar las normas sociales que fomentan la igualdad 
 
 6. El aprendizaje de las lenguas se realizará de forma integrada y coordinada con el fin de reforzar el proceso de adquisición de la competencia en comunicación lingüística y la competencia plurilingüe.
 
-### Artículo 10.Competencias, métodos pedagógicos, criterios de evaluación, saberes básicos y situaciones de aprendizaje.
+## Artículo 10. Competencias, métodos pedagógicos, criterios de evaluación, saberes básicos y situaciones de aprendizaje.
 
 1. Las competencias clave, comunes en toda la etapa, son las siguientes:
 
@@ -197,13 +192,13 @@ h) Promover, aplicar y desarrollar las normas sociales que fomentan la igualdad 
 
 5. Para la adquisición y desarrollo de las competencias, el equipo educativo diseñará situaciones de aprendizaje, de acuerdo a los principios que, con carácter orientativo, se establecen en el anexo III.
 
-### Artículo 11.Acción tutorial.
+## Artículo 11. Acción tutorial.
 
 1. En Educación Infantil, la acción tutorial acompañará el proceso educativo individual y colectivo del alumnado, fomentando, asimismo, el respeto mutuo, el respeto a las diversidades y la cooperación entre iguales, con especial atención a la igualdad de género.
 
-2. Desde la acción tutorial se coordinará la intervención educativa y se mantendrá una relación permanente con las madres, padres, tutoras o tutores legales, a fin de facilitar el ejercicio de los derechos reconocidos en el artículo 4.1.d) y g)de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación.
+2. Desde la acción tutorial se coordinará la intervención educativa y se mantendrá una relación permanente con las madres, padres, tutoras o tutores legales, a fin de facilitar el ejercicio de los derechos reconocidos en el artículo 4.1.d) y g) de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación.
 
-### Artículo 12.Evaluación.
+## Artículo 12. Evaluación.
 
 1. La evaluación será global, continua y formativa. La observación directa y sistemática constituirá la técnica principal del proceso de evaluación.
 
@@ -215,7 +210,7 @@ h) Promover, aplicar y desarrollar las normas sociales que fomentan la igualdad 
 
 5. Los documentos de evaluación serán los establecidos normativamente por el Departamento de Educación.
 
-### Artículo 13.Atención a las diferencias individuales.
+## Artículo 13. Atención a las diferencias individuales.
 
 1. La atención individualizada constituirá la pauta ordinaria de la acción educativa del profesorado y demás profesionales de la educación.
 
@@ -229,11 +224,11 @@ h) Promover, aplicar y desarrollar las normas sociales que fomentan la igualdad 
 
 6. El Departamento de Educación, en atención a las diferencias individuales, podrá incorporar a su oferta educativa las lenguas de signos españolas.
 
-### Artículo 14.Autonomía de los centros.
+## Artículo 14. Autonomía de los centros.
 
 1. El Departamento de Educación fomentará la autonomía pedagógica y organizativa de los centros educativos y favorecerá el trabajo en equipo y su actividad investigadora a partir de la práctica educativa.
 
-2. Todos los centros que impartan Educación Infantil deberán incluir en su proyecto educativo la propuesta pedagógica a la que se refiere el artículo 2.2del presente decreto foral.
+2. Todos los centros que impartan Educación Infantil deberán incluir en su proyecto educativo la propuesta pedagógica a la que se refiere el artículo 2.2 del presente decreto foral.
 
 3. Para garantizar la continuidad del proceso de formación y una transición y evolución positivas de todo el alumnado, se reflejará, en el desarrollo curricular, la necesaria continuidad entre ambos ciclos y entre esta etapa y la Educación Primaria, lo que requerirá la estrecha coordinación entre el personal educativo de ambas etapas. A tal fin, al finalizar la etapa, la tutora o el tutor emitirá un informe sobre el desarrollo y las necesidades de cada alumna o alumno.
 
@@ -241,39 +236,39 @@ h) Promover, aplicar y desarrollar las normas sociales que fomentan la igualdad 
 
 5. Con objeto de respetar la responsabilidad fundamental de las madres, padres, tutoras o tutores legales, en esta etapa, los centros de Educación Infantil cooperarán estrechamente con ellas y ellos, para lo cual arbitrarán las medidas correspondientes.
 
-## Disposición Adicional Primera.Implantación y horario.
+## Disposición Adicional Primera. Implantación y horario.
 
 El Departamento de Educación, mediante orden foral, regulará la implantación y el horario de estas enseñanzas.
 
-## Disposición Adicional Segunda.Enseñanzas de religión en el segundo ciclo de Educación Infantil.
+## Disposición Adicional Segunda. Enseñanzas de religión en el segundo ciclo de Educación Infantil.
 
-1. Las enseñanzas de religión se regirán por lo dispuesto en la disposición adicional primeradel Real Decreto 95/2022, de 1 de febrero, por el que se establece la ordenación y las enseñanzas mínimas de la Educación Infantil.
+1. Las enseñanzas de religión se regirán por lo dispuesto en la disposición adicional primera del Real Decreto 95/2022, de 1 de febrero, por el que se establece la ordenación y las enseñanzas mínimas de la Educación Infantil.
 
 2. Los centros educativos dispondrán las medidas organizativas para que las alumnas y los alumnos cuyas madres, padres, tutoras o tutores no hayan optado por que cursen enseñanzas de religión reciban la debida atención educativa.
 
-## Disposición Adicional Tercera.Centros de titularidad del Gobierno de Navarra que atienden a niñas y niños menores de tres años.
+## Disposición Adicional Tercera. Centros de titularidad del Gobierno de Navarra que atienden a niñas y niños menores de tres años.
 
 1. El currículo aprobado mediante el presente decreto foral será de aplicación a los centros de titularidad del Gobierno de Navarra que atienden a niñas y niños menores de tres años.
 
 2. Estos centros serán creados mediante Acuerdo del Gobierno de Navarra y pasarán a denominarse Escuelas Infantiles.
 
-## Disposición Derogatoria Única.Derogación normativa.
+## Disposición Derogatoria Única. Derogación normativa.
 
 1. Queda derogado el Decreto Foral 23/2007, de 19 de marzo, por el que se establece el currículo y las enseñanzas del segundo ciclo de la Educación Infantil en la Comunidad foral de Navarra.
 
-2. Queda derogado el artículo 3del título preliminar, el título I y el anexo del Decreto Foral 28/2007, de 26 de marzo, por el que se regula el primer ciclo de Educación Infantil en la Comunidad Foral de Navarra y se establecen los requisitos que deben cumplir los centros que lo imparten, así como los contenidos educativos del mismo.
+2. Queda derogado el artículo 3 del título preliminar, el título I y el anexo del Decreto Foral 28/2007, de 26 de marzo, por el que se regula el primer ciclo de Educación Infantil en la Comunidad Foral de Navarra y se establecen los requisitos que deben cumplir los centros que lo imparten, así como los contenidos educativos del mismo.
 
 3. Quedan derogadas las demás normas de igual o inferior rango en cuanto se opongan a lo establecido en el presente decreto foral.
 
-## Disposición Final Primera.Calendario de implantación.
+## Disposición Final Primera. Calendario de implantación.
 
 Lo dispuesto en el presente decreto foral se implantará en el curso escolar 2022/2023.
 
-## Disposición Final Segunda.Desarrollo normativo.
+## Disposición Final Segunda. Desarrollo normativo.
 
 Se autoriza al consejero o consejera competente en materia educativa para dictar cuantas disposiciones sean necesarias para la ejecución y desarrollo de lo establecido en el presente decreto foral.
 
-## Disposición Final Tercera.Entrada en vigor.
+## Disposición Final Tercera. Entrada en vigor.
 
 El presente decreto foral entrará en vigor el día siguiente al de su publicación en el Boletín Oficial de Navarra.
 
@@ -355,8 +350,6 @@ Para que las niñas y los niños construyan y enriquezcan su identidad, se fomen
 
 ## ANEXO II
 
-Vínculo a objeto
-
 ## ANEXO III. Situaciones de aprendizaje
 
 ## ANEXO III
@@ -378,3 +371,7 @@ Estas situaciones favorecerán la transferencia de los aprendizajes adquiridos a
 El diseño de las propuestas debe partir de los intereses y motivaciones de las niñas y niños, detectados por la observación de hacia dónde dirigen su mirada curiosa. Estas propuestas no deben ser reducidas, sesgadas ni simplificadas, sino que deben tener en cuenta todas las capacidades de las niñas y niños.
 
 La evaluación en esta etapa tomará como referencia las características individuales de cada niña y niño, el ritmo de aprendizaje, la forma particular de aprender, sus excelencias y sus aportaciones, considerando los diferentes caminos para llegar a un mismo aprendizaje. Para la evaluación de estos procesos de aprendizaje se utilizarán registros de observación, interpretando y extrayendo cada logro, por lo que es importante investigar y documentar los procesos acontecidos, no sólo los resultados, dando valor a los recorridos individuales y grupales.
+
+Contacte con nosotros |
+Accesibilidad |
+Aviso legal |

@@ -26,12 +26,16 @@ fundamentos_derecho:
 - norma_id: norm-and-d-21-2020
 - norma_id: norm-and-o-20-2-2020
 - norma_id: norm-and-d-167-2003
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+relaciones: {}
+categoria: 05_alumnado_y_servicios_escolares
+fecha_promulgacion: '2026-02-02'
+comunidad_autonoma: Andalucía
 ---
+
 # Resolución de 27 de enero de 2026, de la Dirección General de Planificación, Centros y Enseñanza Concertada, por la que se establece la ratio por unidad en el procedimiento de admisión del primer curso del segundo ciclo de educación infantil (tres años) en los centros educativos sostenidos con fondos públicos en el curso escolar 2026/2027.
 
 ## Preámbulo
@@ -48,7 +52,7 @@ procedimiento de admisión del alumnado en los centros docentes públicos y priv
 concertados para cursar las enseñanzas de segundo ciclo de educación infantil, 
 educación primaria, educación especial, educación secundaria obligatoria y bachillerato, 
 establece en el artículo 5 el número máximo de alumnos y alumnas a considerar por 
-unidad escolar, acorde a lo dispuesto en el artículo 157.1 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 
+unidad escolar, acorde a lo dispuesto en el artículo 157.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 
 de mayo, de Educación.
 En cumplimiento del Acuerdo de 16 de julio de 2025, sobre la mejora del sistema 
 educativo y las condiciones laborales del personal funcionario docente no universitario de 
@@ -111,3 +115,17 @@ con lo establecido en los artículos 121 y 122 de la [Ley 39/2015](../../../esta
 Procedimiento Administrativo Común de las Administraciones Públicas, y el artículo 115.1 
 de la [Ley 9/2007](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md), de 22 de octubre, de la Administración de la Junta de Andalucía.
 Sevilla, 27 de enero de 2026.- El Director General, Rafael Salas Machuca.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md)
+- [**D21_2020 Criterios Admision Alumnado Centros Andalucia**](./D21_2020_criterios_admision_alumnado_centros_docentes_andalucia.md)
+- [**O20_2_2020 Procedimiento Admision Alumnado Centros Docentes Andalucia**](./O20_2_2020_procedimiento_admision_alumnado_centros_docentes_andalucia.md)
+- [DECRETO 167/2003, de 17 de junio, por el que se establece la ordenación de la atención ...](../06_atencion_diversidad_y_orientacion/D167_2003_atencion_alumnado_necesidades_educativas_especiales_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

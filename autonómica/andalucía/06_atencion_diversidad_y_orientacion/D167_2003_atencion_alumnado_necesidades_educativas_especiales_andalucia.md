@@ -26,11 +26,6 @@ tags:
 - diversidad
 - andalucia
 relaciones:
-  modifica:
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo III. Procedimiento de inscripción.
-    articulos_origen:
-    - Art. 35
   fundamentado_en:
   - norma_id: norm-es-1985-5392
     capitulo_origen: Capítulo V. Inspección y régimen sancionador artículo 44 Inspección.
@@ -50,7 +45,12 @@ fundamentos_derecho:
 - norma_id: norm-and-d147-2002-atencion-educativa-alumnado-necesidades-educativas-especiales-andalucia
 - norma_id: norm-and-l9-1999-solidaridad-en-la-educacion-andalucia
 - norma_id: norm-es-2001-7022
+categoria: 06_atencion_diversidad_y_orientacion
+fecha_promulgacion: '2003-06-23'
+comunidad_autonoma: Andalucía
+fuente_pdf_oficial: http://www.juntadeandalucia.es/boja/2003/118/3
 ---
+
 # DECRETO 167/2003, de 17 de junio, por el que se establece la ordenación de la atención educativa a los alumnos y alumnas con necesidades educativas especiales asociadas a condiciones sociales desfavorecidas.
 
 ## Preámbulo
@@ -87,7 +87,7 @@ aseguren la compensación de las desigualdades en la edu-
 cación, de forma que se dé cumplimiento efectivo del derecho
 a la educación consagrado en el artículo 27 de la Constitución
 Española.
-En este sentido, la [Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre,
+En este sentido, la Ley Orgánica 1/1990, de 3 de octubre,
 de Ordenación General del Sistema Educativo, encomienda
 a los poderes públicos el desarrollo de acciones de carácter
 compensatorio en relación con las personas, grupos y ámbitos
@@ -230,7 +230,7 @@ principios:
 a) Compensación de las desigualdades derivadas de fac-
 tores sociales, económicos, culturales, geográficos, étnicos o
 de otra índole, de acuerdo con lo establecido en el artículo
-63.2 de la [Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Orde-
+63.2 de la Ley Orgánica 1/1990, de 3 de octubre, de Orde-
 nación General del Sistema Educativo.
 b) Normalización, atención a la diversidad, coordinación
 interadministrativa e integración social y educativa.
@@ -1083,3 +1083,19 @@ en el Anexo I de la presente Resolución a los funcionarios
 que en el mismo se especifican. Los destinos son irrenun-
 ciables salvo que, con anterioridad a la finalización del plazo
 posesorio, excluidas las prórrogas de incorporación, los inte-
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**BOE-A-1985-5392**](../../../estatal/02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md)
+- **Fundamentado en**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**LO1_1996 Proteccion Juridica del Menor**](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [DECRETO 147/2002, de 14 de mayo, por el que se establece la ordenación de la atención e...](./D147_2002_atencion_educativa_alumnado_necesidades_educativas_especiales_andalucia.md)
+- [LEY 9/1999, de 18 de noviembre, de Solidaridad en la Educación.](./L9_1999_solidaridad_en_la_educacion_andalucia.md)
+- [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)

@@ -41,13 +41,16 @@ fundamentos_derecho:
 - norma_id: norm-and-d-167-2003
 - norma_id: norm-and-l9-1999-solidaridad-en-la-educacion-andalucia
 - norma_id: norm-and-d302-2010-ordenacion-funcion-publica-docente-seleccion-provision-andalucia
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-es-l-40-2015
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-l-40-2015
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 - norma_id: norm-es-lo-8-2021
+categoria: 06_atencion_diversidad_y_orientacion
+fecha_promulgacion: '2024-06-28'
+comunidad_autonoma: Andalucía
 ---
+
 # Instrucciones de 28 de junio de 2024, de la Dirección General de Ordenación, Inclusión, Participación y Evaluación Educativa, por la que se regula la organización y el funcionamiento de las Aulas Hospitalarias en la Comunidad Autónoma de Andalucía.
 
 ## Preámbulo
@@ -68,7 +71,7 @@ su centro docente de referencia para preparar su regreso al Sistema Educativo or
 La Constitución Española, en el artículo 27, reconoce a todos los españoles el derecho a la educación y, en
 su artículo 9.2, encomienda a los poderes públicos que promuevan las condiciones y remuevan los
 obstáculos para que este derecho sea disfrutado en condiciones de igualdad por todos los ciudadanos.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, regula en sus artículos 1 y 2 los principios y fines del
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, regula en sus artículos 1 y 2 los principios y fines del
 Sistema Educativo, recogiendo entre ellos, la calidad y equidad de la educación, el ejercicio efectivo de los
 derechos del niño o niña y la inclusión educativa como elemento compensador de desigualdades. Para
 hacer efectivos estos principios las Administraciones públicas desarrollarán acciones dirigidas hacia las
@@ -992,7 +995,7 @@ Viernes
 12:00-13:00
 13:00-14:00
 El horario propuesto será flexible, gestionando los momentos de descanso en función de su estado de salud
-Los datos contenidos en este Anexo se ajustan a lo establecido en los apartados 1 y 3 de la disposición adicional vigésimo tercera de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de
+Los datos contenidos en este Anexo se ajustan a lo establecido en los apartados 1 y 3 de la disposición adicional vigésimo tercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de
 mayo, de Educación, que establece que “los centros docentes podrán recabar cuantos datos personales del alumnado con necesidad específica de apoyo educativo sean
 necesarios para el ejercicio de su función educativa, así como de otras circunstancias cuyo conocimiento sea necesario para la orientación y educación de estos
 alumnos”. Asimismo, “el profesorado y el resto del personal que, en el ejercicio de sus funciones, acceda a datos personales y familiares o que afecten al honor e
@@ -1307,7 +1310,21 @@ PÁGINA
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)**](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
-- **Desarrolla**: [**LO2_2006 Ley Orgánica de Educación**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 
+### Fundamentos de Derecho
+- [Decreto 154/2022, de 9 de agosto, por el que se establece la estructura orgánica de la ...](../01_marco_normativo_general_y_organico/D154_2022_estructura_organica_consejeria_desarrollo_educativo_andalucia.md)
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md)
+- [DECRETO 167/2003, de 17 de junio, por el que se establece la ordenación de la atención ...](./D167_2003_atencion_alumnado_necesidades_educativas_especiales_andalucia.md)
+- [LEY 9/1999, de 18 de noviembre, de Solidaridad en la Educación.](./L9_1999_solidaridad_en_la_educacion_andalucia.md)
+- [Decreto 302/2010, de 1 de junio, por el que se ordena la función pública docente y se r...](../08_personal_docente/D302_2010_ordenacion_funcion_publica_docente_seleccion_provision_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)

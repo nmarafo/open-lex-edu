@@ -29,145 +29,11 @@ relaciones:
   - norma_id: norm-can-lo-1-2018
     articulos_destino:
     - Art. 47
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título VI. CONTROL DE LA ACTUACIÓN DEL GOBIERNO
-    articulos_origen:
-    - D. Derogatoria . Única. Disposiciones que se derogan.
-    articulos_destino:
-    - Art. 148
-    - Art. 50
-    - Art. 51
-    - Art. 52
-  - norma_id: norm-can-lo-1-2018
-    titulo_origen: Título VI. CONTROL DE LA ACTUACIÓN DEL GOBIERNO
-    articulos_origen:
-    - D. Derogatoria . Única. Disposiciones que se derogan.
-    articulos_destino:
-    - Art. 148
-    - Art. 50
-    - Art. 51
-    - Art. 52
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título VI. CONTROL DE LA ACTUACIÓN DEL GOBIERNO
-    articulos_origen:
-    - D. Derogatoria . Única. Disposiciones que se derogan.
-    articulos_destino:
-    - Art. 149
-  - norma_id: norm-can-lo-1-2018
-    titulo_origen: Título VI. CONTROL DE LA ACTUACIÓN DEL GOBIERNO
-    articulos_origen:
-    - D. Derogatoria . Única. Disposiciones que se derogan.
-    titulo_destino: Título I
-  - norma_id: norm-can-lo-1-2018
-    titulo_origen: Título I
-    capitulo_origen: Capítulo I. CARACTERIZACIÓN, ELECCIÓN Y NOMBRAMIENTO artículo
-      2 El presidente o presidenta de Canarias. El presidente o presidenta de Canarias
-      ostenta la más alta representación de la comunidad autónoma y la ordinaria del
-      Estado en Canarias, designa y separa libremente al vicepresidente o vicepresidenta
-      y a los restantes miembros del Gobierno, y dirige, coordina e impulsa la acción
-      del Gobierno.
-    articulos_origen:
-    - Art. 4
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título I
-    capitulo_origen: Capítulo I. CARACTERIZACIÓN, ELECCIÓN Y NOMBRAMIENTO artículo
-      2 El presidente o presidenta de Canarias. El presidente o presidenta de Canarias
-      ostenta la más alta representación de la comunidad autónoma y la ordinaria del
-      Estado en Canarias, designa y separa libremente al vicepresidente o vicepresidenta
-      y a los restantes miembros del Gobierno, y dirige, coordina e impulsa la acción
-      del Gobierno.
-    articulos_origen:
-    - Art. 5
-  - norma_id: norm-can-lo-1-2018
-    titulo_origen: Título I
-    capitulo_origen: Capítulo I. CARACTERIZACIÓN, ELECCIÓN Y NOMBRAMIENTO artículo
-      2 El presidente o presidenta de Canarias. El presidente o presidenta de Canarias
-      ostenta la más alta representación de la comunidad autónoma y la ordinaria del
-      Estado en Canarias, designa y separa libremente al vicepresidente o vicepresidenta
-      y a los restantes miembros del Gobierno, y dirige, coordina e impulsa la acción
-      del Gobierno.
-    articulos_origen:
-    - Art. 5
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título I
-    capitulo_origen: Capítulo II. ESTATUTO DEL PRESIDENTE O PRESIDENTA DE CANARIAS
-      artículo 6 Deberes. El presidente o presidenta de Canarias en el ejercicio de
-      su cargo tiene los siguientes deberes:.
-  - norma_id: norm-can-lo-1-2018
-    titulo_origen: Título I
-    capitulo_origen: Capítulo II. ESTATUTO DEL PRESIDENTE O PRESIDENTA DE CANARIAS
-      artículo 6 Deberes. El presidente o presidenta de Canarias en el ejercicio de
-      su cargo tiene los siguientes deberes:.
-    articulos_origen:
-    - Art. 9
-  - norma_id: norm-can-lo-1-2018
-    titulo_origen: Título I
-    capitulo_origen: Capítulo IV. Cese, sustitución y suplencia del presidente O presidenta.
-    articulos_origen:
-    - Art. 15
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título I
-    capitulo_origen: Capítulo IV. Cese, sustitución y suplencia del presidente O presidenta.
-    articulos_origen:
-    - Art. 16
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título I
-    capitulo_origen: Capítulo IV. Cese, sustitución y suplencia del presidente O presidenta.
-    articulos_origen:
-    - Art. 17
-  - norma_id: norm-can-lo-1-2018
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 21
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    capitulo_origen: Capítulo II. Composición del gobierno.
-    articulos_origen:
-    - Art. 25
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    capitulo_origen: Capítulo IV. Funcionamiento del consejo de gobierno.
-    articulos_origen:
-    - Art. 34
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título III
-    capitulo_origen: Capítulo I. Vicepresidente O vicepresidenta.
-    articulos_origen:
-    - Art. 50
-  - norma_id: norm-can-lo-1-2018
-    titulo_origen: Título III
-    capitulo_origen: Capítulo I. Vicepresidente O vicepresidenta.
-    articulos_origen:
-    - Art. 50
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título III
-    capitulo_origen: Capítulo II. Consejeros O consejeras.
-    articulos_origen:
-    - Art. 56
-  - norma_id: norm-can-lo-1-2018
-    titulo_origen: Título III
-    capitulo_origen: Capítulo II. Consejeros O consejeras.
-    articulos_origen:
-    - Art. 56
   - norma_id: norm-es-l-39-2015
     titulo_origen: Título V
     capitulo_origen: Capítulo I
     articulos_origen:
     - Art. 66
-  - norma_id: norm-can-lo-1-2018
-    titulo_origen: Título V
-    capitulo_origen: Capítulo II. Iniciativa legislativa y potestad legislativa del
-      gobierno.
-    seccion_origen: Sección 3. ª
-    articulos_origen:
-    - Art. 75
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título V
-    capitulo_origen: Capítulo III. Potestad reglamentaria del gobierno.
-    seccion_origen: Sección 1. ª
-    articulos_origen:
-    - Art. 76
   - norma_id: norm-can-l-14-1990
     titulo_origen: Título V
     capitulo_origen: Capítulo III. Potestad reglamentaria del gobierno.
@@ -176,10 +42,6 @@ relaciones:
     - Art. 82
     articulos_destino:
     - Art. 27
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título VI
-    articulos_origen:
-    - Art. 86
   modifica:
   - norma_id: norm-can-l-14-1990
     titulo_origen: Título VI. CONTROL DE LA ACTUACIÓN DEL GOBIERNO
@@ -192,10 +54,6 @@ relaciones:
     articulos_destino:
     - Art. 51
     - Art. 52
-  - norma_id: norm-can-l-14-1990
-    titulo_origen: Título VI
-    articulos_origen:
-    - D. Derogatoria . Única. Disposiciones que se derogan.
   deroga:
   - norma_id: norm-can-l-14-1990
     titulo_origen: Título VI. CONTROL DE LA ACTUACIÓN DEL GOBIERNO
@@ -209,11 +67,6 @@ relaciones:
     - D. Derogatoria . Única. Disposiciones que se derogan.
     articulos_destino:
     - Art. 16
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I
-    articulos_destino:
-    - Art. 20
   - norma_id: norm-es-2010-4518
   - norma_id: norm-es-2012-9364
   - norma_id: norm-es-2021-11382
@@ -237,8 +90,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-lo-1-2018
   articulos:
-  - norma_id: '50'
-  - norma_id: '51'
   - norma_id: norm-es-l-39-2015
   - norma_id: norm-es-2010-4518
   - norma_id: norm-es-2021-11382
@@ -250,11 +101,9 @@ anexos_extraidos_pdf: true
 fundamentos_derecho:
 - norma_id: norm-can-l-14-1990
 - norma_id: norm-can-lo-1-2018
-- norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
-- norma_id: norm-mad-l4-2023
 - norma_id: norm-es-l-39-2015
 ---
-# [Ley 4/2023](../../madrid/01_marco_normativo_general_y_organico/L4_2023_derechos_garantias_proteccion_integral_infancia_adolescencia_madrid.md), de 23 de marzo, de la Presidencia y del Gobierno de Canarias.
+# Ley 4/2023, de 23 de marzo, de la Presidencia y del Gobierno de Canarias.
 
 ## Preámbulo
 
@@ -267,7 +116,7 @@ Formato de archivo en PDF/Adobe Acrobat. Tamaño:
 Firma electrónica
 - Descargar
 
-Sea notorio a todos los ciudadanos y ciudadanas que el Parlamento de Canarias ha aprobado y yo, en nombre del Rey y de acuerdo con lo que establece el artículo 47.1 del Estatuto de Autonomía de Canarias, promulgo y ordeno la publicación de la [Ley 4/2023](../../madrid/01_marco_normativo_general_y_organico/L4_2023_derechos_garantias_proteccion_integral_infancia_adolescencia_madrid.md), de 23 de marzo, de la Presidencia y del Gobierno de Canarias.
+Sea notorio a todos los ciudadanos y ciudadanas que el Parlamento de Canarias ha aprobado y yo, en nombre del Rey y de acuerdo con lo que establece el artículo 47.1 del Estatuto de Autonomía de Canarias, promulgo y ordeno la publicación de la Ley 4/2023, de 23 de marzo, de la Presidencia y del Gobierno de Canarias.
 
 ÍNDICE
 
@@ -521,7 +370,7 @@ Sea notorio a todos los ciudadanos y ciudadanas que el Parlamento de Canarias ha
 
 ### Disposiciones finales
 
-#### Primera. Modificación de la [Ley 14/1990](./L14_1990_regimen_juridico_administraciones_publicas_canarias.md), de 26 de julio, de Régimen Jurídico de las Administraciones Públicas de Canarias
+#### Primera. Modificación de la Ley 14/1990, de 26 de julio, de Régimen Jurídico de las Administraciones Públicas de Canarias
 
 #### Segunda. Facultades de desarrollo.
 
@@ -529,7 +378,7 @@ Sea notorio a todos los ciudadanos y ciudadanas que el Parlamento de Canarias ha
 
 **I**
 
-El régimen, organización y funcionamiento del Gobierno, así como el estatuto de sus miembros, se ha venido rigiendo durante cuatro décadas por las normas contenidas en la [Ley 1/1983](../../madrid/01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md), de 14 de abril, del Gobierno y de la Administración Pública de la Comunidad Autónoma de Canarias, cuyo título II, que abordaba la regulación de la Administración pública de la Comunidad Autónoma de Canarias, fue derogado por la [Ley 14/1990](./L14_1990_regimen_juridico_administraciones_publicas_canarias.md), de 26 de julio, de Régimen Jurídico de las Administraciones Públicas de Canarias.
+El régimen, organización y funcionamiento del Gobierno, así como el estatuto de sus miembros, se ha venido rigiendo durante cuatro décadas por las normas contenidas en la Ley 1/1983, de 14 de abril, del Gobierno y de la Administración Pública de la Comunidad Autónoma de Canarias, cuyo título II, que abordaba la regulación de la Administración pública de la Comunidad Autónoma de Canarias, fue derogado por la [Ley 14/1990](./L14_1990_regimen_juridico_administraciones_publicas_canarias.md), de 26 de julio, de Régimen Jurídico de las Administraciones Públicas de Canarias.
 
 Dicha ley se aprobó en uso de la competencia exclusiva en materia de organización, régimen y funcionamiento de sus instituciones de autogobierno que el Estatuto de Autonomía de Canarias, aprobado por Ley Orgánica 10/1982, de 10 de agosto, atribuía a la comunidad autónoma, y en cumplimiento del mandato contenido en su artículo 16.2, que establecía que una ley determinará la composición y atribuciones del Gobierno, así como el estatuto de sus miembros.
 
@@ -539,7 +388,7 @@ Sin embargo, la necesidad de adecuar el régimen, organización y funcionamiento
 
 El primero, como consecuencia de la reforma del Estatuto de Autonomía de Canarias, aprobada por la [Ley Orgánica 1/2018](./LO1_2018_reforma_estatuto_autonomia_canarias.md), de 5 de noviembre, que ha introducido distintas previsiones que modifican la configuración tanto de la Presidencia como del Gobierno de Canarias, entre las que, sin perjuicio de otros aspectos, hay que destacar la atribución a la Presidencia de la facultad de disolución anticipada del Parlamento de Canarias, la supresión de la limitación numérica del Gobierno de Canarias, la posibilidad de que el Gobierno dicte decretos leyes en caso de extraordinaria y urgente necesidad y las limitaciones del Gobierno cesante o en funciones. Aspectos del régimen de configuración, organización, atribuciones y funcionamiento de la Presidencia y del Gobierno de Canarias que deben articularse en la regulación legal de las mismas, máxime cuando el propio Estatuto de Autonomía de Canarias remite a la ley, por una parte, el desarrollo del estatuto y atribuciones de quienes forman parte del Gobierno (artículo 51.2); y, por otra, la regulación de las atribuciones del Gobierno cesante (artículo 52.2).
 
-Y el segundo atiende a la conveniencia de corregir en este preciso momento las deficiencias, insuficiencias y carencias que se han puesto de manifiesto a lo largo del dilatado periodo de vigencia de la [Ley 1/1983](../../madrid/01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md), de 14 de abril, aun cuando la mayoría se han superado con una aplicación de la norma conciliadora con los propósitos de la acción de Gobierno y con el eficaz y transparente funcionamiento de este.
+Y el segundo atiende a la conveniencia de corregir en este preciso momento las deficiencias, insuficiencias y carencias que se han puesto de manifiesto a lo largo del dilatado periodo de vigencia de la Ley 1/1983, de 14 de abril, aun cuando la mayoría se han superado con una aplicación de la norma conciliadora con los propósitos de la acción de Gobierno y con el eficaz y transparente funcionamiento de este.
 
 **II**
 
@@ -569,7 +418,7 @@ El título VI, bajo la rúbrica de control de la actuación del Gobierno, consta
 
 En las disposiciones adicionales se recoge, por una parte, el uso de las nuevas tecnologías en el funcionamiento del Gobierno y sus comisiones, la previsión de existencia de delegaciones del Gobierno de Canarias en el exterior, y la posibilidad de desconcentración y delegación de las competencias del presidente o presidenta como titular del departamento.
 
-La disposición derogatoria procede a la derogación expresa de la [Ley 1/1983](../../madrid/01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md), de 14 de abril, del Gobierno y de la Administración Pública de la Comunidad Autónoma de Canarias, y de la disposición adicional segunda de la Ley 4/1997, de 6 de junio, sobre sedes de los órganos de la Administración Pública de la Comunidad Autónoma de Canarias, así como de todas las disposiciones de igual o inferior rango que se opongan, contradigan o resulten incompatibles con esta nueva ley.
+La disposición derogatoria procede a la derogación expresa de la Ley 1/1983, de 14 de abril, del Gobierno y de la Administración Pública de la Comunidad Autónoma de Canarias, y de la disposición adicional segunda de la Ley 4/1997, de 6 de junio, sobre sedes de los órganos de la Administración Pública de la Comunidad Autónoma de Canarias, así como de todas las disposiciones de igual o inferior rango que se opongan, contradigan o resulten incompatibles con esta nueva ley.
 
 Las disposiciones finales contienen, en primer término, la modificación parcial de la [Ley 14/1990](./L14_1990_regimen_juridico_administraciones_publicas_canarias.md), de 26 de julio, de Régimen Jurídico de las Administraciones Públicas de Canarias; en segundo lugar, la habilitación al Gobierno y al presidente o presidenta, en cada uno en los ámbitos que se determinan en el articulado de la propia ley, para el desarrollo y ejecución de la misma; y, por último, su entrada en vigor, que se producirá al día siguiente de su publicación en el Boletín Oficial de Canarias, pues su aplicación no presenta dificultades que exijan que se demore su entrada en vigor.
 
@@ -1695,13 +1544,13 @@ El Gobierno podrá crear delegaciones del Gobierno de Canarias en el exterior pa
 
 Quedan derogadas todas las disposiciones de igual o inferior rango que se opongan, contradigan o resulten incompatibles con la presente ley, y específicamente las siguientes:
 
-1. La [Ley 1/1983](../../madrid/01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md), de 14 de abril, del Gobierno y de la Administración Pública de la Comunidad Autónoma de Canarias.
+1. La Ley 1/1983, de 14 de abril, del Gobierno y de la Administración Pública de la Comunidad Autónoma de Canarias.
 
 2. La disposición adicional segunda de la Ley 4/1997, de 6 de junio, sobre sedes de los órganos de la Administración Pública de la Comunidad Autónoma de Canarias.
 
 ### Disposiciones finales
 
-#### Primera. Modificación de la [Ley 14/1990](./L14_1990_regimen_juridico_administraciones_publicas_canarias.md), de 26 de julio, de Régimen Jurídico de las Administraciones Públicas de Canarias.
+#### Primera. Modificación de la Ley 14/1990, de 26 de julio, de Régimen Jurídico de las Administraciones Públicas de Canarias.
 
 Se modifica la [Ley 14/1990](./L14_1990_regimen_juridico_administraciones_publicas_canarias.md), de 26 de julio, de Régimen Jurídico de las Administraciones Públicas de Canarias, en los términos siguientes:
 
@@ -1757,15 +1606,14 @@ Aviso Legal Sugerencias y Reclamaciones
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Desarrolla**: [**CE_1978 Constitucion Espanola**](../../../estatal/01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **Modifica**: [**L14_1990 Regimen Juridico Administraciones Canarias**](./L14_1990_regimen_juridico_administraciones_publicas_canarias.md) desde *(Título VI. CONTROL DE LA ACTUACIÓN DEL GOBIERNO, D. Derogatoria . Única. Disposiciones que se derogan.)*
-- **Modifica**: [**LO1_2018 Estatuto de Autonomia de Canarias**](./LO1_2018_reforma_estatuto_autonomia_canarias.md) (Art. 51, Art. 52) desde *(Título VI. CONTROL DE LA ACTUACIÓN DEL GOBIERNO, D. Derogatoria . Única. Disposiciones que se derogan.)*
-- **Modifica**: [**L14_1990 Regimen Juridico Administraciones Canarias**](./L14_1990_regimen_juridico_administraciones_publicas_canarias.md) desde *(Título VI, D. Derogatoria . Única. Disposiciones que se derogan.)*
-- **Deroga**: [**L14_1990 Regimen Juridico Administraciones Canarias**](./L14_1990_regimen_juridico_administraciones_publicas_canarias.md) (Título II) desde *(Título VI. CONTROL DE LA ACTUACIÓN DEL GOBIERNO, D. Derogatoria . Única. Disposiciones que se derogan.)*
-- **Fundamentado en**: [**LO1_2018 Estatuto de Autonomia de Canarias**](./LO1_2018_reforma_estatuto_autonomia_canarias.md) (Art. 16) desde *(Título VI. CONTROL DE LA ACTUACIÓN DEL GOBIERNO, D. Derogatoria . Única. Disposiciones que se derogan.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 20) desde *(Título II, Capítulo I)*
+### Relaciones Directas
+- **Cita**: [**LO1_2018 Estatuto de Autonomia de Canarias**](./LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- **Cita**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Cita**: [**L14_1990 Regimen Juridico Administraciones Canarias**](./L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- **Modifica**: [**L14_1990 Regimen Juridico Administraciones Canarias**](./L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- **Modifica**: [**LO1_2018 Estatuto de Autonomia de Canarias**](./LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- **Deroga**: [**L14_1990 Regimen Juridico Administraciones Canarias**](./L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- **Fundamentado en**: [**LO1_2018 Estatuto de Autonomia de Canarias**](./LO1_2018_reforma_estatuto_autonomia_canarias.md)
 - **Fundamentado en**: [**BOE-A-2010-4518**](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
 - **Fundamentado en**: [**BOE-A-2012-9364**](../../../estatal/08_personal_docente/RD20_2012_real_decreto_ley_medidas_garantizar_estabilidad.md)
 - **Fundamentado en**: [**BOE-A-2021-11382**](../../../estatal/07_convivencia_bienestar_y_protocolos/L2_2021_igualdad_social_no_discriminacion_razon_identidad.md)
@@ -1773,32 +1621,20 @@ Aviso Legal Sugerencias y Reclamaciones
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](./L6_2014_canaria_educacion_no_universitaria.md)
+- **Concordancia**: [**LO1_2018 Estatuto de Autonomia de Canarias**](./LO1_2018_reforma_estatuto_autonomia_canarias.md)
 - **Fundamento de**: [**D123/2023 Estructura Organica del Gobierno de Canarias**](./D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md)
 - **Fundamento de**: [**D84_2024 ROC Consejeria de Educacion Canarias**](./D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
 - **Fundamento de**: [**Resolucion BOC 125**](../07_convivencia_bienestar_y_protocolos/R19_2_2025_establece_protocolo_actuacion_ante_situaciones_acoso.md)
-- **En concordancia con**: [**LO1_2018 Estatuto de Autonomia de Canarias**](./LO1_2018_reforma_estatuto_autonomia_canarias.md) (Título IV) desde *(Título VI. CONTROL DE LA ACTUACIÓN DEL GOBIERNO, D. Derogatoria . Única. Disposiciones que se derogan.)*
-- **Cita a**: [**LO1_2018 Estatuto de Autonomia de Canarias**](./LO1_2018_reforma_estatuto_autonomia_canarias.md) (Art. 47)
-- **Cita a**: `norm-es-c-1978` (Art. 148, Art. 50, Art. 51, Art. 52) desde *(Título VI. CONTROL DE LA ACTUACIÓN DEL GOBIERNO, D. Derogatoria . Única. Disposiciones que se derogan.)*
-- **Cita a**: [**LO1_2018 Estatuto de Autonomia de Canarias**](./LO1_2018_reforma_estatuto_autonomia_canarias.md) (Art. 148, Art. 50, Art. 51, Art. 52) desde *(Título VI. CONTROL DE LA ACTUACIÓN DEL GOBIERNO, D. Derogatoria . Única. Disposiciones que se derogan.)*
-- **Cita a**: `norm-es-c-1978` (Art. 149) desde *(Título VI. CONTROL DE LA ACTUACIÓN DEL GOBIERNO, D. Derogatoria . Única. Disposiciones que se derogan.)*
-- **Cita a**: [**LO1_2018 Estatuto de Autonomia de Canarias**](./LO1_2018_reforma_estatuto_autonomia_canarias.md) (Título I) desde *(Título VI. CONTROL DE LA ACTUACIÓN DEL GOBIERNO, D. Derogatoria . Única. Disposiciones que se derogan.)*
-- **Cita a**: [**LO1_2018 Estatuto de Autonomia de Canarias**](./LO1_2018_reforma_estatuto_autonomia_canarias.md) desde *(Título I, Capítulo I. CARACTERIZACIÓN, ELECCIÓN Y NOMBRAMIENTO artículo 2 El presidente o presidenta de Canarias. El presidente o presidenta de Canarias ostenta la más alta representación de la comunidad autónoma y la ordinaria del Estado en Canarias, designa y separa libremente al vicepresidente o vicepresidenta y a los restantes miembros del Gobierno, y dirige, coordina e impulsa la acción del Gobierno., Art. 4)*
-- **Cita a**: `norm-es-c-1978` desde *(Título I, Capítulo I. CARACTERIZACIÓN, ELECCIÓN Y NOMBRAMIENTO artículo 2 El presidente o presidenta de Canarias. El presidente o presidenta de Canarias ostenta la más alta representación de la comunidad autónoma y la ordinaria del Estado en Canarias, designa y separa libremente al vicepresidente o vicepresidenta y a los restantes miembros del Gobierno, y dirige, coordina e impulsa la acción del Gobierno., Art. 5)*
-- **Cita a**: [**LO1_2018 Estatuto de Autonomia de Canarias**](./LO1_2018_reforma_estatuto_autonomia_canarias.md) desde *(Título I, Capítulo I. CARACTERIZACIÓN, ELECCIÓN Y NOMBRAMIENTO artículo 2 El presidente o presidenta de Canarias. El presidente o presidenta de Canarias ostenta la más alta representación de la comunidad autónoma y la ordinaria del Estado en Canarias, designa y separa libremente al vicepresidente o vicepresidenta y a los restantes miembros del Gobierno, y dirige, coordina e impulsa la acción del Gobierno., Art. 5)*
-- **Cita a**: `norm-es-c-1978` desde *(Título I, Capítulo II. ESTATUTO DEL PRESIDENTE O PRESIDENTA DE CANARIAS artículo 6 Deberes. El presidente o presidenta de Canarias en el ejercicio de su cargo tiene los siguientes deberes:.)*
-- **Cita a**: [**LO1_2018 Estatuto de Autonomia de Canarias**](./LO1_2018_reforma_estatuto_autonomia_canarias.md) desde *(Título I, Capítulo II. ESTATUTO DEL PRESIDENTE O PRESIDENTA DE CANARIAS artículo 6 Deberes. El presidente o presidenta de Canarias en el ejercicio de su cargo tiene los siguientes deberes:., Art. 9)*
-- **Cita a**: [**LO1_2018 Estatuto de Autonomia de Canarias**](./LO1_2018_reforma_estatuto_autonomia_canarias.md) desde *(Título I, Capítulo IV. Cese, sustitución y suplencia del presidente O presidenta., Art. 15)*
-- **Cita a**: `norm-es-c-1978` desde *(Título I, Capítulo IV. Cese, sustitución y suplencia del presidente O presidenta., Art. 16)*
-- **Cita a**: `norm-es-c-1978` desde *(Título I, Capítulo IV. Cese, sustitución y suplencia del presidente O presidenta., Art. 17)*
-- **Cita a**: [**LO1_2018 Estatuto de Autonomia de Canarias**](./LO1_2018_reforma_estatuto_autonomia_canarias.md) desde *(Título II, Capítulo I, Art. 21)*
-- **Cita a**: `norm-es-c-1978` desde *(Título II, Capítulo II. Composición del gobierno., Art. 25)*
-- **Cita a**: `norm-es-c-1978` desde *(Título II, Capítulo IV. Funcionamiento del consejo de gobierno., Art. 34)*
-- **Cita a**: `norm-es-c-1978` desde *(Título III, Capítulo I. Vicepresidente O vicepresidenta., Art. 50)*
-- **Cita a**: [**LO1_2018 Estatuto de Autonomia de Canarias**](./LO1_2018_reforma_estatuto_autonomia_canarias.md) desde *(Título III, Capítulo I. Vicepresidente O vicepresidenta., Art. 50)*
-- **Cita a**: `norm-es-c-1978` desde *(Título III, Capítulo II. Consejeros O consejeras., Art. 56)*
-- **Cita a**: [**LO1_2018 Estatuto de Autonomia de Canarias**](./LO1_2018_reforma_estatuto_autonomia_canarias.md) desde *(Título III, Capítulo II. Consejeros O consejeras., Art. 56)*
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) desde *(Título V, Capítulo I, Art. 66)*
-- **Cita a**: [**LO1_2018 Estatuto de Autonomia de Canarias**](./LO1_2018_reforma_estatuto_autonomia_canarias.md) desde *(Título V, Capítulo II. Iniciativa legislativa y potestad legislativa del gobierno., Art. 75)*
-- **Cita a**: `norm-es-c-1978` desde *(Título V, Capítulo III. Potestad reglamentaria del gobierno., Art. 76)*
-- **Cita a**: [**L14_1990 Regimen Juridico Administraciones Canarias**](./L14_1990_regimen_juridico_administraciones_publicas_canarias.md) (Art. 27) desde *(Título V, Capítulo III. Potestad reglamentaria del gobierno., Art. 82)*
-- **Cita a**: `norm-es-c-1978` desde *(Título VI, Art. 86)*
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**CE_1978 Constitucion Espanola**](../../../estatal/01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Fundamentos derecho**: [**LO1_2018 Estatuto de Autonomia de Canarias**](./LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- **Articulos**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Articulos**: [**BOE-A-2010-4518**](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
+- **Articulos**: [**BOE-A-2021-11382**](../../../estatal/07_convivencia_bienestar_y_protocolos/L2_2021_igualdad_social_no_discriminacion_razon_identidad.md)
+- **Articulos**: [**BOE-A-2012-9364**](../../../estatal/08_personal_docente/RD20_2012_real_decreto_ley_medidas_garantizar_estabilidad.md)
+
+### Fundamentos de Derecho
+- [**L14_1990 Regimen Juridico Administraciones Canarias**](./L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- [**LO1_2018 Estatuto de Autonomia de Canarias**](./LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+

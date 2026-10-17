@@ -43,16 +43,6 @@ relaciones:
     - Art. 7
     disposiciones_destino:
     - D. Final única
-  - norma_id: norm-es-1988-6938
-    articulos_destino:
-    - Art. 7
-    disposiciones_destino:
-    - D. Final primera
-  - norma_id: norm-es-1988-3987
-    articulos_destino:
-    - Art. 7
-    disposiciones_destino:
-    - D. Final primera
   desarrolla:
   - norma_id: norm-es-1988-6938
   - norma_id: norm-es-1988-3987
@@ -70,28 +60,27 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-l-39-2015
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-1988-3987
   - norma_id: norm-es-1988-6938
 fundamentos_derecho:
 - norma_id: norm-es-1988-6938
 - norma_id: norm-es-1988-3987
 ---
-# Orden ECD/3305/2002, de 16 de diciembre, por la que se modifican las de 14 de marzo de 1988 y de 30 de abril de 1996, para la aplicación de lo dispuesto en el [Real Decreto 104/1988](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md), de 29 de enero, sobre homologación y convalidación de títulos y estudios extranjeros de educación no universitaria.
+# Orden ECD/3305/2002, de 16 de diciembre, por la que se modifican las de 14 de marzo de 1988 y de 30 de abril de 1996, para la aplicación de lo dispuesto en el Real Decreto 104/1988, de 29 de enero, sobre homologación y convalidación de títulos y estudios extranjeros de educación no universitaria.
 
 ## Preámbulo
 
-Por [Real Decreto 104/1988](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md), de 29 de enero, se regula la homologación y convalidación de títulos y estudios extranjeros por sus equivalentes españoles de educación no universitaria. Su artículo 7, apartado dos, señala que el Ministerio de Educación y Ciencia (actualmente de Educación, Cultura y Deporte) determinará el modelo de solicitud, la documentación que deba aportarse al expediente y los requisitos a que hayan de ajustarse los documentos expedidos en el extranjero. Por otra parte, la disposición final única del citado Real Decreto autoriza al Ministro de Educación y Ciencia para dictar las disposiciones necesarias para el desarrollo y aplicación de las normas contenidas en el mismo.
+Por [Real Decreto 104/1988](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md), de 29 de enero, se regula la homologación y convalidación de títulos y estudios extranjeros por sus equivalentes españoles de educación no universitaria. Su artículo 7, apartado dos, señala que el Ministerio de Educación y Ciencia (actualmente de Educación, Cultura y Deporte) determinará el modelo de solicitud, la documentación que deba aportarse al expediente y los requisitos a que hayan de ajustarse los documentos expedidos en el extranjero. Por otra parte, la disposición final única del citado Real Decreto autoriza al Ministro de Educación y Ciencia para dictar las disposiciones necesarias para el desarrollo y aplicación de las normas contenidas en el mismo.
 
 La experiencia acumulada en la aplicación de dichas normas, así como el notable incremento del número de solicitudes que se ha producido desde entonces, aconseja introducir determinadas modificaciones, cuya finalidad más destacable es simplificar la tramitación del procedimiento. Así, se amplía en uno más el número de cursos que no necesitan convalidación, posibilitando de esta forma la escolarización de los alumnos procedentes de sistemas educativos extranjeros en cualquiera de los cursos de la enseñanza obligatoria del sistema educativo español o en cualquier modalidad de enseñanza para la que no sea exigido el título de Graduado en Educación Secundaria.
 
 También se establece con mayor precisión cuáles son los documentos que deben aportarse, contemplando específicamente la documentación preceptiva para la homologación o convalidación por estudios españoles de Formación Profesional o de enseñanzas de Régimen Especial, dado el incremento reciente que están experimentando las solicitudes correspondientes a estas enseñanzas, así como el significativo cambio de la estructura de las mismas derivado de la Ley de Ordenación General del Sistema Educativo.
 
-Por último, se desarrolla la atribución de competencias, contenida en el [Real Decreto 104/1988](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md), de forma más acorde con la culminación del proceso de traspaso de competencias educativas a las Comunidades Autónomas y con la consiguiente creación de las Áreas de Alta Inspección de Educación en todas ellas.
+Por último, se desarrolla la atribución de competencias, contenida en el [Real Decreto 104/1988](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md), de forma más acorde con la culminación del proceso de traspaso de competencias educativas a las Comunidades Autónomas y con la consiguiente creación de las Áreas de Alta Inspección de Educación en todas ellas.
 
-En su virtud, en uso de la autorización conferida por el artículo 7.1 y la disposición final primera del [Real Decreto 104/1988](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md), de 29 de enero, previa aprobación del Ministro de Administraciones Públicas y dictamen del Consejo Escolar del Estado, dispongo:
+En su virtud, en uso de la autorización conferida por el artículo 7.1 y la disposición final primera del [Real Decreto 104/1988](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md), de 29 de enero, previa aprobación del Ministro de Administraciones Públicas y dictamen del Consejo Escolar del Estado, dispongo:
 
-#### Apartado único. Modificación de la [Orden de 14 de marzo de 1988](RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md) para la aplicación de lo dispuesto en el [Real Decreto 104/1988](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md), de 29 de enero.-Se modifica la [Orden de 14 de marzo de 1988](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md), en los términos que se establecen a continuación:
+#### Apartado único. Modificación de la Orden de 14 de marzo de 1988 para la aplicación de lo dispuesto en el Real Decreto 104/1988, de 29 de enero.-Se modifica la Orden de 14 de marzo de 1988, en los términos que se establecen a continuación:
 
 1. Se añade un segundo y un tercer párrafos a la letra c) del apartado segundo, con la siguiente redacción:
 
@@ -183,33 +172,35 @@ Ilmos. Sres. Subsecretario y Secretario general técnico. Departamento.
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-1988-3987**](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md)
-- **Fundamentado en**: [**BOE-A-1988-6938**](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamento de**: [**BOE-A-1988-3987**](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md)
-- **Fundamento de**: [**BOE-A-1988-6938**](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md)
-- **Fundamento de**: [**BOE-A-1996-10210**](./O30_4_1996_adecuan_nueva_ordenacion_educativa_determinados_criterios.md)
-- **Fundamento de**: [**BOE-A-2001-7022**](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- **Fundamento de**: [**BOE-A-2018-4480**](./R23_3_2018_secretaria_estado_educacion_formacion_profesional_universidades.md)
-- **Fundamento de**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- **Fundamento de**: [**Resolucion BOC 108**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R24_2_2025_dictan_instrucciones_proceso_admision_alumnado_ciclos.md)
-- **Fundamento de**: [**Resolucion BOC 103**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R13_2_2026_dictan_instrucciones_proceso_admision_alumnado_ciclos.md)
+- **Fundamentado en**: **BOE-A-1988-3987**
+- **Fundamentado en**: **BOE-A-1988-6938**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamento de**: **BOE-A-1988-3987**
+- **Fundamento de**: **BOE-A-1988-6938**
+- **Fundamento de**: **BOE-A-1996-10210**
+- **Fundamento de**: **BOE-A-2001-7022**
+- **Fundamento de**: **BOE-A-2018-4480**
+- **Fundamento de**: **RD659_2023 Ordenacion General de la Formacion Profesional**
+- **Fundamento de**: **Resolucion BOC 108**
+- **Fundamento de**: **Resolucion BOC 103**
 
 ### Fundamentos de Derecho
 
-- [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- [**BOE-A-1988-3987**](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md)
-- [**BOE-A-1988-6938**](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md)
+- **L39_2015 Procedimiento Administrativo Comun**
+- **BOE-A-1988-3987**
+- **BOE-A-1988-6938**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**BOE-A-1988-6938**](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md)
-- **Desarrolla**: [**BOE-A-1988-3987**](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md)
+### Relaciones Directas
 - **Modifica**: [**BOE-A-1988-6938**](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md)
 - **Modifica**: [**BOE-A-1988-3987**](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md)
+- **Cita**: [**BOE-A-1988-6938**](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md)
+- **Cita**: [**BOE-A-1988-3987**](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md)
+- **Desarrolla**: [**BOE-A-1988-6938**](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md)
+- **Desarrolla**: [**BOE-A-1988-3987**](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md)
 - **Fundamentado en**: [**BOE-A-1988-3987**](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md)
 - **Fundamentado en**: [**BOE-A-1988-6938**](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
@@ -219,7 +210,11 @@ Ilmos. Sres. Subsecretario y Secretario general técnico. Departamento.
 - **Fundamento de**: [**BOE-A-2001-7022**](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
 - **Fundamento de**: [**BOE-A-2018-4480**](./R23_3_2018_secretaria_estado_educacion_formacion_profesional_universidades.md)
 - **Fundamento de**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- **Cita a**: [**BOE-A-1988-6938**](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md) (Art. 7, D. Final única)
-- **Cita a**: [**BOE-A-1988-3987**](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md) (Art. 7, D. Final única)
-- **Cita a**: [**BOE-A-1988-6938**](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md) (Art. 7, D. Final primera)
-- **Cita a**: [**BOE-A-1988-3987**](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md) (Art. 7, D. Final primera)
+- **Fundamentos derecho**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Articulos**: [**BOE-A-1988-3987**](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md)
+- **Articulos**: [**BOE-A-1988-6938**](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md)
+
+### Fundamentos de Derecho
+- [**BOE-A-1988-6938**](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md)
+- [**BOE-A-1988-3987**](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md)
+

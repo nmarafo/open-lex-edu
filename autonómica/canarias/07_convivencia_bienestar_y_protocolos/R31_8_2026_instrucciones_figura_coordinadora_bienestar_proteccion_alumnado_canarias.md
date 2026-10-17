@@ -31,19 +31,17 @@ tags:
 - curso 2026-2027
 relaciones:
   fundamenta_en:
-  - norm-est-lo-8-2021
-  - norm-can-l-6-2014
-  - norm-can-d-114-2011
+  - norma_id: norm-can-l-6-2014
+  - norma_id: norm-can-d-114-2011
 fundamentos_derecho:
 - norma_id: norm-can-d-84-2024
 - norma_id: norm-can-l-1-1997
 - norma_id: norm-can-l-6-2014
 - norma_id: norm-can-d-106-2009
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-can-d-114-2011
 - norma_id: norm-es-2015-8470
 - norma_id: norm-es-lo-1-1996
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2015-8222
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
@@ -121,7 +119,7 @@ Quinto. La [Ley Orgánica 1/2004](../../../estatal/07_convivencia_bienestar_y_pr
 de Género dispone, en el artículo 9 del Título I, Capítulo I, referido al ámbito educativo, que los servicios de  
 Inspección de Educación velarán por el cumplimiento y la aplicación de los principios y valores destinados a  
 fomentar la igualdad real entre mujeres y hombres.
-Sexto. La [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, modificada por la Ley Orgánica 3/2020, de 29  
+Sexto. La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por la Ley Orgánica 3/2020, de 29  
 de diciembre, expresa en el preámbulo que los tres principios fundamentales que presiden la Ley son la  
 educación de calidad, el esfuerzo compartido y el compromiso con los objetivos educativos planteados por la  
 Unión Europea. Asimismo, entre los principios recogidos en el artículo 1, se expresa el cumplimiento  
@@ -458,3 +456,27 @@ Este documento ha sido firmado electrónicamente por:
 DAVID PABLOS GONZALEZ - DIRECTOR/A GENERAL Fecha: 31/08/2026 - 11:09:53
 Este documento ha sido registrado electrónicamente:
 RESOLUCION - Nº: 1012 / 2026 - Tomo: 1 - Libro: 583 - Fecha: 31/08/2026 12:37:38 Fecha: 31/08/2026 - 12:37:38
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamenta en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Fundamenta en**: [**D114_2011 Decreto de Convivencia Escolar**](./D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
+
+### Fundamentos de Derecho
+- [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- [**L1_1997 Ley de Atencion Integral a los Menores de Canarias**](../01_marco_normativo_general_y_organico/L1_1997_atencion_integral_menores.md)
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](../04_organizacion_escolar_y_funcionamiento/D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D114_2011 Decreto de Convivencia Escolar**](./D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
+- [**BOE-A-2015-8470**](../../../estatal/01_marco_normativo_general_y_organico/L26_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
+- [**LO1_1996 Proteccion Juridica del Menor**](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+- [**BOE-A-2015-8222**](../../../estatal/01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+

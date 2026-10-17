@@ -26,43 +26,13 @@ ocr_procesado: true
 fecha_disposicion: '2016-05-12'
 relaciones:
   cita:
-  - norma_id: norm-es-c-1978
   - norma_id: norm-es-2008-979
     articulos_destino:
     - Art. 53
   - norma_id: norm-es-1999-23750
     articulos_destino:
     - Art. 54
-  - norma_id: norm-es-2008-979
-  - norma_id: norm-es-1999-23750
-    articulos_destino:
-    - Art. 2
-  - norma_id: norm-es-1999-23750
-    articulos_origen:
-    - Art. 2
-    articulos_destino:
-    - Art. 2
-  - norma_id: norm-es-2008-979
-    articulos_origen:
-    - Art. 2
-  - norma_id: norm-es-1999-23750
-    articulos_origen:
-    - Art. 4
-    titulo_destino: Título III
-  - norma_id: norm-es-2008-979
-    articulos_origen:
-    - Art. 4
-  - norma_id: norm-es-2008-979
-    articulos_origen:
-    - Art. 5
-  - norma_id: norm-es-1999-23750
-    articulos_origen:
-    - Art. 5
-  - norma_id: norm-es-1999-23750
-    articulos_origen:
-    - Art. 6
 fundamentos_derecho:
-- norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-es-1999-23750
 - norma_id: norm-es-2008-979
 ---
@@ -110,7 +80,7 @@ Viernes 20 de mayo de 2016
 
 del citado Decreto 5/2006, de 27 de enero y en el ejercicio de las competencias que tengo
 
-atribuidas en virtud del artículo 32.c) de la [Ley 1/1983](../../madrid/01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md), de 14 de abril, del Gobierno y de
+atribuidas en virtud del artículo 32.c) de la Ley 1/1983, de 14 de abril, del Gobierno y de
 
 la Administración Pública de la Comunidad Autónoma de Canarias (BOC nº 11, de 30 de
 
@@ -126,7 +96,7 @@ en el
 
 ## anexo d. e esta Orden.
 
-#### Artículo 2. Los ficheros se regirán por lo dispuesto en la [Ley Orgánica 15/1999](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md), de
+#### Artículo 2. Los ficheros se regirán por lo dispuesto en la Ley Orgánica 15/1999, de
 
 13 de diciembre, de Protección de Datos de Carácter Personal, el [Real Decreto 1720/2007](../../../estatal/02_gestion_y_administracion_centros/LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md),
 
@@ -1288,16 +1258,11 @@ No se realizan
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Cita a**: `norm-es-c-1978`
-- **Cita a**: [**BOE-A-2008-979**](../../../estatal/02_gestion_y_administracion_centros/LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md) (Art. 53)
-- **Cita a**: [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md) (Art. 54)
-- **Cita a**: [**BOE-A-2008-979**](../../../estatal/02_gestion_y_administracion_centros/LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md)
-- **Cita a**: [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md) (Art. 2)
-- **Cita a**: [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md) (Art. 2) desde *(Art. 2)*
-- **Cita a**: [**BOE-A-2008-979**](../../../estatal/02_gestion_y_administracion_centros/LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md) desde *(Art. 2)*
-- **Cita a**: [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md) (Título III) desde *(Art. 4)*
-- **Cita a**: [**BOE-A-2008-979**](../../../estatal/02_gestion_y_administracion_centros/LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md) desde *(Art. 4)*
-- **Cita a**: [**BOE-A-2008-979**](../../../estatal/02_gestion_y_administracion_centros/LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md) desde *(Art. 5)*
-- **Cita a**: [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md) desde *(Art. 5)*
-- **Cita a**: [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md) desde *(Art. 6)*
+### Relaciones Directas
+- **Cita**: [**BOE-A-2008-979**](../../../estatal/02_gestion_y_administracion_centros/LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md)
+- **Cita**: [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+
+### Fundamentos de Derecho
+- [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- [**BOE-A-2008-979**](../../../estatal/02_gestion_y_administracion_centros/LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md)
+

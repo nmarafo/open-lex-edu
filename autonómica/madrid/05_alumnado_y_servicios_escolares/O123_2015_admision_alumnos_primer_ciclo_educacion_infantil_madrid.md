@@ -77,7 +77,7 @@ En su virtud, de conformidad con las atribuciones que me confiere el ordenamient
 vigente,
 DISPONGO:
 
-#### Artículo . #### Artículo . #### Capítulo I
+#### Capítulo I
 
 Disposiciones generales
 
@@ -928,3 +928,21 @@ Nota 2.- Las Administraciones titulares de casas de niños podrán solicitar a l
 la valoración del apartado primero del presente baremo, cuando en el municipio exista oferta pública de primer ciclo de Educación
 Infantil con jornada completa.
 (03/3.200/15)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Fundamentado en**: [**D29_2013 Libertad Eleccion Centro Escolar Madrid**](./D29_2013_libertad_eleccion_centro_escolar_madrid.md)
+
+### Fundamentos de Derecho
+- [**Ley De Creacion Del Consejo Escolar De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L12_1999_creacion_consejo_escolar_comunidad_madrid.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [**Requisitos Minimos Centros Primer Ciclo Educacion Infantil Madrid**](../02_gestion_y_administracion_centros/D18_2008_requisitos_minimos_centros_primer_ciclo_educacion_infantil_madrid.md)
+- [**D29_2013 Libertad Eleccion Centro Escolar Madrid**](./D29_2013_libertad_eleccion_centro_escolar_madrid.md)
+- [Orden 1240/2013, de 17 de abril, de la Consejería de Educación, Juventud y Deporte, por...](./O1240_2013_procedimiento_admision_alumnado_centros_sostenidos_fondos_publicos_madrid.md)
+

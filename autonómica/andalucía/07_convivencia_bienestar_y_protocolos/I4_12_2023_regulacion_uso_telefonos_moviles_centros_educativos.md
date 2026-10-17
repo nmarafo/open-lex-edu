@@ -29,10 +29,9 @@ tags:
 - andalucia
 relaciones:
   fundamentado_en:
-  - norm-es-lo-2-2006
-  - norm-es-lo-8-2021
-  - norm-and-l17-2007
-  - norm-and-d-19-2007
+  - norma_id: norm-es-lo-2-2006
+  - norma_id: norm-es-lo-8-2021
+  - norma_id: norm-and-l17-2007
 fundamentos_derecho:
 - norma_id: norm-and-d154-2022
 - norma_id: norm-and-l17-2007
@@ -41,8 +40,14 @@ fundamentos_derecho:
 - norma_id: norm-and-d328-2010
 - norma_id: norm-and-d19-2007
 - norma_id: norm-es-l-40-2015
+categoria: 07_convivencia_bienestar_y_protocolos
+fecha_promulgacion: '2023-12-04'
+comunidad_autonoma: Andalucía
 ---
+
 # Instrucción de 4 de diciembre de 2023, de la Viceconsejería de Desarrollo Educativo y Formación Profesional, sobre determinados aspectos para la regulación del uso de los teléfonos móviles en los centros educativos dependientes de la Consejería de Desarrollo Educativo y Formación Profesional.
+
+## Preámbulo
 
 ## Protocolo y Directrices
 
@@ -230,8 +235,16 @@ https://ws050.juntadeandalucia.es/verificarFirma
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**LO2_2006 Ley Orgánica de Educación**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**LO8_2021 Protección Integral a la Infancia y Adolescencia frente a la Violencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_violencia.md)
-- **Fundamentado en**: [**Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)**](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
-- **Fundamentado en**: [**Decreto 19/2007 Convivencia y Cultura de Paz**](D19_2007_promocion_cultura_paz_mejora_convivencia_centros_andalucia.md)
+### Relaciones Directas
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- **Fundamentado en**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+
+### Fundamentos de Derecho
+- [Decreto 154/2022, de 9 de agosto, por el que se establece la estructura orgánica de la ...](../01_marco_normativo_general_y_organico/D154_2022_estructura_organica_consejeria_desarrollo_educativo_andalucia.md)
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md)
+- [Decreto 327/2010, de 13 de julio, por el que se aprueba el Reglamento Orgánico de los I...](../04_organizacion_escolar_y_funcionamiento/D327_2010_reglamento_organico_institutos_educacion_secundaria_andalucia.md)
+- [Decreto 328/2010, de 13 de julio, por el que se aprueba el Reglamento Orgánico de las e...](../04_organizacion_escolar_y_funcionamiento/D328_2010_reglamento_organico_escuelas_infantiles_colegios_primaria_andalucia.md)
+- [Decreto 19/2007, de 23 de enero, por el que se adoptan medidas para la promoción de la ...](./D19_2007_promocion_cultura_paz_mejora_convivencia_centros_andalucia.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)

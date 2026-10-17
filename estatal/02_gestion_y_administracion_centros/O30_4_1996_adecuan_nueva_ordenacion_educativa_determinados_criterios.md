@@ -43,12 +43,6 @@ relaciones:
   - norma_id: norm-es-2001-7022
     articulos_origen:
     - D. Transitoria segunda.
-  - norma_id: norm-es-2001-7022
-    articulos_origen:
-    - D. Transitoria tercera.
-  - norma_id: norm-es-2001-7022
-    articulos_origen:
-    - D. Final segunda. Madrid, 30 de abril de 1996. SAAVEDRA ACEVEDO
   modifica:
   - norma_id: norm-es-1988-6938
     articulos_destino:
@@ -60,9 +54,6 @@ relaciones:
     articulos_destino:
     - Art. 6
   - norma_id: norm-es-2001-7022
-  - norma_id: norm-es-1988-6938
-  - norma_id: norm-es-1988-3987
-  - norma_id: norm-es-2002-25289
   fundamentado_en:
   - norma_id: norm-es-1988-3987
   - norma_id: norm-es-1988-6938
@@ -70,7 +61,6 @@ relaciones:
   - norma_id: norm-es-2002-25289
   - norma_id: norm-es-lo-2-2006
   articulos:
-  - norma_id: '120'
   - norma_id: norm-es-1988-3987
   - norma_id: norm-es-1988-6938
   - norma_id: norm-es-2001-7022
@@ -89,7 +79,7 @@ En el actual curso académico se han implantado con carácter general la totalid
 
 Se ha considerado oportuno ampliar el número de cursos a los que los alumnos pueden incorporarse sin necesidad de convalidar los estudios previos cursados en el extranjero. La creciente incorporación a los centros españoles de alumnos procedentes de sistemas educativos extranjeros hace aconsejable eliminar ciertos trámites que se han revelado innecesarios, posibilitando que los Centros tengan un mayor grado de autonomía para escolarizar a estos alumnos.
 
-En su virtud, previo informe del Consejo Escolar del Estado y en uso de la autorización conferida por la disposición final del [Real Decreto 104/1988](RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md), de 29 de enero, dispongo:
+En su virtud, previo informe del Consejo Escolar del Estado y en uso de la autorización conferida por la disposición final del [Real Decreto 104/1988](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md), de 29 de enero, dispongo:
 
 #### Primero.
 
@@ -119,17 +109,17 @@ No serán objeto de homologación o convalidación los estudios de sistemas educ
 
 2. La convalidación de estudios y la homologación de certificados, títulos o diplomas correspondientes a los niveles de enseñanza primaria y secundaria, realizados en los sistemas educativos de los países que se especifican en el anexo II a la presente Orden, por los correspondientes españoles de Educación Secundaria Obligatoria y de Bachillerato se efectuará de acuerdo con las Órdenes por las que se establezcan los respectivos regímenes de equivalencias.
 
-3. En el supuesto de modificación de los planes de estudios de cualquiera de los países incluidos en las tablas de equivalencias a las que se alude en los dos puntos anteriores, la convalidación de los cursos completos cursados y superados se realizará de acuerdo con los principios establecidos en el artículo 6.° del [Real Decreto 104/1988](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md), de 29 de enero.
+3. En el supuesto de modificación de los planes de estudios de cualquiera de los países incluidos en las tablas de equivalencias a las que se alude en los dos puntos anteriores, la convalidación de los cursos completos cursados y superados se realizará de acuerdo con los principios establecidos en el artículo 6.° del [Real Decreto 104/1988](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md), de 29 de enero.
 
 #### Séptimo.
 
-1. Las convalidaciones y homologaciones referidas a los estudios y título de Bachiller correspondiente al sistema educativo establecido por la [Ley Orgánica 1/1990](LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, se otorgarán con carácter genérico, sin especificación de modalidad. Los alumnos que deseen incorporarse a las enseñanzas de segundo curso de Bachillerato del sistema educativo español, o sus representantes legales, elegirán ante el centro respectivo la modalidad en la que desean continuar sus estudios. Los alumnos que deseen acceder a la Universidad, o sus representantes legales, elegirán ante la misma la opción por la que desean realizar las pruebas de acceso, sin que la superación de dichas pruebas suponga modificación alguna en los términos de la convalidación u homologación de carácter genérico previamente otorgada. Los alumnos cuyos estudios extranjeros sean homologados al título de Graduado en Educación Secundaria o al título de Bachiller, que deseen iniciar, respectivamente, estudios de formación profesional de ciclo medio o de ciclo superior, podrán optar por el ciclo formativo al que deseen acceder.
+1. Las convalidaciones y homologaciones referidas a los estudios y título de Bachiller correspondiente al sistema educativo establecido por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, se otorgarán con carácter genérico, sin especificación de modalidad. Los alumnos que deseen incorporarse a las enseñanzas de segundo curso de Bachillerato del sistema educativo español, o sus representantes legales, elegirán ante el centro respectivo la modalidad en la que desean continuar sus estudios. Los alumnos que deseen acceder a la Universidad, o sus representantes legales, elegirán ante la misma la opción por la que desean realizar las pruebas de acceso, sin que la superación de dichas pruebas suponga modificación alguna en los términos de la convalidación u homologación de carácter genérico previamente otorgada. Los alumnos cuyos estudios extranjeros sean homologados al título de Graduado en Educación Secundaria o al título de Bachiller, que deseen iniciar, respectivamente, estudios de formación profesional de ciclo medio o de ciclo superior, podrán optar por el ciclo formativo al que deseen acceder.
 
 2. No obstante lo dispuesto en el párrafo anterior, excepcionalmente podrá otorgarse homologación al título de Bachiller con especificación de modalidad cuando se acredite que resulta necesario por razones de tipo laboral, siempre que los estudios extranjeros cursados por el solicitante guarden suficiente equivalencia, a juicio del Ministerio de Educación y Ciencia, con alguna de las modalidades del título español de Bachiller.
 
 Disposición adicional ....
 
-Se modifican el apartado 10 y el Anexo II de la [Orden de 14 de marzo de 1988](RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md) para la aplicación de lo dispuesto en el [Real Decreto 104/1988](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md), de 29 de enero, sobre homologación y convalidación de títulos y estudios extranjeros de educación no universitaria, quedando redactados como sigue:
+Se modifican el apartado 10 y el Anexo II de la [Orden de 14 de marzo de 1988](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md) para la aplicación de lo dispuesto en el [Real Decreto 104/1988](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md), de 29 de enero, sobre homologación y convalidación de títulos y estudios extranjeros de educación no universitaria, quedando redactados como sigue:
 
 «Décimo.
 
@@ -187,11 +177,11 @@ De conformidad con lo establecido en el número primero de la presente Orden, lo
 
 #### Disposición transitoria segunda.
 
-No obstante lo dispuesto en el número segundo de la presente Orden, será de aplicación lo dispuesto en el número sexto para aquellos alumnos que, previamente a los estudios que pretenden convalidar, hayan cursado en el sistema educativo español, durante el período de implantación anticipada, las enseñanzas establecidas en la [Ley Orgánica 1/1990](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo.
+No obstante lo dispuesto en el número segundo de la presente Orden, será de aplicación lo dispuesto en el número sexto para aquellos alumnos que, previamente a los estudios que pretenden convalidar, hayan cursado en el sistema educativo español, durante el período de implantación anticipada, las enseñanzas establecidas en la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo.
 
 #### Disposición transitoria tercera.
 
-En tanto no se establezcan los regímenes de convalidación y homologación de certificados, títulos y diplomas correspondientes a los sistemas educativos extranjeros no incluidos en el Anexo I de la presente Orden con las enseñanzas del sistema educativo español regulado por la [Ley Orgánica 1/1990](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, se aplicarán los criterios y las normas vigentes que establecen las equivalencias con los estudios de Educación General Básica, Bachillerato Unificado y Polivalente y Curso de Orientación Universitaria. No obstante, a partir de la entrada en vigor de esta orden, será de plena aplicación lo dispuesto en el apartado primero de la misma a las convalidaciones y homologaciones mencionadas en esta disposición transitoria.
+En tanto no se establezcan los regímenes de convalidación y homologación de certificados, títulos y diplomas correspondientes a los sistemas educativos extranjeros no incluidos en el Anexo I de la presente Orden con las enseñanzas del sistema educativo español regulado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, se aplicarán los criterios y las normas vigentes que establecen las equivalencias con los estudios de Educación General Básica, Bachillerato Unificado y Polivalente y Curso de Orientación Universitaria. No obstante, a partir de la entrada en vigor de esta orden, será de plena aplicación lo dispuesto en el apartado primero de la misma a las convalidaciones y homologaciones mencionadas en esta disposición transitoria.
 
 Disposición derogatoria ....
 
@@ -205,7 +195,7 @@ Ilmos. Sres. Subsecretario y Secretario general técnico.
 
 ## Anexo I
 
-Tabla de equivalencias para la convalidación de estudios y la homologación de certificados, títulos o diplomas extranjeros por los españoles de Educación Secundaria Obligatoria y de Bachillerato, correspondientes al sistema educativo establecido por la [Ley Orgánica 1/1990](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo
+Tabla de equivalencias para la convalidación de estudios y la homologación de certificados, títulos o diplomas extranjeros por los españoles de Educación Secundaria Obligatoria y de Bachillerato, correspondientes al sistema educativo establecido por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo
 
 Equivalencia con el sistema español
 
@@ -1615,41 +1605,47 @@ Curso de Orientación Universitaria.
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-1988-3987**](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md)
-- **Fundamentado en**: [**BOE-A-1988-6938**](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md)
-- **Fundamentado en**: [**BOE-A-2001-7022**](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- **Fundamentado en**: [**BOE-A-2002-25289**](./RD3305_2002_ecd_modifican_aplicacion_lo_dispuesto_real.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **BOE-A-1988-3987**
+- **Fundamentado en**: **BOE-A-1988-6938**
+- **Fundamentado en**: **BOE-A-2001-7022**
+- **Fundamentado en**: **BOE-A-2002-25289**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**D81_2010 Reglamento Organico de Centros (ROC)**](../../autonómica/canarias/04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
-- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**BOE-A-1988-3987**](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md)
-- [**BOE-A-1988-6938**](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md)
-- [**BOE-A-2001-7022**](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- [**BOE-A-2002-25289**](./RD3305_2002_ecd_modifican_aplicacion_lo_dispuesto_real.md)
+- **D81_2010 Reglamento Organico de Centros (ROC)**
+- **LO2_2006 Ley Organica de Educacion**
+- **BOE-A-1988-3987**
+- **BOE-A-1988-6938**
+- **BOE-A-2001-7022**
+- **BOE-A-2002-25289**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Modifica**: [**BOE-A-1988-6938**](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md) (Art. 6)
-- **Modifica**: [**BOE-A-1988-3987**](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md) (Art. 6)
-- **Modifica**: [**BOE-A-2002-25289**](./RD3305_2002_ecd_modifican_aplicacion_lo_dispuesto_real.md) (Art. 6)
-- **Modifica**: [**BOE-A-2001-7022**](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+### Relaciones Directas
+- **Cita**: [**BOE-A-1988-6938**](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md)
+- **Cita**: [**BOE-A-1988-3987**](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md)
+- **Cita**: [**BOE-A-2002-25289**](./RD3305_2002_ecd_modifican_aplicacion_lo_dispuesto_real.md)
+- **Cita**: [**BOE-A-2001-7022**](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
 - **Modifica**: [**BOE-A-1988-6938**](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md)
 - **Modifica**: [**BOE-A-1988-3987**](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md)
 - **Modifica**: [**BOE-A-2002-25289**](./RD3305_2002_ecd_modifican_aplicacion_lo_dispuesto_real.md)
+- **Modifica**: [**BOE-A-2001-7022**](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
 - **Fundamentado en**: [**BOE-A-1988-3987**](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md)
 - **Fundamentado en**: [**BOE-A-1988-6938**](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md)
 - **Fundamentado en**: [**BOE-A-2001-7022**](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
 - **Fundamentado en**: [**BOE-A-2002-25289**](./RD3305_2002_ecd_modifican_aplicacion_lo_dispuesto_real.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Cita a**: [**BOE-A-1988-6938**](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md) (D. Final del)
-- **Cita a**: [**BOE-A-1988-3987**](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md) (D. Final del)
-- **Cita a**: [**BOE-A-2002-25289**](./RD3305_2002_ecd_modifican_aplicacion_lo_dispuesto_real.md) (D. Final del)
-- **Cita a**: [**BOE-A-2001-7022**](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) desde *(D. Transitoria segunda.)*
-- **Cita a**: [**BOE-A-2001-7022**](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) desde *(D. Transitoria tercera.)*
-- **Cita a**: [**BOE-A-2001-7022**](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) desde *(D. Final segunda. Madrid, 30 de abril de 1996. SAAVEDRA ACEVEDO)*
+- **Articulos**: [**BOE-A-1988-3987**](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md)
+- **Articulos**: [**BOE-A-1988-6938**](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md)
+- **Articulos**: [**BOE-A-2001-7022**](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Articulos**: [**BOE-A-2002-25289**](./RD3305_2002_ecd_modifican_aplicacion_lo_dispuesto_real.md)
+
+### Fundamentos de Derecho
+- [**BOE-A-2001-7022**](./LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- [**BOE-A-1988-6938**](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md)
+- [**BOE-A-1988-3987**](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md)
+- [**BOE-A-2002-25289**](./RD3305_2002_ecd_modifican_aplicacion_lo_dispuesto_real.md)
+

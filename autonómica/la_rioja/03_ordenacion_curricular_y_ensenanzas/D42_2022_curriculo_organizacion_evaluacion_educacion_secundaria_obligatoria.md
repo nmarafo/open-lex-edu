@@ -24,18 +24,10 @@ tags:
 - currículo
 - LOMLOE
 - Educación Secundaria Obligatoria
-relaciones:
-  desarrolla:
-  - norma_id: norm-es-lo2-2006
-    titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-    descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos
-      de la etapa
+relaciones: {}
 fundamentos_derecho:
-- norma_id: norm-es-lo2-2006
-  titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-  descripcion: Marco orgánico estatal de las enseñanzas mínimas
+- norma_id: norm-es-lo-2-2006
 ---
-
 # Decreto 42/2022, de 13 de julio, por el que se establece el currículo de la Educación Secundaria Obligatoria y se regulan determinados aspectos sobre su organización, evaluación, promoción y titulación en la Comunidad Autónoma de La Rioja
 
 Núm.135
@@ -15739,7 +15731,7 @@ competencias del alumno/ de la alumna, así como el resto de los aspectos valora
 Permanecer un año más en el mismo curso realizado en el presente año académico
 Tercer curso de Educación Secundaria Obligatoria
 Un programa de diversificación curricular
-Un Ciclo Formativo de Grado Básico, para el que reúne los requisitos de acceso determinados por la Ley Orgánica 2/2006,
+Un Ciclo Formativo de Grado Básico, para el que reúne los requisitos de acceso determinados por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
 de 3 de mayo, de educación, modificada por la Ley Orgánica 3/2020, de 29 de diciembre.
 Otras observaciones acerca del progreso general del alumno/ de la alumna:
 Este documento se ha almacenado en el repositorio de documentos electrónicos del Gobierno de La Rioja con código seguro de verificación BOR-A-20220715-I--99 Dirección de verificación: < http://www.larioja.org/verificacion > . El documento consta de un total de 286 pagina(s).
@@ -15764,7 +15756,7 @@ CONSENTIMIENTO PARA REALIZAR UN PROGRAMA DE DIVERSIFICACIÓN CURRICULAR
 El equipo docente del grupo________ de segundo curso de Educación Secundaria Obligatoria ha propuesto, a través del Consejo
 Orientador, la incorporación del alumno / de la alumna D./Dª.___________________________________________________ a un
 programa de diversificación curricular, ya que el grado de logro de los objetivos y de adquisición de las competencias en el citado
-curso así lo aconsejan, cumpliendo además los requisitos establecidos para ello en la Ley Orgánica 2/2006, de 3 de mayo, de
+curso así lo aconsejan, cumpliendo además los requisitos establecidos para ello en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de
 Educación, modificada por la Ley Orgánica 3/2020, de 29 de diciembre.
 
 D./Dª.  _________________________________________________________________________________________
@@ -15785,7 +15777,7 @@ CONSENTIMIENTO PARA REALIZAR UN CICLO FORMATIVO DE GRADO BÁSICO
 El equipo docente del grupo_______ de segundo curso de Educación Secundaria Obligatoria ha propuesto, a través del Consejo
 Orientador, la incorporación del alumno / de la alumna D./Dª.____________________________________________________ a un
 Ciclo Formativo de Grado Básico, ya que el grado de logro de los objetivos y de adquisición de las competencias en el citado curso
-así lo aconsejan, cumpliendo además los requisitos establecidos para ello en la Ley Orgánica 2/2006, de 3 de mayo, de
+así lo aconsejan, cumpliendo además los requisitos establecidos para ello en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de
 Educación, modificada por la Ley Orgánica 3/2020, de 29 de diciembre.
 
 D./Dª.  ___________________________________________________________________________________
@@ -15873,7 +15865,7 @@ Competencia en conciencia y expresión culturales
 4. Ha alcanzado en grado alto, de forma destacada, la adquisición de la competencia.
 Del análisis anterior se ha concluido, como se recoge en el acta de la sesión de evaluación, que el grado de adquisición de
 competencias del alumno/ de la alumna, así como el resto de los aspectos valorados, hace aconsejable su incorporación a:
-Un Ciclo Formativo de Grado Básico, para el que reúne los requisitos de acceso determinados por la Ley Orgánica 2/2006,
+Un Ciclo Formativo de Grado Básico, para el que reúne los requisitos de acceso determinados por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
 de 3 de mayo, de educación, modificada por la Ley Orgánica 3/2020, de 29 de diciembre.
 Por todo ello, en nombre del equipo docente del curso y grupo señalados, en relación con el citado alumno o alumna, se formula,
 con carácter orientativo, la propuesta señalada para el próximo curso.
@@ -15895,7 +15887,7 @@ CONSENTIMIENTO PARA REALIZAR UN CICLO FORMATIVO DE GRADO BÁSICO
 El equipo docente del grupo_____ de tercer curso de Educación Secundaria Obligatoria ha propuesto, a través del Consejo
 Orientador, la incorporación del alumno / de la alumna D./Dª.___________________________________________ a un Ciclo
 Formativo de Grado Básico, ya que el grado de logro de los objetivos y de adquisición de las competencias en el citado curso así lo
-aconsejan, cumpliendo además los requisitos establecidos para ello en la Ley Orgánica 2/2006, de 3 de mayo, de Educación,
+aconsejan, cumpliendo además los requisitos establecidos para ello en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación,
 modificada por la Ley Orgánica 3/2020, de 29 de diciembre.
 
 D./Dª.  ______________________________________________________________
@@ -15969,7 +15961,7 @@ CONSENTIMIENTO PARA REALIZAR UN PROGRAMA DE DIVERSIFICACIÓN CURRICULAR
 El equipo docente del grupo______ de tercer curso de Educación Secundaria Obligatoria ha propuesto, a través del Consejo
 Orientador, la incorporación del alumno / de la alumna D./Dª._______________________________________________ a un
 programa de diversificación curricular, ya que el grado de logro de los objetivos y de adquisición de las competencias en el citado
-curso así lo aconsejan, cumpliendo además los requisitos establecidos para ello en la Ley Orgánica 2/2006, de 3 de mayo, de
+curso así lo aconsejan, cumpliendo además los requisitos establecidos para ello en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de
 Educación, modificada por la Ley Orgánica 3/2020, de 29 de diciembre.
 
 D./Dª.  ______________________________________________________________
@@ -16172,3 +16164,11 @@ Vº Bº
 El Director / La Directora                           El Secretario / La Secretaria
 Fdo:____________________                    Fdo.:_______________________
 Este documento se ha almacenado en el repositorio de documentos electrónicos del Gobierno de La Rioja con código seguro de verificación BOR-A-20220715-I--99 Dirección de verificación: < http://www.larioja.org/verificacion > . El documento consta de un total de 286 pagina(s).
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+

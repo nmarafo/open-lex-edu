@@ -35,7 +35,11 @@ relaciones:
 fundamentos_derecho:
 - norma_id: norm-and-l17-2007
 - norma_id: norm-es-2001-7022
+categoria: 01_marco_normativo_general_y_organico
+fecha_promulgacion: '2003-02-12'
+comunidad_autonoma: Andalucía
 ---
+
 # Decreto 1/2003, de 7 de enero, por el que se crea el Instituto Andaluz de Cualificaciones Profesionales.
 
 ## Preámbulo
@@ -43,7 +47,7 @@ fundamentos_derecho:
 DECRETO 1/2003, de 7 de enero, por el que se
 crea el Instituto Andaluz de Cualificaciones Profe-
 sionales.
-La [Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación
+La Ley Orgánica 1/1990, de 3 de octubre, de Ordenación
 General del Sistema Educativo, establece en materia de For-
 mación Profesional la necesidad de coordinar las diferentes
 ofertas formativas existentes, con el fin de capacitar para el
@@ -275,7 +279,12 @@ Consejera de Justicia y Administración Pública
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)**](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
-- **Desarrolla**: [**LO2_2006 Ley Orgánica de Educación**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](./L17_2007_educacion_andalucia_lea.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 
+### Fundamentos de Derecho
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](./L17_2007_educacion_andalucia_lea.md)
+- [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)

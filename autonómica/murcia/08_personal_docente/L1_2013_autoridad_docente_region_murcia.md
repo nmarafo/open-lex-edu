@@ -26,10 +26,10 @@ tags:
 relaciones:
   desarrolla:
   - norma_id: norm-es-lo-2-2006
-  fundamentado_en:
-  - norma_id: norm-es-constitucion-1978
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-5-2000
 ---
-
 ## Preámbulo
 
 Ley 1/2013, de 15 de febrero, de autoridad docente de la Región de Murcia.
@@ -46,7 +46,7 @@ PREÁMBULO
 
 Las vertiginosas transformaciones de una sociedad cambiante, los nuevos códigos, conceptos y principios que cada época genera, así como la falta de los resultados esperados en las leyes que han regido la educación en España en las últimas décadas, han dificultado el desarrollo de la actividad educativa de los centros en un adecuado ambiente de convivencia y respeto. Un ambiente en el que la figura del docente debe ostentar la autoridad necesaria y debe recibir el respeto que su función merece.
 
-Ya los artículos 4.2.f y 6.4 de la Ley Orgánica 1/1985, de 3 de julio, Reguladora del Derecho a la Educación, establecen que corresponde a los alumnos y a sus padres la obligación de respetar la autoridad del profesor y seguir sus indicaciones, cumpliendo las normas de organización, convivencia y disciplina del centro educativo. Corresponde asimismo a las administraciones educativas, respecto del profesorado de los centros públicos, adoptar las medidas oportunas para garantizar la debida protección y asistencia jurídica, así como la cobertura de la responsabilidad civil en relación con los hechos que se deriven de su ejercicio profesional, en cumplimiento de lo dispuesto por el artículo 105 de la Ley Orgánica 2/2006, de 3 de mayo , de Educación.
+Ya los artículos 4.2.f y 6.4 de la Ley Orgánica 1/1985, de 3 de julio, Reguladora del Derecho a la Educación, establecen que corresponde a los alumnos y a sus padres la obligación de respetar la autoridad del profesor y seguir sus indicaciones, cumpliendo las normas de organización, convivencia y disciplina del centro educativo. Corresponde asimismo a las administraciones educativas, respecto del profesorado de los centros públicos, adoptar las medidas oportunas para garantizar la debida protección y asistencia jurídica, así como la cobertura de la responsabilidad civil en relación con los hechos que se deriven de su ejercicio profesional, en cumplimiento de lo dispuesto por el artículo 105 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , de Educación.
 
 La mencionada Ley Orgánica de Educación establece en su artículo 104, apartado 1, que las administraciones educativas velarán por que el profesorado reciba el trato, la consideración y el respeto acordes con la importancia social de su tarea. Además, la citada ley orgánica señala en dicho precepto que las administraciones educativas prestarán una atención prioritaria a la mejora de las condiciones en que el profesorado realiza su trabajo y al estímulo de una creciente consideración y reconocimiento social de la función docente.
 
@@ -74,7 +74,7 @@ La ley se estructura en dos títulos, una disposición adicional, una disposici�
 
 La presente ley tiene por objeto reconocer, fortalecer y garantizar la autoridad del docente y fomentar la consideración y el respeto que le son debidos en el ejercicio de sus funciones y responsabilidades, contribuyendo así a la mejora de la calidad del sistema educativo y garantizando el derecho a la educación.
 
-1. La presente ley será de aplicación en los centros educativos de la Región de Murcia que impartan alguna de las enseñanzas correspondientes a los niveles no universitarios establecidas en la Ley Orgánica 2/2006, de 3 mayo , de Educación.
+1. La presente ley será de aplicación en los centros educativos de la Región de Murcia que impartan alguna de las enseñanzas correspondientes a los niveles no universitarios establecidas en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 mayo , de Educación.
 
 2. Esta aplicación se extenderá tanto a la actividad docente como al resto de actividades complementarias o extraescolares que se desarrollan por parte de los centros, así como al conjunto de servicios complementarios que se prestan en los mismos.
 
@@ -130,7 +130,7 @@ A tal efecto, dicho personal docente gozará del derecho a la representación y 
 
 2. La responsabilidad civil derivada del ejercicio legítimo de las funciones del profesor, prevista en el artículo 105.2 de la Ley 2/2006, de 3 de mayo , de Educación, quedará cubierta por una póliza de responsabilidad civil, defensa jurídica y asistencia extrajudicial para el personal docente que preste sus servicios en la consejería competente en materia de educación.
 
-De acuerdo con la disposición adicional vigésimo tercera de la Ley Orgánica 2/2006, de 3 de mayo , de Educación, los centros educativos podrán recabar de los padres y madres o representantes legales, o en su caso de las instituciones públicas competentes, la colaboración necesaria para la aplicación de las normas que garanticen la convivencia en los centros educativos en relación con la información sobre las circunstancias personales, familiares o sociales que concurran en el alumnado, garantizando su confidencialidad, proporcionalidad, seguridad y deber de sigilo.
+De acuerdo con la disposición adicional vigésimo tercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , de Educación, los centros educativos podrán recabar de los padres y madres o representantes legales, o en su caso de las instituciones públicas competentes, la colaboración necesaria para la aplicación de las normas que garanticen la convivencia en los centros educativos en relación con la información sobre las circunstancias personales, familiares o sociales que concurran en el alumnado, garantizando su confidencialidad, proporcionalidad, seguridad y deber de sigilo.
 
 1. El alumnado que, de forma individual o colectiva, cause, de forma intencionada o por negligencia, daños a las instalaciones, equipamientos o cualquier otro material del centro educativo, así como a los bienes de los miembros de la comunidad educativa, quedará obligado a reparar el daño causado o hacerse cargo del coste económico de su reparación o restablecimiento. Asimismo, deberá restituir los bienes sustraídos o reparar económicamente el valor de éstos.
 
@@ -138,7 +138,7 @@ De acuerdo con la disposición adicional vigésimo tercera de la Ley Orgánica 2
 
 La concreción de las medidas educativas correctoras o disciplinarias, en consonancia con lo que establezca el Reglamento de régimen interno del centro, se efectuará por resolución de la dirección del centro público y por la titularidad del centro en el caso de centros privados, teniendo en cuenta las circunstancias personales, familiares y sociales, la edad del alumno y la naturaleza de los hechos.
 
-En el supuesto de agresiones calificadas como leves, tras la petición de excusas por parte del agresor y su aceptación por el ofendido, podrá arbitrarse por los reglamentos de régimen interno de los centros una conciliación entre las partes, siguiendo el modelo contemplado por el artículo 19 de la Ley Orgánica 5/2000, de 12 de enero , reguladora de la Responsabilidad Penal de los Menores.
+En el supuesto de agresiones calificadas como leves, tras la petición de excusas por parte del agresor y su aceptación por el ofendido, podrá arbitrarse por los reglamentos de régimen interno de los centros una conciliación entre las partes, siguiendo el modelo contemplado por el artículo 19 de la [Ley Orgánica 5/2000](../../../estatal/01_marco_normativo_general_y_organico/LO5_2000_reguladora_responsabilidad_penal_menores.md), de 12 de enero , reguladora de la Responsabilidad Penal de los Menores.
 
 3. Lo expuesto en los dos puntos anteriores no excluye la responsabilidad civil o patrimonial, en los términos previstos por la legislación vigente, de quienes ejerzan la patria potestad o la tutela de los menores de edad, así como los titulares de un centro de enseñanza no superior, respecto de los daños causados por sus alumnos menores de edad durante el tiempo en que se hallen bajo el control o vigilancia del profesorado del centro desarrollando actividades escolares, extraescolares o complementarias.
 
@@ -146,7 +146,7 @@ En el supuesto de agresiones calificadas como leves, tras la petición de excusa
 
 Por vía reglamentaria se procederá a modificar el Decreto 115/2005, de 21 de octubre, por el que se establecen las normas de convivencia en los centros docentes sostenidos con fondos públicos que imparten enseñanzas escolares, a fin de que los centros docentes adapten sus normas de convivencia a lo establecido en esta ley.
 
-De acuerdo con lo establecido en el artículo 153 de la Ley Orgánica 2/2006, de 3 de mayo , de Educación, los inspectores que ejerzan la inspección educativa tendrán, en el desarrollo de sus funciones, la consideración de autoridad pública. Asimismo gozarán de presunción de veracidad en el ejercicio de su actividad.
+De acuerdo con lo establecido en el artículo 153 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , de Educación, los inspectores que ejerzan la inspección educativa tendrán, en el desarrollo de sus funciones, la consideración de autoridad pública. Asimismo gozarán de presunción de veracidad en el ejercicio de su actividad.
 
 Quedan derogadas cuantas disposiciones de igual o inferior rango se opongan a lo dispuesto en esta ley.
 
@@ -157,3 +157,15 @@ La presente ley entrará en vigor a los veinte días de su publicación en el «
 Por tanto, ordeno a todos los ciudadanos a los que sea de aplicación esta Ley, que la cumplan y a los Tribunales y Autoridades que corresponda que la hagan cumplir.
 
 Murcia, 15 de febrero de 2013.–El Presidente, Ramón Luís Valcárcel Siso.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO5_2000 Responsabilidad Penal de los Menores**](../../../estatal/01_marco_normativo_general_y_organico/LO5_2000_reguladora_responsabilidad_penal_menores.md)
+

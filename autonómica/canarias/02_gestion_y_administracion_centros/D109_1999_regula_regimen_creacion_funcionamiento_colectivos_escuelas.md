@@ -33,7 +33,6 @@ tags:
 - plantillas-docentes
 relaciones:
   desarrolla:
-  - norma_id: norm-es-c-1978
   - norma_id: norm-can-l-6-2014
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-rd-132-2010
@@ -44,13 +43,6 @@ relaciones:
   - norma_id: norm-can-d-84-2024
     articulos_destino:
     - Art. 32
-  cita:
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo II. De los órganos de gobierno de los colectivos de
-      escuelas rurales.
-    seccion_origen: Sección 2.ª. Del Equipo Pedagógico.
-    articulos_origen:
-    - Art. 18
   fundamentado_en:
   - norma_id: norm-es-1984-17387
   - norma_id: norm-es-lo-2-2006
@@ -66,31 +58,16 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-lo-2-2006
   articulos:
-  - norma_id: '82'
   - norma_id: norm-es-1984-17387
 fuente_pdf_oficial: https://www.gobiernodecanarias.org/boc/1999/079/boc-1999-079-007.pdf
 anexos_extraidos_pdf: true
 ocr_procesado: true
+fundamentos_derecho: []
 ---
-
 # Decreto 109/1999, de 25 de mayo, por el que se regula el régimen de creación y funcionamiento de los Colectivos de Escuelas Rurales.
 
 ## Preámbulo
 
-• Accesibilidad
-• Mapa web
-• Contacto
-• Versión texto
-• Inicio
-• Archivo
-• Búsqueda Estás en:
-• Inicio
-• Archivo
-• Año 1999
-• 1999/079. Viernes 18 de Junio de 1999
-• 1003 <p>Menú de búsqueda y navegación</p>
-• Anterior
-• Siguiente
 - 1003
 
 Deportes 1003 - DECRETO 109/1999, de 25 de mayo, por el que se regula el régimen de creación y funcionamiento de los Colectivos de Escuelas Rurales. [image] Descargar en formato pdf El Decreto 118/1995, de 11 de mayo, crea los Colectivos de Escuelas Rurales (C.E.R.) y el Decreto 312/1995, de 27 de octubre, establece dichos colectivos determinando los centros que corresponden a cada uno de ellos. En este primer momento la configuración de los Colectivos de Escuelas Rurales, en cuanto a ámbito territorial, obedece a la consolidación de los equipos de trabajo que ya funcionaban en zonas rurales (Compensatoria y, posteriormente, Centros de Apoyo y Recursos-C.A.R.). Los centros pertenecientes a los Colectivos de Escuelas Rurales así configurados comparten una misma realidad geográfica, socio-cultural y educativa, que ha derivado en el desarrollo de los respectivos Proyectos Educativos. Los Decretos mencionados representaron la concreción de las propuestas de la Dirección General de Promoción Educativa encaminadas al inicio de un proceso de normalización de las acciones compensadoras en el ámbito rural. Como conclusión de ese proceso, el presente Decreto tiene como meta dar carácter estable a la red de Colectivos de Escuelas Rurales de forma que, al perder su condición de acción compensadora temporal, pasarán a depender de la Dirección General de Centros. Durante los cursos 1995/96, 96/97, 97/98 y 98/99 se ha desarrollado el Decreto 118/1995, de 11 de mayo, habiéndose procedido a la elección y constitución de los Consejos de Colectivos de Escuelas Rurales, elección de Coordinadores, convocatorias sucesivas de acceso a las plazas de maestros itinerantes por concurso definitivo de puestos singulares, ingreso y justificación de las partidas correspondientes a cada ejercicio conforme a los procedimientos ordinarios de gestión económica de los centros docentes públicos no universitarios, etc.
@@ -310,20 +287,16 @@ Deportes para dictar cuantas disposiciones sean necesarias para el desarrollo de
 
 #### Tercera. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial de Canarias. Dado en Las Palmas de Gran Canaria, a 25 de mayo de 1999. EL PRESIDENTE DEL GOBIERNO, Manuel Hermoso Rojas. EL CONSEJERO DE EDUCACIÓN, CULTURA Y DEPORTES, José Mendoza Cabrera. © Gobierno de Canarias
 
-• Aviso Legal
-• Sugerencias y Reclamaciones
-
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: `norm-es-c-1978`
+### Relaciones Directas
 - **Desarrolla**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Desarrolla**: [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
-- **Modifica**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md) (Art. 32)
-- **Modifica**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 32)
+- **Modifica**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- **Modifica**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
 - **Fundamentado en**: [**BOE-A-1984-17387**](../../../estatal/01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
@@ -332,6 +305,8 @@ Deportes para dictar cuantas disposiciones sean necesarias para el desarrollo de
 - **Fundamento de**: [**Resolucion BOC 95**](../04_organizacion_escolar_y_funcionamiento/R2_12_2025_convoca_procedimiento_seleccion_directores_directoras_centros.md)
 - **Fundamento de**: [**Resolucion BOC 24**](./R13_3_2015_dictan_instrucciones_oferta_educativa_recursos_escuelas.md)
 - **Fundamento de**: [**Resolucion BOC 23**](./R10_6_2021_universidades_deportes_establece_composicion_comision_seguimiento.md)
-- **Fundamento de**: [**Resolucion BOC 91**](../04_organizacion_escolar_y_funcionamiento/R20_6_2024_resoluci_n_junio.md)
+- **Fundamento de**: [**Resolucion BOC 91**](../04_organizacion_escolar_y_funcionamiento/R20_6_2024_convoca_proceso_aprueba_calendario_renovacion_consejos_colectivos_escuelas_rurales.md)
 - **Fundamento de**: [**Resolucion BOC 139**](../08_personal_docente/R24_2_2026_dictan_instrucciones_regulacion_periodo_vacacional_regimen.md)
-- **Cita a**: `norm-es-c-1978` desde *(Capítulo II. De los órganos de gobierno de los colectivos de escuelas rurales., Art. 18)*
+- **Fundamentos derecho**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**BOE-A-1984-17387**](../../../estatal/01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
+

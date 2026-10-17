@@ -44,12 +44,6 @@ relaciones:
     articulos_destino:
     - Art. 22
     - Art. 84
-  - norma_id: norm-can-res-boc-2024-230-25
-    articulos_destino:
-    - Art. 20
-  - norma_id: norm-es-rd-659-2023
-    articulos_destino:
-    - Art. 20
   - norma_id: norm-es-lo-2-2006
   cita:
   - norma_id: norm-can-d-84-2024
@@ -73,7 +67,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-can-d-84-2024
   - norma_id: norm-can-lo-1-2018
   - norma_id: norm-can-res-boc-2024-230-25
@@ -92,26 +85,25 @@ fundamentos_derecho:
 - norma_id: norm-can-res-boc-2024-230-25
 - norma_id: norm-can-res-boc-2025-118-46
 - norma_id: norm-can-res-134
-- norma_id: norm-mad-r26-11-2025-instrucciones-admision-alumnos-centros-sostenidos-madrid
 - norma_id: norm-es-lo-3-2022
 - norma_id: norm-es-rd-659-2023
 ---
-# [Resolución de 26 de noviembre de 2025](../../madrid/05_alumnado_y_servicios_escolares/R26_11_2025_instrucciones_admision_alumnos_centros_sostenidos_madrid.md), de la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial,por la que se dictan instrucciones para la implantación y desarrollo de la oferta de dobles titulaciones de formación profesional (Grados D) en la Comunidad Autónoma de Canarias, a partir del curso escolar 2026/2027 (BOC n.º 250, de 18 de diciembre)
+# Resolución de 26 de noviembre de 2025, de la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial,por la que se dictan instrucciones para la implantación y desarrollo de la oferta de dobles titulaciones de formación profesional (Grados D) en la Comunidad Autónoma de Canarias, a partir del curso escolar 2026/2027 (BOC n.º 250, de 18 de diciembre)
 
 ## Preámbulo
 
-Consejería de Educación, Formación Profesional, Actividad Física y Deportes [Resolución de 26 de noviembre de 2025](../../madrid/05_alumnado_y_servicios_escolares/R26_11_2025_instrucciones_admision_alumnos_centros_sostenidos_madrid.md), por la que se dictan instrucciones para la implantación y desarrollo de la oferta de dobles titulaciones de formación profesional (Grados D) en la Comunidad Autónoma de Canarias, a partir del curso escolar 2026/2027. La [Ley Orgánica 3/2022](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de ordenación e integración de la Formación Profesional, en el artículo 42.2 dispone que podrán realizarse ofertas de dobles titulaciones del Catálogo Nacional de Ofertas de Formación Profesional, siempre que se respete la duración, los módulos profesionales y el porcentaje de optatividad de cada uno de los ciclos formativos. Asimismo, el artículo 84 l [Real.
+Consejería de Educación, Formación Profesional, Actividad Física y Deportes Resolución de 26 de noviembre de 2025, por la que se dictan instrucciones para la implantación y desarrollo de la oferta de dobles titulaciones de formación profesional (Grados D) en la Comunidad Autónoma de Canarias, a partir del curso escolar 2026/2027. La [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de ordenación e integración de la Formación Profesional, en el artículo 42.2 dispone que podrán realizarse ofertas de dobles titulaciones del Catálogo Nacional de Ofertas de Formación Profesional, siempre que se respete la duración, los módulos profesionales y el porcentaje de optatividad de cada uno de los ciclos formativos. Asimismo, el artículo 84 l Real.
 
-Decreto 659/2023](R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, establece la posibilidad de que las administraciones competentes, de oficio o previa solicitud de los centros del Sistema de Formación Profesional, integren dos titulaciones del mismo nivel del Catálogo Nacional de Ofertas de Formación Profesional, bajo la denominación de "Doble titulación de formación profesional". Visto el expediente tramitado en la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial relativo a la necesidad de dictar instrucciones para la organización de la oferta de dobles títulos de ciclos formativos de formación profesional en centros educativos de la Comunidad Autónoma de Canarias, y teniendo en cuenta los siguientes ANTECEDENTES DE HECHO
+Decreto 659/2023, de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, establece la posibilidad de que las administraciones competentes, de oficio o previa solicitud de los centros del Sistema de Formación Profesional, integren dos titulaciones del mismo nivel del Catálogo Nacional de Ofertas de Formación Profesional, bajo la denominación de "Doble titulación de formación profesional". Visto el expediente tramitado en la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial relativo a la necesidad de dictar instrucciones para la organización de la oferta de dobles títulos de ciclos formativos de formación profesional en centros educativos de la Comunidad Autónoma de Canarias, y teniendo en cuenta los siguientes ANTECEDENTES DE HECHO
 Primero.- El Sistema de Formación Profesional se constituye bajo el amparo de los principios generales de la mejora de la flexibilidad y permeabilidad entre enseñanzas con la finalidad de adquirir las competencias necesarias que garanticen la efectiva empleabilidad del alumnado a través de su cualificación y recualificación con arreglo a itinerarios diversificados.
 Segundo.- En el marco del desarrollo y optimización de la Formación Profesional en la Comunidad Autónoma de Canarias, la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial impulsa la creación de itinerarios formativos que integren dos ciclos formativos de grado medio o grado superior relacionados entre sí. Este modelo de doble titulación, concebido para ser cursado en tres cursos académicos, persigue ofrecer una formación más completa, flexible y alineada con las necesidades del mercado laboral canario, favoreciendo la adquisición de competencias versátiles que permitan una mejor adaptación a la demanda del sector productivo. FUNDAMENTOS DE DERECHO
 Primero.- El artículo 133.3 de la [Ley Orgánica 1/2018](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md), de 5 de noviembre, de reforma del Estatuto de Autonomía de Canarias, indica que le corresponde a la Comunidad Autónoma de Canarias la competencia de desarrollo legislativo y de ejecución, entre otras, de la
 
 ordenación de las enseñanza y la actividad docente y educativa, así como el establecimiento de los correspondientes planes de estudio, incluida la ordenación curricular.
-Segundo.- El artículo 22.4.d) del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, indica que las administraciones, en el marco de la programación de su oferta según los Grados, podrán establecer dobles titulaciones de Grado D, que incluyan en una única secuencia formativa dos ciclos formativos, ambos de grado medio o de grado superior. En estos casos, deberán respetarse los módulos profesionales de ambos ciclos formativos y la duración de cada uno de ellos, de acuerdo con el currículo establecido a nivel autonómico. La optatividad en estos itinerarios, así como los módulos asociados a las habilidades y capacidades transversales serán los prescriptivos para una única oferta.
-Tercero.- El artículo 84 l [Real.
+Segundo.- El artículo 22.4.d) del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, indica que las administraciones, en el marco de la programación de su oferta según los Grados, podrán establecer dobles titulaciones de Grado D, que incluyan en una única secuencia formativa dos ciclos formativos, ambos de grado medio o de grado superior. En estos casos, deberán respetarse los módulos profesionales de ambos ciclos formativos y la duración de cada uno de ellos, de acuerdo con el currículo establecido a nivel autonómico. La optatividad en estos itinerarios, así como los módulos asociados a las habilidades y capacidades transversales serán los prescriptivos para una única oferta.
+Tercero.- El artículo 84 l Real.
 
-Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, indica lo siguiente:
+Decreto 659/2023, de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, indica lo siguiente:
 
 1. Las administraciones competentes podrán, de oficio o previa solicitud de los centros del Sistema de Formación Profesional, desarrollar o autorizar ofertas de Grado D que integren dos titulaciones del mismo nivel del Catálogo Nacional de Ofertas de Formación Profesional, bajo la denominación de "Doble titulación de formación profesional". En este caso, las administraciones competentes diseñarán el currículo resultante de dicha integración, que podrá tener una duración de tres cursos académicos, manteniendo, en todo caso:
 a) La parte troncal obligatoria de los dos ciclos formativos integrada por:
@@ -122,12 +114,12 @@ b) La parte de optatividad equivalente a la de un ciclo formativo, compuesta de,
 2. Asimismo, las administraciones competentes podrán, de oficio o previa solicitud de los centros, realizar ofertas de Grado D que integren los currículos español y de un segundo
 
 país, bajo la denominación "Doble titulación internacional de formación profesional", una vez que esté reconocida a nivel estatal por los gobiernos concernidos. En este caso, el currículo a impartir responderá al de carácter básico definido por ambos países para este tipo de oferta.
-Cuarto.- Los Reales Decretos 499/2024 y 500/2024, de 21 de mayo, establecen los cambios de ordenación necesarios en los ciclos formativos de grado medio y superior, para permitir su oferta en el marco de la nueva estructura establecida por el [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional.
+Cuarto.- Los Reales Decretos 499/2024 y 500/2024, de 21 de mayo, establecen los cambios de ordenación necesarios en los ciclos formativos de grado medio y superior, para permitir su oferta en el marco de la nueva estructura establecida por el [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional.
 Quinto.- La Resolución de la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial, de 30 de octubre de 2024, por la que se dictan instrucciones y orientaciones para la implantación y desarrollo de los grados de formación D y E, a partir del curso escolar 2024/2025, y se establece la distribución horaria y modular de los currículos, en el ámbito de la Comunidad Autónoma de Canarias.
-Sexto.- La Resolución de la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial, de 5 de noviembre de 2024, por la que se dictan instrucciones y orientaciones para la formación dual en empresas u organismos equiparados en los Certificados Profesionales (Grado C), los Ciclos Formativos de Grado Básico, Medio y Superior (Grados D, niveles 1, 2 y 3) y Cursos de Especialización (Grado E, niveles 2 y 3), en aplicación del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, en los centros docentes no universitarios de la Comunidad Autónoma de Canarias.
+Sexto.- La Resolución de la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial, de 5 de noviembre de 2024, por la que se dictan instrucciones y orientaciones para la formación dual en empresas u organismos equiparados en los Certificados Profesionales (Grado C), los Ciclos Formativos de Grado Básico, Medio y Superior (Grados D, niveles 1, 2 y 3) y Cursos de Especialización (Grado E, niveles 2 y 3), en aplicación del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, en los centros docentes no universitarios de la Comunidad Autónoma de Canarias.
 Séptimo.- La Resolución de la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial, de 9 de junio de 2025, por la que se dictan instrucciones respecto al proceso de evaluación en los Ciclos Formativos (Grados C y D) y Cursos de Especialización (Grado E) del sistema de formación profesional que se imparten en la Comunidad Autónoma de Canarias a partir del curso escolar 2024/2025. Octavo.- La Resolución de la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial, de 18 de julio de 2025, por la que se dictan instrucciones para la implantación y desarrollo del Proyecto intermodular en los Grados de Formación D, ciclos formativos de grado básico, ciclos formativos de grado medio y ciclos formativos de grado superior, a partir del curso escolar 2025/2026. Noveno.- La Resolución de la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial, de 19 de noviembre de 2025, por la que se dictan instrucciones para la organización de la formación en empresa u organismo equiparado en régimen intensivo en los Certificados Profesionales (Grados C, niveles 2 y 3), Ciclos Formativos de Grado Medio y Superior (Grados D, niveles 2 y 3) y Cursos de Especialización (Grados E, niveles 2 y 3), que se impartan en la ámbito de Comunidad Autónoma de Canarias a partir del curso escolar 2025/2026. Por todo lo expuesto, de conformidad con lo establecido en el artículo 20 l.
 
-Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, aprobado mediante [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md), de 10 de junio, por el que se asignan competencias generales y específicas a la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial,
+Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, aprobado mediante [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md), de 10 de junio, por el que se asignan competencias generales y específicas a la Dirección General de Formación Profesional y Enseñanzas de Régimen Especial,
 
 RESUELVO:
 Primero.- Dictar instrucciones específicas para la implantación y desarrollo de ofertas formativas de Grado D que integran dobles titulaciones, a partir del curso escolar 2026/2027, en los términos que figuran en el Anexo I de la presente Resolución, y el establecimiento de la distribución horaria y modular de los correspondientes currículos, en el ámbito de gestión de la Comunidad Autónoma de Canarias, conforme a lo dispuesto en los Anexos II y III.
@@ -139,7 +131,7 @@ Cuarto.- Ordenar la publicación de la presente Resolución en el Boletín Ofici
 
 INSTRUCCIONES PARA LA IMPLANTACIÓN Y DESARROLLO DE LA OFERTA DE DOBLES TITULACIONES DE FORMACIÓN PROFESIONAL DE CICLOS FORMATIVOS DE GRADO MEDIO Y SUPERIOR (GRADOS D), A PARTIR DEL CURSO 2026/2027. #### Primera. Objeto y ámbito de aplicación.
 
-1. Las presentes instrucciones tienen por objeto regular la implantación y el desarrollo de la oferta de "Doble titulación de formación profesional", de conformidad con lo previsto en los artículos 22 y 84 del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se establece la ordenación del Sistema de Formación Profesional.
+1. Las presentes instrucciones tienen por objeto regular la implantación y el desarrollo de la oferta de "Doble titulación de formación profesional", de conformidad con lo previsto en los artículos 22 y 84 del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se establece la ordenación del Sistema de Formación Profesional.
 
 2. La oferta de doble titulación de Grado D integra dos titulaciones del mismo nivel del Catálogo Nacional de Ofertas de Formación Profesional bajo la denominación de "Doble titulación de formación profesional".
 
@@ -178,7 +170,7 @@ b) Dos sesiones de evaluación parciales.
 c) Una sesión de evaluación final de ciclo.
 d) Sesión de evaluación final de ciclo extraordinaria.
 
-3. Sesiones de evaluación de primer curso. Se realizará conforme a lo establecido en los apartados 1.3 y 2 de la instrucción tercera del Anexo II de la [Resolución de 9 de junio de 2025](R9_6_2025_dictan_instrucciones_respecto_proceso_evaluacion_ciclos.md), anteriormente citada.
+3. Sesiones de evaluación de primer curso. Se realizará conforme a lo establecido en los apartados 1.3 y 2 de la instrucción tercera del Anexo II de la [Resolución de 9 de junio de 2025](./R9_6_2025_dictan_instrucciones_respecto_proceso_evaluacion_ciclos.md), anteriormente citada.
 
 4. Sesiones de evaluación de segundo curso.
 a) **Sesión de evaluación inicial.** Al comienzo del curso académico, el equipo docente realizará una sesión de evaluación inicial en la que la tutora o el tutor informará al equipo docente sobre la composición del grupo y de todas aquellas circunstancias específicas académicas, personales y sociales que incidan en el proceso de aprendizaje del alumnado. La evaluación inicial en ningún caso conllevará calificación para el alumnado.
@@ -319,7 +311,7 @@ en el artículo 19 de la Orden de 20 de octubre de 2000, y su posterior modifica
 
 1. La superación del módulo de Itinerario personal para la empleabilidad I dará derecho a solicitar la certificación para el desempeño de las funciones de nivel básico en materia de prevención de riesgos laborales, atendiendo a lo dispuesto en los reales decretos que así lo especifiquen y conforme a lo dispuesto en el siguiente apartado.
 
-2. El certificado que acredita la formación de nivel básico en materia prevención de riesgos laborales será expedido por la secretaría del centro docente en el que el alumno/a se encuentre matriculado/a, con el visto bueno de la persona titular de la dirección. En los centros de titularidad privada, este será visado por la persona titular de la dirección del centro público al que esté adscrito. El certificado se emitirá, previa solicitud de la persona interesada, una vez superado el ciclo formativo, conforme al modelo que figura en el Anexo VIII de la [Resolución de 30 de octubre de 2024](R30_10_2024_dictan_instrucciones_orientaciones_implantacion_desarrollo_grados.md), por la que se dictan instrucciones y orientaciones para la implantación y desarrollo de los grados de formación D y E, a partir del curso escolar 2024/2025, y se establece la distribución horaria y modular de los currículos, en el ámbito de la Comunidad Autónoma de Canarias.
+2. El certificado que acredita la formación de nivel básico en materia prevención de riesgos laborales será expedido por la secretaría del centro docente en el que el alumno/a se encuentre matriculado/a, con el visto bueno de la persona titular de la dirección. En los centros de titularidad privada, este será visado por la persona titular de la dirección del centro público al que esté adscrito. El certificado se emitirá, previa solicitud de la persona interesada, una vez superado el ciclo formativo, conforme al modelo que figura en el Anexo VIII de la [Resolución de 30 de octubre de 2024](./R30_10_2024_dictan_instrucciones_orientaciones_implantacion_desarrollo_grados.md), por la que se dictan instrucciones y orientaciones para la implantación y desarrollo de los grados de formación D y E, a partir del curso escolar 2024/2025, y se establece la distribución horaria y modular de los currículos, en el ámbito de la Comunidad Autónoma de Canarias.
 
 #### Decimoquinta. Implantación de la doble titulación de formación profesional en una única secuencia formativa.
 
@@ -327,11 +319,11 @@ en el artículo 19 de la Orden de 20 de octubre de 2000, y su posterior modifica
 
 2. La Dirección General de Formación Profesional y Enseñanzas de Régimen Especial establecerá los criterios y procedimientos para la autorización y desarrollo de estas enseñanzas, de conformidad con lo dispuesto en la presente Resolución. Decimosexta.- Admisión.
 
-1. Para los ciclos formativos de grado medio, el proceso de admisión se regirá por lo establecido en el artículo 111 l [Real.
+1. Para los ciclos formativos de grado medio, el proceso de admisión se regirá por lo establecido en el artículo 111 l Real.
 
-Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, y las instrucciones que dicte la DGFPERE en el ámbito de la Comunidad Autónoma de Canarias.
+Decreto 659/2023, de 18 de julio, y las instrucciones que dicte la DGFPERE en el ámbito de la Comunidad Autónoma de Canarias.
 
-2. Para los ciclos formativos de grado superior, el proceso de admisión se regirá por lo establecido en el artículo 115 l [Real.
+2. Para los ciclos formativos de grado superior, el proceso de admisión se regirá por lo establecido en el artículo 115 l Real.
 
 ## Anexo II
 
@@ -393,46 +385,45 @@ FAMILIA PROFESIONAL: SANIDAD GRADO: SUPERIOR CICLO FORMATIVO: LABORATORIO CLÍNI
 
 ### Relaciones Directas
 
-- **Desarrolla**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
-- **Fundamentado en**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
-- **Fundamentado en**: [**Resolucion BOC 44**](./R30_10_2024_dictan_instrucciones_orientaciones_implantacion_desarrollo_grados.md)
-- **Fundamentado en**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
-- **Fundamentado en**: [**Resolucion BOC 46**](./R9_6_2025_dictan_instrucciones_respecto_proceso_evaluacion_ciclos.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Desarrolla**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**
+- **Desarrolla**: **RD659_2023 Ordenacion General de la Formacion Profesional**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **LO1_2018 Estatuto de Autonomia de Canarias**
+- **Fundamentado en**: **Resolucion BOC 134**
+- **Fundamentado en**: **Resolucion BOC 44**
+- **Fundamentado en**: **Resolucion BOC 25**
+- **Fundamentado en**: **Resolucion BOC 46**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
-- [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
-- [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
-- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
-- [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- [**Resolucion BOC 44**](./R30_10_2024_dictan_instrucciones_orientaciones_implantacion_desarrollo_grados.md)
-- [**Resolucion BOC 46**](./R9_6_2025_dictan_instrucciones_respecto_proceso_evaluacion_ciclos.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **LO1_2018 Estatuto de Autonomia de Canarias**
+- **Resolucion BOC 25**
+- **Resolucion BOC 134**
+- **LO3_2022 Ley de Ordenacion e Integracion de la FP**
+- **RD659_2023 Ordenacion General de la Formacion Profesional**
+- **Resolucion BOC 44**
+- **Resolucion BOC 46**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md) (Art. 42, Art. 84)
-- **Desarrolla**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md) (Art. 42, Art. 84)
-- **Desarrolla**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md) (Art. 133)
-- **Desarrolla**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 22, Art. 84)
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 22, Art. 84)
-- **Desarrolla**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 20)
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 20)
+### Relaciones Directas
+- **Desarrolla**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
+- **Desarrolla**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- **Desarrolla**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- **Desarrolla**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
 - **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 22, Art. 84)
-- **Fundamentado en**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 22, Art. 84)
+- **Cita**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Fundamentado en**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- **Fundamentado en**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
 - **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - **Fundamentado en**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
@@ -441,4 +432,25 @@ FAMILIA PROFESIONAL: SANIDAD GRADO: SUPERIOR CICLO FORMATIVO: LABORATORIO CLÍNI
 - **Fundamentado en**: [**Resolucion BOC 46**](./R9_6_2025_dictan_instrucciones_respecto_proceso_evaluacion_ciclos.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Cita a**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Articulos**: [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- **Articulos**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- **Articulos**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
+- **Articulos**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- **Articulos**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- **Articulos**: [**Resolucion BOC 44**](./R30_10_2024_dictan_instrucciones_orientaciones_implantacion_desarrollo_grados.md)
+- **Articulos**: [**Resolucion BOC 46**](./R9_6_2025_dictan_instrucciones_respecto_proceso_evaluacion_ciclos.md)
+
+### Fundamentos de Derecho
+- [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- [**Resolucion BOC 53**](./R19_11_2025_dictan_instrucciones_organizacion_aplicacion_curso.md)
+- [**Resolucion BOC 30**](./R2_5_2025_resoluci_n_mayo_direcci_n_general.md)
+- [**Resolucion BOC 44**](./R30_10_2024_dictan_instrucciones_orientaciones_implantacion_desarrollo_grados.md)
+- [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- [**Resolucion BOC 46**](./R9_6_2025_dictan_instrucciones_respecto_proceso_evaluacion_ciclos.md)
+- [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
+- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+

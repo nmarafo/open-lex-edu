@@ -23,8 +23,10 @@ tags:
 - departamento de educación
 - país vasco
 - administración educativa
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-pva-l17-2023
 ---
-
 ## Preámbulo
 
 Decreto 381/2024, de 19 de noviembre, por el que se establece la estructura orgánica y funcional del Departamento de Educación.
@@ -33,7 +35,7 @@ Norma afectada por 11/3/2026 LE0000991476_20260311 D 19/2026 de 24 Feb. CA País
 
 El Decreto 18/2024, de 23 de junio , del Lehendakari, de creación, supresión y modificación de los Departamentos de la Administración General de la Comunidad Autónoma del País Vasco y de determinación de funciones y áreas de actuación de los mismos, ha modificado la estructura departamental de la Administración de la Comunidad Autónoma y ha llevado a cabo una nueva asignación competencial entre los Departamentos de la misma, todo ello con el propósito de conseguir la máxima eficacia en el cumplimiento de los compromisos que integran el Programa de Gobierno para la presente legislatura.
 
-El pasado 21 de diciembre de 2023, el Parlamento Vasco, aprobó la nueva Ley 17/2023 , de Educación de la Comunidad Autónoma del País Vasco. Una ley de Educación eficaz y con vocación de transformación y permanencia en el Sistema Educativo Vasco, requiere, de un Departamento de Educación con estructuras reforzadas y actualizadas, a fin de dotar al departamento de instrumentos que permitan aplicar medidas de mejora al sistema para avanzar en dicha transformación educativa.
+El pasado 21 de diciembre de 2023, el Parlamento Vasco, aprobó la nueva [Ley 17/2023](./L17_2023_educacion_pais_vasco.md) , de Educación de la Comunidad Autónoma del País Vasco. Una ley de Educación eficaz y con vocación de transformación y permanencia en el Sistema Educativo Vasco, requiere, de un Departamento de Educación con estructuras reforzadas y actualizadas, a fin de dotar al departamento de instrumentos que permitan aplicar medidas de mejora al sistema para avanzar en dicha transformación educativa.
 
 El artículo 12.1 del Decreto 18/2024 asigna al Departamento de Educación las siguientes funciones y áreas de actuación:
 
@@ -155,7 +157,7 @@ Están, asimismo, adscritos al Departamento de Educación, en los términos que 
 
 Instituto para el Aprendizaje del Euskera y de las Lenguas, creado en virtud de lo dispuesto en el
 
-artículo 90 de la Ley 17/2023, de 21 de diciembre
+artículo 90 de la [Ley 17/2023](./L17_2023_educacion_pais_vasco.md), de 21 de diciembre
 
 , de Educación de la Comunidad Autónoma del País Vasco.
 
@@ -179,7 +181,7 @@ Instituto Vasco del Talento en la Formación Profesional (iTlent).
 
 Instituto Vasco de Evaluación, Investigación y Prospectiva de la Educación, según lo dispuesto en el
 
-artículo 83 de la Ley 17/2023, de 21 de diciembre
+artículo 83 de la [Ley 17/2023](./L17_2023_educacion_pais_vasco.md), de 21 de diciembre
 
 , de Educación de la Comunidad Autónoma del País Vasco.
 
@@ -267,7 +269,7 @@ Dependiendo del Consejero o Consejera, Instituto para el aprendizaje del Euskera
 
 Dependiendo orgánicamente del Consejero o Consejera, pero dependiendo funcionalmente de las Viceconsejerías de Políticas Educativas y Viceconsejería de Formación Profesional, la Inspección Educativa, ejercerá las funciones que le atribuye el
 
-artículo 87 de la Ley 17/2023, de 21 de diciembre
+artículo 87 de la [Ley 17/2023](./L17_2023_educacion_pais_vasco.md), de 21 de diciembre
 
 , de Educación de la Comunidad Autónoma del País Vasco, además de las que le atribuya la normativa vigente.
 
@@ -859,7 +861,7 @@ h)
 
 Definir y coordinar, en coordinación con la Viceconsejería de Formación Profesional, las actuaciones de desarrollo de la Ley 10/1998, de 24 de noviembre, básica de normalización del uso del Euskera en el marco del Título IV de la
 
-Ley 17/2023, de 21 de diciembre
+[Ley 17/2023](./L17_2023_educacion_pais_vasco.md), de 21 de diciembre
 
 , de Educación de la Comunidad Autónoma del País Vasco.
 
@@ -1555,7 +1557,7 @@ DISPOSICIÓN ADICIONAL SEGUNDA.– Contratos menores En los contratos que sean n
 
 DISPOSICIÓN ADICIONAL TERCERA.– Encargos a medios propios personificados Los órganos de contratación del Departamento de Educación serán también competentes, en las mismas condiciones, que en lo establecido en los artículos 4, 9.1 y 10.2 de este Decreto para la aprobación de los encargos a medios propios personificados de ejecución de obras y prestación de servicios en los términos previstos en la normativa vigente.
 
-DISPOSICIÓN ADICIONAL CUARTA.– Instituto para el Aprendizaje del Euskera y de las Lenguas 1.– Por medio del artículo 90 de la Ley 17/2023, de 21 de diciembre , de Educación de la Comunidad Autónoma del País Vasco, se ha creado el Instituto para el Aprendizaje del Euskera y de las Lenguas, como órgano con autonomía funcional adscrito al departamento competente en materia de educación. 2.– Por medio de decreto acordado en Consejo de Gobierno a propuesta motivada de la persona titular del departamento competente en materia de Educación, se procederá a la designación de la persona titular del Instituto para el Aprendizaje del Euskera y de las Lenguas, que tendrá encomendada la labor de proceder a la tramitación y liderar el proceso de elaboración del Decreto que determinará la composición y las funciones del Instituto para el Aprendizaje del Euskera y de las Lenguas, que deberá ser aprobado por el Consejo de Gobierno, en el plazo determinado por la Ley 17/2023, de 21 de diciembre , de Educación de la Comunidad Autónoma del País Vasco. 3.– La persona titular del Instituto para el Aprendizaje del Euskera y de las Lenguas que se designe tendrá la consideración de alto cargo en rango de Director o Directora, quedará en la situación de servicios especiales si anteriormente estuviera desempeñando una función pública y estará sometido a la legislación reguladora del código de conducta y de los conflictos de Intereses de los cargos públicos.
+DISPOSICIÓN ADICIONAL CUARTA.– Instituto para el Aprendizaje del Euskera y de las Lenguas 1.– Por medio del artículo 90 de la [Ley 17/2023](./L17_2023_educacion_pais_vasco.md), de 21 de diciembre , de Educación de la Comunidad Autónoma del País Vasco, se ha creado el Instituto para el Aprendizaje del Euskera y de las Lenguas, como órgano con autonomía funcional adscrito al departamento competente en materia de educación. 2.– Por medio de decreto acordado en Consejo de Gobierno a propuesta motivada de la persona titular del departamento competente en materia de Educación, se procederá a la designación de la persona titular del Instituto para el Aprendizaje del Euskera y de las Lenguas, que tendrá encomendada la labor de proceder a la tramitación y liderar el proceso de elaboración del Decreto que determinará la composición y las funciones del Instituto para el Aprendizaje del Euskera y de las Lenguas, que deberá ser aprobado por el Consejo de Gobierno, en el plazo determinado por la [Ley 17/2023](./L17_2023_educacion_pais_vasco.md), de 21 de diciembre , de Educación de la Comunidad Autónoma del País Vasco. 3.– La persona titular del Instituto para el Aprendizaje del Euskera y de las Lenguas que se designe tendrá la consideración de alto cargo en rango de Director o Directora, quedará en la situación de servicios especiales si anteriormente estuviera desempeñando una función pública y estará sometido a la legislación reguladora del código de conducta y de los conflictos de Intereses de los cargos públicos.
 
 DISPOSICIÓN TRANSITORIA PRIMERA.– Expedientes en tramitación Los expedientes que a la entrada en vigor del presente Decreto se encuentren en tramitación serán tramitados y resueltos por los órganos que resulten competentes por razón de la materia.
 
@@ -1566,3 +1568,11 @@ LE0000943279_20250111 Disosición transitoria segunda derogada por la disposi
 DISPOSICIÓN DEROGATORIA.– Decreto de estructura orgánica y funcional Queda derogado parcialmente el Decreto 71/2021, de 23 de febrero , por el que se establece la estructura orgánica y funcional del Departamento de Educación, en todo aquello que afecte a la parte que hace referencia a las áreas y funciones asumidas por el nuevo Departamento de Educación, así como cuantas otras disposiciones reglamentarias se opongan a lo dispuesto en el presente Decreto. Se mantiene vigente el Decreto 71/2021, de 23 de febrero , por el que se establece la estructura orgánica y funcional del Departamento de Educación, en la parte tocante a las áreas y funciones relativas a la extinta Viceconsejería de Universidades y las direcciones dependientes de la misma, hasta el momento de la aprobación del Decreto que regule la estructura y funcionamiento del Departamento de Ciencia, Universidades e Innovación.
 
 DISPOSICIÓN FINAL.– Entrada en vigor El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del País Vasco.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**L 17/2023**](./L17_2023_educacion_pais_vasco.md)
+

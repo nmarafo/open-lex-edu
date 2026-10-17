@@ -26,16 +26,16 @@ tags:
 - listas_interinos
 - madrid
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-l12-1999-creacion-consejo-escolar-comunidad-madrid
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-mad-l2-2010
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 - norma_id: norm-es-2012-5337
 - norma_id: norm-es-rd-276-2007
 - norma_id: norm-es-2007-5478
+relaciones: {}
 ---
 # Decreto 42/2013, de 9 de mayo, del Consejo de Gobierno, por el que se regula el procedimiento de selección de funcionarios interinos docentes de ámbito no universitario en la Comunidad de Madrid
 
@@ -62,7 +62,7 @@ sempeñan los maestros y profesores en el ejercicio de sus funciones y responsab
 Entre estas iniciativas ha ocupado también un lugar destacado la modificación, dentro
 de los límites impuestos por la normativa estatal vigente, de los baremos aplicados en los pro-
 cedimientos de acceso a la función pública docente. En efecto, una vez transcurrido el plazo
-transitorio de implantación de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, deben
+transitorio de implantación de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, deben
 tenerse en cuenta otros criterios en el acceso a la función pública docente distintos de la expe-
 riencia, sin perjuicio de que esta se siga valorando como un mérito más.
 Establecidos estos cambios en el acceso a los Cuerpos de Funcionarios Docentes No
@@ -201,7 +201,7 @@ El baremo a utilizar para la valoración de los méritos enunciados en el aparta
 terior, así como su acreditación, se establecerá en las respectivas convocatorias de los proce-
 sos selectivos realizados de conformidad con lo establecido en el [Real Decreto 276/2007](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md),
 de 23 de febrero, por el que se aprueba el Reglamento de Ingreso, Accesos y Nuevas Espe-
-cialidades en los Cuerpos Docentes a que se refiere la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo,
+cialidades en los Cuerpos Docentes a que se refiere la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo,
 de Educación, y se regula el régimen transitorio de ingreso a que se refiere la disposición
 transitoria decimoséptima de la citada Ley, dentro de los límites de puntuación señalados
 en el presente Decreto.
@@ -317,7 +317,7 @@ a funcionarios docentes de carrera y por el tiempo estrictamente necesario. En t
 nombramiento de funcionarios interinos solo podrá realizarse para cubrir plazas docentes que
 sean de cobertura imprescindible para atender las necesidades educativas de los centros do-
 centes públicos de la Comunidad de Madrid que estén dotadas presupuestariamente, y siem-
-pre que, en su caso, concurran los requisitos establecidos por el Real Decreto-[Ley 14/2012](../../../estatal/08_personal_docente/RD14_2012_real_decreto_ley_medidas_urgentes_racionalizacion.md),
+pre que, en su caso, concurran los requisitos establecidos por el Real Decreto-Ley 14/2012,
 de 20 de abril, de Medidas Urgentes de Racionalización del Gasto Público en el Ámbito
 Educativo.
 2.
@@ -496,3 +496,19 @@ LUCÍA FIGAR DE LACALLE
 El Presidente,
 IGNACIO GONZÁLEZ GONZÁLEZ
 (03/15.359/13)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**Ley De Creacion Del Consejo Escolar De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L12_1999_creacion_consejo_escolar_comunidad_madrid.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [Ley 2/2010, de 15 de junio, de Autoridad del Profesor de la Comunidad de Madrid](../01_marco_normativo_general_y_organico/L2_2010_autoridad_profesor_comunidad_madrid.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**BOE-A-2012-5337**](../../../estatal/08_personal_docente/RD14_2012_real_decreto_ley_medidas_urgentes_racionalizacion.md)
+- [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- [**BOE-A-2007-5478**](../../../estatal/08_personal_docente/RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
+

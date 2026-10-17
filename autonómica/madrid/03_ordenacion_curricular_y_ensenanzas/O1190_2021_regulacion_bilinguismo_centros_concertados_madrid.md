@@ -34,10 +34,9 @@ relaciones:
   desarrolla:
   - norma_id: norm-es-lo-2-2006
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-d17-2008-desarrollo-ensenanzas-educacion-infantil-madrid
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
@@ -52,7 +51,7 @@ Consejería de Educación y Juventud
 ORDEN 1190/2021, de 29 de abril, de la Consejería de Educación y Juventud,
 por la que se regula la medida de permanencia de un año más en el primer ciclo
 de la Etapa de Educación Infantil en la Comunidad de Madrid.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, en la redacción dada por la Ley
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en la redacción dada por la Ley
 Orgánica 3/2020, de 29 de diciembre, dispone en su artículo 12 que la Educación Infantil
 constituye la etapa educativa con identidad propia que atiende a niñas y niños desde el na-
 cimiento hasta los seis años de edad, de carácter voluntario y con la finalidad de contribuir
@@ -136,13 +135,13 @@ laComunidaddeMadridlasenseñanzasdelaEducaciónInfantilyelartículo41delaLey1/19
 de 13 de diciembre, de Gobierno y Administración de la Comunidad de Madrid,
 DISPONGO:
 
-#### Artículo . #### Artículo . #### Artículo 1
+#### Artículo 1
 
 Objeto y ámbito de aplicación
 1.
 La presente orden tiene por objeto regular la medida de permanencia de un año
 más en el primer ciclo de la etapa de Educación Infantil, que se extiende de los cero a los
-tres años de edad, de acuerdo con el artículo 14.1 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+tres años de edad, de acuerdo con el artículo 14.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 2.
 Se define la medida de permanencia de un año más en el primer ciclo de la etapa
 de Educación Infantil, a los efectos de esta orden, como el período de escolarización que
@@ -232,7 +231,7 @@ La solicitud de permanencia de un año más en el primer ciclo de la etapa de Ed
 cación Infantil se realizará por parte de los padres, madres o tutores legales del alumno o
 alumna, según el modelo que se incluye como Anexo I de esta orden, de conformidad con el
 
-#### Artículo 16. 4 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común
+#### Artículo 16. 4 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común
 
 de las Administraciones Públicas, y se dirigirá al titular de la Dirección de Área Territorial
 en la que se ubique el centro en el que se prevea la aplicación de esta medida excepcional.
@@ -541,7 +540,7 @@ Tramitación admisión de alumnos en centros públicos para cursar enseñanzas e
 3. ¿Cuál es la legitimación en la cual se basa la licitud del tratamiento?
 Base Jurídica: Apartado 6.1 e), del RGPD. El tratamiento es necesario para el cumplimiento de una misión realizada en interés
 público o en el ejercicio de poderes públicos.
-Legitimación: La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación. Orden 1190/2021, de la Consejería de Educación y Juventud
+Legitimación: La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. Orden 1190/2021, de la Consejería de Educación y Juventud
 por la que se regula la medida de permanencia de un año más en el primer ciclo de la etapa de Educación Infantil en la Comunidad
 de Madrid.
 RGPD 6.1 e) el tratamiento es necesario para el cumplimiento de una misión realizada en interés público o en el ejercicio de
@@ -855,7 +854,7 @@ Tramitación admisión de alumnos en centros públicos para cursar enseñanzas e
 3. ¿Cuál es la legitimación en la cual se basa la licitud del tratamiento?
 Base Jurídica: Apartado 6.1 e), del RGPD. El tratamiento es necesario para el cumplimiento de una misión realizada en interés
 público o en el ejercicio de poderes públicos.
-Legitimación: La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación. Orden 1190/2021 de la Consejería de Educación y Juventud
+Legitimación: La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. Orden 1190/2021 de la Consejería de Educación y Juventud
 por la que se regula la medida de permanencia de un año más en el primer ciclo de la etapa de Educación Infantil en la Comunidad
 de Madrid.
 RGPD 6.1 e) el tratamiento es necesario para el cumplimiento de una misión realizada en interés público o en el ejercicio de
@@ -933,3 +932,22 @@ Vº. Bº. del Director/a del EAT Profesional del EAT
 Fdo.: ___________________ Fdo.: ____________________
 
 (03/15.942/21)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Fundamentado en**: [**D29_2013 Libertad Eleccion Centro Escolar Madrid**](../05_alumnado_y_servicios_escolares/D29_2013_libertad_eleccion_centro_escolar_madrid.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**Desarrollo De Las Ensenanzas De La Educacion Infantil En Madrid**](./D17_2008_desarrollo_ensenanzas_educacion_infantil_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

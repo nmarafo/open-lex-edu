@@ -25,20 +25,20 @@ tags:
 - evaluacion-docente
 relaciones:
   fundamentado_en:
-  - norm-es-rd-276-2007
-  - norm-es-lo-2-2006
-  - norm-es-rdl-5-2015
+  - norma_id: norm-es-rd-276-2007
+  - norma_id: norm-es-lo-2-2006
+  - norma_id: norm-es-rdl-5-2015
 fuente_pdf_oficial: https://www.bocm.es/boletin/CM_Orden_BOCM/2026/08/05/BOCM-20260805-6.PDF
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-d248-2023
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 - norma_id: norm-es-rd-276-2007
 - norma_id: norm-es-2007-5478
+- norma_id: norm-mad-o2453-2018
 ---
 # Resolución de 27 de julio de 2026, de la Dirección General de Recursos Humanos, por la que se regula la fase de prácticas de los aspirantes seleccionados en los procedimientos selectivos para ingreso en el Cuerpo de Maestros (BOCM n.º 186, de 5 de agosto de 2026).
 
@@ -53,7 +53,7 @@ manos, por la que se regula la fase de prácticas de los aspirantes seleccionado
 en el proceso selectivo para ingreso en el cuerpo de Maestros, convocado por
 Resolución de 2 de febrero de 2026.
 El Reglamento de ingreso y adquisición de nuevas especialidades en los cuerpos de
-funcionarios docentes a los que se refiere la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Edu-
+funcionarios docentes a los que se refiere la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Edu-
 cación, aprobado por el [Real Decreto 276/2007](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md), de 23 de febrero, regula en los artículos 30
 y 31 la fase de prácticas del personal que resulte seleccionado en los diferentes procedi-
 mientos selectivos.
@@ -343,7 +343,7 @@ Este informe se entregará al director del centro para su remisión por éste al
 diente Servicio de Inspección Educativa para su entrega al inspector de educación al que se
 hace alusión en el resuelve séptimo de esta resolución.
 5.4. Reconocimiento de la actuación tutorial.
-La labor tutorial será reconocida según lo establecido en la Orden 2453/2018, de 25 de ju-
+La labor tutorial será reconocida según lo establecido en la [Orden 2453/2018](./O2453_2018_organizacion_reconocimiento_certificacion_formacion_permanente_profesorado_madrid.md), de 25 de ju-
 lio, de la Consejería de Educación e Investigación, que regula la formación permanente, la de-
 dicación y la innovación del personal docente no universitario de la Comunidad de Madrid.
 Sexto
@@ -516,7 +516,7 @@ nado, quedarán eximidos de la evaluación de las mismas, permaneciendo en esta 
 hasta la aprobación del expediente del procedimiento selectivo y su posterior nombramien-
 to como funcionarios de carrera, de conformidad con lo dispuesto en el artículo 29 del Re-
 glamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docen-
-tes a que se refiere la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, y se regula el
+tes a que se refiere la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y se regula el
 régimen transitorio de ingreso a que se refiere la disposición transitoria decimoséptima de
 la citada ley, aprobado por [Real Decreto 276/2007](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md), de 23 de febrero.
 Asimismo, los aspirantes que, habiendo superado las fases de oposición y concurso,
@@ -906,3 +906,24 @@ Valoración Final que se traslada a la Comisión de Coordinación.
 En …………………….……………, a ………… de ………………………… de 202…. 
 Firmas de los miembros de la comisión de evaluación 
 (03/12.617/26)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D248_2023 Estructura Organica Consejeria Educacion Ciencia Universidades Madrid**](../01_marco_normativo_general_y_organico/D248_2023_estructura_organica_consejeria_educacion_ciencia_universidades_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- [**BOE-A-2007-5478**](../../../estatal/08_personal_docente/RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
+- [**O2453_2018 Organizacion Reconocimiento y Certificacion de Formacion Permanente Docente Madrid**](./O2453_2018_organizacion_reconocimiento_certificacion_formacion_permanente_profesorado_madrid.md)
+

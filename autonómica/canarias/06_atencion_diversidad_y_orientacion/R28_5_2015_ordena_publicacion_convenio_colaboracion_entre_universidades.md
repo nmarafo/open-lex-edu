@@ -68,7 +68,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-can-l-14-1990
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-1999-23750
@@ -80,9 +79,8 @@ fuente_pdf_oficial: https://sede.gobiernodecanarias.org/boc/boc-a-2015-111-2756.
 fuente_juriscan: http://www.gobcan.es/juriscan/ficha.jsp?id=72882
 fundamentos_derecho:
 - norma_id: norm-can-l-14-1990
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-can-d-104-2010
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-can-d-104-2010
 - norma_id: norm-es-1999-23750
 - norma_id: norm-es-2008-979
 - norma_id: norm-es-2016-3229
@@ -97,7 +95,7 @@ Ordenar la publicación en el Boletín Oficial de Canarias del Convenio de Colab
 ## Anexo
 
 CONVENIO DE COLABORACIÓN ENTRE LA CONSEJERÍA DE EDUCACIÓN, UNIVERSIDADES Y SOSTENIBILIDAD Y LA ASOCIACIÓN DE PADRES DE ALUMNOS CON DISCAPACIDAD EN AULAS ENCLAVE DE LA PROVINCIA DE LAS PALMAS (APAELP) PARA LA ATENCIÓN EDUCATIVA DEL ALUMNADO NO UNIVERSITARIO CON NECESIDADES ESPECÍFICAS DE APOYO EDUCATIVO ESCOLARIZADOS EN AULAS ENCLAVE. En Santa Cruz de Tenerife, a 24 de abril de 2015. REUNIDOS De una parte, D. José Miguel Pérez García, Consejero de Educación, Universidades y Sostenibilidad del Gobierno de Canarias, en nombre y representación de la Administración Pública de la Comunidad Autónoma de Canarias, en virtud de las facultades conferidas en el artículo 29 , apartado 1, letra k), de la [Ley 14/1990](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md), de 26 de julio, de Régimen Jurídico de las Administraciones Públicas de Canarias (BOC nº 96, de 1.8.90), y en el artículo 5, apartado 1, letra a) del Reglamento Orgánico de la Consejería de Educación, Cultura y Deportes (en la actualidad, Consejería de Educación, Universidades y Sostenibilidad), aprobado por el Decreto 113/2006, de 26 de julio, y en relación con el Decreto 88/2011, de 8 de julio, del Presidente (BOC nº 135, de 11 de julio), relativo a su nombramiento. De la otra, la Sra. Dña. María del Carmen Laucirica Gabriel, con D.N.I. 51698615-C, actuando en calidad de Presidenta de la Asociación de Padres de Alumnos con Discapacidad en Aulas Enclave de la Provincia de Las Palmas (APAELP), según acuerdo adoptado por la Asamblea General de la asociación celebrada el 10 de noviembre de 2012, que figura inscrita en el Registro de Entidades Colaboradoras en la prestación de servicios sociales, en el libro de entidades acreditadas de la Oficina de Información y Asesoramiento del Voluntariado con el nº 35/005/2014. Ambas partes se reconocen mutua y recíprocamente capacidad legal para obligarse en la formalización del presente Convenio de Colaboración y, en su virtud, EXPONEN
-Primero.- La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la mejora de la calidad educativa, entre los principios que la inspiran se encuentra el de "la equidad, que garantice la igualdad de oportunidades, la inclusión educativa y la no discriminación y actúe como elemento compensador de las desigualdades personales, culturales, económicas y sociales, con especial atención a las que se deriven de discapacidad". Entre sus fines cabe señalar el que hace referencia a la necesidad del "pleno desarrollo de la personalidad y de las capacidades de los alumnos y alumnas" y el que se refiere a la "educación en el respeto de los derechos y libertades fundamentales, en la igualdad de derechos y oportunidades entre hombres y mujeres y en la igualdad de trato y no discriminación de las personas con discapacidad".
+Primero.- La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por la Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa, entre los principios que la inspiran se encuentra el de "la equidad, que garantice la igualdad de oportunidades, la inclusión educativa y la no discriminación y actúe como elemento compensador de las desigualdades personales, culturales, económicas y sociales, con especial atención a las que se deriven de discapacidad". Entre sus fines cabe señalar el que hace referencia a la necesidad del "pleno desarrollo de la personalidad y de las capacidades de los alumnos y alumnas" y el que se refiere a la "educación en el respeto de los derechos y libertades fundamentales, en la igualdad de derechos y oportunidades entre hombres y mujeres y en la igualdad de trato y no discriminación de las personas con discapacidad".
 Segundo.- El Gobierno de Canarias a través del [Decreto 104/2010](./D104_2010_regula_atencion_diversidad_alumnado_ensenanza_no_universitaria.md), de 29 de julio, regula en el ámbito de la Comunidad Autónoma de Canarias la atención a la diversidad y, espe
 
 cialmente, la atención educativa al alumnado que presente necesidades específicas de apoyo educativo, propiciando la colaboración y alentando el compromiso de todos los sectores educativos y de las instituciones y de la sociedad para lograr una atención adecuada y eficiente al alumnado que lo requiera, instando a la flexibilidad para adecuar la educación a la diversidad de aptitudes, intereses, expectativas, ritmos de aprendizaje y necesidades del alumnado. En el propio Decreto en su artículo 9 establece que la Consejería competente en materia de educación promoverá la participación y colaboración de los padres, madres o tutores y tutoras legales en el proceso de identificación de los problemas, de las necesidades educativas, y en las actuaciones de carácter preventivo y educativo, especialmente en la realización de actividades de autonomía personal y social, que desarrollen las competencias básicas de este alumnado, estableciendo expresamente que la intervención en el alumnado que presenta necesidades específicas de apoyo educativo requerirá, en los casos que sea preciso, la coordinación entre la Consejería con competencias en materia de educación y otras Administraciones públicas o entidades privadas para proporcionar una eficaz respuesta educativa. Para esto, en la Disposición adicional tercera, se prevé la suscripción de convenios y acuerdos de colaboración con el fin de garantizar una respuesta coordinada e integral y de esta manera, se podrán establecer, de forma excepcional y con carácter temporal, otras medidas de atención educativa fuera del contexto escolar para el alumnado que lo requiera, impulsando una estrecha colaboración con sus familias y con los servicios educativos.
@@ -128,7 +126,7 @@ Condiciones.
 5. De la ejecución del presente convenio no se derivarán obligaciones económicas, laborales ni de ningún otro tipo para la Consejería de Educación, Universidades y Sostenibilidad.
 
 6. El marco normativo del presente Convenio es el siguiente:
-- La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (BOE nº 106, de 4.5.06), modificada por la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la mejora de la calidad educativa (BOE nº 295, de 10.12.13).
+- La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (BOE nº 106, de 4.5.06), modificada por la Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa (BOE nº 295, de 10.12.13).
 - La Ley 4/1998, de 15 de mayo, de Voluntariado de Canarias (BOC nº 63, de 25.5.98).
 - Decreto 13/2002, de 13 de febrero, por el que se desarrolla la Ley 4/1998 (BOC nº 26, de 25.2.02).
 - [Decreto 104/2010](./D104_2010_regula_atencion_diversidad_alumnado_ensenanza_no_universitaria.md), de 29 de julio, por el que se regula la atención a la diversidad del alumnado en el ámbito de la enseñanza uno universitaria de Canarias (BOC nº 154, de 6 de agosto de 2010).
@@ -178,6 +176,45 @@ Los firmantes de este documento colaborarán en todo momento, de acuerdo con los
 
 ### Relaciones Directas
 
+- **Fundamentado en**: **L14_1990 Regimen Juridico Administraciones Canarias**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **BOE-A-1999-23750**
+- **Fundamentado en**: **BOE-A-2008-979**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2016-3229**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **LO1_1996 Proteccion Juridica del Menor**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
+
+### Fundamentos de Derecho
+
+- **L6_2014 Ley Canaria de Educacion**
+- **L14_1990 Regimen Juridico Administraciones Canarias**
+- **LO2_2006 Ley Organica de Educacion**
+- **BOE-A-1999-23750**
+- **BOE-A-2008-979**
+- **BOE-A-2016-3229**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Modifica**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Modifica**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Concordancia**: [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- **Concordancia**: [**BOE-A-2008-979**](../../../estatal/02_gestion_y_administracion_centros/LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md)
 - **Fundamentado en**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - **Fundamentado en**: [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
@@ -187,42 +224,22 @@ Los firmantes de este documento colaborarán en todo momento, de acuerdo con los
 - **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**LO1_1996 Proteccion Juridica del Menor**](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- **Articulos**: [**BOE-A-2008-979**](../../../estatal/02_gestion_y_administracion_centros/LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md)
+- **Articulos**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- **Articulos**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 
 ### Fundamentos de Derecho
-
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
 - [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D104_2010 Atencion a la Diversidad en Ensenanza No Universitaria**](./D104_2010_regula_atencion_diversidad_alumnado_ensenanza_no_universitaria.md)
 - [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
 - [**BOE-A-2008-979**](../../../estatal/02_gestion_y_administracion_centros/LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md)
 - [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
 - [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 
----
-
-## Relaciones Normativas y Fundamentos de Derecho
-
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Desarrolla**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Modifica**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md) (Art. 29, Art. 5)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 29, Art. 5)
-- **Modifica**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md) (Art. 29, Art. 5)
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 29, Art. 5)
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 29, Art. 5)
-- **Modifica**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 29, Art. 5)
-- **Fundamentado en**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
-- **Fundamentado en**: [**BOE-A-2008-979**](../../../estatal/02_gestion_y_administracion_centros/LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**LO1_1996 Proteccion Juridica del Menor**](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
-- **En concordancia con**: [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
-- **En concordancia con**: [**BOE-A-2008-979**](../../../estatal/02_gestion_y_administracion_centros/LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md)

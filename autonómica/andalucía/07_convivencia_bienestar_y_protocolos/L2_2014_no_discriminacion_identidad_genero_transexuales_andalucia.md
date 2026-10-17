@@ -23,7 +23,12 @@ fundamentos_derecho:
 - norma_id: norm-and-l12-2007-promocion-igualdad-genero-andalucia
 - norma_id: norm-and-l9-2007-administracion-junta-andalucia-laja
 - norma_id: norm-es-1999-23750
+relaciones: {}
+categoria: 07_convivencia_bienestar_y_protocolos
+fecha_promulgacion: '2014-07-18'
+comunidad_autonoma: Andalucía
 ---
+
 # Ley 2/2014, de 8 de julio, integral para la no discriminación por motivos de identidad de género y reconocimiento de los derechos de las personas transexuales de Andalucía.
 
 ## Preámbulo
@@ -605,3 +610,12 @@ Sevilla, 8 de julio de 2014
 Susana Díaz Pacheco
 Presidenta de la Junta de Andalucía
 00051976
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía.](../01_marco_normativo_general_y_organico/L12_2007_promocion_igualdad_genero_andalucia.md)
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md)
+- [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)

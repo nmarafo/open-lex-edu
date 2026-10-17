@@ -42,13 +42,16 @@ fundamentos_derecho:
 - norma_id: norm-and-o-9-11-2020
 - norma_id: norm-and-o-19-10-2020
 - norma_id: norm-and-d-21-2020
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+categoria: 03_ordenacion_curricular_y_ensenanzas
+fecha_promulgacion: '2022-02-17'
+comunidad_autonoma: Andalucía
 ---
+
 # Orden de 9 de febrero de 2022, por la que se regulan en la Comunidad Autónoma de Andalucía el acceso, los criterios, los procedimientos de admisión y matriculación del alumnado de enseñanzas artísticas superiores en los centros docentes públicos, así como las pruebas de acceso a las mismas.
 
 ## Preámbulo
@@ -57,7 +60,7 @@ Orden de 9 de febrero de 2022, por la que se regulan en la Comunidad
 Autónoma de Andalucía el acceso, los criterios, los procedimientos de admisión 
 y matriculación del alumnado de enseñanzas artísticas superiores en los centros 
 docentes públicos, así como las pruebas de acceso a las citadas enseñanzas.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, establece en sus artículos 54, 55, 
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece en sus artículos 54, 55, 
 56 y 57, las condiciones de acceso, respectivamente, a los estudios superiores de Grado 
 en música y danza, a las enseñanzas artísticas superiores de Grado en arte dramático, 
 a las enseñanzas de conservación y restauración de bienes culturales y a los estudios 
@@ -66,9 +69,9 @@ superado la prueba específica de acceso a la universidad para mayores de 25 añ
 algunos casos, así como la superación de las correspondientes pruebas específicas a 
 que se refieren los citados artículos. Dichas condiciones quedan igualmente establecidas 
 en el Real Decreto 1614/2009, de 26 de octubre, por el que se establece la ordenación 
-de las enseñanzas artísticas superiores reguladas por la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de 
+de las enseñanzas artísticas superiores reguladas por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de 
 mayo, de Educación.
-Por otra parte, la mencionada [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, dispone en su 
+Por otra parte, la mencionada [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, dispone en su 
 artículo 69.5 que los mayores de dieciocho años de edad podrán acceder directamente 
 a las enseñanzas artísticas superiores mediante la superación de una prueba específica, 
 regulada y organizada por las Administraciones educativas, que acredite que el 
@@ -77,7 +80,7 @@ aprovechamiento las correspondientes enseñanzas. Asimismo, dispone que la edad
 mínima de acceso a los estudios superiores de música o de danza es de dieciséis años.
 Este requisito queda también regulado en la disposición adicional octava del 
 Real Decreto 1614/2009, de 26 de octubre, donde se establece que, con carácter de 
-excepcionalidad y de acuerdo con el artículo 69.5 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de 
+excepcionalidad y de acuerdo con el artículo 69.5 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de 
 mayo, las Administraciones educativas podrán establecer el acceso directo de los 
 mayores de 18 años de edad a las enseñanzas artísticas superiores en general mediante 
 la superación de una prueba específica, regulada y organizada por las Administraciones 
@@ -87,13 +90,13 @@ así como el acceso directo a los estudios superiores de música o de danza de l
 de 16 años en las mismas condiciones.
 Además, tanto el Real Decreto 631/2010, de 14 de mayo, por el que se regula el 
 contenido básico de las enseñanzas artísticas superiores de Grado en Música establecidas 
-en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación como el Real Decreto 632/2010, 
+en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación como el Real Decreto 632/2010, 
 de 14 de mayo, por el que se regula el contenido básico de las enseñanzas artísticas 
-superiores de Grado en Danza establecidas en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de 
+superiores de Grado en Danza establecidas en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de 
 Educación, recogen lo establecido en los Reales Decretos 1577/2006, de 22 de diciembre, 
 y 85/2007, de 26 de enero, por los que se fijan, respectivamente, los aspectos básicos 
 del currículo de las enseñanzas profesionales de música y de danza reguladas por la 
-[Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, que establecen en su disposición 
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, que establecen en su disposición 
 adicional segunda, en el caso de música, y disposición adicional primera, en el de danza, 
 que corresponde a las Administraciones educativas la concreción del tanto por ciento que 
 tendrá la nota media del expediente de los estudios profesionales de danza y de música 
@@ -102,13 +105,13 @@ cualquier caso, dicha nota media del expediente de los estudios profesionales co
 como máximo el 50% de la nota de la prueba.
 Asimismo, el Real Decreto 633/2010, de 14 de mayo, por el que se regula el contenido 
 básico de las enseñanzas artísticas superiores de Grado de Diseño establecidas en la 
-[Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación; el Real Decreto 634/2010, de 14 de 
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación; el Real Decreto 634/2010, de 14 de 
 mayo, por el que se regula el contenido básico de las enseñanzas artísticas superiores 
 de Grado en Artes Plásticas en las especialidades de Cerámica y Vidrio establecidas 
-en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, y el Real Decreto 635/2010, 
+en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y el Real Decreto 635/2010, 
 de 14 de mayo, por el que se regula el contenido básico de las enseñanzas artísticas 
 superiores de Grado en Conservación y Restauración de Bienes Culturales establecidas 
-en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, contemplan la posibilidad de 
+en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, contemplan la posibilidad de 
 acceder directamente a las enseñanzas artísticas de grado en Diseño sin necesidad 
 de realizar la prueba específica de acceso, a quienes estén en posesión del Título de 
 Técnico Superior de Artes Plásticas y Diseño, en el porcentaje que las Administraciones 
@@ -157,7 +160,7 @@ marco jurídico. Por otra parte, la experiencia acumulada en la práctica de lo 
 la normativa y las necesidades detectadas en estos últimos años, requieren especificar 
 y modificar determinados aspectos y matices del procedimiento que faciliten una mayor 
 operatividad en la aplicación de la misma.
-El nuevo desarrollo normativo de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de 
+El nuevo desarrollo normativo de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de 
 Educación, en lo referente a las competencias de la dirección de los centros públicos, 
 el procedimiento de selección de los directores y las directoras y el reconocimiento de 
 la función directiva, hace necesario modificar la [Orden de 9 de noviembre de 2020](../02_gestion_y_administracion_centros/O9_11_2020_acceso_evaluacion_formacion_equipos_directivos_andalucia.md), por 
@@ -240,10 +243,10 @@ quienes cumplan con los siguientes requisitos:
 a) Estar en posesión del título de Bachiller o haber superado la prueba de acceso a la 
 Universidad para mayores de 25 años.
 b) Superar la prueba específica de acceso a las enseñanzas artísticas superiores a 
-que se refieren los artículos 54, 55, 56 y 57 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de 
+que se refieren los artículos 54, 55, 56 y 57 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de 
 Educación, de acuerdo con lo establecido en la Sección 2.ª del Capítulo III.
 2. La Consejería competente en materia de educación, de conformidad con lo 
-establecido en el artículo 69.5 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, establecerá 
+establecido en el artículo 69.5 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, establecerá 
 una prueba específica de acceso a las enseñanzas artísticas superiores para el acceso 
 directo de los mayores de 18 años de edad, que consistirá en la superación de la prueba 
 de madurez académica prevista en la Sección 1.ª del Capítulo III y de la prueba específica 
@@ -1428,7 +1431,7 @@ o instrumento, sin perjuicio de lo establecido en el apartado tercero de este ar
 instrumento en todos aquellos casos en los que el alumnado esté cursando en el plazo 
 de presentación de la solicitud de acceso regulado en el artículo 6 una especialidad, 
 itinerario/estilo o instrumento de las mismas enseñanzas artísticas superiores reguladas 
-por la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, en cualquier centro de la Comunidad Autónoma 
+por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, en cualquier centro de la Comunidad Autónoma 
 de Andalucía.
 3. El alumnado que curse enseñanzas artísticas superiores de Diseño, de Artes 
 Plásticas o de Conservación y Restauración de Bienes Culturales podrá utilizar la nota de 
@@ -1703,7 +1706,7 @@ de acceso a las enseñanzas artísticas superiores y la admisión del alumnado e
 centros públicos que imparten estas enseñanzas.
 2. Asimismo, quedan derogadas cuantas disposiciones de igual o inferior rango se 
 opongan a lo establecido en la presente orden.
-### Disposición final primera. Modificación de la [Orden de 9 de noviembre de 2020](../02_gestion_y_administracion_centros/O9_11_2020_acceso_evaluacion_formacion_equipos_directivos_andalucia.md).
+### Disposición final primera. Modificación de la Orden de 9 de noviembre de 2020.
 Se modifica la [Orden de 9 de noviembre de 2020](../02_gestion_y_administracion_centros/O9_11_2020_acceso_evaluacion_formacion_equipos_directivos_andalucia.md), por la que se desarrolla el 
 procedimiento de acceso a la función directiva y la evaluación, formación y reconocimiento 
 de los directores, las directoras y los equipos directivos de los centros docentes públicos 
@@ -1713,7 +1716,7 @@ Uno. Se modifica la redacción del apartado 1 del artículo 9, que queda redacta
 como sigue:
 «1. La Comisión de Selección en la que se integrarán representantes de la 
 Administración educativa y representantes del centro docente según la proporcionalidad 
-establecida en el artículo 135.3 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, estará 
+establecida en el artículo 135.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, estará 
 compuesta por un total de seis miembros, con la siguiente distribución:
 a) Representantes de la Administración educativa:
 1.º Un inspector o una inspectora de educación del equipo de inspección de zona 
@@ -1728,7 +1731,7 @@ correspondientes suplentes.
 2.º Dos miembros del Consejo Escolar elegidos por y entre los miembros del mismo 
 que no pertenezcan al Claustro de Profesorado, en sesión convocada al efecto, en 
 la que se elegirán, asimismo, a los correspondientes suplentes. De conformidad 
-con lo establecido en el artículo 126.5 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, el 
+con lo establecido en el artículo 126.5 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, el 
 alumnado de los dos primeros cursos de la Educación Secundaria Obligatoria que 
 forme parte del Consejo Escolar del centro no podrá participar en la selección o el 
 cese del director o de la directora.»
@@ -1841,7 +1844,21 @@ Consejero de Educación y Deporte
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)**](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
-- **Desarrolla**: [**LO2_2006 Ley Orgánica de Educación**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 
+### Fundamentos de Derecho
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md)
+- [**D152_2020 Acceso Funcion Directiva Equipos Directivos Centros Docentes Andalucia**](../02_gestion_y_administracion_centros/D152_2020_acceso_funcion_directiva_equipos_directivos_centros_docentes_andalucia.md)
+- [**O9_11_2020 Acceso Evaluacion Formacion Equipos Directivos Andalucia**](../02_gestion_y_administracion_centros/O9_11_2020_acceso_evaluacion_formacion_equipos_directivos_andalucia.md)
+- [**O19_10_2020 Ordenacion Evaluacion Reconocimiento Creditos Ensenanzas Artisticas Superiores Andalucia**](./O19_10_2020_ordenacion_evaluacion_reconocimiento_creditos_ensenanzas_artisticas_superiores_andalucia.md)
+- [**D21_2020 Criterios Admision Alumnado Centros Andalucia**](../05_alumnado_y_servicios_escolares/D21_2020_criterios_admision_alumnado_centros_docentes_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

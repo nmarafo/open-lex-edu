@@ -26,72 +26,12 @@ tags:
 - personal-no-docente
 relaciones:
   cita:
-  - norma_id: norm-es-c-1978
   - norma_id: norm-es-1984-17387
     titulo_origen: Título II
     capitulo_origen: Capítulo I. De los gastos del personal al servicio del sector
       público.
     articulos_origen:
     - Art. 22
-  - norma_id: norm-es-1984-17387
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I. De los gastos del personal al servicio del sector
-      público.
-    articulos_origen:
-    - Art. 22
-    articulos_destino:
-    - Art. 25
-    - Art. 76
-    disposiciones_destino:
-    - D. Transitoria tercera
-  - norma_id: norm-es-1984-17387
-    titulo_origen: Título II
-    capitulo_origen: Capítulo II. De los regímenes retributivos.
-    articulos_origen:
-    - Art. 26
-    articulos_destino:
-    - Art. 26
-    disposiciones_destino:
-    - D. Final Cuarta
-  - norma_id: norm-es-1984-17387
-    titulo_origen: Título II
-    capitulo_origen: Capítulo II. De los regímenes retributivos.
-    articulos_origen:
-    - Art. 27
-  - norma_id: norm-es-1984-17387
-    titulo_origen: Título II
-    capitulo_origen: Capítulo II. De los regímenes retributivos.
-    articulos_origen:
-    - Art. 29
-  - norma_id: norm-es-1984-17387
-    titulo_origen: Título II
-    capitulo_origen: Capítulo II. De los regímenes retributivos.
-    articulos_origen:
-    - Art. 30
-  - norma_id: norm-es-1984-17387
-    titulo_origen: Título II
-    capitulo_origen: Capítulo II. De los regímenes retributivos.
-    articulos_origen:
-    - Art. 31
-  - norma_id: norm-es-1984-17387
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo I. Determinación inicial de las pensiones del Régimen
-      de Clases Pasivas del Estado y de las especiales de guerra.
-    articulos_origen:
-    - Art. 39
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título V
-    capitulo_origen: Capítulo II. Avales Públicos y Otras Garantías.
-    articulos_origen:
-    - Art. 53
-  - norma_id: norm-es-1984-17387
-    titulo_origen: Título VIII
-    articulos_origen:
-    - Art. 121
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título VIII
-    articulos_origen:
-    - Art. 121
   - norma_id: norm-es-2000-544
     titulo_origen: Título VIII
     articulos_origen:
@@ -100,20 +40,11 @@ relaciones:
     titulo_origen: Título VIII
     articulos_origen:
     - Art. 121
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título VIII
-    articulos_origen:
-    - Art. 121
-    articulos_destino:
-    - Art. 2
   - norma_id: norm-es-2012-9282
     titulo_origen: Título VIII
     articulos_origen:
     - Art. 121
   modifica:
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 134
   - norma_id: norm-es-lo-2-2006
     titulo_origen: Título II
     capitulo_origen: Capítulo I. De la gestión de los presupuestos docentes.
@@ -135,94 +66,7 @@ relaciones:
     - Art. 17
     articulos_destino:
     - Art. 117
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I. De la gestión de los presupuestos docentes.
-    articulos_origen:
-    - Art. 17
-    articulos_destino:
-    - Art. 116
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I. De la gestión de los presupuestos docentes.
-    articulos_origen:
-    - Art. 17
-    articulos_destino:
-    - Art. 116
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I. De la gestión de los presupuestos docentes.
-    articulos_origen:
-    - Art. 17
-    articulos_destino:
-    - Art. 116
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I. De la gestión de los presupuestos docentes.
-    articulos_origen:
-    - Art. 17
-    articulos_destino:
-    - Art. 22
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I. De la gestión de los presupuestos docentes.
-    articulos_origen:
-    - Art. 17
-    articulos_destino:
-    - Art. 22
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I. De la gestión de los presupuestos docentes.
-    articulos_origen:
-    - Art. 17
-    articulos_destino:
-    - Art. 22
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I. De la gestión de los presupuestos docentes.
-    articulos_origen:
-    - Art. 17
-    articulos_destino:
-    - Art. 117
-    - Art. 22
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I. De la gestión de los presupuestos docentes.
-    articulos_origen:
-    - Art. 17
-    articulos_destino:
-    - Art. 117
-    - Art. 22
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I. De la gestión de los presupuestos docentes.
-    articulos_origen:
-    - Art. 17
-    articulos_destino:
-    - Art. 117
-    - Art. 22
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I. De los gastos del personal al servicio del sector
-      público.
-    articulos_origen:
-    - Art. 23
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I. De los gastos del personal al servicio del sector
-      público.
-    articulos_origen:
-    - Art. 23
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I. De los gastos del personal al servicio del sector
-      público.
-    articulos_origen:
-    - Art. 23
   desarrolla:
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 135
   - norma_id: norm-es-1984-17387
     titulo_origen: Título II
     capitulo_origen: Capítulo I. De los gastos del personal al servicio del sector
@@ -232,69 +76,24 @@ relaciones:
     disposiciones_destino:
     - D. Final cuarta
   fundamentado_en:
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I. De los gastos del personal al servicio del sector
-      público.
-    articulos_origen:
-    - Art. 22
-    articulos_destino:
-    - Art. 72
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I. De los gastos del personal al servicio del sector
-      público.
-    articulos_origen:
-    - Art. 22
-    articulos_destino:
-    - Art. 149
-    - Art. 29
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I. De los gastos del personal al servicio del sector
-      público.
-    articulos_origen:
-    - Art. 23
-    articulos_destino:
-    - Art. 149
   - norma_id: norm-es-l-31-1995
     titulo_origen: Título VIII
     articulos_origen:
     - Art. 121
     articulos_destino:
     - Art. 26
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título VIII
-    articulos_origen:
-    - Art. 121
-    articulos_destino:
-    - Art. 149
-    disposiciones_destino:
-    - D. Adicional tiene
   - norma_id: norm-es-1985-5392
     titulo_origen: Título VIII
     articulos_origen:
     - Art. 121
     articulos_destino:
     - Art. 84
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título VIII
-    articulos_origen:
-    - Art. 121
-    articulos_destino:
-    - Art. 149
   - norma_id: norm-es-1984-17387
     titulo_origen: Título VIII
     articulos_origen:
     - Art. 121
     articulos_destino:
     - Art. 13
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título VIII
-    articulos_origen:
-    - Art. 121
-    articulos_destino:
-    - Art. 38
   - norma_id: norm-es-1999-23750
   - norma_id: norm-es-2000-544
   - norma_id: norm-es-2003-23399
@@ -309,22 +108,6 @@ relaciones:
     capitulo_origen: Capítulo II. De los regímenes retributivos.
     articulos_origen:
     - Art. 27
-    disposiciones_destino:
-    - D. Final cuarta
-  - norma_id: norm-es-1984-17387
-    titulo_origen: Título II
-    capitulo_origen: Capítulo II. De los regímenes retributivos.
-    articulos_origen:
-    - Art. 31
-    titulo_destino: Título I
-    capitulo_destino: Capítulo III
-    disposiciones_destino:
-    - D. Final cuarta
-  - norma_id: norm-es-1984-17387
-    titulo_origen: Título II
-    capitulo_origen: Capítulo II. De los regímenes retributivos.
-    articulos_origen:
-    - Art. 31
     disposiciones_destino:
     - D. Final cuarta
   - norma_id: norm-es-2003-23399
@@ -349,7 +132,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-ce-1978
   articulos:
-  - norma_id: '27'
   - norma_id: norm-es-1984-17387
   - norma_id: norm-es-2000-544
   - norma_id: norm-es-lo-2-2006
@@ -361,11 +143,8 @@ relaciones:
   - norma_id: norm-es-2003-23399
   - norma_id: norm-es-2012-9282
 fundamentos_derecho:
-- norma_id: norm-and-l6-2006-gobierno-comunidad-autonoma-andalucia
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-can-l-16-2003
-- norma_id: norm-es-1984-17387
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-1984-17387
 - norma_id: norm-es-2000-544
 - norma_id: norm-es-l-31-1995
 - norma_id: norm-es-2003-23399
@@ -1679,7 +1458,7 @@ Remuneraciones anuales (a percibir en 14 mensualidades)
 
 Dos. Además de las cantidades derivadas de lo dispuesto en el apartado anterior dichos cargos percibirán, en su caso, con el límite previsto en el apartado anterior, las retribuciones fijadas en los Acuerdos aprobados por el propio Órgano en materia de adecuación por el concepto de antigüedad, y si hubieran tenido la condición previa de funcionarios públicos, con independencia de su situación de actividad, jubilación o retiro como funcionarios, tendrán derecho a seguir perfeccionando los trienios reconocidos bajo dicha condición según la normativa en cada caso aplicable y a percibir, en catorce mensualidades, la diferencia resultante por este concepto cuando la cuantía derivada de dicha normativa fuera superior a la aprobada en los referidos Acuerdos.
 
-#### Artículo 26. Retribuciones de los funcionarios del Estado incluidos en el ámbito de aplicación de la [Ley 30/1984](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md), de 2 de agosto, de Medidas para la Reforma de la Función Pública en los términos de la Disposición Final Cuarta de la Ley 7/2007, de 12 de abril, del Estatuto Básico del Empleado Público.
+#### Artículo 26. Retribuciones de los funcionarios del Estado incluidos en el ámbito de aplicación de la Ley 30/1984, de 2 de agosto, de Medidas para la Reforma de la Función Pública en los términos de la Disposición Final Cuarta de la Ley 7/2007, de 12 de abril, del Estatuto Básico del Empleado Público.
 
 Uno. En el año 2012 las retribuciones de los funcionarios serán las siguientes:
 
@@ -3171,7 +2950,7 @@ a) Pensiones extraordinarias del sistema de la Seguridad Social y del Régimen d
 
 b) Pensiones extraordinarias reconocidas al amparo de la disposición adicional cuadragésima tercera de la Ley 62/2003, de 30 de diciembre, de Medidas Fiscales, Administrativas y del Orden Social.
 
-c) Pensiones excepcionales derivadas de atentados terroristas reconocidas al amparo del Real Decreto-[ley 6/2006](../../autonómica/andalucía/01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md), de 23 de junio.
+c) Pensiones excepcionales derivadas de atentados terroristas reconocidas al amparo del Real Decreto-ley 6/2006, de 23 de junio.
 
 Ocho. Cuando en el momento del señalamiento inicial de las pensiones públicas concurran en un mismo titular alguna o algunas de las pensiones mencionadas en el apartado anterior, o de las reconocidas por actos terroristas en favor de quienes no tengan derecho a pensión en cualquier régimen público de Seguridad Social al amparo del Título II del Real Decreto 851/1992, de 10 de julio, por el que se regulan determinadas pensiones extraordinarias causadas por actos de terrorismo, con otra u otras pensiones públicas, las normas limitativas de este artículo sólo se aplicarán respecto de las no procedentes de actos terroristas.
 
@@ -3189,7 +2968,7 @@ Dos. De acuerdo con lo establecido en la disposición adicional sexta, punto Uno
 
 Uno. En el año 2012 no se revalorizarán las siguientes pensiones públicas:
 
-a) Las pensiones abonadas con cargo a cualquiera de los regímenes o sistemas de previsión enumerados en el artículo 42 de la Ley 37/1988, de 28 de diciembre, cuyo importe íntegro mensual, sumado, en su caso, al importe íntegro mensual de las otras pensiones públicas percibidas por su titular, exceda de 2.522,89 euros íntegros en cómputo mensual, entendiéndose esta cantidad en los términos expuestos en el precedente artículo 41. Lo dispuesto en el párrafo anterior no será aplicable a las pensiones extraordinarias del Régimen de Clases Pasivas del Estado y del sistema de la Seguridad Social originadas por actos terroristas, ni a las pensiones excepcionales derivadas de atentados terroristas, reconocidas al amparo del Real Decreto-[ley 6/2006](../../autonómica/andalucía/01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md), de 23 de junio, ni a las pensiones reconocidas en virtud de la disposición adicional cuadragésima tercera de la Ley 62/2003, de 30 de diciembre, de Medidas Fiscales, Administrativas y del Orden Social.
+a) Las pensiones abonadas con cargo a cualquiera de los regímenes o sistemas de previsión enumerados en el artículo 42 de la Ley 37/1988, de 28 de diciembre, cuyo importe íntegro mensual, sumado, en su caso, al importe íntegro mensual de las otras pensiones públicas percibidas por su titular, exceda de 2.522,89 euros íntegros en cómputo mensual, entendiéndose esta cantidad en los términos expuestos en el precedente artículo 41. Lo dispuesto en el párrafo anterior no será aplicable a las pensiones extraordinarias del Régimen de Clases Pasivas del Estado y del sistema de la Seguridad Social originadas por actos terroristas, ni a las pensiones excepcionales derivadas de atentados terroristas, reconocidas al amparo del Real Decreto-ley 6/2006, de 23 de junio, ni a las pensiones reconocidas en virtud de la disposición adicional cuadragésima tercera de la Ley 62/2003, de 30 de diciembre, de Medidas Fiscales, Administrativas y del Orden Social.
 
 b) Las pensiones de Clases Pasivas reconocidas a favor de los Camineros del Estado causadas antes del 1 de enero de 1985, con excepción de aquellas cuyo titular sólo percibiera esta pensión como tal caminero.
 
@@ -7461,7 +7240,7 @@ En el caso de que las Entidades locales incumplan los objetivos de estabilidad p
 
 Se entenderá cumplido el requisito de la aprobación del plan de ajuste en aquellos casos en los que se hubiera aprobado el regulado en el artículo 7 l.
 
-Real Decreto-[ley 4/2012](L4_2012_medidas_administrativas_fiscales.md), de 24 de febrero, por el que se determinan obligaciones de información y procedimientos necesarios para establecer un mecanismo de financiación para el pago a los proveedores de las entidades locales.
+Real Decreto-[ley 4/2012](./L4_2012_medidas_administrativas_fiscales.md), de 24 de febrero, por el que se determinan obligaciones de información y procedimientos necesarios para establecer un mecanismo de financiación para el pago a los proveedores de las entidades locales.
 
 2. A las Entidades locales que, no habiendo presentado la documentación citada en el apartado anterior, lo hagan con posterioridad a la fecha de publicación de esta Ley y con fecha límite el día 30 de septiembre de 2012, el Ministerio de Hacienda y Administraciones Públicas les aplicará a partir de 1 de enero de 2013 el fraccionamiento en 108 mensualidades del importe pendiente de reintegro en dicha fecha correspondiente a las liquidaciones mencionadas en el apartado anterior.
 
@@ -8725,9 +8504,9 @@ Igualmente, la Tesorería General de la Seguridad Social podrá disponer de los 
 
 El Ministerio de Empleo y Seguridad Social informará anualmente a las comisiones competentes del Congreso de los Diputados y del Senado sobre las operaciones que se acuerden conforme a lo dispuesto en este apartado».
 
-#### [precepto]Vigésima octava. Modificación de la [ley 16/2003](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/L16_2003_prevencion_proteccion_integral_mujeres_contra_violencia.md) de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud.
+#### [precepto]Vigésima octava. Modificación de la ley 16/2003 de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud.
 
-Con efectos desde la entrada en vigor de esta ley y vigencia indefinida, se da nueva redacción a la letra d) del apartado 2 del artículo 3, de la [Ley 16/2003](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/L16_2003_prevencion_proteccion_integral_mujeres_contra_violencia.md), de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud, que queda redactada como sigue:
+Con efectos desde la entrada en vigor de esta ley y vigencia indefinida, se da nueva redacción a la letra d) del apartado 2 del artículo 3, de la Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud, que queda redactada como sigue:
 
 «d) Haber agotado la prestación o el subsidio por desempleo y encontrarse en situación de desempleo, no acreditando la condición de asegurado por cualquier otro título.»
 
@@ -13575,66 +13354,50 @@ Fundación Víctimas del Terrorismo.
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
-- **Fundamentado en**: [**BOE-A-1985-5392**](../02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md)
-- **Fundamentado en**: [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
-- **Fundamentado en**: [**BOE-A-2000-544**](../01_marco_normativo_general_y_organico/LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
-- **Fundamentado en**: [**BOE-A-2003-23399**](../02_gestion_y_administracion_centros/L59_2003_firma_electronica.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2012-9282**](./L4_2012_medidas_administrativas_fiscales.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **Fundamentado en**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](../02_gestion_y_administracion_centros/L31_1995_prevencion_riesgos_laborales.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamento de**: [**BOE-A-2012-9364**](./RD20_2012_real_decreto_ley_medidas_garantizar_estabilidad.md)
+- **Fundamentado en**: **BOE-A-1984-17387**
+- **Fundamentado en**: **BOE-A-1985-5392**
+- **Fundamentado en**: **BOE-A-1999-23750**
+- **Fundamentado en**: **BOE-A-2000-544**
+- **Fundamentado en**: **BOE-A-2003-23399**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2012-9282**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **CE_1978 Constitucion Espanola**
+- **Fundamentado en**: **L31_1995 Prevencion de Riesgos Laborales (LPRL)**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamento de**: **BOE-A-2012-9364**
 
 ### Fundamentos de Derecho
 
-- [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- [**L16_2003 Prevencion y Proteccion de Mujeres contra la Violencia de Genero**](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/L16_2003_prevencion_proteccion_integral_mujeres_contra_violencia.md)
-- [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
-- [**BOE-A-2000-544**](../01_marco_normativo_general_y_organico/LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
-- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**BOE-A-1985-5392**](../02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md)
-- [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](../02_gestion_y_administracion_centros/L31_1995_prevencion_riesgos_laborales.md)
-- [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
-- [**BOE-A-2003-23399**](../02_gestion_y_administracion_centros/L59_2003_firma_electronica.md)
-- [**BOE-A-2012-9282**](./L4_2012_medidas_administrativas_fiscales.md)
+- **CE_1978 Constitucion Espanola**
+- **L16_2003 Prevencion y Proteccion de Mujeres contra la Violencia de Genero**
+- **BOE-A-1984-17387**
+- **BOE-A-2000-544**
+- **LO2_2006 Ley Organica de Educacion**
+- **BOE-A-1985-5392**
+- **L31_1995 Prevencion de Riesgos Laborales (LPRL)**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
+- **BOE-A-1999-23750**
+- **BOE-A-2003-23399**
+- **BOE-A-2012-9282**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: `norm-es-c-1978` (Art. 135)
-- **Desarrolla**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md) (D. Final cuarta) desde *(Título II, Capítulo I. De los gastos del personal al servicio del sector público., Art. 22)*
-- **Modifica**: `norm-es-c-1978` (Art. 134)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 117) desde *(Título II, Capítulo I. De la gestión de los presupuestos docentes., Art. 17)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 117) desde *(Título II, Capítulo I. De la gestión de los presupuestos docentes., Art. 17)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 117) desde *(Título II, Capítulo I. De la gestión de los presupuestos docentes., Art. 17)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 116) desde *(Título II, Capítulo I. De la gestión de los presupuestos docentes., Art. 17)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 116) desde *(Título II, Capítulo I. De la gestión de los presupuestos docentes., Art. 17)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 116) desde *(Título II, Capítulo I. De la gestión de los presupuestos docentes., Art. 17)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 22) desde *(Título II, Capítulo I. De la gestión de los presupuestos docentes., Art. 17)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 22) desde *(Título II, Capítulo I. De la gestión de los presupuestos docentes., Art. 17)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 22) desde *(Título II, Capítulo I. De la gestión de los presupuestos docentes., Art. 17)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 117, Art. 22) desde *(Título II, Capítulo I. De la gestión de los presupuestos docentes., Art. 17)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 117, Art. 22) desde *(Título II, Capítulo I. De la gestión de los presupuestos docentes., Art. 17)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 117, Art. 22) desde *(Título II, Capítulo I. De la gestión de los presupuestos docentes., Art. 17)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título II, Capítulo I. De los gastos del personal al servicio del sector público., Art. 23)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título II, Capítulo I. De los gastos del personal al servicio del sector público., Art. 23)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título II, Capítulo I. De los gastos del personal al servicio del sector público., Art. 23)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 72) desde *(Título II, Capítulo I. De los gastos del personal al servicio del sector público., Art. 22)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, Art. 29) desde *(Título II, Capítulo I. De los gastos del personal al servicio del sector público., Art. 22)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149) desde *(Título II, Capítulo I. De los gastos del personal al servicio del sector público., Art. 23)*
-- **Fundamentado en**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](../02_gestion_y_administracion_centros/L31_1995_prevencion_riesgos_laborales.md) (Art. 26) desde *(Título VIII, Art. 121)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, D. Adicional tiene) desde *(Título VIII, Art. 121)*
-- **Fundamentado en**: [**BOE-A-1985-5392**](../02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md) (Art. 84) desde *(Título VIII, Art. 121)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149) desde *(Título VIII, Art. 121)*
-- **Fundamentado en**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md) (Art. 13) desde *(Título VIII, Art. 121)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 38) desde *(Título VIII, Art. 121)*
+### Relaciones Directas
+- **Cita**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
+- **Cita**: [**BOE-A-2000-544**](../01_marco_normativo_general_y_organico/LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
+- **Cita**: [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- **Cita**: [**BOE-A-2012-9282**](./L4_2012_medidas_administrativas_fiscales.md)
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Desarrolla**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
+- **Fundamentado en**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](../02_gestion_y_administracion_centros/L31_1995_prevencion_riesgos_laborales.md)
+- **Fundamentado en**: [**BOE-A-1985-5392**](../02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md)
+- **Fundamentado en**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
 - **Fundamentado en**: [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
 - **Fundamentado en**: [**BOE-A-2000-544**](../01_marco_normativo_general_y_organico/LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
 - **Fundamentado en**: [**BOE-A-2003-23399**](../02_gestion_y_administracion_centros/L59_2003_firma_electronica.md)
@@ -13643,24 +13406,30 @@ Fundación Víctimas del Terrorismo.
 - **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Concordancia**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
+- **Concordancia**: [**BOE-A-2003-23399**](../02_gestion_y_administracion_centros/L59_2003_firma_electronica.md)
 - **Fundamento de**: [**BOE-A-2012-9364**](./RD20_2012_real_decreto_ley_medidas_garantizar_estabilidad.md)
-- **En concordancia con**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md) (D. Final cuarta) desde *(Título II, Capítulo II. De los regímenes retributivos., Art. 27)*
-- **En concordancia con**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md) (Título I, Capítulo III, D. Final cuarta) desde *(Título II, Capítulo II. De los regímenes retributivos., Art. 31)*
-- **En concordancia con**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md) (D. Final cuarta) desde *(Título II, Capítulo II. De los regímenes retributivos., Art. 31)*
-- **En concordancia con**: [**BOE-A-2003-23399**](../02_gestion_y_administracion_centros/L59_2003_firma_electronica.md) desde *(Título VII, Capítulo I. Entidades Locales., Art. 110)*
-- **Cita a**: `norm-es-c-1978`
-- **Cita a**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md) desde *(Título II, Capítulo I. De los gastos del personal al servicio del sector público., Art. 22)*
-- **Cita a**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md) (Art. 25, Art. 76, D. Transitoria tercera) desde *(Título II, Capítulo I. De los gastos del personal al servicio del sector público., Art. 22)*
-- **Cita a**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md) (Art. 26, D. Final Cuarta) desde *(Título II, Capítulo II. De los regímenes retributivos., Art. 26)*
-- **Cita a**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md) desde *(Título II, Capítulo II. De los regímenes retributivos., Art. 27)*
-- **Cita a**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md) desde *(Título II, Capítulo II. De los regímenes retributivos., Art. 29)*
-- **Cita a**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md) desde *(Título II, Capítulo II. De los regímenes retributivos., Art. 30)*
-- **Cita a**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md) desde *(Título II, Capítulo II. De los regímenes retributivos., Art. 31)*
-- **Cita a**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md) desde *(Título IV, Capítulo I. Determinación inicial de las pensiones del Régimen de Clases Pasivas del Estado y de las especiales de guerra., Art. 39)*
-- **Cita a**: `norm-es-c-1978` desde *(Título V, Capítulo II. Avales Públicos y Otras Garantías., Art. 53)*
-- **Cita a**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md) desde *(Título VIII, Art. 121)*
-- **Cita a**: `norm-es-c-1978` desde *(Título VIII, Art. 121)*
-- **Cita a**: [**BOE-A-2000-544**](../01_marco_normativo_general_y_organico/LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md) desde *(Título VIII, Art. 121)*
-- **Cita a**: [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md) desde *(Título VIII, Art. 121)*
-- **Cita a**: `norm-es-c-1978` (Art. 2) desde *(Título VIII, Art. 121)*
-- **Cita a**: [**BOE-A-2012-9282**](./L4_2012_medidas_administrativas_fiscales.md) desde *(Título VIII, Art. 121)*
+- **Fundamentos derecho**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Articulos**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
+- **Articulos**: [**BOE-A-2000-544**](../01_marco_normativo_general_y_organico/LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**BOE-A-1985-5392**](../02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md)
+- **Articulos**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](../02_gestion_y_administracion_centros/L31_1995_prevencion_riesgos_laborales.md)
+- **Articulos**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- **Articulos**: [**BOE-A-2003-23399**](../02_gestion_y_administracion_centros/L59_2003_firma_electronica.md)
+- **Articulos**: [**BOE-A-2012-9282**](./L4_2012_medidas_administrativas_fiscales.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
+- [**BOE-A-2000-544**](../01_marco_normativo_general_y_organico/LO4_2000_derechos_libertades_extranjeros_espana_integracion_social.md)
+- [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](../02_gestion_y_administracion_centros/L31_1995_prevencion_riesgos_laborales.md)
+- [**BOE-A-2003-23399**](../02_gestion_y_administracion_centros/L59_2003_firma_electronica.md)
+- [**BOE-A-1985-5392**](../02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md)
+- [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**BOE-A-2012-9282**](./L4_2012_medidas_administrativas_fiscales.md)
+

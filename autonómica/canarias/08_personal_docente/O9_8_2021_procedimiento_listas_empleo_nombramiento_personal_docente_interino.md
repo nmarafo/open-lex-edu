@@ -28,17 +28,17 @@ tags:
 - canarias
 fundamentos_derecho:
 - norma_id: norm-can-l-6-2014
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-can-d-74-2010
-- norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-53-1984
 - norma_id: norm-es-lo-1-1996
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-rdl-5-2015
 - norma_id: norm-es-rd-1834-2008
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+- norma_id: norm-can-o-22-5-2011
+relaciones: {}
 ---
 # Orden de 9 de agosto de 2021, por la que se establece el procedimiento de constitución, ordenación, actualización y funcionamiento de las listas de empleo para el nombramiento de personal docente interino en el ámbito educativo no universitario de la Comunidad Autónoma de Canarias.
 
@@ -76,7 +76,7 @@ El cumplimiento de los principios mencionados puso de manifiesto la necesidad de
 
 El citado [Decreto 74/2010](./D74_2010_establece_procedimiento_seleccion_personal_funcionario_interino.md) facultó a los titulares de las Consejerías competentes en materia de función pública, educación y sanidad, a dictar en sus respectivos ámbitos cuantas disposiciones fueran necesarias para regular de manera específica el funcionamiento de las listas de empleo.
 
-En virtud de lo anterior, se dicta por la Consejería de Educación, Universidades, Cultura y Deportes la Orden de 22 de mayo de 2011, por la que se determina el procedimiento de constitución, ordenación y funcionamiento de las listas de empleo para el nombramiento de personal docente interino en el ámbito educativo no universitario de la Comunidad Autónoma de Canarias, modificada posteriormente por las Órdenes de 16 de marzo de 2012, 25 de abril de 2014 y de 7 de abril de 2016.
+En virtud de lo anterior, se dicta por la Consejería de Educación, Universidades, Cultura y Deportes la [Orden de 22 de mayo de 2011](../04_organizacion_escolar_y_funcionamiento/O22_5_2011_desarrolla_organizacion_funcionamiento_inspeccion_educativa_canarias.md), por la que se determina el procedimiento de constitución, ordenación y funcionamiento de las listas de empleo para el nombramiento de personal docente interino en el ámbito educativo no universitario de la Comunidad Autónoma de Canarias, modificada posteriormente por las Órdenes de 16 de marzo de 2012, 25 de abril de 2014 y de 7 de abril de 2016.
 
 En el contexto normativo señalado, la vigente Ley 7/2020, de 29 de diciembre, de Presupuestos Generales de la Comunidad Autónoma de Canarias para 2021, en su Disposición transitoria cuarta, sobre Listas de Empleo de interinidades y sustituciones del personal docente no universitario, dispone, en su apartado 1 que «El procedimiento de constitución de listas de empleo para la selección y nombramiento de personal funcionario interino y sustituto en el sector docente no universitario queda excluido del ámbito de aplicación del [Decreto 74/2010](./D74_2010_establece_procedimiento_seleccion_personal_funcionario_interino.md), de 1 de julio, por el que se establece el procedimiento de constitución de listas de empleo para el nombramiento de funcionarios interinos en los sectores de administración general y docente no universitario de la Administración Pública de la Comunidad Autónoma de Canarias, así como de personal estatutario temporal en los órganos de prestación de servicios sanitarios del Servicio Canario de la Salud».
 
@@ -84,7 +84,7 @@ El apartado 2 de la indicada disposición establece que a la finalización de lo
 
 La regulación sobre la constitución, ordenación, actualización y funcionamiento de las listas de empleo se hace precisa en base a esta llamada de la Ley Presupuestaria, que deja sin efecto el mandato normativo hasta ahora existente en nuestra Comunidad Autónoma, además de para garantizar una adecuada prestación del servicio público educativo que dé respuesta con la máxima agilidad y garantías a las necesidades de profesorado existentes en cada momento. La calidad del sistema educativo depende en gran medida del sistema en virtud del cual se accede a las listas de empleo docentes y se ordena el personal funcionario interino que ejerce la docencia en nuestras aulas. Procede pues, avanzar y regular un nuevo sistema de constitución de listas de empleo y de ordenación, actualización y funcionamiento de las mismas.
 
-Por tanto se considera oportuno aprobar una nueva Orden que deje sin efecto la Orden de 22 de mayo de 2011. La nueva Orden regula el procedimiento ordinario y extraordinario de acceso del personal a las listas de empleo por cuerpos docentes y especialidades. Asimismo, regula con detalle aspectos novedosos respecto de la normativa anterior como son, entre otros, la constitución de las listas de empleo que se configuran en tres bloques; la actualización anual de las mismas y la ordenación y actualización de las listas de empleo tras la finalización de los procesos selectivos en las especialidades convocadas y se incluye el concepto de afinidad entre titulaciones universitarias y determinadas especialidades como elemento de calidad. Se regula igualmente todo lo relativo a situaciones de no disponibilidad, nombramientos y ceses así como las causas de exclusión en listas.
+Por tanto se considera oportuno aprobar una nueva Orden que deje sin efecto la [Orden de 22 de mayo de 2011](../04_organizacion_escolar_y_funcionamiento/O22_5_2011_desarrolla_organizacion_funcionamiento_inspeccion_educativa_canarias.md). La nueva Orden regula el procedimiento ordinario y extraordinario de acceso del personal a las listas de empleo por cuerpos docentes y especialidades. Asimismo, regula con detalle aspectos novedosos respecto de la normativa anterior como son, entre otros, la constitución de las listas de empleo que se configuran en tres bloques; la actualización anual de las mismas y la ordenación y actualización de las listas de empleo tras la finalización de los procesos selectivos en las especialidades convocadas y se incluye el concepto de afinidad entre titulaciones universitarias y determinadas especialidades como elemento de calidad. Se regula igualmente todo lo relativo a situaciones de no disponibilidad, nombramientos y ceses así como las causas de exclusión en listas.
 
 Asimismo, con el fin de mejorar la tramitación de los procedimientos administrativos, profundizando en la agilización de los mismos a través del uso de los medios electrónicos, y de conformidad con lo establecido en el apartado 3 del artículo 14 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, para los procedimientos a que se refiere esta Orden se establece la obligación de participar en los mismos de forma telemática, pues en razón de la titulación y capacidad técnica de las personas participantes tienen acceso y disponibilidad de los correspondientes medios electrónicos. Todo ello sin perjuicio de la dedicación profesional a que se aspira, para la que resulta imprescindible el manejo de dichos medios.
 
@@ -92,7 +92,7 @@ La presente Orden cumple con los principios de buena regulación a los que se re
 
 Por último, ha sido sometida a negociación con la representación sindical en la Mesa Sectorial de Personal Docente no universitario.
 
-Por cuanto antecede, de conformidad con las competencias atribuidas en virtud de los artículos 32, letra c), y 37, y demás previsiones de la [Ley 1/1983](../../madrid/01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md), de 14 de abril, del Gobierno y de la Administración Pública de la Comunidad Autónoma de Canarias, a iniciativa de la Dirección General de Personal,
+Por cuanto antecede, de conformidad con las competencias atribuidas en virtud de los artículos 32, letra c), y 37, y demás previsiones de la Ley 1/1983, de 14 de abril, del Gobierno y de la Administración Pública de la Comunidad Autónoma de Canarias, a iniciativa de la Dirección General de Personal,
 
 D I S P O N G O:
 
@@ -122,7 +122,7 @@ C) Bloque 3: resto de personas que formando parte de estas listas de empleo no h
 
 Las personas integrantes se agruparán en cada uno de ellos atendiendo a la experiencia docente, a la puntuación en los procesos selectivos, a la afinidad en su titulación y a otros méritos académicos, tal como se determina en los artículos siguientes de la presente Orden.
 
-A estos efectos, se entiende por centros públicos los centros a los que se refiere el Capítulo II del Título IV de la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, integrados en la red pública de centros creados y sostenidos con fondos públicos por las Administraciones Educativas. Se incluirán igualmente las Escuelas Oficiales de Idiomas dependientes de esta administración.
+A estos efectos, se entiende por centros públicos los centros a los que se refiere el Capítulo II del Título IV de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, integrados en la red pública de centros creados y sostenidos con fondos públicos por las Administraciones Educativas. Se incluirán igualmente las Escuelas Oficiales de Idiomas dependientes de esta administración.
 
 
 #### Artículo 3.- Actualización anual de las listas de empleo.
@@ -300,7 +300,7 @@ En el caso de que se participe con una titulación obtenida en el extranjero, de
 
 9.2. Formación pedagógica y didáctica:
 
-Estar en posesión de la formación pedagógica y didáctica a la que se refiere el artículo 100.2 de la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+Estar en posesión de la formación pedagógica y didáctica a la que se refiere el artículo 100.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 Se entiende que tienen dicha formación quienes acrediten estar en posesión de los siguientes títulos o de la experiencia docente que se señala a continuación:
 
@@ -318,7 +318,7 @@ b) Estarán exentos del Máster Universitario que se señala en el apartado ante
 
 * Que la fecha en la cual se obtuvo el título es anterior al 1 de octubre de 2009.
 
-* Que el interesado o la interesada ha superado un mínimo de 60 créditos ECTS relacionados con la formación pedagógica y didáctica que le proporcionan las competencias y conocimientos requeridos por la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+* Que el interesado o la interesada ha superado un mínimo de 60 créditos ECTS relacionados con la formación pedagógica y didáctica que le proporcionan las competencias y conocimientos requeridos por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 - Haber impartido, a 31 de agosto de 2009, docencia efectiva durante dos cursos académicos completos o, en su defecto, doce meses en periodos continuos o discontinuos en centros públicos o privados de enseñanza reglada debidamente autorizados, en los niveles y enseñanzas cuyas especialidades docentes se regulan en el [Real Decreto 1834/2008](../../../estatal/02_gestion_y_administracion_centros/RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md), de 8 de noviembre.
 
@@ -674,7 +674,7 @@ Disposición final. Entrada en vigor.
 #### Disposición derogatoria única.
 
 
-Queda derogada, con el alcance establecido en la Disposición final, la Orden de 22 de mayo de 2011, por la que se regula el procedimiento de constitución, ordenación y funcionamiento de las listas de empleo para el nombramiento de personal docente interino en el ámbito educativo no universitario de la Comunidad Autónoma de Canarias, en su redacción actual, así como todas las normas de igual o inferior rango que contradigan o se opongan a lo dispuesto en esta Orden.
+Queda derogada, con el alcance establecido en la Disposición final, la [Orden de 22 de mayo de 2011](../04_organizacion_escolar_y_funcionamiento/O22_5_2011_desarrolla_organizacion_funcionamiento_inspeccion_educativa_canarias.md), por la que se regula el procedimiento de constitución, ordenación y funcionamiento de las listas de empleo para el nombramiento de personal docente interino en el ámbito educativo no universitario de la Comunidad Autónoma de Canarias, en su redacción actual, así como todas las normas de igual o inferior rango que contradigan o se opongan a lo dispuesto en esta Orden.
 
 Santa Cruz de Tenerife, a 9 de agosto de 2021.
 
@@ -683,3 +683,21 @@ LA CONSEJERA DE EDUCACIÓN,
 UNIVERSIDADES, CULTURA Y DEPORTES,
 
 Manuela de Armas Rodríguez.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D74_2010 Seleccion de Personal Interino Docente**](./D74_2010_establece_procedimiento_seleccion_personal_funcionario_interino.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L53_1984 Incompatibilidades del Personal Publico**](../../../estatal/01_marco_normativo_general_y_organico/L53_1984_incompatibilidades_personal_servicio_administraciones_publicas.md)
+- [**LO1_1996 Proteccion Juridica del Menor**](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+- [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+- [**RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**](../../../estatal/02_gestion_y_administracion_centros/RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**O22/05/2011**](../04_organizacion_escolar_y_funcionamiento/O22_5_2011_desarrolla_organizacion_funcionamiento_inspeccion_educativa_canarias.md)
+

@@ -23,14 +23,18 @@ fundamentos_derecho:
 - norma_id: norm-and-l17-2007
 - norma_id: norm-and-l6-2006-gobierno-comunidad-autonoma-andalucia
 - norma_id: norm-and-d-151-1997
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-1999-23750
 - norma_id: norm-es-lo-8-1985
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 - norma_id: norm-es-2007-6115
+relaciones: {}
+categoria: 02_gestion_y_administracion_centros
+fecha_promulgacion: '2009-05-15'
+comunidad_autonoma: Andalucía
 ---
+
 # Decreto 149/2009, de 12 de mayo, por el que se regulan los centros que imparten el primer ciclo de la educación infantil.
 
 ## Preámbulo
@@ -52,7 +56,7 @@ Por otra parte, la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administ
 guladora del Derecho a la Educación, contiene en su Título I 
 una serie de normas referidas a la creación o autorización, 
 organización y régimen interno de los centros docentes.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, 
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, 
 regula en el Capítulo I del Título I la etapa de educación infan-
 til, que se ordena en dos ciclos, el primero comprende hasta 
 los tres años y el segundo, desde los tres a los seis años de 
@@ -99,7 +103,7 @@ experiencia acumulada después de muchos años de funciona-
 miento de este órgano en los centros docentes sostenidos con 
 fondos públicos.
 Por otra parte, en cumplimiento de lo establecido en el ar-
-tículo 14.7 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, y en el 
+tículo 14.7 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, y en el 
 artículo 45 de la [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de diciembre, el presente 
 Decreto regula los requisitos que han de cumplir los centros 
 que impartan el primer ciclo de la educación infantil, relativos, 
@@ -456,7 +460,7 @@ personal a que se refiere el artículo 16.1, bajo la coordinación
 de la dirección del centro. En el caso de los centros privados 
 de convenio, el proyecto educativo y asistencial será dispuesto 
 por su titular conforme a lo establecido en el artículo 121.6 de 
-la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo. 
+la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo. 
 4. El proyecto educativo y asistencial será aprobado por 
 el Consejo Escolar del centro educativo.
 Artículo 19. El proyecto de gestión.
@@ -1464,3 +1468,19 @@ JOSÉ ANTONIO GRIÑÁN MARTÍNEZ
 Presidente de la Junta de Andalucía
 MARÍA DEL MAR MORENO RUIZ
 Consejera de Educación
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía.](../01_marco_normativo_general_y_organico/L12_2007_promocion_igualdad_genero_andalucia.md)
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [**D151_1997 Registro de Centros Docentes Andalucia**](./D151_1997_crea_regula_registro_centros_docentes_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**BOE-A-2007-6115**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)

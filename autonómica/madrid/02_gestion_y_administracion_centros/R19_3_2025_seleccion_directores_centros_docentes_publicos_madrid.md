@@ -28,6 +28,8 @@ tags:
 - madrid
 fundamentos_derecho:
 - norma_id: norm-es-l-39-2015
+- norma_id: norm-mad-r25-11-2024
+relaciones: {}
 ---
 # Resolución de 19 de marzo de 2025, del Director General de Recursos Humanos, por la que se declara la tramitación de urgencia de los procedimientos de renovación y selección del puesto de dirección convocados por Resolución de 25 de noviembre de 2024, de la Dirección General de Recursos Humanos
 
@@ -41,7 +43,7 @@ RESOLUCIÓN de 19 de marzo de 2025, del Director General de Recursos Huma-
 nos, por la que se declara la tramitación de urgencia de los procedimientos de re-
 novación y selección del puesto de dirección convocados por Resolución de 25 de
 noviembre de 2024, de la Dirección General de Recursos Humanos.
-Por Resolución de 25 de noviembre de 2024, de la Dirección General de Recursos Hu-
+Por [Resolución de 25 de noviembre de 2024](./R25_11_2024_convocatoria_renovacion_seleccion_directores_centros_publicos_madrid.md), de la Dirección General de Recursos Hu-
 manos, se convocan procedimientos para la renovación y la selección del puesto de direc-
 ción de los centros educativos públicos no universitarios de la Comunidad de Madrid (BO-
 LETÍN OFICIAL DE LA COMUNIDAD DE MADRID de 29 de noviembre de 2024, número 285).
@@ -79,3 +81,12 @@ de las Administraciones Públicas.
 Madrid, a 19 de marzo de 2025.—El Director General de Recursos Humanos, Miguel
 José Zurita Becerril.
 (03/4.403/25)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**R25_11_2024 Renovacion y Seleccion de Directores de Centros Publicos Madrid**](./R25_11_2024_convocatoria_renovacion_seleccion_directores_centros_publicos_madrid.md)
+

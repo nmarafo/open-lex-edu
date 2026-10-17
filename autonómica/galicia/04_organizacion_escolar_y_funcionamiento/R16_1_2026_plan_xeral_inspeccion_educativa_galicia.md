@@ -1,7 +1,9 @@
 ---
 id: norm-gal-r16-1-2026
 codigo_sintetizado: R16_01_2026 Plan xeral da Inspeccion Educativa de Galicia
-titulo: Resolución do 16 de xaneiro de 2026, da Dirección Xeral de Ordenación e Innovación Educativa, pola que se establece o Plan xeral da Inspección Educativa para o curso 2025/2026 e 2026/2027 en Galicia
+titulo: Resolución do 16 de xaneiro de 2026, da Dirección Xeral de Ordenación e Innovación
+  Educativa, pola que se establece o Plan xeral da Inspección Educativa para o curso
+  2025/2026 e 2026/2027 en Galicia
 jurisdiccion: Galicia
 ambito: Autonómico
 organo_emisor: Dirección Xeral de Ordenación e Innovación Educativa
@@ -26,13 +28,15 @@ tags:
 relaciones:
   fundamentado_en:
   - norma_id: norm-gal-d-138-2024
+fundamentos_derecho:
+- norma_id: norm-gal-d-229-2011
+- norma_id: norm-gal-d99-2004
 ---
-
 # Resolución do 16 de xaneiro de 2026, da Dirección Xeral de Ordenación e Innovación Educativa, pola que se establece o Plan xeral da Inspección Educativa para o curso 2025/2026 e 2026/2027 en Galicia
 
 ## Preámbulo
 
-O Decreto 99/2004, do 23 de abril, polo que se regula a Inspección Educativa na Comunidade Autónoma de Galicia, dispón que a Consellería fixará periodicamente as liñas e criterios de actuación do corpo de inspectores mediante a aprobación do Plan Xeral da Inspección Educativa.
+O [Decreto 99/2004](./D99_2004_regulacion_inspeccion_educativa_galicia.md), do 23 de abril, polo que se regula a Inspección Educativa na Comunidade Autónoma de Galicia, dispón que a Consellería fixará periodicamente as liñas e criterios de actuación do corpo de inspectores mediante a aprobación do Plan Xeral da Inspección Educativa.
 
 A Lei Orgánica 2/2006, do 3 de maio, de Educación (LOE), encomenta á Inspección a supervisión do cumprimento das leis, o asesoramento á comunidade escolar e a avaliación do rendemento e funcionamento dos centros educativos.
 
@@ -63,7 +67,7 @@ Durante a vixencia do Plan, os inspectores e inspectoras de educación priorizar
    - Asesoramento na implantación do novo modelo de Formación Profesional da Lei Orgánica 3/2022.
 
 2. **Atención á Diversidade e Inclusión**:
-   - Seguimento da aplicación do Decreto 229/2011, de atención á diversidade do alumnado.
+   - Seguimento da aplicación do [Decreto 229/2011](../06_atencion_diversidad_y_orientacion/D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de atención á diversidade do alumnado.
    - Supervisión dos ditames de escolarización e das adaptacións curriculares significativas.
 
 3. **Convivencia e Benestar Escolar**:
@@ -85,3 +89,15 @@ Ao rematar cada curso escolar, a Subdirección Xeral de Inspección e Avaliació
 ## Disposición derradeira única. Entrada en vigor
 
 A presente resolución entrará en vigor o día seguinte ao da súa publicación no Diario Oficial de Galicia.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**D138_2024 Estrutura Organica Conselleria Educacion**](../01_marco_normativo_general_y_organico/D138_2024_estrutura_organica_conselleria_educacion_ciencia_universidades_fp.md)
+
+### Fundamentos de Derecho
+- [**D229_2011 Atencion a la Diversidad**](../06_atencion_diversidad_y_orientacion/D229_2011_atencion_diversidad_alumnado_centros_docentes.md)
+- [**D99/2004**](./D99_2004_regulacion_inspeccion_educativa_galicia.md)
+

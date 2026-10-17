@@ -23,16 +23,13 @@ tags:
 - currículo
 - LOMLOE
 - Bachillerato
-relaciones:
-  desarrolla:
-  - norma_id: norm-es-lo2-2006
-    titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-    descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos
-      de la etapa
+relaciones: {}
 fundamentos_derecho:
-- norma_id: norm-es-lo2-2006
-  titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-  descripcion: Marco orgánico estatal de las enseñanzas mínimas
+- norma_id: norm-es-2021-18812
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-es-rd-243-2022
 ---
 
 # Decreto Foral 72/2022, de 29 de junio, por el que se establece el currículo de las enseñanzas de la etapa de Bachillerato en la Comunidad Foral de Navarra
@@ -41,7 +38,7 @@ fundamentos_derecho:
 
 La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación, introduce en la anterior redacción de la norma importantes cambios, muchos de ellos derivados, tal y como indica la propia ley en su exposición de motivos, de la conveniencia de revisar las medidas previstas en el texto original con objeto de adaptar el sistema educativo a los retos y desafíos del siglo XXI, de acuerdo con los objetivos fijados por la Unión Europea y la UNESCO para la década 2020-2030.
 
-De acuerdo con este enfoque, el título preliminardel nuevo texto de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, incluye entre los principios y fines de la educación el cumplimiento efectivo de los derechos de la infancia según lo establecido en la Convención sobre los Derechos del Niño de Naciones Unidas, la inclusión educativa y la aplicación de los principios del Diseño Universal para el Aprendizaje.
+De acuerdo con este enfoque, el título preliminar del nuevo texto de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, incluye entre los principios y fines de la educación el cumplimiento efectivo de los derechos de la infancia según lo establecido en la Convención sobre los Derechos del Niño de Naciones Unidas, la inclusión educativa y la aplicación de los principios del Diseño Universal para el Aprendizaje.
 
 Al mismo tiempo, la ley reformula, en primer lugar, la definición de currículo, enumerando los elementos que lo integran y señalando a continuación que su configuración deberá estar orientada a facilitar el desarrollo educativo de las alumnas y alumnos, garantizando su formación integral, contribuyendo al pleno desarrollo de su personalidad y preparándolos para el ejercicio pleno de los derechos humanos, de una ciudadanía activa y democrática en la sociedad actual, sin que en ningún caso pueda suponer una barrera que genere abandono escolar o impida el acceso y disfrute del derecho a la educación. En consonancia con esta visión, la ley, manteniendo el enfoque competencial que aparecía ya en el texto original, hace hincapié en el hecho de que esta formación integral necesariamente debe centrarse en el desarrollo de las competencias.
 
@@ -65,17 +62,17 @@ Igualmente, en el presente decreto foral se recogen otras disposiciones referida
 
 En su virtud, previo informe del Consejo Escolar de Navarra, a propuesta del Consejero de Educación y de conformidad con la decisión adoptada por el Gobierno de Navarra en sesión celebrada el día veintinueve de junio de dos mil veintidós, decreto:
 
-### Artículo 1.Objeto y ámbito de aplicación.
+## Artículo 1. Objeto y ámbito de aplicación.
 
 El presente decreto foral, cuyo objeto es establecer el currículo de la etapa de Bachillerato, será de aplicación en los centros públicos, centros privados y centros privados concertados de la Comunidad Foral de Navarra que, debidamente autorizados por el Departamento de Educación, impartan enseñanzas de Bachillerato.
 
-### Artículo 2.Currículo.
+## Artículo 2. Currículo.
 
 1. A los efectos de lo dispuesto en el presente decreto foral, se entiende por currículo el conjunto de objetivos, competencias (clave y específicas), contenidos enunciados en forma de saberes básicos, métodos pedagógicos y criterios de evaluación que regulan la práctica educativa.
 
 2. Los centros educativos, en el uso de su autonomía, desarrollarán y completarán, en su caso, el currículo del Bachillerato establecido en el presente decreto foral, concreción que formará parte de su proyecto educativo, que impulsará y desarrollará los principios, objetivos y metodología propios de un aprendizaje competencial orientado al ejercicio de una ciudadanía activa.
 
-### Artículo 3.Definiciones.
+## Artículo 3. Definiciones.
 
 A efectos de este decreto foral, se entenderá por:
 
@@ -95,17 +92,17 @@ g) Criterios de evaluación: referentes que indican los niveles de desempeño es
 
 h) Situaciones de aprendizaje: situaciones y actividades que implican el despliegue por parte del alumnado de actuaciones asociadas a competencias clave y competencias específicas, y que contribuyen a la adquisición y desarrollo de las mismas.
 
-### Artículo 4.El Bachillerato en el marco del sistema educativo.
+## Artículo 4. El Bachillerato en el marco del sistema educativo.
 
 1. El Bachillerato es una de las enseñanzas que conforman la educación secundaria postobligatoria, junto con la Formación Profesional de Grado Medio, las Enseñanzas Artísticas Profesionales, tanto de Música y de Danza como de Artes Plásticas y Diseño de Grado Medio, y las Enseñanzas Deportivas de Grado Medio.
 
 2. Comprende dos cursos, se desarrolla en modalidades diferentes y, en su caso, vías, y se organiza en materias comunes, materias de modalidad y materias optativas.
 
-### Artículo 5.Fines.
+## Artículo 5. Fines.
 
 La finalidad del Bachillerato es proporcionar formación, madurez intelectual y humana, conocimientos, habilidades y actitudes que permitan desarrollar funciones sociales e incorporarse a la vida activa con responsabilidad y aptitud. Asimismo, esta etapa deberá permitir la adquisición y logro de las competencias indispensables para el futuro formativo y profesional, así como capacitar para el acceso a la educación superior.
 
-### Artículo 6.Principios generales.
+## Artículo 6. Principios generales.
 
 1. Podrán acceder a los estudios de Bachillerato quienes estén en posesión de alguno de los siguientes títulos:
 
@@ -121,7 +118,7 @@ La finalidad del Bachillerato es proporcionar formación, madurez intelectual y 
 
 3. El Departamento de Educación promoverá un incremento progresivo de la oferta de plazas públicas en Bachillerato en sus distintas modalidades y vías.
 
-### Artículo 7.Principios pedagógicos.
+## Artículo 7. Principios pedagógicos.
 
 1. Las actividades educativas en el Bachillerato favorecerán la capacidad del alumnado para aprender por sí mismo, para trabajar en equipo y para aplicar los métodos de investigación apropiados. Asimismo, se prestará especial atención a la orientación educativa y profesional del alumnado incorporando la perspectiva de género.
 
@@ -131,7 +128,7 @@ La finalidad del Bachillerato es proporcionar formación, madurez intelectual y 
 
 4. En la enseñanza de las lenguas extranjeras, se priorizará la comprensión, la expresión y la interacción oral. La lengua castellana o, en su caso, el euskera solo se utilizará como apoyo en el proceso de aprendizaje de aquellas.
 
-### Artículo 8.Objetivos de la etapa.
+## Artículo 8. Objetivos de la etapa.
 
 El Bachillerato contribuirá a desarrollar en las alumnas y alumnos las capacidades que les permitan:
 
@@ -171,7 +168,7 @@ q) Fomentar una actitud responsable y comprometida en la lucha contra el cambio 
 
 r) Conocer, valorar y respetar el patrimonio natural, histórico, artístico y cultural de Navarra y su diversidad de lenguas, culturas y costumbres.
 
-### Artículo 9.Organización general de la etapa.
+## Artículo 9. Organización general de la etapa.
 
 1. Las modalidades del Bachillerato que, en su caso, podrán ofrecer los centros educativos serán las siguientes:
 
@@ -193,7 +190,7 @@ d) Humanidades y Ciencias Sociales.
 
 6. Según se determine reglamentariamente por el Departamento de Educación, el alumnado podrá ser eximido de cursar o de ser evaluado de la materia de Lengua Vasca y Literatura. Se garantizará, en todo caso, el objetivo de competencia lingüística suficiente en ambas lenguas oficiales.
 
-### Artículo 10.Materias comunes a todas las modalidades.
+## Artículo 10. Materias comunes a todas las modalidades.
 
 1. Las materias de primer curso comunes a todas las modalidades de Bachillerato serán las siguientes:
 
@@ -219,7 +216,7 @@ d) Lengua Vasca y Literatura II, en su caso.
 
 e) Lengua Extranjera II.
 
-### Artículo 11.Materias específicas de la modalidad de Artes.
+## Artículo 11. Materias específicas de la modalidad de Artes.
 
 1. El alumnado que opte por la modalidad de Artes deberá elegir entre la vía de Artes Plásticas, Imagen y Diseño y la vía de Música y Artes Escénicas.
 
@@ -267,7 +264,7 @@ d) Historia de la Música y de la Danza.
 
 e) Literatura Dramática.
 
-### Artículo 12.Materias específicas de la modalidad de Ciencias y Tecnología.
+## Artículo 12. Materias específicas de la modalidad de Ciencias y Tecnología.
 
 1. El alumnado que opte por la modalidad de Ciencias y Tecnología cursará, en primero, Matemáticas I, así como otras dos materias de modalidad que elegirá de entre las siguientes:
 
@@ -293,7 +290,7 @@ e) Química.
 
 f) Tecnología e Ingeniería II.
 
-### Artículo 13.Materias específicas de la modalidad General.
+## Artículo 13. Materias específicas de la modalidad General.
 
 1. El alumnado que opte por la modalidad General cursará, en primero, Matemáticas Generales y otras dos materias, que elegirá de entre las siguientes:
 
@@ -307,7 +304,7 @@ a) Movimientos Culturales y Artísticos.
 
 b) Todas las materias de modalidad de segundo curso que se oferten en el centro.
 
-### Artículo 14.Materias específicas de la modalidad de Humanidades y Ciencias Sociales.
+## Artículo 14. Materias específicas de la modalidad de Humanidades y Ciencias Sociales.
 
 1. El alumnado que opte por la modalidad de Humanidades y Ciencias Sociales cursará, en primero, a su elección, Latín I o Matemáticas Aplicadas a las Ciencias Sociales I, así como otras dos materias de modalidad que elegirá de entre las siguientes:
 
@@ -337,15 +334,15 @@ e) Latín II.
 
 f) Matemáticas Aplicadas a las Ciencias Sociales II.
 
-### Artículo 15.Materias optativas.
+## Artículo 15. Materias optativas.
 
 1. Corresponde al Departamento de Educación la regulación de la oferta de las materias optativas, que deberá incluir, al menos, una segunda lengua extranjera.
 
 2. Los centros educativos podrán hacer propuestas de materias diseñadas por el propio centro en el marco de lo dispuesto por el Departamento de Educación.
 
-### Artículo 16.Organización del Bachillerato en tres años académicos.
+## Artículo 16. Organización del Bachillerato en tres años académicos.
 
-1. Conforme a lo previsto en el artículo 32.3de la Ley Orgánica 2/2006, de 3 de mayo, el Departamento de Educación dispondrá las medidas que posibiliten que una alumna o alumno realice el Bachillerato, en régimen ordinario, en tres años académicos, siempre que sus circunstancias personales, permanentes o transitorias lo aconsejen. En estos casos, se contemplará la posibilidad de que el alumnado curse simultáneamente materias de ambos cursos de Bachillerato.
+1. Conforme a lo previsto en el artículo 32.3 de la Ley Orgánica 2/2006, de 3 de mayo, el Departamento de Educación dispondrá las medidas que posibiliten que una alumna o alumno realice el Bachillerato, en régimen ordinario, en tres años académicos, siempre que sus circunstancias personales, permanentes o transitorias lo aconsejen. En estos casos, se contemplará la posibilidad de que el alumnado curse simultáneamente materias de ambos cursos de Bachillerato.
 
 2. Podrán acogerse a esta medida quienes se encuentren en alguna de las siguientes circunstancias:
 
@@ -359,7 +356,7 @@ d) Que aleguen otras circunstancias que, a juicio del Departamento de Educación
 
 3. El Departamento de Educación determinará la distribución que se hará de las materias que componen el Bachillerato, garantizando la adecuada planificación de la oferta de materias entre las que existe prelación, conforme a lo dispuesto en el anexo IV del presente decreto foral.
 
-### Artículo 17.Competencias clave y descriptores operativos.
+## Artículo 17. Competencias clave y descriptores operativos.
 
 1. En el anexo I del presente decreto foral se definen cada una de las competencias clave, así como los descriptores operativos del grado de adquisición de las mismas previsto al finalizar la etapa.
 
@@ -383,7 +380,7 @@ h) Competencia en conciencia y expresión culturales.
 
 3. El currículo establecido por el Departamento de Educación y la concreción del mismo que los centros realicen en sus proyectos educativos tendrá asimismo como referente los descriptores operativos que se detallan en el mismo.
 
-### Artículo 18.Competencias específicas, métodos pedagógicos, criterios de evaluación, saberes básicos y situaciones de aprendizaje.
+## Artículo 18. Competencias específicas, métodos pedagógicos, criterios de evaluación, saberes básicos y situaciones de aprendizaje.
 
 1. En el anexo II del presente decreto foral se fijan, para cada materia, las competencias específicas para la etapa, así como los criterios de evaluación y los contenidos enunciados en forma de saberes básicos para cada curso.
 
@@ -391,7 +388,7 @@ h) Competencia en conciencia y expresión culturales.
 
 3. Para la adquisición y el desarrollo, tanto de las competencias clave como de las competencias específicas, el equipo docente diseñará situaciones de aprendizaje. Con el fin de facilitar su propia práctica, en el anexo III del presente decreto foral se enuncian orientaciones para su diseño.
 
-### Artículo 19.Evaluación.
+## Artículo 19. Evaluación.
 
 1. La evaluación del aprendizaje del alumnado será continua y diferenciada según las distintas materias.
 
@@ -403,7 +400,7 @@ h) Competencia en conciencia y expresión culturales.
 
 5. El profesorado evaluará tanto los aprendizajes del alumnado como los procesos de enseñanza y su propia práctica docente.
 
-### Artículo 20.Promoción.
+## Artículo 20. Promoción.
 
 1. Las alumnas y alumnos promocionarán de primero a segundo de Bachillerato cuando hayan superado las materias cursadas o tengan evaluación negativa en dos materias como máximo. En todo caso, deberán matricularse en segundo curso de las materias no superadas de primero, que tendrán la consideración de materias pendientes. Los centros educativos deberán organizar las consiguientes actividades de recuperación y la evaluación de las materias pendientes en el marco organizativo que establezca el Departamento de Educación.
 
@@ -413,7 +410,7 @@ h) Competencia en conciencia y expresión culturales.
 
 4. El Departamento de Educación establecerá las condiciones en las que una alumna o alumno que haya iniciado la etapa de Bachillerato en una determinada modalidad o vía pueda finalizar el mismo en una modalidad o vía distinta.
 
-### Artículo 21.Título de Bachiller.
+## Artículo 21. Título de Bachiller.
 
 1. El título de Bachiller acredita el logro de los objetivos establecidos para la etapa y la adquisición de las competencias correspondientes.
 
@@ -431,7 +428,7 @@ d) Que la media aritmética de las calificaciones obtenidas en todas las materia
 
 4. El título de Bachiller será único y se expedirá con expresión de la modalidad cursada y de la nota media obtenida. Esta se hallará calculando la media aritmética de las calificaciones de todas las materias cursadas redondeada a la centésima. A efectos de dicho cálculo, se tendrán en cuenta las materias comunes y optativas, así como las materias específicas de la modalidad por la que se expide el título y, en su caso, la materia de Religión.
 
-### Artículo 22.Obtención del título de Bachiller desde otras enseñanzas.
+## Artículo 22. Obtención del título de Bachiller desde otras enseñanzas.
 
 1. El alumnado que tenga el título de Técnica o Técnico en Formación Profesional podrá obtener el título de Bachiller en la modalidad General mediante la superación de las materias comunes.
 
@@ -445,7 +442,7 @@ a) El 60% de la media de las calificaciones obtenidas en las materias comunes de
 
 b) El 40% de la nota media obtenida en las enseñanzas mediante las que se accede a la obtención del título, calculada conforme a lo establecido en los respectivos reales decretos de ordenación de las mismas.
 
-### Artículo 23.Tutoría y orientación.
+## Artículo 23. Tutoría y orientación.
 
 1. En el Bachillerato, la orientación y la acción tutorial acompañarán el proceso educativo individual y colectivo del alumnado.
 
@@ -455,7 +452,7 @@ b) El 40% de la nota media obtenida en las enseñanzas mediante las que se acced
 
 4. Los centros deberán informar y orientar al alumnado con el fin de que la elección de las modalidades, vías y materias a las que se refieren los artículos 9, 11, 12, 13, 14 y 15 del presente decreto foral sea la más adecuada para sus intereses y su orientación formativa posterior.
 
-### Artículo 24.Atención a las diferencias individuales.
+## Artículo 24. Atención a las diferencias individuales.
 
 1. El Departamento de Educación dispondrá los medios necesarios para que las alumnas y alumnos que requieran una atención diferente a la ordinaria puedan alcanzar los objetivos establecidos para la etapa y adquirir las competencias correspondientes. La atención a este alumnado se regirá por los principios de normalización e inclusión.
 
@@ -469,9 +466,9 @@ b) El 40% de la nota media obtenida en las enseñanzas mediante las que se acced
 
 6. Con objeto de reforzar la inclusión, el Departamento de Educación podrá incorporar las lenguas de signos españolas en la etapa.
 
-### Artículo 25.Autonomía de los centros.
+## Artículo 25. Autonomía de los centros.
 
-1. El Departamento de Educación facilitará a los centros educativos el ejercicio de su autonomía pedagógica, de organización y de gestión, en los términos recogidos en el Capítulo II del Título Vde la Ley Orgánica 2/2006, de 3 de mayo, y en las normas que la desarrollan. A su vez, favorecerá el trabajo en equipo del profesorado y estimulará su actividad investigadora a partir de la práctica docente.
+1. El Departamento de Educación facilitará a los centros educativos el ejercicio de su autonomía pedagógica, de organización y de gestión, en los términos recogidos en el Capítulo II del Título V de la Ley Orgánica 2/2006, de 3 de mayo, y en las normas que la desarrollan. A su vez, favorecerá el trabajo en equipo del profesorado y estimulará su actividad investigadora a partir de la práctica docente.
 
 2. Asimismo, contribuirá al desarrollo y adaptación del currículo por parte de los centros educativos, favoreciendo la elaboración de modelos abiertos de programación docente y de materiales didácticos que atiendan a las distintas necesidades de las alumnas y alumnos, así como del profesorado, con el fin de adecuarlo a sus diferentes realidades educativas bajo los principios del Diseño Universal para el Aprendizaje.
 
@@ -479,7 +476,7 @@ b) El 40% de la nota media obtenida en las enseñanzas mediante las que se acced
 
 4. En el ejercicio de su autonomía, los centros podrán adoptar experimentaciones, innovaciones pedagógicas, programas educativos, planes de trabajo, formas de organización, normas de convivencia, ampliación del calendario escolar o del horario lectivo de materias, en los términos que establezca el Departamento de Educación y dentro de las posibilidades que permita la normativa aplicable, incluida la laboral, sin que, en ningún caso, suponga discriminación de ningún tipo, ni se impongan aportaciones a las familias o a las tutoras y tutores legales ni exigencias para el propio Departamento.
 
-### Artículo 26.Participación y derecho a la información de madres, padres, tutoras o tutores legales y alumnado mayor de edad.
+## Artículo 26. Participación y derecho a la información de madres, padres, tutoras o tutores legales y alumnado mayor de edad.
 
 1. Cuando el alumnado sea menor de edad, las madres, padres, tutoras o tutores legales deberán participar y apoyar la evolución de su proceso educativo, colaborando en las medidas de apoyo o refuerzo que adopten los centros para facilitar su progreso.
 
@@ -487,21 +484,21 @@ b) El 40% de la nota media obtenida en las enseñanzas mediante las que se acced
 
 3. Los derechos referidos en el apartado anterior se hacen también extensivos al alumnado mayor de edad, sin perjuicio de que las madres, padres, tutoras o tutores legales de estos puedan hacerlos igualmente efectivos si justifican el interés legítimo.
 
-### Artículo 27.Documentos e informes de evaluación.
+## Artículo 27. Documentos e informes de evaluación.
 
 1. En Bachillerato, los documentos oficiales de evaluación son las actas de evaluación, el expediente académico, el historial académico y, en su caso, el informe personal por traslado.
 
 2. El historial académico y, en su caso, el informe personal por traslado se consideran documentos básicos para garantizar la movilidad del alumnado por todo el territorio nacional.
 
-3. Los documentos oficiales de evaluación deberán recoger la mención del presente decreto foral. Cuando hayan de surtir efectos fuera del ámbito de la Comunidad Foral de Navarra, se estará a lo dispuesto en el artículo 15.3de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
+3. Los documentos oficiales de evaluación deberán recoger la mención del presente decreto foral. Cuando hayan de surtir efectos fuera del ámbito de la Comunidad Foral de Navarra, se estará a lo dispuesto en el artículo 15.3 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
 
-### Artículo 28.Actas de evaluación.
+## Artículo 28. Actas de evaluación.
 
 1. Las actas de evaluación se extenderán para cada uno de los cursos y se cerrarán tras la finalización del período lectivo después de la convocatoria ordinaria, y tras la convocatoria extraordinaria. Comprenderán la relación nominal del alumnado que compone el grupo, junto con los resultados de la evaluación de las materias y las decisiones sobre promoción y permanencia.
 
 2. Los resultados de la evaluación reflejados en estas actas se expresarán mediante calificaciones numéricas de cero a diez sin decimales, considerándose negativas las calificaciones inferiores a cinco. Cuando el alumnado no se presente a las pruebas extraordinarias, se consignará como No Presentado (NP).
 
-3. En las actas de segundo curso figurará, además, el alumnado con materias no superadas del curso anterior, recogiéndose asimismo la propuesta de expedición del título de Bachiller, junto con la nota media de la etapa, que se calculará según lo establecido en el artículo 21.4del presente decreto foral. En este curso se extenderán actas de evaluación de materias pendientes al término del período lectivo ordinario y de la convocatoria de la prueba extraordinaria.
+3. En las actas de segundo curso figurará, además, el alumnado con materias no superadas del curso anterior, recogiéndose asimismo la propuesta de expedición del título de Bachiller, junto con la nota media de la etapa, que se calculará según lo establecido en el artículo 21.4 del presente decreto foral. En este curso se extenderán actas de evaluación de materias pendientes al término del período lectivo ordinario y de la convocatoria de la prueba extraordinaria.
 
 4. Para la aplicación de lo previsto en el apartado quinto de la disposición adicional segunda del presente decreto foral, se hará constar además una nota media normalizada, calculada sin tomar en cuenta la calificación de la materia de Religión.
 
@@ -509,41 +506,41 @@ b) El 40% de la nota media obtenida en las enseñanzas mediante las que se acced
 
 6. Las actas de evaluación serán firmadas por todo el profesorado del grupo y llevarán el visto bueno de la persona titular de la dirección del centro educativo.
 
-### Artículo 29.Expediente académico.
+## Artículo 29. Expediente académico.
 
-1. El expediente académico recogerá, junto con los datos de identificación del centro, los de la alumna o alumno, así como la información relativa a su proceso de evaluación. Se abrirá al comienzo de la etapa o, en su caso, en el momento de incorporación al centro, y recogerá, al menos, los resultados de la evaluación de las materias en las diferentes convocatorias, las decisiones de promoción y titulación y, si existieran, las medidas de apoyo educativo o las adaptaciones que se hubieran adoptado para la alumna o alumno. Igualmente, se hará constar la nota media obtenida en la etapa, así como la media normalizada a la que se refiere el artículo 28.4del presente decreto foral.
+1. El expediente académico recogerá, junto con los datos de identificación del centro, los de la alumna o alumno, así como la información relativa a su proceso de evaluación. Se abrirá al comienzo de la etapa o, en su caso, en el momento de incorporación al centro, y recogerá, al menos, los resultados de la evaluación de las materias en las diferentes convocatorias, las decisiones de promoción y titulación y, si existieran, las medidas de apoyo educativo o las adaptaciones que se hubieran adoptado para la alumna o alumno. Igualmente, se hará constar la nota media obtenida en la etapa, así como la media normalizada a la que se refiere el artículo 28.4 del presente decreto foral.
 
 2. La custodia y el archivo de los expedientes académicos corresponden a los centros educativos en que se hayan realizado los estudios de las enseñanzas correspondientes, y serán supervisados por el Servicio de Inspección Educativa.
 
-### Artículo 30.Historial académico.
+## Artículo 30. Historial académico.
 
 1. El historial académico llevará el visto bueno de la directora o del director del centro educativo y tendrá valor acreditativo de los estudios realizados. Como mínimo recogerá los datos identificativos de la alumna o alumno, las materias cursadas en cada uno de los años de escolarización, las medidas de apoyo educativo aplicadas, los resultados de la evaluación en cada convocatoria, las decisiones sobre promoción y permanencia, la nota media del Bachillerato y la nota media normalizada, así como la información relativa a los cambios de centro y las fechas en que se hubieran producido los diferentes hitos.
 
 2. Tras finalizar la etapa, el historial académico de Bachillerato se entregará a la alumna o alumno o, en caso de que fuese menor de edad, a sus madres, padres, tutoras o tutores legales.
 
-### Artículo 31.Informe personal por traslado.
+## Artículo 31. Informe personal por traslado.
 
 1. En el caso de que la alumna o alumno se traslade a otro centro antes de finalizar la etapa, el centro de origen deberá remitir al de destino, y a petición de este, el informe personal por traslado, junto a una copia del historial académico. El centro receptor abrirá el correspondiente expediente académico. La matriculación adquirirá carácter definitivo una vez recibida la copia del historial académico.
 
 2. El informe personal por traslado contendrá los resultados de las evaluaciones que se hubieran realizado y la aplicación, en su caso, de medidas de apoyo o adaptaciones, así como todas aquellas observaciones que se consideren oportunas acerca del progreso general de la alumna o alumno.
 
-### Artículo 32.Autenticidad, seguridad y confidencialidad.
+## Artículo 32. Autenticidad, seguridad y confidencialidad.
 
 1. El Departamento de Educación establecerá los procedimientos oportunos para garantizar la autenticidad de los documentos oficiales de evaluación, la integridad de los datos recogidos en los mismos y su supervisión y custodia, así como su conservación y traslado en caso de supresión o extinción del centro.
 
-2. En lo referente a la obtención de los datos personales del alumnado, a la cesión de los mismos de unos centros a otros y a la seguridad y confidencialidad de estos, se estará a lo dispuesto en la legislación vigente en materia de protección de datos de carácter personal y, en todo caso, a lo establecido en la disposición adicional vigesimotercerade la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+2. En lo referente a la obtención de los datos personales del alumnado, a la cesión de los mismos de unos centros a otros y a la seguridad y confidencialidad de estos, se estará a lo dispuesto en la legislación vigente en materia de protección de datos de carácter personal y, en todo caso, a lo establecido en la disposición adicional vigesimotercera de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
 
 3. Los documentos oficiales de evaluación y sus procedimientos de validación descritos en los apartados anteriores podrán ser sustituidos por sus equivalentes realizados por medios electrónicos, informáticos o telemáticos, siempre que quede garantizada su autenticidad, integridad y conservación y se cumplan las garantías y los requisitos establecidos por la Ley Orgánica 3/2018, de 5 de diciembre, y por la Ley 39/2015, de 1 de octubre, así como por la normativa que las desarrolla.
 
 4. El expediente electrónico de la alumna o del alumno estará constituido, al menos, por los datos contenidos en los documentos oficiales de evaluación, y cumplirá con lo establecido en el Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica.
 
-## Disposición Adicional Primera.Implantación y horario.
+## Disposición Adicional Primera. Implantación y horario.
 
 El Departamento de Educación, mediante orden foral, regulará la implantación y el horario de estas enseñanzas.
 
-## Disposición Adicional Segunda.Enseñanzas de religión.
+## Disposición Adicional Segunda. Enseñanzas de religión.
 
-1. Las enseñanzas de religión se incluirán en el Bachillerato de acuerdo con lo establecido en la disposición adicional primeradel Real Decreto 243/2022, de 5 de abril, por el que se establecen la ordenación y las enseñanzas mínimas del Bachillerato, que desarrolla lo recogido en la disposición adicional segundade la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+1. Las enseñanzas de religión se incluirán en el Bachillerato de acuerdo con lo establecido en la disposición adicional primera del Real Decreto 243/2022, de 5 de abril, por el que se establecen la ordenación y las enseñanzas mínimas del Bachillerato, que desarrolla lo recogido en la disposición adicional segunda de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
 
 2. El Departamento de Educación garantizará que, al inicio del curso, las alumnas y alumnos mayores de edad, así como las madres, padres, tutoras o tutores del alumnado menor de edad, puedan manifestar su voluntad de recibir o no enseñanzas de religión.
 
@@ -553,17 +550,17 @@ El Departamento de Educación, mediante orden foral, regulará la implantación 
 
 5. Con el fin de garantizar el principio de igualdad y la libre concurrencia, las calificaciones que se hubieran obtenido en la evaluación de las enseñanzas de religión no se computarán en la obtención de la nota media a efectos de acceso a otros estudios ni en las convocatorias para la obtención de becas y ayudas al estudio en que deban entrar en concurrencia los expedientes académicos.
 
-## Disposición Adicional Tercera.Enseñanzas del sistema educativo español impartidas en lenguas extranjeras.
+## Disposición Adicional Tercera. Enseñanzas del sistema educativo español impartidas en lenguas extranjeras.
 
 El Departamento de Educación podrá autorizar que una parte de las materias del currículo se impartan en lenguas extranjeras, sin que ello suponga modificación de los aspectos básicos del currículo regulados en el presente decreto foral. En este caso, procurará que a lo largo de la etapa las alumnas y alumnos adquieran la terminología propia de las materias, tanto en la lengua extranjera como en castellano o, si fuera el caso, en euskera.
 
-## Disposición Adicional Cuarta.Educación de personas adultas.
+## Disposición Adicional Cuarta. Educación de personas adultas.
 
 1. Corresponde al Departamento de Educación adoptar las medidas oportunas para que las personas adultas dispongan de una oferta específica de estos estudios organizada de acuerdo con sus características.
 
 2. Igualmente, corresponde al Departamento de Educación organizar la oferta pública de educación a distancia con el fin de dar una respuesta adecuada a la formación permanente de las personas adultas. Esta oferta incluirá el uso de las tecnologías de la información y la comunicación.
 
-3. Con el fin de adaptar la oferta del Bachillerato al principio de flexibilidad que rige la educación de personas adultas, en la oferta que realice el Departamento de Educación para dichas personas adultas no será de aplicación lo dispuesto en los apartados 1 y 2 del artículo 20del presente decreto foral.
+3. Con el fin de adaptar la oferta del Bachillerato al principio de flexibilidad que rige la educación de personas adultas, en la oferta que realice el Departamento de Educación para dichas personas adultas no será de aplicación lo dispuesto en los apartados 1 y 2 del artículo 20 del presente decreto foral.
 
 4. Las alumnas y alumnos que cursen Bachillerato en el marco de la oferta específica establecida por el Departamento de Educación para personas adultas obtendrán el título siempre que hayan obtenido evaluación positiva en todas las materias de los dos cursos de Bachillerato, o en todas las materias salvo en una. En este último caso, se deberán reunir las condiciones siguientes:
 
@@ -575,25 +572,25 @@ c) Que la alumna o alumno se haya presentado a todas las pruebas y realizado tod
 
 d) Que la media aritmética de las calificaciones obtenidas en todas las materias de la etapa sea igual o superior a cinco.
 
-5. Asimismo, el alumnado que curse estas enseñanzas y se encuentre en posesión de alguno de los títulos a los que se refiere el artículo 22del presente decreto foral, podrá obtener el título de Bachiller mediante el procedimiento previsto en el citado artículo.
+5. Asimismo, el alumnado que curse estas enseñanzas y se encuentre en posesión de alguno de los títulos a los que se refiere el artículo 22 del presente decreto foral, podrá obtener el título de Bachiller mediante el procedimiento previsto en el citado artículo.
 
-## Disposición Adicional Quinta.Obtención de nuevas modalidades de Bachillerato.
+## Disposición Adicional Quinta. Obtención de nuevas modalidades de Bachillerato.
 
 Quienes hayan obtenido el título de Bachiller en una determinada modalidad podrán obtener un nuevo título en cualesquiera otras de las modalidades de Bachillerato en los términos que establezca el Departamento de Educación, mediante la superación de las materias de modalidad de primer y segundo curso que, conforme a lo previsto en el presente decreto foral, se requieren para la modalidad elegida.
 
-## Disposición Adicional Sexta.Simultaneidad de estudios.
+## Disposición Adicional Sexta. Simultaneidad de estudios.
 
 En el marco de lo establecido en el presente decreto foral, el Departamento de Educación facilitará la posibilidad de cursar simultáneamente las Enseñanzas Artísticas Profesionales y la Educación Secundaria. Con este fin, se podrán adoptar las oportunas medidas de organización y de ordenación académica que incluirán, entre otras, las convalidaciones y la creación de centros integrados.
 
-## Disposición Transitoria Primera.Aplicabilidad, durante el año académico 20222023, del Decreto Foral 25/2015, de 22 de abril, por el que se establece el currículo de las enseñanzas del Bachillerato en la Comunidad Foral de Navarra.
+Disposición Transitoria Primera. Aplicabilidad, durante el año académico 20222023, del Decreto Foral 25/2015, de 22 de abril, por el que se establece el currículo de las enseñanzas del Bachillerato en la Comunidad Foral de Navarra.
 
 1. Durante el año académico 2022-2023, las enseñanzas reguladas de acuerdo con el Decreto Foral 25/2015, de 22 de abril, por el que se establece el currículo de las enseñanzas del Bachillerato en la Comunidad Foral de Navarra, serán de aplicación en el segundo curso de Bachillerato.
 
 2. Durante el año académico 2022-2023, los estándares de aprendizaje evaluables que figuran en los anexos del citado Decreto Foral 25/2015, de 22 de abril, tendrán carácter meramente orientativo para el segundo curso de Bachillerato.
 
-## Disposición Transitoria Segunda.Evaluación durante el año académico 20222023.
+## Disposición Transitoria Segunda. Evaluación durante el año académico 20222023.
 
-Durante el año académico 2022-2023, en el segundo curso de Bachillerato será de aplicación lo dispuesto en los capítulos Iy Vdel Real Decreto 984/2021, de 16 de noviembre, por el que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional.
+Durante el año académico 2022-2023, en el segundo curso de Bachillerato será de aplicación lo dispuesto en los capítulos I y V del Real Decreto 984/2021, de 16 de noviembre, por el que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional.
 
 ## Disposición Derogatoria Única
 
@@ -601,15 +598,15 @@ Durante el año académico 2022-2023, en el segundo curso de Bachillerato será 
 
 2. En las normas de igual o inferior rango, queda derogado todo aquello que se oponga a lo establecido en el presente decreto foral.
 
-## Disposición Final Primera.Calendario de implantación.
+## Disposición Final Primera. Calendario de implantación.
 
 Lo dispuesto en el presente decreto foral se implantará para el primer curso de Bachillerato en el curso escolar 2022-2023, y para el segundo curso de Bachillerato en el curso 2023-2024.
 
-## Disposición Final Segunda.Desarrollo normativo.
+## Disposición Final Segunda. Desarrollo normativo.
 
 Se autoriza al consejero o consejera competente en materia educativa para dictar cuantas disposiciones sean precisas para la ejecución y desarrollo de lo establecido en el presente decreto foral.
 
-## Disposición Final Tercera.Entrada en vigor.
+## Disposición Final Tercera. Entrada en vigor.
 
 El presente decreto foral entrará en vigor el día siguiente al de su publicación en el Boletín Oficial de Navarra.
 
@@ -617,4 +614,6 @@ ANEXOS.
 
 ANEXOS
 
-Vínculo a objeto
+Contacte con nosotros |
+Accesibilidad |
+Aviso legal |

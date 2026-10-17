@@ -1,7 +1,8 @@
 ---
 id: norm-mur-d433-2023
 codigo_sintetizado: D433/2023
-titulo: Decreto n.º 433/2023, de 14 de diciembre, por el que se establecen los Órganos Directivos de la Consejería de Educación, Formación Profesional y Empleo
+titulo: Decreto n.º 433/2023, de 14 de diciembre, por el que se establecen los Órganos
+  Directivos de la Consejería de Educación, Formación Profesional y Empleo
 jurisdiccion: Murcia
 ambito: Autonómico
 organo_emisor: Consejería de Educación, Formación Profesional y Empleo
@@ -23,19 +24,9 @@ tags:
 - consejeria_educacion
 - organos_directivos
 - administracion_educativa
-relaciones:
-  fundamentado_en:
-  - norma_id: norm-mur-lo-4-1982
-    tipo: Ley Orgánica
-    numero: 4/1982
-    titulo: Ley Orgánica 4/1982, de 9 de junio, de Estatuto de Autonomía para la Región de Murcia
-  - norma_id: norm-mur-l-6-2004
-    tipo: Ley
-    numero: 6/2004
-    titulo: Ley 6/2004, de 28 de diciembre, del Estatuto del Presidente y del Consejo de Gobierno de la Región de Murcia
-  desarrolla: []
+relaciones: {}
+fundamentos_derecho: []
 ---
-
 # Decreto n.º 433/2023, de 14 de diciembre, por el que se establecen los Órganos Directivos de la Consejería de Educación, Formación Profesional y Empleo
 
 ## Preámbulo

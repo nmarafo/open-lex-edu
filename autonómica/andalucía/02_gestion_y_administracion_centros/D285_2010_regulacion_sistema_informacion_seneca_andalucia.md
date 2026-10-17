@@ -26,7 +26,12 @@ fundamentos_derecho:
 - norma_id: norm-es-2003-23399
 - norma_id: norm-es-1999-23750
 - norma_id: norm-es-2008-979
+relaciones: {}
+categoria: 02_gestion_y_administracion_centros
+fecha_promulgacion: '2010-05-26'
+comunidad_autonoma: Andalucía
 ---
+
 # Decreto 285/2010, de 11 de mayo, por el que se regula el Sistema de Información Séneca y se establece su utilización para la gestión del sistema educativo andaluz.
 
 ## Preámbulo
@@ -675,3 +680,16 @@ redactado de la siguiente forma:
 «d) Los proyectos de convenios o acuerdos en materia 
 educativa que se propongan en aplicación de los artículos 245 
 y 246 del Estatuto de Autonomía para Andalucía.»
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía.](../01_marco_normativo_general_y_organico/L12_2007_promocion_igualdad_genero_andalucia.md)
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [Ley 4/1984, de 9 de enero, de Consejos Escolares de Andalucía](../04_organizacion_escolar_y_funcionamiento/L4_1984_consejos_escolares_andalucia.md)
+- [**BOE-A-2003-23399**](../../../estatal/02_gestion_y_administracion_centros/L59_2003_firma_electronica.md)
+- [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- [**BOE-A-2008-979**](../../../estatal/02_gestion_y_administracion_centros/LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md)

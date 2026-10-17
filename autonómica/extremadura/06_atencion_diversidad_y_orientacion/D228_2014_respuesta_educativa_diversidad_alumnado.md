@@ -29,8 +29,11 @@ relaciones:
   - norma_id: norm-es-lo-2-2006
   fundamentado_en:
   - norma_id: norm-ext-l-4-2011
+fundamentos_derecho:
+- norma_id: norm-es-2013-12632
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-ext-l-4-2011
 ---
-
 ## Preámbulo
 
 NÚMERO 202
@@ -233,7 +236,7 @@ estrictamente como un conjunto de medidas tendentes a cubrir las necesidades de 
 
 alumnos.
 
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación, pone de manifiesto en su preámbulo
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, pone de manifiesto en su preámbulo
 
 que la educación constituye un instrumento de mejora de la condición humana y de la vida
 
@@ -277,7 +280,7 @@ quieren una continua y reflexiva adecuación del sistema educativo a las distint
 
 de aprendizaje.
 
-En el plano autonómico, la Ley 4/2011, de 7 de marzo, de Educación de Extremadura, en su
+En el plano autonómico, la [Ley 4/2011](../01_marco_normativo_general_y_organico/L4_2011_educacion_extremadura.md), de 7 de marzo, de Educación de Extremadura, en su
 
 ### artículo 2 contempla que el modelo educativo extremeño se fundamenta, entre sus principios,
 
@@ -353,7 +356,7 @@ madura recoge las indicaciones establecidas en la Estrategia Europea sobre Disca
 
 Derechos de las Personas con Discapacidad adoptado por las Naciones Unidas en 2006, de
 
-aplicación en España desde 2008 así como el Real Decreto Legislativo 1/2013, de 29 de no-
+aplicación en España desde 2008 así como el [Real Decreto Legislativo 1/2013](../../../estatal/07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md), de 29 de no-
 
 viembre, por el que se aprueba el Texto Refundido de la Ley General de derechos de las per-
 
@@ -517,7 +520,7 @@ Martes, 21 de octubre de 2014
 
 ### Artículo 2. Concepto de atención a la diversidad.
 
-Según lo establecido en el artículo 12 de la Ley 4/2011, de 7 de marzo, de Educación de Ex-
+Según lo establecido en el artículo 12 de la [Ley 4/2011](../01_marco_normativo_general_y_organico/L4_2011_educacion_extremadura.md), de 7 de marzo, de Educación de Ex-
 
 tremadura, se entiende como atención a la diversidad el conjunto de actuaciones educativas
 
@@ -609,7 +612,7 @@ NÚMERO 202
 
 Martes, 21 de octubre de 2014
 
-a) La Ley 4/2011, de 7 de marzo, de Educación de Extremadura establece en el artículo
+a) La [Ley 4/2011](../01_marco_normativo_general_y_organico/L4_2011_educacion_extremadura.md), de 7 de marzo, de Educación de Extremadura establece en el artículo
 
 13.1 que los centros educativos diseñarán un Plan para la mejora del éxito educativo
 
@@ -1077,7 +1080,7 @@ especiales en las etapas de Educación Primaria y Educación Secundaria Obligato
 
 centros ordinarios, sin perjuicio de la permanencia durante un curso más en la etapa,
 
-prevista en el artículo 20.4 de la Ley Orgánica 2/2006, de 3 de mayo.
+prevista en el artículo 20.4 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 
 h) Atención educativa al alumnado que, por circunstancias diversas, presenta dificultades
 
@@ -1537,7 +1540,7 @@ tribuyan al desarrollo integral de las capacidades personales de estos alumnos.
 
 1.
 
-De acuerdo con lo establecido en el artículo 78.1 de la Ley Orgánica 2/2006, tendrán es-
+De acuerdo con lo establecido en el artículo 78.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), tendrán es-
 
 ta consideración los alumnos y alumnas que, por proceder de otros países o por cualquier
 
@@ -1999,7 +2002,7 @@ educación.
 
 4.
 
-Según establece el artículo 86.2 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación,
+Según establece el artículo 86.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación,
 
 se garantizará una adecuada y equilibrada escolarización del alumnado con necesidad es-
 
@@ -2575,7 +2578,7 @@ los que forman parte.
 
 1.
 
-De acuerdo con el artículo 110.2 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación,
+De acuerdo con el artículo 110.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación,
 
 se promoverán programas para adecuar las condiciones físicas y tecnológicas de los cen-
 
@@ -2955,7 +2958,7 @@ PARTICIPACIÓN Y COORDINACIÓN
 
 1.
 
-De conformidad con el artículo 71.4 de la Ley Orgánica 2/2006, de 3 de mayo, de Educa-
+De conformidad con el artículo 71.4 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educa-
 
 ción, se asegurará la participación de los padres o tutores legales en las decisiones que
 
@@ -3083,7 +3086,7 @@ FORMACIÓN E INNOVACIÓN
 
 1.
 
-De conformidad con el artículo 158 de la Ley 4/2011, de 7 de marzo, de Educación de Ex-
+De conformidad con el artículo 158 de la [Ley 4/2011](../01_marco_normativo_general_y_organico/L4_2011_educacion_extremadura.md), de 7 de marzo, de Educación de Ex-
 
 tremadura, la formación permanente constituye un derecho y un deber de todo el profe-
 
@@ -3162,3 +3165,17 @@ JOSÉ ANTONIO MONAGO TERRAZA
 La Consejera de Educación y Cultura,
 
 TRINIDAD NOGALES BASARRATE
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L4_2011 Ley de Educacion de Extremadura**](../01_marco_normativo_general_y_organico/L4_2011_educacion_extremadura.md)
+
+### Fundamentos de Derecho
+- [**BOE-A-2013-12632**](../../../estatal/07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L4_2011 Ley de Educacion de Extremadura**](../01_marco_normativo_general_y_organico/L4_2011_educacion_extremadura.md)
+

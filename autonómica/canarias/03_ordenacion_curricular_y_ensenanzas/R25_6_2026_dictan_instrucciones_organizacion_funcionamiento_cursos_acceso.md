@@ -61,14 +61,6 @@ relaciones:
     - Art. 108
     - Art. 112
     - Art. 109
-  - norma_id: norm-es-lo-2-2006
-    articulos_destino:
-    - Art. 46
-    - Art. 5
-    - Art. 41
-    - Art. 108
-    - Art. 112
-    - Art. 109
   - norma_id: norm-es-rd-132-2010
     articulos_destino:
     - Art. 46
@@ -85,14 +77,6 @@ relaciones:
     - Art. 108
     - Art. 112
     - Art. 109
-  - norma_id: norm-es-2021-20113
-    articulos_destino:
-    - Art. 46
-    - Art. 5
-    - Art. 41
-    - Art. 108
-    - Art. 112
-    - Art. 109
   - norma_id: norm-es-rd-659-2023
     articulos_destino:
     - Art. 46
@@ -101,35 +85,7 @@ relaciones:
     - Art. 108
     - Art. 112
     - Art. 109
-  - norma_id: norm-es-2010-12201
-    articulos_destino:
-    - Art. 46
-    - Art. 5
-    - Art. 41
-    - Art. 108
-    - Art. 112
-    - Art. 109
-  - norma_id: norm-es-lo-3-2020
-    articulos_destino:
-    - Art. 46
-    - Art. 5
-    - Art. 41
-    - Art. 108
-    - Art. 112
-    - Art. 109
-  - norma_id: norm-can-res-boc-2024-230-25
-  - norma_id: norm-es-rd-659-2023
-  - norma_id: norm-can-res-boc-2024-230-25
-    articulos_destino:
-    - Art. 113
-    - Art. 22
-    - Art. 2
   - norma_id: norm-es-rd-243-2022
-    articulos_destino:
-    - Art. 113
-    - Art. 22
-    - Art. 2
-  - norma_id: norm-es-rd-659-2023
     articulos_destino:
     - Art. 113
     - Art. 22
@@ -142,9 +98,6 @@ relaciones:
     articulos_destino:
     - Art. 41
   - norma_id: norm-es-2010-12201
-    articulos_destino:
-    - Art. 41
-  - norma_id: norm-es-lo-3-2020
     articulos_destino:
     - Art. 41
   fundamentado_en:
@@ -178,7 +131,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-can-d-84-2024
   - norma_id: norm-can-res-boc-2024-230-25
@@ -197,9 +149,8 @@ fundamentos_derecho:
 - norma_id: norm-can-l-6-2014
 - norma_id: norm-can-d-30-2023
 - norma_id: norm-can-res-boc-2024-230-25
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-can-res-134
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-can-res-134
 - norma_id: norm-es-rd-132-2010
 - norma_id: norm-es-lo-3-2022
 - norma_id: norm-es-2021-20113
@@ -217,12 +168,12 @@ Segundo.- Las características de estos cursos venían establecidas en la Resolu
 Primero.- La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece en el apartado 2 del artículo 5 que "el.
 
 sistema educativo tiene como principio básico propiciar la educación permanente. A tal efecto, preparará a los alumnos para aprender por sí mismos y facilitará a las personas adultas su incorporación a las distintas enseñanzas, favoreciendo la conciliación del aprendizaje con otras responsabilidades y actividades".
-Segundo.- La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, determina en su artículo único, apartado treinta y cinco, los términos en que queda redactado el artículo 41 "Condiciones de acceso y admisión", y establece los requisitos para el acceso a los ciclos formativos. Así, en su apartado 41.2.b) señala como una de las condiciones para el acceso a ciclos formativos de grado medio "haber superado un curso de formación específico preparatorio para el acceso a ciclos de grado medio en centros públicos o privados autorizados por la Administración educativa". Por su parte, y en lo referido a los ciclos formativos de grado superior, el apartado 41.3.b) incluye como posible vía de acceso "haber superado un curso de formación específico preparatorio para el acceso a ciclos de grado superior en centros públicos o privados autorizados por la Administración educativa".
+Segundo.- La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, determina en su artículo único, apartado treinta y cinco, los términos en que queda redactado el artículo 41 "Condiciones de acceso y admisión", y establece los requisitos para el acceso a los ciclos formativos. Así, en su apartado 41.2.b) señala como una de las condiciones para el acceso a ciclos formativos de grado medio "haber superado un curso de formación específico preparatorio para el acceso a ciclos de grado medio en centros públicos o privados autorizados por la Administración educativa". Por su parte, y en lo referido a los ciclos formativos de grado superior, el apartado 41.3.b) incluye como posible vía de acceso "haber superado un curso de formación específico preparatorio para el acceso a ciclos de grado superior en centros públicos o privados autorizados por la Administración educativa".
 
 En el Preámbulo de esta Ley se establece que "es importante resaltar que todos los alumnos o alumnas que finalizan la educación secundaria obligatoria, además de poder incorporarse al mundo laboral, deben tener opciones de formación posterior. Por esta razón, los alumnos y alumnas que no obtengan el título correspondiente recibirán una certificación oficial en la que constará el número de años cursados y el nivel de adquisición de las competencias. Asimismo, recibirán un consejo orientador individualizado que incluirá una propuesta sobre la opción u opciones académicas o profesionales más convenientes para continuar su proceso formativo".
-Tercero.- La [Ley Orgánica 3/2022](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de Ordenación e Integración de la Formación Profesional, establece, en el artículo 46, que las Administraciones educativas ofertarán cursos de formación específicos preparatorios para el acceso a la formación profesional destinados a personas que no cumplan los requisitos de acceso, y que "la superación de la totalidad o de parte de estos cursos dependientes de las Administraciones educativas comportará la exención, total o parcial, de la prueba de acceso, considerando, en su caso, la posesión de un grado A, B o C de formación profesional o de experiencia laboral".
+Tercero.- La [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de Ordenación e Integración de la Formación Profesional, establece, en el artículo 46, que las Administraciones educativas ofertarán cursos de formación específicos preparatorios para el acceso a la formación profesional destinados a personas que no cumplan los requisitos de acceso, y que "la superación de la totalidad o de parte de estos cursos dependientes de las Administraciones educativas comportará la exención, total o parcial, de la prueba de acceso, considerando, en su caso, la posesión de un grado A, B o C de formación profesional o de experiencia laboral".
 Cuarto.- La [Ley 6/2014](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md), de 25 de julio, Canaria de Educación No Universitaria, establece en su artículo 5 que uno de los objetivos del sistema educativo canario es "garantizar el desarrollo integral de todas las personas para que puedan alcanzar el mayor nivel en sus capacidades que les permitan el pleno ejercicio de sus derechos y deberes de ciudadanía, así como una adecuada inclusión social y profesional".
-Quinto.- El [Real Decreto 659/2023](R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, modificado por el Real Decreto 658/2024, de 9 de julio, por el que se modifican el [Real Decreto 132/2010](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md), de 12 de febrero, por el que se establecen los requisitos mínimos de los centros que impartan las enseñanzas del segundo ciclo de la educación infantil, la educación primaria y la educación secundaria, y el [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional específica, en consonancia con lo establecido por los artículos 41.2.b) y 41.3.b) de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, las condiciones para el acceso a ciclos formativos. En este sentido, los artículos 108 y 112 recogen, respectivamente, como una de las posibles vías de acceso a los ciclos formativos de grado medio y grado superior, "haber superado un curso de formación específico preparatorio y gratuito". Con respecto a las características de este tipo de cursos, el artículo 109 contempla "una.
+Quinto.- El [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, modificado por el Real Decreto 658/2024, de 9 de julio, por el que se modifican el [Real Decreto 132/2010](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md), de 12 de febrero, por el que se establecen los requisitos mínimos de los centros que impartan las enseñanzas del segundo ciclo de la educación infantil, la educación primaria y la educación secundaria, y el [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional específica, en consonancia con lo establecido por los artículos 41.2.b) y 41.3.b) de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, las condiciones para el acceso a ciclos formativos. En este sentido, los artículos 108 y 112 recogen, respectivamente, como una de las posibles vías de acceso a los ciclos formativos de grado medio y grado superior, "haber superado un curso de formación específico preparatorio y gratuito". Con respecto a las características de este tipo de cursos, el artículo 109 contempla "una.
 
 duración máxima de 400 horas" para el acceso a ciclos formativos de grado medio, y el artículo 113, "una duración máxima de 600 horas" para el acceso a ciclos formativos de grado superior. En ambos casos se establece que "las Administraciones educativas determinarán los centros públicos que podrán impartir estos cursos".
 Sexto.- El Real Decreto 86/2025, de 11 de febrero, por el que se desarrolla la evaluación y acreditación de las competencias básicas adquiridas por experiencia laboral, por vías no formales de formación y aprendizajes informales, establece en su Anexo I un marco de referencia para la evaluación y acreditación de las competencias básicas de las personas adultas.
@@ -230,7 +181,7 @@ Sexto.- El Real Decreto 86/2025, de 11 de febrero, por el que se desarrolla la e
 Asimismo, en el artículo 22 termina.
 
 los niveles del marco de referencia en que se basarán los currículos de los cursos de formación preparatorios para acceder al grado D (ciclos formativos de grado medio y superior) y faculta a las Administraciones educativas para incorporar otras competencias clave que sean imprescindibles para cursar con éxito los ciclos formativos de grado superior correspondientes.
-Séptimo.- El [Decreto 30/2023](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md), de 16 de marzo, por el que se establece la ordenación y el currículo de la Educación Secundaria Obligatoria y del Bachillerato en la Comunidad Autónoma de Canarias, recoge en su artículo 4 las competencias clave cuyo desarrollo y adquisición quedarán garantizados en el currículo de ambas enseñanzas. Dicho currículo queda establecido, para las materias de Bachillerato, en el Anexo 3 del citado Decreto. Por todo lo anteriormente expuesto, y de conformidad con lo establecido en el artículo 19 del [Decreto 212/1991](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md), de 11 de septiembre, de organización de los Departamentos de la Administración Autonómica de Canarias, así como en la disposición final cuarta y en el artículo 17 del [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md), de 10 de junio, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, que asigna competencias generales y específicas a la Dirección General de Ordenación de las Enseñanzas, Inclusión e Innovación,
+Séptimo.- El [Decreto 30/2023](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md), de 16 de marzo, por el que se establece la ordenación y el currículo de la Educación Secundaria Obligatoria y del Bachillerato en la Comunidad Autónoma de Canarias, recoge en su artículo 4 las competencias clave cuyo desarrollo y adquisición quedarán garantizados en el currículo de ambas enseñanzas. Dicho currículo queda establecido, para las materias de Bachillerato, en el Anexo 3 del citado Decreto. Por todo lo anteriormente expuesto, y de conformidad con lo establecido en el artículo 19 del [Decreto 212/1991](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md), de 11 de septiembre, de organización de los Departamentos de la Administración Autonómica de Canarias, así como en la disposición final cuarta y en el artículo 17 del [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md), de 10 de junio, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, que asigna competencias generales y específicas a la Dirección General de Ordenación de las Enseñanzas, Inclusión e Innovación,
 RESUELVO:
 Primero.- Dictar instrucciones para la organización y el funcionamiento de los cursos de acceso directo a ciclos formativos, CAD2 y CAD3 (cursos de formación preparatorios para acceder a ciclos formativos de grado medio y superior), que se impartirán en centros de educación de personas adultas ( CEPA) y centros de educación a distancia (CEAD) de la Comunidad Autónoma de Canarias, según se determina en los anexos y apéndices de la presente Resolución.
 Segundo.- Ordenar la publicación de la presente Resolución en el Boletín Oficial de Canarias, así como en la web de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes para su general conocimiento.
@@ -361,7 +312,7 @@ APÉNDICE VI. Certificado de calificaciones: Curso de acceso directo a ciclos fo
 
 CURSO DE ACCESO DIRECTO A CICLOS FORMATIVOS DE GRADO MEDIO (CAD2) El "Curso de acceso directo a ciclos formativos de grado medio" (CAD2) regulado en la presente Resolución se corresponde con el denominado "Curso de formación preparatorio para acceder a ciclos formativos de grado medio" establecido en el artículo 109 l.
 
-[Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, y se ajusta, en consecuencia, a las características establecidas en dicha norma.
+[Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, y se ajusta, en consecuencia, a las características establecidas en dicha norma.
 
 1. Características.
 
@@ -417,9 +368,9 @@ COMPETENCIAS BÁSICAS Modalidad presencial Modalidad semipresencial HLG* presenc
 
 3. Currículo, programación y evaluación.
 
-**3.1.** Currículo. Según lo establecido en el artículo 109 l [Real.
+**3.1.** Currículo. Según lo establecido en el artículo 109 l Real.
 
-Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, el "currículo de referencia para la organización del curso se centrará en las competencias básicas que permitan cursar con éxito los ciclos de Formación Profesional de grado medio y se organizará de acuerdo con el procedimiento de acreditación de las competencias básicas para personas adultas que se regule". Dicha regulación queda establecida en el Real Decreto 86/2025, de 11 de febrero, de evaluación y acreditación de las competencias básicas adquiridas por experiencia laboral, por vías no formales de formación y aprendizajes informales. Según el artículo 22, este curso que da acceso directo a ciclos formativos de grado medio tendrá como referente el nivel 3 de competencias básicas del marco de referencia descrito en el Anexo I de la citada norma.
+Decreto 659/2023, de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, el "currículo de referencia para la organización del curso se centrará en las competencias básicas que permitan cursar con éxito los ciclos de Formación Profesional de grado medio y se organizará de acuerdo con el procedimiento de acreditación de las competencias básicas para personas adultas que se regule". Dicha regulación queda establecida en el Real Decreto 86/2025, de 11 de febrero, de evaluación y acreditación de las competencias básicas adquiridas por experiencia laboral, por vías no formales de formación y aprendizajes informales. Según el artículo 22, este curso que da acceso directo a ciclos formativos de grado medio tendrá como referente el nivel 3 de competencias básicas del marco de referencia descrito en el Anexo I de la citada norma.
 
 **3.2.** Programación. Las programaciones didácticas se adecuarán al nivel de competencia curricular, a las características del alumnado y a la carga horaria asignada. Las programaciones deberán incluir, como mínimo, los siguientes apartados:
 • Dominios competenciales.
@@ -506,7 +457,7 @@ COMPETENCIAS BÁSICAS / TUTORÍA ATRIBUCIÓN DOCENTE Competencia básica comunic
 
 CURSO DE ACCESO DIRECTO A CICLOS FORMATIVOS DE GRADO SUPERIOR (CAD3) El "Curso de acceso directo a ciclos formativos de grado superior" (CAD3) regulado en la presente Resolución se corresponde con el denominado "Curso de formación preparatorio para acceder a ciclos formativos de grado medio" establecido en el artículo 113 l.
 
-[Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, y se ajusta, en consecuencia, a las características establecidas en dicha norma.
+[Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, y se ajusta, en consecuencia, a las características establecidas en dicha norma.
 
 1. Características.
 
@@ -576,7 +527,7 @@ Las sesiones de clase se distribuirán en horas lectivas grupales ( HLG) y horas
 
 3. Currículo, programación y evaluación.
 
-**3.1.** Currículo. Según lo establecido en el artículo 113.3 del [Real Decreto 659/2023](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, el currículo de referencia para la organización del curso "se centrará en las competencias que permitan cursar con éxito los ciclos de formación profesional de grado superior" y "se organizará en bloques, con carácter instrumental, de acuerdo con el desarrollo reglamentario del procedimiento de acreditación de las competencias básicas para personas adultas que se regule". Dicho procedimiento queda establecido en el Real Decreto 86/2025, de 11 de febrero, de evaluación y acreditación de las competencias básicas adquiridas por experiencia laboral, por vías no formales de formación y aprendizajes informales. Según su artículo 22.2, el curso que da acceso directo a ciclos formativos de grado superior tendrá como referente el nivel 4 de competencias básicas del marco de referencia, incluido en el Anexo I del citado real decreto. También el artículo 22.2 del Real Decreto 86/2025 faculta a las Administraciones educativas para "incorporar aquellas otras competencias clave a las que se refiere el artículo 2.b) del [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril, por el que se establecen la ordenación y las enseñanzas mínimas del Bachillerato, siempre que a su criterio sean imprescindibles para cursar con éxito ciclos formativos de grado superior". Es por ello que se ha incorporado a la estructura del curso una parte específica con competencias clave que, además de contribuir al desarrollo de las tres competencias básicas del marco de referencia (comunicativa en lengua castellana, matemática y digital), faciliten que el alumnado adquiera las competencias necesarias para cursar y superar un ciclo formativo de grado superior de la familia profesional vinculada a la opción elegida.
+**3.1.** Currículo. Según lo establecido en el artículo 113.3 del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, el currículo de referencia para la organización del curso "se centrará en las competencias que permitan cursar con éxito los ciclos de formación profesional de grado superior" y "se organizará en bloques, con carácter instrumental, de acuerdo con el desarrollo reglamentario del procedimiento de acreditación de las competencias básicas para personas adultas que se regule". Dicho procedimiento queda establecido en el Real Decreto 86/2025, de 11 de febrero, de evaluación y acreditación de las competencias básicas adquiridas por experiencia laboral, por vías no formales de formación y aprendizajes informales. Según su artículo 22.2, el curso que da acceso directo a ciclos formativos de grado superior tendrá como referente el nivel 4 de competencias básicas del marco de referencia, incluido en el Anexo I del citado real decreto. También el artículo 22.2 del Real Decreto 86/2025 faculta a las Administraciones educativas para "incorporar aquellas otras competencias clave a las que se refiere el artículo 2.b) del [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril, por el que se establecen la ordenación y las enseñanzas mínimas del Bachillerato, siempre que a su criterio sean imprescindibles para cursar con éxito ciclos formativos de grado superior". Es por ello que se ha incorporado a la estructura del curso una parte específica con competencias clave que, además de contribuir al desarrollo de las tres competencias básicas del marco de referencia (comunicativa en lengua castellana, matemática y digital), faciliten que el alumnado adquiera las competencias necesarias para cursar y superar un ciclo formativo de grado superior de la familia profesional vinculada a la opción elegida.
 
 **3.2.** Programación. Las programaciones didácticas se adecuarán al nivel de competencia curricular, a las características del alumnado y a la carga horaria asignada. Las programaciones deberán incluir, como mínimo, los siguientes apartados:
 • Dominio competencial.
@@ -789,65 +740,56 @@ APÉNDICE XII SOLICITUD DE EXENCIÓN EN EL CURSO DE ACCESO DIRECTO A CICLOS FORM
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
-- **Fundamentado en**: [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
-- **Fundamentado en**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
-- **Fundamentado en**: [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
-- **Fundamentado en**: [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
-- **Fundamentado en**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **Decreto BOC 212/1991**
+- **Fundamentado en**: **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **Resolucion BOC 134**
+- **Fundamentado en**: **Resolucion BOC 25**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **LO3_2022 Ley de Ordenacion e Integracion de la FP**
+- **Fundamentado en**: **RD132_2010 Requisitos Minimos de Centros Docentes**
+- **Fundamentado en**: **RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**
+- **Fundamentado en**: **RD659_2023 Ordenacion General de la Formacion Profesional**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
-- [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
-- [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
-- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
-- [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
-- [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **LO2_2006 Ley Organica de Educacion**
+- **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **Resolucion BOC 25**
+- **Resolucion BOC 134**
+- **RD132_2010 Requisitos Minimos de Centros Docentes**
+- **BOE-A-2021-20113**
+- **LO3_2022 Ley de Ordenacion e Integracion de la FP**
+- **RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**
+- **RD659_2023 Ordenacion General de la Formacion Profesional**
+- **BOE-A-2010-12201**
+- **Decreto BOC 212/1991**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 5)
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 5)
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 5)
-- **Desarrolla**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md) (Art. 46, Art. 5, Art. 41, Art. 108, Art. 112, Art. 109)
-- **Desarrolla**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 46, Art. 5, Art. 41, Art. 108, Art. 112, Art. 109)
-- **Desarrolla**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md) (Art. 46, Art. 5, Art. 41, Art. 108, Art. 112, Art. 109)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 46, Art. 5, Art. 41, Art. 108, Art. 112, Art. 109)
-- **Desarrolla**: [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md) (Art. 46, Art. 5, Art. 41, Art. 108, Art. 112, Art. 109)
-- **Desarrolla**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md) (Art. 46, Art. 5, Art. 41, Art. 108, Art. 112, Art. 109)
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 46, Art. 5, Art. 41, Art. 108, Art. 112, Art. 109)
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 46, Art. 5, Art. 41, Art. 108, Art. 112, Art. 109)
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 46, Art. 5, Art. 41, Art. 108, Art. 112, Art. 109)
-- **Desarrolla**: `norm-es-lo-3-2020` (Art. 46, Art. 5, Art. 41, Art. 108, Art. 112, Art. 109)
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Desarrolla**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - **Desarrolla**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- **Desarrolla**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
+- **Desarrolla**: [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
+- **Desarrolla**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
 - **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- **Desarrolla**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md) (Art. 113, Art. 22, Art. 2)
-- **Desarrolla**: [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md) (Art. 113, Art. 22, Art. 2)
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) (Art. 113, Art. 22, Art. 2)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 41)
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 41)
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 41)
-- **Modifica**: `norm-es-lo-3-2020` (Art. 41)
-- **Fundamentado en**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) (Art. 4, Art. 19, Art. 17, D. Final cuarta)
-- **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 4, Art. 19, Art. 17, D. Final cuarta)
+- **Desarrolla**: [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Fundamentado en**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - **Fundamentado en**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
 - **Fundamentado en**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
@@ -859,4 +801,32 @@ APÉNDICE XII SOLICITUD DE EXENCIÓN EN EL CURSO DE ACCESO DIRECTO A CICLOS FORM
 - **Fundamentado en**: [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
 - **Fundamentado en**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Articulos**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- **Articulos**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
+- **Articulos**: [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
+- **Articulos**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- **Articulos**: [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
+- **Articulos**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- **Articulos**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+
+### Fundamentos de Derecho
+- [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**D30_2023 Ordenacion y Curriculo de ESO y Bachillerato en Canarias**](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md)
+- [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
+- [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
+- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
+- [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

@@ -13,7 +13,7 @@ fecha_disposicion: '2020-10-08'
 fecha_publicacion: '2020-10-08'
 boletin: BOCM
 numero_boletin: '245'
-estado: Vigente
+estado: Derogada
 redaccion: original
 fuente_oficial: https://www.bocm.es/boletin/CM_Orden_BOCM/2020/10/08/BOCM-20201008-32.PDF
 clasificacion:
@@ -25,13 +25,17 @@ tags:
 - supervision_escolar
 - madrid
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-o2414-2019-organizacion-funcionamiento-evaluacion-ensenanzas-idiomas-eoi-madrid
 - norma_id: norm-mad-d61-2019-organizacion-estructura-funcionamiento-inspeccion-educativa-madrid
 - norma_id: norm-mad-d32-2019
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+- norma_id: norm-mad-d120-2017
+- norma_id: norm-mad-d60-2020
+relaciones:
+  derogada_por:
+  - norma_id: norm-mad-r30-7-2026-plan-anual-actuacion-inspeccion-educativa-madrid-2026-2027
 ---
 # Resolución de 29 de septiembre de 2020, de la Viceconsejería de Organización Educativa, por la que se aprueba el Plan General de Actuación de la Inspección Educativa para el curso 2020-2021
 
@@ -152,7 +156,7 @@ toriales.
 1.
 Legislación aplicable
 1.1.
-[Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, modificada por la Ley Or-
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por la Ley Or-
 gánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa.
 1.2.
 [Decreto 61/2019](./D61_2019_organizacion_estructura_funcionamiento_inspeccion_educativa_madrid.md), de 9 de julio, del Consejo de Gobierno, por el que se regula la
@@ -1062,7 +1066,7 @@ La planificación y el desarrollo de medidas dirigidas a favorecer la convivenci
 centros docentes, así como de la coordinación de los diferentes servicios y unidades que in-
 tervienen en los conflictos de convivencia escolar y en las situaciones de acoso escolar y
 que atienden las demandas de orientación e información de la comunidad escolar.
-El Decreto 60/2020, de 29 de julio, del Consejo de Gobierno, por el que se modifica el
+El [Decreto 60/2020](../07_convivencia_bienestar_y_protocolos/D60_2020_modificacion_decreto_marco_regulador_convivencia_centros_docentes_madrid.md), de 29 de julio, del Consejo de Gobierno, por el que se modifica el
 [Decreto 32/2019](../07_convivencia_bienestar_y_protocolos/D32_2019_marco_regulador_convivencia_centros_docentes_madrid.md), de 9 de abril, del Consejo de Gobierno, por el que se establece el Marco
 Regulador de la Convivencia en los Centros Docentes de la Comunidad de Madrid concre-
 ta las competencias de la unidad de convivencia y contra el acoso escolar:
@@ -1130,7 +1134,7 @@ recho y un deber de los Inspectores de Educación. La formación permanente esta
 tada a las actuaciones previstas en el Plan General de Actuación, a la consecución de los co-
 nocimientos y técnicas relativos a sus funciones y al desarrollo de procesos de innovación
 y mejora. Estas actividades de formación se realizarán preferentemente en horario laboral.
-El Decreto 120/2017, de 3 de octubre, del Consejo de Gobierno, por el que se regula
+El [Decreto 120/2017](../08_personal_docente/D120_2017_formacion_permanente_dedicacion_innovacion_personal_docente_madrid.md), de 3 de octubre, del Consejo de Gobierno, por el que se regula
 la formación permanente, la dedicación y la innovación del personal docente no universi-
 tario de la Comunidad de Madrid recoge en su disposición adicional primera, que las acti-
 vidades integradas en los planes de formación y de actualización profesional de los inspec-
@@ -1229,3 +1233,21 @@ en función de los centros que tengan asignados. Los informes y demás documento
 tramitarán con firma electrónica, utilizando para ello la aplicación PortaFirmas o, en su de-
 fecto, Autofirma.
 (03/24.915/20)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Derogada por**: [Resolución de 30 de julio de 2026, de la Viceconsejería de Política y Organización Educ...](./R30_7_2026_plan_anual_actuacion_inspeccion_educativa_madrid_2026_2027.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**O2414 2019 Organizacion Funcionamiento Evaluacion Ensenanzas Idiomas Eoi Madrid**](../03_ordenacion_curricular_y_ensenanzas/O2414_2019_organizacion_funcionamiento_evaluacion_ensenanzas_idiomas_eoi_madrid.md)
+- [**Reglamento Organico De La Inspeccion Educativa De La Comunidad De Madrid**](./D61_2019_organizacion_estructura_funcionamiento_inspeccion_educativa_madrid.md)
+- [Decreto 32/2019, de 9 de abril, por el que se establece el marco regulador de la conviv...](../07_convivencia_bienestar_y_protocolos/D32_2019_marco_regulador_convivencia_centros_docentes_madrid.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**D120_2017 Formacion Permanente Dedicacion e Innovacion del Personal Docente Madrid**](../08_personal_docente/D120_2017_formacion_permanente_dedicacion_innovacion_personal_docente_madrid.md)
+- [**D60_2020 Modificacion del Decreto 32_2019 de Convivencia Escolar Madrid**](../07_convivencia_bienestar_y_protocolos/D60_2020_modificacion_decreto_marco_regulador_convivencia_centros_docentes_madrid.md)
+

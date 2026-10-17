@@ -1,7 +1,9 @@
 ---
 id: norm-can-d-250-2017
 codigo_sintetizado: Decreto Reglamento ACCUEE 2017
-titulo: Decreto 250/2017, de 26 de diciembre, por el que se aprueba el Reglamento de Organización y Funcionamiento de la Agencia Canaria de Calidad Universitaria y Evaluación Educativa (ACCUEE).
+titulo: Decreto 250/2017, de 26 de diciembre, por el que se aprueba el Reglamento
+  de Organización y Funcionamiento de la Agencia Canaria de Calidad Universitaria
+  y Evaluación Educativa (ACCUEE).
 jurisdiccion: Canarias
 ambito: Autonómico
 organo_emisor: Consejería de Educación del Gobierno de Canarias
@@ -21,8 +23,13 @@ tags:
 - agencia-canaria
 anexos_extraidos_pdf: true
 ocr_procesado: true
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-2012-9282
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-can-l-6-2014
 ---
-
 # Decreto 250/2017, de 26 de diciembre, por el que se aprueba el Reglamento de Organización y Funcionamiento de la Agencia Canaria de Calidad Universitaria y Evaluación Educativa (ACCUEE).
 
 ## Preámbulo
@@ -56,14 +63,14 @@ ganismo autónomo de carácter administrativo adscrito a la consejería con comp
 en materia de educación, la cual asumiría las funciones establecidas en la Ley Orgánica 
 6/2001, de 21 de diciembre , de Universidades, así como las que se derivaran de los 
 contratos-programas del Gobierno con las universidades canarias.
-Conforme a lo establecido en el artículo 12 de la Ley 4/2012, de 25 de junio, de me-
+Conforme a lo establecido en el artículo 12 de la [Ley 4/2012](../../../estatal/08_personal_docente/L4_2012_medidas_administrativas_fiscales.md), de 25 de junio, de me-
 didas administrativas y fiscales, el organismo pasa a denominarse Agencia Canaria de 
 Calidad Univer sitaria y Evaluación Educativa (ACCUEE) y asume las funciones que 
 tenía atribuidas para la enseñanza no universitaria el Instituto Canario de Evaluación y 
 Calidad Educativa (ICEC), que se suprimió. Como consecuencia se integraron en la AC-
 CUEE los medios personales y materiales del Instituto Canario de Evaluación y Calidad 
 Edu cativa (ICEC).
-La Ley 6/2014, de 25 de julio, Canaria de Educación no Universitaria, dedica su Título 
+La [Ley 6/2014](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md), de 25 de julio, Canaria de Educación no Universitaria, dedica su Título 
 VI (artículos 66 a 71) a la evaluación del sistema educativo canario en el ámbito no uni-
 versitario, definiendo los distintos tipos de evaluación a los que se someterá el sistema 
 educativo, estableciéndose, en su artículo 67.9, que “la evaluación del sistema educa -
@@ -76,8 +83,8 @@ aplicarse, lo que se ha traducido en tener que dar una respuesta a las demandas 
 cada momento, de modo que surge la necesidad de adecuar la estructura, organización 
 y funciones que hasta ahora tenía encomendada la Agencia para adaptarla al régimen 
 legal vigente y conseguir un funcionamiento acorde con lo previsto en la citada legisla -
-ción autonómica y en la Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE).
- (1) Derogada. Véase Ley Orgánica 2/2006, de 3 de mayo, de Educación (BOE 106, de 4.5.2006).
+ción autonómica y en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE).
+ (1) Derogada. Véase [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (BOE 106, de 4.5.2006).
 
 Decreto 250/2017 ENSEÑANZA UNIVERSITARIA
 2
@@ -89,7 +96,7 @@ la función directiva, el funcionamiento de los centros docentes, el funcionamie
 servicios de apoyo, el funcionamiento de los servicios complementarios, la inspección y 
 las propias administraciones educativas.
 De igual forma, según se señala en el apartado 1 y siguientes del artículo 71 de la 
-citada Ley 6/2014, de 25 de julio, le corresponde al Gobierno establecer reglamentaria-
+citada [Ley 6/2014](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md), de 25 de julio, le corresponde al Gobierno establecer reglamentaria-
 mente las normas que regularán el funcionamiento de la Agencia Canaria de Calidad 
 Universitaria y Evaluación Educativa, siendo esta la responsable de la evaluación ge -
 neral del sistema educativo en Canarias, así como de las evaluaciones que afecten a 
@@ -117,7 +124,7 @@ tiene la Agencia de actuar de forma imparcial e independiente en las funciones d
 luación que se lleven a cabo, por lo que, con el presente Reglamento, se le viene a dotar 
 de la estructura de funcionamiento y organización adecuada para esta finalidad.
 El proyecto de Decreto da cumplimiento a los principios de buena regulación conteni-
-dos en el artículo 129.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Adminis-
+dos en el artículo 129.1 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Adminis-
 trativo Común de las Administraciones Públicas. Así, la disposición es respetuosa con 
 los principios de necesidad, eficacia y proporcionalidad, en tanto que con ella se consi-
 gue el fin de interés público perseguido, básicamente, la regulación de la organización 
@@ -754,3 +761,14 @@ procedentes.
 La extinción y disolución de la Agencia se producirá mediante Ley del Parlamento de 
 Canarias, y llevará aparejada la subrogación de la Comunidad Autónoma de Canarias 
 en sus bienes y derechos, así como en las relaciones jurídicas en las que fuera parte.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-2012-9282**](../../../estatal/08_personal_docente/L4_2012_medidas_administrativas_fiscales.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+

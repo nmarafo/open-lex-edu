@@ -155,98 +155,6 @@ relaciones:
     - Art. 21
     disposiciones_destino:
     - D. Final segunda
-  - norma_id: norm-es-c-1978
-    titulo_destino: Título II
-    capitulo_destino: Capítulo I
-    articulos_destino:
-    - Art. 27
-    - Art. 71
-    - Art. 24
-    - Art. 121
-    - Art. 129
-    - Art. 2
-    - Art. 29
-    - Art. 81
-    - Art. 149
-    - Art. 21
-    disposiciones_destino:
-    - D. Final segunda
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título Preliminar. Disposiciones de carácter general
-    articulos_origen:
-    - Art. 2
-    articulos_destino:
-    - Art. 3
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título Preliminar. Disposiciones de carácter general
-    articulos_origen:
-    - Art. 2
-    articulos_destino:
-    - Art. 3
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título Preliminar. Disposiciones de carácter general
-    articulos_origen:
-    - Art. 2
-    articulos_destino:
-    - Art. 3
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título I
-    capitulo_origen: Capítulo II. Atención educativa al alumnado.
-    articulos_origen:
-    - Art. 9
-    capitulo_destino: Capítulo 3
-    articulos_destino:
-    - Art. 9
-    - Art. 71
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título I
-    capitulo_origen: Capítulo II. Atención educativa al alumnado.
-    articulos_origen:
-    - Art. 9
-    capitulo_destino: Capítulo 3
-    articulos_destino:
-    - Art. 9
-    - Art. 71
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título I
-    capitulo_origen: Capítulo II. Atención educativa al alumnado.
-    articulos_origen:
-    - Art. 9
-    capitulo_destino: Capítulo 3
-    articulos_destino:
-    - Art. 9
-    - Art. 71
-  - norma_id: norm-mad-l1-2022
-    titulo_origen: Título I
-    capitulo_origen: Capítulo II. Atención educativa al alumnado.
-    seccion_origen: Sección 1. a
-    articulos_origen:
-    - Art. 13
-    articulos_destino:
-    - Art. 13
-    - Art. 16
-    - Art. 18
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título IV
-    articulos_origen:
-    - Art. 32
-    articulos_destino:
-    - Art. 32
-    - Art. 121
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título IV
-    articulos_origen:
-    - Art. 32
-    articulos_destino:
-    - Art. 32
-    - Art. 121
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título IV
-    articulos_origen:
-    - Art. 32
-    articulos_destino:
-    - Art. 32
-    - Art. 121
   - norma_id: norm-es-ce-1978
   cita:
   - norma_id: norm-es-lo-2-2006
@@ -281,57 +189,6 @@ relaciones:
     - Art. 3
     - Art. 6
     - Art. 91
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título I
-    capitulo_origen: Capítulo II. Atención educativa al alumnado.
-    seccion_origen: Sección 3. a
-    articulos_origen:
-    - Art. 17
-    articulos_destino:
-    - Art. 17
-    - Art. 78
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título I
-    capitulo_origen: Capítulo II. Atención educativa al alumnado.
-    seccion_origen: Sección 3. a
-    articulos_origen:
-    - Art. 17
-    articulos_destino:
-    - Art. 17
-    - Art. 78
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título I
-    capitulo_origen: Capítulo II. Atención educativa al alumnado.
-    seccion_origen: Sección 3. a
-    articulos_origen:
-    - Art. 17
-    articulos_destino:
-    - Art. 17
-    - Art. 78
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título V
-    articulos_origen:
-    - D. Adicional primera. Centros privados.
-    titulo_destino: Título I
-    capitulo_destino: Capítulo III
-  - norma_id: norm-es-lo-8-1985
-    titulo_origen: Título V
-    articulos_origen:
-    - D. Adicional primera. Centros privados.
-    titulo_destino: Título I
-    capitulo_destino: Capítulo III
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título V
-    articulos_origen:
-    - D. Adicional primera. Centros privados.
-    titulo_destino: Título I
-    capitulo_destino: Capítulo III
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título V
-    articulos_origen:
-    - D. Adicional primera. Centros privados.
-    titulo_destino: Título I
-    capitulo_destino: Capítulo III
   - norma_id: norm-es-1995-25444
     titulo_origen: Título V
     articulos_origen:
@@ -357,30 +214,6 @@ relaciones:
     articulos_destino:
     - Art. 6
     - Art. 21
-  - norma_id: norm-mad-l1-2022
-    titulo_origen: Título I
-    capitulo_origen: Capítulo I. Identificación de barreras para el aprendizaje y
-      la participación y determinación de necesidades educativas.
-    articulos_origen:
-    - Art. 6
-    capitulo_destino: Capítulo II
-    articulos_destino:
-    - Art. 22
-  - norma_id: norm-mad-l1-2022
-    titulo_origen: Título I
-    capitulo_origen: Capítulo II. Atención educativa al alumnado.
-    seccion_origen: Sección 1. a
-    articulos_origen:
-    - Art. 11
-    articulos_destino:
-    - Art. 11
-    - Art. 23
-  - norma_id: norm-mad-d-15-2023
-    titulo_origen: Título V
-    articulos_origen:
-    - D. Final segunda. Entrada en vigor.
-    articulos_destino:
-    - Art. 17
   - norma_id: norm-mad-d-29-2013
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-l-39-2015
@@ -411,13 +244,7 @@ relaciones:
     titulo_origen: Título V
     articulos_origen:
     - D. Adicional segunda.
-  - norma_id: norm-mad-o1493-2015
-    titulo_origen: Título V
-    articulos_origen:
-    - D. Derogatoria única.
 fundamentos_derecho:
-- norma_id: norm-and-l9-1999-solidaridad-en-la-educacion-andalucia
-- norma_id: norm-can-l-4-2023
 - norma_id: norm-es-2015-8470
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
@@ -428,7 +255,7 @@ fundamentos_derecho:
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-lo-8-2021
 ---
-# [Ley 4/2023](../../canarias/01_marco_normativo_general_y_organico/L4_2023_presidencia_gobierno_canarias.md), de 22 de marzo, de Derechos, Garantías y Protección Integral de la Infancia y la Adolescencia de la Comunidad de Madrid
+# Ley 4/2023, de 22 de marzo, de Derechos, Garantías y Protección Integral de la Infancia y la Adolescencia de la Comunidad de Madrid
 
 ## Preámbulo
 
@@ -2972,9 +2799,9 @@ c) Fomentar y reforzar las relaciones y la comunicación entre las organizacione
 
 d) Promoverán una cultura de confianza mediante la designación de un delegado de protección, al que los niños puedan acudir para expresar sus inquietudes y preocupaciones.»
 
-#### Disposición final sexta. Modificación de la [Ley 9/1999](../../andalucía/06_atencion_diversidad_y_orientacion/L9_1999_solidaridad_en_la_educacion_andalucia.md), de 9 de abril, de Museos de la Comunidad de Madrid.
+#### Disposición final sexta. Modificación de la Ley 9/1999, de 9 de abril, de Museos de la Comunidad de Madrid.
 
-Se modifica la [Ley 9/1999](../../andalucía/06_atencion_diversidad_y_orientacion/L9_1999_solidaridad_en_la_educacion_andalucia.md), de 9 de abril, en los siguientes términos:
+Se modifica la Ley 9/1999, de 9 de abril, en los siguientes términos:
 
 Uno. Se introduce una nueva letra en el apartado 1 del artículo 3, con la siguiente redacción:
 
@@ -3009,3 +2836,46 @@ El desarrollo de los artículos 83 y 84 se realizará mediante Orden de la Conse
 Por tanto, ordeno a todos los ciudadanos a los que sea de aplicación esta ley, que la cumplan, y a los Tribunales y Autoridades que corresponda, la guarden y la hagan guardar.
 
 Madrid, 22 de marzo de 2023.–La Presidenta, Isabel Díaz Ayuso.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [Ley 1/2022, de 10 de febrero, Maestra de Libertad de Elección Educativa de la Comunidad...](./L1_2022_maestra_libertad_eleccion_educativa_madrid.md)
+- **Desarrolla**: [Decreto 23/2023, de 22 de marzo, por el que se regula la atención a las diferencias ind...](../06_atencion_diversidad_y_orientacion/D23_2023_atencion_diferencias_individuales_alumnos_madrid.md)
+- **Desarrolla**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Desarrolla**: [**BOE-A-2013-12632**](../../../estatal/07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
+- **Desarrolla**: [**CE_1978 Constitucion Espanola**](../../../estatal/01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Cita**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**BOE-A-1995-25444**](../../../estatal/01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md)
+- **Cita**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- **Fundamentado en**: [Ley 1/2022, de 10 de febrero, Maestra de Libertad de Elección Educativa de la Comunidad...](./L1_2022_maestra_libertad_eleccion_educativa_madrid.md)
+- **Fundamentado en**: [**D29_2013 Libertad Eleccion Centro Escolar Madrid**](../05_alumnado_y_servicios_escolares/D29_2013_libertad_eleccion_centro_escolar_madrid.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Modifica**: [Ley 1/2022, de 10 de febrero, Maestra de Libertad de Elección Educativa de la Comunidad...](./L1_2022_maestra_libertad_eleccion_educativa_madrid.md)
+- **Deroga**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Deroga**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- **Deroga**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Deroga**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+
+### Fundamentos de Derecho
+- [**BOE-A-2015-8470**](../../../estatal/01_marco_normativo_general_y_organico/L26_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**BOE-A-1995-25444**](../../../estatal/01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md)
+- [**LO1_1996 Proteccion Juridica del Menor**](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+- [**LO5_2000 Responsabilidad Penal de los Menores**](../../../estatal/01_marco_normativo_general_y_organico/LO5_2000_reguladora_responsabilidad_penal_menores.md)
+- [**BOE-A-2015-8222**](../../../estatal/01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+

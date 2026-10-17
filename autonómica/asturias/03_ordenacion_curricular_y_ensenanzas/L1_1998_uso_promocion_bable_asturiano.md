@@ -24,15 +24,9 @@ tags:
 - profesorado
 - normalizacion-linguistica
 - Asturias
-relaciones:
-  fundamentado_en:
-  - norma_id: norm-est-ce-1978
-    tipo: Constitución
-    numero: 1978
-    titulo: Constitución Española de 1978
-  desarrolla: []
+relaciones: {}
+fundamentos_derecho: []
 ---
-
 # Ley 1/1998, de 23 de marzo, de uso y promoción del bable/asturiano
 
 ## Preámbulo

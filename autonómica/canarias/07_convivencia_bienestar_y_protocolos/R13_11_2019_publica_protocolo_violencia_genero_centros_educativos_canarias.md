@@ -22,22 +22,20 @@ tags:
 - protocolos-educativos
 relaciones:
   fundamentado_en:
-  - norm-can-l-16-2003
-  - norm-es-lo-1-2004
-  - norm-can-l-6-2014
+  - norma_id: norm-can-l-16-2003
+  - norma_id: norm-es-lo-1-2004
+  - norma_id: norm-can-l-6-2014
 fuente_pdf_oficial: https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/_galerias/descargas/normativa-internas/resolucion_1736_protocolo_igualdad.pdf
 fundamentos_derecho:
-- norma_id: norm-and-dl1-2017-escolarizacion-gratuidad-primer-ciclo-educacion-infantil-andalucia
 - norma_id: norm-can-d-135-2016
 - norma_id: norm-can-d-212-1991
 - norma_id: norm-can-l-6-2014
 - norma_id: norm-can-d-106-2009
 - norma_id: norm-can-d-81-2010
 - norma_id: norm-can-o-2013-10-09
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-can-d-114-2011
 - norma_id: norm-can-l-16-2003
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2015-8222
 - norma_id: norm-es-2016-3229
 - norma_id: norm-es-2021-20113
@@ -118,8 +116,8 @@ además, las capacidades que cada etapa educativa tiene que contribuir a desarro
 relación con la igualdad entre sexos. A su vez, las administraciones  competentes deberán prever la
 escolarización inmediata de los hijos y de las hijas que por circunstancias derivadas de actos de
 violencia de género requieren un cambio de residencia.
-Quinto.- La [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación (BOE n.º 106, de 4 de mayo),
-modificada parcialmente por la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre para la mejora de la calidad
+Quinto.- La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (BOE n.º 106, de 4 de mayo),
+modificada parcialmente por la Ley Orgánica 8/2013, de 9 de diciembre para la mejora de la calidad
 educativa (BOE n.º 295, de 10 de diciembre), establece entre sus principios, en el artículo 1, “ I) El
 desarrollo, en la escuela, de los valores que fomenten la igualdad efectiva entre hombres y mujeres, así
 como la prevención de la violencia de género”.
@@ -191,7 +189,7 @@ VIOLENCIA  DE  GÉNERO  EN  LOS  CENTROS   EDUCATIVOS  DE  LA  COMUNIDAD
 AUTÓNOMA DE CANARIAS.
 tales  como la  educación ambiental,  la  cultura  de  la  paz,  la  convivencia  y la  igualdad de  todos,
 independientemente de su identidad sexual y de género”.
-Undécimo.-  La [Ley 1/2017](../../andalucía/05_alumnado_y_servicios_escolares/DL1_2017_escolarizacion_gratuidad_primer_ciclo_educacion_infantil_andalucia.md), de 17 de marzo, de modificación de la [Ley 16/2003](./L16_2003_prevencion_proteccion_integral_mujeres_contra_violencia.md), de 8 de abril, de
+Undécimo.-  La Ley 1/2017, de 17 de marzo, de modificación de la [Ley 16/2003](./L16_2003_prevencion_proteccion_integral_mujeres_contra_violencia.md), de 8 de abril, de
 Prevención y Proyección  Integral de las Mujeres contra la Violencia de Género (BOC nº 60, 27 de
 marzo de 2017), incorpora a la normativa autonómica las disposiciones previstas en el Convenio de
 Estambul, incluyendo dentro del ámbito de aplicación de la ley, las y los menores expuestos a todas
@@ -1076,3 +1074,31 @@ FLORENTINA ROSARIO ALONSO BETANCOR - RESPONSABLE DE INNOV.EDUCATIVA
 Fecha: 13/11/2019 - 11:19:28
 Fecha: 13/11/2019 - 11:13:26
 autenticidad de esta copia, mediante el número de documento electrónico siguiente:
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**L16_2003 Prevencion y Proteccion de Mujeres contra la Violencia de Genero**](./L16_2003_prevencion_proteccion_integral_mujeres_contra_violencia.md)
+- **Fundamentado en**: [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+
+### Fundamentos de Derecho
+- [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
+- [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](../04_organizacion_escolar_y_funcionamiento/D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
+- [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D114_2011 Decreto de Convivencia Escolar**](./D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
+- [**L16_2003 Prevencion y Proteccion de Mujeres contra la Violencia de Genero**](./L16_2003_prevencion_proteccion_integral_mujeres_contra_violencia.md)
+- [**BOE-A-2015-8222**](../../../estatal/01_marco_normativo_general_y_organico/LO8_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
+- [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**BOE-A-2010-4518**](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
+- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- [**BOE-A-2007-6115**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+

@@ -29,30 +29,13 @@ relaciones:
   - norma_id: norm-es-1995-25444
     articulos_destino:
     - Art. 19
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título III
-    capitulo_origen: Capítulo II. De las medidas cautelares.
-    articulos_origen:
-    - Art. 29
-    articulos_destino:
-    - Art. 5
   - norma_id: norm-es-1999-23750
     titulo_origen: Título VII
     capitulo_origen: Capítulo II. Reglas para la ejecución de las medidas.
     articulos_origen:
     - Art. 48
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título VII
-    capitulo_origen: Capítulo III. Reglas especiales para la ejecución de las medidas
-      privativas de libertad.
-    articulos_origen:
-    - Art. 60
-    titulo_destino: Título IX
   concordancia:
   - norma_id: norm-es-1995-25444
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 25
   - norma_id: norm-es-1999-23750
     titulo_origen: Título VIII
     articulos_origen:
@@ -63,24 +46,10 @@ relaciones:
     - Art. 30
     - Art. 47
   modifica:
-  - norma_id: norm-es-c-1978
   - norma_id: norm-es-lo-1-1996
     titulo_origen: Título Preliminar
     articulos_origen:
     - Art. 1
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título Preliminar
-    articulos_origen:
-    - Art. 1
-  - norma_id: norm-es-lo-1-1996
-    titulo_origen: Título I
-    articulos_origen:
-    - Art. 3
-  - norma_id: norm-es-lo-1-1996
-    titulo_origen: Título VII
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 45
   - norma_id: norm-es-1995-25444
     titulo_origen: Título VIII
     articulos_origen:
@@ -112,7 +81,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-ce-1978
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-1995-25444
   - norma_id: norm-es-lo-1-1996
   - norma_id: norm-es-1999-23750
@@ -137,7 +105,7 @@ Sabed: Que las Cortes Generales han aprobado y Yo vengo en sancionar la siguient
 
 **I**
 
-1. La promulgación de la presente Ley Orgánica reguladora de la responsabilidad penal de los menores era una necesidad impuesta por lo establecido en la Ley Orgánica 4/1992, de 5 de junio, sobre reforma de la Ley reguladora de la competencia y el procedimiento de los Juzgados de Menores; en la moción aprobada por el Congreso de los Diputados el 10 de mayo de 1994, y en el artículo 19 de la vigente [Ley Orgánica 10/1995](LO10_1995_codigo_penal.md), de 23 de noviembre, del Código Penal.
+1. La promulgación de la presente Ley Orgánica reguladora de la responsabilidad penal de los menores era una necesidad impuesta por lo establecido en la Ley Orgánica 4/1992, de 5 de junio, sobre reforma de la Ley reguladora de la competencia y el procedimiento de los Juzgados de Menores; en la moción aprobada por el Congreso de los Diputados el 10 de mayo de 1994, y en el artículo 19 de la vigente [Ley Orgánica 10/1995](./LO10_1995_codigo_penal.md), de 23 de noviembre, del Código Penal.
 
 2. La Ley Orgánica 4/1992, promulgada como consecuencia de la sentencia del Tribunal Constitucional 36/1991, de 14 de febrero, que declaró inconstitucional el artículo 15 de la Ley de Tribunales Tutelares de Menores, texto refundido de 11 de junio de 1948, establece un marco flexible para que los Juzgados de Menores puedan determinar las medidas aplicables a éstos en cuanto infractores penales, sobre la base de valorar especialmente el interés del menor, entendiendo por menores a tales efectos a las personas comprendidas entre los doce y los dieciséis años. Simultáneamente, encomienda al Ministerio Fiscal la iniciativa procesal, y le concede amplias facultades para acordar la terminación del proceso con la intención de evitar, dentro de lo posible, los efectos aflictivos que el mismo pudiera llegar a producir. Asimismo, configura al equipo técnico como instrumento imprescindible para alcanzar el objetivo que persiguen las medidas y termina estableciendo un procedimiento de naturaleza sancionadora-educativa, al que otorga todas las garantías derivadas de nuestro ordenamiento constitucional, en sintonía con lo establecido en la aludida sentencia del Tribunal Constitucional y lo dispuesto en el artículo 40 de la Convención de los Derechos del Niño de 20 de noviembre de 1989. Dado que la expresada Ley Orgánica se reconocía a sí misma expresamente "el carácter de una reforma urgente, que adelanta parte de una renovada legislación sobre reforma de menores, que será objeto de medidas legislativas posteriores", es evidente la oportunidad de la presente Ley Orgánica, que constituye esa necesaria reforma legislativa, partiendo de los principios básicos que ya guiaron la redacción de aquélla (especialmente, el principio del superior interés del menor), de las garantías de nuestro ordenamiento constitucional, y de las normas de Derecho internacional, con particular atención a la citada Convención de los Derechos del Niño de 20 de noviembre de 1989, y esperando responder de este modo a las expectativas creadas en la sociedad española, por razones en parte coyunturales y en parte permanentes, sobre este tema concreto.
 
@@ -231,7 +199,7 @@ El internamiento terapéutico se prevé para aquellos casos en los que los menor
 
 2. También se aplicará lo dispuesto en esta Ley para los menores a las personas mayores de dieciocho años y menores de veintiuno, en los términos establecidos en el artículo 4 de la misma.
 
-3. Las personas a las que se aplique la presente Ley gozarán de todos los derechos reconocidos en la Constitución y en el ordenamiento jurídico, particularmente en la [Ley Orgánica 1/1996](LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md), de 15 de enero, de Protección Jurídica del Menor, así como en la Convención sobre los Derechos del Niño de 20 de noviembre de 1989 y en todas aquellas normas sobre protección de menores contenidas en los Tratados válidamente celebrados por España.
+3. Las personas a las que se aplique la presente Ley gozarán de todos los derechos reconocidos en la Constitución y en el ordenamiento jurídico, particularmente en la [Ley Orgánica 1/1996](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md), de 15 de enero, de Protección Jurídica del Menor, así como en la Convención sobre los Derechos del Niño de 20 de noviembre de 1989 y en todas aquellas normas sobre protección de menores contenidas en los Tratados válidamente celebrados por España.
 
 4. Al efecto de designar a las personas a quienes se aplica esta Ley, en el articulado de la misma se utiliza el término menores para referirse a las que no han cum plido dieciocho años, y el de jóvenes para referirse a las mayores de dicha edad.
 
@@ -1067,6 +1035,37 @@ JOSÉ MARÍA AZNAR LÓPEZ
 
 ### Relaciones Directas
 
+- **Fundamentado en**: **BOE-A-1995-25444**
+- **Fundamentado en**: **BOE-A-1999-23750**
+- **Fundamentado en**: **CE_1978 Constitucion Espanola**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamentado en**: **LO1_1996 Proteccion Juridica del Menor**
+- **Fundamento de**: **BOE-A-2004-15601**
+- **Fundamento de**: **LO10_2022 Garantia Integral de la Libertad Sexual**
+- **Fundamento de**: **LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**
+- **Fundamento de**: **Resolucion BOC 16**
+- **Fundamento de**: **D114_2011 Decreto de Convivencia Escolar**
+
+### Fundamentos de Derecho
+
+- **CE_1978 Constitucion Espanola**
+- **L39_2015 Procedimiento Administrativo Comun**
+- **BOE-A-1995-25444**
+- **LO1_1996 Proteccion Juridica del Menor**
+- **BOE-A-1999-23750**
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Cita**: [**BOE-A-1995-25444**](./LO10_1995_codigo_penal.md)
+- **Cita**: [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- **Concordancia**: [**BOE-A-1995-25444**](./LO10_1995_codigo_penal.md)
+- **Concordancia**: [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+- **Modifica**: [**BOE-A-1995-25444**](./LO10_1995_codigo_penal.md)
+- **Modifica**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
 - **Fundamentado en**: [**BOE-A-1995-25444**](./LO10_1995_codigo_penal.md)
 - **Fundamentado en**: [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
 - **Fundamentado en**: [**CE_1978 Constitucion Espanola**](./DOC1_constitucion_espanola.md)
@@ -1075,41 +1074,13 @@ JOSÉ MARÍA AZNAR LÓPEZ
 - **Fundamento de**: [**BOE-A-2004-15601**](./LO1774_2004_aprueba_reglamento_ley_organica_reguladora_responsabilidad.md)
 - **Fundamento de**: [**LO10_2022 Garantia Integral de la Libertad Sexual**](../07_convivencia_bienestar_y_protocolos/LO10_2022_garantia_integral_libertad_sexual.md)
 - **Fundamento de**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
-- **Fundamento de**: [**Resolucion BOC 16**](../../autonómica/canarias/02_gestion_y_administracion_centros/R11_9_2014_infancia_familia_resolucion_establecen_instrucciones_ordenes.md)
-- **Fundamento de**: [**D114_2011 Decreto de Convivencia Escolar**](../../autonómica/canarias/07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
+- **Fundamentos derecho**: [**CE_1978 Constitucion Espanola**](./DOC1_constitucion_espanola.md)
+- **Articulos**: [**BOE-A-1995-25444**](./LO10_1995_codigo_penal.md)
+- **Articulos**: [**LO1_1996 Proteccion Juridica del Menor**](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+- **Articulos**: [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
 
 ### Fundamentos de Derecho
-
-- [**CE_1978 Constitucion Espanola**](./DOC1_constitucion_espanola.md)
-- [**L39_2015 Procedimiento Administrativo Comun**](./L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - [**BOE-A-1995-25444**](./LO10_1995_codigo_penal.md)
 - [**LO1_1996 Proteccion Juridica del Menor**](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
 - [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
 
----
-
-## Relaciones Normativas y Fundamentos de Derecho
-
-### Estructura y Concordancias Granulares
-- **Modifica**: `norm-es-c-1978`
-- **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md) desde *(Título Preliminar, Art. 1)*
-- **Modifica**: `norm-es-c-1978` desde *(Título Preliminar, Art. 1)*
-- **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md) desde *(Título I, Art. 3)*
-- **Modifica**: [**LO1_1996 Proteccion Juridica del Menor**](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md) desde *(Título VII, Capítulo I, Art. 45)*
-- **Modifica**: [**BOE-A-1995-25444**](./LO10_1995_codigo_penal.md) (Art. 8, Art. 20, Art. 22) desde *(Título VIII, D. Final quinta. Cláusula derogatoria.)*
-- **Modifica**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md) desde *(Título VIII, D. Final séptima. Entrada en vigor y desarrollo reglamentario.)*
-- **Fundamentado en**: [**BOE-A-1995-25444**](./LO10_1995_codigo_penal.md) (Art. 69, Art. 27) desde *(Título I, Art. 4)*
-- **Fundamentado en**: [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
-- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](./DOC1_constitucion_espanola.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](./L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamentado en**: [**LO1_1996 Proteccion Juridica del Menor**](./LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
-- **Fundamento de**: [**BOE-A-2004-15601**](./LO1774_2004_aprueba_reglamento_ley_organica_reguladora_responsabilidad.md)
-- **Fundamento de**: [**LO10_2022 Garantia Integral de la Libertad Sexual**](../07_convivencia_bienestar_y_protocolos/LO10_2022_garantia_integral_libertad_sexual.md)
-- **Fundamento de**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
-- **En concordancia con**: [**BOE-A-1995-25444**](./LO10_1995_codigo_penal.md)
-- **En concordancia con**: `norm-es-c-1978` (Art. 25)
-- **En concordancia con**: [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md) (Art. 6, Art. 30, Art. 47) desde *(Título VIII, D. Adicional tercera. Registro de sentencias firmes dictadas en aplicación de lo dispuesto en la presente Ley.)*
-- **Cita a**: [**BOE-A-1995-25444**](./LO10_1995_codigo_penal.md) (Art. 19)
-- **Cita a**: `norm-es-c-1978` (Art. 5) desde *(Título III, Capítulo II. De las medidas cautelares., Art. 29)*
-- **Cita a**: [**BOE-A-1999-23750**](../02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md) desde *(Título VII, Capítulo II. Reglas para la ejecución de las medidas., Art. 48)*
-- **Cita a**: `norm-es-c-1978` (Título IX) desde *(Título VII, Capítulo III. Reglas especiales para la ejecución de las medidas privativas de libertad., Art. 60)*

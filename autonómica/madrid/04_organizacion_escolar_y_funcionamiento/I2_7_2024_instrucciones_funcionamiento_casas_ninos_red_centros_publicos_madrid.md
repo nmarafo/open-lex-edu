@@ -25,11 +25,11 @@ tags:
 - participacion-familiar
 relaciones:
   fundamentado_en:
-  - norm-es-lo-2-2006
-  - norm-mad-d-36-2022
+  - norma_id: norm-es-lo-2-2006
+  - norma_id: norm-mad-d-36-2022
 fuente_pdf_oficial: https://www.comunidad.madrid/docs/assets/2024/07/02/instrucciones_funcionamiento_casas_de_ninos_a_partir_del_curso_2024-2025_.pdf
+fundamentos_derecho: []
 ---
-
 # Instrucciones de 2 de julio de 2024, de la Dirección General de Educación Infantil, Primaria y Especial, sobre el funcionamiento de las casas de niños de la red de centros públicos de la Comunidad de Madrid a partir del curso escolar 2024-2025.
 
 ## Preámbulo
@@ -269,3 +269,12 @@ DIRECTORA GENERAL DE EDUCACIÓN
 INFANTIL, PRIMARIA Y ESPECIAL 
 La autenticidad de este documento se puede comprobar en www.madrid.org/csv
 1295321456886099401409
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**D36_2022 Ordenacion y Curriculo Educacion Infantil Madrid**](../03_ordenacion_curricular_y_ensenanzas/D36_2022_ordenacion_curriculo_educacion_infantil_madrid.md)
+

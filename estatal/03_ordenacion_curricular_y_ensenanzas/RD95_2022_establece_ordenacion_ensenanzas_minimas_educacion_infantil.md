@@ -37,72 +37,9 @@ relaciones:
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
-  - norma_id: norm-es-lo-3-2020
   - norma_id: norm-es-l-39-2015
     articulos_destino:
     - Art. 129
-  - norma_id: norm-es-lo-2-2006
-    articulos_destino:
-    - Art. 129
-  - norma_id: norm-es-2021-20113
-    articulos_destino:
-    - Art. 129
-  - norma_id: norm-es-2010-12201
-    articulos_destino:
-    - Art. 129
-  - norma_id: norm-es-lo-3-2020
-    articulos_destino:
-    - Art. 129
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - Art. 5
-    disposiciones_destino:
-    - D. Adicional tercera
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - Art. 5
-    disposiciones_destino:
-    - D. Adicional tercera
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - Art. 5
-    disposiciones_destino:
-    - D. Adicional tercera
-  - norma_id: norm-es-lo-3-2020
-    articulos_origen:
-    - Art. 5
-    disposiciones_destino:
-    - D. Adicional tercera
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - D. Adicional segunda. Enseñanzas del sistema educativo español impartidas en
-      lenguas extranjeras.
-    articulos_destino:
-    - Art. 86
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - D. Adicional segunda. Enseñanzas del sistema educativo español impartidas en
-      lenguas extranjeras.
-    articulos_destino:
-    - Art. 86
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - D. Adicional segunda. Enseñanzas del sistema educativo español impartidas en
-      lenguas extranjeras.
-    articulos_destino:
-    - Art. 86
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - D. Final tercera. Calendario de implantación.
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - D. Final tercera. Calendario de implantación.
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - D. Final tercera. Calendario de implantación.
-  - norma_id: norm-es-lo-3-2020
-    articulos_origen:
-    - D. Final tercera. Calendario de implantación.
   cita:
   - norma_id: norm-es-lo-2-2006
     titulo_destino: Título PRELIMINAR
@@ -110,41 +47,7 @@ relaciones:
     titulo_destino: Título PRELIMINAR
   - norma_id: norm-es-2010-12201
     titulo_destino: Título PRELIMINAR
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - D. Adicional primera. Enseñanzas de religión.
-    disposiciones_destino:
-    - D. Adicional segunda
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - D. Adicional primera. Enseñanzas de religión.
-    disposiciones_destino:
-    - D. Adicional segunda
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - D. Adicional primera. Enseñanzas de religión.
-    disposiciones_destino:
-    - D. Adicional segunda
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - D. Final tercera. Calendario de implantación.
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - D. Final tercera. Calendario de implantación.
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - D. Final tercera. Calendario de implantación.
   fundamentado_en:
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 149
-    - Art. 27
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - D. Final primera. Título competencial.
-    articulos_destino:
-    - Art. 149
-    - Art. 27
   - norma_id: norm-es-2010-12201
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-ce-1978
@@ -154,13 +57,11 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-lo-2-2006
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 ---
@@ -170,7 +71,7 @@ fundamentos_derecho:
 
 La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, introduce en la anterior redacción de la norma importantes cambios, muchos de ellos derivados, tal y como indica la propia ley en su exposición de motivos, de la conveniencia de revisar las medidas previstas en el texto original con objeto de adaptar el sistema educativo a los retos y desafíos del siglo XXI de acuerdo con los objetivos fijados por la Unión Europea y la UNESCO para la década 2020-2030.
 
-Atendiendo a este enfoque, el título preliminar del nuevo texto de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, incluye, entre los principios y fines de la educación, el cumplimiento efectivo de los derechos de la infancia según lo establecido en la Convención sobre los Derechos del Niño de Naciones Unidas, la inclusión educativa y la aplicación de los principios del Diseño Universal para el Aprendizaje.
+Atendiendo a este enfoque, el título preliminar del nuevo texto de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, incluye, entre los principios y fines de la educación, el cumplimiento efectivo de los derechos de la infancia según lo establecido en la Convención sobre los Derechos del Niño de Naciones Unidas, la inclusión educativa y la aplicación de los principios del Diseño Universal para el Aprendizaje.
 
 Al mismo tiempo, la ley reformula, en primer lugar, la definición de currículo, enumerando los elementos que lo integran y señalando a continuación que su configuración deberá estar orientada a facilitar el desarrollo educativo de los alumnos y alumnas, garantizando su formación integral, contribuyendo al pleno desarrollo de su personalidad y preparándolos para el ejercicio pleno de los derechos humanos, de una ciudadanía activa y democrática en la sociedad actual, sin que en ningún caso esta configuración pueda suponer una barrera que genere abandono escolar o impida el acceso y disfrute del derecho a la educación. En consonancia con esta visión, la ley, manteniendo el enfoque competencial que aparecía ya en el texto original, hace hincapié en el hecho de que esta formación integral necesariamente debe centrarse en el desarrollo de las competencias.
 
@@ -184,7 +85,7 @@ Por otra parte, con carácter meramente orientativo y con el fin de facilitar al
 
 Por último, se incluyen en esta norma otras disposiciones referidas a aspectos esenciales de la ordenación de la etapa, como la evaluación, la atención a las diferencias individuales y la autonomía de los centros.
 
-El presente real decreto se adecúa a los principios de buena regulación previstos en el artículo 129 de la [Ley 39/2015](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas. En lo que se refiere a los principios de necesidad y eficacia, se trata de una norma necesaria para la regulación de las enseñanzas de Educación Infantil conforme a la nueva redacción de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, tras las modificaciones introducidas por la Ley Orgánica 3/2020, de 29 de diciembre. De acuerdo con el principio de proporcionalidad, contiene la regulación imprescindible de la estructura de estas enseñanzas al no existir ninguna alternativa regulatoria menos restrictiva de derechos. Conforme a los principios de seguridad jurídica y eficiencia, resulta coherente con el ordenamiento jurídico y permite una gestión más eficiente de los recursos públicos. Cumple también con el principio de transparencia, ya que identifica claramente su propósito y durante el procedimiento de elaboración de la norma se ha permitido la participación activa de los potenciales destinatarios a través del trámite de audiencia e información pública.
+El presente real decreto se adecúa a los principios de buena regulación previstos en el artículo 129 de la [Ley 39/2015](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas. En lo que se refiere a los principios de necesidad y eficacia, se trata de una norma necesaria para la regulación de las enseñanzas de Educación Infantil conforme a la nueva redacción de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, tras las modificaciones introducidas por la Ley Orgánica 3/2020, de 29 de diciembre. De acuerdo con el principio de proporcionalidad, contiene la regulación imprescindible de la estructura de estas enseñanzas al no existir ninguna alternativa regulatoria menos restrictiva de derechos. Conforme a los principios de seguridad jurídica y eficiencia, resulta coherente con el ordenamiento jurídico y permite una gestión más eficiente de los recursos públicos. Cumple también con el principio de transparencia, ya que identifica claramente su propósito y durante el procedimiento de elaboración de la norma se ha permitido la participación activa de los potenciales destinatarios a través del trámite de audiencia e información pública.
 
 El presente real decreto tiene carácter de norma básica y se dicta, al amparo de las competencias que atribuye al Estado el artículo 149.1.30.ª de la Constitución, para la regulación de las condiciones de obtención, expedición y homologación de los títulos académicos y profesionales y normas básicas para el desarrollo del artículo 27 de la Constitución, a fin de garantizar el cumplimiento de las obligaciones de los poderes públicos en esta materia. De acuerdo con la jurisprudencia constitucional, procede en este caso establecer la extensión del carácter básico a una norma reglamentaria, ya que, conforme a la jurisprudencia del Tribunal constitucional, es posible la intervención excepcional del reglamento en la delimitación de lo básico, entre otros supuestos, cuando la utilización del reglamento resulte justificada por el carácter marcadamente técnico de la materia.
 
@@ -226,7 +127,7 @@ La finalidad de la Educación Infantil es contribuir al desarrollo integral y ar
 
 1. La Educación Infantil tiene carácter voluntario.
 
-2. El segundo ciclo de esta etapa educativa será gratuito. En el marco del plan que, conforme a lo previsto en la disposición adicional tercera de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, deberá establecer el Gobierno en colaboración con las administraciones educativas, se tenderá a la progresiva implantación del primer ciclo mediante una oferta pública suficiente y a la extensión de su gratuidad, priorizando el acceso del alumnado en situación de riesgo de pobreza y exclusión social y la situación de baja tasa de escolarización.
+2. El segundo ciclo de esta etapa educativa será gratuito. En el marco del plan que, conforme a lo previsto en la disposición adicional tercera de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, deberá establecer el Gobierno en colaboración con las administraciones educativas, se tenderá a la progresiva implantación del primer ciclo mediante una oferta pública suficiente y a la extensión de su gratuidad, priorizando el acceso del alumnado en situación de riesgo de pobreza y exclusión social y la situación de baja tasa de escolarización.
 
 3. Con el objetivo de garantizar los principios de equidad e inclusión, la programación, la gestión y el desarrollo de la Educación Infantil atenderán a la compensación de los efectos que las desigualdades de origen cultural, social y económico tienen en el aprendizaje y en la evolución infantil, así como a la detección precoz y atención temprana de necesidades específicas de apoyo educativo.
 
@@ -344,7 +245,7 @@ h) Promover, aplicar y desarrollar las normas sociales que fomentan la igualdad 
 
 #### Disposición adicional primera. Enseñanzas de religión.
 
-1. Las enseñanzas de religión se incluirán en el segundo ciclo de la Educación Infantil, de acuerdo con lo establecido en la disposición adicional segunda de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+1. Las enseñanzas de religión se incluirán en el segundo ciclo de la Educación Infantil, de acuerdo con lo establecido en la disposición adicional segunda de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 2. Las administraciones educativas garantizarán que, al inicio del curso, los padres, las madres, los tutores o las tutoras de los alumnos y las alumnas puedan manifestar su voluntad de que reciban o no enseñanzas de religión.
 
@@ -356,7 +257,7 @@ h) Promover, aplicar y desarrollar las normas sociales que fomentan la igualdad 
 
 1. Las administraciones educativas podrán establecer el uso de metodologías de aprendizaje integrado de contenidos y lenguas extranjeras, sin que ello suponga modificación de los aspectos básicos regulados en el presente real decreto. En este caso, procurarán que a lo largo de la etapa el alumnado desarrolle de manera equilibrada su competencia en las distintas lenguas.
 
-2. El hecho de que los centros impartan sus enseñanzas conforme a lo previsto en el apartado anterior en ningún caso podrá suponer modificación de los criterios para la admisión del alumnado establecidos en el artículo 86 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+2. El hecho de que los centros impartan sus enseñanzas conforme a lo previsto en el apartado anterior en ningún caso podrá suponer modificación de los criterios para la admisión del alumnado establecidos en el artículo 86 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 
 #### Disposición transitoria única. Aplicación del Real Decreto 1630/2006, de 29 de diciembre, por el que se establecen las enseñanzas mínimas del segundo ciclo de Educación infantil.
 
@@ -392,7 +293,7 @@ MARÍA DEL PILAR ALEGRÍA CONTINENTE
 
 Competencias clave de la Educación Infantil
 
-La etapa de Educación Infantil supone el inicio del proceso de adquisición de las competencias clave para el aprendizaje permanente que aparecen recogidas en la Recomendación del Consejo de la Unión Europea de 22 de mayo de 2018. En este real decreto, estas competencias clave han sido adaptadas al contexto escolar, así como a los principios y fines del sistema educativo establecidos en la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación. Dichas competencias son las siguientes:
+La etapa de Educación Infantil supone el inicio del proceso de adquisición de las competencias clave para el aprendizaje permanente que aparecen recogidas en la Recomendación del Consejo de la Unión Europea de 22 de mayo de 2018. En este real decreto, estas competencias clave han sido adaptadas al contexto escolar, así como a los principios y fines del sistema educativo establecidos en la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. Dichas competencias son las siguientes:
 
 – Competencia en comunicación lingüística.
 
@@ -414,7 +315,7 @@ De acuerdo con lo expresado en la Recomendación, no existe jerarquía entre las
 
 Se espera que la adquisición de estas competencias a lo largo de su escolarización permita al alumnado prepararse para afrontar con éxito los principales retos del siglo XXI: planificar hábitos de vida saludables, proteger el medioambiente, resolver conflictos de forma pacífica, actuar como consumidores responsables, usar de manera ética y eficaz las tecnologías, promover la igualdad de género, manejar la ansiedad que genera la incertidumbre, identificar situaciones de inequidad y desarrollar sentimientos de empatía, cooperar y convivir en sociedades abiertas y cambiantes, aceptar la discapacidad, apreciar el valor de la diversidad, formar parte de un proyecto colectivo y adquirir confianza en el conocimiento como motor del desarrollo. La respuesta a estos y otros desafíos –entre los que existe una absoluta interdependencia– necesita de los conocimientos, destrezas y actitudes que subyacen a las competencias clave y son abordados de manera global desde todas las áreas que conforman la etapa.
 
-Por esta razón, en la elaboración de las enseñanzas mínimas de la Educación Infantil, se ha adoptado una visión estructural y funcional de las competencias clave, en la que sus tres dimensiones –la cognitiva o conocimientos, la instrumental o destrezas y la actitudinal o actitudes– se integran en acciones concretas para resolver de manera eficaz una tarea significativa y contextualizada orientada al desarrollo integral de niños y niñas, respondiendo así al objetivo establecido para la etapa en la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+Por esta razón, en la elaboración de las enseñanzas mínimas de la Educación Infantil, se ha adoptado una visión estructural y funcional de las competencias clave, en la que sus tres dimensiones –la cognitiva o conocimientos, la instrumental o destrezas y la actitudinal o actitudes– se integran en acciones concretas para resolver de manera eficaz una tarea significativa y contextualizada orientada al desarrollo integral de niños y niñas, respondiendo así al objetivo establecido para la etapa en la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 Con este mismo objetivo, entre las competencias se han incorporado destrezas esenciales, como el pensamiento crítico, la resolución de problemas, el trabajo en equipo, las destrezas de comunicación y negociación, las destrezas analíticas, la creatividad y las destrezas interculturales. Estas facilitan a niños y niñas el descubrimiento, el conocimiento y la comprensión de su realidad, que abarca, entre otros, el entorno y los objetos, las organizaciones y relaciones sociales, los distintos lenguajes para comunicar de una manera respetuosa y creativa sus ideas, intenciones o vivencias.
 
@@ -1230,59 +1131,45 @@ Estas situaciones favorecerán la transferencia de los aprendizajes adquiridos a
 
 ### Relaciones Directas
 
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Desarrollado por**: [**D196_2022 Ordenacion y Curriculo de Educacion Infantil en Canarias**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/D196_2022_establece_ordenacion_curriculo_educacion_infantil_comunidad.md)
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **CE_1978 Constitucion Espanola**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Desarrollado por**: **D196_2022 Ordenacion y Curriculo de Educacion Infantil en Canarias**
 
 ### Fundamentos de Derecho
 
-- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **LO2_2006 Ley Organica de Educacion**
+- **CE_1978 Constitucion Espanola**
+- **L39_2015 Procedimiento Administrativo Comun**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+### Relaciones Directas
 - **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Modifica**: `norm-es-lo-3-2020`
-- **Modifica**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 129)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 129)
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 129)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 129)
-- **Modifica**: `norm-es-lo-3-2020` (Art. 129)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Adicional tercera) desde *(Art. 5)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Adicional tercera) desde *(Art. 5)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Adicional tercera) desde *(Art. 5)*
-- **Modifica**: `norm-es-lo-3-2020` (D. Adicional tercera) desde *(Art. 5)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 86) desde *(D. Adicional segunda. Enseñanzas del sistema educativo español impartidas en lenguas extranjeras.)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 86) desde *(D. Adicional segunda. Enseñanzas del sistema educativo español impartidas en lenguas extranjeras.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 86) desde *(D. Adicional segunda. Enseñanzas del sistema educativo español impartidas en lenguas extranjeras.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(D. Final tercera. Calendario de implantación.)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(D. Final tercera. Calendario de implantación.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(D. Final tercera. Calendario de implantación.)*
-- **Modifica**: `norm-es-lo-3-2020` desde *(D. Final tercera. Calendario de implantación.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, Art. 27)
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, Art. 27) desde *(D. Final primera. Título competencial.)*
+- **Modifica**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título PRELIMINAR)
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título PRELIMINAR)
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título PRELIMINAR)
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Adicional segunda) desde *(D. Adicional primera. Enseñanzas de religión.)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Adicional segunda) desde *(D. Adicional primera. Enseñanzas de religión.)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Adicional segunda) desde *(D. Adicional primera. Enseñanzas de religión.)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(D. Final tercera. Calendario de implantación.)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(D. Final tercera. Calendario de implantación.)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(D. Final tercera. Calendario de implantación.)*
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentos derecho**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

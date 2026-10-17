@@ -1,7 +1,10 @@
 ---
 id: norm-gal-r1-9-2025-bienestar
-codigo_sintetizado: R01_09_2025 Coordinacion de benestar e proteccion do alumnado en Galicia
-titulo: Resolución do 1 de setembro de 2025, da Dirección Xeral de Centros e Recursos Humanos, pola que se ditan instrucións sobre a figura do coordinador ou coordinadora de benestar e protección do alumnado nos centros educativos de Galicia
+codigo_sintetizado: R01_09_2025 Coordinacion de benestar e proteccion do alumnado
+  en Galicia
+titulo: Resolución do 1 de setembro de 2025, da Dirección Xeral de Centros e Recursos
+  Humanos, pola que se ditan instrucións sobre a figura do coordinador ou coordinadora
+  de benestar e protección do alumnado nos centros educativos de Galicia
 jurisdiccion: Galicia
 ambito: Autonómico
 organo_emisor: Dirección Xeral de Centros e Recursos Humanos
@@ -29,15 +32,16 @@ relaciones:
   - norma_id: norm-es-lo-8-2021
   fundamentado_en:
   - norma_id: norm-gal-l-4-2011
+fundamentos_derecho:
+- norma_id: norm-gal-d-8-2015
 ---
-
 # Resolución do 1 de setembro de 2025, da Dirección Xeral de Centros e Recursos Humanos, pola que se ditan instrucións sobre a figura do coordinador ou coordinadora de benestar e protección do alumnado nos centros educativos de Galicia
 
 ## Preámbulo
 
 A Lei Orgánica 8/2021, do 4 de xuño, de protección integral á infancia e á adolescencia fronte á violencia (LOPIVI), establece no seu artigo 35 o deber de designar en todos os centros educativos onde cursen estudos persoas menores de idade a un Coordinador ou Coordinadora de Benestar e Protección do alumnado.
 
-En Galicia, a Lei 4/2011, do 30 de xuño, de convivencia e participación da comunidade educativa, e o Decreto 8/2015, do 8 de xaneiro, configuran un marco de promoción do bo trato, mediación e prevención activa de calquera conduta contraria á integridade dos menores.
+En Galicia, a Lei 4/2011, do 30 de xuño, de convivencia e participación da comunidade educativa, e o [Decreto 8/2015](./D8_2015_desarrollo_ley_convivencia_participacion_comunidad_educativa.md), do 8 de xaneiro, configuran un marco de promoción do bo trato, mediación e prevención activa de calquera conduta contraria á integridade dos menores.
 
 Para garantir a implantación homoxénea desta figura nos centros galegos, procede ditar instrucións que regulen o procedemento de designación, as funcións específicas, a dedicación horaria e os cauces de comunicación coa rede de orientación e servizos sociais.
 
@@ -80,3 +84,15 @@ Todas as actuacións que afecten á intimidade de menores tramitaranse coa máxi
 ## Disposición derradeira única. Aplicación
 
 Estas instrucións serán de aplicación a partir do inicio do curso escolar da súa publicación.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- **Fundamentado en**: [**L4_2011 Convivencia y Participacion**](./L4_2011_convivencia_participacion_comunidad_educativa.md)
+
+### Fundamentos de Derecho
+- [**D8_2015 Convivencia Escolar**](./D8_2015_desarrollo_ley_convivencia_participacion_comunidad_educativa.md)
+

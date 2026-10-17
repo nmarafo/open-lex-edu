@@ -103,7 +103,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-can-d-81-2010
   - norma_id: norm-can-o-2013-10-09
   - norma_id: norm-can-o-1-9-2010
@@ -119,11 +118,10 @@ fundamentos_derecho:
 - norma_id: norm-can-d-212-1991
 - norma_id: norm-can-d-81-2010
 - norma_id: norm-can-o-2013-10-09
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-can-d-104-2010
 - norma_id: norm-can-o-2010-12-13
 - norma_id: norm-can-o-1-9-2010
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-1999-23750
 - norma_id: norm-es-2008-979
 - norma_id: norm-es-2021-20113
@@ -193,13 +191,13 @@ Décimo novena. Plan de trabajo y memoria del profesorado especialista de apoyo 
 
 1. Para iniciar la detección temprana del alumnado de Educación Infantil y Educación Primaria que pueda presentar discapacidades, trastornos o dificultades, en el primer y segundo trimestre de cada curso escolar, el profesorado tutor del segundo ciclo de la Educación Infantil y del primer ciclo de Educación Primaria recogerá, en el acta de las reuniones de ciclo, la relación de aquellos alumnos y alumnas con indicadores o señales de alerta, compatibles con alguna de las discapacidades, trastornos o dificultades que caracterizan al alumnado con NEAE, según los criterios de identificación expuestos en el anexo I de la [Orden de 13 de diciembre de 2010](./O13_12_2010_regula_atencion_alumnado_necesidades_especificas_apoyo_educativo.md). Para obtener de forma objetiva la información se utilizarán los protocolos y guías de observación establecidos por la Dirección General de Ordenación, Innovación y Promoción Educativa en el documento "Guía para la detección temprana de discapacidades, trastornos, dificultades de aprendizaje y altas capacidades intelectuales".
 
-2. Con posterioridad, los coordinadores o coordinadoras de ciclo trasladarán la relación de alumnos y alumnas detectados a la Comisión de Coordinación Pedagógica del centro, con la finalidad de que el orientador o la orientadora inicie una valoración previa exploratoria, de así estimarse por la Comisión de Coordinación Pedagógica. Esta valoración consistirá en recoger y analizar los datos necesarios mediante una entrevista a la familia, al profesorado y al escolar si se considera, y aquella otra información con la que cuente o que esté disponible en el centro. Finalmente será la Comisión de Coordinación Pedagógica quien, con toda la información anterior, decidirá los alumnos o alumnas a los que se les realizará el preinforme e informe psicopedagógico y en qué orden de prioridad, teniendo en cuenta para ello lo regulado en la [Orden de 1 de septiembre de 2010](O1_9_2010_desarrolla_organizacion_funcionamiento_equipos_orientacion_educativa.md).
+2. Con posterioridad, los coordinadores o coordinadoras de ciclo trasladarán la relación de alumnos y alumnas detectados a la Comisión de Coordinación Pedagógica del centro, con la finalidad de que el orientador o la orientadora inicie una valoración previa exploratoria, de así estimarse por la Comisión de Coordinación Pedagógica. Esta valoración consistirá en recoger y analizar los datos necesarios mediante una entrevista a la familia, al profesorado y al escolar si se considera, y aquella otra información con la que cuente o que esté disponible en el centro. Finalmente será la Comisión de Coordinación Pedagógica quien, con toda la información anterior, decidirá los alumnos o alumnas a los que se les realizará el preinforme e informe psicopedagógico y en qué orden de prioridad, teniendo en cuenta para ello lo regulado en la [Orden de 1 de septiembre de 2010](./O1_9_2010_desarrolla_organizacion_funcionamiento_equipos_orientacion_educativa.md).
 
 3. En la detección temprana del alumnado con especiales condiciones personales e historia escolar, se tendrá en cuenta:
 a) Cuando en el proceso de detección temprana de las discapacidades, trastorno generalizado del desarrollo, trastorno grave de conducta, dificultad específica de aprendizaje o trastorno por déficit de atención con o sin hiperactividad, determinados alumnos y alumnas con dificultades en su avance escolar no se ajusten a los criterios establecidos para la identificación en esos ámbitos, se analizará si sus necesidades educativas están motivadas por las especiales condiciones personales e historia escolar derivadas de limitaciones socioculturales, escolarización desajustada, una incorporación tardía al sistema educativo, dificultades en la comunicación o por condiciones personales de salud o funcionales.
 b) Además de las características recogidas en el
 
-## Anexo I. de la [Orden de 13 de diciembre de 2010](./O13_12_2010_regula_atencion_alumnado_necesidades_especificas_apoyo_educativo.md), por
+## Anexo I. de la Orden de 13 de diciembre de 2010, por
 
 la que se regula la atención al alumnado con necesidades específicas de apoyo educativo en la Comunidad Autónoma de Canarias, para considerar a un alumno o alumna con especiales condiciones personales e historia escolar se requiere que se le realice, previamente a su identificación, una valoración recogida en un preinforme psicopedagógico y que durante un curso académico haya estado recibiendo las actuaciones y medidas ordinarias previstas en el citado preinforme, sin que respondiera favorablemente a éstas durante ese tiempo. En tal caso, el escolar podrá precisar de una adaptación curricular que deberá ser dictaminada en el correspondiente informe psicopedagógico. De esta manera, para el alumnado con indicios de presentar especiales condiciones personales e historia escolar se realizará el proceso de detección temprana a partir del comienzo del segundo trimestre del segundo curso de Educación Primaria.
 
@@ -473,7 +471,7 @@ c) En el apartado de "Observaciones de interés" del historial académico de la 
 
 4. En todo caso, de acuerdo con lo que dispone la
 
-#### Disposición adicional 23ª.... de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
+#### Disposición adicional 23ª.... de la Ley Orgánica 2/2006,
 
 de 3 de mayo, de Educación, los centros docentes podrán recabar los datos personales de su alumnado que sean necesarios para el ejercicio de su función educativa. Dichos datos podrán hacer referencia al origen y ambiente familiar y social, a características o condiciones personales, al desarrollo y resultados de su escolarización, así como a aquellas otras circunstancias cuyo conocimiento sea necesario para la educación y orientación de los alumnos y alumnas. Los padres, madres o tutores o tutoras legales y los propios alumnos y alumnas deberán colaborar en la obtención de la información a la que hace referencia esta instrucción. La incorporación de un escolar a un centro docente supondrá el consentimiento para el tratamiento de sus datos y, en su caso, la cesión de datos procedentes del centro en el que hubiera estado escolarizado con anterioridad, en los términos establecidos en la legislación sobre protección de datos. En todo caso, la información a la que se refiere este apartado será la estrictamente necesaria para la función docente y orientadora, no pudiendo tratarse con fines diferentes del educativo sin consentimiento expreso. A N E X O I I CRITERIOS A TENER EN CUENTA PARA LA ATENCIÓN DEL ALUMNADO QUE PRESENTA NECESIDADES ESPECÍFICAS DE APOYO EDUCATIVO EN CENTROS ORDINARIOS.
 Índice
@@ -605,48 +603,45 @@ Nombre y Apellidos_______________________, DNI ______________ 1 La adaptación c
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
-- **Fundamentado en**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**O1_9_2010 Organizacion y Funcionamiento de los EOEP en Canarias**](./O1_9_2010_desarrolla_organizacion_funcionamiento_equipos_orientacion_educativa.md)
-- **Fundamentado en**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
-- **Fundamentado en**: [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
-- **Fundamentado en**: [**BOE-A-2008-979**](../../../estatal/02_gestion_y_administracion_centros/LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**LO1_1996 Proteccion Juridica del Menor**](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
-- **Fundamento de**: [**D25_2018 Regulacion de la Atencion a la Diversidad en Canarias**](./D25_2018_regula_atencion_diversidad_ambito_ensenanzas_no.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **Decreto BOC 212/1991**
+- **Fundamentado en**: **D81_2010 Reglamento Organico de Centros (ROC)**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **O1_9_2010 Organizacion y Funcionamiento de los EOEP en Canarias**
+- **Fundamentado en**: **O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**
+- **Fundamentado en**: **BOE-A-1999-23750**
+- **Fundamentado en**: **BOE-A-2008-979**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **LO1_1996 Proteccion Juridica del Menor**
+- **Fundamento de**: **D25_2018 Regulacion de la Atencion a la Diversidad en Canarias**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
-- [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
-- [**O1_9_2010 Organizacion y Funcionamiento de los EOEP en Canarias**](./O1_9_2010_desarrolla_organizacion_funcionamiento_equipos_orientacion_educativa.md)
-- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
-- [**BOE-A-2008-979**](../../../estatal/02_gestion_y_administracion_centros/LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md)
-- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **D81_2010 Reglamento Organico de Centros (ROC)**
+- **O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**
+- **O1_9_2010 Organizacion y Funcionamiento de los EOEP en Canarias**
+- **LO2_2006 Ley Organica de Educacion**
+- **BOE-A-1999-23750**
+- **BOE-A-2008-979**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
+- **Decreto BOC 212/1991**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 71, D. Adicional Cuarta)
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 71, D. Adicional Cuarta)
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 71, D. Adicional Cuarta)
-- **Desarrolla**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) (Art. 26)
-- **Desarrolla**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md) (Art. 26)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Adicional 23ª) desde *(D. Adicional 23ª.... de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Adicional 23ª) desde *(D. Adicional 23ª.... de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Adicional 23ª) desde *(D. Adicional 23ª.... de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),)*
-- **Fundamentado en**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) (Art. 21, Art. 4, Art. 15, D. Final primera)
-- **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 21, Art. 4, Art. 15, D. Final primera)
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Desarrolla**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- **Desarrolla**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- **Fundamentado en**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
 - **Fundamentado en**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - **Fundamentado en**: [**O1_9_2010 Organizacion y Funcionamiento de los EOEP en Canarias**](./O1_9_2010_desarrolla_organizacion_funcionamiento_equipos_orientacion_educativa.md)
@@ -657,8 +652,35 @@ Nombre y Apellidos_______________________, DNI ______________ 1 La adaptación c
 - **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**LO1_1996 Proteccion Juridica del Menor**](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+- **Cita**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- **Cita**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- **Cita**: [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- **Cita**: [**BOE-A-2008-979**](../../../estatal/02_gestion_y_administracion_centros/LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md)
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamento de**: [**D25_2018 Regulacion de la Atencion a la Diversidad en Canarias**](./D25_2018_regula_atencion_diversidad_ambito_ensenanzas_no.md)
-- **Cita a**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) (Título III, Capítulo I)
-- **Cita a**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md) (Título III, Capítulo I)
-- **Cita a**: [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
-- **Cita a**: [**BOE-A-2008-979**](../../../estatal/02_gestion_y_administracion_centros/LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- **Articulos**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- **Articulos**: [**O1_9_2010 Organizacion y Funcionamiento de los EOEP en Canarias**](./O1_9_2010_desarrolla_organizacion_funcionamiento_equipos_orientacion_educativa.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- **Articulos**: [**BOE-A-2008-979**](../../../estatal/02_gestion_y_administracion_centros/LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md)
+- **Articulos**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+
+### Fundamentos de Derecho
+- [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- [**D81_2010 Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](../04_organizacion_escolar_y_funcionamiento/O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D104_2010 Atencion a la Diversidad en Ensenanza No Universitaria**](./D104_2010_regula_atencion_diversidad_alumnado_ensenanza_no_universitaria.md)
+- [**Orden NEAE 2010**](./O13_12_2010_regula_atencion_alumnado_necesidades_especificas_apoyo_educativo.md)
+- [**O1_9_2010 Organizacion y Funcionamiento de los EOEP en Canarias**](./O1_9_2010_desarrolla_organizacion_funcionamiento_equipos_orientacion_educativa.md)
+- [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- [**BOE-A-2008-979**](../../../estatal/02_gestion_y_administracion_centros/LO1720_2007_aprueba_reglamento_desarrollo_ley_organica_proteccion.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

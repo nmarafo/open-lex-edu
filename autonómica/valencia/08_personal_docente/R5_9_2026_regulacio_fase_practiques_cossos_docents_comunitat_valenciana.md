@@ -1,38 +1,37 @@
 ---
 id: norm-val-r-2026-09-05-fase-practiques-docents
-codigo_sintetizado: "R5_09_2026 Regulacio Fase Practiques Cossos Docents"
-titulo: "Resolució de 5 de setembre de 2026, de la Direcció General de Personal Docent, per la qual es regula la fase de pràctiques dels aspirants seleccionats en els procediments selectius d'ingrés als cossos docents a la Comunitat Valenciana."
-jurisdiccion: "Comunitat Valenciana"
-ambito: "Autonómico"
-organo_emisor: "Direcció General de Personal Docent"
-tipo_disposicion: "Resolución"
-numero_disposicion: "s/n"
-fecha_disposicion: "2026-09-05"
-fecha_publicacion: "2026-09-10"
-boletin: "DOGV"
-numero_boletin: "10280"
-estado: "Vigente"
-redaccion: "oficial"
-fuente_oficial: "https://dogv.gva.es/es/resultat-dogv?signatura=2026/10280"
-
+codigo_sintetizado: R5_09_2026 Regulacio Fase Practiques Cossos Docents
+titulo: Resolució de 5 de setembre de 2026, de la Direcció General de Personal Docent,
+  per la qual es regula la fase de pràctiques dels aspirants seleccionats en els procediments
+  selectius d'ingrés als cossos docents a la Comunitat Valenciana.
+jurisdiccion: Comunitat Valenciana
+ambito: Autonómico
+organo_emisor: Direcció General de Personal Docent
+tipo_disposicion: Resolución
+numero_disposicion: s/n
+fecha_disposicion: '2026-09-05'
+fecha_publicacion: '2026-09-10'
+boletin: DOGV
+numero_boletin: '10280'
+estado: Vigente
+redaccion: oficial
+fuente_oficial: https://dogv.gva.es/es/resultat-dogv?signatura=2026/10280
 clasificacion:
-  categoria_canonica: "08_personal_docente"
-  subcategoria: "Selección e ingreso"
-
+  categoria_canonica: 08_personal_docente
+  subcategoria: Selección e ingreso
 tags:
-  - fase-de-practicas
-  - oposiciones
-  - profesorado
-  - evaluacion-docente
-  - comunitat-valenciana
-
+- fase-de-practicas
+- oposiciones
+- profesorado
+- evaluacion-docente
+- comunitat-valenciana
 relaciones:
   desarrolla:
-    - norma_id: "norm-es-rd-276-2007"
+  - norma_id: norm-es-rd-276-2007
   fundamentado_en:
-    - norma_id: "norm-es-lo-2-2006"
+  - norma_id: norm-es-lo-2-2006
+fundamentos_derecho: []
 ---
-
 # Resolució de 5 de setembre de 2026, de la Direcció General de Personal Docent, per la qual es regula la fase de pràctiques dels aspirants seleccionats en els procediments selectius d'ingrés als cossos docents a la Comunitat Valenciana.
 
 ## Preàmbul
@@ -69,3 +68,12 @@ Els aspirants que hagen superat les fases d'oposició i concurs seran nomenats f
 ## Disposició final única. Efectes
 
 La present resolució tindrà vigència a partir del dia següent al de la seua publicació al DOGV per al curs acadèmic 2026-2027.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+

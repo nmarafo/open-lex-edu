@@ -36,18 +36,6 @@ relaciones:
   - norma_id: norm-es-2010-12201
     titulo_destino: Título V
     capitulo_destino: Capítulo IV
-  - norma_id: norm-es-lo-3-2020
-    titulo_destino: Título V
-    capitulo_destino: Capítulo IV
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - Art. 135
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - Art. 135
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - Art. 135
   desarrolla:
   - norma_id: norm-can-d-106-2009
     articulos_origen:
@@ -111,9 +99,6 @@ relaciones:
   - norma_id: norm-es-l-39-2015
   - norma_id: norm-es-lo-2-2006
   cita:
-  - norma_id: norm-es-c-1978
-    articulos_origen:
-    - Art. 135
   - norma_id: norm-es-lo-8-2021
     articulos_origen:
     - Art. 135
@@ -125,7 +110,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-can-d-84-2024
   - norma_id: norm-can-d-109-1999
@@ -141,16 +125,14 @@ fundamentos_derecho:
 - norma_id: norm-can-d-84-2024
 - norma_id: norm-can-d-109-1999
 - norma_id: norm-can-d-106-2009
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-mad-r2-12-2025
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 - norma_id: norm-es-lo-8-2021
 ---
-# [Resolución de 2 de diciembre de 2025](../../madrid/05_alumnado_y_servicios_escolares/R2_12_2025_instrucciones_admision_alumnado_curso_escolar_madrid.md), de la Dirección General de Personal y Formación del Profesorado, por la que se convoca procedimiento para la selección de directores y directoras de los centros públicos de enseñanzas no universitarias de la Comunidad Autónoma de Canarias para el periodo de mandato 2026-2030 (BOC n.º 246, de 12 de diciembre).
+# Resolución de 2 de diciembre de 2025, de la Dirección General de Personal y Formación del Profesorado, por la que se convoca procedimiento para la selección de directores y directoras de los centros públicos de enseñanzas no universitarias de la Comunidad Autónoma de Canarias para el periodo de mandato 2026-2030 (BOC n.º 246, de 12 de diciembre).
 
 ## Preámbulo
 
@@ -168,10 +150,10 @@ programa de formación sobre el desarrollo de la función directiva, efectuándo
 Segundo.- El artículo 134.1.c) del mismo texto legal, en relación con el Real Decreto 894/2014, de 17 de octubre, por el que se desarrollan las características del curso de formación sobre el desarrollo de la función directiva, así como de los correspondientes cursos de actualización de competencias directivas previstos en su disposición transitoria única.
 Tercero.- La [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
 Cuarto.- La [Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md), de 1 de octubre, de Régimen Jurídico del Sector Público.
-Quinto.- El [Decreto 106/2009](D106_2009_regula_funcion_directiva_centros_docentes_publicos.md), de 28 de julio, por el que se regula la función directiva de los centros docentes públicos no universitarios dependientes de la Comunidad Autónoma de Canarias, que en su artículo 13.1 dispone que, para la selección de directores, el órgano competente de la Administración educativa aprobará las convocatorias de concursos de méritos, que establecerán los criterios objetivos y el procedimiento de valoración de los méritos del candidato o candidata y del proyecto presentado, y se publicará según lo establecido reglamentariamente.
+Quinto.- El [Decreto 106/2009](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md), de 28 de julio, por el que se regula la función directiva de los centros docentes públicos no universitarios dependientes de la Comunidad Autónoma de Canarias, que en su artículo 13.1 dispone que, para la selección de directores, el órgano competente de la Administración educativa aprobará las convocatorias de concursos de méritos, que establecerán los criterios objetivos y el procedimiento de valoración de los méritos del candidato o candidata y del proyecto presentado, y se publicará según lo establecido reglamentariamente.
 Sexto.- El Capítulo I de la Orden de 23 de diciembre 2009, por la que se determinan los procedimientos para la selección, evaluación y renovación de los nombramientos de los directores de los centros docentes públicos de enseñanzas no universitarias dependientes de la Comunidad Autónoma de Canarias, regula el procedimiento de selección de directores, disponiendo, en su artículo 3, que la Dirección General de Personal convocará anualmente mediante publicación en el Boletín Oficial de Canarias o, en su caso, en la sede electrónica, el procedimiento para la selección de directores y directoras de los centros públicos docentes no universitarios de la Comunidad Autónoma de Canarias y en cuya disposición final primera establece que corresponde a la Dirección General de Personal el desarrollo e interpretación de la misma y resolver cuantas dudas se susciten. De conformidad con lo anterior, en virtud de las competencias previstas en el artículo 16 l.
 
-Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes del Gobierno de Canarias, aprobado por [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md), de 10 de junio, y en relación con el artículo 19 del [Decreto 212/1991](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md), de 11 de septiembre, de organización de los Departamentos de la Administración Autonómica de Canarias,
+Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes del Gobierno de Canarias, aprobado por [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md), de 10 de junio, y en relación con el artículo 19 del [Decreto 212/1991](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md), de 11 de septiembre, de organización de los Departamentos de la Administración Autonómica de Canarias,
 RESUELVO:
 Primero.- Convocar el procedimiento para la selección de directores y directoras de los centros públicos docentes no universitarios dependientes de la Comunidad Autónoma de Canarias, para el periodo de mandato 2026-2030, de acuerdo con los principios de igualdad, mérito y capacidad, de conformidad con el procedimiento regulado contenido en el Anexo I y el baremo de méritos establecido en el Anexo II.
 
@@ -386,9 +368,9 @@ Asimismo, las correspondientes Comisiones de Selección de cada centro pondrán 
 
 **8.2.** Puntuaciones definitivas y propuesta de personas seleccionadas por centro docente. Una vez estudiadas y resueltas las alegaciones presentadas en tiempo y forma, las Comisiones de Selección elevarán a las Direcciones Territoriales de Educación la valoración definitiva, así como la propuesta de seleccionados. 9.- Relación de personas candidatas seleccionadas y centros a los que se les destina. Por Resolución de la Dirección Territorial de Educación correspondiente se aprobará la relación de candidatos y candidatas seleccionados, contra la que se podrá interponer, en el plazo de un mes, a contar a partir del día siguiente al de su publicación, recurso de alzada ante la Dirección General de Personal y Formación del Profesorado. En el supuesto de que alguno de los candidatos o candidatas seleccionados no hubiera superado el curso de la función directiva, se emitirá Resolución por la correspondiente Dirección Territorial de Educación, de exclusión del procedimiento. 10.- Nombramiento de los directores y directoras. En cada Dirección Territorial de Educación de esta Consejería, se dictará Resolución que será publicada en la página web de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, aprobando las puntuaciones definitivas obtenidas en la convocatoria por los candidatos y candidatas, así como la relación de los seleccionados como directores y directoras de los centros públicos de enseñanza no universitarias de la Comunidad Autónoma de Canarias, para ser nombrados por un periodo de cuatro años, contados desde el 1 de julio de 2026 hasta el 30 de junio de 2030.
 
-Los nombramientos, que serán efectuados mediante Resolución de la Dirección Territorial de Educación correspondiente que se publicarán en la página web de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, quedarán condicionados al mantenimiento de los requisitos exigidos para la selección, la superación del curso sobre la función directiva, en su caso, y a que no se produzcan las causas de cese previstas en la normativa de aplicación. 11.- Comisión de servicios. A los directores y directoras a los que se adjudique un centro para el desempeño de la función directiva en el que no tengan destino definitivo, se les concederá de oficio la correspondiente comisión de servicios por la Dirección General de Personal y Formación del Profesorado con efectos de 1 de julio de 2026. Los directores y directoras que tengan destino definitivo en otras Comunidades Autónomas deberán aportar, con carácter previo al nombramiento y cada año del periodo de mandato, un informe favorable de la Comunidad Autónoma de origen. De no obtener la autorización señalada, no podrán ser nombrado o continuar en el cargo. 12.- Equipo directivo: propuesta de cargos directivos, nombramientos y ceses. La dirección, previa comunicación al Claustro de Profesores y al Consejo Escolar, formulará propuesta de nombramiento a la Dirección Territorial de Educación correspondiente de los cargos que formen el equipo directivo quienes tendrán, preferentemente, destino en el centro. La dirección podrá formular propuesta de nombramiento de profesorado con destino en otro centro docente, siempre que puedan impartir alguna de las enseñanzas encomendadas al centro. El cese del resto de miembros del equipo directivo se producirá en los supuestos previstos en el artículo 21 l [Decreto.
+Los nombramientos, que serán efectuados mediante Resolución de la Dirección Territorial de Educación correspondiente que se publicarán en la página web de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, quedarán condicionados al mantenimiento de los requisitos exigidos para la selección, la superación del curso sobre la función directiva, en su caso, y a que no se produzcan las causas de cese previstas en la normativa de aplicación. 11.- Comisión de servicios. A los directores y directoras a los que se adjudique un centro para el desempeño de la función directiva en el que no tengan destino definitivo, se les concederá de oficio la correspondiente comisión de servicios por la Dirección General de Personal y Formación del Profesorado con efectos de 1 de julio de 2026. Los directores y directoras que tengan destino definitivo en otras Comunidades Autónomas deberán aportar, con carácter previo al nombramiento y cada año del periodo de mandato, un informe favorable de la Comunidad Autónoma de origen. De no obtener la autorización señalada, no podrán ser nombrado o continuar en el cargo. 12.- Equipo directivo: propuesta de cargos directivos, nombramientos y ceses. La dirección, previa comunicación al Claustro de Profesores y al Consejo Escolar, formulará propuesta de nombramiento a la Dirección Territorial de Educación correspondiente de los cargos que formen el equipo directivo quienes tendrán, preferentemente, destino en el centro. La dirección podrá formular propuesta de nombramiento de profesorado con destino en otro centro docente, siempre que puedan impartir alguna de las enseñanzas encomendadas al centro. El cese del resto de miembros del equipo directivo se producirá en los supuestos previstos en el artículo 21 l Decreto.
 
-106/2009](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md), de 28 de julio, por el que se regula la función directiva en los centros docentes públicos no universitarios dependientes de la Comunidad Autónoma de Canarias.
+106/2009, de 28 de julio, por el que se regula la función directiva en los centros docentes públicos no universitarios dependientes de la Comunidad Autónoma de Canarias.
 
 ## Anexo II
 
@@ -421,7 +403,7 @@ MÉRITOS VALORACIÓN JUSTIFICACIÓN 2.TRAYECTORIA PROFESIONAL (Ver disposiciones
 
 **2.2.** Por pertenecer al Cuerpo de Catedráticos. 0,30 puntos Mérito aportado por la Administración educativa.
 
-**2.3.** Por cada año de servicios efectivos prestados en el centro a cuya dirección se aspira, en la situación de servicio activo en los cuerpos previstos en la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación que sobrepase los cinco años exigidos como requisito. La fracción de año se computará a razón de 0,033 puntos por mes completo. 0,40 puntos A través del sitio Web de esta Consejería, en el enlace "Actualización telemática de la hoja de servicios" el concursante deberá comprobar los datos que figuran en la misma. Si detectara errores u omisiones, deberá cumplimentar la "solicitud de modificación" que consta en dicha aplicación informática, imprimirla y presentarla junto con las tomas de posesión y cese de aquellos periodos que reclame, en el plazo de presentación de instancias. En cualquier caso, salvo lo anteriormente dicho, no es necesario presentar con la instancia, documentación acreditativa de los periodos y servicios ya mostradas a través de la aplicación informática, pues no se tendrán en cuenta. Sólo es necesario presentar la documentación acreditativa de aquellos periodos que no figuran en dicha relación y de los que se considere que hay un error, siempre que estos sean baremables mediante original y copia para cotejo.
+**2.3.** Por cada año de servicios efectivos prestados en el centro a cuya dirección se aspira, en la situación de servicio activo en los cuerpos previstos en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación que sobrepase los cinco años exigidos como requisito. La fracción de año se computará a razón de 0,033 puntos por mes completo. 0,40 puntos A través del sitio Web de esta Consejería, en el enlace "Actualización telemática de la hoja de servicios" el concursante deberá comprobar los datos que figuran en la misma. Si detectara errores u omisiones, deberá cumplimentar la "solicitud de modificación" que consta en dicha aplicación informática, imprimirla y presentarla junto con las tomas de posesión y cese de aquellos periodos que reclame, en el plazo de presentación de instancias. En cualquier caso, salvo lo anteriormente dicho, no es necesario presentar con la instancia, documentación acreditativa de los periodos y servicios ya mostradas a través de la aplicación informática, pues no se tendrán en cuenta. Sólo es necesario presentar la documentación acreditativa de aquellos periodos que no figuran en dicha relación y de los que se considere que hay un error, siempre que estos sean baremables mediante original y copia para cotejo.
 
 **2.4.** Por cada año de servicios efectivos prestados en la situación de servicio activo en los cuerpos previstos en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, que sobrepase los cinco años exigidos como requisito. La fracción de año se computará a razón de 0,016 puntos por mes completo. 0,20 puntos En la dirección 
 
@@ -658,50 +640,46 @@ VACANTES DEFINITIVAS DE LA PROVINCIA DE LAS PALMAS Código del Centro Centro Mun
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
-- **Fundamentado en**: [**D109_1999 Colectivos de Escuelas Rurales (CER)**](../02_gestion_y_administracion_centros/D109_1999_regula_regimen_creacion_funcionamiento_colectivos_escuelas.md)
-- **Fundamentado en**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
-- **Fundamentado en**: [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **D106_2009 Funcion Directiva en Centros Docentes Publicos**
+- **Fundamentado en**: **D109_1999 Colectivos de Escuelas Rurales (CER)**
+- **Fundamentado en**: **Decreto BOC 212/1991**
+- **Fundamentado en**: **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamentado en**: **L40_2015 Regimen Juridico del Sector Publico**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- [**D109_1999 Colectivos de Escuelas Rurales (CER)**](../02_gestion_y_administracion_centros/D109_1999_regula_regimen_creacion_funcionamiento_colectivos_escuelas.md)
-- [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
-- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **LO2_2006 Ley Organica de Educacion**
+- **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **D109_1999 Colectivos de Escuelas Rurales (CER)**
+- **D106_2009 Funcion Directiva en Centros Docentes Publicos**
+- **L39_2015 Procedimiento Administrativo Comun**
+- **L40_2015 Regimen Juridico del Sector Publico**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
+- **Decreto BOC 212/1991**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md) (Capítulo I, Art. 134, Art. 13, Art. 3, Art. 16, D. Transitoria única, D. Final primera) desde *(Art. 135)*
-- **Desarrolla**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Capítulo I, Art. 134, Art. 13, Art. 3, Art. 16, D. Transitoria única, D. Final primera) desde *(Art. 135)*
-- **Desarrolla**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Capítulo I, Art. 134, Art. 13, Art. 3, Art. 16, D. Transitoria única, D. Final primera) desde *(Art. 135)*
+### Relaciones Directas
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Desarrolla**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
+- **Desarrolla**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Desarrolla**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
 - **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título V, Capítulo IV)
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título V, Capítulo IV)
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título V, Capítulo IV)
-- **Modifica**: `norm-es-lo-3-2020` (Título V, Capítulo IV)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Art. 135)*
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Art. 135)*
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Art. 135)*
-- **Fundamentado en**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md) (Art. 19) desde *(Art. 135)*
-- **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 19) desde *(Art. 135)*
-- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Art. 23, Art. 24) desde *(Art. 135)*
+- **Fundamentado en**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
 - **Fundamentado en**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
 - **Fundamentado en**: [**D109_1999 Colectivos de Escuelas Rurales (CER)**](../02_gestion_y_administracion_centros/D109_1999_regula_regimen_creacion_funcionamiento_colectivos_escuelas.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
@@ -709,6 +687,28 @@ VACANTES DEFINITIVAS DE LA PROVINCIA DE LAS PALMAS Código del Centro Centro Mun
 - **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Cita a**: `norm-es-c-1978` desde *(Art. 135)*
-- **Cita a**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md) (Art. 57) desde *(Art. 135)*
-- **Cita a**: [**D109_1999 Colectivos de Escuelas Rurales (CER)**](../02_gestion_y_administracion_centros/D109_1999_regula_regimen_creacion_funcionamiento_colectivos_escuelas.md) desde *(Art. 135)*
+- **Cita**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- **Cita**: [**D109_1999 Colectivos de Escuelas Rurales (CER)**](../02_gestion_y_administracion_centros/D109_1999_regula_regimen_creacion_funcionamiento_colectivos_escuelas.md)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Articulos**: [**D109_1999 Colectivos de Escuelas Rurales (CER)**](../02_gestion_y_administracion_centros/D109_1999_regula_regimen_creacion_funcionamiento_colectivos_escuelas.md)
+- **Articulos**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
+- **Articulos**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Articulos**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Articulos**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+
+### Fundamentos de Derecho
+- [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- [**D109_1999 Colectivos de Escuelas Rurales (CER)**](../02_gestion_y_administracion_centros/D109_1999_regula_regimen_creacion_funcionamiento_colectivos_escuelas.md)
+- [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+

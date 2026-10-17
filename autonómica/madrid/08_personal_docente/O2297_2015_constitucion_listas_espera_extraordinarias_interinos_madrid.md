@@ -26,8 +26,9 @@ tags:
 - profesorado
 - personal_docente
 - madrid
+relaciones: {}
+fundamentos_derecho: []
 ---
-
 # Orden 2297/2015, de 3 de agosto, de la Consejería de Educación, Juventud y Deporte, por la que se regula la constitución de listas de espera extraordinarias para puestos de interinidad docente
 
 ## Preámbulo
@@ -56,7 +57,7 @@ rectivos de la Consejería de Educación, Juventud y Deporte, y de conformidad c
 puesto en el artículo 13 del referido Decreto 50/2001, de 6 de abril,
 RESUELVO:
 
-#### Artículo . Primero
+Primero
 
 Objeto
 1.

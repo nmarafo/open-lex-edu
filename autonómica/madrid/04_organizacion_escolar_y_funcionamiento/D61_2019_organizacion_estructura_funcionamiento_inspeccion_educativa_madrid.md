@@ -26,13 +26,13 @@ tags:
 - supervision_escolar
 - madrid
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-l12-1999-creacion-consejo-escolar-comunidad-madrid
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+relaciones: {}
 ---
 # Decreto 61/2019, de 9 de julio, del Consejo de Gobierno, por el que se regula la organización, estructura y funcionamiento de la Inspección Educativa en la Comunidad de Madrid
 
@@ -45,7 +45,7 @@ la organización, estructura y funcionamiento de la Inspección Educativa en la
 Comunidad de Madrid.
 La Constitución Española establece en su artículo 27.8, que los poderes públicos inspec-
 cionarán y homologarán el sistema educativo para garantizar el cumplimiento de las leyes.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, establece en su artículo 148.2
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece en su artículo 148.2
 que corresponde a las Administraciones Públicas competentes ordenar, regular y ejercer la
 Inspección Educativa dentro del respectivo ámbito territorial. El artículo 148.3 establece,
 igualmente, que la Inspección Educativa se realizará sobre todos los elementos y aspectos
@@ -153,7 +153,7 @@ Velar por el cumplimiento, en los centros educativos, de las leyes, reglamentos 
 demás disposiciones vigentes que afecten al sistema educativo.
 f)
 Velar por el cumplimiento y aplicación de los principios y valores recogidos en la
-[Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, en particular los destinados a
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en particular los destinados a
 fomentar la igualdad real entre hombres y mujeres, así como velar por la igualdad
 y no discriminación de otros colectivos que por razón no sólo de género sino de
 orientación o identidad sexual o por cualquier otra circunstancia, puedan ser ob-
@@ -179,7 +179,7 @@ Cualesquiera otras que se le encomiende de acuerdo con la normativa vigente.
 Las funciones de la Inspección Educativa serán desempeñadas por los funcionarios
 pertenecientes a los Cuerpos de Inspectores de Educación e Inspectores al Servicio de la
 Administración Educativa y por los funcionarios a los que se refiere el apartado 2 de la dis-
-posición adicional decimotercera de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, así como fun-
+posición adicional decimotercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, así como fun-
 cionarios docentes de los cuerpos docente no universitarios en comisión de servicios como
 Inspectores accidentales.
 
@@ -480,3 +480,16 @@ RAFAEL VAN GRIEKEN SALVADOR
 El Presidente en funciones,
 PEDRO MANUEL ROLLÁN OJEDA
 (03/25.164/19)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**Ley De Creacion Del Consejo Escolar De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L12_1999_creacion_consejo_escolar_comunidad_madrid.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

@@ -116,36 +116,6 @@ relaciones:
     - Art. 23
     - Art. 14
     - Art. 127
-  - norma_id: norm-es-c-1978
-    capitulo_destino: Capítulo I
-    articulos_destino:
-    - Art. 27
-    - Art. 4
-    - Art. 10
-    - Art. 21
-    - Art. 52
-    - Art. 47
-    - Art. 104
-    - Art. 105
-    - Art. 124
-    - Art. 23
-    - Art. 14
-    - Art. 127
-  - norma_id: norm-es-rdleg-5-2015
-    capitulo_destino: Capítulo I
-    articulos_destino:
-    - Art. 27
-    - Art. 4
-    - Art. 10
-    - Art. 21
-    - Art. 52
-    - Art. 47
-    - Art. 104
-    - Art. 105
-    - Art. 124
-    - Art. 23
-    - Art. 14
-    - Art. 127
   - norma_id: norm-es-rd-276-2007
   cita:
   - norma_id: norm-es-lo-2-2006
@@ -158,49 +128,6 @@ relaciones:
     - Art. 124
   - norma_id: norm-es-2010-12201
     capitulo_origen: Capítulo I
-    articulos_destino:
-    - Art. 124
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 2
-    articulos_destino:
-    - Art. 5
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 2
-    articulos_destino:
-    - Art. 5
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 2
-    articulos_destino:
-    - Art. 5
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 3
-    articulos_destino:
-    - Art. 27
-    - Art. 21
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo II. Protección jurídica y psicológica del personal docente.
-    articulos_origen:
-    - Art. 6
-    articulos_destino:
-    - Art. 124
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo II. Protección jurídica y psicológica del personal docente.
-    articulos_origen:
-    - Art. 6
-    articulos_destino:
-    - Art. 124
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo II. Protección jurídica y psicológica del personal docente.
-    articulos_origen:
-    - Art. 6
     articulos_destino:
     - Art. 124
   - norma_id: norm-es-lo-8-1985
@@ -216,13 +143,6 @@ relaciones:
     - Art. 2
     articulos_destino:
     - Art. 2
-  - norma_id: norm-and-l17-2007
-    capitulo_origen: Capítulo II. Protección jurídica y psicológica del personal docente.
-    articulos_origen:
-    - Art. 7
-    articulos_destino:
-    - Art. 105
-    - Art. 23
   - norma_id: norm-es-lo-2-2006
     capitulo_origen: Capítulo II. Protección jurídica y psicológica del personal docente.
     articulos_origen:
@@ -248,13 +168,16 @@ relaciones:
 fundamentos_derecho:
 - norma_id: norm-and-l17-2007
 - norma_id: norm-and-l6-2006-gobierno-comunidad-autonoma-andalucia
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-rdl-5-2015
 - norma_id: norm-es-lo-8-1985
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+categoria: 08_personal_docente
+fecha_promulgacion: '2021-07-30'
+comunidad_autonoma: Andalucía
 ---
+
 # Ley 3/2021, de 26 de julio, de Reconocimiento de la autoridad pública del profesorado en la Comunidad Autónoma de Andalucía
 
 ## Preámbulo
@@ -264,17 +187,17 @@ fundamentos_derecho:
 **I**
 El artículo 27 de la Constitución española reconoce que todas las personas tienen derecho a la educación y establece los principios esenciales sobre los que se sustenta el ejercicio de este derecho fundamental. Asimismo, el artículo 4.2.f) de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, establece que a los padres, madres o tutores legales, como primeros responsables de la educación de sus hijos o hijas, les corresponde, entre otras obligaciones, respetar y hacer respetar las normas establecidas por el centro, la autoridad y las indicaciones u orientaciones educativas del profesorado. Por su parte, el artículo 10.3.2.º del Estatuto de Autonomía para Andalucía garantiza el acceso de todos los andaluces a una educación permanente y de calidad que les permita su realización personal y social, y el artículo 21 explicita los derechos concretos que deben respetarse y garantizarse en esta materia; el artículo 52 establece las competencias que corresponden a la Comunidad Autónoma en materia de enseñanza no universitaria. Asimismo, el artículo 47.1.1.ª del Estatuto de Autonomía para Andalucía establece que es competencia exclusiva de la Comunidad Autónoma el procedimiento administrativo derivado de las especialidades de la organización propia de la Comunidad Autónoma, la estructura y regulación de los órganos administrativos públicos de Andalucía y de sus organismos autónomos.
 **II**
-La sociedad actual vive en constante cambio, no solo en términos materiales, de medios y metodológicos, sino que con ellos también han cambiado los códigos y principios que rigen nuestra convivencia en el ámbito social. Estos cambios se han trasladado también al sistema educativo, lo que ha provocado que el papel que tradicionalmente han jugado el profesorado, los padres y madres y el alumnado haya ido variando de forma paulatina. No obstante, lo que no ha variado con el paso de los años ha sido el papel fundamental que el profesorado desempeña en la formación de ciudadanos y ciudadanas responsables, prestando con ello un servicio esencial a toda la sociedad que la Administración educativa debe poner en valor. La sociedad andaluza es por días más heterogénea, lo que hace necesario que aprendamos a convivir partiendo de esta diversidad. Resulta pues fundamental el carácter preventivo y de desarrollo de la convivencia que debe potenciar el profesorado y la institución escolar para avanzar en una sociedad más tolerante, que fomente un mejor entendimiento y que apueste por el respeto de esta diversidad, fuente de riqueza social. Como garantía del derecho fundamental a la educación es importantísimo implementar medidas que incrementen y refuercen la valoración social de la función docente y la autoridad del profesorado, para que pueda desarrollar su labor con las máximas garantías. La necesidad de que se logre una conexión con el alumnado tal que permita una convivencia en un ambiente de respeto exige, junto con una atención más personalizada del alumnado y sus familias, dotar de autoridad al profesorado. En este sentido, los artículos 104 y 105 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, establecen que corresponde a las Administraciones educativas velar por que el profesorado reciba el trato, la consideración y el respeto acordes con la importancia social de su tarea y prestar una atención prioritaria a la mejora de sus condiciones de trabajo y al estímulo de una creciente consideración y reconocimiento social de la función docente y, respecto del profesorado de los centros públicos, adoptar las medidas oportunas para garantizar la debida protección y asistencia jurídica, así como la cobertura de la responsabilidad civil en relación con los hechos que se deriven de su ejercicio profesional. Asimismo, el artículo 124.3 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, establece que los miembros del equipo directivo y los profesores y profesoras serán considerados autoridad pública. En los procedimientos de adopción de medidas correctoras, los hechos constatados por profesores, profesoras y miembros del equipo directivo de los centros docentes tendrán valor probatorio y disfrutarán de presunción de veracidad iuris tantum o salvo prueba en contrario, sin perjuicio de las pruebas que, en defensa de los respectivos derechos o intereses, puedan señalar o aportar los propios alumnos y alumnas. Por su parte, la [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de diciembre, de Educación de Andalucía, regula en su artículo 23 diferentes medidas de apoyo al profesorado, disponiendo, entre otros aspectos, que la Administración educativa velará para que el profesorado reciba el trato, la consideración y el respeto acordes con la importancia social de su tarea, promoverá acciones que favorezcan su justa valoración y le proporcionará, en el caso del que preste servicio en los centros docentes públicos, la asistencia psicológica y jurídica gratuita por hechos que se deriven de su ejercicio profesional. En el mismo sentido, el artículo 14.f) del texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por el [Real Decreto Legislativo 5/2015](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md), de 30 de octubre, establece como uno de los derechos de los empleados públicos la defensa jurídica y protección de la Administración Pública en los procedimientos que se sigan ante cualquier orden jurisdiccional como consecuencia del ejercicio legítimo de sus funciones o cargos públicos. Por lo que se refiere a la convivencia en los centros docentes, la [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de diciembre, establece en su artículo 127.1.e) la obligación de abordar en su proyecto educativo un plan de convivencia para prevenir la aparición de conductas contrarias a las normas de convivencia y facilitar un adecuado clima escolar.
+La sociedad actual vive en constante cambio, no solo en términos materiales, de medios y metodológicos, sino que con ellos también han cambiado los códigos y principios que rigen nuestra convivencia en el ámbito social. Estos cambios se han trasladado también al sistema educativo, lo que ha provocado que el papel que tradicionalmente han jugado el profesorado, los padres y madres y el alumnado haya ido variando de forma paulatina. No obstante, lo que no ha variado con el paso de los años ha sido el papel fundamental que el profesorado desempeña en la formación de ciudadanos y ciudadanas responsables, prestando con ello un servicio esencial a toda la sociedad que la Administración educativa debe poner en valor. La sociedad andaluza es por días más heterogénea, lo que hace necesario que aprendamos a convivir partiendo de esta diversidad. Resulta pues fundamental el carácter preventivo y de desarrollo de la convivencia que debe potenciar el profesorado y la institución escolar para avanzar en una sociedad más tolerante, que fomente un mejor entendimiento y que apueste por el respeto de esta diversidad, fuente de riqueza social. Como garantía del derecho fundamental a la educación es importantísimo implementar medidas que incrementen y refuercen la valoración social de la función docente y la autoridad del profesorado, para que pueda desarrollar su labor con las máximas garantías. La necesidad de que se logre una conexión con el alumnado tal que permita una convivencia en un ambiente de respeto exige, junto con una atención más personalizada del alumnado y sus familias, dotar de autoridad al profesorado. En este sentido, los artículos 104 y 105 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establecen que corresponde a las Administraciones educativas velar por que el profesorado reciba el trato, la consideración y el respeto acordes con la importancia social de su tarea y prestar una atención prioritaria a la mejora de sus condiciones de trabajo y al estímulo de una creciente consideración y reconocimiento social de la función docente y, respecto del profesorado de los centros públicos, adoptar las medidas oportunas para garantizar la debida protección y asistencia jurídica, así como la cobertura de la responsabilidad civil en relación con los hechos que se deriven de su ejercicio profesional. Asimismo, el artículo 124.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, establece que los miembros del equipo directivo y los profesores y profesoras serán considerados autoridad pública. En los procedimientos de adopción de medidas correctoras, los hechos constatados por profesores, profesoras y miembros del equipo directivo de los centros docentes tendrán valor probatorio y disfrutarán de presunción de veracidad iuris tantum o salvo prueba en contrario, sin perjuicio de las pruebas que, en defensa de los respectivos derechos o intereses, puedan señalar o aportar los propios alumnos y alumnas. Por su parte, la [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de diciembre, de Educación de Andalucía, regula en su artículo 23 diferentes medidas de apoyo al profesorado, disponiendo, entre otros aspectos, que la Administración educativa velará para que el profesorado reciba el trato, la consideración y el respeto acordes con la importancia social de su tarea, promoverá acciones que favorezcan su justa valoración y le proporcionará, en el caso del que preste servicio en los centros docentes públicos, la asistencia psicológica y jurídica gratuita por hechos que se deriven de su ejercicio profesional. En el mismo sentido, el artículo 14.f) del texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por el [Real Decreto Legislativo 5/2015](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md), de 30 de octubre, establece como uno de los derechos de los empleados públicos la defensa jurídica y protección de la Administración Pública en los procedimientos que se sigan ante cualquier orden jurisdiccional como consecuencia del ejercicio legítimo de sus funciones o cargos públicos. Por lo que se refiere a la convivencia en los centros docentes, la [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de diciembre, establece en su artículo 127.1.e) la obligación de abordar en su proyecto educativo un plan de convivencia para prevenir la aparición de conductas contrarias a las normas de convivencia y facilitar un adecuado clima escolar.
 **III**
 La presente Ley, solicitada reiteradamente por los principales representantes del profesorado, tiene como objeto reconocer la autoridad docente y destacar su figura como pilar fundamental del sistema educativo, con la finalidad de procurar un adecuado clima de convivencia en los centros docentes que contribuya a garantizar el pleno ejercicio del derecho a la educación de todo el alumnado. La Ley se estructura en tres capítulos, dos disposiciones adicionales y dos disposiciones finales. En el capítulo I se definen el objeto y el ámbito de aplicación de la norma, los principios, derechos, deberes y objetivos generales, los derechos que asisten al profesorado que presta servicios en el Sistema Educativo Público de Andalucía en el ejercicio de la función docente, así como la responsabilidad del resto de la comunidad educativa en relación con el profesorado y el buen uso de las instalaciones docentes, medios físicos y tecnológicos. El capítulo II reconoce la condición de autoridad pública del profesorado, la presunción de veracidad de los hechos constatados por este en los procedimientos de adopción de medidas correctoras y el derecho a la asistencia jurídica y psicológica por hechos que se deriven de su ejercicio profesional. El capítulo III está dedicado a regular las medidas de apoyo al profesorado. La Ley concluye con dos disposiciones adicionales, referidas al alcance de la norma en los centros privados no concertados y a la aplicación al personal de administración y servicios dependiente de la Consejería competente en materia de Educación de ciertas medidas contempladas en la presente Ley, y dos disposiciones finales que regulan la habilitación normativa y la entrada en vigor de la norma, respectivamente.
 
 ### Capítulo I. ### Disposiciones generales artículo 1 Objeto y finalidad. La presente Ley tiene por objeto reconocer la autoridad pública del profesorado de la
 
-Comunidad Autónoma de Andalucía en los términos reconocidos en el artículo 124.3 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, y consecuentemente fomentar la consideración y el respeto que le son debidos por el ejercicio de sus funciones y competencias, con el fin de procurar un clima de convivencia y de respeto en la comunidad educativa.
+Comunidad Autónoma de Andalucía en los términos reconocidos en el artículo 124.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y consecuentemente fomentar la consideración y el respeto que le son debidos por el ejercicio de sus funciones y competencias, con el fin de procurar un clima de convivencia y de respeto en la comunidad educativa.
 
 #### Artículo 2. Ámbito de aplicación.
 
-1. La presente Ley será de aplicación en los centros docentes no universitarios, que impartan alguna de las enseñanzas contempladas en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, con las siguientes excepciones:
+1. La presente Ley será de aplicación en los centros docentes no universitarios, que impartan alguna de las enseñanzas contempladas en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, con las siguientes excepciones:
 a) El artículo 5 será.
 
 de aplicación exclusiva a los centros docentes de titularidad de la Junta de Andalucía.
@@ -321,11 +244,11 @@ La dirección de los centros docentes y la Consejería competente en materia de 
 
 #### Artículo 6. Reconocimiento de la condición de autoridad pública.
 
-1. El profesorado de la Comunidad Autónoma de Andalucía, en el ejercicio de las funciones directivas, educativas, de orientación y disciplinarias que tenga atribuidas, tendrá la condición de autoridad pública. 2. Conforme establece el artículo 124.3 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, en los procedimientos de adopción de medidas correctoras, los hechos constatados por el profesorado de la Comunidad Autónoma de Andalucía tendrán valor probatorio y disfrutarán de presunción de veracidad iuris tantum o salvo prueba en contrario, sin perjuicio de las pruebas que, en defensa de los respectivos derechos o intereses, puedan señalar o aportar los propios alumnos y alumnas. El contenido de la declaración ha de haber sido constatado directamente por el profesor o profesora y reflejará los hechos documentalmente, con claridad y precisión, exponiendo su versión de lo acontecido de la manera más objetiva posible.
+1. El profesorado de la Comunidad Autónoma de Andalucía, en el ejercicio de las funciones directivas, educativas, de orientación y disciplinarias que tenga atribuidas, tendrá la condición de autoridad pública. 2. Conforme establece el artículo 124.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, en los procedimientos de adopción de medidas correctoras, los hechos constatados por el profesorado de la Comunidad Autónoma de Andalucía tendrán valor probatorio y disfrutarán de presunción de veracidad iuris tantum o salvo prueba en contrario, sin perjuicio de las pruebas que, en defensa de los respectivos derechos o intereses, puedan señalar o aportar los propios alumnos y alumnas. El contenido de la declaración ha de haber sido constatado directamente por el profesor o profesora y reflejará los hechos documentalmente, con claridad y precisión, exponiendo su versión de lo acontecido de la manera más objetiva posible.
 
 #### Artículo 7. Asistencia jurídica y psicológica.
 
-Conforme a lo establecido en el artículo 105.1 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, corresponde a la Administración educativa, respecto del profesorado y de las direcciones de los centros públicos, adoptar las medidas oportunas para garantizar la debida protección y asistencia jurídica, así como la cobertura de la responsabilidad civil, en relación con los hechos que se deriven de su ejercicio profesional. Por su parte, conforme establece el artículo 23.6 de la [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de diciembre, de Educación de Andalucía, la Administración educativa proporcionará asistencia psicológica y jurídica gratuita al personal docente de todos los niveles educativos, a que se refiere la citada Ley, que preste servicios en los centros docentes públicos por hechos que se deriven de su ejercicio profesional. La asistencia jurídica consistirá en la representación y defensa en juicio, cualesquiera que sean el órgano y el orden de la jurisdicción ante los que se diriman, en la forma y condiciones que se determinan reglamentariamente. En el caso de las direcciones de los centros, incluirá las denuncias interpuestas a las mismas por parte de los miembros del claustro y/o personal de administración y servicios. Del mismo modo, se potenciará la coordinación entre los centros educativos, a través de las direcciones de los mismos, y las delegaciones territoriales de Educación, a través de sus servicios jurídicos y de inspección. La citada asistencia jurídica será de aplicación al personal docente que preste servicios en centros públicos, mientras que la citada asistencia psicológica será de aplicación al personal docente que preste servicios en centros sostenidos con fondos públicos.
+Conforme a lo establecido en el artículo 105.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, corresponde a la Administración educativa, respecto del profesorado y de las direcciones de los centros públicos, adoptar las medidas oportunas para garantizar la debida protección y asistencia jurídica, así como la cobertura de la responsabilidad civil, en relación con los hechos que se deriven de su ejercicio profesional. Por su parte, conforme establece el artículo 23.6 de la [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de diciembre, de Educación de Andalucía, la Administración educativa proporcionará asistencia psicológica y jurídica gratuita al personal docente de todos los niveles educativos, a que se refiere la citada Ley, que preste servicios en los centros docentes públicos por hechos que se deriven de su ejercicio profesional. La asistencia jurídica consistirá en la representación y defensa en juicio, cualesquiera que sean el órgano y el orden de la jurisdicción ante los que se diriman, en la forma y condiciones que se determinan reglamentariamente. En el caso de las direcciones de los centros, incluirá las denuncias interpuestas a las mismas por parte de los miembros del claustro y/o personal de administración y servicios. Del mismo modo, se potenciará la coordinación entre los centros educativos, a través de las direcciones de los mismos, y las delegaciones territoriales de Educación, a través de sus servicios jurídicos y de inspección. La citada asistencia jurídica será de aplicación al personal docente que preste servicios en centros públicos, mientras que la citada asistencia psicológica será de aplicación al personal docente que preste servicios en centros sostenidos con fondos públicos.
 
 ### Capítulo III. Medidas de apoyo al profesorado.
 
@@ -368,30 +291,29 @@ El desarrollo reglamentario de esta Ley se llevará a efecto por el Consejo de G
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)**](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md) (Capítulo I, Art. 27, Art. 4, Art. 10, Art. 21, Art. 52, Art. 47, Art. 104, Art. 105, Art. 124, Art. 23, Art. 14, Art. 127)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Capítulo I, Art. 27, Art. 4, Art. 10, Art. 21, Art. 52, Art. 47, Art. 104, Art. 105, Art. 124, Art. 23, Art. 14, Art. 127)
-- **Desarrolla**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md) (Capítulo I, Art. 27, Art. 4, Art. 10, Art. 21, Art. 52, Art. 47, Art. 104, Art. 105, Art. 124, Art. 23, Art. 14, Art. 127)
-- **Desarrolla**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Capítulo I, Art. 27, Art. 4, Art. 10, Art. 21, Art. 52, Art. 47, Art. 104, Art. 105, Art. 124, Art. 23, Art. 14, Art. 127)
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Capítulo I, Art. 27, Art. 4, Art. 10, Art. 21, Art. 52, Art. 47, Art. 104, Art. 105, Art. 124, Art. 23, Art. 14, Art. 127)
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Capítulo I, Art. 27, Art. 4, Art. 10, Art. 21, Art. 52, Art. 47, Art. 104, Art. 105, Art. 124, Art. 23, Art. 14, Art. 127)
-- **Desarrolla**: `norm-es-c-1978` (Capítulo I, Art. 27, Art. 4, Art. 10, Art. 21, Art. 52, Art. 47, Art. 104, Art. 105, Art. 124, Art. 23, Art. 14, Art. 127)
-- **Desarrolla**: `norm-es-rdleg-5-2015` (Capítulo I, Art. 27, Art. 4, Art. 10, Art. 21, Art. 52, Art. 47, Art. 104, Art. 105, Art. 124, Art. 23, Art. 14, Art. 127)
+### Relaciones Directas
+- **Desarrolla**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+- **Desarrolla**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Desarrolla**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
-- **Fundamentado en**: [**Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)**](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md) (Art. 2) desde *(Capítulo I, Art. 2)*
-- **Fundamentado en**: [**Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)**](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md) (Art. 105, Art. 23) desde *(Capítulo II. Protección jurídica y psicológica del personal docente., Art. 7)*
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 105, Art. 23) desde *(Capítulo II. Protección jurídica y psicológica del personal docente., Art. 7)*
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 105, Art. 23) desde *(Capítulo II. Protección jurídica y psicológica del personal docente., Art. 7)*
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 105, Art. 23) desde *(Capítulo II. Protección jurídica y psicológica del personal docente., Art. 7)*
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Fundamentado en**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 124) desde *(Capítulo I)*
-- **Cita a**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 124) desde *(Capítulo I)*
-- **Cita a**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 124) desde *(Capítulo I)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 5) desde *(Capítulo I, Art. 2)*
-- **Cita a**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 5) desde *(Capítulo I, Art. 2)*
-- **Cita a**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 5) desde *(Capítulo I, Art. 2)*
-- **Cita a**: `norm-es-c-1978` (Art. 27, Art. 21) desde *(Capítulo I, Art. 3)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 124) desde *(Capítulo II. Protección jurídica y psicológica del personal docente., Art. 6)*
-- **Cita a**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 124) desde *(Capítulo II. Protección jurídica y psicológica del personal docente., Art. 6)*
-- **Cita a**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 124) desde *(Capítulo II. Protección jurídica y psicológica del personal docente., Art. 6)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 25) desde *(Capítulo III. Medidas de apoyo al profesorado., D. Adicional primera. Centros docentes de titularidad privada.)*
+
+### Fundamentos de Derecho
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

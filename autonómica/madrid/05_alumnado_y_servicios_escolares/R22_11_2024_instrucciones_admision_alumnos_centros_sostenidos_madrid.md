@@ -17,7 +17,7 @@ fecha_disposicion: '2024-12-13'
 fecha_publicacion: '2024-12-13'
 boletin: BOCM
 numero_boletin: '297'
-estado: Vigente
+estado: Derogada
 redaccion: original
 fuente_oficial: https://www.bocm.es/boletin/CM_Orden_BOCM/2024/12/13/BOCM-20241213-26.PDF
 clasificacion:
@@ -40,14 +40,18 @@ fundamentos_derecho:
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-1-2004
 - norma_id: norm-es-2013-12632
+- norma_id: norm-mad-d244-2021
+relaciones:
+  derogada_por:
+  - norma_id: norm-mad-r26-11-2025-instrucciones-admision-alumnos-centros-sostenidos-madrid
 ---
-# [Resolución de 22 de noviembre de 2024](./R22_11_2024_instrucciones_admision_alumnos_bachillerato_madrid.md), de la Viceconsejería de Política y Organización Educativa, por la que se dictan instrucciones sobre la participación en el proceso de admisión de alumnos en centros docentes sostenidos con fondos públicos que imparten segundo ciclo de Educación Infantil, Educación Primaria, Educación Secundaria Obligatoria, Bachillerato, así como las etapas de Educación Especial en la Comunidad de Madrid para el curso 2025-2026
+# Resolución de 22 de noviembre de 2024, de la Viceconsejería de Política y Organización Educativa, por la que se dictan instrucciones sobre la participación en el proceso de admisión de alumnos en centros docentes sostenidos con fondos públicos que imparten segundo ciclo de Educación Infantil, Educación Primaria, Educación Secundaria Obligatoria, Bachillerato, así como las etapas de Educación Especial en la Comunidad de Madrid para el curso 2025-2026
 
 ## Preámbulo
 
 BOCM-20241213-26
 BOCM
-[RESOLUCIÓN de 22 de noviembre de 2024](./R22_11_2024_instrucciones_admision_alumnos_bachillerato_madrid.md), de la Viceconsejería de Política y
+[RESOLUCIÓN de 22 de noviembre de 2024](./R22_11_2024_instrucciones_admision_alumnos_primer_ciclo_infantil_madrid.md), de la Viceconsejería de Política y
 Organización Educativa, por la que se dictan instrucciones sobre la participa-
 ción en el proceso de admisión de alumnos en centros docentes sostenidos con
 fondos públicos que imparten segundo ciclo de Educación Infantil, Educación
@@ -916,7 +920,7 @@ tima. Incluirán de forma priorizada centros que cuenten con dicha modalidad de 
 zación y en todos los casos se adjuntará el modelo Anexo V.
 5.
 La escolarización de los alumnos con NEE en la modalidad de Educación Espe-
-cial se realizará según lo establecido en el artículo 4 de la [Orden 2808/2023](./O2808_2023_proceso_admision_alumnado_infantil_primaria_eso_bachillerato_madrid.md), de 30 de julio
+cial se realizará según lo establecido en el artículo 4 de la [Orden 2808/2023](../06_atencion_diversidad_y_orientacion/O2808_2023_escolarizacion_atencion_diferencias_individuales_centros_educacion_especial_madrid.md), de 30 de julio
 y de modo análogo al resto de solicitudes de alumnos con NEE se realizará por los SAE de
 forma personalizada a través del Sistema Integral de Gestión Educativa Raíces.
 
@@ -1540,7 +1544,7 @@ admisión a las enseñanzas de Bachillerato:
 solicitud.
 — En cumplimiento de lo dispuesto en el anexo II del [Decreto 29/2013](./D29_2013_libertad_eleccion_centro_escolar_madrid.md), de 11 de
 abril, del Consejo de Gobierno, de libertad de elección de centro escolar en la Co-
-munidad de Madrid, modificado y actualizado por el Decreto 244/2021, de 29 de
+munidad de Madrid, modificado y actualizado por el [Decreto 244/2021](./D244_2021_modificacion_decreto_libertad_eleccion_centro_escolar_madrid.md), de 29 de
 diciembre, el centro valorará el expediente académico de los solicitantes en el úl-
 timo curso finalizado y superado en el Sistema Educativo Español. El expediente
 académico se acreditará mediante certificación académica personal o documenta-
@@ -1914,3 +1918,25 @@ Fdo.: _________________________
 DESTINATARIO
 SERVICIO DE APOYO A LA ESCOLARIZACIÓN_________________________
 (03/19.956/24)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Derogada por**: [**R26 11 2025 Instrucciones Admision Alumnos Centros Sostenidos Madrid**](./R26_11_2025_instrucciones_admision_alumnos_centros_sostenidos_madrid.md)
+
+### Fundamentos de Derecho
+- [**D248_2023 Estructura Organica Consejeria Educacion Ciencia Universidades Madrid**](../01_marco_normativo_general_y_organico/D248_2023_estructura_organica_consejeria_educacion_ciencia_universidades_madrid.md)
+- [**D28_2024 Modificacion Estructura Organica Consejeria Educacion**](../01_marco_normativo_general_y_organico/D28_2024_modificacion_estructura_organica_consejeria_educacion_ciencia_universidades_madrid.md)
+- [Ley 1/2022, de 10 de febrero, Maestra de Libertad de Elección Educativa de la Comunidad...](../01_marco_normativo_general_y_organico/L1_2022_maestra_libertad_eleccion_educativa_madrid.md)
+- [**D29_2013 Libertad Eleccion Centro Escolar Madrid**](./D29_2013_libertad_eleccion_centro_escolar_madrid.md)
+- [Orden 1240/2013, de 17 de abril, de la Consejería de Educación, Juventud y Deporte, por...](./O1240_2013_procedimiento_admision_alumnado_centros_sostenidos_fondos_publicos_madrid.md)
+- [**O2808_2023 Proceso de Admision de Alumnado en Madrid**](../06_atencion_diversidad_y_orientacion/O2808_2023_escolarizacion_atencion_diferencias_individuales_centros_educacion_especial_madrid.md)
+- [**R22 11 2024 Instrucciones Admision Alumnos Bachillerato Madrid**](./R22_11_2024_instrucciones_admision_alumnos_primer_ciclo_infantil_madrid.md)
+- [Decreto 23/2023, de 22 de marzo, por el que se regula la atención a las diferencias ind...](../06_atencion_diversidad_y_orientacion/D23_2023_atencion_diferencias_individuales_alumnos_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- [**BOE-A-2013-12632**](../../../estatal/07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
+- [**D244_2021 Modificacion del Decreto 29_2013 de Libertad de Eleccion de Centro Escolar Madrid**](./D244_2021_modificacion_decreto_libertad_eleccion_centro_escolar_madrid.md)
+

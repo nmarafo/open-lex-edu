@@ -1,7 +1,10 @@
 ---
 id: norm-ast-r7-1-2026
-codigo_sintetizado: R07_01_2026 Plan de Actuacion del Servicio de Inspeccion Educativa de Asturias
-titulo: Resolución de 7 de enero de 2026, de la Consejería de Educación, por la que se aprueba el Plan de Actuación del Servicio de Inspección Educativa para los cursos 2025/2026 y 2026/2027 en el Principado de Asturias
+codigo_sintetizado: R07_01_2026 Plan de Actuacion del Servicio de Inspeccion Educativa
+  de Asturias
+titulo: Resolución de 7 de enero de 2026, de la Consejería de Educación, por la que
+  se aprueba el Plan de Actuación del Servicio de Inspección Educativa para los cursos
+  2025/2026 y 2026/2027 en el Principado de Asturias
 jurisdiccion: Asturias
 ambito: Autonómico
 organo_emisor: Consejería de Educación
@@ -26,17 +29,20 @@ tags:
 relaciones:
   fundamentado_en:
   - norma_id: norm-ast-d50-2025
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-ast-d147-2014
+- norma_id: norm-ast-d50-2025
 ---
-
 # Resolución de 7 de enero de 2026, de la Consejería de Educación, por la que se aprueba el Plan de Actuación del Servicio de Inspección Educativa para los cursos 2025/2026 y 2026/2027 en el Principado de Asturias
 
 ## Preámbulo
 
 La función inspectora constituye un pilar esencial en el sistema educativo para asegurar el cumplimiento de la legalidad, la garantía de la equidad y la mejora permanente de la calidad de la enseñanza que se imparte en los centros docentes del Principado de Asturias.
 
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE), encomienda a las Administraciones educativas la organización de los servicios de inspección y la fijación de sus directrices y planes de actuación, asignándoles funciones de supervisión, asesoramiento y evaluación de los centros, servicios, programas y de la función docente.
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE), encomienda a las Administraciones educativas la organización de los servicios de inspección y la fijación de sus directrices y planes de actuación, asignándoles funciones de supervisión, asesoramiento y evaluación de los centros, servicios, programas y de la función docente.
 
-En el Principado de Asturias, el Decreto 50/2025, de 16 de julio, de estructura orgánica básica de la Consejería de Educación, y la Resolución de 1 de agosto de 2012, por la que se regula la organización y funcionamiento del Servicio de Inspección Educativa, establecen el marco normativo para la planificación bienal de las tareas inspectoras.
+En el Principado de Asturias, el [Decreto 50/2025](../01_marco_normativo_general_y_organico/D50_2025_estructura_organica_basica_consejeria_educacion.md), de 16 de julio, de estructura orgánica básica de la Consejería de Educación, y la Resolución de 1 de agosto de 2012, por la que se regula la organización y funcionamiento del Servicio de Inspección Educativa, establecen el marco normativo para la planificación bienal de las tareas inspectoras.
 
 Procede, en consecuencia, aprobar el Plan de Actuación que guiará el trabajo técnico y colegiado del cuerpo de inspectores de educación durante el bienio 2025/2026 y 2026/2027.
 
@@ -65,7 +71,7 @@ Durante la vigencia del Plan, el Servicio de Inspección Educativa desarrollará
    - Verificación de la adaptación curricular a la LO 3/2022 en los centros de Formación Profesional.
 
 2. **Atención a la diversidad e inclusión**:
-   - Seguimiento del Decreto 147/2014, de orientación educativa y profesional en Asturias.
+   - Seguimiento del [Decreto 147/2014](../06_atencion_diversidad_y_orientacion/D147_2014_orientacion_educativa_profesional.md), de orientación educativa y profesional en Asturias.
    - Supervisión de los dictámenes de escolarización y de las adaptaciones curriculares individuales significativas.
 
 3. **Convivencia y bienestar del alumnado**:
@@ -91,3 +97,16 @@ Al término de cada curso académico, el Servicio de Inspección Educativa elabo
 ## Disposición final única. Eficacia
 
 La presente resolución surtirá efectos a partir del día siguiente al de su publicación en el Boletín Oficial del Principado de Asturias.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**D50/2025**](../01_marco_normativo_general_y_organico/D50_2025_estructura_organica_basica_consejeria_educacion.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D147/2014**](../06_atencion_diversidad_y_orientacion/D147_2014_orientacion_educativa_profesional.md)
+- [**D50/2025**](../01_marco_normativo_general_y_organico/D50_2025_estructura_organica_basica_consejeria_educacion.md)
+

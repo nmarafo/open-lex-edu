@@ -25,9 +25,6 @@ tags:
 - titulacion
 relaciones:
   cita:
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 27
   - norma_id: norm-es-lo-2-2006
     capitulo_origen: Capítulo I
     articulos_origen:
@@ -44,82 +41,6 @@ relaciones:
     capitulo_origen: Capítulo I
     articulos_origen:
     - Art. 4
-  - norma_id: norm-es-rdleg-5-2015
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 4
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 4
-    articulos_destino:
-    - Art. 1
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 4
-    articulos_destino:
-    - Art. 1
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 4
-    articulos_destino:
-    - Art. 1
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 5
-    articulos_destino:
-    - Art. 2
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 5
-    articulos_destino:
-    - Art. 2
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 5
-    articulos_destino:
-    - Art. 2
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 6
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 6
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 6
-  - norma_id: norm-es-rdl-5-2015
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 8
-    articulos_destino:
-    - Art. 14
-  - norma_id: norm-es-rdleg-5-2015
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 8
-    articulos_destino:
-    - Art. 14
-  - norma_id: norm-es-rdl-5-2015
-    capitulo_origen: Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión
-      de puestos de forma temporal.
-    seccion_origen: Sección 1. ª Disposiciones generales
-    articulos_origen:
-    - Art. 12
-  - norma_id: norm-es-rdleg-5-2015
-    capitulo_origen: Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión
-      de puestos de forma temporal.
-    seccion_origen: Sección 1. ª Disposiciones generales
-    articulos_origen:
-    - Art. 12
   - norma_id: norm-es-lo-8-2021
     capitulo_origen: Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión
       de puestos de forma temporal.
@@ -129,24 +50,6 @@ relaciones:
     articulos_destino:
     - Art. 32
     - Art. 57
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión
-      de puestos de forma temporal.
-    seccion_origen: Sección 1. ª Disposiciones generales
-    articulos_origen:
-    - Art. 14
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión
-      de puestos de forma temporal.
-    seccion_origen: Sección 1. ª Disposiciones generales
-    articulos_origen:
-    - Art. 14
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión
-      de puestos de forma temporal.
-    seccion_origen: Sección 1. ª Disposiciones generales
-    articulos_origen:
-    - Art. 14
   - norma_id: norm-es-2007-6115
     capitulo_origen: Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión
       de puestos de forma temporal.
@@ -165,88 +68,6 @@ relaciones:
     - Art. 19
     articulos_destino:
     - Art. 23
-  - norma_id: norm-es-l-40-2015
-    capitulo_origen: Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión
-      de puestos de forma temporal.
-    seccion_origen: Sección 2. ª De los órganos de selección
-    articulos_origen:
-    - Art. 19
-    articulos_destino:
-    - Art. 24
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión
-      de puestos de forma temporal.
-    seccion_origen: Sección 3. ª Fase de oposición, fase de concurso y fase de prácticas
-    articulos_origen:
-    - Art. 22
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión
-      de puestos de forma temporal.
-    seccion_origen: Sección 3. ª Fase de oposición, fase de concurso y fase de prácticas
-    articulos_origen:
-    - Art. 22
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión
-      de puestos de forma temporal.
-    seccion_origen: Sección 3. ª Fase de oposición, fase de concurso y fase de prácticas
-    articulos_origen:
-    - Art. 22
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo III. Formación y cualificación profesional.
-    articulos_origen:
-    - Art. 26
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo III. Formación y cualificación profesional.
-    articulos_origen:
-    - Art. 26
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo III. Formación y cualificación profesional.
-    articulos_origen:
-    - Art. 26
-  - norma_id: norm-es-lo-8-2021
-    capitulo_origen: Capítulo III. Formación y cualificación profesional.
-    articulos_origen:
-    - Art. 27
-  - norma_id: norm-es-rdl-5-2015
-    capitulo_origen: Capítulo IV. Desarrollo profesional.
-    articulos_origen:
-    - Art. 35
-  - norma_id: norm-es-rdleg-5-2015
-    capitulo_origen: Capítulo IV. Desarrollo profesional.
-    articulos_origen:
-    - Art. 35
-  - norma_id: norm-es-rdl-5-2015
-    capitulo_origen: Capítulo IV. Desarrollo profesional.
-    articulos_origen:
-    - Art. 37
-  - norma_id: norm-es-rdleg-5-2015
-    capitulo_origen: Capítulo IV. Desarrollo profesional.
-    articulos_origen:
-    - Art. 37
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo V. Evaluación.
-    articulos_origen:
-    - Art. 39
-    titulo_destino: Título VI
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo V. Evaluación.
-    articulos_origen:
-    - Art. 39
-    titulo_destino: Título VI
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo V. Evaluación.
-    articulos_origen:
-    - Art. 39
-    titulo_destino: Título VI
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo V. Evaluación.
-    articulos_origen:
-    - D. Adicional única. Aplicación en la Comunidad Foral de Navarra y en el País
-      Vasco.
-    articulos_destino:
-    - Art. 149
-    disposiciones_destino:
-    - D. Adicional primera
   modifica:
   - norma_id: norm-es-lo-2-2006
     titulo_destino: Título VII
@@ -263,44 +84,11 @@ relaciones:
     capitulo_destino: Capítulo I
     articulos_destino:
     - Art. 2
-  - norma_id: norm-es-lo-2-2006
-    articulos_destino:
-    - Art. 153 bis
-  - norma_id: norm-es-2021-20113
-    articulos_destino:
-    - Art. 153 bis
-  - norma_id: norm-es-2010-12201
-    articulos_destino:
-    - Art. 153 bis
-  - norma_id: norm-es-lo-3-2020
-    articulos_destino:
-    - Art. 153 bis
-  - norma_id: norm-es-lo-2-2006
-  - norma_id: norm-es-2021-20113
-  - norma_id: norm-es-2010-12201
   - norma_id: norm-es-rd-276-2007
   - norma_id: norm-es-2007-5478
   - norma_id: norm-es-l-39-2015
     articulos_destino:
     - Art. 129
-  - norma_id: norm-es-lo-2-2006
-    articulos_destino:
-    - Art. 129
-  - norma_id: norm-es-2021-20113
-    articulos_destino:
-    - Art. 129
-  - norma_id: norm-es-2010-12201
-    articulos_destino:
-    - Art. 129
-  - norma_id: norm-es-lo-3-2020
-    articulos_destino:
-    - Art. 129
-  - norma_id: norm-es-l-39-2015
-    capitulo_origen: Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión
-      de puestos de forma temporal.
-    seccion_origen: Sección 1. ª Disposiciones generales
-    articulos_origen:
-    - Art. 16
   - norma_id: norm-es-lo-8-2021
     capitulo_origen: Capítulo V. Evaluación.
     articulos_origen:
@@ -321,11 +109,6 @@ relaciones:
     - Art. 149
     disposiciones_destino:
     - D. Adicional sexta
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 149
-    disposiciones_destino:
-    - D. Adicional sexta
   - norma_id: norm-es-l-39-2015
     capitulo_origen: Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión
       de puestos de forma temporal.
@@ -334,30 +117,6 @@ relaciones:
     - Art. 17
     articulos_destino:
     - Art. 45
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión
-      de puestos de forma temporal.
-    seccion_origen: Sección 2. ª De los órganos de selección
-    articulos_origen:
-    - Art. 18
-    articulos_destino:
-    - Art. 20
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo V. Evaluación.
-    articulos_origen:
-    - D. Adicional única. Aplicación en la Comunidad Foral de Navarra y en el País
-      Vasco.
-    articulos_destino:
-    - Art. 149
-    disposiciones_destino:
-    - D. Adicional primera
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo V. Evaluación.
-    articulos_origen:
-    - D. Final primera. Títulos competenciales.
-    articulos_destino:
-    - Art. 149
-    - Art. 27
   - norma_id: norm-es-2007-5478
   - norma_id: norm-es-2007-6115
   - norma_id: norm-es-ce-1978
@@ -450,7 +209,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-ce-1978
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-l-40-2015
   - norma_id: norm-es-2021-20113
@@ -460,10 +218,9 @@ relaciones:
   - norma_id: norm-es-2007-5478
   - norma_id: norm-es-rd-276-2007
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-rdl-5-2015
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
@@ -482,19 +239,19 @@ La Constitución Española reconoce, en el artículo 27, el derecho fundamental 
 
 La [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, regula en su título VII la inspección del sistema educativo, dedicando, por un lado, el capítulo I a la Alta Inspección educativa y por otro, el capítulo II de este título a la inspección educativa, siendo esta última únicamente el objeto de este real decreto. Asimismo, contempla en su artículo 2.2 que los poderes públicos prestarán una atención prioritaria al conjunto de factores que favorecen la calidad de la enseñanza, entre los que menciona la inspección educativa.
 
-La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, introduce algunos cambios en el articulado dedicado a la inspección y añade el artículo 153 bis,.
+La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, introduce algunos cambios en el articulado dedicado a la inspección y añade el artículo 153 bis,.
 
 que especifica los principios de actuación de la inspección educativa.
 
-El Real Decreto 2193/1995, de 28 de diciembre, por el que se establecen las normas básicas para el acceso y la provisión de puestos de trabajo en el Cuerpo de Inspectores de Educación y la integración en el mismo de los actuales Inspectores, vigente en parte en la actualidad, ha sido ampliamente modificado para adaptarse a distintas regulaciones normativas. En particular, fue modificado por el Real Decreto 334/2004, de 27 de febrero, por el que se aprueba el Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes que imparten las enseñanzas escolares del sistema educativo y en el Cuerpo de Inspectores de Educación. Posteriormente, el [Real Decreto 276/2007](../08_personal_docente/RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md), de 23 de febrero, por el que se aprueba el Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, y se regula el régimen transitorio de ingreso a que se refiere la disposición transitoria decimoséptima de la citada ley, derogó el citado Real Decreto 334/2004, de 27 de febrero.
+El Real Decreto 2193/1995, de 28 de diciembre, por el que se establecen las normas básicas para el acceso y la provisión de puestos de trabajo en el Cuerpo de Inspectores de Educación y la integración en el mismo de los actuales Inspectores, vigente en parte en la actualidad, ha sido ampliamente modificado para adaptarse a distintas regulaciones normativas. En particular, fue modificado por el Real Decreto 334/2004, de 27 de febrero, por el que se aprueba el Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes que imparten las enseñanzas escolares del sistema educativo y en el Cuerpo de Inspectores de Educación. Posteriormente, el [Real Decreto 276/2007](../08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md), de 23 de febrero, por el que se aprueba el Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y se regula el régimen transitorio de ingreso a que se refiere la disposición transitoria decimoséptima de la citada ley, derogó el citado Real Decreto 334/2004, de 27 de febrero.
 
 Resulta necesario establecer un marco normativo básico en materia de inspección educativa que se adapte a las modificaciones legales que se han producido desde la aprobación del Real Decreto 2193/1995, de 28 de diciembre, que se adecue a las necesidades actuales del Cuerpo de Inspectores de Educación y que unifique los aspectos básicos de su regulación.
 
 Este real decreto consta de cuarenta y un artículos distribuidos en cinco capítulos, una disposición adicional, una disposición transitoria, una disposición derogatoria, tres disposiciones finales y dos anexos. El capítulo I establece la naturaleza docente del Cuerpo de Inspectores de Educación, el debido reconocimiento que comportará la pertenencia a él por parte de las administraciones educativas de las que depende y los principios, fines, funciones y atribuciones de la inspección educativa. El capítulo II regula el acceso al Cuerpo de Inspectores de Educación y la provisión de puestos de forma temporal. El capítulo III versa sobre la formación de los inspectores y las inspectoras. El capítulo IV, sobre desarrollo profesional, incluye aspectos como la carrera profesional en la inspección educativa, su cualificación y la movilidad. Finalmente, el capítulo V trata la evaluación de la inspección educativa.
 
-El real decreto se adecua a los principios de buena regulación previstos en el artículo 129 de la [Ley 39/2015](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, de necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia. Se adecua a los principios de necesidad y de eficacia en tanto que persigue un interés general de mejorar y actualizar la regulación de la inspección educativa. Cumple con el principio de eficiencia, pues no impone nuevas cargas administrativas a la ciudadanía, generando un marco normativo estable que permite un conocimiento claro del mismo a toda la comunidad educativa. De acuerdo con el principio de proporcionalidad, contiene el desarrollo normativo imprescindible, no existiendo ninguna alternativa regulatoria menos restrictiva de derechos. Conforme al principio de seguridad jurídica, resulta coherente con el ordenamiento jurídico, generando un marco normativo estable y congruente, al adaptar la regulación reglamentaria de la materia a la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, modificada por la Ley Orgánica 3/2020, de 29 de diciembre. Cumple también con el principio de transparencia, puesto que durante el procedimiento de elaboración de la norma han podido participar con sus observaciones los potenciales destinatarios a través de los trámites de consulta pública y de audiencia e información pública, y el proyecto y su memoria son accesibles a toda la ciudadanía.
+El real decreto se adecua a los principios de buena regulación previstos en el artículo 129 de la [Ley 39/2015](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, de necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia. Se adecua a los principios de necesidad y de eficacia en tanto que persigue un interés general de mejorar y actualizar la regulación de la inspección educativa. Cumple con el principio de eficiencia, pues no impone nuevas cargas administrativas a la ciudadanía, generando un marco normativo estable que permite un conocimiento claro del mismo a toda la comunidad educativa. De acuerdo con el principio de proporcionalidad, contiene el desarrollo normativo imprescindible, no existiendo ninguna alternativa regulatoria menos restrictiva de derechos. Conforme al principio de seguridad jurídica, resulta coherente con el ordenamiento jurídico, generando un marco normativo estable y congruente, al adaptar la regulación reglamentaria de la materia a la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, modificada por la Ley Orgánica 3/2020, de 29 de diciembre. Cumple también con el principio de transparencia, puesto que durante el procedimiento de elaboración de la norma han podido participar con sus observaciones los potenciales destinatarios a través de los trámites de consulta pública y de audiencia e información pública, y el proyecto y su memoria son accesibles a toda la ciudadanía.
 
-El presente real decreto se dicta en uso de las competencias que atribuye al Estado el artículo 149.1, 18.ª y 30.ª, de la Constitución Española, y en virtud de la habilitación que confiere al Gobierno la disposición adicional sexta de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, para el desarrollo reglamentario de las bases del régimen estatutario de la función pública docente en aquellos aspectos básicos que sean necesarios para garantizar el marco común básico de la función pública docente.
+El presente real decreto se dicta en uso de las competencias que atribuye al Estado el artículo 149.1, 18.ª y 30.ª, de la Constitución Española, y en virtud de la habilitación que confiere al Gobierno la disposición adicional sexta de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, para el desarrollo reglamentario de las bases del régimen estatutario de la función pública docente en aquellos aspectos básicos que sean necesarios para garantizar el marco común básico de la función pública docente.
 
 En el proceso de elaboración de este real decreto han sido consultadas las comunidades autónomas, y ha emitido dictamen el Consejo Escolar del Estado.
 
@@ -508,13 +265,13 @@ En su virtud, a propuesta de la Ministra de Educación, Formación Profesional y
 
 #### Artículo 2. Naturaleza del Cuerpo de Inspectores de Educación y régimen jurídico aplicable.
 
-El Cuerpo de Inspectores de Educación es un cuerpo docente que se rige por lo dispuesto en la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, por lo establecido en el presente real decreto, por las normas que constituyen las bases del régimen estatutario de la función pública docente, y por lo regulado por las administraciones educativas en el ámbito de sus competencias.
+El Cuerpo de Inspectores de Educación es un cuerpo docente que se rige por lo dispuesto en la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, por lo establecido en el presente real decreto, por las normas que constituyen las bases del régimen estatutario de la función pública docente, y por lo regulado por las administraciones educativas en el ámbito de sus competencias.
 
 #### Artículo 3. Ejercicio de la inspección educativa.
 
 1. La inspección educativa será ejercida por las administraciones educativas a través de personal funcionario público del Cuerpo de Inspectores de Educación.
 
-2. Atendiendo a las especiales atribuciones y responsabilidades que comporta el ejercicio de la función inspectora educativa, así como a las peculiaridades y superiores exigencias propias de su sistema de acceso en relación con los cuerpos docentes no universitarios, contempladas en el capítulo II del título VII y las disposiciones adicionales décima y duodécima de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, y en el presente real decreto, la pertenencia al Cuerpo de Inspectores de Educación comportará el debido reconocimiento por parte de las administraciones educativas de las que depende y la percepción de los complementos retributivos acordes a dicha consideración.
+2. Atendiendo a las especiales atribuciones y responsabilidades que comporta el ejercicio de la función inspectora educativa, así como a las peculiaridades y superiores exigencias propias de su sistema de acceso en relación con los cuerpos docentes no universitarios, contempladas en el capítulo II del título VII y las disposiciones adicionales décima y duodécima de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, y en el presente real decreto, la pertenencia al Cuerpo de Inspectores de Educación comportará el debido reconocimiento por parte de las administraciones educativas de las que depende y la percepción de los complementos retributivos acordes a dicha consideración.
 
 #### Artículo 4. Principios de actuación de la inspección educativa.
 
@@ -530,7 +287,7 @@ c) Imparcialidad y eficiencia en la consecución de los objetivos fijados.
 
 d) Transparencia en cuanto a los fines de sus actuaciones, los instrumentos y las técnicas utilizados, salvo en lo que se refiere a la debida confidencialidad en el tratamiento de datos personales.
 
-En todo caso, la inspección educativa deberá tener en cuenta los principios que inspiran el sistema educativo español, establecidos en el artículo 1 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, para garantizar el interés superior del menor.
+En todo caso, la inspección educativa deberá tener en cuenta los principios que inspiran el sistema educativo español, establecidos en el artículo 1 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, para garantizar el interés superior del menor.
 
 #### Artículo 5. Fines de la inspección educativa.
 
@@ -544,13 +301,13 @@ c) Garantizar los derechos y la observancia de los deberes de cuantos participan
 
 d) Mejorar el sistema educativo y la calidad y equidad de la enseñanza.
 
-En todo caso, la inspección educativa se orientará a la consecución de los fines del sistema educativo español establecidos en el artículo 2 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+En todo caso, la inspección educativa se orientará a la consecución de los fines del sistema educativo español establecidos en el artículo 2 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 
 #### Artículo 6. Funciones de la inspección educativa.
 
 Las funciones de la inspección educativa son las siguientes:
 
-a) Supervisar, evaluar y controlar, desde el punto de vista pedagógico y organizativo, el funcionamiento de los centros educativos, así como los proyectos y programas que desarrollen, con respeto al marco de autonomía que ampara la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+a) Supervisar, evaluar y controlar, desde el punto de vista pedagógico y organizativo, el funcionamiento de los centros educativos, así como los proyectos y programas que desarrollen, con respeto al marco de autonomía que ampara la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 
 b) Supervisar la práctica docente, la función directiva y colaborar en su mejora continua.
 
@@ -646,7 +403,7 @@ g) Acreditar, en su caso, el conocimiento de la lengua cooficial de la Comunidad
 
 a) Pertenecer a alguno de los cuerpos que integran la función pública docente, como personal funcionario de carrera, con al menos una antigüedad de ocho años.
 
-b) Acreditar una experiencia docente de ocho años como personal funcionario de carrera. Se entiende por experiencia docente la desempeñada por el personal docente, en situación administrativa de servicio activo, en el ejercicio de cualquiera de las funciones previstas en el artículo 91 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, así como en la realización de funciones propias del personal docente con dispensa de asistencia al puesto de trabajo por representación sindical, en la participación en actividades docentes desarrolladas en servicios y programas educativos y de formación profesional, en la prestación de servicios en puestos de las administraciones educativas reservados para poder ser ocupados por personal docente y en el ejercicio como inspector o inspectora accidental en los términos previstos en el artículo 25 del presente real decreto, sin perjuicio del desempeño de cualquier otro servicio docente, establecido por las administraciones educativas en el ámbito de sus competencias.
+b) Acreditar una experiencia docente de ocho años como personal funcionario de carrera. Se entiende por experiencia docente la desempeñada por el personal docente, en situación administrativa de servicio activo, en el ejercicio de cualquiera de las funciones previstas en el artículo 91 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, así como en la realización de funciones propias del personal docente con dispensa de asistencia al puesto de trabajo por representación sindical, en la participación en actividades docentes desarrolladas en servicios y programas educativos y de formación profesional, en la prestación de servicios en puestos de las administraciones educativas reservados para poder ser ocupados por personal docente y en el ejercicio como inspector o inspectora accidental en los términos previstos en el artículo 25 del presente real decreto, sin perjuicio del desempeño de cualquier otro servicio docente, establecido por las administraciones educativas en el ámbito de sus competencias.
 
 c) Estar en posesión del título de Doctorado, Máster Universitario, Licenciatura, Ingeniería, Arquitectura o título equivalente al nivel 3 (Máster) del MECES o al nivel 7 del Marco Europeo de Cualificaciones (EQF) o superior.
 
@@ -658,7 +415,7 @@ d) Dado que la labor desempeñada por los inspectores y las inspectoras de educa
 
 1. El sistema de selección debe permitir evaluar la cualificación de las personas aspirantes para el ejercicio de la función inspectora que van a desarrollar, así como los conocimientos y técnicas específicas para el desempeño de esta.
 
-2. El sistema de acceso al Cuerpo de Inspectores de Educación será el de concurso-oposición. Asimismo, existirá una fase de prácticas que formará parte del proceso selectivo. Las administraciones educativas convocarán el concurso-oposición teniendo en cuenta lo establecido en la disposición adicional duodécima apartado 4 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+2. El sistema de acceso al Cuerpo de Inspectores de Educación será el de concurso-oposición. Asimismo, existirá una fase de prácticas que formará parte del proceso selectivo. Las administraciones educativas convocarán el concurso-oposición teniendo en cuenta lo establecido en la disposición adicional duodécima apartado 4 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 
 3. El procedimiento se realizará mediante convocatoria pública y se garantizarán, en todo caso, los principios de igualdad, mérito, capacidad y publicidad.
 
@@ -794,7 +551,7 @@ De acuerdo con lo que establezcan las administraciones educativas, en la prueba 
 
 #### Artículo 22. Fase de concurso.
 
-En la fase de concurso se valorarán la trayectoria profesional de las personas candidatas y sus méritos específicos como docentes, el desempeño de cargos directivos y de coordinación didáctica con evaluación positiva, la pertenencia a alguno de los cuerpos de catedráticos a los que se refiere la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, el ejercicio, en su caso, de la función inspectora, así como la preparación científica y didáctica y otros méritos.
+En la fase de concurso se valorarán la trayectoria profesional de las personas candidatas y sus méritos específicos como docentes, el desempeño de cargos directivos y de coordinación didáctica con evaluación positiva, la pertenencia a alguno de los cuerpos de catedráticos a los que se refiere la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, el ejercicio, en su caso, de la función inspectora, así como la preparación científica y didáctica y otros méritos.
 
 En todo caso, los baremos de las convocatorias deberán respetar las especificaciones básicas que se recogen en el anexo I.
 
@@ -862,7 +619,7 @@ a) La duración será superior a seis meses e inferior o igual a un año de ejer
 
 5. El Ministerio competente en materia educativa promoverá también la formación permanente de los inspectores y las inspectoras de educación mediante la organización de jornadas, congresos o cursos.
 
-6. Las administraciones educativas, en el ámbito de sus competencias, regularán los permisos y licencias necesarios para que los inspectores y las inspectoras de educación puedan actualizar y perfeccionar su cualificación profesional, al menos en las mismas condiciones establecidas para el resto de los cuerpos docentes que imparten enseñanzas reguladas en la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+6. Las administraciones educativas, en el ámbito de sus competencias, regularán los permisos y licencias necesarios para que los inspectores y las inspectoras de educación puedan actualizar y perfeccionar su cualificación profesional, al menos en las mismas condiciones establecidas para el resto de los cuerpos docentes que imparten enseñanzas reguladas en la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 
 #### Artículo 27. Planes y actividades de formación.
 
@@ -944,7 +701,7 @@ Las administraciones educativas, en el ámbito de sus competencias, promoverán 
 
 #### Artículo 39. Evaluación de la inspección educativa.
 
-1. La inspección educativa estará sometida a la evaluación de su desempeño profesional a través de los medios que garanticen la publicidad, la transparencia, el mérito y la igualdad. Su evaluación se realizará de acuerdo con lo previsto con carácter general en el título VI de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, para la evaluación del sistema educativo.
+1. La inspección educativa estará sometida a la evaluación de su desempeño profesional a través de los medios que garanticen la publicidad, la transparencia, el mérito y la igualdad. Su evaluación se realizará de acuerdo con lo previsto con carácter general en el título VI de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, para la evaluación del sistema educativo.
 
 2. Las administraciones educativas determinarán las unidades competentes y regularán los procedimientos para llevar a cabo la evaluación de la inspección educativa.
 
@@ -976,7 +733,7 @@ presente real decreto, serán de aplicación la Orden EDU/3429/2009, de 11 de di
 
 1. Queda derogado el Real Decreto 2193/1995, de 28 de diciembre, por el que se establecen las normas básicas para el acceso y la provisión de puestos de trabajo en el Cuerpo de Inspectores de Educación.
 
-2. Queda derogado el capítulo III del título IV y el anexo III del Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos de funcionarios docentes a los que se refiere la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, aprobado por el [Real Decreto 276/2007](../08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md), de 23 de febrero.
+2. Queda derogado el capítulo III del título IV y el anexo III del Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos de funcionarios docentes a los que se refiere la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, aprobado por el [Real Decreto 276/2007](../08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md), de 23 de febrero.
 
 3. Quedan derogadas todas las disposiciones de igual o inferior rango que se opongan a lo establecido en esta norma.
 
@@ -1108,121 +865,93 @@ c) Competencias personales dirigidas a establecer relaciones constructivas con l
 
 ### Relaciones Directas
 
-- **Desarrolla**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
-- **Fundamentado en**: [**BOE-A-2007-5478**](../08_personal_docente/RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
-- **Fundamentado en**: [**BOE-A-2007-6115**](../07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
-- **Fundamentado en**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+- **Desarrolla**: **RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**
+- **Fundamentado en**: **BOE-A-2007-5478**
+- **Fundamentado en**: **BOE-A-2007-6115**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **CE_1978 Constitucion Espanola**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamentado en**: **L40_2015 Regimen Juridico del Sector Publico**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**
+- **Fundamentado en**: **RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**
 
 ### Fundamentos de Derecho
 
-- [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
-- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- [**BOE-A-2007-6115**](../07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
-- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
-- [**BOE-A-2007-5478**](../08_personal_docente/RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
-- [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- **CE_1978 Constitucion Espanola**
+- **L39_2015 Procedimiento Administrativo Comun**
+- **RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**
+- **LO2_2006 Ley Organica de Educacion**
+- **L40_2015 Regimen Juridico del Sector Publico**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
+- **BOE-A-2007-6115**
+- **LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**
+- **BOE-A-2007-5478**
+- **RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 91, Art. 25) desde *(Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión de puestos de forma temporal., Art. 13)*
-- **Desarrolla**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 91, Art. 25) desde *(Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión de puestos de forma temporal., Art. 13)*
-- **Desarrolla**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 91, Art. 25) desde *(Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión de puestos de forma temporal., Art. 13)*
-- **Desarrolla**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md) desde *(Capítulo V. Evaluación., D. Final tercera. Entrada en vigor.)*
-- **Desarrolla**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título VII, Capítulo I, Art. 2)
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título VII, Capítulo I, Art. 2)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título VII, Capítulo I, Art. 2)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 153 bis)
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 153 bis)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 153 bis)
-- **Modifica**: `norm-es-lo-3-2020` (Art. 153 bis)
+### Relaciones Directas
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+- **Cita**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- **Cita**: [**BOE-A-2007-6115**](../07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+- **Cita**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
 - **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Modifica**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
 - **Modifica**: [**BOE-A-2007-5478**](../08_personal_docente/RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
-- **Modifica**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 129)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 129)
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 129)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 129)
-- **Modifica**: `norm-es-lo-3-2020` (Art. 129)
-- **Modifica**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) desde *(Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión de puestos de forma temporal., Art. 16)*
-- **Modifica**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md) desde *(Capítulo V. Evaluación., D. Final tercera. Entrada en vigor.)*
-- **Deroga**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título IV, Capítulo III) desde *(Capítulo V. Evaluación., D. Derogatoria única. Derogación normativa.)*
-- **Deroga**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título IV, Capítulo III) desde *(Capítulo V. Evaluación., D. Derogatoria única. Derogación normativa.)*
-- **Deroga**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título IV, Capítulo III) desde *(Capítulo V. Evaluación., D. Derogatoria única. Derogación normativa.)*
-- **Deroga**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md) (Título IV, Capítulo III) desde *(Capítulo V. Evaluación., D. Derogatoria única. Derogación normativa.)*
-- **Deroga**: [**BOE-A-2007-5478**](../08_personal_docente/RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md) (Título IV, Capítulo III) desde *(Capítulo V. Evaluación., D. Derogatoria única. Derogación normativa.)*
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 149, D. Adicional sexta)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 149, D. Adicional sexta)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 149, D. Adicional sexta)
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, D. Adicional sexta)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 45) desde *(Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión de puestos de forma temporal., Art. 17)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 20) desde *(Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión de puestos de forma temporal., Art. 18)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, D. Adicional primera) desde *(Capítulo V. Evaluación., D. Adicional única. Aplicación en la Comunidad Foral de Navarra y en el País Vasco.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, Art. 27) desde *(Capítulo V. Evaluación., D. Final primera. Títulos competenciales.)*
+- **Modifica**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Modifica**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - **Fundamentado en**: [**BOE-A-2007-5478**](../08_personal_docente/RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
 - **Fundamentado en**: [**BOE-A-2007-6115**](../07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
 - **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
 - **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
 - **Fundamentado en**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
 - **Fundamentado en**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
-- **En concordancia con**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título VII, Capítulo II) desde *(Capítulo I, Art. 3)*
-- **En concordancia con**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título VII, Capítulo II) desde *(Capítulo I, Art. 3)*
-- **En concordancia con**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título VII, Capítulo II) desde *(Capítulo I, Art. 3)*
-- **Cita a**: `norm-es-c-1978` (Art. 27)
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo I, Art. 2)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo I, Art. 2)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo I, Art. 2)*
-- **Cita a**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md) desde *(Capítulo I, Art. 4)*
-- **Cita a**: `norm-es-rdleg-5-2015` desde *(Capítulo I, Art. 4)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 1) desde *(Capítulo I, Art. 4)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 1) desde *(Capítulo I, Art. 4)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 1) desde *(Capítulo I, Art. 4)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 2) desde *(Capítulo I, Art. 5)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 2) desde *(Capítulo I, Art. 5)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 2) desde *(Capítulo I, Art. 5)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo I, Art. 6)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo I, Art. 6)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo I, Art. 6)*
-- **Cita a**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md) (Art. 14) desde *(Capítulo I, Art. 8)*
-- **Cita a**: `norm-es-rdleg-5-2015` (Art. 14) desde *(Capítulo I, Art. 8)*
-- **Cita a**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md) desde *(Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión de puestos de forma temporal., Art. 12)*
-- **Cita a**: `norm-es-rdleg-5-2015` desde *(Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión de puestos de forma temporal., Art. 12)*
-- **Cita a**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md) (Art. 32, Art. 57) desde *(Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión de puestos de forma temporal., Art. 13)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión de puestos de forma temporal., Art. 14)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión de puestos de forma temporal., Art. 14)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión de puestos de forma temporal., Art. 14)*
-- **Cita a**: [**BOE-A-2007-6115**](../07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md) (Art. 53, D. Adicional primera) desde *(Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión de puestos de forma temporal., Art. 19)*
-- **Cita a**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Art. 23) desde *(Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión de puestos de forma temporal., Art. 19)*
-- **Cita a**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Art. 24) desde *(Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión de puestos de forma temporal., Art. 19)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión de puestos de forma temporal., Art. 22)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión de puestos de forma temporal., Art. 22)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo II. Acceso al Cuerpo de Inspectores de Educación y provisión de puestos de forma temporal., Art. 22)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo III. Formación y cualificación profesional., Art. 26)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo III. Formación y cualificación profesional., Art. 26)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo III. Formación y cualificación profesional., Art. 26)*
-- **Cita a**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md) desde *(Capítulo III. Formación y cualificación profesional., Art. 27)*
-- **Cita a**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md) desde *(Capítulo IV. Desarrollo profesional., Art. 35)*
-- **Cita a**: `norm-es-rdleg-5-2015` desde *(Capítulo IV. Desarrollo profesional., Art. 35)*
-- **Cita a**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md) desde *(Capítulo IV. Desarrollo profesional., Art. 37)*
-- **Cita a**: `norm-es-rdleg-5-2015` desde *(Capítulo IV. Desarrollo profesional., Art. 37)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título VI) desde *(Capítulo V. Evaluación., Art. 39)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título VI) desde *(Capítulo V. Evaluación., Art. 39)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título VI) desde *(Capítulo V. Evaluación., Art. 39)*
-- **Cita a**: `norm-es-c-1978` (Art. 149, D. Adicional primera) desde *(Capítulo V. Evaluación., D. Adicional única. Aplicación en la Comunidad Foral de Navarra y en el País Vasco.)*
+- **Concordancia**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Concordancia**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Concordancia**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Desarrolla**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- **Desarrolla**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- **Deroga**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Deroga**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Deroga**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Deroga**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- **Deroga**: [**BOE-A-2007-5478**](../08_personal_docente/RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
+- **Fundamentos derecho**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Articulos**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**BOE-A-2007-6115**](../07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+- **Articulos**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- **Articulos**: [**BOE-A-2007-5478**](../08_personal_docente/RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
+- **Articulos**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+- [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**BOE-A-2007-6115**](../07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- [**BOE-A-2007-5478**](../08_personal_docente/RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
+

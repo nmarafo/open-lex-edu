@@ -24,16 +24,13 @@ tags:
 - currículo
 - LOMLOE
 - Educación Secundaria Obligatoria
-relaciones:
-  desarrolla:
-  - norma_id: norm-es-lo2-2006
-    titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-    descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos
-      de la etapa
+relaciones: {}
 fundamentos_derecho:
-- norma_id: norm-es-lo2-2006
-  titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-  descripcion: Marco orgánico estatal de las enseñanzas mínimas
+- norma_id: norm-es-2021-18812
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-es-rd-217-2022
 ---
 
 # Decreto Foral 71/2022, de 29 de junio, por el que se establece el currículo de las enseñanzas de la etapa de Educación Secundaria Obligatoria en la Comunidad Foral de Navarra
@@ -70,11 +67,11 @@ En relación con las evaluaciones diagnósticas, en segundo curso, los centros e
 
 En su virtud, previo informe del Consejo Escolar de Navarra, a propuesta del Consejero de Educación y de conformidad con la decisión adoptada por el Gobierno de Navarra en sesión celebrada el día veintinueve de junio de dos mil veintidós, decreto:
 
-### Artículo 1.Objeto y ámbito de aplicación.
+## Artículo 1. Objeto y ámbito de aplicación.
 
 El presente decreto foral, cuyo objeto es establecer el currículo de la etapa de Educación Secundaria Obligatoria, será de aplicación en los centros públicos, centros privados y centros privados concertados de la Comunidad Foral de Navarra que, debidamente autorizados por el Departamento de Educación, impartan enseñanzas de Educación Secundaria Obligatoria.
 
-### Artículo 2.Currículo.
+## Artículo 2. Currículo.
 
 1. A los efectos de lo dispuesto en el presente decreto foral, se entiende por currículo el conjunto de objetivos, competencias (clave y específicas), contenidos enunciados en forma de saberes básicos, métodos pedagógicos y criterios de evaluación que regulan la práctica educativa.
 
@@ -82,7 +79,7 @@ El presente decreto foral, cuyo objeto es establecer el currículo de la etapa d
 
 3. El Departamento de Educación contribuirá al desarrollo del currículo favoreciendo la elaboración de modelos abiertos de programación docente y de materiales didácticos que atiendan a las distintas necesidades del alumnado y del profesorado.
 
-### Artículo 3.Definiciones.
+## Artículo 3. Definiciones.
 
 A efectos de este decreto foral, se entenderá por:
 
@@ -104,7 +101,7 @@ h) Situaciones de aprendizaje: situaciones y actividades que implican el desplie
 
 i) Perfil de salida del alumnado (en adelante, perfil de salida): herramienta en la que se concretan los principios y fines del sistema educativo español referidos a la Educación Básica. El perfil de salida identifica y define, en conexión con los retos del siglo XXI, las competencias clave que el alumnado debe haber desarrollado al finalizar la Educación Básica.
 
-### Artículo 4.La Educación Secundaria Obligatoria en el marco del sistema educativo.
+## Artículo 4. La Educación Secundaria Obligatoria en el marco del sistema educativo.
 
 1. La Educación Secundaria Obligatoria es una etapa educativa que forma parte de la Educación Básica y comprende cuatro cursos que se cursarán, ordinariamente, desde el año natural que el alumnado cumple los doce años hasta el año natural que cumple los dieciséis años de edad, si bien las alumnas y alumnos tendrán derecho a permanecer en la etapa hasta el año natural que cumplan los dieciocho años.
 
@@ -112,11 +109,11 @@ i) Perfil de salida del alumnado (en adelante, perfil de salida): herramienta en
 
 3. El cuarto curso de la etapa tendrá carácter orientador, tanto para los estudios postobligatorios como para la incorporación a la vida laboral.
 
-### Artículo 5.Fines.
+## Artículo 5. Fines.
 
 La finalidad de la Educación Secundaria Obligatoria consiste en lograr que el alumnado adquiera los elementos básicos de la cultura, especialmente en sus aspectos humanístico, artístico, científico-tecnológico y motor; desarrollar y consolidar en ellos los hábitos de estudio y de trabajo, así como hábitos de vida saludables, preparándolos para su incorporación a estudios posteriores y para su inserción laboral; y formarlos para el ejercicio de sus derechos y obligaciones de la vida como ciudadanas y ciudadanos.
 
-### Artículo 6.Principios generales.
+## Artículo 6. Principios generales.
 
 1. La Educación Secundaria Obligatoria tiene carácter obligatorio y gratuito.
 
@@ -128,7 +125,7 @@ La finalidad de la Educación Secundaria Obligatoria consiste en lograr que el a
 
 5. Asimismo, se pondrá especial atención en la potenciación del aprendizaje de carácter significativo para el desarrollo de las competencias, promoviendo la autonomía y la reflexión.
 
-### Artículo 7.Principios pedagógicos.
+## Artículo 7. Principios pedagógicos.
 
 1. Los centros elaborarán sus propuestas pedagógicas para todo el alumnado de esta etapa atendiendo a su diversidad. Asimismo, arbitrarán métodos que tengan en cuenta los diferentes ritmos de aprendizaje del alumnado, favorezcan la capacidad de aprender por sí mismas y por sí mismos y promuevan el trabajo en equipo.
 
@@ -148,7 +145,7 @@ La finalidad de la Educación Secundaria Obligatoria consiste en lograr que el a
 
 9. En la enseñanza de las lenguas extranjeras, se priorizará la comprensión, la expresión y la interacción oral. La lengua castellana o, en su caso, el euskera solo se utilizará como apoyo en el proceso de aprendizaje de aquellas.
 
-### Artículo 8.Objetivos de la etapa.
+## Artículo 8. Objetivos de la etapa.
 
 La Educación Secundaria Obligatoria contribuirá a desarrollar en las alumnas y los alumnos las capacidades que les permitan:
 
@@ -176,7 +173,7 @@ k) Conocer y aceptar el funcionamiento del propio cuerpo y el de las demás pers
 
 l) Apreciar la creación artística y comprender el lenguaje de las distintas manifestaciones artísticas, utilizando diversos medios de expresión y representación.
 
-### Artículo 9.Organización de los tres primeros cursos.
+## Artículo 9. Organización de los tres primeros cursos.
 
 1. Las materias de los tres primeros cursos serán las siguientes:
 
@@ -232,7 +229,7 @@ h) Música y/o Educación Plástica, Visual y Audiovisual.
 
 8. Con objeto de reforzar la inclusión, el Departamento de Educación podrá incorporar en estos cursos las lenguas de signos españolas.
 
-### Artículo 10.Organización del cuarto curso.
+## Artículo 10. Organización del cuarto curso.
 
 1. Las materias que deberá cursar todo el alumnado de cuarto curso serán las siguientes:
 
@@ -280,11 +277,11 @@ j) Tecnología.
 
 7. Con objeto de reforzar la inclusión, el Departamento de Educación podrá incorporar en este curso las lenguas de signos españolas.
 
-### Artículo 11.Horario.
+## Artículo 11. Horario.
 
 El Departamento de Educación determinará el porcentaje de los horarios escolares de que dispondrán los centros para garantizar el desarrollo integrado de todas las competencias de la etapa y la incorporación de los contenidos de carácter transversal a todas las materias y ámbitos.
 
-### Artículo 12.Perfil de salida, competencias clave y descriptores operativos.
+## Artículo 12. Perfil de salida, competencias clave y descriptores operativos.
 
 1. En el anexo I del presente decreto foral se establece el perfil de salida que la alumna o alumno debe haber adquirido y desarrollado al finalizar la Enseñanza Básica. Constituye el referente último del desempeño competencial para la titulación de Graduada o Graduado en Educación Secundaria Obligatoria. Fundamenta el resto de decisiones curriculares, así como las estrategias y orientaciones metodológicas en la práctica lectiva.
 
@@ -312,7 +309,7 @@ El Departamento de Educación determinará el porcentaje de los horarios escolar
 
 5. Las enseñanzas establecidas en el presente decreto foral tienen por objeto garantizar la adquisición y el desarrollo de las competencias clave.
 
-### Artículo 13.Competencias específicas, métodos pedagógicos, criterios de evaluación, saberes básicos y situaciones de aprendizaje.
+## Artículo 13. Competencias específicas, métodos pedagógicos, criterios de evaluación, saberes básicos y situaciones de aprendizaje.
 
 1. En el anexo II del presente decreto foral se fijan las competencias específicas de cada materia, que serán comunes para todos los cursos de la etapa, así como los criterios de evaluación y los contenidos enunciados en forma de saberes básicos que se establecen para cada una de las materias.
 
@@ -322,7 +319,7 @@ El Departamento de Educación determinará el porcentaje de los horarios escolar
 
 4. Para la adquisición y desarrollo, tanto de las competencias clave como de las competencias específicas, el equipo docente planificará situaciones de aprendizaje. Con el fin de facilitar su propia práctica, en el anexo III del presente decreto foral se enuncian orientaciones para su diseño.
 
-### Artículo 14.Programas de diversificación curricular.
+## Artículo 14. Programas de diversificación curricular.
 
 1. Los Programas de diversificación curricular estarán orientados a la consecución del título de Graduada o Graduado en Educación Secundaria Obligatoria, por parte de quienes presenten dificultades relevantes de aprendizaje tras haber recibido, en su caso, medidas de apoyo en el primero o segundo curso de esta etapa, o a quienes esta medida de atención a la diversidad les sea favorable para la obtención del título.
 
@@ -348,7 +345,7 @@ El Departamento de Educación determinará el porcentaje de los horarios escolar
 
 12. El Departamento de Educación garantizará al alumnado con necesidades educativas especiales que participe en estos programas los recursos de apoyo que, con carácter general, se prevean para este alumnado.
 
-### Artículo 15.Evaluación.
+## Artículo 15. Evaluación.
 
 1. La evaluación del alumnado será continua, formativa e integradora, y tendrá en cuenta como referentes últimos, desde todas y cada una de las materias o ámbitos, la consecución de los objetivos establecidos para la etapa y el grado de adquisición de las competencias clave previstas en el perfil de salida.
 
@@ -368,7 +365,7 @@ El Departamento de Educación determinará el porcentaje de los horarios escolar
 
 9. En el caso del alumnado con adaptaciones curriculares, la evaluación se realizará tomando como referencia los criterios de evaluación establecidos en las mismas.
 
-### Artículo 16.Promoción.
+## Artículo 16. Promoción.
 
 1. Las decisiones sobre la promoción del alumnado de un curso a otro serán adoptadas, de forma colegiada, por el equipo docente, atendiendo al grado de consecución de los objetivos y de adquisición de las competencias establecidas y a la valoración de las medidas que favorezcan el progreso de la alumna o el alumno. Los proyectos educativos de los centros regularán las actuaciones del equipo docente responsable de la evaluación, de acuerdo con lo establecido por el Departamento de Educación.
 
@@ -384,11 +381,11 @@ El Departamento de Educación determinará el porcentaje de los horarios escolar
 
 7. En los Programas de diversificación curricular, las decisiones sobre la permanencia un año más en los mismos se adoptarán exclusivamente a la finalización del segundo año del programa.
 
-8. De forma excepcional, se podrá permanecer un año más en el cuarto curso, aunque se haya agotado el máximo de permanencia, siempre que el equipo docente considere que esta medida favorece la adquisición de las competencias clave establecidas para la etapa. En este caso se podrá prolongar un año el límite de edad al que se refiere el artículo 4.1del presente decreto foral.
+8. De forma excepcional, se podrá permanecer un año más en el cuarto curso, aunque se haya agotado el máximo de permanencia, siempre que el equipo docente considere que esta medida favorece la adquisición de las competencias clave establecidas para la etapa. En este caso se podrá prolongar un año el límite de edad al que se refiere el artículo 4.1 del presente decreto foral.
 
-### Artículo 17.Título de Graduada o Graduado en Educación Secundaria Obligatoria.
+## Artículo 17. Título de Graduada o Graduado en Educación Secundaria Obligatoria.
 
-1. Obtendrán el título de Graduada o Graduado en Educación Secundaria Obligatoria las alumnas y los alumnos que, al terminar la Educación Secundaria Obligatoria, hayan adquirido, a juicio del equipo docente, las competencias clave establecidas en el perfil de salida y alcanzado los objetivos de la etapa, sin perjuicio de lo establecido en el artículo 20.B).3del presente decreto foral.
+1. Obtendrán el título de Graduada o Graduado en Educación Secundaria Obligatoria las alumnas y los alumnos que, al terminar la Educación Secundaria Obligatoria, hayan adquirido, a juicio del equipo docente, las competencias clave establecidas en el perfil de salida y alcanzado los objetivos de la etapa, sin perjuicio de lo establecido en el artículo 20.B).3 del presente decreto foral.
 
 2. Las decisiones sobre la obtención del título serán adoptadas de forma colegiada por el profesorado de la alumna o el alumno. El Departamento de Educación podrá establecer criterios para orientar la toma de decisiones de los equipos docentes con relación al grado de adquisición de las competencias clave establecidas en el perfil de salida y en cuanto al logro de los objetivos de la etapa, siempre que dichos criterios no impliquen la fijación del número ni tipología de las materias no superadas.
 
@@ -396,9 +393,9 @@ El Departamento de Educación determinará el porcentaje de los horarios escolar
 
 4. En cualquier caso, todas las alumnas y los alumnos recibirán, al concluir su escolarización en la Educación Secundaria Obligatoria, una certificación oficial en la que constará el número de años cursados y el nivel de adquisición de las competencias clave definidas en el perfil de salida.
 
-5. Quienes, una vez finalizado el proceso de evaluación de cuarto curso de Educación Secundaria Obligatoria, no hayan obtenido el título, y hayan superado los límites de edad establecidos en el artículo 4.1del presente decreto foral, teniendo en cuenta asimismo la prolongación excepcional de la permanencia en la etapa que se prevé en los artículos 16.8y 20.B).4podrán hacerlo en los dos cursos siguientes a través de la realización de pruebas o actividades personalizadas extraordinarias de las materias o ámbitos que no hayan superado conforme a lo que, a tal efecto, determine el Departamento de Educación.
+5. Quienes, una vez finalizado el proceso de evaluación de cuarto curso de Educación Secundaria Obligatoria, no hayan obtenido el título, y hayan superado los límites de edad establecidos en el artículo 4.1 del presente decreto foral, teniendo en cuenta asimismo la prolongación excepcional de la permanencia en la etapa que se prevé en los artículos 16.8 y 20.B).4 podrán hacerlo en los dos cursos siguientes a través de la realización de pruebas o actividades personalizadas extraordinarias de las materias o ámbitos que no hayan superado conforme a lo que, a tal efecto, determine el Departamento de Educación.
 
-### Artículo 18.Tutoría y orientación.
+## Artículo 18. Tutoría y orientación.
 
 1. En la Educación Secundaria Obligatoria, la orientación y la acción tutorial acompañarán el proceso educativo individual y colectivo del alumnado.
 
@@ -412,13 +409,13 @@ El Departamento de Educación determinará el porcentaje de los horarios escolar
 
 6. El Departamento de Educación establecerá las características de los consejos orientadores a los que se refieren los apartados anteriores.
 
-### Artículo 19.Atención a las diferencias individuales.
+## Artículo 19. Atención a las diferencias individuales.
 
-1. Teniendo en cuenta los principios de educación común y de atención a la diversidad a los que se refiere el artículo 6.3del presente decreto foral, corresponderá al Departamento de Educación establecer la regulación que permita a los centros adoptar las medidas necesarias para responder a las necesidades educativas concretas de sus alumnas y alumnos, teniendo en cuenta sus circunstancias y sus diferentes ritmos de aprendizaje.
+1. Teniendo en cuenta los principios de educación común y de atención a la diversidad a los que se refiere el artículo 6.3 del presente decreto foral, corresponderá al Departamento de Educación establecer la regulación que permita a los centros adoptar las medidas necesarias para responder a las necesidades educativas concretas de sus alumnas y alumnos, teniendo en cuenta sus circunstancias y sus diferentes ritmos de aprendizaje.
 
 2. Dichas medidas, que formarán parte del proyecto educativo de los centros, estarán orientadas a permitir a todo el alumnado el desarrollo de las competencias previsto en el perfil de salida y la consecución de los objetivos de la Educación Secundaria Obligatoria, por lo que en ningún caso podrán suponer una discriminación que impida, a quienes se beneficien de ellas, obtener la titulación correspondiente.
 
-### Artículo 20.Alumnado con necesidades específicas de apoyo educativo.
+## Artículo 20. Alumnado con necesidades específicas de apoyo educativo.
 
 A) Principios generales.
 
@@ -456,7 +453,7 @@ E) Alumnado con altas capacidades intelectuales.
 
 2. En los términos que establezca el Departamento de Educación, se podrá flexibilizar la escolarización del alumnado de altas capacidades intelectuales, de forma que pueda anticiparse un curso el inicio de la escolarización en la etapa o reducirse un curso la duración de la misma, cuando se prevea que son estas las medidas más adecuadas para el desarrollo de su equilibrio personal y su socialización.
 
-### Artículo 21.Ciclos formativos de grado básico.
+## Artículo 21. Ciclos formativos de grado básico.
 
 1. Los Ciclos formativos de grado básico irán dirigidos preferentemente a quienes presenten mayores posibilidades de aprendizaje y de alcanzar las competencias de Educación Secundaria Obligatoria en un entorno vinculado al mundo profesional, velando para evitar la segregación del alumnado por razones socioeconómicas o de otra naturaleza, con el objetivo de prepararlos para la continuación de su formación.
 
@@ -504,13 +501,13 @@ Asimismo, el Departamento de Educación podrá incluir otras materias o módulos
 
 10. El Departamento de Educación podrá organizar ofertas específicas de Ciclos formativos de grado básico dirigidas al alumnado con necesidades educativas especiales, destinadas a aquellos casos en que no sea posible su inclusión en ofertas ordinarias y sus necesidades no puedan ser atendidas en el marco de las medidas de atención a la diversidad, pudiendo escolarizarse al menos hasta los 21 años.
 
-### Artículo 22.Evaluación de diagnóstico.
+## Artículo 22. Evaluación de diagnóstico.
 
-1. En el segundo curso de la Educación Secundaria Obligatoria, todos los centros realizarán una evaluación de diagnóstico de las competencias adquiridas por su alumnado. Esta evaluación, que será responsabilidad del Departamento de Educación, tendrá carácter informativo, formativo y orientador para los centros, para el profesorado, para el alumnado y sus familias o tutores legales y para el conjunto de la comunidad educativa. Esta evaluación, de carácter censal, tendrá como marco de referencia el establecido en el artículo 144.1de la Ley Orgánica 2/2006, de 3 de mayo.
+1. En el segundo curso de la Educación Secundaria Obligatoria, todos los centros realizarán una evaluación de diagnóstico de las competencias adquiridas por su alumnado. Esta evaluación, que será responsabilidad del Departamento de Educación, tendrá carácter informativo, formativo y orientador para los centros, para el profesorado, para el alumnado y sus familias o tutores legales y para el conjunto de la comunidad educativa. Esta evaluación, de carácter censal, tendrá como marco de referencia el establecido en el artículo 144.1 de la Ley Orgánica 2/2006, de 3 de mayo.
 
-2. En el marco de los planes de mejora a los que se refiere el artículo 121de la antedicha ley orgánica, y a partir del análisis de los resultados de la evaluación de diagnóstico, el Departamento de Educación promoverá que los centros educativos elaboren propuestas de actuación que contribuyan a que el alumnado alcance las competencias establecidas, permitan adoptar medidas de mejora de la calidad y la equidad de la educación y orienten la práctica docente.
+2. En el marco de los planes de mejora a los que se refiere el artículo 121 de la antedicha ley orgánica, y a partir del análisis de los resultados de la evaluación de diagnóstico, el Departamento de Educación promoverá que los centros educativos elaboren propuestas de actuación que contribuyan a que el alumnado alcance las competencias establecidas, permitan adoptar medidas de mejora de la calidad y la equidad de la educación y orienten la práctica docente.
 
-### Artículo 23.Autonomía de los centros.
+## Artículo 23. Autonomía de los centros.
 
 1. El Departamento de Educación facilitará a los centros el ejercicio de su autonomía pedagógica, de organización y de gestión, en los términos recogidos en la Ley Orgánica 2/2006, de 3 de mayo, y en las normas que la desarrollan, y favorecerá el trabajo en equipo del profesorado.
 
@@ -526,19 +523,19 @@ Asimismo, el Departamento de Educación podrá incluir otras materias o módulos
 
 7. Para garantizar la continuidad del proceso de formación y una transición y evolución positivas desde la Educación Primaria a la Educación Secundaria Obligatoria, y desde esta a la Educación Secundaria Postobligatoria, el Departamento de Educación y los centros establecerán mecanismos para favorecer la coordinación entre las diferentes etapas.
 
-### Artículo 24.Participación y derecho a la información de madres, padres, tutoras o tutores legales.
+## Artículo 24. Participación y derecho a la información de madres, padres, tutoras o tutores legales.
 
 Cuando el alumnado sea menor de edad, las madres, padres, tutoras o tutores legales deberán participar y apoyar la evolución de su proceso educativo, colaborando en las medidas de apoyo o refuerzo que adopten los centros para facilitar su progreso. Tendrán, además, derecho a conocer las decisiones relativas a su evaluación y promoción, a través de un boletín individualizado, así como al acceso a los documentos oficiales de evaluación y a las pruebas y documentos de las evaluaciones que se realicen a sus hijas, hijos, tuteladas o tutelados, en la parte referida a la alumna o alumno de que se trate, sin perjuicio del respeto a las garantías establecidas en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, y demás normativa aplicable en materia de protección de datos de carácter personal. A tal fin, el acceso a las actas de evaluación podrá sustituirse por un boletín individualizado con la información del acta referida a la alumna o alumno de que se trate.
 
-### Artículo 25.Documentos e informes de evaluación.
+## Artículo 25. Documentos e informes de evaluación.
 
 1. En la Educación Secundaria Obligatoria, los documentos oficiales de evaluación son las actas de evaluación, el expediente académico, el historial académico y, en su caso, el informe personal por traslado.
 
 2. El historial académico y, en su caso, el informe personal por traslado se consideran documentos básicos para garantizar la movilidad del alumnado por todo el territorio nacional.
 
-3. Los documentos oficiales de evaluación deberán recoger la mención del presente decreto foral. Cuando hayan de surtir efectos fuera de la Comunidad Foral de Navarra, se estará a lo dispuesto en el artículo 15.3de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
+3. Los documentos oficiales de evaluación deberán recoger la mención del presente decreto foral. Cuando hayan de surtir efectos fuera de la Comunidad Foral de Navarra, se estará a lo dispuesto en el artículo 15.3 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
 
-### Artículo 26.Actas de evaluación.
+## Artículo 26. Actas de evaluación.
 
 1. Las actas de evaluación se extenderán para cada uno de los cursos y se cerrarán tras la finalización del período lectivo. Comprenderán la relación nominal del alumnado que compone el grupo junto con los resultados de la evaluación de las materias o ámbitos y las decisiones sobre promoción y permanencia.
 
@@ -548,15 +545,15 @@ Cuando el alumnado sea menor de edad, las madres, padres, tutoras o tutores lega
 
 4. Las actas de evaluación serán firmadas por todo el profesorado del grupo y llevarán el visto bueno de la persona titular de la dirección del centro educativo.
 
-### Artículo 27.Expediente académico.
+## Artículo 27. Expediente académico.
 
-1. El expediente académico recogerá, junto con los datos de identificación del centro, los de la alumna o alumno, así como la información relativa a su proceso de evaluación. Se abrirá en el momento de incorporación al centro y recogerá, al menos, los resultados de la evaluación de las materias o ámbitos, las decisiones de promoción y titulación, las medidas de apoyo educativo, las adaptaciones curriculares que se hayan adoptado para la alumna o el alumno y, en su caso, la fecha de entrega de la certificación de haber concluido la escolarización obligatoria a la que se refiere el artículo 17.4del presente decreto foral.
+1. El expediente académico recogerá, junto con los datos de identificación del centro, los de la alumna o alumno, así como la información relativa a su proceso de evaluación. Se abrirá en el momento de incorporación al centro y recogerá, al menos, los resultados de la evaluación de las materias o ámbitos, las decisiones de promoción y titulación, las medidas de apoyo educativo, las adaptaciones curriculares que se hayan adoptado para la alumna o el alumno y, en su caso, la fecha de entrega de la certificación de haber concluido la escolarización obligatoria a la que se refiere el artículo 17.4 del presente decreto foral.
 
 2. En el caso de que existan materias que hayan sido cursadas de forma integrada en un ámbito, en el expediente figurará, junto con la denominación de dicho ámbito, la indicación expresa de las materias integradas en el mismo.
 
 3. La custodia y el archivo de los expedientes académicos corresponden a los centros educativos en que se hayan realizado los estudios de las enseñanzas correspondientes y serán supervisados por el Servicio de Inspección Educativa.
 
-### Artículo 28.Historial académico.
+## Artículo 28. Historial académico.
 
 1. El historial académico llevará el visto bueno de la directora o del director del centro educativo y tendrá valor acreditativo de los estudios realizados. Como mínimo recogerá los datos identificativos de la alumna o alumno, las materias o ámbitos cursados en cada uno de los años de escolarización, las medidas curriculares y organizativas aplicadas, los resultados de la evaluación, las decisiones sobre promoción y permanencia, la información relativa a los cambios de centro y las fechas en que se hubieran producido los diferentes hitos. Deberá figurar, asimismo, la indicación de las materias que se han cursado con adaptaciones curriculares significativas.
 
@@ -564,29 +561,29 @@ Cuando el alumnado sea menor de edad, las madres, padres, tutoras o tutores lega
 
 3. Tras finalizar la etapa, el historial académico se entregará a las madres, padres, tutoras o tutores legales, o a la propia alumna o alumno en caso de que fuese mayor de edad.
 
-### Artículo 29.Informe personal por traslado.
+## Artículo 29. Informe personal por traslado.
 
 1. En el caso de que la alumna o alumno se traslade a otro centro antes de finalizar la etapa, el centro de origen deberá remitir al de destino, y a petición de este, el informe personal por traslado, junto a una copia del historial académico. El centro receptor abrirá el correspondiente expediente académico. La matriculación adquirirá carácter definitivo una vez recibida la copia del historial académico.
 
 2. El informe personal por traslado contendrá los resultados de las evaluaciones que se hubieran realizado, la aplicación, en su caso, de medidas curriculares y organizativas, y todas aquellas observaciones que se consideren oportunas acerca del progreso general de la alumna o el alumno.
 
-### Artículo 30.Autenticidad, seguridad y confidencialidad.
+## Artículo 30. Autenticidad, seguridad y confidencialidad.
 
 1. El Departamento de Educación establecerá los procedimientos oportunos para garantizar la autenticidad de los documentos oficiales de evaluación, la integridad de los datos recogidos en los mismos y su supervisión y custodia, así como su conservación y traslado en caso de supresión o extinción del centro.
 
-2. En lo referente a la obtención de los datos personales del alumnado, a la cesión de los mismos de unos centros a otros y a la seguridad y confidencialidad de estos, se estará a lo dispuesto en la legislación vigente en materia de protección de datos de carácter personal y, en todo caso, a lo establecido en la disposición adicional vigesimotercerade la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+2. En lo referente a la obtención de los datos personales del alumnado, a la cesión de los mismos de unos centros a otros y a la seguridad y confidencialidad de estos, se estará a lo dispuesto en la legislación vigente en materia de protección de datos de carácter personal y, en todo caso, a lo establecido en la disposición adicional vigesimotercera de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
 
 3. Los documentos oficiales de evaluación y sus procedimientos de validación descritos en los apartados anteriores podrán ser sustituidos por sus equivalentes realizados por medios electrónicos, informáticos o telemáticos, siempre que quede garantizada su autenticidad, integridad y conservación, y se cumplan las garantías y los requisitos establecidos por la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, por la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, y por la normativa que las desarrolla.
 
 4. El expediente electrónico de la alumna o del alumno estará constituido, al menos, por los datos contenidos en los documentos oficiales de evaluación, y cumplirá con lo establecido en el Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica.
 
-## Disposición Adicional Primera.Implantación y horario.
+## Disposición Adicional Primera. Implantación y horario.
 
 El Departamento de Educación, mediante orden foral, regulará la implantación y el horario de estas enseñanzas.
 
-## Disposición Adicional Segunda.Enseñanzas de religión.
+## Disposición Adicional Segunda. Enseñanzas de religión.
 
-1. Las enseñanzas de religión se incluirán en la Educación Secundaria Obligatoria de acuerdo con lo establecido en la disposición adicional primeradel Real Decreto 217/2022, de 29 de marzo, por el que se establece la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria, que desarrolla lo recogido en la disposición adicional segundade la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+1. Las enseñanzas de religión se incluirán en la Educación Secundaria Obligatoria de acuerdo con lo establecido en la disposición adicional primera del Real Decreto 217/2022, de 29 de marzo, por el que se establece la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria, que desarrolla lo recogido en la disposición adicional segunda de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
 
 2. El Departamento de Educación garantizará que, al inicio del curso, las alumnas y los alumnos mayores de edad y las madres, padres, tutoras o tutores legales del alumnado menor de edad puedan manifestar su voluntad de recibir o no recibir enseñanzas de religión.
 
@@ -598,13 +595,13 @@ El Departamento de Educación, mediante orden foral, regulará la implantación 
 
 6. Con el fin de garantizar el principio de igualdad y la libre concurrencia, las calificaciones que se hubieran obtenido en la evaluación de las enseñanzas de religión no se computarán en las convocatorias en las que deban entrar en concurrencia los expedientes académicos, ni cuando hubiera que acudir a estos, a efectos de admisión de las alumnas y alumnos, para realizar una selección entre las personas solicitantes.
 
-## Disposición Adicional Tercera.Enseñanzas del sistema educativo español impartidas en lenguas extranjeras.
+## Disposición Adicional Tercera. Enseñanzas del sistema educativo español impartidas en lenguas extranjeras.
 
 El Departamento de Educación podrá autorizar que una parte de las materias del currículo se impartan en lenguas extranjeras, sin que ello suponga modificación de los aspectos básicos del currículo regulados en el presente decreto foral. En este caso, procurará que a lo largo de la etapa las alumnas y alumnos adquieran la terminología propia de las materias, tanto en la lengua extranjera como en castellano o, si fuera el caso, en euskera.
 
-## Disposición Adicional Cuarta.Educación de personas adultas.
+## Disposición Adicional Cuarta. Educación de personas adultas.
 
-1. De acuerdo con lo dispuesto en el artículo 68.1de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, las personas adultas que quieran adquirir las competencias y los conocimientos correspondientes a la Educación Secundaria Obligatoria contarán con una oferta adaptada a sus condiciones y necesidades, que se regirá por los principios de igualdad de oportunidades, no discriminación, accesibilidad universal, movilidad y transparencia, y podrá desarrollarse a través de la enseñanza presencial, semipresencial y también mediante la educación a distancia.
+1. De acuerdo con lo dispuesto en el artículo 68.1 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, las personas adultas que quieran adquirir las competencias y los conocimientos correspondientes a la Educación Secundaria Obligatoria contarán con una oferta adaptada a sus condiciones y necesidades, que se regirá por los principios de igualdad de oportunidades, no discriminación, accesibilidad universal, movilidad y transparencia, y podrá desarrollarse a través de la enseñanza presencial, semipresencial y también mediante la educación a distancia.
 
 2. Con objeto de que el alumnado adquiera una visión integrada del saber que le permita desarrollar las competencias y afrontar con éxito los principales retos y desafíos globales del siglo XXI, las enseñanzas de esta etapa se organizarán de forma modular en tres ámbitos y dos niveles en cada uno de ellos:
 
@@ -634,9 +631,9 @@ c) Ámbito científico-tecnológico, en el que se integrarán los aspectos bási
 
 - Tecnología.
 
-- Digitalización.
+- Digitalización .
 
-3. El Departamento de Educación establecerá, conforme a lo anterior, el currículo de estas enseñanzas, pudiendo incorporar, a los correspondientes ámbitos, aspectos curriculares de las restantes materias a las que hacen referencia los artículos 9y 10 del presente decreto foral.
+3. El Departamento de Educación establecerá, conforme a lo anterior, el currículo de estas enseñanzas, pudiendo incorporar, a los correspondientes ámbitos, aspectos curriculares de las restantes materias a las que hacen referencia los artículos 9 y 10 del presente decreto foral.
 
 4. La organización de estas enseñanzas deberá permitir su realización en dos cursos, garantizando, en todo caso, el logro de las competencias clave establecidas en el perfil de salida.
 
@@ -650,15 +647,15 @@ c) Ámbito científico-tecnológico, en el que se integrarán los aspectos bási
 
 9. Corresponderá igualmente al Departamento de Educación garantizar que las pruebas a las que se refiere el apartado anterior cuenten con las medidas de accesibilidad universal y las adaptaciones que precise todo el alumnado con necesidades educativas especiales.
 
-## Disposición Transitoria Primera.Aplicabilidad, durante el año académico 20222023, del Decreto Foral 24/2015, de 22 de abril, por el que se establece el currículo de las enseñanzas de Educación Secundaria Obligatoria en la Comunidad Foral de Navarra.
+Disposición Transitoria Primera. Aplicabilidad, durante el año académico 20222023, del Decreto Foral 24/2015, de 22 de abril, por el que se establece el currículo de las enseñanzas de Educación Secundaria Obligatoria en la Comunidad Foral de Navarra.
 
 1. Durante el año académico 2022-2023, las enseñanzas reguladas de acuerdo con el Decreto Foral 24/2015, de 22 de abril, por el que se establece el currículo de las enseñanzas de Educación Secundaria Obligatoria en la Comunidad Foral de Navarra, serán de aplicación en los cursos segundo y cuarto de Educación Secundaria Obligatoria.
 
 2. Durante el año académico 2022-2023, los estándares de aprendizaje evaluables que figuran en los anexos del citado Decreto Foral 24/2015, de 22 de abril, tendrán carácter meramente orientativo para los cursos segundo y cuarto de Educación Secundaria Obligatoria.
 
-## Disposición Transitoria Segunda.Evaluación durante el año académico 20222023.
+## Disposición Transitoria Segunda. Evaluación durante el año académico 20222023.
 
-Durante el año académico 2022-2023, en los cursos segundo y cuarto de Educación Secundaria Obligatoria será de aplicación lo dispuesto en los Capítulos Iy IIIdel Real Decreto 984/2021, de 16 de noviembre, por el que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional.
+Durante el año académico 2022-2023, en los cursos segundo y cuarto de Educación Secundaria Obligatoria será de aplicación lo dispuesto en los Capítulos I y III del Real Decreto 984/2021, de 16 de noviembre, por el que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional.
 
 ## Disposición Derogatoria Única
 
@@ -666,15 +663,15 @@ Durante el año académico 2022-2023, en los cursos segundo y cuarto de Educaci�
 
 2. En las normas de igual o inferior rango, queda derogado todo aquello que se oponga a lo establecido en el presente decreto foral.
 
-## Disposición Final Primera.Calendario de implantación.
+## Disposición Final Primera. Calendario de implantación.
 
 Lo dispuesto en el presente decreto foral se implantará para los cursos primero y tercero en el curso escolar 2022-2023, y para los cursos segundo y cuarto en el curso 2023-2024.
 
-## Disposición Final Segunda.Desarrollo normativo.
+## Disposición Final Segunda. Desarrollo normativo.
 
 Se autoriza al consejero o consejera competente en materia educativa para dictar cuantas disposiciones sean necesarias para la ejecución y desarrollo de lo establecido en el presente decreto foral.
 
-## Disposición Final Tercera.Entrada en vigor.
+## Disposición Final Tercera. Entrada en vigor.
 
 El presente decreto foral entrará en vigor el día siguiente al de su publicación en el Boletín Oficial de Navarra.
 
@@ -682,13 +679,9 @@ El presente decreto foral entrará en vigor el día siguiente al de su publicaci
 
 ## ANEXO I
 
-Vínculo a objeto
-
 ## ANEXO II.
 
 ## ANEXO II
-
-Vínculo a objeto
 
 ## ANEXO III. Situaciones de aprendizaje
 
@@ -704,4 +697,6 @@ El diseño de estas situaciones debe suponer la transferencia de los aprendizaje
 
 ## ANEXO IV
 
-Vínculo a objeto
+Contacte con nosotros |
+Accesibilidad |
+Aviso legal |

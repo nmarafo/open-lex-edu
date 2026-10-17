@@ -25,19 +25,14 @@ tags:
 - curriculo_fp
 - formacion_profesional
 - comunidad_de_madrid
-relaciones:
-  desarrolla:
-  - norma_id: norm-mad-d-27-2025
+relaciones: {}
 fundamentos_derecho:
-- norma_id: norm-can-res-boc-2024-230-25
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-can-res-134
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-d-52-2021
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-mad-d-63-2019
 - norma_id: norm-mad-d65-2022
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-1999-23750
 - norma_id: norm-es-2010-11426
 - norma_id: norm-es-lo-3-2022
@@ -58,7 +53,7 @@ Consejería de Educación, Ciencia y Universidades
 1 DECRETO 9/2025, de 26 de marzo, del Consejo de Gobierno, por el que se esta-
 blecen para la Comunidad de Madrid los planes de estudios de veinticinco títu-
 los de formación profesional de grado básico.
-La [Ley Orgánica 3/2022](../../canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de ordenación e integración de la Formación
+La [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de ordenación e integración de la Formación
 Profesional, tiene por objeto la constitución y ordenación de un sistema único e integrado
 de formación profesional. A tal fin, redefine las ofertas de formación profesional, entre las
 que se encuentran las enseñanzas de formación profesional del sistema educativo y crea una
@@ -70,7 +65,7 @@ que incluirá, al menos, la formación necesaria para obtener un certificado pro
 Grado C vinculado a estándares de competencia de nivel 1 del Catálogo Nacional de Están-
 dares de Competencias Profesionales, así como un proyecto de aprendizaje colaborativo
 vinculado a estos tres ámbitos.
-El artículo 39 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, dispone que el
+El artículo 39 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, dispone que el
 Gobierno de la Nación, previa consulta a las comunidades autónomas, establecerá las titu-
 laciones correspondientes a los estudios de formación profesional, así como los aspectos
 básicos del currículo de cada una de ellas. Además, en su artículo 6.3 establece que, con el
@@ -82,7 +77,7 @@ mismo los resultados de aprendizaje correspondientes a las enseñanzas mínimas.
 En el artículo 40.2 de dicha ley se concreta el objetivo de los ciclos formativos de gra-
 do básico estableciendo que contribuirán, además, a que el alumnado adquiera las compe-
 tencias de educación secundaria obligatoria.
-El [Real Decreto 659/2023](../../canarias/03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se desarrolla la ordenación del
+El [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se desarrolla la ordenación del
 Sistema de Formación Profesional, dedica el Capítulo IV de su Título II a la ordenación y
 organización curricular de los grados D y en su artículo 85 despliega la nueva organización
 de los ciclos formativos de grado básico mediante la estructuración de los mismos en tres
@@ -90,11 +85,11 @@ de los ciclos formativos de grado básico mediante la estructuración de los mis
 bito Profesional, que incluirá el módulo profesional de Itinerario personal para la emplea-
 bilidad, así como un Proyecto intermodular de aprendizaje colaborativo vinculado a los
 mismos, para toda la duración del ciclo formativo.
-El citado [Real Decreto 659/2023](../../canarias/03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, dispone en su artículo 7.2 y 3 que sean
+El citado [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, dispone en su artículo 7.2 y 3 que sean
 las Administraciones educativas las que, respetando lo previsto en dicha norma y en el res-
 to de desarrollos normativos del Sistema de Formación Profesional, así como las atribucio-
-nes competenciales establecidas en el artículo 6 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo,
-y de acuerdo con lo prescrito por la [Ley Orgánica 3/2022](../../canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, establezcan los
+nes competenciales establecidas en el artículo 6 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo,
+y de acuerdo con lo prescrito por la [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, establezcan los
 currículos correspondientes a los grados D, que determinarán, cuando se vean afectados, la
 duración y currículo de los grados A ,ByCc o n t e n i d o se na q uellos.
 En cumplimiento, asimismo, de lo establecido en el artículo 8 del [Decreto 63/2019](./D63_2019_ordenacion_organizacion_formacion_profesional_madrid.md),
@@ -114,11 +109,11 @@ Sistema de Formación Profesional.
 El Consejo de Ministros ha aprobado el [Real Decreto 498/2024](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD498_2024_modifican_determinados_reales_decretos_establecen_titulos.md), de 21 de mayo, por el
 que se modifican determinados reales decretos por los que se establecen títulos de Formación
 Profesional de grado básico y se fijan sus enseñanzas mínimas, que ha modificado determi-
-nados títulos de Formación Profesional Básica para su adaptación al [Real Decreto 659/2023](../../canarias/03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md),
+nados títulos de Formación Profesional Básica para su adaptación al [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md),
 de 18 de julio.
 Este decreto tiene por objeto la adecuación a la nueva ordenación del Sistema de For-
 mación Profesional de la Comunidad de Madrid de los planes de estudios de veinticinco ci-
-clos formativos de grado básico, regulados por [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, que for-
+clos formativos de grado básico, regulados por [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, que for-
 man parte de la oferta de formación profesional en esta comunidad. En el artículo 1 se
 relacionan todos los decretos de currículo que son objeto de aprobación. En los anexos se in-
 cluyen los contenidos y la duración de los módulos profesionales y la organización y distri-
@@ -134,7 +129,7 @@ La implantación de los planes de estudios establecidos en este decreto afecta a
 ganización de los centros que deben implementar las enseñanzas en el curso 2024-2025, de
 acuerdo con el calendario previsto de implantación de estas enseñanzas fijado en el Real
 Decreto 278/2023, de 11 de abril, por el que se establece el calendario de implantación del
-Sistema de Formación Profesional establecido por la [Ley Orgánica 3/2022](../../canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de mar-
+Sistema de Formación Profesional establecido por la [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de mar-
 zo, de ordenación e integración de la Formación Profesional.
 En el marco de lo dispuesto en el artículo 129 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del
 Procedimiento Administrativo Común de las Administraciones Públicas, y de conformidad
@@ -220,7 +215,7 @@ pecíficos de la Formación Profesional Básica de las enseñanzas de formación
 fesional del sistema educativo, se aprueban catorce títulos profesionales básicos,
 se fijan sus currículos básicos y se modifica el Real Decreto 1850/2009, de 4 de
 diciembre, sobre expedición de títulos académicos y profesionales correspondien-
-tes a las enseñanzas establecidas en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de
+tes a las enseñanzas establecidas en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de
 Educación, para los títulos de formación profesional de grado básico relacionados
 en los apartados del a) al n) del artículo 1.
 b) En el [Real Decreto 356/2014](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD356_2014_establecen_siete_titulos_formacion_profesional_basica.md), de 16 de mayo, por el que se establecen siete títulos
@@ -308,7 +303,7 @@ configuran cada uno de los planes de estudios establecidos en este decreto se de
 el apartado 2 de los anexos citados anteriormente.
 4. Los resultados de aprendizaje y criterios de evaluación que integran el currículo
 del Proyecto intermodular de aprendizaje colaborativo, así como su duración, figuran como
-### anexo I del [Real Decreto 498/2024](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD498_2024_modifican_determinados_reales_decretos_establecen_titulos.md), de 21 de mayo, por el que se modifican determinados
+### anexo I del Real Decreto 498/2024, de 21 de mayo, por el que se modifican determinados
 reales decretos por los que se establecen títulos de Formación Profesional de grado básico
 y se fijan sus enseñanzas mínimas.
 #### Artículo 5
@@ -423,7 +418,7 @@ tan a lo dispuesto en el apartado 5 del correspondiente anexo del real decreto q
 cada título de Técnico Básico, referido en el artículo 2.
 3. En el caso de contar, para la impartición de módulos profesionales, con personas
 expertas del sector productivo o expertas sénior de empresa, estas deberán cumplir los re-
-quisitos indicados en el capítulo IV del título V del [Real Decreto 659/2023](../../canarias/03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio,
+quisitos indicados en el capítulo IV del título V del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio,
 por el que se desarrolla la ordenación del Sistema de Formación Profesional.
 #### Artículo 9
 Espacios y equipamientos
@@ -11746,3 +11741,27 @@ HORAS TOTALES 2000 30 30
  
  
 (03/4.890/25)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D52_2021 Procedimiento Elaboracion Disposiciones Normativas en Madrid**](../01_marco_normativo_general_y_organico/D52_2021_procedimiento_elaboracion_disposiciones_normativas_madrid.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [**D63_2019 Ordenacion y Organizacion de Formacion Profesional en Madrid**](./D63_2019_ordenacion_organizacion_formacion_profesional_madrid.md)
+- [Decreto 65/2022, de 20 de julio, por el que se establece la ordenación y el currículo d...](./D65_2022_ordenacion_curriculo_educacion_secundaria_obligatoria_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- [**BOE-A-2010-11426**](../../../estatal/02_gestion_y_administracion_centros/RD860_2010_regulan_condiciones_formacion_inicial_profesorado_centros.md)
+- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2014-5591**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD356_2014_establecen_siete_titulos_formacion_profesional_basica.md)
+- [**BOE-A-2024-10683**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD498_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
+- [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- [**BOE-A-2015-9462**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD774_2015_establecen_seis_titulos_formacion_profesional_basica.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**BOE-A-2007-6115**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+- [**BOE-A-2023-9553**](../../../estatal/08_personal_docente/RD286_2023_regula_asignacion_materias_educacion_secundaria_obligatoria.md)
+

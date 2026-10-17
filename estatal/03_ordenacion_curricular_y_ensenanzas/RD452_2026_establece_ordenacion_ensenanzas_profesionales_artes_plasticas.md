@@ -49,190 +49,26 @@ relaciones:
     - Art. 53
   - norma_id: norm-es-2024-11613
   - norma_id: norm-es-lo-3-2022
-  - norma_id: norm-es-2024-11613
-    articulos_destino:
-    - Art. 67
-    - Art. 68
-  - norma_id: norm-es-2024-11613
-    capitulo_origen: Capítulo I
-    articulos_destino:
-    - Art. 1
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo II. Organización y estructura de las Enseñanzas Profesionales
-      de Artes Plásticas y Diseño.
-    articulos_origen:
-    - Art. 5
-    articulos_destino:
-    - Art. 3
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo II. Organización y estructura de las Enseñanzas Profesionales
-      de Artes Plásticas y Diseño.
-    articulos_origen:
-    - Art. 5
-    articulos_destino:
-    - Art. 3
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo II. Organización y estructura de las Enseñanzas Profesionales
-      de Artes Plásticas y Diseño.
-    articulos_origen:
-    - Art. 5
-    articulos_destino:
-    - Art. 3
   - norma_id: norm-es-l-31-1995
     capitulo_origen: Capítulo III. Enseñanzas mínimas y establecimiento del currículo.
     articulos_origen:
     - Art. 17
     articulos_destino:
     - Art. 19
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo III. Enseñanzas mínimas y establecimiento del currículo.
-    articulos_origen:
-    - Art. 18
-    articulos_destino:
-    - Art. 6
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo III. Enseñanzas mínimas y establecimiento del currículo.
-    articulos_origen:
-    - Art. 18
-    articulos_destino:
-    - Art. 6
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo III. Enseñanzas mínimas y establecimiento del currículo.
-    articulos_origen:
-    - Art. 18
-    articulos_destino:
-    - Art. 6
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo IV. Acceso y admisión.
-    articulos_origen:
-    - Art. 19
-    articulos_destino:
-    - Art. 52
-    - Art. 21
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo IV. Acceso y admisión.
-    articulos_origen:
-    - Art. 19
-    articulos_destino:
-    - Art. 52
-    - Art. 21
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo IV. Acceso y admisión.
-    articulos_origen:
-    - Art. 19
-    articulos_destino:
-    - Art. 52
-    - Art. 21
   - norma_id: norm-es-lo-3-2018
     capitulo_origen: Capítulo V. Evaluación, calificación, promoción y permanencia.
     articulos_origen:
     - Art. 27
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo VII. Documentos básicos de evaluación y movilidad.
-    articulos_origen:
-    - Art. 33
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo VII. Documentos básicos de evaluación y movilidad.
-    articulos_origen:
-    - Art. 33
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo VII. Documentos básicos de evaluación y movilidad.
-    articulos_origen:
-    - Art. 33
-  - norma_id: norm-es-2024-11613
-    capitulo_origen: Capítulo IX. Orientación personal, académica y profesional.
-    articulos_origen:
-    - Art. 40
   - norma_id: norm-es-2013-12632
     capitulo_origen: Capítulo IX. Orientación personal, académica y profesional.
     articulos_origen:
     - D. Adicional primera. Medidas en materia de igualdad de oportunidades, no discriminación
       y accesibilidad universal.
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo IX. Orientación personal, académica y profesional.
-    articulos_origen:
-    - D. Adicional quinta. Profesorado especialista.
-    articulos_destino:
-    - Art. 96
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo IX. Orientación personal, académica y profesional.
-    articulos_origen:
-    - D. Adicional quinta. Profesorado especialista.
-    articulos_destino:
-    - Art. 96
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo IX. Orientación personal, académica y profesional.
-    articulos_origen:
-    - D. Adicional quinta. Profesorado especialista.
-    articulos_destino:
-    - Art. 96
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo IX. Orientación personal, académica y profesional.
-    articulos_origen:
-    - D. Adicional novena. Centros que imparten Enseñanzas Profesionales de Artes
-      Plásticas y Diseño.
-    articulos_destino:
-    - Art. 111
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo IX. Orientación personal, académica y profesional.
-    articulos_origen:
-    - D. Adicional novena. Centros que imparten Enseñanzas Profesionales de Artes
-      Plásticas y Diseño.
-    articulos_destino:
-    - Art. 111
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo IX. Orientación personal, académica y profesional.
-    articulos_origen:
-    - D. Adicional novena. Centros que imparten Enseñanzas Profesionales de Artes
-      Plásticas y Diseño.
-    articulos_destino:
-    - Art. 111
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo IX. Orientación personal, académica y profesional.
-    articulos_origen:
-    - D. Transitoria primera. Aplicabilidad de la normativa vigente a la entrada en
-      vigor de este real decreto.
   - norma_id: norm-es-2001-7022
     capitulo_origen: Capítulo IX. Orientación personal, académica y profesional.
     articulos_origen:
     - D. Transitoria primera. Aplicabilidad de la normativa vigente a la entrada en
       vigor de este real decreto.
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo IX. Orientación personal, académica y profesional.
-    articulos_origen:
-    - D. Transitoria primera. Aplicabilidad de la normativa vigente a la entrada en
-      vigor de este real decreto.
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo IX. Orientación personal, académica y profesional.
-    articulos_origen:
-    - D. Transitoria primera. Aplicabilidad de la normativa vigente a la entrada en
-      vigor de este real decreto.
-  - norma_id: norm-es-2001-7022
-    capitulo_origen: Capítulo IX. Orientación personal, académica y profesional.
-    articulos_origen:
-    - D. Transitoria segunda. Calendario de aplicación del régimen de acceso y admisión
-      recogido en esta norma.
-    capitulo_destino: Capítulo IV
-    disposiciones_destino:
-    - D. Transitoria tercera
-  - norma_id: norm-es-2001-7022
-    capitulo_origen: Capítulo IX. Orientación personal, académica y profesional.
-    articulos_origen:
-    - D. Transitoria segunda. Calendario de aplicación del régimen de acceso y admisión
-      recogido en esta norma.
-    articulos_destino:
-    - Art. 31
-  - norma_id: norm-es-2001-7022
-    capitulo_origen: Capítulo IX. Orientación personal, académica y profesional.
-    articulos_origen:
-    - D. Transitoria segunda. Calendario de aplicación del régimen de acceso y admisión
-      recogido en esta norma.
-    articulos_destino:
-    - Art. 30
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo IX. Orientación personal, académica y profesional.
-    articulos_origen:
-    - D. Final quinta. Entrada en vigor.
   modifica:
   - norma_id: norm-es-lo-2-2006
     titulo_destino: Título I
@@ -243,51 +79,13 @@ relaciones:
   - norma_id: norm-es-2010-12201
     titulo_destino: Título I
     capitulo_destino: Capítulo VI
-  - norma_id: norm-es-lo-2-2006
-  - norma_id: norm-es-2021-20113
-  - norma_id: norm-es-2010-12201
-  - norma_id: norm-es-lo-3-2020
   - norma_id: norm-es-2007-10487
   - norma_id: norm-es-l-39-2015
     capitulo_origen: Capítulo VI. , que establece las condiciones para la titulación,
       así como los efectos que dichos títulos producen.
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo VI. , que establece las condiciones para la titulación,
-      así como los efectos que dichos títulos producen.
   - norma_id: norm-es-2024-11613
     capitulo_origen: Capítulo VI. , que establece las condiciones para la titulación,
       así como los efectos que dichos títulos producen.
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo VI. , que establece las condiciones para la titulación,
-      así como los efectos que dichos títulos producen.
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo VI. , que establece las condiciones para la titulación,
-      así como los efectos que dichos títulos producen.
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo IX. Orientación personal, académica y profesional.
-    articulos_origen:
-    - D. Final segunda. Equivalencia entre los actuales títulos de Técnico y Técnico
-      superior de Artes Plásticas y Diseño y las nuevas titulaciones.
-  - norma_id: norm-es-2024-11613
-    capitulo_origen: Capítulo IX. Orientación personal, académica y profesional.
-    articulos_origen:
-    - D. Final segunda. Equivalencia entre los actuales títulos de Técnico y Técnico
-      superior de Artes Plásticas y Diseño y las nuevas titulaciones.
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo IX. Orientación personal, académica y profesional.
-    articulos_origen:
-    - D. Final segunda. Equivalencia entre los actuales títulos de Técnico y Técnico
-      superior de Artes Plásticas y Diseño y las nuevas titulaciones.
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo IX. Orientación personal, académica y profesional.
-    articulos_origen:
-    - D. Final segunda. Equivalencia entre los actuales títulos de Técnico y Técnico
-      superior de Artes Plásticas y Diseño y las nuevas titulaciones.
-  - norma_id: norm-es-lo-3-2020
-    capitulo_origen: Capítulo IX. Orientación personal, académica y profesional.
-    articulos_origen:
-    - D. Final segunda. Equivalencia entre los actuales títulos de Técnico y Técnico
-      superior de Artes Plásticas y Diseño y las nuevas titulaciones.
   desarrolla:
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-2021-20113
@@ -296,89 +94,12 @@ relaciones:
   - norma_id: norm-es-2024-11613
     disposiciones_destino:
     - D. Adicional decimocuarta
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo II. Organización y estructura de las Enseñanzas Profesionales
-      de Artes Plásticas y Diseño.
-    articulos_origen:
-    - Art. 5
-    articulos_destino:
-    - Art. 14
-    - Art. 3
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo II. Organización y estructura de las Enseñanzas Profesionales
-      de Artes Plásticas y Diseño.
-    articulos_origen:
-    - Art. 5
-    articulos_destino:
-    - Art. 14
-    - Art. 3
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo II. Organización y estructura de las Enseñanzas Profesionales
-      de Artes Plásticas y Diseño.
-    articulos_origen:
-    - Art. 5
-    articulos_destino:
-    - Art. 14
-    - Art. 3
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo III. Enseñanzas mínimas y establecimiento del currículo.
-    articulos_origen:
-    - Art. 18
-    articulos_destino:
-    - Art. 6
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo III. Enseñanzas mínimas y establecimiento del currículo.
-    articulos_origen:
-    - Art. 18
-    articulos_destino:
-    - Art. 6
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo III. Enseñanzas mínimas y establecimiento del currículo.
-    articulos_origen:
-    - Art. 18
-    articulos_destino:
-    - Art. 6
-  - norma_id: norm-es-2024-11613
-    capitulo_origen: Capítulo IV. Acceso y admisión.
-    articulos_origen:
-    - Art. 21
-    articulos_destino:
-    - Art. 6
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo IV. Acceso y admisión.
-    articulos_origen:
-    - Art. 21
-    articulos_destino:
-    - Art. 52
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo IV. Acceso y admisión.
-    articulos_origen:
-    - Art. 21
-    articulos_destino:
-    - Art. 52
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo IV. Acceso y admisión.
-    articulos_origen:
-    - Art. 21
-    articulos_destino:
-    - Art. 52
-  - norma_id: norm-es-2024-11613
-    capitulo_origen: Capítulo VI. Titulación y efectos de los títulos.
-    articulos_origen:
-    - Art. 29
-    articulos_destino:
-    - Art. 7
-    - Art. 6
   - norma_id: norm-es-l-39-2015
     capitulo_origen: Capítulo VII. Documentos básicos de evaluación y movilidad.
     articulos_origen:
     - Art. 30
     articulos_destino:
     - Art. 15
-  - norma_id: norm-es-l-39-2015
-    capitulo_origen: Capítulo VII. Documentos básicos de evaluación y movilidad.
-    articulos_origen:
-    - Art. 33
   - norma_id: norm-es-lo-3-2018
     capitulo_origen: Capítulo VII. Documentos básicos de evaluación y movilidad.
     articulos_origen:
@@ -415,12 +136,6 @@ relaciones:
     articulos_origen:
     - Art. 29
   fundamentado_en:
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo VI. , que establece las condiciones para la titulación,
-      así como los efectos que dichos títulos producen.
-    articulos_destino:
-    - Art. 149
-    - Art. 27
   - norma_id: norm-es-2024-11613
     capitulo_origen: Capítulo II. Organización y estructura de las Enseñanzas Profesionales
       de Artes Plásticas y Diseño.
@@ -428,13 +143,6 @@ relaciones:
     - Art. 7
     disposiciones_destino:
     - D. Adicional cuarta
-  - norma_id: norm-es-2024-11613
-    capitulo_origen: Capítulo II. Organización y estructura de las Enseñanzas Profesionales
-      de Artes Plásticas y Diseño.
-    articulos_origen:
-    - Art. 7
-    articulos_destino:
-    - Art. 66
   - norma_id: norm-es-lo-3-2022
     capitulo_origen: Capítulo II. Organización y estructura de las Enseñanzas Profesionales
       de Artes Plásticas y Diseño.
@@ -463,98 +171,6 @@ relaciones:
     - Art. 8
     articulos_destino:
     - Art. 6
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo IV. Acceso y admisión.
-    articulos_origen:
-    - Art. 19
-    articulos_destino:
-    - Art. 52
-    - Art. 21
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo IV. Acceso y admisión.
-    articulos_origen:
-    - Art. 19
-    articulos_destino:
-    - Art. 52
-    - Art. 21
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo IV. Acceso y admisión.
-    articulos_origen:
-    - Art. 19
-    articulos_destino:
-    - Art. 52
-    - Art. 21
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo IV. Acceso y admisión.
-    articulos_origen:
-    - Art. 22
-    articulos_destino:
-    - Art. 52
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo IV. Acceso y admisión.
-    articulos_origen:
-    - Art. 22
-    articulos_destino:
-    - Art. 52
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo IV. Acceso y admisión.
-    articulos_origen:
-    - Art. 22
-    articulos_destino:
-    - Art. 52
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo IV. Acceso y admisión.
-    articulos_origen:
-    - Art. 22
-    articulos_destino:
-    - Art. 75
-    - Art. 24
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo IV. Acceso y admisión.
-    articulos_origen:
-    - Art. 22
-    articulos_destino:
-    - Art. 75
-    - Art. 24
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo IV. Acceso y admisión.
-    articulos_origen:
-    - Art. 22
-    articulos_destino:
-    - Art. 75
-    - Art. 24
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo VI. Titulación y efectos de los títulos.
-    articulos_origen:
-    - Art. 28
-    articulos_destino:
-    - Art. 53
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo VI. Titulación y efectos de los títulos.
-    articulos_origen:
-    - Art. 28
-    articulos_destino:
-    - Art. 53
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo VI. Titulación y efectos de los títulos.
-    articulos_origen:
-    - Art. 28
-    articulos_destino:
-    - Art. 53
-  - norma_id: norm-es-2024-11613
-    capitulo_origen: Capítulo IX. Orientación personal, académica y profesional.
-    articulos_origen:
-    - D. Adicional novena. Centros que imparten Enseñanzas Profesionales de Artes
-      Plásticas y Diseño.
-    disposiciones_destino:
-    - D. Adicional sexta
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo IX. Orientación personal, académica y profesional.
-    articulos_origen:
-    - D. Final tercera. Título competencial.
-    articulos_destino:
-    - Art. 149
-    - Art. 27
   - norma_id: norm-es-2001-7022
   - norma_id: norm-es-2007-10487
   - norma_id: norm-es-2013-12632
@@ -576,7 +192,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-l-39-2015
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-2001-7022
   - norma_id: norm-es-l-31-1995
@@ -591,11 +206,8 @@ relaciones:
   - norma_id: norm-es-2010-12201
   - norma_id: norm-es-2013-12632
 fundamentos_derecho:
-- norma_id: norm-can-res-boc-2024-230-25
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-can-res-134
-- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-31-1995
 - norma_id: norm-es-2001-7022
 - norma_id: norm-es-lo-3-2018
@@ -609,25 +221,25 @@ fundamentos_derecho:
 - norma_id: norm-es-2007-10487
 - norma_id: norm-es-2013-12632
 ---
-# [Real Decreto 452/2026](./RD452_2026_correccion_errores_real_decreto_establece_ordenacion.md), de 3 de junio, por el que se establece la ordenación de las Enseñanzas Profesionales de Artes Plásticas y Diseño.
+# Real Decreto 452/2026, de 3 de junio, por el que se establece la ordenación de las Enseñanzas Profesionales de Artes Plásticas y Diseño.
 
 ## Preámbulo
 
 La [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, incluye las Enseñanzas Profesionales de Artes Plásticas y Diseño entre las enseñanzas artísticas, a las que dedica el capítulo VI de su título I. Su finalidad es proporcionar una formación artística de calidad al alumnado y garantizar la cualificación de los futuros profesionales del ámbito de las artes plásticas y el diseño.
 
-Específicamente, la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, dedica la sección segunda del capítulo VI a las Enseñanzas Profesionales de Artes Plásticas y Diseño, detallando diversos aspectos relacionados con su organización, los requisitos de acceso y las titulaciones que proporcionan. Así, se establece que estas enseñanzas se organizarán en ciclos de formación específica conforme a lo dispuesto en el capítulo de la ley dedicado a la Formación Profesional, con las salvedades que se establecen en los artículos 52 y 53 de la ley orgánica, a la vez que se regula la obligatoriedad de que los ciclos formativos de estas enseñanzas incluyan una fase de práctica en empresas, estudios y talleres. Por último, la norma enmarca los ciclos formativos de grado medio en la educación secundaria postobligatoria y los de grado superior en la educación superior.
+Específicamente, la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, dedica la sección segunda del capítulo VI a las Enseñanzas Profesionales de Artes Plásticas y Diseño, detallando diversos aspectos relacionados con su organización, los requisitos de acceso y las titulaciones que proporcionan. Así, se establece que estas enseñanzas se organizarán en ciclos de formación específica conforme a lo dispuesto en el capítulo de la ley dedicado a la Formación Profesional, con las salvedades que se establecen en los artículos 52 y 53 de la ley orgánica, a la vez que se regula la obligatoriedad de que los ciclos formativos de estas enseñanzas incluyan una fase de práctica en empresas, estudios y talleres. Por último, la norma enmarca los ciclos formativos de grado medio en la educación secundaria postobligatoria y los de grado superior en la educación superior.
 
-En desarrollo de lo dispuesto en dicha [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, se publicó el [Real Decreto 596/2007](../05_alumnado_y_servicios_escolares/RD596_2007_establece_ordenacion_general_ensenanzas_profesionales_artes.md), de 4 de mayo, por el que se establece la ordenación general de las Enseñanzas Profesionales de Artes Plásticas y Diseño. En él se disponen las directrices generales, las enseñanzas mínimas, estructura y efectos de los títulos, incorporando criterios de capacitación acordes con las competencias profesionales y con referentes europeos, a la vez que se regulan el acceso, la evaluación, la movilidad y la formación continua del alumnado, así como aspectos relacionados con las convalidaciones y exenciones.
+En desarrollo de lo dispuesto en dicha [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, se publicó el [Real Decreto 596/2007](../05_alumnado_y_servicios_escolares/RD596_2007_establece_ordenacion_general_ensenanzas_profesionales_artes.md), de 4 de mayo, por el que se establece la ordenación general de las Enseñanzas Profesionales de Artes Plásticas y Diseño. En él se disponen las directrices generales, las enseñanzas mínimas, estructura y efectos de los títulos, incorporando criterios de capacitación acordes con las competencias profesionales y con referentes europeos, a la vez que se regulan el acceso, la evaluación, la movilidad y la formación continua del alumnado, así como aspectos relacionados con las convalidaciones y exenciones.
 
-Por su parte, la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, introdujo modificaciones que afectaron de forma significativa a las Enseñanzas Profesionales de Artes Plásticas y Diseño, estableciendo nuevos supuestos para el acceso y la admisión, así como ampliando los efectos de sus titulaciones.
+Por su parte, la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, introdujo modificaciones que afectaron de forma significativa a las Enseñanzas Profesionales de Artes Plásticas y Diseño, estableciendo nuevos supuestos para el acceso y la admisión, así como ampliando los efectos de sus titulaciones.
 
-Como consecuencia de lo anterior, se hizo necesario hacer ciertas adaptaciones en el [Real Decreto 596/2007](../05_alumnado_y_servicios_escolares/RD596_2007_establece_ordenacion_general_ensenanzas_profesionales_artes.md), de 4 de mayo. Con ese fin se publicó el Real Decreto 628/2022, de 26 de julio, por el que se modifican varios reales decretos para la aplicación de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, a las enseñanzas artísticas y las enseñanzas deportivas, y la adecuación de determinados aspectos de la ordenación general de dichas enseñanzas.
+Como consecuencia de lo anterior, se hizo necesario hacer ciertas adaptaciones en el [Real Decreto 596/2007](../05_alumnado_y_servicios_escolares/RD596_2007_establece_ordenacion_general_ensenanzas_profesionales_artes.md), de 4 de mayo. Con ese fin se publicó el Real Decreto 628/2022, de 26 de julio, por el que se modifican varios reales decretos para la aplicación de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, a las enseñanzas artísticas y las enseñanzas deportivas, y la adecuación de determinados aspectos de la ordenación general de dichas enseñanzas.
 
-A su vez, la [Ley 1/2024](L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md), de 7 de junio, por la que se regulan las enseñanzas artísticas superiores y se establece la organización y equivalencias de las enseñanzas artísticas profesionales, introduce en su título II importantes novedades en relación con las enseñanzas artísticas profesionales, algunas de ellas específicamente dirigidas a las Enseñanzas Profesionales de Artes Plásticas y Diseño. Así, la [Ley 1/2024](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md), de 7 de junio, contempla que, cuando así se prevea en función de sus características en la regulación de los títulos correspondientes, determinadas enseñanzas y especialidades podrán acogerse a un modelo de carácter dual que permita que los procesos de enseñanza y aprendizaje se lleven a cabo de forma combinada en centros educativos y centros de trabajo. Este modelo se regulará en los términos propuestos en la [Ley Orgánica 3/2022](../../autonómica/canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de ordenación e integración de la Formación Profesional.
+A su vez, la [Ley 1/2024](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md), de 7 de junio, por la que se regulan las enseñanzas artísticas superiores y se establece la organización y equivalencias de las enseñanzas artísticas profesionales, introduce en su título II importantes novedades en relación con las enseñanzas artísticas profesionales, algunas de ellas específicamente dirigidas a las Enseñanzas Profesionales de Artes Plásticas y Diseño. Así, la [Ley 1/2024](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md), de 7 de junio, contempla que, cuando así se prevea en función de sus características en la regulación de los títulos correspondientes, determinadas enseñanzas y especialidades podrán acogerse a un modelo de carácter dual que permita que los procesos de enseñanza y aprendizaje se lleven a cabo de forma combinada en centros educativos y centros de trabajo. Este modelo se regulará en los términos propuestos en la [Ley Orgánica 3/2022](./LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de ordenación e integración de la Formación Profesional.
 
 Asimismo, la [Ley 1/2024](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md), de 7 de junio, dispone que las administraciones educativas competentes y las universidades promoverán el reconocimiento mutuo de créditos del Sistema Europeo de Transferencia de Créditos (ECTS) entre los ciclos formativos de grado superior y los títulos oficiales de Grado, con objeto de facilitar el establecimiento de itinerarios formativos que reconozcan la formación previamente adquirida en ambos sentidos.
 
-La ley establece también que, en el marco del desarrollo reglamentario previsto con relación al Catálogo Nacional de Estándares de Competencias Profesionales en la [Ley Orgánica 3/2022](../../autonómica/canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, se contemplará la definición de aquellos estándares de competencias profesionales que puedan ser identificados en los ámbitos artísticos así como técnicos correspondientes a las distintas disciplinas artísticas, en función de las competencias apropiadas y el estándar de calidad requerido para el ejercicio profesional en dichos ámbitos. Dichos estándares deben proporcionar la base para el diseño de las ofertas formativas y servirán de referencia para el reconocimiento y acreditación de competencias adquiridas a través de la experiencia laboral. Asimismo, reconoce como uno de los principios de las enseñanzas artísticas el fomento de la igualdad efectiva de oportunidades entre las personas y la eliminación de la segregación formativa entre mujeres y hombres.
+La ley establece también que, en el marco del desarrollo reglamentario previsto con relación al Catálogo Nacional de Estándares de Competencias Profesionales en la [Ley Orgánica 3/2022](./LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, se contemplará la definición de aquellos estándares de competencias profesionales que puedan ser identificados en los ámbitos artísticos así como técnicos correspondientes a las distintas disciplinas artísticas, en función de las competencias apropiadas y el estándar de calidad requerido para el ejercicio profesional en dichos ámbitos. Dichos estándares deben proporcionar la base para el diseño de las ofertas formativas y servirán de referencia para el reconocimiento y acreditación de competencias adquiridas a través de la experiencia laboral. Asimismo, reconoce como uno de los principios de las enseñanzas artísticas el fomento de la igualdad efectiva de oportunidades entre las personas y la eliminación de la segregación formativa entre mujeres y hombres.
 
 Por último, la [Ley 1/2024](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md), de 7 de junio, en su disposición adicional decimocuarta, establece que el Gobierno desarrollará la organización y equivalencias de las enseñanzas artísticas profesionales, asegurando su compatibilidad con el Marco Europeo de Cualificaciones (EQF) y con la Clasificación Europea de habilidades, competencias, ocupaciones y cualificaciones (ESCO), para garantizar el acceso de las personas profesionales del ámbito artístico y cultural a procesos de evaluación y reconocimiento de competencias, que responda a sus necesidades de movilidad, empleabilidad y transición profesional.
 
@@ -663,7 +275,7 @@ Por último, se incluyen una disposición derogatoria única y cinco disposicion
 
 El real decreto se acompaña de un total de cinco anexos.
 
-Cabe mencionar que este real decreto se ajusta a los principios de buena regulación contenidos en la [Ley 39/2015](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas. En concreto, es acorde con los principios de necesidad y eficacia, en tanto que el mismo persigue el interés general al facilitar la comprensión y aplicabilidad de las modificaciones recientemente introducidas en la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, y clarificar otros aspectos de la ordenación de las Enseñanzas Profesionales de Artes Plásticas y Diseño derivadas de la [Ley 1/2024](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md), de 7 de junio.
+Cabe mencionar que este real decreto se ajusta a los principios de buena regulación contenidos en la [Ley 39/2015](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas. En concreto, es acorde con los principios de necesidad y eficacia, en tanto que el mismo persigue el interés general al facilitar la comprensión y aplicabilidad de las modificaciones recientemente introducidas en la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, y clarificar otros aspectos de la ordenación de las Enseñanzas Profesionales de Artes Plásticas y Diseño derivadas de la [Ley 1/2024](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md), de 7 de junio.
 
 Asimismo, este real decreto cumple estrictamente con el principio de proporcionalidad, no existiendo ninguna alternativa regulatoria menos restrictiva de derechos, y con el de seguridad jurídica, al resultar coherente con el ordenamiento jurídico. Se cumple también con el principio de eficiencia, ya que permite una gestión más eficiente de los recursos públicos. Del mismo modo, se respeta el principio de transparencia, pues durante el procedimiento de elaboración de la norma se ha garantizado la participación de las potenciales personas destinatarias a través del trámite de audiencia e información pública y quedan justificados los objetivos que persigue.
 
@@ -677,7 +289,7 @@ En su virtud, a propuesta de la Ministra de Educación, Formación Profesional y
 
 ### Capítulo I
 
-### Disposiciones generales artículo 1 Objeto. El presente real decreto tiene por objeto incorporar a la ordenación general de las Enseñanzas Profesionales de Artes Plásticas y Diseño lo dispuesto en la [Ley 1/2024](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md), de 7 de junio, por la que se regulan las enseñanzas artísticas superiores y se establece la organización y equivalencias de las enseñanzas artísticas profesionales, así como actualizar determinados aspectos organizativos de dichas enseñanzas.
+### Disposiciones generales artículo 1 Objeto. El presente real decreto tiene por objeto incorporar a la ordenación general de las Enseñanzas Profesionales de Artes Plásticas y Diseño lo dispuesto en la Ley 1/2024, de 7 de junio, por la que se regulan las enseñanzas artísticas superiores y se establece la organización y equivalencias de las enseñanzas artísticas profesionales, así como actualizar determinados aspectos organizativos de dichas enseñanzas.
 
 #### Artículo 2. Definición.
 
@@ -735,9 +347,9 @@ g) Valorar las artes plásticas y el diseño como lenguaje creativo universal, m
 
 3. Todos los ciclos formativos de grado medio y de grado superior incorporarán, además, una fase de formación práctica en entornos reales de trabajo en distintas entidades colaboradoras, que se concretará en la Formación práctica en empresas, estudios y talleres.
 
-4. Asimismo, para obtener el título correspondiente, será preciso desarrollar y obtener una calificación positiva en el Proyecto integrado a que se refiere el artículo 14. 5. Conforme establece el artículo 3.4 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, los ciclos formativos de grado medio pertenecen al ámbito de la educación secundaria postobligatoria. Cuando proceda, los módulos profesionales que conforman sus currículos se vincularán a estándares de competencias profesionales (en adelante, «ECP») de nivel 2 del Catálogo.
+4. Asimismo, para obtener el título correspondiente, será preciso desarrollar y obtener una calificación positiva en el Proyecto integrado a que se refiere el artículo 14. 5. Conforme establece el artículo 3.4 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, los ciclos formativos de grado medio pertenecen al ámbito de la educación secundaria postobligatoria. Cuando proceda, los módulos profesionales que conforman sus currículos se vincularán a estándares de competencias profesionales (en adelante, «ECP») de nivel 2 del Catálogo.
 
-6. Conforme establece el artículo 3.5 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, los ciclos formativos de grado superior pertenecen al ámbito de la educación superior. Cuando proceda, los módulos profesionales que integran sus currículos se vincularán a ECP de nivel 3 del Catálogo.
+6. Conforme establece el artículo 3.5 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, los ciclos formativos de grado superior pertenecen al ámbito de la educación superior. Cuando proceda, los módulos profesionales que integran sus currículos se vincularán a ECP de nivel 3 del Catálogo.
 
 7. En el diseño curricular de los ciclos formativos de grado medio y de grado superior, podrán incluirse módulos profesionales no vinculados a ECP del Catálogo, con el fin de dar cobertura a la totalidad de las competencias distintivas de estas enseñanzas.
 
@@ -785,7 +397,7 @@ b) La relación de ECP del Catálogo incluidas en el título.
 
 3. Cuando, en función de sus características, así se prevea en la regulación de los títulos correspondientes, determinadas enseñanzas podrán acogerse a un modelo de carácter dual que permita que los procesos de enseñanza y aprendizaje se desarrollen de forma combinada entre el centro educativo y empresas, estudios, talleres, archivos, bibliotecas, teatros, museos, fundaciones, patronatos, compañías de artes escénicas y otras entidades, con o sin ánimo de lucro, del ámbito correspondiente a las distintas disciplinas artísticas.
 
-4. La implantación del modelo dual de aquellos títulos cuya normativa básica así lo autorice corresponderá a la Administración educativa de cada comunidad autónoma. De conformidad con lo dispuesto en el artículo 66.5 de la [Ley 1/2024](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md), de 7 de junio, dicha implantación se regulará conforme a lo previsto para los Grados D en la [Ley Orgánica 3/2022](../../autonómica/canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de ordenación e integración de la Formación Profesional y en su normativa de desarrollo.
+4. La implantación del modelo dual de aquellos títulos cuya normativa básica así lo autorice corresponderá a la Administración educativa de cada comunidad autónoma. De conformidad con lo dispuesto en el artículo 66.5 de la [Ley 1/2024](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md), de 7 de junio, dicha implantación se regulará conforme a lo previsto para los Grados D en la [Ley Orgánica 3/2022](./LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de ordenación e integración de la Formación Profesional y en su normativa de desarrollo.
 
 5. En la normativa reguladora de cada título se establecerán las condiciones a partir de las cuales las administraciones educativas podrán autorizar la impartición de las enseñanzas en las siguientes modalidades:
 
@@ -829,7 +441,7 @@ d) Garantizar la disponibilidad de los espacios para cubrir las horas de enseña
 
 1. En el marco normativo que establezca cada Administración educativa, podrán configurarse ofertas formativas integradas que conduzcan a la obtención de dos titulaciones de Enseñanzas de Artes Plásticas y Diseño del mismo nivel educativo, con una duración máxima de tres cursos académicos. Con ese fin, las administraciones educativas diseñarán un currículo integrado que deberá garantizar la impartición de los módulos profesionales que conforman la parte troncal obligatoria de ambos títulos. El Proyecto integrado podrá adaptarse a la combinación de la nueva oferta formativa, pero la configuración de las dobles titulaciones no podrá suponer una reducción en la parte troncal obligatoria de ambos ciclos, recogida en los reales decretos que los establecen.
 
-2. En el ámbito de la cooperación internacional, el Gobierno podrá establecer currículos mixtos entre las Enseñanzas de Artes Plásticas y Diseño del sistema educativo español y las de otros sistemas educativos, conducentes a la obtención de los títulos respectivos, de acuerdo con lo establecido en el artículo 6.9 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación. En este caso, el currículo a impartir responderá al de carácter básico definido por ambos países para este tipo de oferta. Serán las administraciones educativas las que, en el ejercicio de sus competencias, determinen la implantación de estos currículos mixtos en su respectivo ámbito territorial.
+2. En el ámbito de la cooperación internacional, el Gobierno podrá establecer currículos mixtos entre las Enseñanzas de Artes Plásticas y Diseño del sistema educativo español y las de otros sistemas educativos, conducentes a la obtención de los títulos respectivos, de acuerdo con lo establecido en el artículo 6.9 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. En este caso, el currículo a impartir responderá al de carácter básico definido por ambos países para este tipo de oferta. Serán las administraciones educativas las que, en el ejercicio de sus competencias, determinen la implantación de estos currículos mixtos en su respectivo ámbito territorial.
 
 ## Capítulo III. Enseñanzas mínimas y establecimiento del currículo.
 
@@ -957,7 +569,7 @@ d) La Formación práctica en empresas, estudios o talleres podrá acogerse a la
 
 #### Artículo 18. Competencias en materia de currículo.
 
-1. Las administraciones educativas, en su ámbito de competencias, establecerán el currículo correspondiente a cada título en conformidad con las atribuciones competenciales establecidas en el artículo 6 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, en el presente real decreto y en la normativa básica que regule los títulos respectivos, así como en el resto de los desarrollos normativos de aplicación a las enseñanzas profesionales de Artes Plásticas y Diseño. En todo caso, se deberán respetar siempre todos los elementos contemplados en el currículo básico.
+1. Las administraciones educativas, en su ámbito de competencias, establecerán el currículo correspondiente a cada título en conformidad con las atribuciones competenciales establecidas en el artículo 6 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, en el presente real decreto y en la normativa básica que regule los títulos respectivos, así como en el resto de los desarrollos normativos de aplicación a las enseñanzas profesionales de Artes Plásticas y Diseño. En todo caso, se deberán respetar siempre todos los elementos contemplados en el currículo básico.
 
 2. Al establecer sus currículos, las administraciones educativas podrán:
 
@@ -969,7 +581,7 @@ c) Incorporar módulos profesionales pertenecientes a otros títulos de Enseñan
 
 4. Las administraciones educativas podrán autorizar la impartición de los módulos profesionales tanto con carácter anual como por cuatrimestres, si con ello se favorece la movilidad del estudiantado. Asimismo, podrán autorizar organizaciones específicas de las enseñanzas que permitan concentrar la carga lectiva en determinados periodos semanales o mensuales, si con ello se favorece el logro de los objetivos previstos y se garantiza, en todo caso, la viabilidad y la calidad de las enseñanzas.
 
-5. Los centros que impartan Enseñanzas Profesionales de Artes Plásticas y Diseño, en uso de la autonomía que les reconoce el artículo 6.5 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, desarrollarán y adaptarán los currículos establecidos por la Administración educativa correspondiente, mediante el diseño e implementación de programaciones didácticas ajustadas a las características del contexto social y cultural, a las necesidades específicas de su alumnado y a las posibilidades formativas del entorno.
+5. Los centros que impartan Enseñanzas Profesionales de Artes Plásticas y Diseño, en uso de la autonomía que les reconoce el artículo 6.5 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, desarrollarán y adaptarán los currículos establecidos por la Administración educativa correspondiente, mediante el diseño e implementación de programaciones didácticas ajustadas a las características del contexto social y cultural, a las necesidades específicas de su alumnado y a las posibilidades formativas del entorno.
 
 6. Corresponde a las administraciones educativas y a los propios centros, en sus respectivos ámbitos de competencia:
 
@@ -985,9 +597,9 @@ c) Establecer y desarrollar metodologías activas de aprendizaje que integren lo
 
 #### Artículo 19. Requisitos de acceso a las Enseñanzas Profesionales de Artes Plásticas y Diseño.
 
-1. Conforme a lo dispuesto en el artículo 52.1 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, para acceder al grado medio de las Enseñanzas Profesionales de Artes Plásticas y Diseño será necesario estar en posesión, como mínimo, del título de Graduado en Educación Secundaria Obligatoria, o título declarado equivalente y, además, acreditar las aptitudes necesarias mediante la superación de una prueba específica, sin perjuicio de lo dispuesto en el artículo 21. 2. Podrán acceder al grado medio de las Enseñanzas Profesionales de Artes Plásticas y Diseño quienes hayan superado el tercer curso de enseñanzas comunes de las enseñanzas de Artes Aplicadas y Oficios Artísticos establecidas por el Decreto 2127/1963, de 24 de julio, sobre reglamentación de los estudios de Escuelas de Artes y Oficios Artísticos o el segundo curso del plan experimental establecido al amparo del Real Decreto 799/1984, de 28 de marzo, sobre regulación de experiencias en Centros de Enseñanzas Artísticas, así como por el Real Decreto 942/1986, de 9 de mayo, por el que se establecen normas generales para la realización de experimentaciones educativas en Centros docentes. En este caso, no será necesaria la superación de la prueba específica.
+1. Conforme a lo dispuesto en el artículo 52.1 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, para acceder al grado medio de las Enseñanzas Profesionales de Artes Plásticas y Diseño será necesario estar en posesión, como mínimo, del título de Graduado en Educación Secundaria Obligatoria, o título declarado equivalente y, además, acreditar las aptitudes necesarias mediante la superación de una prueba específica, sin perjuicio de lo dispuesto en el artículo 21. 2. Podrán acceder al grado medio de las Enseñanzas Profesionales de Artes Plásticas y Diseño quienes hayan superado el tercer curso de enseñanzas comunes de las enseñanzas de Artes Aplicadas y Oficios Artísticos establecidas por el Decreto 2127/1963, de 24 de julio, sobre reglamentación de los estudios de Escuelas de Artes y Oficios Artísticos o el segundo curso del plan experimental establecido al amparo del Real Decreto 799/1984, de 28 de marzo, sobre regulación de experiencias en Centros de Enseñanzas Artísticas, así como por el Real Decreto 942/1986, de 9 de mayo, por el que se establecen normas generales para la realización de experimentaciones educativas en Centros docentes. En este caso, no será necesaria la superación de la prueba específica.
 
-3. Conforme a lo dispuesto en el artículo 52.2 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, podrán acceder al grado superior de Artes Plásticas y Diseño quienes dispongan, como mínimo, del título de Bachiller o el de Técnico o Técnica de Formación Profesional o títulos declarados equivalentes con alguno de los anteriores y superen una prueba específica que permita demostrar las aptitudes necesarias para cursar con aprovechamiento las enseñanzas de que se trate, con la salvedad de lo dispuesto los apartados 2, 3 y 4 del artículo 21. 4. Podrán acceder al grado superior de las Enseñanzas Profesionales de Artes Plásticas y Diseño quienes estén en posesión del título de Graduado o Graduada en Artes Aplicadas y Oficios Artísticos correspondiente al plan de estudios de 1963 o del plan experimental. En este caso, no será necesaria la superación de la prueba específica.
+3. Conforme a lo dispuesto en el artículo 52.2 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, podrán acceder al grado superior de Artes Plásticas y Diseño quienes dispongan, como mínimo, del título de Bachiller o el de Técnico o Técnica de Formación Profesional o títulos declarados equivalentes con alguno de los anteriores y superen una prueba específica que permita demostrar las aptitudes necesarias para cursar con aprovechamiento las enseñanzas de que se trate, con la salvedad de lo dispuesto los apartados 2, 3 y 4 del artículo 21. 4. Podrán acceder al grado superior de las Enseñanzas Profesionales de Artes Plásticas y Diseño quienes estén en posesión del título de Graduado o Graduada en Artes Aplicadas y Oficios Artísticos correspondiente al plan de estudios de 1963 o del plan experimental. En este caso, no será necesaria la superación de la prueba específica.
 
 5. Podrán acceder a las Enseñanzas Profesionales de Artes Plásticas y Diseño quienes hayan superado la prueba de acceso a la universidad para mayores de 25 años y superen una prueba específica que permita demostrar las aptitudes necesarias para cursar con aprovechamiento estas enseñanzas.
 
@@ -1023,15 +635,15 @@ b) El título al que se refiere el artículo 19.4. c) El Título de Bachiller, m
 
 d) Una titulación oficial de enseñanzas artísticas superiores o de enseñanza universitaria en alguna de las siguientes disciplinas: artes plásticas, diseño, conservación y restauración de bienes culturales, bellas artes o arquitectura, así como del título de Grado en enseñanzas artísticas superiores de Arte dramático en la especialidad de Escenografía o de los títulos de otras disciplinas que pudieran crearse dentro de las enseñanzas artísticas superiores, en desarrollo de lo establecido en el artículo 6.2 de la [Ley 1/2024](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md), de 7 de junio, siempre que dichas titulaciones estuvieran relacionadas con las enseñanzas profesionales de Artes Plásticas y Diseño.
 
-3. Las administraciones educativas regularán la exención de la prueba específica de acceso a los grados medio y superior de las Enseñanzas Profesionales de Artes Plásticas y Diseño a quienes, estando en posesión de los requisitos académicos de acceso conforme lo establecido en los artículos 52.1 y 52.2 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, acrediten tener experiencia laboral de, al menos, un año, relacionada directamente con las competencias profesionales del ciclo formativo de grado medio o superior al que se quiere acceder. En todo caso, se deberá aportar, al menos, un informe de vida laboral y la certificación acreditativa de la empresa donde se haya adquirido la experiencia laboral en la que conste específicamente la duración del contrato, la actividad desarrollada y el periodo de tiempo en el que se ha realizado dicha actividad. En el caso de personas trabajadoras por cuenta propia, deberá adjuntarse una certificación de alta en el censo de obligados tributarios, así como una declaración del interesado de las actividades más representativas.
+3. Las administraciones educativas regularán la exención de la prueba específica de acceso a los grados medio y superior de las Enseñanzas Profesionales de Artes Plásticas y Diseño a quienes, estando en posesión de los requisitos académicos de acceso conforme lo establecido en los artículos 52.1 y 52.2 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, acrediten tener experiencia laboral de, al menos, un año, relacionada directamente con las competencias profesionales del ciclo formativo de grado medio o superior al que se quiere acceder. En todo caso, se deberá aportar, al menos, un informe de vida laboral y la certificación acreditativa de la empresa donde se haya adquirido la experiencia laboral en la que conste específicamente la duración del contrato, la actividad desarrollada y el periodo de tiempo en el que se ha realizado dicha actividad. En el caso de personas trabajadoras por cuenta propia, deberá adjuntarse una certificación de alta en el censo de obligados tributarios, así como una declaración del interesado de las actividades más representativas.
 
 4. Asimismo, las administraciones educativas regularán la exención de las pruebas específicas de acceso a quienes dispongan de, al menos, un ECP acreditado vinculado con los ciclos formativos a los que se pretende acceder. Los ECP acreditados de nivel 1 permitirán la exención de la prueba de acceso a los ciclos de grado medio. Los ECP acreditados de nivel 2 y 3 permitirán la exención de la prueba de acceso a los ciclos formativos de cualquier nivel.
 
 #### Artículo 22. Acceso a los grados medio y superior sin requisitos académicos.
 
-1. Conforme a lo establecido en el artículo 52.3 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, podrán acceder al grado medio de las Enseñanzas Profesionales de Artes Plásticas y Diseño quienes, careciendo de los requisitos académicos de acceso, superen una prueba general que acredite que se poseen las competencias suficientes para cursar con aprovechamiento dichas enseñanzas y tengan, como mínimo, diecisiete años cumplidos en el año de realización de la prueba.
+1. Conforme a lo establecido en el artículo 52.3 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, podrán acceder al grado medio de las Enseñanzas Profesionales de Artes Plásticas y Diseño quienes, careciendo de los requisitos académicos de acceso, superen una prueba general que acredite que se poseen las competencias suficientes para cursar con aprovechamiento dichas enseñanzas y tengan, como mínimo, diecisiete años cumplidos en el año de realización de la prueba.
 
-2. Conforme al artículo 52.3 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, podrán acceder al grado superior de las Enseñanzas Profesionales de Artes Plásticas y Diseño sin estar en posesión de los requisitos académicos de acceso quienes acrediten, mediante la superación de una prueba general, poseer la madurez necesaria en relación con los objetivos de Bachillerato y tengan como mínimo diecinueve años cumplidos en el año de realización de la prueba.
+2. Conforme al artículo 52.3 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, podrán acceder al grado superior de las Enseñanzas Profesionales de Artes Plásticas y Diseño sin estar en posesión de los requisitos académicos de acceso quienes acrediten, mediante la superación de una prueba general, poseer la madurez necesaria en relación con los objetivos de Bachillerato y tengan como mínimo diecinueve años cumplidos en el año de realización de la prueba.
 
 3. Las administraciones educativas regularán y aplicarán la prueba general dirigida a este colectivo de alumnado que, para el acceso a los ciclos de grado medio, versará sobre las competencias de la Educación Secundaria Obligatoria y para el acceso al grado superior, permitirá acreditar la madurez en relación con las competencias específicas de las materias comunes de Bachillerato. La prueba general se regirá por los principios de accesibilidad, igualdad de trato y no discriminación e igualdad de oportunidades.
 
@@ -1053,7 +665,7 @@ b) Aspirantes que no cumplen los requisitos académicos de acceso y han superado
 
 exentos de superar alguna de sus partes.
 
-2. En cumplimiento de lo dispuesto en el artículo 75.4 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, las administraciones educativas establecerán una reserva de plazas para personas con discapacidad. Asimismo, podrán establecer una reserva de plazas para los deportistas de élite, conforme a lo dispuesto en el artículo 24 de Ley 39/2022, de 30 de diciembre, del Deporte. En caso de no adjudicarse las plazas reservadas, estas se incorporarán a la oferta general.
+2. En cumplimiento de lo dispuesto en el artículo 75.4 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, las administraciones educativas establecerán una reserva de plazas para personas con discapacidad. Asimismo, podrán establecer una reserva de plazas para los deportistas de élite, conforme a lo dispuesto en el artículo 24 de Ley 39/2022, de 30 de diciembre, del Deporte. En caso de no adjudicarse las plazas reservadas, estas se incorporarán a la oferta general.
 
 3. Cuando el número de solicitudes supere al de las plazas ofertadas, se aplicarán los criterios de admisión que las administraciones educativas determinen.
 
@@ -1107,7 +719,7 @@ El alumnado tendrá derecho a conocer las decisiones relativas a su evaluación,
 
 #### Artículo 28. Titulación.
 
-1. De conformidad con lo dispuesto en el artículo 53 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo:
+1. De conformidad con lo dispuesto en el artículo 53 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo:
 
 a) La superación de un ciclo de grado medio de artes plásticas y diseño dará derecho a la obtención del título Técnico o Técnica de Artes Plásticas y Diseño en la especialidad correspondiente.
 
@@ -1129,7 +741,7 @@ Asimismo, desplegarán los efectos que les correspondan con arreglo a la normati
 
 2. El título de Técnico o Técnica de Artes Plásticas y Diseño se corresponde con un nivel 4A del Marco Español de Cualificaciones para el Aprendizaje Permanente (MECU) y permitirá el acceso al Bachillerato y a los ciclos formativos de grado superior de Formación Profesional y de Enseñanzas Profesionales de Artes Plásticas y Diseño.
 
-3. El título de Técnico o Técnica de Artes Plásticas y Diseño permitirá obtener el título de Bachiller en la modalidad de Artes mediante la superación de las materias comunes de bachillerato, en consonancia con lo establecido en el [Real Decreto 243/2022](RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril, por el que se establecen la ordenación y las enseñanzas mínimas del Bachillerato, sin perjuicio del régimen de convalidaciones regulado para estas enseñanzas.
+3. El título de Técnico o Técnica de Artes Plásticas y Diseño permitirá obtener el título de Bachiller en la modalidad de Artes mediante la superación de las materias comunes de bachillerato, en consonancia con lo establecido en el [Real Decreto 243/2022](./RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril, por el que se establecen la ordenación y las enseñanzas mínimas del Bachillerato, sin perjuicio del régimen de convalidaciones regulado para estas enseñanzas.
 
 4. El título de Técnico o Técnica Superior de Artes Plásticas y Diseño se corresponde con el nivel 5A del Marco Español de Cualificaciones para el Aprendizaje Permanente (MECU) y con el nivel 1 del Marco Español de Cualificaciones para la Educación Superior (MECES).
 
@@ -1209,7 +821,7 @@ b) En aquellos casos en los que no exista una correspondencia completa, se podr�
 
 1. Las administraciones educativas establecerán los procedimientos oportunos para garantizar la autenticidad de los documentos oficiales de evaluación, la integridad de los datos recogidos en los mismos y su supervisión y custodia, así como su conservación y traslado en caso de supresión o extinción del centro.
 
-2. En lo referente a la obtención de los datos personales del alumnado, a su cesión de unos centros a otros y a su seguridad y confidencialidad, se estará a lo dispuesto en la legislación vigente en materia de protección de datos de carácter personal y, en todo caso, a lo establecido en la disposición adicional vigésima tercera de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo.
+2. En lo referente a la obtención de los datos personales del alumnado, a su cesión de unos centros a otros y a su seguridad y confidencialidad, se estará a lo dispuesto en la legislación vigente en materia de protección de datos de carácter personal y, en todo caso, a lo establecido en la disposición adicional vigésima tercera de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 
 3. Los documentos oficiales de evaluación podrán ser sustituidos por sus equivalentes realizados por medios electrónicos, informáticos o telemáticos, siempre que quede garantizada su autenticidad, integridad, conservación, y se cumplan las garantías y los requisitos establecidos por la [Ley Orgánica 3/2018](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, y por la [Ley 39/2015](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, así como por la normativa que las desarrolla.
 
@@ -1267,7 +879,7 @@ El Gobierno, previa consulta a las comunidades autónomas, podrá establecer el 
 
 1. En la norma que regule cada título se incluirá un anexo con información sobre la correspondencia entre determinados módulos profesionales y los ECP del Catálogo. Esta correspondencia tendrá efectos tanto para la acreditación de dichos ECP por la superación del módulo o módulos profesionales asociados, como para la convalidación del módulo o módulos profesionales por haber obtenido previamente la acreditación de los ECP correspondientes.
 
-2. Los ECP del Catálogo acreditados por un procedimiento formal de acreditación de competencias profesionales conforme a lo establecido en el [Real Decreto 659/2023](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional permitirán la convalidación de los módulos profesionales de los ciclos formativos de Artes Plásticas y Diseño vinculados a dicho ECP.
+2. Los ECP del Catálogo acreditados por un procedimiento formal de acreditación de competencias profesionales conforme a lo establecido en el [Real Decreto 659/2023](./RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional permitirán la convalidación de los módulos profesionales de los ciclos formativos de Artes Plásticas y Diseño vinculados a dicho ECP.
 
 3. La convalidación se resolverá por el centro educativo, previa solicitud de la persona interesada y una vez formalizada la matrícula. Los módulos profesionales que correspondan se registrarán como «Convalidado» en todos los documentos de evaluación y computarán como «5» para el cálculo de la nota media final de la nueva formación.
 
@@ -1313,7 +925,7 @@ Periódicamente, el Gobierno procederá a la revisión y, en su caso, actualizac
 
 #### Disposición adicional quinta. Profesorado especialista.
 
-1. Como establece el artículo 96.3 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, excepcionalmente, para la impartición de determinados módulos profesionales, las administraciones educativas competentes podrán incorporar como profesorado especialista, atendiendo a su cualificación y a las necesidades del sistema educativo, a profesionales no necesariamente titulados que desarrollen su actividad en el ámbito laboral.
+1. Como establece el artículo 96.3 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, excepcionalmente, para la impartición de determinados módulos profesionales, las administraciones educativas competentes podrán incorporar como profesorado especialista, atendiendo a su cualificación y a las necesidades del sistema educativo, a profesionales no necesariamente titulados que desarrollen su actividad en el ámbito laboral.
 
 2. La contratación de este profesorado, de acuerdo con los principios constitucionales de igualdad, mérito y capacidad, se realizará en régimen laboral o administrativo, de acuerdo con la normativa que resulte de aplicación.
 
@@ -1335,7 +947,7 @@ En el ejercicio de su autonomía, y en el marco que establezca la Administració
 
 #### Disposición adicional novena. Centros que imparten Enseñanzas Profesionales de Artes Plásticas y Diseño.
 
-1. Sin perjuicio de lo dispuesto en el artículo 111.3 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, cuando las Enseñanzas Profesionales de Artes Plásticas y Diseño se ofrezcan en centros en los que se impartan, simultáneamente, otras enseñanzas, deberá salvaguardarse su identidad propia y, en todo caso, se velará por el cumplimiento de las condiciones establecidas en la normativa reguladora de los títulos correspondientes.
+1. Sin perjuicio de lo dispuesto en el artículo 111.3 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, cuando las Enseñanzas Profesionales de Artes Plásticas y Diseño se ofrezcan en centros en los que se impartan, simultáneamente, otras enseñanzas, deberá salvaguardarse su identidad propia y, en todo caso, se velará por el cumplimiento de las condiciones establecidas en la normativa reguladora de los títulos correspondientes.
 
 2. De conformidad con lo establecido en la disposición adicional sexta de la [Ley 1/2024](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md), de 7 de junio, corresponde a las administraciones educativas competentes regular las condiciones por las que los centros que impartan las Enseñanzas Profesionales de Artes Plásticas y Diseño puedan incorporar a su Consejo Escolar un representante propuesto por las instituciones culturales, empresas u organismos equiparados, presentes en el ámbito de acción del centro, preferentemente aquellas en las que el estudiantado haga su formación práctica.
 
@@ -1343,15 +955,15 @@ En el ejercicio de su autonomía, y en el marco que establezca la Administració
 
 1. En aquellos aspectos para cuya regulación este real decreto remite a ulteriores disposiciones reglamentarias, y en tanto estas no sean dictadas, serán de aplicación, en cada caso, las normas de este rango que lo venían siendo a la fecha de entrada en vigor de este real decreto, siempre que no se opongan a lo dispuesto en él.
 
-2. Los títulos de Técnico y de Técnico Superior de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación del Sistema Educativo que no tengan declarada la equivalencia a efectos académicos y profesionales, respectivamente, a un título de Técnico y de Técnico Superior de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, tendrán los mismos efectos académicos y profesionales que correspondan al título genérico de Técnico o Técnico Superior de Artes Plásticas y Diseño del sistema educativo vigente.
+2. Los títulos de Técnico y de Técnico Superior de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación del Sistema Educativo que no tengan declarada la equivalencia a efectos académicos y profesionales, respectivamente, a un título de Técnico y de Técnico Superior de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, tendrán los mismos efectos académicos y profesionales que correspondan al título genérico de Técnico o Técnico Superior de Artes Plásticas y Diseño del sistema educativo vigente.
 
 #### Disposición transitoria segunda. Calendario de aplicación del régimen de acceso y admisión recogido en esta norma.
 
-Lo establecido en materia de acceso y admisión a los ciclos formativos de grado medio y de grado superior en el capítulo IV de esta norma será de aplicación en los procesos de admisión del alumnado que se incorpore o continúe las Enseñanzas Profesionales de Artes Plásticas y Diseño en el curso académico 2027/2028. #### Disposición transitoria tercera. Cálculo de la media ponderada en los Ciclos Formativos regulados según la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo.
+Lo establecido en materia de acceso y admisión a los ciclos formativos de grado medio y de grado superior en el capítulo IV de esta norma será de aplicación en los procesos de admisión del alumnado que se incorpore o continúe las Enseñanzas Profesionales de Artes Plásticas y Diseño en el curso académico 2027/2028. #### Disposición transitoria tercera. Cálculo de la media ponderada en los Ciclos Formativos regulados según la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo.
 
-1. A partir del curso 2026/2027, para los ciclos formativos de grado superior regulados conforme a la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, el cálculo de la nota media final a la que se refiere el artículo 31.5 tomará como referencia el número de horas lectivas establecido en el currículo. El valor de cada crédito se obtendrá dividiendo el total de horas lectivas entre los 120 créditos ECTS asignados al ciclo. Los créditos ECTS de cada módulo se determinarán aplicando dicho valor a las horas lectivas que le correspondan.
+1. A partir del curso 2026/2027, para los ciclos formativos de grado superior regulados conforme a la Ley Orgánica 1/1990, de 3 de octubre, el cálculo de la nota media final a la que se refiere el artículo 31.5 tomará como referencia el número de horas lectivas establecido en el currículo. El valor de cada crédito se obtendrá dividiendo el total de horas lectivas entre los 120 créditos ECTS asignados al ciclo. Los créditos ECTS de cada módulo se determinarán aplicando dicho valor a las horas lectivas que le correspondan.
 
-2. En los procedimientos de concurrencia competitiva, la nota media del expediente correspondiente a los títulos derivados de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, que hayan sido expedidos con anterioridad a la entrada en vigor de este real decreto deberá ser actualizada conforme a lo dispuesto en el artículo 30.
+2. En los procedimientos de concurrencia competitiva, la nota media del expediente correspondiente a los títulos derivados de la Ley Orgánica 1/1990, de 3 de octubre, que hayan sido expedidos con anterioridad a la entrada en vigor de este real decreto deberá ser actualizada conforme a lo dispuesto en el artículo 30.
 
 #### Disposición transitoria cuarta. Convalidación de la Formación y Orientación Laboral.
 
@@ -1367,7 +979,7 @@ A partir de la entrada en vigor de los reales decretos que establezcan los curr�
 
 #### Disposición final segunda. Equivalencia entre los actuales títulos de Técnico y Técnico superior de Artes Plásticas y Diseño y las nuevas titulaciones.
 
-El Gobierno, previa consulta a las comunidades autónomas, determinará las equivalencias entre los diferentes títulos de Técnico y Técnico superior de Artes Plásticas y Diseño vigentes y los que se establezcan al amparo de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, de la [Ley 1/2024](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md), de 7 de junio, y de este real decreto.
+El Gobierno, previa consulta a las comunidades autónomas, determinará las equivalencias entre los diferentes títulos de Técnico y Técnico superior de Artes Plásticas y Diseño vigentes y los que se establezcan al amparo de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, de la [Ley 1/2024](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md), de 7 de junio, y de este real decreto.
 
 #### Disposición final tercera. Título competencial.
 
@@ -1809,106 +1421,81 @@ CE9.5. Se ha integrado la transformación digital como un elemento natural de su
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- **Fundamentado en**: [**BOE-A-2007-10487**](../05_alumnado_y_servicios_escolares/RD596_2007_establece_ordenacion_general_ensenanzas_profesionales_artes.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2013-12632**](../07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**BOE-A-2024-11613**](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md)
-- **Fundamentado en**: [**BOE-A-2026-15301**](./RD452_2026_correccion_errores_real_decreto_establece_ordenacion.md)
-- **Fundamentado en**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](../02_gestion_y_administracion_centros/L31_1995_prevencion_riesgos_laborales.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
-- **Fundamentado en**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](./LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
-- **Fundamentado en**: [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](./RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
-- **Fundamentado en**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](./RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- **Fundamento de**: [**BOE-A-2026-15301**](./RD452_2026_correccion_errores_real_decreto_establece_ordenacion.md)
+- **Fundamentado en**: **BOE-A-2001-7022**
+- **Fundamentado en**: **BOE-A-2007-10487**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2013-12632**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **BOE-A-2024-11613**
+- **Fundamentado en**: **BOE-A-2026-15301**
+- **Fundamentado en**: **L31_1995 Prevencion de Riesgos Laborales (LPRL)**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **LO3_2018 Proteccion de Datos Personales (LOPDGDD)**
+- **Fundamentado en**: **LO3_2022 Ley de Ordenacion e Integracion de la FP**
+- **Fundamentado en**: **RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**
+- **Fundamentado en**: **RD659_2023 Ordenacion General de la Formacion Profesional**
+- **Fundamento de**: **BOE-A-2026-15301**
 
 ### Fundamentos de Derecho
 
-- [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**Resolucion BOC 25**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
-- [**Resolucion BOC 134**](../../autonómica/canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
-- [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](../02_gestion_y_administracion_centros/L31_1995_prevencion_riesgos_laborales.md)
-- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
-- [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2024-11613**](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md)
-- [**BOE-A-2026-15301**](./RD452_2026_correccion_errores_real_decreto_establece_ordenacion.md)
-- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](./LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
-- [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](./RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
-- [**RD659_2023 Ordenacion General de la Formacion Profesional**](./RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- [**BOE-A-2007-10487**](../05_alumnado_y_servicios_escolares/RD596_2007_establece_ordenacion_general_ensenanzas_profesionales_artes.md)
-- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- [**BOE-A-2013-12632**](../07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
+- **L39_2015 Procedimiento Administrativo Comun**
+- **LO2_2006 Ley Organica de Educacion**
+- **Resolucion BOC 25**
+- **Resolucion BOC 134**
+- **BOE-A-2001-7022**
+- **L31_1995 Prevencion de Riesgos Laborales (LPRL)**
+- **LO3_2018 Proteccion de Datos Personales (LOPDGDD)**
+- **BOE-A-2021-20113**
+- **BOE-A-2024-11613**
+- **BOE-A-2026-15301**
+- **LO3_2022 Ley de Ordenacion e Integracion de la FP**
+- **RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**
+- **RD659_2023 Ordenacion General de la Formacion Profesional**
+- **BOE-A-2007-10487**
+- **BOE-A-2010-12201**
+- **BOE-A-2013-12632**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
+### Relaciones Directas
+- **Cita**: [**BOE-A-2026-15301**](./RD452_2026_correccion_errores_real_decreto_establece_ordenacion.md)
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**BOE-A-2024-11613**](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md)
+- **Cita**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](./LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- **Cita**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](../02_gestion_y_administracion_centros/L31_1995_prevencion_riesgos_laborales.md)
+- **Cita**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- **Cita**: [**BOE-A-2013-12632**](../07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
+- **Cita**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Modifica**: [**BOE-A-2007-10487**](../05_alumnado_y_servicios_escolares/RD596_2007_establece_ordenacion_general_ensenanzas_profesionales_artes.md)
+- **Modifica**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Modifica**: [**BOE-A-2024-11613**](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md)
 - **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Desarrolla**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Desarrolla**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Desarrolla**: [**BOE-A-2007-10487**](../05_alumnado_y_servicios_escolares/RD596_2007_establece_ordenacion_general_ensenanzas_profesionales_artes.md)
-- **Desarrolla**: [**BOE-A-2024-11613**](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md) (D. Adicional decimocuarta)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 14, Art. 3) desde *(Capítulo II. Organización y estructura de las Enseñanzas Profesionales de Artes Plásticas y Diseño., Art. 5)*
-- **Desarrolla**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 14, Art. 3) desde *(Capítulo II. Organización y estructura de las Enseñanzas Profesionales de Artes Plásticas y Diseño., Art. 5)*
-- **Desarrolla**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 14, Art. 3) desde *(Capítulo II. Organización y estructura de las Enseñanzas Profesionales de Artes Plásticas y Diseño., Art. 5)*
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 6) desde *(Capítulo III. Enseñanzas mínimas y establecimiento del currículo., Art. 18)*
-- **Desarrolla**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 6) desde *(Capítulo III. Enseñanzas mínimas y establecimiento del currículo., Art. 18)*
-- **Desarrolla**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 6) desde *(Capítulo III. Enseñanzas mínimas y establecimiento del currículo., Art. 18)*
-- **Desarrolla**: [**BOE-A-2024-11613**](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md) (Art. 6) desde *(Capítulo IV. Acceso y admisión., Art. 21)*
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 52) desde *(Capítulo IV. Acceso y admisión., Art. 21)*
-- **Desarrolla**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 52) desde *(Capítulo IV. Acceso y admisión., Art. 21)*
-- **Desarrolla**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 52) desde *(Capítulo IV. Acceso y admisión., Art. 21)*
-- **Desarrolla**: [**BOE-A-2024-11613**](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md) (Art. 7, Art. 6) desde *(Capítulo VI. Titulación y efectos de los títulos., Art. 29)*
-- **Desarrolla**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 15) desde *(Capítulo VII. Documentos básicos de evaluación y movilidad., Art. 30)*
-- **Desarrolla**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) desde *(Capítulo VII. Documentos básicos de evaluación y movilidad., Art. 33)*
-- **Desarrolla**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md) desde *(Capítulo VII. Documentos básicos de evaluación y movilidad., Art. 33)*
-- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](./RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md) desde *(Capítulo VIII. Convalidaciones y exenciones., Art. 38)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título I, Capítulo VI)
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título I, Capítulo VI)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título I, Capítulo VI)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Modifica**: `norm-es-lo-3-2020`
-- **Modifica**: [**BOE-A-2007-10487**](../05_alumnado_y_servicios_escolares/RD596_2007_establece_ordenacion_general_ensenanzas_profesionales_artes.md)
-- **Modifica**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) desde *(Capítulo VI. , que establece las condiciones para la titulación, así como los efectos que dichos títulos producen.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo VI. , que establece las condiciones para la titulación, así como los efectos que dichos títulos producen.)*
-- **Modifica**: [**BOE-A-2024-11613**](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md) desde *(Capítulo VI. , que establece las condiciones para la titulación, así como los efectos que dichos títulos producen.)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo VI. , que establece las condiciones para la titulación, así como los efectos que dichos títulos producen.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo VI. , que establece las condiciones para la titulación, así como los efectos que dichos títulos producen.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo IX. Orientación personal, académica y profesional., D. Final segunda. Equivalencia entre los actuales títulos de Técnico y Técnico superior de Artes Plásticas y Diseño y las nuevas titulaciones.)*
-- **Modifica**: [**BOE-A-2024-11613**](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md) desde *(Capítulo IX. Orientación personal, académica y profesional., D. Final segunda. Equivalencia entre los actuales títulos de Técnico y Técnico superior de Artes Plásticas y Diseño y las nuevas titulaciones.)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo IX. Orientación personal, académica y profesional., D. Final segunda. Equivalencia entre los actuales títulos de Técnico y Técnico superior de Artes Plásticas y Diseño y las nuevas titulaciones.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo IX. Orientación personal, académica y profesional., D. Final segunda. Equivalencia entre los actuales títulos de Técnico y Técnico superior de Artes Plásticas y Diseño y las nuevas titulaciones.)*
-- **Modifica**: `norm-es-lo-3-2020` desde *(Capítulo IX. Orientación personal, académica y profesional., D. Final segunda. Equivalencia entre los actuales títulos de Técnico y Técnico superior de Artes Plásticas y Diseño y las nuevas titulaciones.)*
-- **Deroga**: [**BOE-A-2007-10487**](../05_alumnado_y_servicios_escolares/RD596_2007_establece_ordenacion_general_ensenanzas_profesionales_artes.md) (D. Transitoria primera) desde *(Capítulo IX. Orientación personal, académica y profesional., D. Derogatoria única. Derogación normativa.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, Art. 27) desde *(Capítulo VI. , que establece las condiciones para la titulación, así como los efectos que dichos títulos producen.)*
-- **Fundamentado en**: [**BOE-A-2024-11613**](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md) (D. Adicional cuarta) desde *(Capítulo II. Organización y estructura de las Enseñanzas Profesionales de Artes Plásticas y Diseño., Art. 7)*
-- **Fundamentado en**: [**BOE-A-2024-11613**](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md) (Art. 66) desde *(Capítulo II. Organización y estructura de las Enseñanzas Profesionales de Artes Plásticas y Diseño., Art. 7)*
-- **Fundamentado en**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](./LO3_2022_ordenacion_e_integracion_formacion_profesional.md) (Art. 66) desde *(Capítulo II. Organización y estructura de las Enseñanzas Profesionales de Artes Plásticas y Diseño., Art. 7)*
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 6) desde *(Capítulo II. Organización y estructura de las Enseñanzas Profesionales de Artes Plásticas y Diseño., Art. 8)*
-- **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 6) desde *(Capítulo II. Organización y estructura de las Enseñanzas Profesionales de Artes Plásticas y Diseño., Art. 8)*
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 6) desde *(Capítulo II. Organización y estructura de las Enseñanzas Profesionales de Artes Plásticas y Diseño., Art. 8)*
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 52, Art. 21) desde *(Capítulo IV. Acceso y admisión., Art. 19)*
-- **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 52, Art. 21) desde *(Capítulo IV. Acceso y admisión., Art. 19)*
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 52, Art. 21) desde *(Capítulo IV. Acceso y admisión., Art. 19)*
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 52) desde *(Capítulo IV. Acceso y admisión., Art. 22)*
-- **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 52) desde *(Capítulo IV. Acceso y admisión., Art. 22)*
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 52) desde *(Capítulo IV. Acceso y admisión., Art. 22)*
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 75, Art. 24) desde *(Capítulo IV. Acceso y admisión., Art. 22)*
-- **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 75, Art. 24) desde *(Capítulo IV. Acceso y admisión., Art. 22)*
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 75, Art. 24) desde *(Capítulo IV. Acceso y admisión., Art. 22)*
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 53) desde *(Capítulo VI. Titulación y efectos de los títulos., Art. 28)*
-- **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 53) desde *(Capítulo VI. Titulación y efectos de los títulos., Art. 28)*
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 53) desde *(Capítulo VI. Titulación y efectos de los títulos., Art. 28)*
-- **Fundamentado en**: [**BOE-A-2024-11613**](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md) (D. Adicional sexta) desde *(Capítulo IX. Orientación personal, académica y profesional., D. Adicional novena. Centros que imparten Enseñanzas Profesionales de Artes Plásticas y Diseño.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, Art. 27) desde *(Capítulo IX. Orientación personal, académica y profesional., D. Final tercera. Título competencial.)*
+- **Desarrolla**: [**BOE-A-2024-11613**](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md)
+- **Desarrolla**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Desarrolla**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- **Desarrolla**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](./RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- **Concordancia**: [**BOE-A-2024-11613**](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md)
+- **Concordancia**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](./LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- **Concordancia**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Concordancia**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Concordancia**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Concordancia**: [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](./RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
+- **Fundamentado en**: [**BOE-A-2024-11613**](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md)
+- **Fundamentado en**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](./LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
 - **Fundamentado en**: [**BOE-A-2007-10487**](../05_alumnado_y_servicios_escolares/RD596_2007_establece_ordenacion_general_ensenanzas_profesionales_artes.md)
 - **Fundamentado en**: [**BOE-A-2013-12632**](../07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
@@ -1918,48 +1505,36 @@ CE9.5. Se ha integrado la transformación digital como un elemento natural de su
 - **Fundamentado en**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
 - **Fundamentado en**: [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](./RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
 - **Fundamentado en**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](./RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- **Deroga**: [**BOE-A-2007-10487**](../05_alumnado_y_servicios_escolares/RD596_2007_establece_ordenacion_general_ensenanzas_profesionales_artes.md)
 - **Fundamento de**: [**BOE-A-2026-15301**](./RD452_2026_correccion_errores_real_decreto_establece_ordenacion.md)
-- **En concordancia con**: [**BOE-A-2024-11613**](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md) (Título II)
-- **En concordancia con**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](./LO3_2022_ordenacion_e_integracion_formacion_profesional.md) (Título II)
-- **En concordancia con**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 52) desde *(Capítulo IV. Acceso y admisión., Art. 22)*
-- **En concordancia con**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 52) desde *(Capítulo IV. Acceso y admisión., Art. 22)*
-- **En concordancia con**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 52) desde *(Capítulo IV. Acceso y admisión., Art. 22)*
-- **En concordancia con**: [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](./RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md) desde *(Capítulo VI. Titulación y efectos de los títulos., Art. 29)*
-- **Cita a**: [**BOE-A-2026-15301**](./RD452_2026_correccion_errores_real_decreto_establece_ordenacion.md)
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Capítulo VI, Art. 52, Art. 53)
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Capítulo VI, Art. 52, Art. 53)
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Capítulo VI, Art. 52, Art. 53)
-- **Cita a**: [**BOE-A-2024-11613**](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md)
-- **Cita a**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](./LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
-- **Cita a**: [**BOE-A-2024-11613**](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md) (Art. 67, Art. 68)
-- **Cita a**: [**BOE-A-2024-11613**](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md) (Art. 1) desde *(Capítulo I)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 3) desde *(Capítulo II. Organización y estructura de las Enseñanzas Profesionales de Artes Plásticas y Diseño., Art. 5)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 3) desde *(Capítulo II. Organización y estructura de las Enseñanzas Profesionales de Artes Plásticas y Diseño., Art. 5)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 3) desde *(Capítulo II. Organización y estructura de las Enseñanzas Profesionales de Artes Plásticas y Diseño., Art. 5)*
-- **Cita a**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](../02_gestion_y_administracion_centros/L31_1995_prevencion_riesgos_laborales.md) (Art. 19) desde *(Capítulo III. Enseñanzas mínimas y establecimiento del currículo., Art. 17)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 6) desde *(Capítulo III. Enseñanzas mínimas y establecimiento del currículo., Art. 18)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 6) desde *(Capítulo III. Enseñanzas mínimas y establecimiento del currículo., Art. 18)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 6) desde *(Capítulo III. Enseñanzas mínimas y establecimiento del currículo., Art. 18)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 52, Art. 21) desde *(Capítulo IV. Acceso y admisión., Art. 19)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 52, Art. 21) desde *(Capítulo IV. Acceso y admisión., Art. 19)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 52, Art. 21) desde *(Capítulo IV. Acceso y admisión., Art. 19)*
-- **Cita a**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md) desde *(Capítulo V. Evaluación, calificación, promoción y permanencia., Art. 27)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo VII. Documentos básicos de evaluación y movilidad., Art. 33)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo VII. Documentos básicos de evaluación y movilidad., Art. 33)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo VII. Documentos básicos de evaluación y movilidad., Art. 33)*
-- **Cita a**: [**BOE-A-2024-11613**](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md) desde *(Capítulo IX. Orientación personal, académica y profesional., Art. 40)*
-- **Cita a**: [**BOE-A-2013-12632**](../07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md) desde *(Capítulo IX. Orientación personal, académica y profesional., D. Adicional primera. Medidas en materia de igualdad de oportunidades, no discriminación y accesibilidad universal.)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 96) desde *(Capítulo IX. Orientación personal, académica y profesional., D. Adicional quinta. Profesorado especialista.)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 96) desde *(Capítulo IX. Orientación personal, académica y profesional., D. Adicional quinta. Profesorado especialista.)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 96) desde *(Capítulo IX. Orientación personal, académica y profesional., D. Adicional quinta. Profesorado especialista.)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 111) desde *(Capítulo IX. Orientación personal, académica y profesional., D. Adicional novena. Centros que imparten Enseñanzas Profesionales de Artes Plásticas y Diseño.)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 111) desde *(Capítulo IX. Orientación personal, académica y profesional., D. Adicional novena. Centros que imparten Enseñanzas Profesionales de Artes Plásticas y Diseño.)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 111) desde *(Capítulo IX. Orientación personal, académica y profesional., D. Adicional novena. Centros que imparten Enseñanzas Profesionales de Artes Plásticas y Diseño.)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo IX. Orientación personal, académica y profesional., D. Transitoria primera. Aplicabilidad de la normativa vigente a la entrada en vigor de este real decreto.)*
-- **Cita a**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) desde *(Capítulo IX. Orientación personal, académica y profesional., D. Transitoria primera. Aplicabilidad de la normativa vigente a la entrada en vigor de este real decreto.)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo IX. Orientación personal, académica y profesional., D. Transitoria primera. Aplicabilidad de la normativa vigente a la entrada en vigor de este real decreto.)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo IX. Orientación personal, académica y profesional., D. Transitoria primera. Aplicabilidad de la normativa vigente a la entrada en vigor de este real decreto.)*
-- **Cita a**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) (Capítulo IV, D. Transitoria tercera) desde *(Capítulo IX. Orientación personal, académica y profesional., D. Transitoria segunda. Calendario de aplicación del régimen de acceso y admisión recogido en esta norma.)*
-- **Cita a**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) (Art. 31) desde *(Capítulo IX. Orientación personal, académica y profesional., D. Transitoria segunda. Calendario de aplicación del régimen de acceso y admisión recogido en esta norma.)*
-- **Cita a**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) (Art. 30) desde *(Capítulo IX. Orientación personal, académica y profesional., D. Transitoria segunda. Calendario de aplicación del régimen de acceso y admisión recogido en esta norma.)*
-- **Cita a**: `norm-es-c-1978` desde *(Capítulo IX. Orientación personal, académica y profesional., D. Final quinta. Entrada en vigor.)*
+- **Fundamentos derecho**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Articulos**: [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](../02_gestion_y_administracion_centros/L31_1995_prevencion_riesgos_laborales.md)
+- **Articulos**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- **Articulos**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2024-11613**](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md)
+- **Articulos**: [**BOE-A-2026-15301**](./RD452_2026_correccion_errores_real_decreto_establece_ordenacion.md)
+- **Articulos**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](./LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- **Articulos**: [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](./RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
+- **Articulos**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](./RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- **Articulos**: [**BOE-A-2007-10487**](../05_alumnado_y_servicios_escolares/RD596_2007_establece_ordenacion_general_ensenanzas_profesionales_artes.md)
+- **Articulos**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**BOE-A-2013-12632**](../07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](../02_gestion_y_administracion_centros/L31_1995_prevencion_riesgos_laborales.md)
+- [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**BOE-A-2024-11613**](./L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md)
+- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](./LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](./RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
+- [**BOE-A-2026-15301**](./RD452_2026_correccion_errores_real_decreto_establece_ordenacion.md)
+- [**RD659_2023 Ordenacion General de la Formacion Profesional**](./RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**BOE-A-2007-10487**](../05_alumnado_y_servicios_escolares/RD596_2007_establece_ordenacion_general_ensenanzas_profesionales_artes.md)
+- [**BOE-A-2013-12632**](../07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
+

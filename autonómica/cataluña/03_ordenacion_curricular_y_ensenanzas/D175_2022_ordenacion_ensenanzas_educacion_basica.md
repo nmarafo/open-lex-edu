@@ -23,18 +23,9 @@ tags:
 - currículo
 - LOMLOE
 - Educación Primaria y ESO
-relaciones:
-  desarrolla:
-  - norma_id: norm-es-lo2-2006
-    titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-    descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos
-      de la etapa
-fundamentos_derecho:
-- norma_id: norm-es-lo2-2006
-  titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-  descripcion: Marco orgánico estatal de las enseñanzas mínimas
+relaciones: {}
+fundamentos_derecho: []
 ---
-
 # Decreto 175/2022, de 27 de septiembre, de ordenación de las enseñanzas de la educación básica
 
 DISPOSICIONS GENERALS

@@ -30,17 +30,19 @@ fundamentos_derecho:
 - norma_id: norm-and-l9-2007-administracion-junta-andalucia-laja
 - norma_id: norm-and-d302-2010-ordenacion-funcion-publica-docente-seleccion-provision-andalucia
 - norma_id: norm-and-o-24-5-2011
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-1984-17387
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-rdl-5-2015
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 - norma_id: norm-es-rd-276-2007
 - norma_id: norm-es-2007-5478
+categoria: 08_personal_docente
+comunidad_autonoma: Andalucía
 ---
+
 # Orden de 10 de junio de 2020, por la que se regulan los procedimientos de provisión, con carácter provisional, de puestos de trabajo docentes, la movilidad por razón de violencia de género y víctimas de terrorismo, las bolsas de trabajo docentes, así como las bases aplicables al personal integrante de las mismas.
 
 ## Preámbulo
@@ -67,7 +69,7 @@ en dicho Estatuto, excepto el capítulo II del título III, salvo el artículo 2
 22.3, 24 y 84.
 Es por ello que la [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de diciembre, de Educación de Andalucía, en
 su artículo 13, establece cómo se ordena la función pública docente, de acuerdo con lo
-regulado en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, siendo el artículo 15
+regulado en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, siendo el artículo 15
 de esta misma ley el que determina la forma en la que se llevará a cabo la selección del
 personal funcionario para el ingreso en los distintos cuerpos docentes.
 De igual modo, el apartado 2 de la disposición adicional sexta de la Ley Orgánica
@@ -225,7 +227,7 @@ como las bases aplicables al personal funcionario docente interino.
 
 1. La presente orden será de aplicación al personal funcionario de carrera, en prácticas
 e interino o aspirante a interinidad de los cuerpos docentes a que se refiere la disposición
-adicional séptima de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, perteneciente
+adicional séptima de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, perteneciente
 al ámbito de gestión de la Consejería competente en materia de educación.
 2. Asimismo, será de aplicación al personal funcionario de carrera de los referidos
 cuerpos docentes dependiente de otras Administraciones educativas al que se haya
@@ -633,7 +635,7 @@ orden de preferencia establecido en el artículo 8.1.
 1. El personal que sea nombrado funcionario en prácticas, conforme el artículo 15
 de la [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de diciembre, de Educación de Andalucía y el apartado 1 de la
 
-#### Disposición adicional duodécima. de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo de Educación,
+#### Disposición adicional duodécima. de la Ley Orgánica 2/2006, de 3 de mayo de Educación,
 
 deberá solicitar, en la oportuna convocatoria de los procedimientos selectivos, puestos de
 trabajo, solo por la especialidad de ingreso o, en su caso, de acceso, en cualquier centro,
@@ -1401,7 +1403,7 @@ enseñanza secundaria, de profesores técnicos de formación profesional, de pro
 de escuelas oficiales de idiomas y de otros cuerpos para los que legalmente se exija,
 se requerirá estar en posesión del certificado de aptitud pedagógica, del título de
 especialización didáctica o del título oficial de máster que acredite la formación pedagógica
-y didáctica a que se refiere el artículo 100.2 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, o,
+y didáctica a que se refiere el artículo 100.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, o,
 en su defecto, tener experiencia docente durante dos cursos académicos completos,
 o 12 meses continuos o discontinuos, con anterioridad al 31 de agosto de 2009, en
 centros públicos o privados de enseñanza reglada debidamente autorizados, del nivel
@@ -10511,3 +10513,23 @@ Maestro en Educación Primaria, que incluya una mención en Audición y
 Lenguaje.
 - Maestro especialidad de Audición y Lenguaje (R.D. 1440/1991).
 00173482
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md)
+- [Decreto 302/2010, de 1 de junio, por el que se ordena la función pública docente y se r...](./D302_2010_ordenacion_funcion_publica_docente_seleccion_provision_andalucia.md)
+- [**O24_5_2011 Procedimientos Provision Puestos Trabajo Docentes Andalucia**](./O24_5_2011_procedimientos_provision_puestos_trabajo_docentes_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-1984-17387**](../../../estatal/01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- [**BOE-A-2007-5478**](../../../estatal/08_personal_docente/RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)

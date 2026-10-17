@@ -11,7 +11,7 @@ fecha_publicacion: '2022-03-31'
 organo_emisor: Departamento de Educación
 boletin: DOGC
 numero_boletin: '8638'
-estado: Vigente
+estado: Derogada
 redaccion: consolidada
 fuente_oficial: https://noticias.juridicas.com/base_datos/CCAA/723571-d-59-2022-de-29-mar-ca-cataluna-reestructuracion-del-departamento-de-educacion.html
 clasificacion:
@@ -22,8 +22,13 @@ tags:
 - departamento de educación
 - cataluña
 - administración educativa
+relaciones:
+  derogada_por:
+  - norma_id: norm-cat-d273-2025
+fundamentos_derecho:
+- norma_id: norm-es-2024-11613
+- norma_id: norm-cat-l12-2009
 ---
-
 ## Preámbulo
 
 Decreto 59/2022, de 29 de marzo, de reestructuración del Departamento de Educación.
@@ -276,7 +281,7 @@ Decreto 2/2005, de 11 de enero
 
 El Consejo de Educación de Cataluña es el órgano superior de consulta y de participación de los sectores afectados en la programación general de la enseñanza no universitaria dentro del ámbito de la Administración de la Generalitat. Lo preside el consejero o consejera titular del Departamento, que puede delegar la presidencia en una persona de las que componen el Consejo con prestigio reconocido en el mundo educativo, y ejerce las funciones que le atribuye la
 
-Ley 1/2024, de 3 de enero
+[Ley 1/2024](../../../estatal/03_ordenacion_curricular_y_ensenanzas/L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md), de 3 de enero
 
 , de composición del Consejo de Educación de Cataluña. El cargo de presidente o presidenta del Consejo de Educación de Cataluña, en el supuesto de delegación, está asimilado al rango orgánico de director o directora general, y su nombramiento y cese corresponde al Gobierno.
 
@@ -296,7 +301,7 @@ Vigencia: 21 marzo 2025
 
 El Consejo Superior de Evaluación del Sistema Educativo, como órgano de consulta y asesoramiento, tiene el objetivo hacer el análisis y la evaluación externa del sistema educativo de nivel no universitario en Cataluña, sin perjuicio de las funciones que la
 
-Ley 12/2009, del 10 de julio
+[Ley 12/2009](./L12_2009_educacion_cataluna.md), del 10 de julio
 
 , asigna a la Inspección de Educación. El Consejo Superior de Evaluación del Sistema Educativo lo preside el consejero o consejera de Educación o persona en quien delegue, que ejerce las funciones que le atribuye el
 
@@ -5361,3 +5366,12 @@ Cualquier otra función que le sea encomendada en relación con las anteriores.
 128.1 Correspobdirección General de Ordenación Currsiva depende la Subdirecció siguientes:
 
 >129 a) El Servicio de Currículum de IAorcionyaciónención del gIso para e aprendizaje en52rrespondnuida30 b) El Servicio de Currículum de SElos je tanAsoporte, en cPoiao aprendizaucativos las funciones sEateria de v> LE0000734332_20220722 Artículos 107, 108, 109 y 110 renumerados como artículos 104, 105, 106 y 107 y asimismo, artículos 104, 105 y 106 renumerados como artícilos 108, 109 y 110 por el artículo 3 del D 135/2022, 19 julio, de modificación del Decreto 59/2022, de 29 de marzo, de reestructuración del Departamento de Educación («D.O.G.C.» 21 julio). Vigencia: 22 julio 2022
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-2024-11613**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md)
+- [**L 12/2009**](./L12_2009_educacion_cataluna.md)
+

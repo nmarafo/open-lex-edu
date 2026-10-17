@@ -46,18 +46,6 @@ relaciones:
     - Art. 3
     - Art. 4
     - Art. 88
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 27
-    - Art. 3
-    - Art. 4
-    - Art. 88
-  - norma_id: norm-es-lo-3-2020
-    articulos_destino:
-    - Art. 27
-    - Art. 3
-    - Art. 4
-    - Art. 88
   - norma_id: norm-can-l-6-2014
   modifica:
   - norma_id: norm-can-l-6-2014
@@ -70,9 +58,6 @@ relaciones:
     articulos_destino:
     - Art. 1
   - norma_id: norm-es-2010-12201
-    articulos_destino:
-    - Art. 1
-  - norma_id: norm-es-lo-3-2020
     articulos_destino:
     - Art. 1
   cita:
@@ -124,18 +109,6 @@ relaciones:
     - Art. 4
     disposiciones_destino:
     - D. Transitoria única
-  - norma_id: norm-es-l-39-2015
-    articulos_destino:
-    - Art. 116
-    - Art. 29
-    - Art. 30
-    - Art. 31
-    - Art. 32
-  - norma_id: norm-can-d-276-1997
-    capitulo_destino: Capítulo VIII
-  - norma_id: norm-es-l-39-2015
-    articulos_destino:
-    - Art. 1
   fundamentado_en:
   - norma_id: norm-can-d-84-2024
     articulos_destino:
@@ -145,16 +118,9 @@ relaciones:
   - norma_id: norm-es-l-39-2015
     articulos_destino:
     - Art. 68
-  - norma_id: norm-es-l-39-2015
-    articulos_destino:
-    - Art. 122
-    - Art. 24
   - norma_id: norm-es-lo-3-2018
     articulos_destino:
     - Art. 30
-  - norma_id: norm-es-l-39-2015
-    articulos_destino:
-    - Art. 28
   - norma_id: norm-can-d-276-1997
   - norma_id: norm-can-l-6-2014
   - norma_id: norm-can-res-boc-2026-039-102
@@ -178,7 +144,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-can-d-84-2024
   - norma_id: norm-can-d-276-1997
@@ -194,13 +159,12 @@ fundamentos_derecho:
 - norma_id: norm-can-d-84-2024
 - norma_id: norm-can-l-6-2014
 - norma_id: norm-can-d-276-1997
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-can-o-2012-11-05-prestamo-libros
 - norma_id: norm-can-res-boc-2026-039-102
 - norma_id: norm-can-res-boc-2026-039-103
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
@@ -218,7 +182,7 @@ Quinto.- El sistema de préstamo o adquisición de libros de texto y materiales 
 Sexto.- En aplicación del principio de prudencia y siguiendo criterios de optimización de los recursos públicos, se concreta para el curso académico 2026/2027 la renovación completa de los libros de los cursos tercero de Educación Primaria, del primer curso de Educación Secundaria Obligatoria, de los cursos primero y segundo de Ciclos Formativos de Grado Básico y de los cursos primero y segundo de Formación Profesional Adaptada, de la dotación específica para el alumnado con necesidades específicas de apoyo educativo NEAE), pertenecientes a la modalidad "Gratuidad"; y el mantenimiento de los actuales materiales de todos los cursos del resto de niveles, pertenecientes a la modalidad "Ayudas".
 
 Séptimo.- Estos hechos determinan que proceda, para el curso escolar 2026/2027, la realización de una resolución que regule las instrucciones del procedimiento para la asignación de fondos a los centros docentes públicos para la adquisición y préstamo de libros de texto y materiales didácticos. FUNDAMENTOS DE DERECHO
-Primero.- La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+Primero.- La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 Segundo.- La [Ley 6/2014](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md), de 25 de julio, Canaria de Educación no Universitaria.
 Tercero.- El artículo 1 l.
 
@@ -226,12 +190,12 @@ Real Decreto 1721/2007, de 21 de diciembre, por el que se establece el régimen 
 Cuarto.- El artículo 2.1 de la [Orden de 5 de noviembre de 2012](../05_alumnado_y_servicios_escolares/O5_11_2012_sistema_prestamo_adquisicion_libros_texto_materiales_didacticos_canarias.md), por la que se regula el sistema de préstamo de libros de texto o adquisición de libros de texto y materiales didácticos al alumnado matriculado en educación básica en centros sostenidos con fondos públicos de la Comunidad Autónoma de Canarias, establece que la Dirección General competente aprobará, mediante resolución, la instrucción anual del procedimiento de gestión y concesión del disfrute del préstamo de libros de texto o materiales didácticos.
 Quinto.- El Anexo III, resumen de gastos por secciones, programas y capítulos, de la Ley 9/2025, de 23 de diciembre, de Presupuestos Generales de la Comunidad Autónoma de Canarias para 2026, establece la cuantía del uso gratuito de libros de texto, dentro del resumen de gastos por subconceptos.
 Sexto.- El Capítulo VIII del [Decreto 276/1997](../02_gestion_y_administracion_centros/D276_1997_regula_procedimiento_gestion_economica_centros_docentes.md), de 27 de noviembre, por el que se regula el procedimiento de gestión económica de los centros docentes públicos no universitarios dependientes de la Consejería de Educación, Cultura y Deportes, en relación a la justificación económica de los centros docentes públicos.
-Séptimo.- El artículo 18.2.B.a) del [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md), de 10 de junio, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes.
+Séptimo.- El artículo 18.2.B.a) del [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md), de 10 de junio, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes.
 Octavo.- La [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
 Noveno.- Los artículos 15 a 18 de la [Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md), de 1 de octubre, de Régimen Jurídico del Sector Público, en lo relativo al funcionamiento de los órganos colegiados de la Administración pública.
 Décimo.- Los artículos 2, 3 y 4 de la Ley 40/2003, de 18 de noviembre, de Protección a las Familias Numerosas. Undécimo.- La disposición transitoria única de la Ley 43/2015, de 9 de octubre, del Tercer Sector de Acción Social.
 
-En virtud de las competencias que tengo legalmente atribuidas en el artículo 18.2.B.a) del [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md), de 10 de junio, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, así como la disposición adicional única de la [Orden de 5 de noviembre de 2012](../05_alumnado_y_servicios_escolares/O5_11_2012_sistema_prestamo_adquisicion_libros_texto_materiales_didacticos_canarias.md), por la que se regula el sistema de préstamo de libros de texto o adquisición de libros de texto y materiales didácticos al alumnado matriculado en educación básica en centros sostenidos con fondos públicos de la Comunidad Autónoma de Canarias,
+En virtud de las competencias que tengo legalmente atribuidas en el artículo 18.2.B.a) del [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md), de 10 de junio, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, así como la disposición adicional única de la [Orden de 5 de noviembre de 2012](../05_alumnado_y_servicios_escolares/O5_11_2012_sistema_prestamo_adquisicion_libros_texto_materiales_didacticos_canarias.md), por la que se regula el sistema de préstamo de libros de texto o adquisición de libros de texto y materiales didácticos al alumnado matriculado en educación básica en centros sostenidos con fondos públicos de la Comunidad Autónoma de Canarias,
 RESUELVO:
 Primero.- Aprobar las instrucciones anuales para el curso escolar 2026/2027 del procedimiento de gestión y concesión del disfrute del préstamo de libros de texto o materiales didácticos:
 
@@ -389,7 +353,7 @@ Reclamación. Podrá presentarse reclamación de solicitudes denegadas o de aque
 
 La Comisión de Valoración del Servicio de Programas Educativos y Actividades Extraescolares propondrá la estimación de los recursos, si procede y comunicará la inadmisión, según las causas establecidas en el artículo 116 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, estimación y desestimación de los mismos. Se priorizará la notificación electrónica a las personas solicitantes en primer lugar, y llegarán al centro copias de las resoluciones de los recursos estimados que no han podido ser notificadas para que sean trasladadas por el centro a las familias y, posteriormente, se remitirán las resoluciones de los recursos desestimados. Las familias han de dejar constancia de su recepción en el centro educativo. Las familias del alumnado trasladado de centro, con ayuda denegada, podrán presentar recurso en el centro de destino si se encuentra vigente el plazo de recurso. 4.- Reasignaciones (Tercera certificación). A realizar en Pincel EKADE por los centros educativos. Si existiese disponibilidad presupuestaria, el Servicio de Programas Educativos y Actividades Extraescolares contemplará la adjudicación de alumnado que se traslade a un nuevo centro educativo, siempre y cuando dicho alumnado haya sido adjudicado en los listados primero o segundo en el centro de origen, hasta el 30 de octubre de 2026. A partir de esta fecha, serán las familias de ese alumnado quienes se hagan cargo de la adquisición de los libros de texto o material didáctico correspondiente. El Servicio comprobará que el alumnado que aparezca en la tercera certificación emitida es, efectivamente, alumnado reasignado. En caso de no confirmarse dicho dato, la solicitud será denegada automáticamente por emitirse fuera de plazo. La concesión de la ayuda se realizará siguiendo el orden de prelación propuesto por la Comisión de Valoración, y establecido en la instrucción séptima de este anexo, hasta agotar el crédito presupuestario consignado a esta finalidad. El calendario de fases y plazos para el curso escolar 2026/2027 será establecido en documentos posteriores que se harán llegar a los centros educativos y se publicarán en la página web de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes. En atención a lo expuesto en los artículos 29 a 32 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), los plazos indicados en los calendarios de procesos para cada una de las etapas educativas, que se aportarán posteriormente, obligan a las/os administradas/os y al personal al servicio de la Administración Educativa a su cumplimiento, siendo competencia de la Administración la ampliación de los mismos si las circunstancias lo aconsejan y con ello no se perjudican derechos de terceros. El acuerdo de ampliación deberá ser notificado a las/os interesadas/os. La Administración podrá determinar una ampliación cuando una incidencia técnica haya imposibilitado el funcionamiento ordinario del sistema o aplicación que corresponda. Tanto la petición de las/os interesadas/os como la decisión sobre la ampliación deberán producirse, en todo caso, antes del vencimiento del plazo de que se trate. En ningún caso podrá ser objeto de ampliación un plazo ya vencido.
 
-#### Sexta. Comprobación del cumplimiento de los requisitos en las distintas fases del proceso. La comprobación por la administración educativa del cumplimiento de los requisitos aportados por los/as interesados/as requiere la verificación de los datos que pueden obrar en poder de las administraciones públicas. Conforme a lo dispuesto en el artículo 28 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, se presume, salvo que el solicitante manifieste su oposición expresa o existiese imposibilidad material de obtener datos exigidos en el procedimiento, por no obrar en la administración actuante u otra administración, que las personas interesadas autorizan a la Dirección General de Administración de Centros, Escolarización y Servicios Complementarios al acceso a cuantas bases de datos sean necesarias para la comprobación de los datos indicados en la solicitud y de aquellos otros indispensables para el disfrute de la medida, a través de sus redes corporativas o mediante consulta a las plataformas de intermediación de datos u otros sistemas electrónicos habilitados al efecto. Por tanto, las unidades de responsables del alumnado solicitante que quieran participar del proceso han de seleccionar las opciones que se correspondan con la situación económica que deseen justificar:
+#### Sexta. Comprobación del cumplimiento de los requisitos en las distintas fases del proceso. La comprobación por la administración educativa del cumplimiento de los requisitos aportados por los/as interesados/as requiere la verificación de los datos que pueden obrar en poder de las administraciones públicas. Conforme a lo dispuesto en el artículo 28 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, se presume, salvo que el solicitante manifieste su oposición expresa o existiese imposibilidad material de obtener datos exigidos en el procedimiento, por no obrar en la administración actuante u otra administración, que las personas interesadas autorizan a la Dirección General de Administración de Centros, Escolarización y Servicios Complementarios al acceso a cuantas bases de datos sean necesarias para la comprobación de los datos indicados en la solicitud y de aquellos otros indispensables para el disfrute de la medida, a través de sus redes corporativas o mediante consulta a las plataformas de intermediación de datos u otros sistemas electrónicos habilitados al efecto. Por tanto, las unidades de responsables del alumnado solicitante que quieran participar del proceso han de seleccionar las opciones que se correspondan con la situación económica que deseen justificar:
 
 Situación de empleo activo. Podrán autorizar, o no, a la consulta intermediada de IRPF. Situación de desempleo. Los datos de SEPE serán intermediados y comprobados si no existe oposición de las personas responsables. Situación de prestación de una pensión por incapacidad. Los datos de INSS serán intermediados y comprobados si no existe oposición de las personas responsables. Situación de tramitación de protección internacional (tarjeta roja). Están obligados a presentar la Resolución de reconocimiento de los Servicios Sociales Municipales o documento justificativo de una ONG perteneciente al Tercer Sector de Acción Social, que indique que son usuarios; o un Certificado de ser beneficiario de una renta activa de inserción de SEPE. Situación económica crítica. Están obligados a presentar la Resolución de reconocimiento de los Servicios Sociales Municipales o documento justificativo de una ONG perteneciente al Tercer Sector de Acción Social, que indique que son usuarios. 6.1.- Documentación acreditativa de la Unidad de responsables del alumnado solicitante. 1.- Personas convivientes responsables de la alumna o alumno solicitante:
 Fotocopia del Libro de Familia físico o de los certificados digitales de nacimiento de las hijas e hijos pertenecientes a la misma unidad de responsables para los nacimientos posteriores al 30 de abril de 2021, a fecha de presentación de la solicitud, para la grabación por el centro educativo (si no se encuentra en el expediente).
@@ -526,7 +490,7 @@ Las facturas o documentos acreditativos de los importes utilizados deberán perm
 
 Han de registrar los apuntes contables de los ingresos recibidos y los gastos realizados durante el proceso del curso, informar de la justificación ante el Claustro, y aprobarla ante el Consejo Escolar, como parte de las Cuentas Justificativas del segundo semestre. Asimismo, los centros públicos deberán justificar el gasto conforme establece el Capítulo VIII del [Decreto 276/1997](../02_gestion_y_administracion_centros/D276_1997_regula_procedimiento_gestion_economica_centros_docentes.md), de 27 de noviembre, por el que se regula el procedimiento de gestión económica de los centros docentes públicos no universitarios dependientes de la Consejería de Educación, Cultura y Deportes, en relación a la justificación económica de los centros docentes públicos. Los centros públicos han de realizar la justificación económica en el aplicativo SIGECO. El centro no estará autorizado, bajo ningún concepto, a realizar un gasto superior a las cuantías de Adjudicación de cada resolución. La totalidad de la cuantía de las adjudicaciones nominales por modalidad del curso 2026/2027 se podrá comprobar en el aplicativo WebGesALT. Las facturas o documentos acreditativos de los importes utilizados deberán permanecer bajo la custodia y responsabilidad del centro docente, pudiendo la Administración Educativa requerir su presentación en cualquier momento. En las mismas se incluirá una anotación en la que se exprese que han sido utilizadas para esta finalidad. No procederá el reintegro de los posibles remanentes existentes a 31 de diciembre de 2026 c uando el centro educativo haya tramitado solicitudes de ayudas de préstamo de libros y/o material didáctico, independientemente de sus posteriores adjudicaciones o denegaciones . Los mismos se tendrán en cuenta para las asignaciones de fondos a realizar en el siguiente curso escolar. Los centros que hubiesen recibido dotación económica han de crear una partida correspondiente a Préstamo de Ayudas de libros de texto y materiales didácticos por cada etapa educativa en la que su centro participe. Dichas partidas deben denominarse, «UGLT 1º a 3º P R I M A R I A + E E P » y « U G L T 1 º E S O - T V A - C F G B - PFPA»; y deben estar asignadas a la Dirección General de Administración de Centros, Escolarización y Servicios Complementarios, en el aplicativo de sistema integral de gestión económica (SIGECO). Los centros que hubiesen recibido dotación económica han de crear una partida correspondiente a Préstamo de Ayudas de libros de texto y materiales didácticos por cada etapa educativa en la que su centro participe. Dichas partidas deben denominarse «UGLT INFANTIL», «UGLT 4º a 6º PRIMARIA» y «UGLT 2º a 4º ESO-DC»; y deben estar asignadas a la Dirección General de Administración de Centros, Escolarización y Servicios Complementarios, en el aplicativo de sistema integral de gestión económica (SIGECO).
 
-#### Quinta. Datos de carácter personal De conformidad con la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, que recoge lo establecido en el artículo 30.1 del Reglamento (UE) 2016/679 del parlamento europeo y del Consejo, de 27 de abril de 2016. E ste procedimiento será incluido en la Resolución 177//2022, de 9 de febrero en la actividad de tratamiento "Gestión del Sistema de préstamo de libros de texto o adquisición de libros de texto y materiales didácticos al alumnado matriculado en Educación Básica en Centros sostenidos con fondos públicos". Responsable del tratamiento: Dirección General de Administración de Centros, Escolarización y Servicios Complementarios de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes. Finalidad del tratamiento: Gestión del sistema de préstamo de los libros de texto o adquisición de libros de texto y materiales didácticos en los niveles de la enseñanza básica, de los apoyos a las familias de nuestro alumnado escolarizado en los centros docentes públicos no universitarios, participantes en la acción de "Uso Gratuito de Libros de Texto". Derechos de las personas interesadas: De acuerdo con el Reglamento General de Protección de Datos, podrá ejercer los derechos de acceso, rectificación, supresión, limitación del tratamiento, oposición y a no ser objeto de decisiones individualizadas basadas únicamente en el tratamiento automatizado ante el Responsable del Tratamiento. Información adicional: Puede consultar la información adicional y detallada en:
+#### Quinta. Datos de carácter personal De conformidad con la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, que recoge lo establecido en el artículo 30.1 del Reglamento (UE) 2016/679 del parlamento europeo y del Consejo, de 27 de abril de 2016. E ste procedimiento será incluido en la Resolución 177//2022, de 9 de febrero en la actividad de tratamiento "Gestión del Sistema de préstamo de libros de texto o adquisición de libros de texto y materiales didácticos al alumnado matriculado en Educación Básica en Centros sostenidos con fondos públicos". Responsable del tratamiento: Dirección General de Administración de Centros, Escolarización y Servicios Complementarios de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes. Finalidad del tratamiento: Gestión del sistema de préstamo de los libros de texto o adquisición de libros de texto y materiales didácticos en los niveles de la enseñanza básica, de los apoyos a las familias de nuestro alumnado escolarizado en los centros docentes públicos no universitarios, participantes en la acción de "Uso Gratuito de Libros de Texto". Derechos de las personas interesadas: De acuerdo con el Reglamento General de Protección de Datos, podrá ejercer los derechos de acceso, rectificación, supresión, limitación del tratamiento, oposición y a no ser objeto de decisiones individualizadas basadas únicamente en el tratamiento automatizado ante el Responsable del Tratamiento. Información adicional: Puede consultar la información adicional y detallada en:
 
 En la dirección -000grYFMvXBbPGgnNM5zVSvpg==
 
@@ -608,54 +572,53 @@ Que con fecha________________ ha recibido notificación de la Resolución de con
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**D276_1997 Gestion Economica de Centros Docentes Publicos**](../02_gestion_y_administracion_centros/D276_1997_regula_procedimiento_gestion_economica_centros_docentes.md)
-- **Fundamentado en**: [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**Resolucion BOC 102**](../05_alumnado_y_servicios_escolares/R13_2_2026_convoca_procedimiento_admision_alumnado_ciclos_formativos.md)
-- **Fundamentado en**: [**Resolucion BOC 103**](../05_alumnado_y_servicios_escolares/R13_2_2026_dictan_instrucciones_proceso_admision_alumnado_ciclos.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **D276_1997 Gestion Economica de Centros Docentes Publicos**
+- **Fundamentado en**: **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **Resolucion BOC 102**
+- **Fundamentado en**: **Resolucion BOC 103**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamentado en**: **L40_2015 Regimen Juridico del Sector Publico**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **LO3_2018 Proteccion de Datos Personales (LOPDGDD)**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- [**D276_1997 Gestion Economica de Centros Docentes Publicos**](../02_gestion_y_administracion_centros/D276_1997_regula_procedimiento_gestion_economica_centros_docentes.md)
-- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
-- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- [**Resolucion BOC 102**](../05_alumnado_y_servicios_escolares/R13_2_2026_convoca_procedimiento_admision_alumnado_ciclos_formativos.md)
-- [**Resolucion BOC 103**](../05_alumnado_y_servicios_escolares/R13_2_2026_dictan_instrucciones_proceso_admision_alumnado_ciclos.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **LO2_2006 Ley Organica de Educacion**
+- **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **D276_1997 Gestion Economica de Centros Docentes Publicos**
+- **L39_2015 Procedimiento Administrativo Comun**
+- **L40_2015 Regimen Juridico del Sector Publico**
+- **LO3_2018 Proteccion de Datos Personales (LOPDGDD)**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
+- **Resolucion BOC 102**
+- **Resolucion BOC 103**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 27, Art. 3, Art. 4, Art. 88)
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 27, Art. 3, Art. 4, Art. 88)
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 27, Art. 3, Art. 4, Art. 88)
-- **Desarrolla**: `norm-es-c-1978` (Art. 27, Art. 3, Art. 4, Art. 88)
-- **Desarrolla**: `norm-es-lo-3-2020` (Art. 27, Art. 3, Art. 4, Art. 88)
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Desarrolla**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Modifica**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md) (Art. 1)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 1)
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 1)
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 1)
-- **Modifica**: `norm-es-lo-3-2020` (Art. 1)
-- **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 18, D. Adicional única)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 68)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 122, Art. 24)
-- **Fundamentado en**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md) (Art. 30)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 28)
+- **Modifica**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Cita**: [**D276_1997 Gestion Economica de Centros Docentes Publicos**](../02_gestion_y_administracion_centros/D276_1997_regula_procedimiento_gestion_economica_centros_docentes.md)
+- **Cita**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Cita**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Fundamentado en**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
 - **Fundamentado en**: [**D276_1997 Gestion Economica de Centros Docentes Publicos**](../02_gestion_y_administracion_centros/D276_1997_regula_procedimiento_gestion_economica_centros_docentes.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - **Fundamentado en**: [**Resolucion BOC 102**](../05_alumnado_y_servicios_escolares/R13_2_2026_convoca_procedimiento_admision_alumnado_ciclos_formativos.md)
@@ -664,13 +627,32 @@ Que con fecha________________ ha recibido notificación de la Resolución de con
 - **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **En concordancia con**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 28)
-- **En concordancia con**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Art. 15, Art. 16, Art. 17, Art. 18)
-- **En concordancia con**: [**D276_1997 Gestion Economica de Centros Docentes Publicos**](../02_gestion_y_administracion_centros/D276_1997_regula_procedimiento_gestion_economica_centros_docentes.md) (Capítulo VIII)
-- **Cita a**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Capítulo VIII, Art. 2, Art. 18, Art. 15, Art. 16, Art. 17, Art. 3, Art. 4, D. Transitoria única)
-- **Cita a**: [**D276_1997 Gestion Economica de Centros Docentes Publicos**](../02_gestion_y_administracion_centros/D276_1997_regula_procedimiento_gestion_economica_centros_docentes.md) (Capítulo VIII, Art. 2, Art. 18, Art. 15, Art. 16, Art. 17, Art. 3, Art. 4, D. Transitoria única)
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Capítulo VIII, Art. 2, Art. 18, Art. 15, Art. 16, Art. 17, Art. 3, Art. 4, D. Transitoria única)
-- **Cita a**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) (Capítulo VIII, Art. 2, Art. 18, Art. 15, Art. 16, Art. 17, Art. 3, Art. 4, D. Transitoria única)
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 116, Art. 29, Art. 30, Art. 31, Art. 32)
-- **Cita a**: [**D276_1997 Gestion Economica de Centros Docentes Publicos**](../02_gestion_y_administracion_centros/D276_1997_regula_procedimiento_gestion_economica_centros_docentes.md) (Capítulo VIII)
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 1)
+- **Concordancia**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Concordancia**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Concordancia**: [**D276_1997 Gestion Economica de Centros Docentes Publicos**](../02_gestion_y_administracion_centros/D276_1997_regula_procedimiento_gestion_economica_centros_docentes.md)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Articulos**: [**D276_1997 Gestion Economica de Centros Docentes Publicos**](../02_gestion_y_administracion_centros/D276_1997_regula_procedimiento_gestion_economica_centros_docentes.md)
+- **Articulos**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Articulos**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Articulos**: [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- **Articulos**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**Resolucion BOC 102**](../05_alumnado_y_servicios_escolares/R13_2_2026_convoca_procedimiento_admision_alumnado_ciclos_formativos.md)
+- **Articulos**: [**Resolucion BOC 103**](../05_alumnado_y_servicios_escolares/R13_2_2026_dictan_instrucciones_proceso_admision_alumnado_ciclos.md)
+
+### Fundamentos de Derecho
+- [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**D276_1997 Gestion Economica de Centros Docentes Publicos**](../02_gestion_y_administracion_centros/D276_1997_regula_procedimiento_gestion_economica_centros_docentes.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**O5_11_2012 Sistema Prestamo Libros Texto y Material Didactico Canarias**](../05_alumnado_y_servicios_escolares/O5_11_2012_sistema_prestamo_adquisicion_libros_texto_materiales_didacticos_canarias.md)
+- [**Resolucion BOC 102**](../05_alumnado_y_servicios_escolares/R13_2_2026_convoca_procedimiento_admision_alumnado_ciclos_formativos.md)
+- [**Resolucion BOC 103**](../05_alumnado_y_servicios_escolares/R13_2_2026_dictan_instrucciones_proceso_admision_alumnado_ciclos.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

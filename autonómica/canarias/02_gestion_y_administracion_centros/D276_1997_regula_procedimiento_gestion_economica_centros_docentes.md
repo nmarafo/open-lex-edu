@@ -44,8 +44,6 @@ relaciones:
   - norma_id: norm-can-res-099
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
-  articulos:
-  - norma_id: '63'
 fundamentos_derecho:
 - norma_id: norm-es-lo-8-1985
 ---
@@ -53,20 +51,6 @@ fundamentos_derecho:
 
 ## Preámbulo
 
-• Accesibilidad
-• Mapa web
-• Contacto
-• Versión texto
-• Inicio
-• Archivo
-• Búsqueda Estás en:
-• Inicio
-• Archivo
-• Año 1997
-• 1997/162. Miércoles 17 de Diciembre de 1997
-• 1727 <p>Menú de búsqueda y navegación</p>
-• Anterior
-• Siguiente 1997 - 1727
 
 Deportes 1727 - DECRETO 276/1997, de 27 de noviembre, por el que se regula el procedimiento de gestión económica de los centros docentes públicos no universitarios dependientes de la Consejería de Educación, Cultura y Deportes. [image] Descargar en formato pdf Con la entrada en vigor de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, y normas que la desarrollan, se promulgó el Decreto territorial 21/1987, de 13 de marzo, por el que se regula el procedimiento de gestión económica de los centros docentes públicos de niveles no universitarios y residencias escolares dependientes de la Comunidad Autónoma de Canarias, estableciendo un sistema que ha permitido una mayor autonomía y racionalización de la gestión, garantizando el necesario control y registro de las actuaciones derivadas de su actividad económica. La Ley 3/1989, de 24 de febrero, de Presupuestos Generales de la Comunidad Autónoma de Canarias para 1989, legislaba en su
 
@@ -283,20 +267,23 @@ en los programas centralizados de inversiones, con cargo al presupuesto anual o 
 operaciones de gestión de la cuenta del centro con su entidad bancaria, elaboración de alimentos para consumo de alumnos y personal al servicio del centro, y otros de carácter análogo.
 
 11. Reuniones y conferencias. Gastos de organización y celebración de reuniones, conferencias, grupos de trabajo, seminarios y reuniones análogas. © Gobierno de Canarias
-• Aviso Legal
-• Sugerencias y Reclamaciones
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
+### Relaciones Directas
 - **Desarrolla**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
 - **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Desarrolla**: [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamento de**: [**O25_2_2003 Regulacion de Comedores Escolares**](../05_alumnado_y_servicios_escolares/O25_2_2003_regula_organizacion_funcionamiento_comedores_escolares_centros.md)
+- **Fundamento de**: [**O25_2_2003 Organizacion y Funcionamiento de Comedores Escolares en Canarias**](../05_alumnado_y_servicios_escolares/O25_2_2003_regula_organizacion_funcionamiento_comedores_escolares_centros.md)
 - **Fundamento de**: [**Resolucion BOC 97**](../04_organizacion_escolar_y_funcionamiento/R11_4_2025_escolarizacion_servicios_complementarios_aprueba_instruccion_ayudas.md)
 - **Fundamento de**: [**Resolucion BOC 99**](../04_organizacion_escolar_y_funcionamiento/R25_3_2026_aprueba_instruccion_ayudas_prestamo_libros_texto.md)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+
+### Fundamentos de Derecho
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+

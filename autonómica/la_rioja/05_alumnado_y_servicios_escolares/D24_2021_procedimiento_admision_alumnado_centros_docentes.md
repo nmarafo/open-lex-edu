@@ -29,10 +29,12 @@ tags:
 relaciones:
   desarrolla:
   - norma_id: norm-es-lo-2-2006
-  fundamentado_en:
-  - norma_id: norm-es-constitucion-1978
+fundamentos_derecho:
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-l-40-2015
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-8-1985
 ---
-
 ## Preámbulo
 
 Decreto 24/2021, de 30 de marzo, por el que se regula el procedimiento de admisión del alumnado en los centros docentes que imparten enseñanzas de segundo ciclo de educación infantil, educación primaria, educación secundaria obligatoria y bachillerato en la Comunidad Autónoma de La Rioja.
@@ -45,7 +47,7 @@ El artículo 27.5 de la Constitución Española asigna a los poderes públicos l
 
 Por su parte, el artículo 10.1 de la Ley Orgánica 3/1982, de 9 de junio , por la que se aprueba el Estatuto de Autonomía de La Rioja, en la redacción dada por la Ley Orgánica 2/1999, de 7 de enero , atribuye a la Comunidad Autónoma de La Rioja la competencia de desarrollo legislativo y ejecución de la enseñanza en toda su extensión, niveles y grados, modalidades y especialidades, de acuerdo con lo dispuesto en el artículo 27 de la Constitución y leyes orgánicas que la desarrollan, sin perjuicio de las facultades que atribuye al Estado el número 30 del apartado 1º del artículo 149 y de la Alta Inspección de Educación para su cumplimiento y garantía.
 
-La Ley Orgánica 3/2020, de 29 de diciembre , por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación , ( LOMLOE ), asigna a las administraciones educativas la responsabilidad de regular la admisión de los alumnos y alumnas en centros públicos y privados concertados de tal forma que garantice el derecho a la educación, el acceso en condiciones de igualdad y la libertad de elección de centro por padres, madres o tutores legales.
+La Ley Orgánica 3/2020, de 29 de diciembre , por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación , ( LOMLOE ), asigna a las administraciones educativas la responsabilidad de regular la admisión de los alumnos y alumnas en centros públicos y privados concertados de tal forma que garantice el derecho a la educación, el acceso en condiciones de igualdad y la libertad de elección de centro por padres, madres o tutores legales.
 
 El artículo 84 de la citada Ley Orgánica de Educación establece las condiciones básicas de los procedimientos de admisión del alumnado, fijando los criterios de admisión en el supuesto de que no existan en los centros plazas suficientes para atender todas las solicitudes de ingreso.
 
@@ -409,7 +411,7 @@ A los efectos de valorar este criterio de admisión, el concepto de unidad famil
 
 Según lo establecido en el
 
-artículo 84.10 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 84.10 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , la información de carácter tributario que se precise para la acreditación de las rentas anuales de la unidad familiar, será suministrada directamente por la Agencia Estatal de Administración Tributaria a la Consejería competente en materia de educación, por medios informáticos o telemáticos en el marco de colaboración entre ambas, en los términos y con los requisitos a que se refiere la
 
@@ -461,7 +463,7 @@ En ningún caso se podrá reconocer como familia monoparental la unidad familiar
 
 La Consejería competente en materia de educación fijará el plazo en el que las familias o los alumnos mayores de edad, podrán formalizar y presentar sus solicitudes de admisión preferentemente por vía telemática o, en su caso, en el centro en que deseen escolarizar a sus hijos e hijas, o en cualquiera de los registros previstos en el
 
-artículo 16.4 de la Ley 39/2015, de 1 de octubre, de procedimiento administrativo común de las Administraciones Públicas
+artículo 16.4 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, de procedimiento administrativo común de las Administraciones Públicas
 
 .
 
@@ -615,7 +617,7 @@ Para el cumplimiento de sus funciones, la Oficina de Escolarización Permanente 
 
 El régimen jurídico correspondiente a la Oficina de Escolarización permanente será el establecido para los órganos colegiados en la
 
-Ley 40/2015, de 1 de octubre, de régimen jurídico del sector público
+[Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md), de 1 de octubre, de régimen jurídico del sector público
 
 .
 
@@ -637,7 +639,7 @@ Las responsabilidades en que se pudiera incurrir, como consecuencia de la infrac
 
 La infracción de tales normas en los centros docentes privados concertados podrá dar lugar a las sanciones previstas en el
 
-artículo 62 de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación
+artículo 62 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación
 
 .
 
@@ -666,3 +668,17 @@ Disposición final primera Desarrollo y ejecución Se autoriza al titular de la 
 Disposición final segunda Entrada en vigor El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial de La Rioja.
 
 ANEXO  I Baremación Baremo de criterios prioritarios de admisión Puntos a)   Existencia de hermano/a matriculado en el centro solicitado: 5 puntos por hermano/a hasta un máximo de 10 b)   Progenitores, tutores legales o quienes ejerzan la guarda del menor que trabajen en el centro solicitado: 2 c)   Proximidad del domicilio al centro solicitado: - zona de influencia correspondiente - zona limítrofe a la zona de influencia 5 2 d)   Proximidad del lugar de trabajo de alguno de los progenitores, tutores legales o quienes ejerzan la guarda del menor para zonas distintas de las del domicilio: - centros solicitados en la misma zona de influencia que la del domicilio del lugar de trabajo alegado - centros solicitados en zonas limítrofes 5 2 e)   Renta anual per cápita de la unidad familiar: - inferior o igual a un tercio del salario mínimo interprofesional (SMI) - por encima de un tercio y hasta dos tercios del salario mínimo interprofesional (SMI) - por encima de dos tercios y hasta el valor del salario mínimo interprofesional (SMI) 5 3 2 f)   Condición legal de familia numerosa: - General - Especial 2 3 g)   Parto múltiple - Doble - Más de doble 2 3 h)   Familia monoparental 2 i)   Acogimiento familiar del alumnado 2 j)   Concurrencia de discapacidad igual o superior al 33% en el alumnado o en alguno de sus progenitores o hermanos/as, hasta un máximo de 10 puntos: - en el alumno/a - en progenitores - en hermanos/as 4 2 1 k)   Víctima de violencia de género o terrorismo 3 l)   Expediente  académico  del  alumnado,  en  caso  de  optar  a  enseñanzas  de bachillerato: para primer curso, media aritmética de las calificaciones de 3.º ESO para segundo curso, media aritmética de las calificaciones de 4.º ESO Nota  (0  a  10)  con  un decimal
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+

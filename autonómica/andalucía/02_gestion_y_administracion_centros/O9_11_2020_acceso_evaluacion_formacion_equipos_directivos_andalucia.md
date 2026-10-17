@@ -41,14 +41,17 @@ fundamentos_derecho:
 - norma_id: norm-and-l9-2007-administracion-junta-andalucia-laja
 - norma_id: norm-and-d-152-2020
 - norma_id: norm-and-d93-2013-regulacion-formacion-profesorado-sistema-andaluz-andalucia
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2016-3229
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+categoria: 02_gestion_y_administracion_centros
+fecha_promulgacion: '2020-11-19'
+comunidad_autonoma: Andalucía
 ---
+
 # Orden de 9 de noviembre de 2020, por la que se desarrolla el procedimiento de acceso a la función directiva y la evaluación, formación y reconocimiento de los directores, las directoras y los equipos directivos de los centros docentes públicos no universitarios de los que es titular la Junta de Andalucía.
 
 ## Preámbulo
@@ -186,9 +189,9 @@ formación sobre el desarrollo de la función directiva, así como de los corres
 cursos de actualización de competencias directivas, en su caso, según lo establecido en 
 el Real Decreto 894/2014, de 17 de octubre, por el que se desarrollan las características 
 del curso de formación sobre el desarrollo de la función directiva establecido en el 
-artículo 134.1 c) de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, así como de los 
+artículo 134.1 c) de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, así como de los 
 correspondientes cursos de actualización de competencias directivas. De conformidad 
-con lo establecido en la disposición adicional segunda de la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de 
+con lo establecido en la disposición adicional segunda de la Ley Orgánica 8/2013, de 9 de 
 diciembre, las habilitaciones y acreditaciones de directores de centros públicos expedidas 
 con anterioridad a la entrada en vigor de dicha ley orgánica se considerarán equivalentes 
 a dicha certificación.
@@ -267,7 +270,7 @@ los artículos 9, 11 y 12.
 #### Artículo 9. Composición de la Comisión de Selección.
 1. La Comisión de Selección en la que se integrarán representantes de la Administración 
 educativa y representantes del centro docente según la proporcionalidad establecida en 
-el artículo 135.2 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, estará compuesta por un total 
+el artículo 135.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, estará compuesta por un total 
 de cinco miembros, con la siguiente distribución:
 a) Representantes de la Administración educativa:
 1.º Un inspector o una inspectora de educación del equipo de inspección de zona que, 
@@ -284,7 +287,7 @@ correspondiente suplente.
 2.º Un miembro del Consejo Escolar elegido por y entre los miembros del mismo que 
 no pertenezca al Claustro de Profesorado, en sesión convocada al efecto, en la que se 
 elegirá, asimismo, al correspondiente suplente. A tenor de lo establecido en el artículo 
-126.5 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, el alumnado de los dos primeros cursos 
+126.5 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, el alumnado de los dos primeros cursos 
 de la Educación Secundaria Obligatoria que forme parte del Consejo Escolar del centro 
 no podrá participar en la selección o el cese del director o de la directora.
 2. Los miembros de la Comisión de Selección estarán sujetos a las causas de 
@@ -687,7 +690,7 @@ Profesorado, se favorecerá la formación para el ejercicio de la función direc
 de las actuaciones recogidas en este capítulo.
 2. La formación de la dirección contemplará tanto su formación inicial, por medio de 
 los cursos de acreditación y actualización de las competencias directivas establecidos 
-en el artículo 134.1.c) de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, y su desarrollo legal, 
+en el artículo 134.1.c) de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, y su desarrollo legal, 
 como la formación permanente para los miembros de los equipos directivos durante el 
 ejercicio de sus mandatos. A tenor de lo dispuesto en el artículo 4 del [Decreto 152/2020](./D152_2020_acceso_funcion_directiva_equipos_directivos_centros_docentes_andalucia.md), 
 de 15 de septiembre, la Dirección General con competencias en materia de formación 
@@ -801,7 +804,22 @@ Consejero de Educación y Deporte
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)**](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
-- **Desarrolla**: [**LO2_2006 Ley Orgánica de Educación**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 
+### Fundamentos de Derecho
+- [Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía.](../01_marco_normativo_general_y_organico/L12_2007_promocion_igualdad_genero_andalucia.md)
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md)
+- [**D152_2020 Acceso Funcion Directiva Equipos Directivos Centros Docentes Andalucia**](./D152_2020_acceso_funcion_directiva_equipos_directivos_centros_docentes_andalucia.md)
+- [Decreto 93/2013, de 27 de agosto, por el que se regula la formación inicial y permanent...](../08_personal_docente/D93_2013_regulacion_formacion_profesorado_sistema_andaluz_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

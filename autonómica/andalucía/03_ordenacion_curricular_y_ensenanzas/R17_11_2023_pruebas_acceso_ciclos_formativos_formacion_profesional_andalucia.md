@@ -1,5 +1,5 @@
 ---
-id: norm-and-r17-11-2023-pruebas-acceso-ciclos-formativos-formacion-profesional-andalucia
+id: norm-and-r-17-11-2023
 titulo: Resolución de 17 de noviembre de 2023, de la Dirección General de Formación
   Profesional, por la que se convocan las pruebas de acceso a los Ciclos Formativos
   de Grado Medio y Grado Superior de Formación Profesional en el curso escolar 2023/2024.
@@ -12,7 +12,7 @@ fecha_disposicion: '2023-11-17'
 fecha_publicacion: '2023-11-23'
 boletin: BOJA
 numero_boletin: '225'
-estado: Vigente
+estado: Derogada
 redaccion: original
 fuente_oficial: http://www.juntadeandalucia.es/boja/2023/225/15
 fuente_pdf_oficial: http://www.juntadeandalucia.es/boja/2023/225/BOJA23-225-00009-17948-01_00292971.pdf
@@ -22,14 +22,17 @@ clasificacion:
 fundamentos_derecho:
 - norma_id: norm-and-l17-2007
 - norma_id: norm-and-o-21-2-2017
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-can-res-134
-- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-3-2022
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+relaciones: {}
+categoria: 03_ordenacion_curricular_y_ensenanzas
+fecha_promulgacion: '2023-11-23'
+comunidad_autonoma: Andalucía
 ---
+
 # Resolución de 17 de noviembre de 2023, de la Dirección General de Formación Profesional, por la que se convocan las pruebas de acceso a los Ciclos Formativos de Grado Medio y Grado Superior de Formación Profesional en el curso escolar 2023/2024.
 
 ## Preámbulo
@@ -40,11 +43,11 @@ Resolución de 17 de noviembre de 2023, de la Dirección General de Formación
 Profesional, por la que se convocan las pruebas de acceso a los Ciclos 
 Formativos de Grado Medio y Grado Superior de Formación Profesional en el 
 curso escolar 2023/2024.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, establece en su artículo 41 las 
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece en su artículo 41 las 
 condiciones de acceso y admisión a las enseñanzas de formación profesional. Entre las 
 condiciones de acceso a los ciclos formativos de grado medio y de grado superior, una 
 de las establecidas es haber superado una prueba de acceso.
-La [Ley Orgánica 3/2022](../../canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 31 de marzo, de ordenación e integración de la Formación 
+La [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo, de ordenación e integración de la Formación 
 Profesional establece en su artículo 46 el acceso a los ciclos de grado medio y superior 
 y la obligación de las administraciones educativas de convocar anualmente pruebas 
 de acceso a todos los ciclos formativos que se oferten para aquellas personas que no 
@@ -710,3 +713,16 @@ C/ Canal, s/n
 Sevilla
 Superior
 C
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [**O21_2_2017 Pruebas Acceso Ciclos Formativos FP Andalucia**](./O21_2_2017_pruebas_acceso_ciclos_formativos_fp_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

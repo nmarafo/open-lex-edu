@@ -23,15 +23,9 @@ tags:
 - medidas-correctoras
 - derechos-deberes
 - Castilla-La Mancha
-relaciones:
-  fundamentado_en:
-  - norma_id: norm-est-lo-2-2006
-    tipo: Ley Orgánica
-    numero: 2/2006
-    titulo: Ley Orgánica 2/2006, de 3 de mayo, de Educación
-  desarrolla: []
+relaciones: {}
+fundamentos_derecho: []
 ---
-
 # Decreto 3/2008, de 8 de enero, de la convivencia escolar en Castilla-La Mancha
 
 ## Preámbulo

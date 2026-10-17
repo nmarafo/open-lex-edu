@@ -24,18 +24,17 @@ tags:
 - currículo
 - LOMLOE
 - Educación Secundaria Obligatoria
-relaciones:
-  desarrolla:
-  - norma_id: norm-es-lo2-2006
-    titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-    descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos
-      de la etapa
+relaciones: {}
 fundamentos_derecho:
-- norma_id: norm-es-lo2-2006
-  titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-  descripcion: Marco orgánico estatal de las enseñanzas mínimas
+- norma_id: norm-es-2021-18812
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-1-2004
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-es-rd-217-2022
+- norma_id: norm-ara-d73-2011
 ---
-
 # Orden ECD/1172/2022, de 2 de agosto, por la que se aprueban el currículo y las características de la evaluación de la Educación Secundaria Obligatoria y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón
 
 Orden ECD/1172/2022, de 2 de agosto, por la que se aprueban el currículo y las características de la
@@ -49,18 +48,18 @@ enseñanza en toda su extensión, niveles y grados, modalidades y especialidades
 ordenación del sector de la enseñanza y de la actividad docente y educativa, su programación, inspección y
 evaluación, de acuerdo con lo dispuesto en el artículo 27 de la Constitución y leyes orgánicas que lo
 desarrollen.
-La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de
+La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de
 mayo, de Educación, aborda una renovación del sistema educativo. Se introducen en la anterior redacción de
 la norma importantes cambios, muchos de ellos derivados, tal y como indica la propia ley en su exposición de
 motivos, de la conveniencia de revisar las medidas previstas en el texto original con objeto de adaptar el
 sistema educativo a los retos y desafíos del siglo XXI de acuerdo con los objetivos fijados por la Unión Europea
-y por la UNESCO para la década 2020-2030. El título preliminar del nuevo texto de la Ley Orgánica 2/2006, de
+y por la UNESCO para la década 2020-2030. El título preliminar del nuevo texto de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de
 3 de mayo, de Educación, incluye, entre los principios y fines de la educación, el cumplimiento efectivo de los
 derechos de la infancia según lo establecido en la Convención sobre los Derechos del Niño de Naciones Unidas,
 la inclusión educativa y la aplicación de los principios del Diseño Universal para el Aprendizaje. En el marco
 general de esta renovación la nueva redacción de la norma modifica, en concreto, la ordenación de la
 Educación Secundaria Obligatoria.
-El Real Decreto 217/2022, de 29 de marzo, por el que se establecen la ordenación y las enseñanzas
+El [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo, por el que se establecen la ordenación y las enseñanzas
 mínimas de la Educación Secundaria Obligatoria, desarrolla las modificaciones anteriormente señaladas. En la
 norma, la Educación Secundaria Obligatoria, que tiene carácter obligatorio y gratuito, se estructura en cuatro
 cursos académicos. El real decreto define los objetivos, fines y principios generales y pedagógicos del conjunto
@@ -73,11 +72,11 @@ Perfil de salida asociados a las competencias específicas. El citado real decre
 el calendario de implantación contemplado en la disposición final tercera su contenido se implantará en los
 cursos primero y tercero a partir del curso académico 2022-2023 y en los cursos segundo y cuarto a partir del
 curso académico 2023-2024.
-Además, la disposición derogatoria única del Real Decreto 217/2022, de 29 de marzo, contempla la
+Además, la disposición derogatoria única del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo, contempla la
 derogación del Real Decreto 1105/2014, de 26 de diciembre, por el que se establece el currículo básico de la
 Educación Secundaria Obligatoria y del Bachillerato, en todo lo referente a la Educación Secundaria Obligatoria
 y, en particular, su capítulo II dedicado a esta etapa. En el mismo sentido, se derogan el capítulo III y los
-artículos 24 y 26.1 del Real Decreto 984/2021, de 16 de noviembre, por el que se regulan la evaluación y la
+artículos 24 y 26.1 del [Real Decreto 984/2021](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md), de 16 de noviembre, por el que se regulan la evaluación y la
 promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación
 Secundaria Obligatoria, el Bachillerato y la Formación Profesional. Así mismo, quedan derogadas aquellas
 normas de igual o inferior rango que se opongan a los establecido en dicho real decreto. Todo lo anterior sin
@@ -96,7 +95,7 @@ docentes de la Comunidad Autónoma de Aragón, sin perjuicio del citado periodo 
 En cumplimiento de nuestro Estatuto de Autonomía y en aplicación del ámbito de competencias
 autonómico, esta orden desarrolla el nuevo marco normativo de la Comunidad Autónoma de Aragón relativo
 a la ordenación curricular y la evaluación de la etapa de Educación Secundaria Obligatoria para adecuarse al
-citado Real Decreto 217/2022, de 29 de marzo.
+citado [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo.
 Esta orden desarrolla los objetivos, fines y principios generales de la ordenación académica en esta
 etapa educativa, así como los principios pedagógicos y metodológicos básicos que deben regir la práctica
 educativa. Además, se contextualiza el desarrollo normativo a la realidad de la Comunidad Autónoma de
@@ -131,7 +130,7 @@ competencias comunicativas en lenguas extranjeras, por lo que se promoverá, al 
 Educación Primaria, el aprendizaje de una segunda lengua extranjera y la participación en proyectos de
 bilingüismo.
 Para la elaboración y tramitación de esta orden han sido tenidos en cuenta los principios de buena
-regulación previstos en el artículo 129 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo
+regulación previstos en el artículo 129 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo
 Común de las Administraciones Públicas, y en el artículo 39 del texto refundido de Ley del Presidente o
 Presidenta y del Gobierno de Aragón, aprobado mediante Decreto Legislativo 1/2022, de 6 de abril, del
 Gobierno de Aragón. En particular se ha atendido a los principios de necesidad, eficacia y proporcionalidad,
@@ -170,7 +169,7 @@ Secundaria Obligatoria para la Comunidad Autónoma de Aragón.
 2. Esta orden será de aplicación en todos los centros docentes en los que se impartan los cursos
 correspondientes a la etapa de Educación Secundaria Obligatoria de la Comunidad Autónoma de Aragón.
 3. El currículo de las diferentes materias o ámbitos, que se inserta como anexo II a esta orden, constituye
-el desarrollo de lo dispuesto en el Real Decreto 217/2022, de 29 de marzo.
+el desarrollo de lo dispuesto en el [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo.
 ### Artículo 2. Fines.
 
 La finalidad de la Educación Secundaria Obligatoria consiste en lograr que el alumnado adquiera los
@@ -795,7 +794,7 @@ educación básica, es decir, entre Educación Primaria y Educación Secundaria 
 excepcional, se podrá permanecer un año más en el cuarto curso, aunque se haya agotado el máximo de
 permanencia, siempre que el equipo docente considere que esta medida favorece la adquisición de las
 competencias establecidas para la etapa. En este caso se podrá prolongar un año el límite de edad al que se
-refiere el artículo 4.2 de la Ley Orgánica 2/2006, de 3 de mayo.
+refiere el artículo 4.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 3. La permanencia en un mismo curso se planificará de manera que las condiciones curriculares se
 adapten a las necesidades del alumnado y estén orientadas a la superación de las dificultades detectadas, así
 como al avance y profundización en los aprendizajes ya adquiridos.
@@ -869,7 +868,7 @@ evaluación de diagnóstico de las competencias adquiridas por su alumnado. Esta
 responsabilidad del departamento competente en materia de educación no universitaria, tendrá carácter
 informativo, formativo y orientador para los centros, para el profesorado, para el alumnado y para sus padres,
 madres o representantes legales y para el conjunto de la comunidad educativa. Esta evaluación, de carácter
-censal, tendrá como marco de referencia el establecido en el artículo 144.1 de la Ley Orgánica 2/2006, de 3
+censal, tendrá como marco de referencia el establecido en el artículo 144.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3
 de mayo.
 ### Artículo 23. Participación e información del proceso de evaluación.
 
@@ -911,7 +910,7 @@ tener acceso a vista y copia de las pruebas de evaluación realizadas por el alu
 corregidas, siempre y cuando la petición esté justificada dentro del proceso de evaluación del alumnado. Para
 que esta información tenga un carácter formativo, la corrección de dichas pruebas, además de calificación,
 deberá incluir aquellas indicaciones que permitan al alumnado apreciar los errores cometidos.  Todo lo
-anterior, sin perjuicio del respeto a las garantías establecidas en la Ley Orgánica 3/2018, de 5 de diciembre,
+anterior, sin perjuicio del respeto a las garantías establecidas en la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre,
 de Protección de Datos Personales y garantía de los derechos digitales, y demás normativa aplicable en
 materia de protección de datos de carácter personal. Para el acceso a vista de documentos oficiales y a vista
 y copia de los instrumentos de evaluación recogidos en el punto anterior, el alumnado, si procede, los padres,
@@ -1058,7 +1057,7 @@ constará el número de años y materias cursadas, así como las calificaciones 
 de las competencias de la etapa, atendiendo a las establecidas en el Perfil de salida.
 ### Artículo 28. Alumnado que ha finalizado la etapa sin haber conseguido el título.
 
-1. Como establece el artículo 17.5 del Real Decreto 217/2022, de 29 de marzo, el alumnado que, una
+1. Como establece el artículo 17.5 del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo, el alumnado que, una
 vez finalizado el proceso de evaluación de cuarto curso de Educación Secundaria Obligatoria, no haya obtenido
 el título de Graduado o Graduada en Educación Secundaria Obligatoria dispondrá, durante los dos años
 siguientes, de una convocatoria anual de pruebas o actividades personalizadas extraordinarias para superar
@@ -1143,7 +1142,7 @@ exenciones quedarán incorporados al expediente académico del alumno o de la al
 
 ### Artículo 30. Documentos e informes de evaluación.
 
-1. Conforme al artículo 30 del Real Decreto 217/2022, de 29 de marzo, los documentos oficiales de
+1. Conforme al artículo 30 del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo, los documentos oficiales de
 evaluación en la Educación Secundaria Obligatoria serán los siguientes:
 a) Expediente académico (anexo IV).
 b) Actas de evaluación (anexo V).
@@ -1151,7 +1150,7 @@ c) Historial académico (anexo VI).
 d) Informe personal por traslado (anexo VII).
 De ellos, se consideran documentos básicos para garantizar la movilidad del alumnado en todo el
 territorio nacional, el historial académico y el informe personal por traslado, de acuerdo con lo establecido en
-el artículo 30 del Real Decreto 217/2022, de 29 de marzo.
+el artículo 30 del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo.
 2. Además de los documentos anteriores, los centros educativos elaborarán los siguientes informes:
 a) Informe de resultados de la evaluación final (anexo VIII.a y anexo VIII.b).
 b) Boletín informativo (anexo IX).
@@ -1183,8 +1182,8 @@ referencia al cargo o a la atribución docente.
 4. Los documentos oficiales de evaluación y sus procedimientos de validación descritos en los
 apartados anteriores podrán ser sustituidos por sus equivalentes realizados por medios electrónicos,
 informáticos o telemáticos, siempre que queden garantizadas su autenticidad, integridad y conservación, y se
-cumplan las garantías y los requisitos establecidos por la Ley Orgánica 3/2018, de 5 de diciembre, de
-Protección de Datos Personales y garantía de los derechos digitales, por la Ley 39/2015, de 1 de octubre, del
+cumplan las garantías y los requisitos establecidos por la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de
+Protección de Datos Personales y garantía de los derechos digitales, por la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del
 Procedimiento Administrativo Común de las Administraciones Públicas, y por la normativa que las desarrolla,
 de acuerdo con lo que establezca el departamento competente en materia de educación no universitaria.
 5. En lo referente a la obtención de los datos personales del alumnado, a la cesión de los mismos de
@@ -1447,7 +1446,7 @@ alumnado sea menor de edad, los padres, las madres, los y las representantes leg
 apoyar la evolución de su proceso educativo, colaborando en las medidas de apoyo o refuerzo que adopten
 los centros para facilitar su progreso y teniendo derecho a conocer las decisiones relativas a su evaluación y
 promoción de sus hijos, hijas, tutelados o tuteladas, a fin de facilitar el ejercicio de los derechos reconocidos
-en el artículo 4.1.d) y g) de la Ley Orgánica 8/1985, de 3 de julio.
+en el artículo 4.1.d) y g) de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio.
 4. Al finalizar los cursos de 2º y 4º de ESO o al concluir la escolarización obligatoria, se entregará a los
 padres, las madres, o los y las representantes legales o, en su caso, al alumno o a la alumna, un consejo
 orientador, según el modelo recogido en el anexo XI de esta orden. Dicho consejo incluirá un informe sobre el
@@ -1564,7 +1563,7 @@ representantes legales, que deberán dar su conformidad, el informe favorable de
 la autorización del servicio provincial correspondiente.
 ### Artículo 49. Estructura del programa y diseño curricular.
 
-1. De acuerdo con lo establecido en el artículo 24 del Real Decreto 217/2022, de 29 de marzo, el
+1. De acuerdo con lo establecido en el artículo 24 del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo, el
 programa de diversificación curricular incluirá los siguientes ámbitos:
 a) Ámbito lingüístico y social, que incluirá en ambos cursos aspectos básicos de las materias de Lengua
 Castellana y Literatura, de Geografía e Historia y de Primera Lengua Extranjera.
@@ -1863,7 +1862,7 @@ lingüísticas propias de Aragón, y al horario previsto en el anexo III, en las
 2. Asimismo, los referidos centros podrán desarrollar proyectos lingüísticos que faciliten el aprendizaje
 funcional de dichas lenguas y modalidades lingüísticas mediante su uso como lengua vehicular para la
 enseñanza de otras materias o ámbitos. Dichos proyectos han de ser aprobados, de acuerdo con lo establecido
-en los artículos 127 y 132 de la Ley Orgánica 2/2006, de 3 de mayo, en su redacción vigente, y deberán ser
+en los artículos 127 y 132 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, en su redacción vigente, y deberán ser
 informados por el servicio provincial del departamento competente en materia de educación no universitaria
 con carácter previo a su autorización. El departamento competente en materia de educación no universitaria
 promoverá la realización de dichos proyectos lingüísticos.
@@ -1922,7 +1921,7 @@ tendrán autonomía para elegir los libros de texto y demás materiales curricul
 cada curso. Tales materiales deberán estar supeditados al currículo establecido en esta orden.
 2. Los materiales curriculares y libros de texto adoptados deberán reflejar y fomentar el respeto a los
 principios, valores, libertades, derechos y deberes constitucionales, así como los principios y valores
-establecidos en la Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la
+establecidos en la [Ley Orgánica 1/2004](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre, de Medidas de Protección Integral contra la
 Violencia de Género.
 3. En el caso de que el centro haya optado por que el material curricular sea en formato digital, se
 entenderán incluidas en el concepto de material curricular no solo las licencias (software) sino también
@@ -1958,11 +1957,11 @@ de su alumnado.
 ## Disposición adicional cuarta. Enseñanzas de Religión.
 
 1. Las enseñanzas de Religión se incluirán en la Educación Secundaria Obligatoria de acuerdo con lo
-establecido en la disposición adicional segunda de la Ley Orgánica 2/2006, de 3 de mayo.
+establecido en la disposición adicional segunda de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 2. Los centros garantizarán que, al inicio del curso, los padres, las madres, los y las representantes
 legales o, en su caso, los alumnos y las alumnas mayores de catorce años puedan manifestar su voluntad de
 recibir o no enseñanzas de religión.
-Teniendo en cuenta el Código Foral Aragonés y el artículo 5.2.b) del Decreto 73/2011, de 22 de marzo,
+Teniendo en cuenta el Código Foral Aragonés y el artículo 5.2.b) del [Decreto 73/2011](../07_convivencia_bienestar_y_protocolos/D73_2011_carta_derechos_deberes_normas_convivencia.md), de 22 de marzo,
 del Gobierno de Aragón, por el que se establece la Carta de derechos y deberes de los miembros de la
 comunidad educativa y las bases de las normas de convivencia en los centros educativos no universitarios de
 la Comunidad Autónoma de Aragón, se considera el derecho del alumnado menor de edad y mayor de catorce
@@ -2042,7 +2041,7 @@ En lo referente a la seguridad y confidencialidad de las calificaciones, así co
 datos personales del alumnado, a la cesión de los mismos de unos centros a otros y a la seguridad y
 confidencialidad de estos, se estará a lo dispuesto en la legislación vigente en materia de protección de datos
 de carácter personal y, en todo caso, a lo establecido en la disposición adicional vigésimo tercera, referida a
-Datos personales del alumnado, de la Ley Orgánica 2/2006, de 3 de mayo.
+Datos personales del alumnado, de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 ## Disposición adicional décima. Ciclos Formativos de Grado Básico.
 
 1. Los Ciclos Formativos de Grado Básico, junto a la Educación Secundaria Obligatoria y la Educación
@@ -2083,7 +2082,7 @@ automática al primer curso de un programa de diversificación curricular en el 
 podrán hacerlo quienes hayan finalizado el tercer curso de Educación Secundaria Obligatoria en un programa
 de mejora del aprendizaje y del rendimiento y no estén en condiciones de promocionar a cuarto curso, siempre
 que la incorporación al programa les permita obtener el título dentro de los límites de edad establecidos en
-el artículo 4.2 de la Ley Orgánica 2/2006, de 3 de mayo, teniendo en cuenta asimismo la prolongación
+el artículo 4.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, teniendo en cuenta asimismo la prolongación
 excepcional de la permanencia en la etapa que prevé la propia ley en el artículo 28.5.
 
 3. El alumnado que en 2022-2023 curse el cuarto curso de Educación Secundaria Obligatoria a través
@@ -2145,3 +2144,18 @@ Zaragoza, a fecha de firma electrónica
 El Consejero de Educación,
 Cultura y Deporte,
 FELIPE FACI LÁZARO
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-2021-18812**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
+- [**D73/2011**](../07_convivencia_bienestar_y_protocolos/D73_2011_carta_derechos_deberes_normas_convivencia.md)
+

@@ -23,18 +23,9 @@ tags:
 - currículo
 - LOMLOE
 - Bachillerato
-relaciones:
-  desarrolla:
-  - norma_id: norm-es-lo2-2006
-    titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-    descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos
-      de la etapa
-fundamentos_derecho:
-- norma_id: norm-es-lo2-2006
-  titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-  descripcion: Marco orgánico estatal de las enseñanzas mínimas
+relaciones: {}
+fundamentos_derecho: []
 ---
-
 # Decreto 171/2022, de 20 de septiembre, de ordenación de las enseñanzas de bachillerato
 
 DISPOSICIONS GENERALS

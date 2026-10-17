@@ -27,14 +27,6 @@ relaciones:
   - norma_id: norm-es-lo-8-1985
     articulos_destino:
     - Art. 12
-  - norma_id: norm-es-lo-8-1985
-    capitulo_origen: Capítulo I. Disposiciones comunes a todos los centros docentes
-      extranjeros en España.
-    articulos_origen:
-    - Art. 4
-    articulos_destino:
-    - Art. 4
-    - Art. 21
   desarrolla:
   - norma_id: norm-es-lo-8-1985
     capitulo_origen: Capítulo I. Disposiciones comunes a todos los centros docentes
@@ -58,23 +50,8 @@ relaciones:
     - Art. 149
     - Art. 12
     - Art. 7
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo III. Centros extranjeros que impartan enseñanzas regladas
-      equivalentes a niveles no obligatorios del sistema educativo español artículo
-      21 Los centros extranjeros que impartan en España enseñanzas regladas equivalentes
-      a niveles no obligatorios del sistema educativo español podrán acoger tanto
-      a alumnos extranjeros como a alumnos españoles.
-    articulos_origen:
-    - D. Final primera.
-    articulos_destino:
-    - Art. 149
-    - Art. 12
-    - Art. 7
   fundamentos_derecho:
   - norma_id: norm-es-lo-8-1985
-  articulos:
-  - norma_id: '1'
-  - norma_id: '6'
 fundamentos_derecho:
 - norma_id: norm-es-lo-8-1985
 ---
@@ -82,7 +59,7 @@ fundamentos_derecho:
 
 ## Preámbulo
 
-La [Ley Orgánica 8/1985](LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, establece en su artículo 12, apartado 2, que los centros extranjeros en España se ajustarán a lo que el Gobierno determine reglamentariamente. En aplicación de este mandato legal procede regular el régimen jurídico de aquellos centros que, independientemente de la nacionalidad de su titular, se caracterizan por impartir en España enseñanzas de niveles no universitarios, correspondientes a sistemas educativos de otros países.
+La [Ley Orgánica 8/1985](./LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, establece en su artículo 12, apartado 2, que los centros extranjeros en España se ajustarán a lo que el Gobierno determine reglamentariamente. En aplicación de este mandato legal procede regular el régimen jurídico de aquellos centros que, independientemente de la nacionalidad de su titular, se caracterizan por impartir en España enseñanzas de niveles no universitarios, correspondientes a sistemas educativos de otros países.
 
 El régimen de autorización y funcionamiento de estos centros debe hacer compatible la libertad de creación de centros con el principio de reciprocidad que rige las relaciones entre los Estados y con lo dispuesto en los Tratados internacionales, sin olvidar el respeto de los derechos e intereses de todos los miembros de la comunidad educativa. Igualmente ha de tenerse en cuenta la realidad plurilingüe y pluricultural de España, así como la actual distribución de competencias entre las diferentes Administraciones públicas, General del Estado y de las Comunidades Autónomas, cuestiones éstas que no fueron consideradas en el Real Decreto 1110/1978, de 12 de mayo, sobre régimen de centros extranjeros en España, vigente hasta ahora, por razones derivadas de la fecha de su aprobación. Por otra parte, el reconocimiento de los estudios cursados en centros que imparten enseñanzas de sistemas extranjeros debe ser consecuente con el régimen de equivalencias de tales enseñanzas con las del sistema educativo español.
 
@@ -116,7 +93,7 @@ b) Centros en los que se cursen exclusivamente estudios de un sistema educativo 
 
 2. Centros que impartan enseñanzas regladas equivalentes a niveles no obligatorios del sistema educativo español.
 
-#### Artículo 4. Podrá ser titular de un centro extranjero en España cualquier persona física o jurídica, de nacionalidad española o extranjera, con excepción de las que se encuentren en alguna de las situaciones previstas en el artículo 21.2 de la [Ley Orgánica 8/1985](./LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación.
+#### Artículo 4. Podrá ser titular de un centro extranjero en España cualquier persona física o jurídica, de nacionalidad española o extranjera, con excepción de las que se encuentren en alguna de las situaciones previstas en el artículo 21.2 de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación.
 
 #### Artículo 5. 1. Los centros extranjeros en España deberán reunir los requisitos que, para la creación de centros docentes y la validez oficial plena de sus enseñanzas, exija la legislación de los países conforme a cuyo sistema educativo pretendan impartir las mismas.
 
@@ -290,19 +267,22 @@ ALFREDO PÉREZ RUBALCABA
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md)
+- **Fundamentado en**: **LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**
 
 ### Fundamentos de Derecho
 
-- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md)
+- **LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md) (Título PRELIMINAR, Art. 10, Art. 12) desde *(Capítulo I. Disposiciones comunes a todos los centros docentes extranjeros en España., Art. 2)*
-- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md) (Art. 149, Art. 12, Art. 7) desde *(Capítulo III. Centros extranjeros que impartan enseñanzas regladas equivalentes a niveles no obligatorios del sistema educativo español artículo 21 Los centros extranjeros que impartan en España enseñanzas regladas equivalentes a niveles no obligatorios del sistema educativo español podrán acoger tanto a alumnos extranjeros como a alumnos españoles., D. Final primera.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149, Art. 12, Art. 7) desde *(Capítulo III. Centros extranjeros que impartan enseñanzas regladas equivalentes a niveles no obligatorios del sistema educativo español artículo 21 Los centros extranjeros que impartan en España enseñanzas regladas equivalentes a niveles no obligatorios del sistema educativo español podrán acoger tanto a alumnos extranjeros como a alumnos españoles., D. Final primera.)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md) (Art. 12)
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md) (Art. 4, Art. 21) desde *(Capítulo I. Disposiciones comunes a todos los centros docentes extranjeros en España., Art. 4)*
+### Relaciones Directas
+- **Cita**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md)
+- **Desarrolla**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md)
+- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md)
+- **Fundamentos derecho**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md)
+
+### Fundamentos de Derecho
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md)
+

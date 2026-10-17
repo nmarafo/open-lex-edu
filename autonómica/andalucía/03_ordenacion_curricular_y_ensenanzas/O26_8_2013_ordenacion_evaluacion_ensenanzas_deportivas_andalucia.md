@@ -34,7 +34,12 @@ fundamentos_derecho:
 - norma_id: norm-and-l6-2006-gobierno-comunidad-autonoma-andalucia
 - norma_id: norm-and-d-55-2012
 - norma_id: norm-es-2007-19326
+categoria: 03_ordenacion_curricular_y_ensenanzas
+fecha_promulgacion: '2013-09-19'
+comunidad_autonoma: Andalucía
+fuente_pdf_oficial: http://www.juntadeandalucia.es/boja/2013/184/1
 ---
+
 # Orden de 26 de agosto de 2013, por la que se establece la ordenación de la evaluación del proceso de aprendizaje del alumnado de las enseñanzas deportivas de régimen especial en Andalucía.
 
 ## Preámbulo
@@ -1635,3 +1640,17 @@ N/-5+;+;./5+;/+53B+-3L7./56L.>58./08;6+-3L79;H-=3-+./.3-28
 /+->/;.8-87589;/?3<=8/75+-3=+.+/A ;1H73-+9>/.//4/;-3=+;58<./;/-28<./+--/<8;/-=303-+-3L7-+7-/5+-3L7A898<3-3L7.3;313/7.8>7/<-;3=8+5+87</4/;J+
 ./.>-+-3L7.303-38%8;;/=;3+7+>+77=8738./'3B+;;L7<7$/?355+
 00033512
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+
+### Fundamentos de Derecho
+- [Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía.](../01_marco_normativo_general_y_organico/L12_2007_promocion_igualdad_genero_andalucia.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [**D55_2012 Ordenacion Ensenanzas Deportivas Regimen Especial Andalucia**](./D55_2012_ordenacion_ensenanzas_deportivas_regimen_especial_andalucia.md)
+- [**BOE-A-2007-19326**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1363_2007_establece_ordenacion_general_ensenanzas_deportivas_regimen.md)

@@ -8,7 +8,7 @@ jurisdiccion: Canarias
 ambito: Autonómico
 organo_emisor: Consejería de Educación, Cultura y Deportes
 tipo_disposicion: Orden
-estado: Vigente
+estado: Derogada
 redaccion: pdf_oficial_boc
 fuente_oficial: https://www.gobiernodecanarias.org/boc/2007/070/001.html
 clasificacion:
@@ -26,7 +26,6 @@ ocr_procesado: true
 fecha_disposicion: '2007-03-27'
 relaciones:
   cita:
-  - norma_id: norm-es-c-1978
   - norma_id: norm-es-lo-2-2006
     capitulo_origen: Capítulo III. PROCEDIMIENTO DE MATRICULACIÓN
     articulos_origen:
@@ -40,11 +39,10 @@ relaciones:
     articulos_origen:
     - Art. 16
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+derogada_por: Orden de 3 de marzo de 2022 (norm-can-o-3-3-2022)
 ---
 # Orden de 27 de marzo de 2007, por la que se desarrolla el procedimiento de admisión del alumnado en las enseñanzas no universitarias en los centros docentes públicos y privados concertados de la Comunidad Autónoma de Canarias.
 
@@ -152,7 +150,7 @@ alumnado.
 
 En su virtud, de acuerdo con las competencias atri-
 
-buidas en el artículo 32 de la [Ley 1/1983](../../madrid/01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md), de 14 de
+buidas en el artículo 32 de la Ley 1/1983, de 14 de
 
 abril, del Gobierno y de la Administración Pública
 
@@ -1314,7 +1312,7 @@ CIAL se asignará cuando el alumno se matricule
 
 por primera vez en alguna de las enseñanzas no uni-
 
-versitarias establecidas en la [Ley Orgánica 2/2006](./O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md),
+versitarias establecidas en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
 
 de 3 de mayo, de Educación. El CIAL deberá con-
 
@@ -1836,8 +1834,13 @@ A N E X O
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Cita a**: `norm-es-c-1978`
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo III. PROCEDIMIENTO DE MATRICULACIÓN, Art. 16)*
-- **Cita a**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo III. PROCEDIMIENTO DE MATRICULACIÓN, Art. 16)*
-- **Cita a**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo III. PROCEDIMIENTO DE MATRICULACIÓN, Art. 16)*
+### Relaciones Directas
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

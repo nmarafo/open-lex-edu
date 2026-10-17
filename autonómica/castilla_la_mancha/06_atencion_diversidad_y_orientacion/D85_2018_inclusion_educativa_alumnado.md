@@ -29,17 +29,21 @@ relaciones:
   - norma_id: norm-es-lo-2-2006
   fundamentado_en:
   - norma_id: norm-clm-l-7-2010
+fundamentos_derecho:
+- norma_id: norm-es-2013-12632
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-clm-l-7-2010
 ---
-
 ## Preámbulo
 
 Decreto 85/2018, de 20 de noviembre, por el que se regula la inclusión educativa del alumnado en la comunidad autónoma de Castilla-La Mancha.
 
-La Constitución Española de 1978 reconoce, en su artículo 14, la igualdad ante la Ley y en el artículo 27.1, el derecho a la educación, configurándose ambos como derechos fundamentales de la ciudadanía. Asimismo la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación , establece en su artículo primero que todos los españoles tienen derecho a una educación básica y reconoce a todo el alumnado el derecho a recibir una formación integral que contribuya al pleno desarrollo de su personalidad, y a recibir orientación educativa y profesional.
+La Constitución Española de 1978 reconoce, en su artículo 14, la igualdad ante la Ley y en el artículo 27.1, el derecho a la educación, configurándose ambos como derechos fundamentales de la ciudadanía. Asimismo la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación , establece en su artículo primero que todos los españoles tienen derecho a una educación básica y reconoce a todo el alumnado el derecho a recibir una formación integral que contribuya al pleno desarrollo de su personalidad, y a recibir orientación educativa y profesional.
 
-Al objeto de hacer efectivo el derecho a la educación inclusiva, el sistema educativo ha ido proponiendo una serie de principios inspiradores que permitieran una educación de calidad para todo el alumnado con independencia de las condiciones personales y sociales que pudieran presentar. De este modo, la Ley Orgánica 2/2006, de 3 de mayo, de Educación establece en su Título Preliminar los principios en los que se inspira el sistema educativo, entre otros: la calidad de la educación para todo el alumnado; la equidad, la igualdad de derechos y de oportunidades; la no discriminación y la inclusión educativa; la flexibilidad, la autonomía para establecer y adecuar las actuaciones organizativas y curriculares y la participación de la comunidad educativa en la organización, gobierno y funcionamiento de los centros docentes, concluyendo que la autonomía de éstos constituye una puerta abierta a la atención a la diversidad.
+Al objeto de hacer efectivo el derecho a la educación inclusiva, el sistema educativo ha ido proponiendo una serie de principios inspiradores que permitieran una educación de calidad para todo el alumnado con independencia de las condiciones personales y sociales que pudieran presentar. De este modo, la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación establece en su Título Preliminar los principios en los que se inspira el sistema educativo, entre otros: la calidad de la educación para todo el alumnado; la equidad, la igualdad de derechos y de oportunidades; la no discriminación y la inclusión educativa; la flexibilidad, la autonomía para establecer y adecuar las actuaciones organizativas y curriculares y la participación de la comunidad educativa en la organización, gobierno y funcionamiento de los centros docentes, concluyendo que la autonomía de éstos constituye una puerta abierta a la atención a la diversidad.
 
-En la misma línea, la Ley 7/2010, de 20 de julio , de Educación en Castilla-La Mancha, en sus artículos 120 y 121, recoge la diversidad como un valor, asumiendo estos principios y contempla la respuesta a la diversidad como el conjunto de actuaciones educativas dirigidas a favorecer el progreso educativo del alumnado. En la disposición final tercera de la citada Ley se dispone que corresponde al Consejo de Gobierno dictar las disposiciones que resulten necesarias para la aplicación, desarrollo y ejecución de la presente Ley; en uso de esta habilitación se ha elaborado este Decreto.
+En la misma línea, la [Ley 7/2010](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md), de 20 de julio , de Educación en Castilla-La Mancha, en sus artículos 120 y 121, recoge la diversidad como un valor, asumiendo estos principios y contempla la respuesta a la diversidad como el conjunto de actuaciones educativas dirigidas a favorecer el progreso educativo del alumnado. En la disposición final tercera de la citada Ley se dispone que corresponde al Consejo de Gobierno dictar las disposiciones que resulten necesarias para la aplicación, desarrollo y ejecución de la presente Ley; en uso de esta habilitación se ha elaborado este Decreto.
 
 En la actualidad el Decreto 66/2013, de 3 de septiembre , regula la atención especializada y la orientación educativa y profesional del alumnado en la comunidad autónoma de Castilla-La Mancha. En materia de atención a la diversidad define al alumnado con necesidades específicas de apoyo educativo, las actuaciones a poner en marcha en los centros educativos para atender a la diversidad, así como las medidas de atención especializada, de gestión de la diversidad y de compensación de desigualdades en educación.
 
@@ -47,7 +51,7 @@ El enfoque inclusivo sobre el cual se enmarca la legislación internacional, las
 
 El Tratado Internacional de los derechos del niño, en la Convención del 20 de noviembre de 1989, adoptado por la asamblea general de Naciones Unidas establece que la educación deberá estar encaminada a desarrollar la personalidad, las aptitudes y la capacidad mental y física del niño hasta el máximo de sus posibilidades.
 
-En función de lo establecido en la Ley 26/2011, de 1 de agosto , de adaptación normativa a la Convención Internacional sobre los Derechos de las Personas con Discapacidad , las indicaciones establecidas en la Estrategia Europea sobre Discapacidad 2010-2020 y lo suscrito en la Convención sobre los Derechos de las Personas con Discapacidad en su artículo 24 , así como el Real Decreto legislativo 1/2013 de 29 de noviembre , por el que se aprueba el Texto refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social , los Estados Partes reconocerán el derecho de las personas con discapacidad a la educación y tendrán en consideración que el paradigma educativo para conseguir una educación de calidad, más justa y equitativa es el de la inclusión social. Con miras a hacer efectivo este derecho fundamental sin discriminación y sobre la base de la igualdad de oportunidades, los Estados Partes asegurarán un sistema de educación inclusivo, para todo el alumnado, a lo largo de la vida.
+En función de lo establecido en la Ley 26/2011, de 1 de agosto , de adaptación normativa a la Convención Internacional sobre los Derechos de las Personas con Discapacidad , las indicaciones establecidas en la Estrategia Europea sobre Discapacidad 2010-2020 y lo suscrito en la Convención sobre los Derechos de las Personas con Discapacidad en su artículo 24 , así como el [Real Decreto legislativo 1/2013](../../../estatal/07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md) de 29 de noviembre , por el que se aprueba el Texto refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social , los Estados Partes reconocerán el derecho de las personas con discapacidad a la educación y tendrán en consideración que el paradigma educativo para conseguir una educación de calidad, más justa y equitativa es el de la inclusión social. Con miras a hacer efectivo este derecho fundamental sin discriminación y sobre la base de la igualdad de oportunidades, los Estados Partes asegurarán un sistema de educación inclusivo, para todo el alumnado, a lo largo de la vida.
 
 Este Decreto concreta el marco regulador de la inclusión en la comunidad autónoma de Castilla- La Mancha. Nace con la finalidad de garantizar una educación inclusiva para todo el alumnado, así como dar respuesta a situaciones y demandas de la propia comunidad educativa. Se convierte en un elemento más que configura el Proyecto Educativo de Castilla-La Mancha.
 
@@ -231,7 +235,7 @@ artículos 126
 
 y
 
-127 de la Ley 7/2010, de 20 de julio
+127 de la [Ley 7/2010](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md), de 20 de julio
 
 . Del mismo modo, la Consejería competente en materia de educación podrá crear otros Equipos de Atención Educativa para el Alumnado con Trastorno del Espectro Autista, Alumnado con Discapacidad Visual o cuantos otros pueda determinar para responder a las características del alumnado.
 
@@ -313,7 +317,7 @@ Cuantas otras propicien la calidad de la educación para todo el alumnado y el a
 
 Los centros educativos incluirán los criterios para la adopción, evaluación y seguimiento de las medidas de inclusión educativa a nivel de centro, en los términos previstos en el
 
-artículo 121 de la Ley Orgánica 2/2006, de 3 de mayo
+artículo 121 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 
 , así como, en el resto de los documentos programáticos del centro.
 
@@ -914,3 +918,18 @@ Disposición derogatoria Derogación normativa Queda derogado el Decreto 66/2013
 Disposición final primera Habilitación normativa La Consejería competente en materia de educación adoptará cuantas disposiciones sean necesarias para el desarrollo y ejecución de este Decreto. Véase Orden 92/2021, 18 junio, de la Consejería de Educación, Cultura y Deportes, por la que se crea la Red de Centros Comunidades de Aprendizaje de Castilla-La Mancha y se regula el procedimiento para solicitar la incorporación a la misma y el reconocimiento como centro comunidad de aprendizaje («D.O.C.M.» 25 junio). LE0000701444_20210626 Véase Res [CASTILLA-LA MANCHA] 26 enero 2019, de la Dirección General de Programas, Atención a la Diversidad y Formación Profesional, por la que se regula la escolarización de alumnado que requiere medidas individualizadas y extraordinarias de inclusión educativa («D.O.C.M.» 4 febrero). LE0000637153_20190205
 
 Disposición final segunda Entrada en vigor El presente Decreto entrará en vigor a los veinte días de su publicación en el Diario Oficial de Castilla- La Mancha.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L7_2010 Ley de Educacion de Castilla-La Mancha**](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md)
+
+### Fundamentos de Derecho
+- [**BOE-A-2013-12632**](../../../estatal/07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**L7_2010 Ley de Educacion de Castilla-La Mancha**](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md)
+

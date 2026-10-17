@@ -29,13 +29,13 @@ tags:
 - recursos_humanos
 - comunidad_de_madrid
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-d248-2023
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-rd-1834-2008
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+relaciones: {}
 ---
 # Resolución de 19 de octubre de 2023, de la Dirección General de Recursos Humanos, por la que se establecen las bases reguladoras que han de regir las convocatorias de listas extraordinarias permanentemente abiertas para la selección de aspirantes a ocupar puestos docentes en régimen de interinidad en los centros públicos de la Comunidad de Madrid
 
@@ -171,7 +171,7 @@ Que la fecha en la cual se obtuvo el título es anterior al 1 de octubre de 2009
 •
 Que el interesado ha superado un mínimo de 60 créditos relacionados con la
 formación pedagógica y didáctica que le aportan las competencias y conoci-
-mientos requeridos por la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+mientos requeridos por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 — Asimismo quienes hayan impartido docencia, antes del término del cur-
 so 2008/2009, es decir, antes del 31 de agosto 2009, durante dos cursos académi-
 cos completos o, en su defecto, 12 meses ejercidos en periodos continuos o dis-
@@ -187,7 +187,7 @@ ECI/3858/2007, de 27 de diciembre, esto es, quienes posean una titulación decla
 valente a efectos de docencia en las enseñanzas del citado nivel (Anexo VI, R.D. 276/2007,
 de 23 de febrero, “Boletín Oficial del Estado” de 2 de marzo de 2007), deberán aportar una
 certificación oficial que acredite estar en posesión de la formación pedagógica y didáctica
-equivalente a la exigida en el artículo 100.2 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de
+equivalente a la exigida en el artículo 100.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de
 Educación. Quedan exceptuadas de este requisito quienes acrediten que, con anterioridad
 al 1 de septiembre de 2014, han impartido docencia durante dos cursos académicos com-
 pletos o, en su defecto, doce meses en períodos continuos o discontinuos, en centros públi-
@@ -424,3 +424,16 @@ de su publicación.
 Madrid, a 19 de octubre de 2023.—El Director General de Recursos Humanos, Miguel
 José Zurita Becerril.
 (03/17.643/23)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D248_2023 Estructura Organica Consejeria Educacion Ciencia Universidades Madrid**](../01_marco_normativo_general_y_organico/D248_2023_estructura_organica_consejeria_educacion_ciencia_universidades_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**](../../../estatal/02_gestion_y_administracion_centros/RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

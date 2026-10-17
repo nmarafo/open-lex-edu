@@ -26,10 +26,6 @@ tags:
 - comunidad_de_madrid
 relaciones:
   cita:
-  - norma_id: norm-mad-l-4-2023
-    articulos_destino:
-    - Art. 2
-    - Art. 111 bis
   - norma_id: norm-es-lo-2-2006
     articulos_destino:
     - Art. 2
@@ -42,26 +38,6 @@ relaciones:
     articulos_destino:
     - Art. 2
     - Art. 111 bis
-  - norma_id: norm-es-lo-2-2006
-    articulos_origen:
-    - Art. 3
-    articulos_destino:
-    - Art. 111 bis
-  - norma_id: norm-es-2021-20113
-    articulos_origen:
-    - Art. 3
-    articulos_destino:
-    - Art. 111 bis
-  - norma_id: norm-es-2010-12201
-    articulos_origen:
-    - Art. 3
-    articulos_destino:
-    - Art. 111 bis
-  - norma_id: norm-mad-l-4-2023
-    articulos_origen:
-    - D. Adicional segunda. Centros privados no concertados.
-    articulos_destino:
-    - Art. 25
   - norma_id: norm-es-lo-8-1985
     articulos_origen:
     - D. Adicional segunda. Centros privados no concertados.
@@ -78,11 +54,6 @@ relaciones:
     - Art. 129
     - Art. 2
     - Art. 60
-  - norma_id: norm-mad-d32-2019
-    articulos_origen:
-    - D. Final primera.
-    articulos_destino:
-    - Art. 32
   desarrolla:
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-lo-8-2021
@@ -92,12 +63,10 @@ relaciones:
   - norma_id: norm-es-lo-1-1996
   - norma_id: norm-mad-d-29-2013
 fundamentos_derecho:
-- norma_id: norm-can-l-4-2023
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-mad-l4-2023
 - norma_id: norm-mad-d32-2019
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-8-1985
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
@@ -118,7 +87,7 @@ El presente decreto tiene como objeto regular y limitar el uso de dispositivos d
 
 Los centros incluirán en su proyecto educativo, de manera clara y explícita, las diferentes actuaciones que garanticen la adecuada utilización de los medios digitales y limiten el uso de dispositivos digitales de carácter individual en el proceso de enseñanza y aprendizaje de los alumnos, de acuerdo con lo establecido en el artículo 121 y en.
 
-consonancia con el artículo 111 bis.5 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+consonancia con el artículo 111 bis.5 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 #### Artículo 4. Limitación del uso de dispositivos en las distintas etapas educativas.
 
@@ -134,9 +103,9 @@ Los centros educativos deberán adoptar las medidas oportunas para que su proyec
 
 #### Disposición adicional segunda. Centros privados no concertados.
 
-En el marco de la autonomía recogida en el artículo veinticinco de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, y de acuerdo con el artículo 25 de la [Ley 4/2023](../../canarias/01_marco_normativo_general_y_organico/L4_2023_presidencia_gobierno_canarias.md), de 22 de marzo, de Derechos, Garantías y Protección Integral de la Infancia y la Adolescencia, los centros privados no concertados recogerán en su proyecto educativo las medidas que garanticen la adecuada utilización de los medios digitales en el proceso de enseñanza y aprendizaje de los alumnos.
+En el marco de la autonomía recogida en el artículo veinticinco de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, y de acuerdo con el artículo 25 de la [Ley 4/2023](../01_marco_normativo_general_y_organico/L4_2023_derechos_garantias_proteccion_integral_infancia_adolescencia_madrid.md), de 22 de marzo, de Derechos, Garantías y Protección Integral de la Infancia y la Adolescencia, los centros privados no concertados recogerán en su proyecto educativo las medidas que garanticen la adecuada utilización de los medios digitales en el proceso de enseñanza y aprendizaje de los alumnos.
 
-#### Disposición final primera. Modificación del [Decreto 32/2019](./D32_2019_marco_regulador_convivencia_centros_docentes_madrid.md), de 9 de abril, del Consejo de Gobierno, por el que se establece el Marco Regulador de la Convivencia en los Centros Docentes de la Comunidad de Madrid Se modifica el apartado 2 del artículo 32 en.
+#### Disposición final primera. Modificación del Decreto 32/2019, de 9 de abril, del Consejo de Gobierno, por el que se establece el Marco Regulador de la Convivencia en los Centros Docentes de la Comunidad de Madrid Se modifica el apartado 2 del artículo 32 en.
 
 los siguientes términos:
 "2. Las normas de convivencia de los centros incluirán, entre otras, las relativas a las relaciones entre los miembros de la comunidad educativa, el uso y cuidado de las instalaciones y recursos del centro, la actitud y comportamiento durante las actividades lectivas, complementarias y extraescolares, la puntualidad y la asistencia y el uso de objetos y dispositivos de uso personal, entre los que se incluyen los teléfonos móviles y otros dispositivos electrónicos, que pudieran obstaculizar el normal desarrollo de las actividades del centro. El uso de teléfonos móviles no estará permitido a los alumnos en los centros docentes durante toda la jornada escolar. Se permitirá su uso a los alumnos que lo requieran por razones de necesidad y excepcionalidad, conforme a lo dispuesto en la normativa de convivencia del centro".
@@ -151,22 +120,26 @@ Se habilita al titular de la consejería con competencias en materia de Educaci�
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
+### Relaciones Directas
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- **Modifica**: [Decreto 32/2019, de 9 de abril, por el que se establece el marco regulador de la conviv...](./D32_2019_marco_regulador_convivencia_centros_docentes_madrid.md)
+- **Modifica**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Desarrolla**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
-- **Modifica**: [**Decreto 32/2019, de 9 de abril, por el que se establece el marco regulador **](./D32_2019_marco_regulador_convivencia_centros_docentes_madrid.md) (Art. 129, Art. 2, Art. 60)
-- **Modifica**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 129, Art. 2, Art. 60)
-- **Modifica**: [**Decreto 32/2019, de 9 de abril, por el que se establece el marco regulador **](./D32_2019_marco_regulador_convivencia_centros_docentes_madrid.md) (Art. 32) desde *(D. Final primera.)*
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
 - **Fundamentado en**: [**LO1_1996 Proteccion Juridica del Menor**](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
 - **Fundamentado en**: [**D29_2013 Libertad Eleccion Centro Escolar Madrid**](../05_alumnado_y_servicios_escolares/D29_2013_libertad_eleccion_centro_escolar_madrid.md)
-- **Cita a**: [**L4_2023 Ley Patrimonio e Instituciones Madrid**](../01_marco_normativo_general_y_organico/L4_2023_ley_patrimonio_e_instituciones_madrid.md) (Art. 2, Art. 111 bis)
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 2, Art. 111 bis)
-- **Cita a**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 2, Art. 111 bis)
-- **Cita a**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 2, Art. 111 bis)
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 111 bis) desde *(Art. 3)*
-- **Cita a**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 111 bis) desde *(Art. 3)*
-- **Cita a**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 111 bis) desde *(Art. 3)*
-- **Cita a**: [**L4_2023 Ley Patrimonio e Instituciones Madrid**](../01_marco_normativo_general_y_organico/L4_2023_ley_patrimonio_e_instituciones_madrid.md) (Art. 25) desde *(D. Adicional segunda. Centros privados no concertados.)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) (Art. 25) desde *(D. Adicional segunda. Centros privados no concertados.)*
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [**L4_2023 Derechos Garantias Proteccion Integral Infancia Adolescencia Madrid**](../01_marco_normativo_general_y_organico/L4_2023_derechos_garantias_proteccion_integral_infancia_adolescencia_madrid.md)
+- [Decreto 32/2019, de 9 de abril, por el que se establece el marco regulador de la conviv...](./D32_2019_marco_regulador_convivencia_centros_docentes_madrid.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

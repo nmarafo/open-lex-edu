@@ -32,8 +32,6 @@ tags:
 relaciones:
   desarrolla:
   - norma_id: norm-can-d-81-2010
-  - norma_id: norm-can-d-81-2010
-    titulo_destino: Título V
   - norma_id: norm-es-lo-2-2006
     titulo_destino: Título V
   - norma_id: norm-es-2021-20113
@@ -48,59 +46,13 @@ relaciones:
     articulos_destino:
     - Art. 21
     - Art. 1
-  - norma_id: norm-es-lo-2-2006
-    articulos_destino:
-    - Art. 21
-    - Art. 1
-  - norma_id: norm-es-2021-20113
-    articulos_destino:
-    - Art. 21
-    - Art. 1
-  - norma_id: norm-es-2010-12201
-    articulos_destino:
-    - Art. 21
-    - Art. 1
-  - norma_id: norm-can-d-81-2010
-    capitulo_origen: Capítulo PRELIMINAR
-    articulos_origen:
-    - Art. 1
-  - norma_id: norm-can-d-81-2010
-    capitulo_origen: Capítulo III. Centros QUE imparten educación infantil y educación
-      primaria.
-    seccion_origen: Sección 1.ª. Órganos de coordinación y orientación docente.
-    articulos_origen:
-    - Art. 14
-    articulos_destino:
-    - Art. 36
-  - norma_id: norm-can-d-81-2010
-    capitulo_origen: Capítulo IV. Centros QUE imparten enseñanzas de educación secundaria
-      y formación profesional de grado superior.
-    seccion_origen: Sección 1.ª. Órganos de coordinación y orientación docente.
-    articulos_origen:
-    - Art. 27
   concordancia:
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo IV. Centros QUE imparten enseñanzas de educación secundaria
-      y formación profesional de grado superior.
-    seccion_origen: Sección 1ª. ÓRGANOS DE COORDINACIÓN Y ORIENTACIÓN DOCENTE
   - norma_id: norm-can-d-81-2010
     capitulo_origen: Capítulo III. Centros QUE imparten educación infantil y educación
       primaria.
     seccion_origen: Sección 1.ª. Órganos de coordinación y orientación docente.
     articulos_origen:
     - Art. 10
-  - norma_id: norm-can-d-81-2010
-    capitulo_origen: Capítulo III. Centros QUE imparten educación infantil y educación
-      primaria.
-    seccion_origen: Sección 1.ª. Órganos de coordinación y orientación docente.
-    articulos_origen:
-    - Art. 12
-  - norma_id: norm-can-d-81-2010
-    capitulo_origen: Capítulo IV. Centros QUE imparten enseñanzas de educación secundaria
-      y formación profesional de grado superior.
-    seccion_origen: Sección 1.ª. Órganos de coordinación y orientación docente.
-    articulos_origen:
-    - Art. 24
   fundamentado_en:
   - norma_id: norm-can-l-14-1990
     capitulo_origen: Capítulo V. Aspectos organizativos comunes.
@@ -171,10 +123,6 @@ relaciones:
     seccion_origen: Sección 3ª. OTROS ASPECTOS ORGANIZATIVOS COMUNES
     articulos_origen:
     - D. Derogatoria ....
-  - norma_id: norm-can-d-81-2010
-    capitulo_origen: Capítulo I. Autonomía de los centros y participación democrática.
-    articulos_origen:
-    - Art. 2
   - norma_id: norm-can-d-114-2011
     capitulo_origen: Capítulo I. Autonomía de los centros y participación democrática.
     articulos_origen:
@@ -183,48 +131,6 @@ relaciones:
     capitulo_origen: Capítulo I. Autonomía de los centros y participación democrática.
     articulos_origen:
     - Art. 4
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo II. Régimen de funcionamiento de los centros educativos.
-    articulos_origen:
-    - Art. 9
-  - norma_id: norm-can-d-81-2010
-    capitulo_origen: Capítulo II. Régimen de funcionamiento de los centros educativos.
-    articulos_origen:
-    - Art. 9
-  - norma_id: norm-can-d-81-2010
-    capitulo_origen: Capítulo III. Centros QUE imparten educación infantil y educación
-      primaria.
-    seccion_origen: Sección 1.ª. Órganos de coordinación y orientación docente.
-    articulos_origen:
-    - Art. 11
-  - norma_id: norm-can-d-81-2010
-    capitulo_origen: Capítulo III. Centros QUE imparten educación infantil y educación
-      primaria.
-    seccion_origen: Sección 1.ª. Órganos de coordinación y orientación docente.
-    articulos_origen:
-    - Art. 13
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo IV. Centros QUE imparten enseñanzas de educación secundaria
-      y formación profesional de grado superior.
-    seccion_origen: Sección 1.ª. Órganos de coordinación y orientación docente.
-    articulos_origen:
-    - Art. 28
-    articulos_destino:
-    - Art. 28
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo IV. Centros QUE imparten enseñanzas de educación secundaria
-      y formación profesional de grado superior.
-    seccion_origen: Sección 1.ª. Órganos de coordinación y orientación docente.
-    articulos_origen:
-    - Art. 29
-  - norma_id: norm-can-d-81-2010
-    capitulo_origen: Capítulo IV. Centros QUE imparten enseñanzas de educación secundaria
-      y formación profesional de grado superior.
-    seccion_origen: Sección 1.ª. Órganos de coordinación y orientación docente.
-    articulos_origen:
-    - Art. 32
-    articulos_destino:
-    - Art. 36
   - norma_id: norm-es-rd-1834-2008
     capitulo_origen: Capítulo IV. Centros QUE imparten enseñanzas de educación secundaria
       y formación profesional de grado superior.
@@ -255,22 +161,6 @@ relaciones:
     - Art. 39
     disposiciones_destino:
     - D. Transitoria primera
-  - norma_id: norm-can-d-81-2010
-    capitulo_origen: Capítulo IV. Centros QUE imparten enseñanzas de educación secundaria
-      y formación profesional de grado superior.
-    seccion_origen: Sección 4.ª. Elaboración y aprobación de horarios.
-    articulos_origen:
-    - Art. 45
-  - norma_id: norm-can-d-114-2011
-    capitulo_origen: Capítulo V. Aspectos organizativos comunes.
-    seccion_origen: Sección 1.ª. Del alumnado.
-    articulos_origen:
-    - Art. 46
-  - norma_id: norm-can-d-114-2011
-    capitulo_origen: Capítulo V. Aspectos organizativos comunes.
-    seccion_origen: Sección 1.ª. Del alumnado.
-    articulos_origen:
-    - Art. 48
   - norma_id: norm-es-rd-39-1997
     capitulo_origen: Capítulo V. Aspectos organizativos comunes.
     seccion_origen: Sección 3.ª. Otros aspectos organizativos comunes.
@@ -278,21 +168,6 @@ relaciones:
     - Art. 65
     articulos_destino:
     - Art. 35
-  - norma_id: norm-can-d-81-2010
-    capitulo_origen: Capítulo V. Aspectos organizativos comunes.
-    seccion_origen: Sección 3.ª. Otros aspectos organizativos comunes.
-    articulos_origen:
-    - D. Adicional quinta. Asociaciones del alumnado y de padres y madres del.
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo V. Aspectos organizativos comunes.
-    seccion_origen: Sección 3.ª. Otros aspectos organizativos comunes.
-    articulos_origen:
-    - D. Adicional sexta. Situaciones especiales de escolarización.
-  - norma_id: norm-can-d-81-2010
-    capitulo_origen: Capítulo V. Aspectos organizativos comunes.
-    seccion_origen: Sección 3.ª. Otros aspectos organizativos comunes.
-    articulos_origen:
-    - D. Final primera. Modificación de la Orden de 29 de agosto de 2003, por la.
   fundamento_de:
   - norma_id: norm-can-d-81-2010
   - norma_id: norm-can-res-027
@@ -308,12 +183,9 @@ relaciones:
   - norma_id: norm-can-res-boc-2026-116-87
   - norma_id: norm-can-res-juriscan-64838-121
   - norma_id: norm-can-res-juriscan-72788-60
-  modificado_por:
-  - norma_id: norm-can-o-2023-09-28
   fundamentos_derecho:
   - norma_id: norm-can-d-81-2010
   articulos:
-  - norma_id: Disposición Final Primera
   - norma_id: norm-can-l-14-1990
   - norma_id: norm-can-d-106-2009
   - norma_id: norm-can-d-114-2011
@@ -328,20 +200,18 @@ fundamentos_derecho:
 - norma_id: norm-can-l-14-1990
 - norma_id: norm-can-d-106-2009
 - norma_id: norm-can-d-81-2010
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-can-o-2007-03-27
 - norma_id: norm-can-d-104-2010
 - norma_id: norm-can-o-2010-12-13
 - norma_id: norm-can-d-114-2011
-- norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-rd-1834-2008
 - norma_id: norm-es-rd-39-1997
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 - norma_id: norm-es-2010-4518
 ---
-# Orden de 9 de octubre de 2013, por la que se desarrolla el [Decreto 81/2010](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md), de 8 de julio, por el que se aprueba el Reglamento Orgánico de los centros docentes públicos no universitarios de la Comunidad Autónoma de Canarias, en lo referente a su organización y funcionamiento.
+# Orden de 9 de octubre de 2013, por la que se desarrolla el Decreto 81/2010, de 8 de julio, por el que se aprueba el Reglamento Orgánico de los centros docentes públicos no universitarios de la Comunidad Autónoma de Canarias, en lo referente a su organización y funcionamiento.
 
 ## Preámbulo
 
@@ -349,9 +219,9 @@ fundamentos_derecho:
 
 adecuar perfectamente su proyecto educativo a los compromisos, tanto nacionales como internacionales, asumidos por el sistema educativo en el que están insertos. Esta adecuación resulta esencial para superar la difícil situación actual. En este momento, la Consejería de Educación, Universidades y Sostenibilidad se enfrenta a un reto histórico: reducir la tasa de abandono escolar temprano de forma continuada hasta alcanzar una tasa del 10% en el año 2020. Alcanzar este logro supondría que la enseñanza obligatoria y las enseñanzas pre y postobligatorias se habrían universalizado o, lo que es lo mismo, se habría garantizado un puesto escolar desde 3 hasta 18 años. Este es el objetivo que centros, servicios educativos y administraciones públicas tienen por delante:
 universalizar la educación mejorando los resultados. La respuesta a retos como este por parte de los centros que utilizan de manera más eficaz las competencias que tienen atribuidas es mantenerse en un proceso continuo de mejora que, aprovechando los logros alcanzados en cada uno de sus ámbitos de actuación, les permita avanzar en otros nuevos. Para ello, la estructura de estos centros combina el adecuado funcionamiento de los órganos formales con la existencia de otros órganos creados al efecto
-(adhocracia) para la resolución de problemas o tareas que puedan dificultar, en un momento determinado, el normal funcionamiento de los órganos formales, y que requieran un tipo de composición diferente. Además, la cultura institucional en estos centros se caracteriza por un alto compromiso entre estos y las familias, por unas altas expectativas respecto a los logros educativos y por un profundo sentido de la corresponsabilidad en la consecución de sus objetivos; lo que, unido a una amplia cultura democrática permite la búsqueda permanente de nuevas oportunidades de aprendizaje y un compromiso con el trabajo bien hecho. A estos factores se une la realización de proyectos y el aprovechamiento de las experiencias generadas en cada uno de estos centros como medio para generar una organización inteligente. Conscientes, por tanto, de la complejidad de los centros educativos y de la dificultad que esto supone para obtener los mejores resultados de aprendizaje en cada uno de ellos, así como de la necesidad de mejorar su eficacia para alcanzar el logro colectivo de aumentar el éxito escolar y reducir la tasa de abandono escolar temprano, se dictan las presentes instrucciones de organización y funcionamiento de los centros docentes públicos que imparten las enseñanzas de Educación Infantil, Educación Primaria, Educación Secundaria y Formación Profesional de Grado Superior en el ámbito de la Comunidad Autónoma de Canarias. Así pues, la finalidad de estas instrucciones es contribuir a la utilización eficaz de las competencias que los centros tienen atribuidas, fortaleciendo la equidad y la calidad del sistema educativo; promover la cultura democrática en estos y facilitar la adopción de decisiones justas que eviten cualquier tipo de discriminación. La presente Orden desarrolla el [Decreto 81/2010](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md), de 8 de julio, por el que se aprueba el Reglamento Orgánico de los centros docentes públicos no universitarios de la Comunidad Autónoma de Canarias (BOC nº 143, de 22 de julio), que regula, para nuestro ámbito de gestión, una parte tan destacada de la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de Educación, como la referida al funcionamiento de los centros, materia a la que la propia Ley dedica su Título V.
+(adhocracia) para la resolución de problemas o tareas que puedan dificultar, en un momento determinado, el normal funcionamiento de los órganos formales, y que requieran un tipo de composición diferente. Además, la cultura institucional en estos centros se caracteriza por un alto compromiso entre estos y las familias, por unas altas expectativas respecto a los logros educativos y por un profundo sentido de la corresponsabilidad en la consecución de sus objetivos; lo que, unido a una amplia cultura democrática permite la búsqueda permanente de nuevas oportunidades de aprendizaje y un compromiso con el trabajo bien hecho. A estos factores se une la realización de proyectos y el aprovechamiento de las experiencias generadas en cada uno de estos centros como medio para generar una organización inteligente. Conscientes, por tanto, de la complejidad de los centros educativos y de la dificultad que esto supone para obtener los mejores resultados de aprendizaje en cada uno de ellos, así como de la necesidad de mejorar su eficacia para alcanzar el logro colectivo de aumentar el éxito escolar y reducir la tasa de abandono escolar temprano, se dictan las presentes instrucciones de organización y funcionamiento de los centros docentes públicos que imparten las enseñanzas de Educación Infantil, Educación Primaria, Educación Secundaria y Formación Profesional de Grado Superior en el ámbito de la Comunidad Autónoma de Canarias. Así pues, la finalidad de estas instrucciones es contribuir a la utilización eficaz de las competencias que los centros tienen atribuidas, fortaleciendo la equidad y la calidad del sistema educativo; promover la cultura democrática en estos y facilitar la adopción de decisiones justas que eviten cualquier tipo de discriminación. La presente Orden desarrolla el [Decreto 81/2010](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md), de 8 de julio, por el que se aprueba el Reglamento Orgánico de los centros docentes públicos no universitarios de la Comunidad Autónoma de Canarias (BOC nº 143, de 22 de julio), que regula, para nuestro ámbito de gestión, una parte tan destacada de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de Educación, como la referida al funcionamiento de los centros, materia a la que la propia Ley dedica su Título V.
 
-A partir de las directrices esenciales, marcadas por dicho Decreto, la presente Orden sigue, ante todo, la pauta de que una única norma desarrolle la organización y el funcionamiento de todos los centros escolares, de modo que, donde hasta ahora había una orden referida a las escuelas de Educación Infantil o colegios de Educación Primaria y otra a los institutos de Educación Secundaria, ahora haya una regulación que afecta, con carácter general, a todos los centros que oferten Educación Infantil, Educación Primaria, Educación Secundaria y Ciclos Formativos de Grado Superior. Sin embargo, aun cuando este aspecto es importante en el desarrollo de esta Orden, probablemente lo más destacado de la misma es la revisión profunda que se hace a la estructura de las órdenes vigentes hasta ahora. El tiempo transcurrido desde su entrada en vigor ha permitido comprobar la necesidad de una mejora en la sistematización de su estructura y de una clarificación de su contenido, circunstancias ambas que facilitan la adecuada comprensión de una norma que, con seguridad, será de las más consultadas y aplicadas en la vida diaria de los centros escolares. Por lo demás, se mantiene el modelo de habilitación establecido en las órdenes anteriores, que posibilita que los centros directivos puedan dictar instrucciones específicas, conjuntas o individuales que permitan aplicar la Orden. Las debidas garantías de seguridad jurídica, en el caso de estas instrucciones, quedan salvaguardadas por aplicación de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común (BOE nº 285, de 27 de noviembre), por cuanto permite, en su artículo 21, que los órganos administrativos puedan dirigir las actividades de sus órganos jerárquicamente dependientes mediante instrucciones y órdenes de servicio que no necesariamente deben publicarse en Boletín Oficial. De otra parte, la presente Orden detalla también algunos aspectos del [Decreto 106/2009](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md), de 28 de julio, por el que se regula la función directiva en los centros docentes públicos no universitarios dependientes de la Comunidad Autónoma de Canarias (BOC nº 155, de 11 de agosto), en particular, en lo referido a determinadas preferencias reconocidas a las personas que desempeñan cargos directivos. Por último, es importante, además, resaltar la aprobación del [Decreto 114/2011](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md), de 11 de mayo, por el que se regula la convivencia en el ámbito educativo de la Comunidad Autónoma de Canarias (BOC nº 108, de 2 de junio), que desarrolla la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, que establece, en su artículo 1, entre los principios inspiradores del sistema educativo español, la educación para la prevención de conflictos y para la resolución pacífica de estos, así como la no violencia en todos los ámbitos de la vida personal, familiar y social. El compromiso de la comunidad educativa tiene que hacerse efectivo con el mantenimiento o la mejora del clima escolar en las aulas y en los centros docentes mediante la incorporación, entre otras, de medidas dirigidas a potenciar la educación para la convivencia, lo que aconseja adaptar el contenido de la presente Orden. Las instrucciones concretas que son objeto de esta Orden se desarrollan de acuerdo con el siguiente índice:
+A partir de las directrices esenciales, marcadas por dicho Decreto, la presente Orden sigue, ante todo, la pauta de que una única norma desarrolle la organización y el funcionamiento de todos los centros escolares, de modo que, donde hasta ahora había una orden referida a las escuelas de Educación Infantil o colegios de Educación Primaria y otra a los institutos de Educación Secundaria, ahora haya una regulación que afecta, con carácter general, a todos los centros que oferten Educación Infantil, Educación Primaria, Educación Secundaria y Ciclos Formativos de Grado Superior. Sin embargo, aun cuando este aspecto es importante en el desarrollo de esta Orden, probablemente lo más destacado de la misma es la revisión profunda que se hace a la estructura de las órdenes vigentes hasta ahora. El tiempo transcurrido desde su entrada en vigor ha permitido comprobar la necesidad de una mejora en la sistematización de su estructura y de una clarificación de su contenido, circunstancias ambas que facilitan la adecuada comprensión de una norma que, con seguridad, será de las más consultadas y aplicadas en la vida diaria de los centros escolares. Por lo demás, se mantiene el modelo de habilitación establecido en las órdenes anteriores, que posibilita que los centros directivos puedan dictar instrucciones específicas, conjuntas o individuales que permitan aplicar la Orden. Las debidas garantías de seguridad jurídica, en el caso de estas instrucciones, quedan salvaguardadas por aplicación de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común (BOE nº 285, de 27 de noviembre), por cuanto permite, en su artículo 21, que los órganos administrativos puedan dirigir las actividades de sus órganos jerárquicamente dependientes mediante instrucciones y órdenes de servicio que no necesariamente deben publicarse en Boletín Oficial. De otra parte, la presente Orden detalla también algunos aspectos del [Decreto 106/2009](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md), de 28 de julio, por el que se regula la función directiva en los centros docentes públicos no universitarios dependientes de la Comunidad Autónoma de Canarias (BOC nº 155, de 11 de agosto), en particular, en lo referido a determinadas preferencias reconocidas a las personas que desempeñan cargos directivos. Por último, es importante, además, resaltar la aprobación del [Decreto 114/2011](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md), de 11 de mayo, por el que se regula la convivencia en el ámbito educativo de la Comunidad Autónoma de Canarias (BOC nº 108, de 2 de junio), que desarrolla la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, que establece, en su artículo 1, entre los principios inspiradores del sistema educativo español, la educación para la prevención de conflictos y para la resolución pacífica de estos, así como la no violencia en todos los ámbitos de la vida personal, familiar y social. El compromiso de la comunidad educativa tiene que hacerse efectivo con el mantenimiento o la mejora del clima escolar en las aulas y en los centros docentes mediante la incorporación, entre otras, de medidas dirigidas a potenciar la educación para la convivencia, lo que aconseja adaptar el contenido de la presente Orden. Las instrucciones concretas que son objeto de esta Orden se desarrollan de acuerdo con el siguiente índice:
 
 ### Capítulo PRELIMINAR
 
@@ -419,7 +289,7 @@ Artº. 56.- Protección de datos de carácter personal. Artº. 57.- Propiedad in
 
 ### Disposiciones finales
 
-Por cuanto antecede, de conformidad con las competencias atribuidas en virtud de los artículos 32 y 37 de la [Ley 1/1983](../../madrid/01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md), de 14 de abril, del Gobierno y de la Administración de la Comunidad Autónoma de Canarias (BOC nº 11, de 30 de abril); en el artículo 29 de la [Ley 14/1990](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md), de 26 de julio, de Reforma de la Ley 8/1986, de 18 de noviembre, de Régimen Jurídico de las Administraciones Públicas de Canarias (BOC nº 96, de 1 de agosto); y en virtud de la habilitación expresa prevista en la Disposición Final Primera del [Decreto 81/2010](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md), de
+Por cuanto antecede, de conformidad con las competencias atribuidas en virtud de los artículos 32 y 37 de la Ley 1/1983, de 14 de abril, del Gobierno y de la Administración de la Comunidad Autónoma de Canarias (BOC nº 11, de 30 de abril); en el artículo 29 de la [Ley 14/1990](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md), de 26 de julio, de Reforma de la Ley 8/1986, de 18 de noviembre, de Régimen Jurídico de las Administraciones Públicas de Canarias (BOC nº 96, de 1 de agosto); y en virtud de la habilitación expresa prevista en la Disposición Final Primera del [Decreto 81/2010](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md), de
 
 8 de julio, por el que se aprueba el Reglamento Orgánico de los centros docentes públicos no universitarios de la Comunidad Autónoma de Canarias (BOC nº 143, de 22 de julio),
 DISPONGO:
@@ -893,7 +763,7 @@ determine al efecto para este proceso, quedando una copia firmada por los intere
 
 citado Real Decreto sobre «Ampliación de la atribución de docencia», se podrá reducir el número de profesorado que imparte docencia a un mismo grupo en los dos primeros cursos de Educación Secundaria Obligatoria y con profesorado con la debida cualificación. A los efectos de atribución docente en la asignación de horarios, se tendrá en cuenta la siguiente tabla:
 
-3. Para la elaboración de los horarios del profesorado del cuerpo de maestros adscritos a la Educación Secundaria Obligatoria, en función de la disposición transitoria primera de la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación (BOE nº 106, de 4 de mayo), será prioriMateria/Especialidades del profesorado Materia Matemáticas/Biología y Geología/Física y Química/Tecnología Matemáticas/Ciencias de la Naturaleza/ Tecnologías Lengua Castellana y Literatura/Lengua Extranjera (Alemán/Francés/Inglés/Italiano)/Geografía e Historia Lengua Castellana y Literatura Geografía e Historia/Lengua Castellana y Literatura/Lengua Extranjera (Alemán/Francés/Inglés/Italiano) Ciencias Sociales, Geografía e Historia
+3. Para la elaboración de los horarios del profesorado del cuerpo de maestros adscritos a la Educación Secundaria Obligatoria, en función de la disposición transitoria primera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (BOE nº 106, de 4 de mayo), será prioriMateria/Especialidades del profesorado Materia Matemáticas/Biología y Geología/Física y Química/Tecnología Matemáticas/Ciencias de la Naturaleza/ Tecnologías Lengua Castellana y Literatura/Lengua Extranjera (Alemán/Francés/Inglés/Italiano)/Geografía e Historia Lengua Castellana y Literatura Geografía e Historia/Lengua Castellana y Literatura/Lengua Extranjera (Alemán/Francés/Inglés/Italiano) Ciencias Sociales, Geografía e Historia
 
 taria la asignación de horas de carácter lectivo de aquellas materias de primero y de segundo de Educación Secundaria Obligatoria, así como de las medidas de atención a la diversidad desarrolladas en estos cursos u otras horas que tengan este carácter hasta completar el total de horas lectivas correspondientes.
 
@@ -931,7 +801,7 @@ en la normativa vigente. En este supuesto, fijado el orden de elección de los m
 
 1. El horario del profesorado que imparte clase en más de un centro se elaborará, coordinadamente y con carácter previo, por las respectivas jefaturas de estudio, siguiendo las indicaciones de la Inspección Educativa. Las horas complementarias que este profesorado debe realizar en cada centro guardarán la debida proporción con las horas lectivas asignadas. En todo caso, se procurará agrupar sus horas para que no asista a más de un centro en la misma jornada.
 
-2. Cuando no fuera posible ampliar la atribución docente de una profesora o profesor funcionario conforme a lo previsto en el artículo 39, se verá obligado a compartir centro, debiendo hacerlo la persona con destino provisional en el centro o, en su defecto, con menor antigüedad con destino definitivo en el mismo, en el supuesto de que sean varios los miembros del departamento de coordinación didáctica de esa especialidad. Todo ello en consonancia con el artículo 28 de esta Orden y según lo regulado al efecto en la disposición adicional quinta de la Orden de 2 de agosto de 2010, por la que se determinan los puestos de trabajo docentes de carácter singular, sus condiciones y requisitos y se establecen las normas aplicables a los concursos de traslados que se convoquen para funcionarios y funcionarias de los Cuerpos docentes a que se refiere la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, así como a la ordenación del personal docente, en el ámbito de la Comunidad Autónoma de Canarias (BOC nº 157, de 11 de agosto).
+2. Cuando no fuera posible ampliar la atribución docente de una profesora o profesor funcionario conforme a lo previsto en el artículo 39, se verá obligado a compartir centro, debiendo hacerlo la persona con destino provisional en el centro o, en su defecto, con menor antigüedad con destino definitivo en el mismo, en el supuesto de que sean varios los miembros del departamento de coordinación didáctica de esa especialidad. Todo ello en consonancia con el artículo 28 de esta Orden y según lo regulado al efecto en la disposición adicional quinta de la Orden de 2 de agosto de 2010, por la que se determinan los puestos de trabajo docentes de carácter singular, sus condiciones y requisitos y se establecen las normas aplicables a los concursos de traslados que se convoquen para funcionarios y funcionarias de los Cuerpos docentes a que se refiere la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, así como a la ordenación del personal docente, en el ámbito de la Comunidad Autónoma de Canarias (BOC nº 157, de 11 de agosto).
 
 #### Artículo 43. Confección de horarios individuales por la jefatura de estudios.
 
@@ -979,7 +849,7 @@ Asimismo, siempre que haya alumnado que, por cualquier motivo (actividades extra
 
 1. Las personas responsables de los centros escolares deberán prevenir y controlar el absentismo escolar. En particular, están obligadas a colaborar con los servicios municipales competentes para garantizar la escolaridad obligatoria y para evitar y resolver, en su caso, las situaciones de riesgo de menores escolarizados en Educación Primaria o Educación Secundaria Obligatoria. A este respecto, será de aplicación lo previsto en la disposición adicional
 
-#### Sexta. del [Decreto 114/2011](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md), de 11 de mayo, por el que se regula la convivencia en el ámbito educativo de la Comunidad Autónoma de Canarias.
+#### Sexta. del Decreto 114/2011, de 11 de mayo, por el que se regula la convivencia en el ámbito educativo de la Comunidad Autónoma de Canarias.
 
 2. A principio de curso, los tutores y las tutoras darán cuenta de las normas sobre el control de asistencia al alumnado de su grupo, a sus padres, madres o representantes legales, reiterándoles la importancia de la asistencia y la puntualidad a clase. La dirección informará al Consejo Escolar, al menos trimestralmente, de la incidencia del absentismo escolar en el centro. Estos informes se incorporarán a la memoria final de curso. A tal efecto, podrá existir profesorado tutor de faltas, que destinará sus horas complementarias disponibles a la realización de estas funciones. En las actas de cada sesión de evaluación se dejará constancia del absentismo del alumnado.
 
@@ -1289,7 +1159,7 @@ Modelismo y Maquetismo, Moldes y Reproducciones, Talla en Piedra y Madera, Técn
 
 [Decreto 81/2010](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md), de 8 de julio, por el que se aprueba el Reglamento Orgánico de los centros docentes públicos no universitarios de la Comunidad Autónoma de Canarias.»
 
-#### Disposición final segunda. Modificación de la [Orden de 13 de diciembre de 2010](../06_atencion_diversidad_y_orientacion/O13_12_2010_regula_atencion_alumnado_necesidades_especificas_apoyo_educativo.md), por la.
+#### Disposición final segunda. Modificación de la Orden de 13 de diciembre de 2010, por la.
 
 que se regula la atención al alumnado con necesidades específicas de apoyo educativo en la Comunidad Autónoma de Canarias (BOC nº 250, de 22 de diciembre). El inciso final del apartado 2 del artículo 24 de la [Orden de 13 de diciembre de 2010](../06_atencion_diversidad_y_orientacion/O13_12_2010_regula_atencion_alumnado_necesidades_especificas_apoyo_educativo.md), por la que se regula la atención al alumnado con necesidades específicas de apoyo educativo en la Comunidad Autónoma de Canarias (BOC nº 250, de 22 de diciembre), se modifica, quedando redactado como sigue: «La Dirección General de Ordenación, Innovación y Promoción Educativa establecerá los aspectos organizativos de los CEE».
 
@@ -1305,25 +1175,19 @@ La presente Orden entrará en vigor al día siguiente de su publicación en el B
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
+### Relaciones Directas
 - **Desarrolla**: [**D81_2010 Reglamento Organico de Centros (ROC)**](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
-- **Desarrolla**: [**D81_2010 Reglamento Organico de Centros (ROC)**](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) (Título V)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título V)
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título V)
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título V)
-- **Desarrolla**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md) (Art. 21, Art. 1)
-- **Desarrolla**: [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md) (Art. 21, Art. 1)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 21, Art. 1)
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 21, Art. 1)
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 21, Art. 1)
-- **Desarrolla**: [**D81_2010 Reglamento Organico de Centros (ROC)**](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) desde *(Capítulo PRELIMINAR, Art. 1)*
-- **Desarrolla**: [**D81_2010 Reglamento Organico de Centros (ROC)**](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) (Art. 36) desde *(Capítulo III. Centros QUE imparten educación infantil y educación primaria., Art. 14)*
-- **Desarrolla**: [**D81_2010 Reglamento Organico de Centros (ROC)**](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) desde *(Capítulo IV. Centros QUE imparten enseñanzas de educación secundaria y formación profesional de grado superior., Art. 27)*
-- **Fundamentado en**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md) (Art. 32, Art. 37, Art. 29, D. Final Primera) desde *(Capítulo V. Aspectos organizativos comunes., D. Derogatoria ....)*
-- **Fundamentado en**: [**D81_2010 Reglamento Organico de Centros (ROC)**](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) (Art. 32, Art. 37, Art. 29, D. Final Primera) desde *(Capítulo V. Aspectos organizativos comunes., D. Derogatoria ....)*
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 39, Art. 28, D. Adicional quinta) desde *(Capítulo IV. Centros QUE imparten enseñanzas de educación secundaria y formación profesional de grado superior., Art. 42)*
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 39, Art. 28, D. Adicional quinta) desde *(Capítulo IV. Centros QUE imparten enseñanzas de educación secundaria y formación profesional de grado superior., Art. 42)*
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 39, Art. 28, D. Adicional quinta) desde *(Capítulo IV. Centros QUE imparten enseñanzas de educación secundaria y formación profesional de grado superior., Art. 42)*
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Desarrolla**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
+- **Desarrolla**: [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
+- **Concordancia**: [**D81_2010 Reglamento Organico de Centros (ROC)**](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- **Fundamentado en**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- **Fundamentado en**: [**D81_2010 Reglamento Organico de Centros (ROC)**](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
 - **Fundamentado en**: [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
 - **Fundamentado en**: [**BOE-A-2010-4518**](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
@@ -1332,6 +1196,14 @@ La presente Orden entrará en vigor al día siguiente de su publicación en el B
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Cita**: [**D81_2010 Reglamento Organico de Centros (ROC)**](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- **Cita**: [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
+- **Cita**: [**BOE-A-2010-4518**](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
+- **Cita**: [**RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**](../../../estatal/02_gestion_y_administracion_centros/RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md)
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**RD39_1997 Reglamento de los Servicios de Prevencion**](../../../estatal/02_gestion_y_administracion_centros/RD39_1997_aprueba_reglamento_servicios_prevencion.md)
 - **Fundamento de**: [**D81_2010 Reglamento Organico de Centros (ROC)**](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
 - **Fundamento de**: [**Resolucion BOC 27**](../03_ordenacion_curricular_y_ensenanzas/R10_12_2024_dictan_instrucciones_orientaciones_implantacion_desarrollo_oferta.md)
 - **Fundamento de**: [**Resolucion BOC 55**](../03_ordenacion_curricular_y_ensenanzas/R26_6_2025_dictan_instrucciones_especificas_complementarias_curso_organizacion.md)
@@ -1339,36 +1211,36 @@ La presente Orden entrará en vigor al día siguiente de su publicación en el B
 - **Fundamento de**: [**Resolucion BOC 1**](../01_marco_normativo_general_y_organico/R30_6_2017_dictan_instrucciones_actuacion_centros_docentes_sostenidos.md)
 - **Fundamento de**: [**Resolucion BOC 126**](../07_convivencia_bienestar_y_protocolos/R21_6_2018_dictan_instrucciones_organizacion_funcionamiento_dirigidas_centros.md)
 - **Fundamento de**: [**Resolucion BOC 57**](../03_ordenacion_curricular_y_ensenanzas/R27_6_2023_resoluci_n_junio_direcci_n_general.md)
-- **Fundamento de**: [**Resolucion BOC 93**](./R3_6_2024_resoluci_n_junio.md)
+- **Fundamento de**: [**Resolucion BOC 93**](./R3_6_2024_convoca_proceso_aprueba_calendario_renovacion_consejos_escolares_2024_2025.md)
 - **Fundamento de**: [**Resolucion BOC 89**](./R20_2_2025_escolarizacion_servicios_complementarios_establece_calendario_escolar.md)
 - **Fundamento de**: [**Resolucion BOC 139**](../08_personal_docente/R24_2_2026_dictan_instrucciones_regulacion_periodo_vacacional_regimen.md)
-- **Fundamento de**: [**Resolucion BOC 92**](./R26_5_2026_resoluci_n_mayo.md)
+- **Fundamento de**: [**Resolucion BOC 92**](./R26_5_2026_convoca_proceso_aprueba_calendario_renovacion_consejos_escolares_centros_sostenidos_fondos_publicos.md)
 - **Fundamento de**: [**Resolucion BOC 87**](./R29_5_2026_dictan_instrucciones_especificas_complementarias_curso_organizacion.md)
 - **Fundamento de**: [**Resolucion BOC 121**](../06_atencion_diversidad_y_orientacion/R9_2_2011_dictan_instrucciones_procedimientos_plazos_atencion_educativa.md)
 - **Fundamento de**: [**Resolucion BOC 60**](../03_ordenacion_curricular_y_ensenanzas/R13_5_2015_innovacion_promocion_educativa_universidades_sostenibilidad_establecen.md)
-- **En concordancia con**: `norm-es-c-1978` desde *(Capítulo IV. Centros QUE imparten enseñanzas de educación secundaria y formación profesional de grado superior.)*
-- **En concordancia con**: [**D81_2010 Reglamento Organico de Centros (ROC)**](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) desde *(Capítulo III. Centros QUE imparten educación infantil y educación primaria., Art. 10)*
-- **En concordancia con**: [**D81_2010 Reglamento Organico de Centros (ROC)**](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) desde *(Capítulo III. Centros QUE imparten educación infantil y educación primaria., Art. 12)*
-- **En concordancia con**: [**D81_2010 Reglamento Organico de Centros (ROC)**](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) desde *(Capítulo IV. Centros QUE imparten enseñanzas de educación secundaria y formación profesional de grado superior., Art. 24)*
-- **Cita a**: [**D81_2010 Reglamento Organico de Centros (ROC)**](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) desde *(Capítulo V. Aspectos organizativos comunes., D. Derogatoria ....)*
-- **Cita a**: [**D81_2010 Reglamento Organico de Centros (ROC)**](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) desde *(Capítulo I. Autonomía de los centros y participación democrática., Art. 2)*
-- **Cita a**: [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md) desde *(Capítulo I. Autonomía de los centros y participación democrática., Art. 3)*
-- **Cita a**: [**BOE-A-2010-4518**](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md) desde *(Capítulo I. Autonomía de los centros y participación democrática., Art. 4)*
-- **Cita a**: `norm-es-c-1978` desde *(Capítulo II. Régimen de funcionamiento de los centros educativos., Art. 9)*
-- **Cita a**: [**D81_2010 Reglamento Organico de Centros (ROC)**](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) desde *(Capítulo II. Régimen de funcionamiento de los centros educativos., Art. 9)*
-- **Cita a**: [**D81_2010 Reglamento Organico de Centros (ROC)**](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) desde *(Capítulo III. Centros QUE imparten educación infantil y educación primaria., Art. 11)*
-- **Cita a**: [**D81_2010 Reglamento Organico de Centros (ROC)**](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) desde *(Capítulo III. Centros QUE imparten educación infantil y educación primaria., Art. 13)*
-- **Cita a**: `norm-es-c-1978` (Art. 28) desde *(Capítulo IV. Centros QUE imparten enseñanzas de educación secundaria y formación profesional de grado superior., Art. 28)*
-- **Cita a**: `norm-es-c-1978` desde *(Capítulo IV. Centros QUE imparten enseñanzas de educación secundaria y formación profesional de grado superior., Art. 29)*
-- **Cita a**: [**D81_2010 Reglamento Organico de Centros (ROC)**](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) (Art. 36) desde *(Capítulo IV. Centros QUE imparten enseñanzas de educación secundaria y formación profesional de grado superior., Art. 32)*
-- **Cita a**: [**RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**](../../../estatal/02_gestion_y_administracion_centros/RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md) desde *(Capítulo IV. Centros QUE imparten enseñanzas de educación secundaria y formación profesional de grado superior., Art. 39)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Transitoria primera) desde *(Capítulo IV. Centros QUE imparten enseñanzas de educación secundaria y formación profesional de grado superior., Art. 39)*
-- **Cita a**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Transitoria primera) desde *(Capítulo IV. Centros QUE imparten enseñanzas de educación secundaria y formación profesional de grado superior., Art. 39)*
-- **Cita a**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Transitoria primera) desde *(Capítulo IV. Centros QUE imparten enseñanzas de educación secundaria y formación profesional de grado superior., Art. 39)*
-- **Cita a**: [**D81_2010 Reglamento Organico de Centros (ROC)**](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) desde *(Capítulo IV. Centros QUE imparten enseñanzas de educación secundaria y formación profesional de grado superior., Art. 45)*
-- **Cita a**: [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md) desde *(Capítulo V. Aspectos organizativos comunes., Art. 46)*
-- **Cita a**: [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md) desde *(Capítulo V. Aspectos organizativos comunes., Art. 48)*
-- **Cita a**: [**RD39_1997 Reglamento de los Servicios de Prevencion**](../../../estatal/02_gestion_y_administracion_centros/RD39_1997_aprueba_reglamento_servicios_prevencion.md) (Art. 35) desde *(Capítulo V. Aspectos organizativos comunes., Art. 65)*
-- **Cita a**: [**D81_2010 Reglamento Organico de Centros (ROC)**](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) desde *(Capítulo V. Aspectos organizativos comunes., D. Adicional quinta. Asociaciones del alumnado y de padres y madres del.)*
-- **Cita a**: `norm-es-c-1978` desde *(Capítulo V. Aspectos organizativos comunes., D. Adicional sexta. Situaciones especiales de escolarización.)*
-- **Cita a**: [**D81_2010 Reglamento Organico de Centros (ROC)**](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md) desde *(Capítulo V. Aspectos organizativos comunes., D. Final primera. Modificación de la Orden de 29 de agosto de 2003, por la.)*
+- **Fundamentos derecho**: [**D81_2010 Reglamento Organico de Centros (ROC)**](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- **Articulos**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- **Articulos**: [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
+- **Articulos**: [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**](../../../estatal/02_gestion_y_administracion_centros/RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md)
+- **Articulos**: [**RD39_1997 Reglamento de los Servicios de Prevencion**](../../../estatal/02_gestion_y_administracion_centros/RD39_1997_aprueba_reglamento_servicios_prevencion.md)
+- **Articulos**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**BOE-A-2010-4518**](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
+
+### Fundamentos de Derecho
+- [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- [**D106_2009 Funcion Directiva en Centros Docentes Publicos**](./D106_2009_regula_funcion_directiva_centros_docentes_publicos.md)
+- [**D81_2010 Reglamento Organico de Centros (ROC)**](./D81_2010_aprueba_reglamento_organico_centros_docentes_publicos.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**Orden Admisión 2007**](../05_alumnado_y_servicios_escolares/O27_3_2007_desarrolla_procedimiento_admision_alumnado_ensenanzas_no_universitarias.md)
+- [**D104_2010 Atencion a la Diversidad en Ensenanza No Universitaria**](../06_atencion_diversidad_y_orientacion/D104_2010_regula_atencion_diversidad_alumnado_ensenanza_no_universitaria.md)
+- [**Orden NEAE 2010**](../06_atencion_diversidad_y_orientacion/O13_12_2010_regula_atencion_alumnado_necesidades_especificas_apoyo_educativo.md)
+- [**D114_2011 Decreto de Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
+- [**RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**](../../../estatal/02_gestion_y_administracion_centros/RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md)
+- [**RD39_1997 Reglamento de los Servicios de Prevencion**](../../../estatal/02_gestion_y_administracion_centros/RD39_1997_aprueba_reglamento_servicios_prevencion.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**BOE-A-2010-4518**](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
+

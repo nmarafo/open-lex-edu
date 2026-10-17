@@ -38,210 +38,14 @@ relaciones:
     - Art. 44
   - norma_id: norm-es-2001-7022
   - norma_id: norm-es-l-39-2015
-  - norma_id: norm-es-lo-2-2006
-  - norma_id: norm-es-2021-20113
-  - norma_id: norm-es-2010-12201
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 2
-  - norma_id: norm-es-2001-7022
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 2
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 2
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 2
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 3
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 3
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 3
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - Art. 9
-    articulos_destino:
-    - Art. 4
-  - norma_id: norm-es-2001-7022
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - Art. 9
-    articulos_destino:
-    - Art. 4
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - Art. 9
-    articulos_destino:
-    - Art. 4
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - Art. 9
-    articulos_destino:
-    - Art. 4
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - Art. 9
-  - norma_id: norm-es-2001-7022
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - Art. 9
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - Art. 9
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - Art. 9
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - D. Adicional segunda. Convalidación del módulo profesional de Formación y orientación
-      laboral aportando el título de Técnico Superior en Prevención de Riesgos Profesionales,
-      derivado de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md),
-      de 3 de octubre, de Ordenación General del Sistema Educativo.
-  - norma_id: norm-es-2001-7022
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - D. Adicional segunda. Convalidación del módulo profesional de Formación y orientación
-      laboral aportando el título de Técnico Superior en Prevención de Riesgos Profesionales,
-      derivado de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md),
-      de 3 de octubre, de Ordenación General del Sistema Educativo.
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - D. Adicional segunda. Convalidación del módulo profesional de Formación y orientación
-      laboral aportando el título de Técnico Superior en Prevención de Riesgos Profesionales,
-      derivado de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md),
-      de 3 de octubre, de Ordenación General del Sistema Educativo.
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - D. Adicional segunda. Convalidación del módulo profesional de Formación y orientación
-      laboral aportando el título de Técnico Superior en Prevención de Riesgos Profesionales,
-      derivado de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md),
-      de 3 de octubre, de Ordenación General del Sistema Educativo.
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - D. Adicional tercera. Convalidación del módulo profesional de Formación y Orientación
-      Laboral.
   - norma_id: norm-es-rd-39-1997
     capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
     seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
     articulos_origen:
     - D. Adicional tercera. Convalidación del módulo profesional de Formación y Orientación
       Laboral.
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - D. Adicional tercera. Convalidación del módulo profesional de Formación y Orientación
-      Laboral.
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - D. Adicional tercera. Convalidación del módulo profesional de Formación y Orientación
-      Laboral.
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - D. Transitoria segunda. Convalidación de módulos de Formación y orientación
-      laboral de títulos amparados en la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md),
-      de 3 de octubre, de Ordenación General del Sistema Educativo.
-  - norma_id: norm-es-2001-7022
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - D. Transitoria segunda. Convalidación de módulos de Formación y orientación
-      laboral de títulos amparados en la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md),
-      de 3 de octubre, de Ordenación General del Sistema Educativo.
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - D. Transitoria segunda. Convalidación de módulos de Formación y orientación
-      laboral de títulos amparados en la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md),
-      de 3 de octubre, de Ordenación General del Sistema Educativo.
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - D. Transitoria segunda. Convalidación de módulos de Formación y orientación
-      laboral de títulos amparados en la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md),
-      de 3 de octubre, de Ordenación General del Sistema Educativo.
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - D. Derogatoria única. Derogación de normas.
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - D. Derogatoria única. Derogación de normas.
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - D. Derogatoria única. Derogación de normas.
-  - norma_id: norm-es-2001-7022
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - D. Derogatoria única. Derogación de normas.
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - D. Final cuarta. Entrada en vigor.
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - D. Final cuarta. Entrada en vigor.
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - D. Final cuarta. Entrada en vigor.
   cita:
   - norma_id: norm-es-2001-7022
-  - norma_id: norm-es-2001-7022
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 2
   - norma_id: norm-es-l-39-2015
     capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
     seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
@@ -250,45 +54,6 @@ relaciones:
     articulos_destino:
     - Art. 21
     - Art. 24
-  - norma_id: norm-es-l-39-2015
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - Art. 11
-    articulos_destino:
-    - Art. 121
-    - Art. 122
-  - norma_id: norm-es-l-39-2015
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - Art. 11
-    articulos_destino:
-    - Art. 125
-  - norma_id: norm-es-2001-7022
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - D. Adicional segunda. Convalidación del módulo profesional de Formación y orientación
-      laboral aportando el título de Técnico Superior en Prevención de Riesgos Profesionales,
-      derivado de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md),
-      de 3 de octubre, de Ordenación General del Sistema Educativo.
-    disposiciones_destino:
-    - D. Adicional segunda
-  - norma_id: norm-es-2001-7022
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - D. Transitoria segunda. Convalidación de módulos de Formación y orientación
-      laboral de títulos amparados en la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md),
-      de 3 de octubre, de Ordenación General del Sistema Educativo.
-    disposiciones_destino:
-    - D. Transitoria segunda
-  - norma_id: norm-es-2001-7022
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - D. Final cuarta. Entrada en vigor.
   - norma_id: norm-es-lo-2-2006
     capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
     seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
@@ -306,16 +71,6 @@ relaciones:
     - D. Final cuarta. Entrada en vigor.
   fundamentado_en:
   - norma_id: norm-es-l-39-2015
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 149
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
-    seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
-    articulos_origen:
-    - D. Final segunda. Título competencial.
-    articulos_destino:
-    - Art. 149
   - norma_id: norm-es-lo-2-2006
     capitulo_origen: Capítulo II. Procedimiento para las convalidaciones.
     seccion_origen: Sección 2. ª Finalización del procedimiento. Resolución de convalidaciones
@@ -343,23 +98,21 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-ce-1978
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-2001-7022
   - norma_id: norm-es-rd-39-1997
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2021-979
   - norma_id: norm-es-2010-12201
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-2001-7022
 - norma_id: norm-es-rd-39-1997
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2021-979
 - norma_id: norm-es-2010-12201
 ---
-# [Real Decreto 1085/2020](./RD1085_2020_correccion_errores_real_decreto_establecen_convalidaciones.md), de 9 de diciembre, por el que se establecen convalidaciones de módulos profesionales de los títulos de Formación Profesional del sistema educativo español y las medidas para su aplicación, y se modifica el Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo.
+# Real Decreto 1085/2020, de 9 de diciembre, por el que se establecen convalidaciones de módulos profesionales de los títulos de Formación Profesional del sistema educativo español y las medidas para su aplicación, y se modifica el Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo.
 
 ## Preámbulo
 
@@ -369,15 +122,15 @@ Para ello, primero el Real Decreto 1538/2006, de 15 de diciembre, por el que se 
 
 El sistema de convalidaciones de módulos profesionales de los títulos de Formación Profesional del sistema educativo está actualmente regulado por una serie de Órdenes Ministeriales:
 
-1.º Orden de 20 de diciembre de 2001, por la que se determinan convalidaciones de estudios de formación profesional específica derivada de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo.
+1.º Orden de 20 de diciembre de 2001, por la que se determinan convalidaciones de estudios de formación profesional específica derivada de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo.
 
 2.º Orden ECD/2159/2014, de 7 de noviembre, por la que se establecen convalidaciones entre módulos profesionales de formación profesional del Sistema Educativo Español y medidas para su aplicación.
 
-3.º Orden ECD/1055/2017, de 26 de octubre, por la que se modifica la Orden ECD/2159/2014, de 7 de noviembre, por la que se establecen convalidaciones entre módulos profesionales de formación profesional del Sistema Educativo Español y medidas para su aplicación y se modifica la Orden de 20 de diciembre de 2001, por la que se determinan convalidaciones de estudios de formación profesional específica derivada de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo.
+3.º Orden ECD/1055/2017, de 26 de octubre, por la que se modifica la Orden ECD/2159/2014, de 7 de noviembre, por la que se establecen convalidaciones entre módulos profesionales de formación profesional del Sistema Educativo Español y medidas para su aplicación y se modifica la Orden de 20 de diciembre de 2001, por la que se determinan convalidaciones de estudios de formación profesional específica derivada de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo.
 
 Esta dispersión normativa dificulta la aplicación de criterios homogéneos en los procedimientos de convalidación, lo que hace necesario la aprobación del presente real decreto.
 
-Asimismo, cabe mencionar que este real decreto se adecúa a los principios de buena regulación contenidos en la [Ley 39/2015](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, principios de necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia, en tanto que la complejidad provocada por la coexistencia de varias normas reguladoras, así como de títulos de Formación Profesional definidos tanto en el ámbito de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, como en el ámbito de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, aconseja dictar una nueva disposición, relativa a la convalidación de estudios de Formación Profesional, y por lo tanto derogar las anteriores, que permita reforzar la cooperación entre las Administraciones educativas, no existiendo ninguna alternativa regulatoria menos restrictiva de derechos. Además, resulta coherente con el ordenamiento jurídico y permite una gestión más eficiente de los recursos públicos; de manera que las administraciones educativas y los centros de enseñanza de Formación Profesional puedan agilizar, en el ejercicio de sus competencias, las convalidaciones existentes entre módulos profesionales de estas enseñanzas que deben ser resueltas en sus ámbitos respectivos.
+Asimismo, cabe mencionar que este real decreto se adecúa a los principios de buena regulación contenidos en la [Ley 39/2015](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, principios de necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia, en tanto que la complejidad provocada por la coexistencia de varias normas reguladoras, así como de títulos de Formación Profesional definidos tanto en el ámbito de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, como en el ámbito de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, aconseja dictar una nueva disposición, relativa a la convalidación de estudios de Formación Profesional, y por lo tanto derogar las anteriores, que permita reforzar la cooperación entre las Administraciones educativas, no existiendo ninguna alternativa regulatoria menos restrictiva de derechos. Además, resulta coherente con el ordenamiento jurídico y permite una gestión más eficiente de los recursos públicos; de manera que las administraciones educativas y los centros de enseñanza de Formación Profesional puedan agilizar, en el ejercicio de sus competencias, las convalidaciones existentes entre módulos profesionales de estas enseñanzas que deben ser resueltas en sus ámbitos respectivos.
 
 Por otro lado, en el caso de las convalidaciones cuya resolución es competencia del Ministerio de Educación y Formación Profesional, de conformidad con la [Ley 39/2015](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, y teniendo presente el objetivo de mejorar los procedimientos administrativos asociados a las convalidaciones de Formación Profesional, se mantiene un procedimiento que ha impulsado la administración electrónica, reduciendo las cargas administrativas y agilizando la tramitación y resolución de convalidaciones.
 
@@ -397,13 +150,13 @@ En su virtud, a propuesta de la Ministra de Educación y Formación Profesional,
 
 1. Este real decreto será de aplicación a la convalidación de:
 
-a) Módulos profesionales incluidos en títulos de Formación Profesional, de grado medio o de grado superior, derivados de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, según se recoge en el Anexo I.
+a) Módulos profesionales incluidos en títulos de Formación Profesional, de grado medio o de grado superior, derivados de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, según se recoge en el Anexo I.
 
-b) Módulos profesionales incluidos en un título de Formación Profesional de grado medio o de grado superior, derivado de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, cuando se aportan módulos profesionales incluidos en un título de Formación Profesional derivado de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, según se recoge en el Anexo II.
+b) Módulos profesionales incluidos en un título de Formación Profesional de grado medio o de grado superior, derivado de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, cuando se aportan módulos profesionales incluidos en un título de Formación Profesional derivado de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, según se recoge en el Anexo II.
 
 c) Módulos profesionales incluidos en diferentes títulos de Formación Profesional, de grado medio o de grado superior, siendo ambos títulos derivados de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, según se recoge en el Anexo III.
 
-d) Módulos profesionales incluidos en un título de Formación Profesional de grado superior, derivado bien de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, bien de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, cuando se aportan estudios universitarios.
+d) Módulos profesionales incluidos en un título de Formación Profesional de grado superior, derivado bien de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, bien de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, cuando se aportan estudios universitarios.
 
 2. Quedan excluidas del ámbito de aplicación de este real decreto las convalidaciones entre los módulos profesionales de Formación Profesional Básica, a excepción de las condiciones y los procedimientos aplicables, que serán los indicados en el presente real decreto.
 
@@ -489,11 +242,11 @@ b) Certificado de Profesionalidad expedido por la Administración Laboral compet
 
 Las convalidaciones no contempladas en este real decreto se resolverán con carácter individualizado por la Subdirección General de Ordenación e Innovación de la Formación Profesional del Ministerio de Educación y Formación Profesional, en el ámbito de sus competencias, en los siguientes supuestos:
 
-a) Aportación de estudios universitarios oficiales para solicitar la convalidación de módulos profesionales incluidos en títulos de Formación Profesional regulados al amparo de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, o de [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, a excepción del módulo profesional de Lengua Extranjera, según el artículo 4.7 de este real decreto.
+a) Aportación de estudios universitarios oficiales para solicitar la convalidación de módulos profesionales incluidos en títulos de Formación Profesional regulados al amparo de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, o de Ley Orgánica 1/1990, de 3 de octubre, a excepción del módulo profesional de Lengua Extranjera, según el artículo 4.7 de este real decreto.
 
-b) Aportación de títulos de Formación Profesional y Módulos Experimentales de Nivel II o Nivel III, regulados al amparo de la Ley 14/1970, de 4 de agosto, General de Educación y Financiamiento de la Reforma Educativa, para solicitar la convalidación de módulos profesionales incluidos en títulos regulados al amparo de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, o de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, a excepción del módulo profesional de Lengua Extranjera, según el artículo 4.7 de este real decreto.
+b) Aportación de títulos de Formación Profesional y Módulos Experimentales de Nivel II o Nivel III, regulados al amparo de la Ley 14/1970, de 4 de agosto, General de Educación y Financiamiento de la Reforma Educativa, para solicitar la convalidación de módulos profesionales incluidos en títulos regulados al amparo de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, o de la Ley Orgánica 1/1990, de 3 de octubre, a excepción del módulo profesional de Lengua Extranjera, según el artículo 4.7 de este real decreto.
 
-c) Aportación de títulos regulados al amparo de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, para solicitar la convalidación de módulos profesionales incluidos en títulos regulados al amparo de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre.
+c) Aportación de títulos regulados al amparo de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, para solicitar la convalidación de módulos profesionales incluidos en títulos regulados al amparo de la Ley Orgánica 1/1990, de 3 de octubre.
 
 #### Artículo 10. Resolución y registro de las solicitudes de convalidación.
 
@@ -523,9 +276,9 @@ La equivalencia específica vinculada a titulaciones declaradas equivalentes apa
 
 La equivalencia genérica, ligada al nivel educativo y no a un título concreto, vinculada a formaciones externas al sistema educativo español e impartidas por centros autorizados, será la declarada equivalente mediante la normativa correspondiente del Ministerio de Educación y Formación Profesional.
 
-#### Disposición adicional segunda. Convalidación del módulo profesional de Formación y orientación laboral aportando el título de Técnico Superior en Prevención de Riesgos Profesionales, derivado de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo.
+#### Disposición adicional segunda. Convalidación del módulo profesional de Formación y orientación laboral aportando el título de Técnico Superior en Prevención de Riesgos Profesionales, derivado de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo.
 
-Aquellas personas en posesión del título de Técnico Superior en Prevención de Riesgos Profesionales derivado de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, obtendrán la convalidación del módulo profesional de Formación y Orientación Laboral de cualquier título de Formación Profesional aprobados conforme a la regulación de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
+Aquellas personas en posesión del título de Técnico Superior en Prevención de Riesgos Profesionales derivado de la Ley Orgánica 1/1990, de 3 de octubre, obtendrán la convalidación del módulo profesional de Formación y Orientación Laboral de cualquier título de Formación Profesional aprobados conforme a la regulación de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 
 #### Disposición adicional tercera. Convalidación del módulo profesional de Formación y Orientación Laboral.
 
@@ -543,11 +296,11 @@ Las convalidaciones recogidas en los Anexos I, II, III y IV de este real decreto
 
 Los expedientes de convalidaciones iniciados con anterioridad a la entrada en vigor de este real decreto, continuarán su tramitación por el Ministerio de Educación y Formación Profesional o por las Administraciones educativas de las comunidades autónomas, en el ámbito de sus respectivas competencias, de acuerdo con la legislación vigente en el inicio del proceso de tramitación.
 
-#### Disposición transitoria segunda. Convalidación de módulos de Formación y orientación laboral de títulos amparados en la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo.
+#### Disposición transitoria segunda. Convalidación de módulos de Formación y orientación laboral de títulos amparados en la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo.
 
-1. Mientras continúen impartiéndose ciclos formativos derivados de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, los módulos profesionales de Formación y Orientación Laboral de títulos de Grado Medio serán convalidados por la dirección del centro educativo cuando se aporte cualquier módulo de Formación y Orientación Laboral de títulos de formación profesional derivados de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
+1. Mientras continúen impartiéndose ciclos formativos derivados de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, los módulos profesionales de Formación y Orientación Laboral de títulos de Grado Medio serán convalidados por la dirección del centro educativo cuando se aporte cualquier módulo de Formación y Orientación Laboral de títulos de formación profesional derivados de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 
-2. Asimismo, la convalidación de módulos profesionales de Formación y Orientación Laboral de títulos de Grado Superior derivados de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, no será posible cuando se aporten módulos profesionales de Formación y Orientación Laboral de títulos derivados de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
+2. Asimismo, la convalidación de módulos profesionales de Formación y Orientación Laboral de títulos de Grado Superior derivados de la Ley Orgánica 1/1990, de 3 de octubre, no será posible cuando se aporten módulos profesionales de Formación y Orientación Laboral de títulos derivados de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 
 #### Disposición derogatoria única. Derogación de normas.
 
@@ -555,7 +308,7 @@ Los expedientes de convalidaciones iniciados con anterioridad a la entrada en vi
 
 2. Queda derogado el Anexo relativo a las convalidaciones de módulos profesionales establecido en los reales decretos que regulan los títulos de Formación Profesional derivados de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, publicados con anterioridad al 5 de marzo de 2017, siendo dichos reales decretos los siguientes: Real Decreto 1394/2007, de 29 de octubre; Real Decreto 1395/2007, de 29 de octubre; Real Decreto 1396/2007, de 29 de octubre; Real Decreto 1397/2007, de 29 de octubre; Real Decreto 1398/2007, de 29 de octubre; Real Decreto 1399/2007, de 29 de octubre; Real Decreto 1685/2007, de 14 de diciembre; Real Decreto 1686/2007, de 14 de diciembre; Real Decreto 1687/2007, de 14 de diciembre; Real Decreto 1688/2007, de 14 de diciembre; Real Decreto 1689/2007, de 14 de diciembre; Real Decreto 1690/2007, de 14 de diciembre; Real Decreto 1691/2007, de 14 de diciembre; Real Decreto 1692/2007, de 14 de diciembre; Real Decreto 174/2008, de 8 de febrero; Real Decreto 175/2008, de 8 de febrero; Real Decreto 176/2008, de 8 de febrero; Real Decreto 177/2008, de 8 de febrero; Real Decreto 178/2008, de 8 de febrero; Real Decreto 219/2008, de 15 de febrero; Real Decreto 220/2008, de 15 de febrero; Real Decreto 954/2008, de 6 de junio; Real Decreto 955/2008, de 6 de junio; Real Decreto 1177/2008, de 11 de julio; Real Decreto 1796/2008, de 3 de noviembre; Real Decreto 1797/2008, de 3 de noviembre; Real Decreto 1798/2008, de 3 de noviembre; Real Decreto 1254/2009, de 24 de julio; Real Decreto 1255/2009, de 24 de julio; Real Decreto 1629/2009, de 30 de octubre; Real Decreto 1630/2009, de 30 de octubre; Real Decreto 1631/2009, de 30 de octubre; Real Decreto 1632/2009, de 30 de octubre; Real Decreto 1633/2009, de 30 de octubre; Real Decreto 1634/2009, de 30 de octubre; Real Decreto 450/2010, de 16 de abril; Real Decreto 451/2010, de 16 de abril; Real Decreto 452/2010, de 16 de abril; Real Decreto 453/2010, de 16 de abril; Real Decreto 454/2010, de 16 de abril; Real Decreto 686/2010, de 20 de mayo; Real Decreto 687/2010, de 20 de mayo; Real Decreto 688/2010, de 20 de mayo; Real Decreto 689/2010, de 20 de mayo; Real Decreto 690/2010, de 20 de mayo; Real Decreto 1127/2010, de 10 de septiembre; Real Decreto 1128/2010, de 10 de septiembre; Real Decreto 1129/2010, de 10 de septiembre; Real Decreto 1792/2010, de 30 de diciembre; Real Decreto 1793/2010, de 30 de diciembre; Real Decreto 254/2011, de 28 de febrero; Real Decreto 255/2011, de 28 de febrero; Real Decreto 256/2011, de 28 de febrero; Real Decreto 257/2011, de 28 de febrero; Real Decreto 258/2011, de 28 de febrero; Real Decreto 259/2011, de 28 de febrero; Real Decreto 260/2011, de 28 de febrero; Real Decreto 384/2011, de 18 de marzo; Real Decreto 385/2011, de 18 de marzo; Real Decreto 386/2011, de 18 de marzo; Real Decreto 387/2011, de 18 de marzo; Real Decreto 880/2011, de 24 de junio; Real Decreto 881/2011, de 24 de junio; Real Decreto 882/2011, de 24 de junio; Real Decreto 883/2011, de 24 de julio; Real Decreto 1571/2011, de 4 de noviembre; Real Decreto 1572/2011, de 4 de noviembre; Real Decreto 1573/2011, de 4 de noviembre; Real Decreto 1574/2011, de 4 de noviembre; Real Decreto 1575/2011, de 4 de noviembre; Real Decreto 1576/2011, de 4 de noviembre; Real Decreto 1577/2011, de 4 de noviembre; Real Decreto 1578/2011, de 4 de noviembre; Real Decreto 1579/2011, de 4 de noviembre; Real Decreto 1580/2011, de 4 de noviembre; Real Decreto 1581/2011, de 4 de noviembre; Real Decreto 1582/2011, de 4 de noviembre; Real Decreto 1583/2011, de 4 de noviembre; Real Decreto 1584/2011, de 4 de noviembre; Real Decreto 1585/2011, de noviembre; Real Decreto 1586/2011, de 4 de noviembre; Real Decreto 1587/2011, de 4 de noviembre; Real Decreto 1588/2011, de 4 de noviembre; Real Decreto 1589/2011, de 4 de noviembre; Real Decreto 1590/2011, de 4 de noviembre; Real Decreto 1591/2011, de 4 de noviembre; Real Decreto 1592/2011, de 4 de noviembre; Real Decreto 1593/2011, de 4 de noviembre; Real Decreto 1678/2011, de 18 de noviembre; Real Decreto 1680/2011, de 18 de noviembre; Real Decreto 1681/2011, de 18 de noviembre; Real Decreto 1682/2011, de 18 de noviembre; Real Decreto 1683/2011, de 18 de noviembre; Real Decreto 1684/2011, de 18 de noviembre; Real Decreto 1685/2011, de 18 de noviembre; Real Decreto 1686/2011, de 18 de noviembre; Real Decreto, 1687/2011, de 18 de noviembre; Real Decreto 1688/2011, de 18 de noviembre; Real Decreto 1689/2011, de 18 de noviembre; Real Decreto 1690/201,1 de 18 de noviembre; Real Decreto 1691/201,1 de 18 de noviembre; Real Decreto 553/2012, de 23 de marzo; Real Decreto 554/2012, de 23 de marzo; Real Decreto 555/2012, de 23 de marzo; Real Decreto 556/2012, de 23 de marzo; Real Decreto 1071/2012, de 13 de julio; Real Decreto 1072/2012, de 13 de julio; Real Decreto 1073/2012, de 13 de julio; Real Decreto 1074/2012, de 13 de julio; Real Decreto 1075/2012, de 13 de julio; Real Decreto 1144/2012, de 27 de julio; Real Decreto 1145/2012, de 27 de julio; Real Decreto 1585/2012, de 23 de noviembre; Real Decreto 174/2013, de 8 de marzo; Real Decreto 175/2013, de 8 de marzo; Real Decreto 779 /2013, de 11 de octubre; Real Decreto 905/2013, de 22 de noviembre; Real Decreto 906/2013, de 22 de noviembre; Real Decreto 907/2013, de 22 de noviembre; Real Decreto 767/2014, de 12 de septiembre; Real Decreto 768/2014, de 12 de septiembre; Real Decreto 769/2014, de 12 de septiembre; Real Decreto 770/2014, de 12 de septiembre; Real Decreto 771/2014, de 12 de septiembre; Real Decreto 772/2014, de 12 de septiembre; Real Decreto 831/2014, de 3 de octubre; Real Decreto 832/2014, de 3 de octubre; Real Decreto 636/2015, de 10 de julio; Real Decreto 838/2015, de 21 de septiembre; Real Decreto 113/2017, de 17 de febrero; y Real Decreto 114/2017, de 17 de febrero.
 
-3. Quedan derogadas la Orden de 20 de diciembre de 2001, por la que se determinan convalidaciones de estudios de formación profesional específica derivada de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo y la Orden ECD/2159/2014, de 7 de noviembre, por la que se establecen convalidaciones entre módulos profesionales de formación profesional del Sistema Educativo Español y medidas para su aplicación y se modifica la Orden de 20 de diciembre de 2001, por la que se determinan convalidaciones de estudios de formación profesional específica derivada de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo.
+3. Quedan derogadas la Orden de 20 de diciembre de 2001, por la que se determinan convalidaciones de estudios de formación profesional específica derivada de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo y la Orden ECD/2159/2014, de 7 de noviembre, por la que se establecen convalidaciones entre módulos profesionales de formación profesional del Sistema Educativo Español y medidas para su aplicación y se modifica la Orden de 20 de diciembre de 2001, por la que se determinan convalidaciones de estudios de formación profesional específica derivada de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo.
 
 #### Disposición final primera. Modificación del Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo.
 
@@ -583,7 +336,7 @@ MARÍA ISABEL CELAÁ DIÉGUEZ
 
 ## Anexo I
 
-Convalidaciones de Módulos Profesionales de títulos de Formación Profesional derivados de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo
+Convalidaciones de Módulos Profesionales de títulos de Formación Profesional derivados de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo
 
 Formación aportada
 
@@ -693,7 +446,7 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
 Módulos Profesionales de Lengua Extranjera de ciclos formativos de Grado Medio o Superior, en cualquiera de sus denominaciones, siempre que sea la misma que la que se desea convalidar.
 
@@ -713,7 +466,7 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
 Módulos Profesionales de Lengua Extranjera de ciclos formativos de Grado Superior, en cualquiera de sus denominaciones, siempre que sea la misma que la que se desea convalidar.
 
@@ -733,7 +486,7 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
 MP Segunda Lengua Extranjera, siempre que sea la misma que la que se desea convalidar.
 
@@ -753,7 +506,7 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
 GRADO MEDIO
 
@@ -777,7 +530,7 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
 GRADO SUPERIOR
 
@@ -807,7 +560,7 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
 GRADO MEDIO
 
@@ -847,7 +600,7 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
 GRADO MEDIO
 
@@ -6865,7 +6618,7 @@ Química textil
 
 ## Anexo II
 
-Convalidaciones de módulos profesionales entre títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo y por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación
+Convalidaciones de módulos profesionales entre títulos regulados por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo y por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 Convalidaciones de los módulos profesionales de Formación y Orientación Laboral
 
@@ -6873,9 +6626,9 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos Profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos Profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO Y GRADO SUPERIOR
 
@@ -6899,11 +6652,11 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos Profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos Profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
 Empresa e Iniciativa Emprendedora
 
-([Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md))
+([Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md))
 
 GRADO MEDIO Y GRADO SUPERIOR
 
@@ -7043,9 +6796,9 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos Profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos Profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
-Módulos profesionales de inglés de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de inglés de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -7091,9 +6844,9 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos Profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos Profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO SUPERIOR
 
@@ -7109,9 +6862,9 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos Profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos Profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 Técnico en Cuidados Auxiliares de Enfermería
 
@@ -7127,9 +6880,9 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos Profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos Profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -7299,9 +7052,9 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos Profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos Profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -7883,9 +7636,9 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos Profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos Profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -8065,9 +7818,9 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos Profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos Profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -8313,9 +8066,9 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos Profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos Profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -8673,9 +8426,9 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos Profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos Profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -9067,9 +8820,9 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -9259,9 +9012,9 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos Profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos Profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -9915,9 +9668,9 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos Profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos Profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -10255,9 +10008,9 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos Profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos Profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -10467,9 +10220,9 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos Profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos Profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -10661,9 +10414,9 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos Profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos Profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -11087,9 +10840,9 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos Profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos Profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -11279,9 +11032,9 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos Profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos Profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -11849,9 +11602,9 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos Profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos Profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -12073,9 +11826,9 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos Profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos Profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -12405,9 +12158,9 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos Profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos Profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -12711,9 +12464,9 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos Profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos Profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -13157,9 +12910,9 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos Profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos Profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -13517,9 +13270,9 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos Profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos Profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -13933,9 +13686,9 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos Profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos Profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -14263,9 +14016,9 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos Profesionales de diferentes títulos regulados por la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+Módulos Profesionales de diferentes títulos regulados por la Ley Orgánica 1/1990
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -14341,7 +14094,7 @@ Cerámicas avanzadas.
 
 ## Anexo III
 
-Convalidaciones de módulos profesionales incluidos en los títulos de Formación Profesional aprobados de conformidad con la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación
+Convalidaciones de módulos profesionales incluidos en los títulos de Formación Profesional aprobados de conformidad con la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 Para todos los ciclos formativos con formación y orientación laboral
 
@@ -14349,9 +14102,9 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 Formación y orientación laboral.
 
@@ -14361,7 +14114,7 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
@@ -14373,7 +14126,7 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 Módulos profesionales de diferentes títulos regulados por la Ley Orgánica2/2006
 
@@ -14407,9 +14160,9 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 0179 Inglés.
 
@@ -14453,9 +14206,9 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 Certificado del Ciclo Elemental o de Aptitud, de la Escuela Oficial de Idiomas.
 
@@ -14483,7 +14236,7 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO SUPERIOR
 
@@ -14563,7 +14316,7 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -14659,7 +14412,7 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -14743,7 +14496,7 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -14955,7 +14708,7 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -15053,7 +14806,7 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -15347,7 +15100,7 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -15723,7 +15476,7 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -16015,7 +15768,7 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO SUPERIOR
 
@@ -16183,7 +15936,7 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -16293,7 +16046,7 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -16401,7 +16154,7 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -17021,7 +16774,7 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -17119,7 +16872,7 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
@@ -17513,7 +17266,7 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -17737,7 +17490,7 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -17865,7 +17618,7 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -17991,7 +17744,7 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -18111,7 +17864,7 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -18257,7 +18010,7 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -18323,7 +18076,7 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 GRADO MEDIO
 
@@ -18725,7 +18478,7 @@ Formación aportada
 
 Formación a convalidar
 
-Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md)
+Módulos profesionales de diferentes títulos regulados por la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 
 Técnico en Mantenimiento de Material Rodante Ferroviario
 
@@ -18763,7 +18516,7 @@ Cualquier ciclo formativo
 
 Comercio y Marketing/Hostelería y Turismo
 
-c) Convalidaciones entre módulos profesionales establecidos en el título de Técnico en Comercialización de productos alimentarios (RD 189/2018, de 6 de abril) y los de otros títulos establecidos al amparo de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md) (LOE).
+c) Convalidaciones entre módulos profesionales establecidos en el título de Técnico en Comercialización de productos alimentarios (RD 189/2018, de 6 de abril) y los de otros títulos establecidos al amparo de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (LOE).
 
 Formación aportada
 
@@ -18793,7 +18546,7 @@ Ciclo completo.
 
 Transporte y Mantenimiento de Vehículos
 
-b) Convalidaciones entre módulos profesionales de títulos establecidos al amparo de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md) (LOE) y los establecidos en el título de Técnico en Montaje de estructuras e Instalación de sistemas aeronáuticos (RD 74/2018, de 19 de febrero).
+b) Convalidaciones entre módulos profesionales de títulos establecidos al amparo de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (LOE) y los establecidos en el título de Técnico en Montaje de estructuras e Instalación de sistemas aeronáuticos (RD 74/2018, de 19 de febrero).
 
 Formación aportada
 
@@ -18821,27 +18574,72 @@ Solicitud de convalidación de módulos de formación profesional
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**BOE-A-2021-979**](./RD1085_2020_correccion_errores_real_decreto_establecen_convalidaciones.md)
-- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Fundamentado en**: **BOE-A-2001-7022**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **BOE-A-2021-979**
+- **Fundamentado en**: **CE_1978 Constitucion Espanola**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **RD39_1997 Reglamento de los Servicios de Prevencion**
+- **Fundamento de**: **BOE-A-2021-979**
+- **Fundamento de**: **BOE-A-2024-10684**
+- **Fundamento de**: **BOE-A-2024-10685**
+- **Fundamento de**: **RD659_2023 Ordenacion General de la Formacion Profesional**
+- **Fundamento de**: **Resolucion BOC 44**
+- **Fundamento de**: **Resolucion BOC 103**
+- **Fundamento de**: **Resolucion BOC 32**
+- **Fundamento de**: **Resolucion BOC 108**
+- **Fundamento de**: **Resolucion BOC 30**
+
+### Fundamentos de Derecho
+
+- **CE_1978 Constitucion Espanola**
+- **LO2_2006 Ley Organica de Educacion**
+- **L39_2015 Procedimiento Administrativo Comun**
+- **BOE-A-2001-7022**
+- **RD39_1997 Reglamento de los Servicios de Prevencion**
+- **BOE-A-2021-20113**
+- **BOE-A-2021-979**
+- **BOE-A-2010-12201**
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Modifica**: [**BOE-A-2021-979**](./RD1085_2020_correccion_errores_real_decreto_establecen_convalidaciones.md)
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Modifica**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Modifica**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Modifica**: [**RD39_1997 Reglamento de los Servicios de Prevencion**](../02_gestion_y_administracion_centros/RD39_1997_aprueba_reglamento_servicios_prevencion.md)
+- **Cita**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Cita**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Fundamentado en**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Fundamentado en**: [**BOE-A-2021-979**](./RD1085_2020_correccion_errores_real_decreto_establecen_convalidaciones.md)
+- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
 - **Fundamentado en**: [**RD39_1997 Reglamento de los Servicios de Prevencion**](../02_gestion_y_administracion_centros/RD39_1997_aprueba_reglamento_servicios_prevencion.md)
 - **Fundamento de**: [**BOE-A-2021-979**](./RD1085_2020_correccion_errores_real_decreto_establecen_convalidaciones.md)
 - **Fundamento de**: [**BOE-A-2024-10684**](./RD499_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
 - **Fundamento de**: [**BOE-A-2024-10685**](./RD500_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
 - **Fundamento de**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](./RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- **Fundamento de**: [**Resolucion BOC 44**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R30_10_2024_dictan_instrucciones_orientaciones_implantacion_desarrollo_grados.md)
-- **Fundamento de**: [**Resolucion BOC 103**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R13_2_2026_dictan_instrucciones_proceso_admision_alumnado_ciclos.md)
-- **Fundamento de**: [**Resolucion BOC 32**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R25_2_2026_niveles_ciclos_formativos_grado_medio_ciclos.md)
-- **Fundamento de**: [**Resolucion BOC 108**](../../autonómica/canarias/05_alumnado_y_servicios_escolares/R24_2_2025_dictan_instrucciones_proceso_admision_alumnado_ciclos.md)
-- **Fundamento de**: [**Resolucion BOC 30**](../../autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R2_5_2025_resoluci_n_mayo_direcci_n_general.md)
+- **Fundamentos derecho**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Articulos**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Articulos**: [**RD39_1997 Reglamento de los Servicios de Prevencion**](../02_gestion_y_administracion_centros/RD39_1997_aprueba_reglamento_servicios_prevencion.md)
+- **Articulos**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2021-979**](./RD1085_2020_correccion_errores_real_decreto_establecen_convalidaciones.md)
+- **Articulos**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 
 ### Fundamentos de Derecho
-
-- [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
 - [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
@@ -18850,76 +18648,3 @@ Solicitud de convalidación de módulos de formación profesional
 - [**BOE-A-2021-979**](./RD1085_2020_correccion_errores_real_decreto_establecen_convalidaciones.md)
 - [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 
----
-
-## Relaciones Normativas y Fundamentos de Derecho
-
-### Estructura y Concordancias Granulares
-- **Modifica**: [**BOE-A-2021-979**](./RD1085_2020_correccion_errores_real_decreto_establecen_convalidaciones.md)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 44)
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 44)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 44)
-- **Modifica**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- **Modifica**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo I, Art. 2)*
-- **Modifica**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) desde *(Capítulo I, Art. 2)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo I, Art. 2)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo I, Art. 2)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo I, Art. 3)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo I, Art. 3)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo I, Art. 3)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 4) desde *(Capítulo II. Procedimiento para las convalidaciones., Art. 9)*
-- **Modifica**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) (Art. 4) desde *(Capítulo II. Procedimiento para las convalidaciones., Art. 9)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 4) desde *(Capítulo II. Procedimiento para las convalidaciones., Art. 9)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 4) desde *(Capítulo II. Procedimiento para las convalidaciones., Art. 9)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo II. Procedimiento para las convalidaciones., Art. 9)*
-- **Modifica**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) desde *(Capítulo II. Procedimiento para las convalidaciones., Art. 9)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo II. Procedimiento para las convalidaciones., Art. 9)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo II. Procedimiento para las convalidaciones., Art. 9)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo II. Procedimiento para las convalidaciones., D. Adicional segunda. Convalidación del módulo profesional de Formación y orientación laboral aportando el título de Técnico Superior en Prevención de Riesgos Profesionales, derivado de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo.)*
-- **Modifica**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) desde *(Capítulo II. Procedimiento para las convalidaciones., D. Adicional segunda. Convalidación del módulo profesional de Formación y orientación laboral aportando el título de Técnico Superior en Prevención de Riesgos Profesionales, derivado de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo.)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo II. Procedimiento para las convalidaciones., D. Adicional segunda. Convalidación del módulo profesional de Formación y orientación laboral aportando el título de Técnico Superior en Prevención de Riesgos Profesionales, derivado de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo II. Procedimiento para las convalidaciones., D. Adicional segunda. Convalidación del módulo profesional de Formación y orientación laboral aportando el título de Técnico Superior en Prevención de Riesgos Profesionales, derivado de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo II. Procedimiento para las convalidaciones., D. Adicional tercera. Convalidación del módulo profesional de Formación y Orientación Laboral.)*
-- **Modifica**: [**RD39_1997 Reglamento de los Servicios de Prevencion**](../02_gestion_y_administracion_centros/RD39_1997_aprueba_reglamento_servicios_prevencion.md) desde *(Capítulo II. Procedimiento para las convalidaciones., D. Adicional tercera. Convalidación del módulo profesional de Formación y Orientación Laboral.)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo II. Procedimiento para las convalidaciones., D. Adicional tercera. Convalidación del módulo profesional de Formación y Orientación Laboral.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo II. Procedimiento para las convalidaciones., D. Adicional tercera. Convalidación del módulo profesional de Formación y Orientación Laboral.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo II. Procedimiento para las convalidaciones., D. Transitoria segunda. Convalidación de módulos de Formación y orientación laboral de títulos amparados en la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo.)*
-- **Modifica**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) desde *(Capítulo II. Procedimiento para las convalidaciones., D. Transitoria segunda. Convalidación de módulos de Formación y orientación laboral de títulos amparados en la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo.)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo II. Procedimiento para las convalidaciones., D. Transitoria segunda. Convalidación de módulos de Formación y orientación laboral de títulos amparados en la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo II. Procedimiento para las convalidaciones., D. Transitoria segunda. Convalidación de módulos de Formación y orientación laboral de títulos amparados en la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo II. Procedimiento para las convalidaciones., D. Derogatoria única. Derogación de normas.)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo II. Procedimiento para las convalidaciones., D. Derogatoria única. Derogación de normas.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo II. Procedimiento para las convalidaciones., D. Derogatoria única. Derogación de normas.)*
-- **Modifica**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) desde *(Capítulo II. Procedimiento para las convalidaciones., D. Derogatoria única. Derogación de normas.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo II. Procedimiento para las convalidaciones., D. Final cuarta. Entrada en vigor.)*
-- **Modifica**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo II. Procedimiento para las convalidaciones., D. Final cuarta. Entrada en vigor.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo II. Procedimiento para las convalidaciones., D. Final cuarta. Entrada en vigor.)*
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149)
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149) desde *(Capítulo II. Procedimiento para las convalidaciones., D. Final segunda. Título competencial.)*
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo II. Procedimiento para las convalidaciones., D. Final cuarta. Entrada en vigor.)*
-- **Fundamentado en**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo II. Procedimiento para las convalidaciones., D. Final cuarta. Entrada en vigor.)*
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo II. Procedimiento para las convalidaciones., D. Final cuarta. Entrada en vigor.)*
-- **Fundamentado en**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- **Fundamentado en**: [**BOE-A-2021-979**](./RD1085_2020_correccion_errores_real_decreto_establecen_convalidaciones.md)
-- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **Fundamentado en**: [**RD39_1997 Reglamento de los Servicios de Prevencion**](../02_gestion_y_administracion_centros/RD39_1997_aprueba_reglamento_servicios_prevencion.md)
-- **Fundamento de**: [**BOE-A-2021-979**](./RD1085_2020_correccion_errores_real_decreto_establecen_convalidaciones.md)
-- **Fundamento de**: [**BOE-A-2024-10684**](./RD499_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
-- **Fundamento de**: [**BOE-A-2024-10685**](./RD500_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
-- **Fundamento de**: [**RD659_2023 Ordenacion General de la Formacion Profesional**](./RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
-- **Cita a**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- **Cita a**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) desde *(Capítulo I, Art. 2)*
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 21, Art. 24) desde *(Capítulo II. Procedimiento para las convalidaciones., Art. 10)*
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 121, Art. 122) desde *(Capítulo II. Procedimiento para las convalidaciones., Art. 11)*
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 125) desde *(Capítulo II. Procedimiento para las convalidaciones., Art. 11)*
-- **Cita a**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) (D. Adicional segunda) desde *(Capítulo II. Procedimiento para las convalidaciones., D. Adicional segunda. Convalidación del módulo profesional de Formación y orientación laboral aportando el título de Técnico Superior en Prevención de Riesgos Profesionales, derivado de la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo.)*
-- **Cita a**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) (D. Transitoria segunda) desde *(Capítulo II. Procedimiento para las convalidaciones., D. Transitoria segunda. Convalidación de módulos de Formación y orientación laboral de títulos amparados en la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo.)*
-- **Cita a**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) desde *(Capítulo II. Procedimiento para las convalidaciones., D. Final cuarta. Entrada en vigor.)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo II. Procedimiento para las convalidaciones., D. Final cuarta. Entrada en vigor.)*
-- **Cita a**: [**BOE-A-2021-20113**](./LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo II. Procedimiento para las convalidaciones., D. Final cuarta. Entrada en vigor.)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo II. Procedimiento para las convalidaciones., D. Final cuarta. Entrada en vigor.)*

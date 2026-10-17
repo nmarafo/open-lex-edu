@@ -1,7 +1,10 @@
 ---
 id: norm-can-o-2023-05-31
 codigo_sintetizado: Orden Evaluación Canarias 2023
-titulo: Orden de 31 de mayo de 2023, por la que se regulan la evaluación y la promoción del alumnado que cursa las etapas de la Educación Infantil, la Educación Primaria, la Educación Secundaria Obligatoria y el Bachillerato, y se establecen los requisitos para la obtención de los títulos correspondientes, en la Comunidad Autónoma de Canarias.
+titulo: Orden de 31 de mayo de 2023, por la que se regulan la evaluación y la promoción
+  del alumnado que cursa las etapas de la Educación Infantil, la Educación Primaria,
+  la Educación Secundaria Obligatoria y el Bachillerato, y se establecen los requisitos
+  para la obtención de los títulos correspondientes, en la Comunidad Autónoma de Canarias.
 jurisdiccion: Canarias
 ambito: Autonómico
 organo_emisor: Consejería de Educación, Universidades, Cultura y Deportes
@@ -36,13 +39,20 @@ relaciones:
   - norma_id: norm-can-d-196-2022
   - norma_id: norm-can-d-211-2022
   - norma_id: norm-can-d-30-2023
-  deroga:
-  - norma_id: norm-can-o-2009-02-05
-  - norma_id: norm-can-o-2015-04-21
-  - norma_id: norm-can-o-2016-09-03
-  - norma_id: norm-can-o-2022-05-24
+fundamentos_derecho:
+- norma_id: norm-es-2021-18812
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-es-rd-157-2022
+- norma_id: norm-es-rd-217-2022
+- norma_id: norm-can-d-196-2022
+- norma_id: norm-can-d-211-2022
+- norma_id: norm-can-d-30-2023
+- norma_id: norm-can-l-14-1990
+- norma_id: norm-can-l-4-2023
+- norma_id: norm-can-lo-1-2018
 ---
-
 # Orden de 31 de mayo de 2023, por la que se regulan la evaluación y la promoción del alumnado que cursa las etapas de la Educación Infantil, la Educación Primaria, la Educación Secundaria Obligatoria y el Bachillerato, y se establecen los requisitos para la obtención de los títulos correspondientes, en la Comunidad Autónoma de Canarias.
 
 I. Disposiciones generales
@@ -68,13 +78,13 @@ completa implantación de la nueva ordenación de las enseñanzas, se dictó el 
 Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación 
 Secundaria Obligatoria, el Bachillerato y la Formación Profesional. El citado Real Decreto 
 es de aplicación transitoria durante el año académico 2022-2023, al amparo de lo reflejado 
-en las disposiciones transitoria segunda y final tercera del Real Decreto 157/2022, de 1 de 
+en las disposiciones transitoria segunda y final tercera del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de 
 marzo, para la Educación Primaria; en la disposición transitoria segunda y disposición 
-final tercera del Real Decreto 217/2022, de 29 de marzo, para la Educación Secundaria 
+final tercera del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo, para la Educación Secundaria 
 Obligatoria; y en la disposición transitoria segunda y disposición final cuarta del Real 
 Decreto 243/2022, de 5 de abril, para el Bachillerato.
 Una vez establecidos los aspectos objeto de normativa básica en esta materia y en 
-consonancia con el citado Real Decreto 984/2021, de 16 de noviembre, el Gobierno de 
+consonancia con el citado [Real Decreto 984/2021](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md), de 16 de noviembre, el Gobierno de 
 Canarias, dentro de su ámbito competencial, publicó la Orden de 24 de mayo de 2022, por la 
 que se regulan la evaluación y la promoción del alumnado que cursa la Educación Primaria, 
 así como la evaluación, la promoción y la titulación en Educación Secundaria Obligatoria y 
@@ -89,11 +99,11 @@ y la promoción del alumnado que cursa las etapas de la Educación Infantil, la 
 Primaria, la Educación Secundaria Obligatoria y el Bachillerato, y establezca los requisitos
 
 para la obtención de los títulos correspondientes, en la Comunidad Autónoma de Canarias. 
-Por otro lado, esta Orden concreta aspectos establecidos en el Decreto 196/2022, de 13 de 
+Por otro lado, esta Orden concreta aspectos establecidos en el [Decreto 196/2022](./D196_2022_establece_ordenacion_curriculo_educacion_infantil_comunidad.md), de 13 de 
 octubre, por el que se establece la ordenación y el currículo de la Educación Infantil en la 
-Comunidad Autónoma de Canarias; en el Decreto 211/2022, de 10 de noviembre, por el 
+Comunidad Autónoma de Canarias; en el [Decreto 211/2022](./D211_2022_establece_ordenacion_curriculo_educacion_primaria_canarias.md), de 10 de noviembre, por el 
 que se establece la ordenación y el currículo de la Educación Primaria en la Comunidad 
-Autónoma de Canarias; y en el Decreto 30/2023, de 16 de marzo, por el que se establecen 
+Autónoma de Canarias; y en el [Decreto 30/2023](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md), de 16 de marzo, por el que se establecen 
 la ordenación y el currículo de la Educación Secundaria Obligatoria y del Bachillerato en 
 la Comunidad Autónoma de Canarias.
 II
@@ -161,7 +171,7 @@ Orgánica 2/2006, de 3 de mayo, de Educación, modificada por la Ley Orgánica 8
 9 de diciembre, para la Mejora de la Calidad Educativa.
 Por último, las disposiciones finales fijan el calendario de implantación y la entrada en 
 vigor de esta norma.
-En concordancia con lo expuesto y conforme al artículo 129.1 de la Ley 39/2015, de 
+En concordancia con lo expuesto y conforme al artículo 129.1 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 
 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, 
 queda debidamente justificada la adecuación de la presente Orden a los principios de 
 necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia, en 
@@ -170,7 +180,7 @@ las etapas objeto de esta Orden; además, resulta coherente con el ordenamiento 
 y permite una gestión eficiente de los recursos públicos. De esta manera, en lo que se 
 refiere a los principios de necesidad y eficacia, se trata de una norma necesaria para la 
 regulación de la evaluación en estas etapas educativas, conforme a la nueva redacción de 
-la Ley Orgánica 2/2006, de 3 de mayo; de acuerdo con el principio de proporcionalidad, 
+la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo; de acuerdo con el principio de proporcionalidad, 
 contiene la regulación imprescindible de la evaluación de estas enseñanzas, al no existir 
 ninguna alternativa regulatoria menos restrictiva de derechos; conforme a los principios de 
 seguridad jurídica y eficiencia, resulta coherente con el ordenamiento jurídico y permite
@@ -184,9 +194,9 @@ participación ciudadana, al haber sido puesta a disposición de la ciudadanía 
 publicación en el portal web de la Consejería de Administraciones Públicas, Justicia y 
 Seguridad, competente en la participación y colaboración ciudadana.
 Por todo ello y de acuerdo con las competencias que me atribuye el artículo 133.1 de 
-la Ley Orgánica 1/2018, de 5 de noviembre, de reforma del Estatuto de Autonomía de 
-Canarias; el artículo 29 de la Ley 14/1990, de 26 de julio, de Régimen Jurídico de las 
-Administraciones Públicas de Canarias; el artículo 58.1.b) de la Ley 4/2023, de 23 de 
+la [Ley Orgánica 1/2018](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md), de 5 de noviembre, de reforma del Estatuto de Autonomía de 
+Canarias; el artículo 29 de la [Ley 14/1990](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md), de 26 de julio, de Régimen Jurídico de las 
+Administraciones Públicas de Canarias; el artículo 58.1.b) de la [Ley 4/2023](../01_marco_normativo_general_y_organico/L4_2023_presidencia_gobierno_canarias.md), de 23 de 
 marzo, de la Presidencia y del Gobierno de Canarias; y el artículo 6 del Decreto 7/2021, de 
 8 de febrero, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, 
 Universidades, Cultura y Deportes,
@@ -545,7 +555,7 @@ reflejar las adaptaciones y medidas adoptadas.
 evaluación de diagnóstico de las competencias adquiridas por su alumnado.
 2. Esta evaluación de carácter censal, cuya finalidad es la comprobación, al menos, de 
 la competencia en comunicación lingüística y de la competencia matemática, de acuerdo a 
-lo establecido en el artículo 144.1 de la Ley Orgánica 2/2006, será responsabilidad de esta 
+lo establecido en el artículo 144.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), será responsabilidad de esta 
 Administración educativa y tendrá carácter informativo, formativo y orientador para los 
 centros, para el profesorado, para el alumnado y sus familias o las personas tutoras legales, 
 así como para el conjunto de la comunidad educativa.
@@ -682,7 +692,7 @@ haya agotado el máximo de permanencia, siempre que el equipo docente considere 
 medida favorece el desarrollo y la adquisición de las competencias clave establecidas en el 
 Perfil de salida y el logro de los objetivos de la etapa, posibilitando, por tanto, la titulación. 
 En este caso se podrá prolongar un año el límite de edad establecido en el artículo 33.8 del 
-Decreto 30/2023, de 16 de marzo.
+[Decreto 30/2023](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md), de 16 de marzo.
 
 #### Artículo 18. Evaluación y calificación de materias y ámbitos no superados de 
 
@@ -732,7 +742,7 @@ cursos, recuperará las materias incorporadas en el mismo.
 1. Obtendrá el título de Graduado o Graduada en Educación Secundaria Obligatoria 
 el alumnado que, al terminar esta etapa, haya adquirido, a juicio del equipo docente, las 
 competencias clave establecidas en el Perfil de salida y alcanzado los objetivos de la etapa, 
-sin perjuicio de lo establecido en el artículo 28.2 del Decreto 30/2023, de 16 de marzo.
+sin perjuicio de lo establecido en el artículo 28.2 del [Decreto 30/2023](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md), de 16 de marzo.
 2. Las decisiones sobre la obtención del título serán adoptadas de forma colegiada por 
 el profesorado del alumno o de la alumna, requiriendo, al menos, de la propuesta favorable 
 de la mitad más uno del profesorado que haya impartido clase al alumno o a la alumna, y 
@@ -769,7 +779,7 @@ desarrollo y adquisición de las competencias clave definidas en el Perfil de sa
 al modelo establecido en el Anexo 4 de la presente Orden.
 8. El alumnado que, una vez finalizado el proceso de evaluación de cuarto curso de 
 la ESO, no haya obtenido el título y haya superado los límites de edad establecidos en 
-el artículo 4.2 de la Ley Orgánica 2/2006, de 3 de mayo, teniendo en cuenta asimismo 
+el artículo 4.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, teniendo en cuenta asimismo 
 la prolongación excepcional de la permanencia en la etapa que prevé la propia ley en el 
 artículo 28.5, podrá obtenerlo en los dos cursos siguientes, conforme a lo regulado en el 
 siguiente artículo.
@@ -835,7 +845,7 @@ que se regule normativamente a nivel estatal.
 diagnóstico de las competencias adquiridas por su alumnado.
 2. Esta evaluación, de carácter censal, cuya finalidad es la comprobación, al menos, de 
 la competencia en comunicación lingüística y de la competencia matemática, tendrá como 
-marco de referencia el establecido en el artículo 144.1 de la Ley Orgánica 2/2006, de 3 de 
+marco de referencia el establecido en el artículo 144.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de 
 mayo, será responsabilidad de la Administración educativa y tendrá carácter informativo, 
 formativo y orientador para los centros, para el profesorado, para el alumnado y sus familias 
 o personas tutoras legales, y para el conjunto de la comunidad educativa.
@@ -910,7 +920,7 @@ obtenidas en cada una de las materias, redondeada a la centésima más próxima 
 de equidistancia, a la superior. A efectos de dicho cálculo se tendrán en cuenta las materias 
 comunes y optativas, así como las materias específicas de la modalidad por la que se expide 
 el título y, en su caso, la materia de Religión. Para la aplicación de lo previsto en el apartado 
-sexto de la disposición adicional primera del Decreto 30/2023, de 16 de marzo, se hará 
+sexto de la disposición adicional primera del [Decreto 30/2023](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md), de 16 de marzo, se hará 
 constar además una nota media normalizada, calculada sin tomar en cuenta la calificación de 
 la materia de Religión, tal y como queda establecido en el artículo 34.3 de la presente Orden.
 6. Se podrá conceder “Matrícula de Honor” al expediente del alumnado que haya 
@@ -931,11 +941,11 @@ otra del mismo carácter.
 3. Los centros organizarán la evaluación de las materias pendientes recogiendo las 
 consiguientes actividades de refuerzo y recuperación.
 
-4. Tal como se establece en el artículo 37.2 del Decreto 30/2023, de 16 de marzo, el 
+4. Tal como se establece en el artículo 37.2 del [Decreto 30/2023](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md), de 16 de marzo, el 
 alumnado podrá permanecer cursando Bachillerato en régimen ordinario durante cuatro 
 años, consecutivos o no.
 5. Del mismo modo, el alumnado que cursa el Bachillerato en tres años académicos, 
-conforme a lo regulado en el artículo 47 del citado Decreto 30/2023, de 16 de marzo, no 
+conforme a lo regulado en el artículo 47 del citado [Decreto 30/2023](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md), de 16 de marzo, no 
 podrá exceder el tiempo de permanencia en esta etapa educativa señalado en el apartado 
 anterior.
 
@@ -944,7 +954,7 @@ anterior.
 1. El alumnado que, al término del segundo curso, tuviera evaluación negativa en 
 algunas materias podrá matricularse de ellas, sin necesidad de cursar de nuevo las materias 
 superadas, u optar por repetir el curso completo, tal y como se establece en el artículo 50.3 
-del Decreto 30/2023, de 16 de marzo. En este caso, el alumnado podrá modificar la elección 
+del [Decreto 30/2023](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md), de 16 de marzo. En este caso, el alumnado podrá modificar la elección 
 de las materias de opción de la misma naturaleza -específicas de modalidad u optativas- 
 dentro de la modalidad o vía cursada, y teniendo en cuenta la continuidad entre materias en 
 Bachillerato, regulada en el artículo 29 de esta Orden.
@@ -956,12 +966,12 @@ máximo de alumnos y alumnas por grupo.
 #### Artículo 29. Continuidad entre materias de Bachillerato.
 
 1. La superación de las materias de segundo curso que se indican en el Anexo 7 del 
-Decreto 30/2023, de 16 de marzo, estará condicionada a la superación de las correspondientes 
+[Decreto 30/2023](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md), de 16 de marzo, estará condicionada a la superación de las correspondientes 
 materias de primer curso indicadas en dicho anexo, por implicar continuidad. En caso 
 contrario, las materias de segundo no podrán ser calificadas y constarán en los documentos 
 oficiales de evaluación como “Pendiente (PTE)”.
 2. No obstante, dentro de una misma modalidad o vía de las establecidas en el Anexo 6 
-del Decreto 30/2023, de 16 de marzo, el alumnado podrá matricularse de una materia de 
+del [Decreto 30/2023](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md), de 16 de marzo, el alumnado podrá matricularse de una materia de 
 segundo curso sin haber cursado la correspondiente materia de primer curso, siempre que el 
 profesorado que la imparta considere que reúne las condiciones necesarias para poder seguir 
 con aprovechamiento la materia de segundo. En caso contrario, deberá cursar también la 
@@ -999,7 +1009,7 @@ permanecer matriculado en ambos centros.
 vía al cursar segundo de Bachillerato, deberá comunicarlo en el momento de formalizar la 
 matrícula en la secretaría del centro, observándose los siguientes criterios:
 a) El alumnado podrá cambiar de modalidad, cursando una de las modalidades y, en su 
-caso, vía, de la nueva modalidad elegida, recogidas en el Anexo 6 del Decreto 30/2023, de 
+caso, vía, de la nueva modalidad elegida, recogidas en el Anexo 6 del [Decreto 30/2023](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md), de 
 16 de marzo.
 b) El alumnado podrá cambiar de vía dentro de la misma modalidad.
 c) Para lo establecido en los apartados a) y b) anteriores, el alumnado deberá matricularse 
@@ -1090,7 +1100,7 @@ de equidistancia, a la superior.
 como las materias específicas de la modalidad por la que se expide el título y, en su caso, 
 la materia de Religión.
 3. Para la aplicación de lo previsto en el apartado sexto de la disposición adicional 
-primera del Decreto 30/2023, de 16 de marzo, se hará constar además una nota media 
+primera del [Decreto 30/2023](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md), de 16 de marzo, se hará constar además una nota media 
 normalizada, calculada sin tomar en cuenta la calificación de la materia de Religión.
 4. En el caso de que el alumnado haya optado por cambio de modalidad o vía, las 
 materias no superadas de la modalidad o el itinerario que se abandona no computarán a 
@@ -1227,8 +1237,8 @@ medidas, además de los recursos materiales y personales necesarios.
 
 apoyo educativo.
 1. La evaluación del alumnado que presenta NEAE se regirá, con carácter general, por 
-lo establecido en el artículo 14 del Decreto 196/2022, de 13 de octubre; en los artículos 14 
-y 15 del Decreto 221/2022, de 10 de noviembre; y en el artículo 6 del Decreto 30/2023, 
+lo establecido en el artículo 14 del [Decreto 196/2022](./D196_2022_establece_ordenacion_curriculo_educacion_infantil_comunidad.md), de 13 de octubre; en los artículos 14 
+y 15 del Decreto 221/2022, de 10 de noviembre; y en el artículo 6 del [Decreto 30/2023](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md), 
 de 16 de marzo, así como por lo regulado en esta Orden y en los desarrollos normativos 
 específicos.
 2. La evaluación de este alumnado, durante la educación básica, se realizará tomando 
@@ -1419,7 +1429,7 @@ y adquisición de las competencias clave solo se dará al finalizar la misma.
 tendrán, además, derecho a conocer las decisiones relativas a su evaluación y promoción, 
 así como al acceso a las pruebas y a los documentos empleados en las evaluaciones que se 
 realicen a cada alumno alumna, sin perjuicio del respeto a las garantías establecidas en la 
-Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de 
+[Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos Personales y garantía de 
 los derechos digitales, y demás normativa aplicable en materia de salvaguarda de datos de 
 carácter personal, u otra reglamentación que la sustituya.
 7. En la etapa de Bachillerato los centros comunicarán al alumnado o, en su caso, a sus 
@@ -1577,7 +1587,7 @@ calificaciones obtenidas; las decisiones de promoción y titulación, en su caso
 de apoyo educativo y las adaptaciones curriculares que se hayan adoptado para el alumno 
 o la alumna, y, cuando corresponda, la fecha de entrega de la certificación de haber 
 concluido la escolarización obligatoria a la que se hace referencia en el artículo 34.5 del 
-Decreto 30/2023, de 16 de marzo. Asimismo, se indicarán las áreas o materias que se han 
+[Decreto 30/2023](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md), de 16 de marzo. Asimismo, se indicarán las áreas o materias que se han 
 cursado dentro de un programa de fomento del bilingüismo.
 5. En el caso de que existan materias que hayan sido cursadas de forma integrada en 
 un ámbito en la Educación Primaria o en la ESO, en el expediente figurará, junto con la 
@@ -1672,7 +1682,7 @@ las enseñanzas correspondientes; y la Inspección de Educación velará por su 
 en los artículos anteriores podrán ser sustituidos por sus equivalentes realizados por medios 
 electrónicos, informáticos o telemáticos, siempre que quede garantizada su autenticidad, 
 integridad y conservación, y se cumplan las garantías y los requisitos establecidos por la 
-citada Ley Orgánica 3/2018, de 5 de diciembre; por la mencionada Ley 39/2015, de 1 de 
+citada [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre; por la mencionada [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de 
 octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, y por 
 la normativa que las desarrolle o sustituya.
 5. El expediente electrónico estará constituido, al menos, por los datos contenidos en los 
@@ -1797,8 +1807,8 @@ otra norma de igual o inferior rango en lo que se oponga a lo dispuesto en la pr
 ### Disposición final primera. Calendario de implantación.
 
 De acuerdo con el calendario de implantación que se establece en la disposición final 
-quinta de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, modificada por la Ley 
-Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 
+quinta de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por la Ley 
+Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 
 3 de mayo, de Educación, la presente Orden entrará en vigor a partir del curso 2023-2024 
 en todos los niveles y etapas. Durante el curso 2022-2023 se aplicará de acuerdo a lo 
 establecido en la disposición transitoria primera de esta Orden.
@@ -2128,7 +2138,7 @@ Fdo.: Fdo.:
 
 ## ANEXO 7
 
-Decreto 211/2022, de 10 de noviembre Curso académico ________ / ___
+[Decreto 211/2022](./D211_2022_establece_ordenacion_curriculo_educacion_primaria_canarias.md), de 10 de noviembre Curso académico ________ / ___
 CENTRO: ______________________________________ CÓDIGO: _______________________ LOCALIDAD: _________________________________
 ACTA DE EV ALUACIÓN DEL ________(1) CURSO DEL GRUPO ________
 RELACIÓN ALFABÉTICA DEL ALUMNADO CIAL CALIFICACIONES DE ÁREAS/ÁMBITOS (2) DECISIONES DEL EQUIPO DOCENTE
@@ -2140,7 +2150,7 @@ curricular se consignarán con (A). En este caso, las calificaciones hacen refer
 ACTA DE EV ALUACIÓN 
 EDUCACIÓN PRIMARIA
 
-Decreto 211/2022, de 10 de noviembre Curso académico ________ / ___
+[Decreto 211/2022](./D211_2022_establece_ordenacion_curriculo_educacion_primaria_canarias.md), de 10 de noviembre Curso académico ________ / ___
 CENTRO: ______________________________________ CÓDIGO: _______________________ LOCALIDAD: _________________________________
 ACTA DE EV ALUACIÓN DEL ________(1) CURSO DEL GRUPO ________
 RELACIÓN ALFABÉTICA DEL ALUMNADO CIAL GRADO DE DESARROLLO Y ADQUISICIÓN DE LAS COMPETENCIAS CLA VE (4)
@@ -2170,9 +2180,9 @@ Fdo.: ____________________________
 EL TUTOR / LA TUTORA
 Fdo.:________________________
 EDUCACIÓN PRIMARIA
-Decreto 211/2022, de 10 de noviembre
+[Decreto 211/2022](./D211_2022_establece_ordenacion_curriculo_educacion_primaria_canarias.md), de 10 de noviembre
 
-Decreto 30/2023, de 16 de marzo Curso académico ________ / ___
+[Decreto 30/2023](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md), de 16 de marzo Curso académico ________ / ___
 CENTRO: ______________________________________ CÓDIGO: _______________________ LOCALIDAD: _________________________________
 ACTA DE EV ALUACIÓN DEL GRUPO ____________
 ESTUDIO (1)
@@ -2200,7 +2210,7 @@ hacen referencia a los criterios de evaluación recogidos en su adaptación. Cua
 ACTA EV ALUACIÓN
 EDUCACIÓN SECUNDARIA OBLIGATORIA
 
-Decreto 30/2023, de 16 de marzo Curso académico ________ / ___
+[Decreto 30/2023](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md), de 16 de marzo Curso académico ________ / ___
 CENTRO: ______________________________________ CÓDIGO: _______________________ LOCALIDAD: _________________________________
 ACTA DE EV ALUACIÓN DEL GRUPO _______
 ESTUDIO (1)
@@ -2218,7 +2228,7 @@ expresión culturales.
 ACTA EV ALUACIÓN
 EDUCACIÓN SECUNDARIA OBLIGATORIA
 
-Decreto 30/2023, de 16 de marzo Curso académico ________ / ___
+[Decreto 30/2023](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md), de 16 de marzo Curso académico ________ / ___
 CENTRO: ______________________________________ CÓDIGO: ________________________ LOCALIDAD: ________________________________
 ACTA DE EV ALUACIÓN DEL GRUPO ________
 ESTUDIO (1)
@@ -2232,7 +2242,7 @@ hacen referencia a los criterios de evaluación recogidos en su adaptación. Cua
 ACTA EV ALUACIÓN
 EDUCACIÓN SECUNDARIA OBLIGATORIA
 
-Decreto 30/2023, de 16 de marzo Curso académico ________ / ___
+[Decreto 30/2023](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md), de 16 de marzo Curso académico ________ / ___
 ACTA DE EV ALUACIÓN DEL ________(1) GRUPO ________
 DILIGENCIA
 __________________________________________________________________________________________________________________________________
@@ -2251,7 +2261,7 @@ Fdo.:________________________
 ACTA DE EV ALUACIÓN
 EDUCACIÓN SECUNDARIA OBLIGATORIA
 
-Decreto 30/2023, de 16 de marzo Curso académico ________ / ___
+[Decreto 30/2023](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md), de 16 de marzo Curso académico ________ / ___
 CENTRO: ______________________________________ CÓDIGO: _______________________ LOCALIDAD: _________________________________
 ACTA DE EV ALUACIÓN ORDINARIA DE(1) ____________________________________
 DEL GRUPO _____
@@ -2287,7 +2297,7 @@ ZADA
 ACTA DE EV ALUACIÓN BACHILLERATO
 
 ACTA DE EV ALUACIÓN BACHILLERATO
-Decreto 30/2023, de 16 de marzo Curso académico ________ / ___
+[Decreto 30/2023](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md), de 16 de marzo Curso académico ________ / ___
 CENTRO: ______________________________________ CÓDIGO: _______________________ LOCALIDAD: _________________________________
 ACTA DE EV ALUACIÓN ORDINARIA DE(1) ____________________________________
 DEL GRUPO _____
@@ -2299,7 +2309,7 @@ CCL (8) CP(8) STEM(8) CD(8) CPSAA(8) CC(8) CE(8) CCEC(8)
 Competencia personal, social y de aprender a aprender; (CC) Competencia ciudadana; (CE) Competencia emprendedora; y (CCEC) Competencia en conciencia y expresión culturales.
 
 ACTA DE EV ALUACIÓN BACHILLERATO
-Decreto 30/2023, de 16 de marzo Curso académico ________ / ___
+[Decreto 30/2023](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md), de 16 de marzo Curso académico ________ / ___
 ACTA DE EV ALUACIÓN ORDINARIA DE(1) ____________________________________
 DEL GRUPO ___________
 DILIGENCIA
@@ -2316,7 +2326,7 @@ EL TUTOR / LA TUTORA
 Fdo.:________________________
 
 ACTA DE EV ALUACIÓN BACHILLERATO
-Decreto 30/2023, de 16 de marzo Curso académico ________ / ___
+[Decreto 30/2023](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md), de 16 de marzo Curso académico ________ / ___
 CENTRO: ______________________________________ CÓDIGO: _______________________ LOCALIDAD: _________________________________
 ACTA DE EV ALUACIÓN EXTRAORDINARIA DE(1) ____________________________________
 DEL GRUPO _____
@@ -2346,7 +2356,7 @@ NORMALIZADA
 (6) Para el alumnado que titule, se calculará la nota media y la nota media normalizada.
 
 ACTA DE EV ALUACIÓN BACHILLERATO
-Decreto 30/2023, de 16 de marzo Curso académico ________ / __
+[Decreto 30/2023](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md), de 16 de marzo Curso académico ________ / __
 ACTA DE EV ALUACIÓN EXTRAORDINARIA DE(1) ____________________________________ DEL GRUPO _____
 DILIGENCIA
 __________________________________________________________________________________________________________________________________
@@ -2360,7 +2370,7 @@ Fdo.: ____________________________
 Fdo.:________________________
 
 ACTA DE EV ALUACIÓN BACHILLERATO
-Decreto 30/2023, de 16 de marzo Curso académico ________ / __
+[Decreto 30/2023](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md), de 16 de marzo Curso académico ________ / __
 CENTRO: ______________________________________ CÓDIGO: _______________________ LOCALIDAD: _________________________________
 ACTA DE EV ALUACIÓN EXTRAORDINARIA DE(1) ____________________________________ DEL GRUPO _____
 RELACIÓN ALFABÉTICA DEL ALUMNADO CIAL GRADO DE DESARROLLO Y ADQUISICIÓN DE LAS COMPETENCIAS (7)
@@ -3317,3 +3327,27 @@ V .º B.º EL DIRECTOR / LA DIRECTORA
 Fdo.: ____________________________
 EL SECRETARIO / LA SECRETARIA
 Fdo.: ____________________________
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**D196_2022 Ordenacion y Curriculo de Educacion Infantil en Canarias**](./D196_2022_establece_ordenacion_curriculo_educacion_infantil_comunidad.md)
+- **Desarrolla**: [**D211_2022 Ordenacion y Curriculo de Educacion Primaria en Canarias**](./D211_2022_establece_ordenacion_curriculo_educacion_primaria_canarias.md)
+- **Desarrolla**: [**D30_2023 Ordenacion y Curriculo de ESO y Bachillerato en Canarias**](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md)
+
+### Fundamentos de Derecho
+- [**BOE-A-2021-18812**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**RD157_2022 Ensenanzas Minimas de Educacion Primaria**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
+- [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
+- [**D196_2022 Ordenacion y Curriculo de Educacion Infantil en Canarias**](./D196_2022_establece_ordenacion_curriculo_educacion_infantil_comunidad.md)
+- [**D211_2022 Ordenacion y Curriculo de Educacion Primaria en Canarias**](./D211_2022_establece_ordenacion_curriculo_educacion_primaria_canarias.md)
+- [**D30_2023 Ordenacion y Curriculo de ESO y Bachillerato en Canarias**](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md)
+- [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- [**L4_2023 Ley del Gobierno de Canarias**](../01_marco_normativo_general_y_organico/L4_2023_presidencia_gobierno_canarias.md)
+- [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+

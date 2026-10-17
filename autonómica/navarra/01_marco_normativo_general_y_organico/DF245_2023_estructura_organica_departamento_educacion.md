@@ -23,11 +23,10 @@ tags:
 - departamento de educacion
 - organigrama
 - navarra
-relaciones:
-  fundamentado_en:
-  - norma_id: norm-es-constitucion-1978
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
 ---
-
 ## Preámbulo
 
 Decreto Foral 245/2023, de 15 de noviembre, por el que se establece la estructura orgánica del Departamento de Educación.
@@ -1326,7 +1325,7 @@ La Sección de Evaluación ejercerá las siguientes funciones:
 
 a) Diseño, organización y realización de las evaluaciones externas de las diferentes etapas y enseñanzas del sistema educativo en Navarra.
 
-b) Organización de las evaluaciones de diagnóstico previstas en la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+b) Organización de las evaluaciones de diagnóstico previstas en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 .
 
@@ -3963,3 +3962,11 @@ Accesibilidad
 Aviso legal
 
 |
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+

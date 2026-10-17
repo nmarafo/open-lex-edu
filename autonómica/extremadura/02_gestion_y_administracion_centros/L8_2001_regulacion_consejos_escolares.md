@@ -1,7 +1,8 @@
 ---
 id: norm-ext-l8-2001
 codigo_sintetizado: L8/2001
-titulo: Ley 8/2001, de 14 de junio, por la que se regulan los Consejos Escolares de Extremadura
+titulo: Ley 8/2001, de 14 de junio, por la que se regulan los Consejos Escolares de
+  Extremadura
 jurisdiccion: Extremadura
 ambito: Autonómico
 organo_emisor: Presidencia de la Junta de Extremadura
@@ -23,15 +24,10 @@ tags:
 - organos-colegiados
 - administracion-centros
 - Extremadura
-relaciones:
-  fundamentado_en:
-  - norma_id: norm-est-lo-2-2006
-    tipo: Ley Orgánica
-    numero: 2/2006
-    titulo: Ley Orgánica 2/2006, de 3 de mayo, de Educación
-  desarrolla: []
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-1985-5392
 ---
-
 # Ley 8/2001, de 14 de junio, por la que se regulan los Consejos Escolares de Extremadura
 
 ## Preámbulo
@@ -292,7 +288,7 @@ distintos al indicado anteriormente, dictando las disposiciones nece-
 
 sarias para su organización y funcionamiento.
 
-La Ley 7/1985, de 2 de abril, reguladora de las Bases del Régimen
+La [Ley 7/1985](../../../estatal/02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md), de 2 de abril, reguladora de las Bases del Régimen
 
 Local, en su artículo 25.n reconoce a los Ayuntamientos que, entre
 
@@ -1205,3 +1201,11 @@ sejo Escolar de Extremadura de los recursos necesarios para su
 normal funcionamiento.
 
 7286 3 Julio 2001 D.O.E.—Número 76
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-1985-5392**](../../../estatal/02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md)
+

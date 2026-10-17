@@ -85,7 +85,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-l-39-2015
   - norma_id: norm-es-2014-6008
@@ -95,7 +94,6 @@ relaciones:
 fuente_pdf_oficial: https://sede.gobiernodecanarias.org/boc/boc-a-2015-040-837.pdf
 fuente_juriscan: http://www.gobcan.es/juriscan/ficha.jsp?id=72176
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2001-7022
 - norma_id: norm-es-2016-3229
@@ -109,7 +107,7 @@ fundamentos_derecho:
 
 Otras Administraciones Públicas Universidad de La Laguna El Consejo de Gobierno de esta Universidad, en su sesión celebrada el día 22 de diciembre de 2014, acordó aprobar el Reglamento de Acceso a la Universidad de La Laguna para mayores de 25, 40 y 45 años. De conformidad con el artículo 52.1 de la Ley de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, se procede a su publicación. San Cristóbal de La Laguna, a 18 de febrero de 2015.- El Rector, Eduardo Doménech Martínez. REGLAMENTO DE ACCESO A LA UNIVERSIDAD DE LA LAGUNA PARA MAYORES DE 25, 40 Y 45 AÑOS
 
-La Ley Orgánica 6/2001, de 21 de diciembre, de Universidades, establece, en su disposición adicional vigésimo quinta, que el Gobierno regulará las condiciones básicas para el acceso a la universidad de los mayores de 25 años que no estén en posesión del título de bachiller o equivalente. Por su parte, la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece, en el artículo 69.6, que las personas mayores de 25 años de edad podrán acceder directamente a la universidad, sin necesidad de titulación alguna, mediante la superación de una prueba específica. La [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la Mejora de la Calidad Educativa (LOMCE) modifica los requisitos de admisión a las enseñanzas oficiales de Grado desde el
+La Ley Orgánica 6/2001, de 21 de diciembre, de Universidades, establece, en su disposición adicional vigésimo quinta, que el Gobierno regulará las condiciones básicas para el acceso a la universidad de los mayores de 25 años que no estén en posesión del título de bachiller o equivalente. Por su parte, la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece, en el artículo 69.6, que las personas mayores de 25 años de edad podrán acceder directamente a la universidad, sin necesidad de titulación alguna, mediante la superación de una prueba específica. La Ley Orgánica 8/2013, de 9 de diciembre, para la Mejora de la Calidad Educativa (LOMCE) modifica los requisitos de admisión a las enseñanzas oficiales de Grado desde el
 título de Bachiller o equivalente, desde el título de Técnico Superior de Formación Profesional, de Técnico Superior de Artes Plásticas y Diseño o de Técnico Deportivo Superior así como para los estudiantes procedentes de sistemas educativos extranjeros. Es el [Real Decreto 412/2014](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD412_2014_establece_normativa_basica_procedimientos_admision_ensenanzas.md), de 6 de junio, por el que se establece la normativa básica de los procedimientos de acceso para el acceso a las enseñanzas universitarias oficiales de grado y los procedimientos de admisión a las universidades públicas españolas, el que ha venido a desarrollar estas previsiones normativas, estableciendo las condiciones básicas para el acceso a la universidad para mayores de 25, 40 y 45 años. Se establece que la organización de estas pruebas de acceso corresponde a las universidades que oferten las enseñanzas solicitadas por los interesados en el marco establecido por las administraciones educativas.
 
 La Universidad de La Laguna, como parte del Espacio Europeo de la Educación Superior, asume los retos que derivan tanto del proceso de convergencia como de las innovaciones que exige dar a la sociedad prestaciones vinculadas al aprendizaje continuo, por el que decididamente apuesta la Unión Europea, que tiene una de sus manifestaciones en que la enseñanza superior resulte accesible como parte del aprendizaje a lo largo de toda la vida que los poderes públicos han de promover. Consciente de esta realidad, esta Universidad apuesta decididamente por el establecimiento de una oferta educativa y un proceso de selección de su alumnado mayor de 25, 40 y 45 años que, acorde con la legislación vigente, ofrezca garantía y calidad. En consecuencia, para complementar la regulación de las normas antes citadas, y haciendo uso de su autonomía, la Universidad de La Laguna establece el presente Reglamento para desarrollar la estructura y organización de las pruebas, así como los criterios de acreditación y ámbito de la experiencia laboral y experiencia profesional en relación a cada una de las enseñanzas ofertadas.
@@ -197,7 +195,7 @@ d) Las demás que se le atribuyen en el presente Reglamento.
 
 #### Artículo 11. Requisitos.
 
-1. Las personas mayores de 25 años de edad podrán acceder a las enseñanzas oficiales de grado mediante la superación de una prueba de acceso (PAM-25). Podrán concurrir a la prueba quienes tengan cumplidos los 25 años en el año natural en que esta se celebre y no posean titulación académica que les permita acceder a la universidad por otras vías de acceso. Se incluye en este apartado a aquellos titulados en bachilleratos anteriores al regulado en la [Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, siempre que no tengan superadas pruebas de acceso a la universidad ni reúnan los requisitos para ello.
+1. Las personas mayores de 25 años de edad podrán acceder a las enseñanzas oficiales de grado mediante la superación de una prueba de acceso (PAM-25). Podrán concurrir a la prueba quienes tengan cumplidos los 25 años en el año natural en que esta se celebre y no posean titulación académica que les permita acceder a la universidad por otras vías de acceso. Se incluye en este apartado a aquellos titulados en bachilleratos anteriores al regulado en la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, siempre que no tengan superadas pruebas de acceso a la universidad ni reúnan los requisitos para ello.
 
 2. Las personas mayores de 25 años que superen la prueba de acceso (PAM-25) podrán ingresar en la universidad tras la obtención de plaza en el proceso de admisión conforme al cupo que les corresponda.
 
@@ -363,7 +361,7 @@ La credencial o credenciales obtenidas por los aspirantes tendrán carácter ind
 
 #### Primera. La superación de las pruebas de acceso reguladas en este Reglamento no equivale, a ningún efecto, a la posesión de titulación académica alguna. Todo ello sin perjuicio de la equivalencia con el Bachillerato, a efectos de empleo público y privado, que determina
 
-la Orden EDU/1603/2009, de 10 de junio, por la que se establecen equivalencias con los títulos de Graduado en Educación Secundaria Obligatoria y de Bachiller regulados en la [Ley Orgánica 2/2006](../05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+la Orden EDU/1603/2009, de 10 de junio, por la que se establecen equivalencias con los títulos de Graduado en Educación Secundaria Obligatoria y de Bachiller regulados en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 #### Segunda. Se faculta al Vicerrectorado competente para dictar, en el ámbito de competencias de la Universidad de La Laguna y sin perjuicio de las atribuidas a otras administraciones educativas, cuantas disposiciones sean necesarias para la ejecución y desarrollo de lo establecido en el presente Reglamento.
 
@@ -385,35 +383,40 @@ Quedan derogadas cualesquiera disposiciones de igual o inferior rango que se opo
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2014-6008**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD412_2014_establece_normativa_basica_procedimientos_admision_ensenanzas.md)
-- **Fundamentado en**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2014-6008**
+- **Fundamentado en**: **BOE-A-2016-3229**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- [**BOE-A-2014-6008**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD412_2014_establece_normativa_basica_procedimientos_admision_ensenanzas.md)
-- [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
-- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **LO2_2006 Ley Organica de Educacion**
+- **L39_2015 Procedimiento Administrativo Comun**
+- **BOE-A-2014-6008**
+- **BOE-A-2016-3229**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 69)
-- **Desarrolla**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md) (Art. 69)
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 69)
-- **Desarrolla**: [**BOE-A-2014-6008**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD412_2014_establece_normativa_basica_procedimientos_admision_ensenanzas.md) (Art. 69)
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 69)
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2014-6008**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD412_2014_establece_normativa_basica_procedimientos_admision_ensenanzas.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**BOE-A-2014-6008**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD412_2014_establece_normativa_basica_procedimientos_admision_ensenanzas.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**BOE-A-2014-6008**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD412_2014_establece_normativa_basica_procedimientos_admision_ensenanzas.md)
@@ -421,8 +424,19 @@ Quedan derogadas cualesquiera disposiciones de igual o inferior rango que se opo
 - **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Cita a**: [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) desde *(Capítulo II. Acceso para mayores de 25 años., Art. 11)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo IV. ACCESO PARA MAYORES DE 40 AÑOS CON EXPERIENCIA LABORAL O PROFESIONAL artículo 30 Requisitos. Las personas mayores de 40 años de edad podrán solicitar el acceso a enseñanzas universitarias oficiales de Grado cuando acrediten el cumplimiento de los siguientes requisitos:., Art. 33)*
-- **Cita a**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo IV. ACCESO PARA MAYORES DE 40 AÑOS CON EXPERIENCIA LABORAL O PROFESIONAL artículo 30 Requisitos. Las personas mayores de 40 años de edad podrán solicitar el acceso a enseñanzas universitarias oficiales de Grado cuando acrediten el cumplimiento de los siguientes requisitos:., Art. 33)*
-- **Cita a**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo IV. ACCESO PARA MAYORES DE 40 AÑOS CON EXPERIENCIA LABORAL O PROFESIONAL artículo 30 Requisitos. Las personas mayores de 40 años de edad podrán solicitar el acceso a enseñanzas universitarias oficiales de Grado cuando acrediten el cumplimiento de los siguientes requisitos:., Art. 33)*
-- **Cita a**: [**BOE-A-2014-6008**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD412_2014_establece_normativa_basica_procedimientos_admision_ensenanzas.md) desde *(Capítulo IV. ACCESO PARA MAYORES DE 40 AÑOS CON EXPERIENCIA LABORAL O PROFESIONAL artículo 30 Requisitos. Las personas mayores de 40 años de edad podrán solicitar el acceso a enseñanzas universitarias oficiales de Grado cuando acrediten el cumplimiento de los siguientes requisitos:., D. Transitoria ....)*
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Articulos**: [**BOE-A-2014-6008**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD412_2014_establece_normativa_basica_procedimientos_admision_ensenanzas.md)
+- **Articulos**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- **Articulos**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2014-6008**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD412_2014_establece_normativa_basica_procedimientos_admision_ensenanzas.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

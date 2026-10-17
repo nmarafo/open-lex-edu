@@ -28,8 +28,11 @@ tags:
 relaciones:
   desarrolla:
   - norma_id: norm-es-lo-2-2006
+fundamentos_derecho:
+- norma_id: norm-es-lo-1-2004
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-8-1985
 ---
-
 ## Preámbulo
 
 CONSEJERÍA DE EDUCACIÓN
@@ -56,7 +59,7 @@ la convivencia y a los derechos y libertades fundamentales”.
 
 Los cambios efectuados en el sistema educativo extremeño tras la
 
-promulgación de la Ley Orgánica 2/2006, de 3 de mayo, de
+promulgación de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de
 
 Educación, tienen su principal manifestación en el concepto mismo
 
@@ -122,7 +125,7 @@ El Título II aborda los “Derechos y Deberes del alumnado”. El
 
 presente Decreto, que desarrolla las previsiones contenidas en
 
-los artículos 6 a 8 de la Ley Orgánica 8/1985, de 3 de julio,
+los artículos 6 a 8 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio,
 
 Reguladora del Derecho a la Educación, regula de forma siste-
 
@@ -250,7 +253,7 @@ res del alumnado y las normas de convivencia de los centros
 
 docentes sostenidos con fondos públicos, que impartan enseñanzas
 
-reguladas en la Ley Orgánica 2/2006, de 3 de mayo, de Educa-
+reguladas en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educa-
 
 ción, en la Comunidad Autónoma de Extremadura.
 
@@ -272,7 +275,7 @@ pios que a la actividad educativa atribuye el artículo 2 de la Ley
 
 Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la
 
-Educación, y los artículos 1 y 2 de la Ley Orgánica 2/2006, de 3
+Educación, y los artículos 1 y 2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3
 
 de mayo, de Educación.
 
@@ -344,7 +347,7 @@ hayan dictado.
 
 1. El Consejo Escolar, de conformidad con el artículo 127 de la
 
-Ley Orgánica 2/2006, de 3 de mayo, de Educación, es el órgano
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, es el órgano
 
 de participación en el control y gestión de los centros de los
 
@@ -506,7 +509,7 @@ los distintos sectores de la comunidad educativa. En el caso de los
 
 padres y madres, se atendrá a lo establecido en el artículo 126 y
 
-127 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+127 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 ### Artículo 8. Medidas para la prevención de conflictos.
 
@@ -1036,7 +1039,7 @@ ellas, en las actividades del Centro.
 
 3. La Administración educativa, de conformidad con el artículo 7.3
 
-de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho
+de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho
 
 D.O.E.—Número 36
 
@@ -2352,7 +2355,7 @@ Atenderá a la prevención y, en su caso, a la atención de situa-
 
 ciones consecuencia de la violencia de género en los términos
 
-que se contemplan en la Ley Orgánica 1/2004, de 28 de
+que se contemplan en la [Ley Orgánica 1/2004](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de
 
 diciembre, de medidas de protección integral contra la violen-
 
@@ -2400,7 +2403,7 @@ no concertados gozarán de autonomía para establecer su régimen
 
 interno y sus normas de convivencia, de conformidad con lo
 
-dispuesto en el artículo 25 de la Ley Orgánica 8/1985, de 3 de
+dispuesto en el artículo 25 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de
 
 julio, reguladora del Derecho a la Educación.
 
@@ -2497,3 +2500,16 @@ EVA MARÍA PÉREZ LÓPEZ
 27 Marzo 2007
 
 D.O.E.—Número 36
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+

@@ -43,87 +43,6 @@ relaciones:
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
   - norma_id: norm-es-2007-5478
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento
-    articulos_origen:
-    - D. Transitoria séptima. Sobre temarios que han de regir la fase de oposición
-      de los procedimientos.
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento
-    articulos_origen:
-    - D. Transitoria séptima. Sobre temarios que han de regir la fase de oposición
-      de los procedimientos.
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento
-    articulos_origen:
-    - D. Transitoria séptima. Sobre temarios que han de regir la fase de oposición
-      de los procedimientos.
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento
-    articulos_origen:
-    - D. Final primera. Título competencial.
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento
-    articulos_origen:
-    - D. Final primera. Título competencial.
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento
-    articulos_origen:
-    - D. Final primera. Título competencial.
-  - norma_id: norm-es-lo-2-2006
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento
-    articulos_origen:
-    - D. Final segunda. Entrada en vigor.
-  - norma_id: norm-es-2021-20113
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento
-    articulos_origen:
-    - D. Final segunda. Entrada en vigor.
-  - norma_id: norm-es-2010-12201
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento
-    articulos_origen:
-    - D. Final segunda. Entrada en vigor.
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título I
-    capitulo_origen: Capítulo I. Objeto y ámbito de aplicación.
-    articulos_origen:
-    - Art. 1
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título I
-    capitulo_origen: Capítulo I. Objeto y ámbito de aplicación.
-    articulos_origen:
-    - Art. 1
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título I
-    capitulo_origen: Capítulo I. Objeto y ámbito de aplicación.
-    articulos_origen:
-    - Art. 1
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    capitulo_origen: Capítulo II. De los órganos de selección artículo 4 Clases. La
-      selección de los participantes en los distintos procedimientos a que se refiere
-      este Reglamento será realizada por tribunales y, en su caso, por comisiones
-      de selección u órganos equivalentes nombrados al efecto por la correspondiente
-      Administración educativa. LEGISLACIÓN CONSOLIDADA.
-    articulos_origen:
-    - Art. 5
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    capitulo_origen: Capítulo II. De los órganos de selección artículo 4 Clases. La
-      selección de los participantes en los distintos procedimientos a que se refiere
-      este Reglamento será realizada por tribunales y, en su caso, por comisiones
-      de selección u órganos equivalentes nombrados al efecto por la correspondiente
-      Administración educativa. LEGISLACIÓN CONSOLIDADA.
-    articulos_origen:
-    - Art. 6
   - norma_id: norm-es-1984-17387
     titulo_origen: Título II
     capitulo_origen: Capítulo II. De los órganos de selección artículo 4 Clases. La
@@ -135,140 +54,6 @@ relaciones:
     - Art. 7
     articulos_destino:
     - Art. 19
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título II
-    capitulo_origen: Capítulo V. De los requisitos que han de reunir los participantes.
-    articulos_origen:
-    - Art. 13
-    articulos_destino:
-    - Art. 100
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título II
-    capitulo_origen: Capítulo V. De los requisitos que han de reunir los participantes.
-    articulos_origen:
-    - Art. 13
-    articulos_destino:
-    - Art. 100
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título II
-    capitulo_origen: Capítulo V. De los requisitos que han de reunir los participantes.
-    articulos_origen:
-    - Art. 13
-    articulos_destino:
-    - Art. 100
-  - norma_id: norm-es-1984-17387
-    titulo_origen: Título III
-    capitulo_origen: Capítulo IV. De la calificación de las distintas fases y selección
-      de los aspirantes para la realización de la fase de prácticas.
-    articulos_origen:
-    - Art. 27
-    articulos_destino:
-    - Art. 18
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo I. Del acceso de los funcionarios de los cuerpos docentes
-      a otros cuerpos docentes incluidos en un grupo de clasificación superior.
-    articulos_origen:
-    - Art. 33
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo I. Del acceso de los funcionarios de los cuerpos docentes
-      a otros cuerpos docentes incluidos en un grupo de clasificación superior.
-    articulos_origen:
-    - Art. 33
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo I. Del acceso de los funcionarios de los cuerpos docentes
-      a otros cuerpos docentes incluidos en un grupo de clasificación superior.
-    articulos_origen:
-    - Art. 33
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo IV. Del acceso de funcionarios docentes a otros cuerpos
-      del mismo grupo y nivel de complemento de destino.
-    articulos_origen:
-    - Art. 49
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo IV. Del acceso de funcionarios docentes a otros cuerpos
-      del mismo grupo y nivel de complemento de destino.
-    articulos_origen:
-    - Art. 49
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo IV. Del acceso de funcionarios docentes a otros cuerpos
-      del mismo grupo y nivel de complemento de destino.
-    articulos_origen:
-    - Art. 49
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo IV. Del acceso de funcionarios docentes a otros cuerpos
-      del mismo grupo y nivel de complemento de destino.
-    articulos_origen:
-    - Art. 50
-    articulos_destino:
-    - Art. 13
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo IV. Del acceso de funcionarios docentes a otros cuerpos
-      del mismo grupo y nivel de complemento de destino.
-    articulos_origen:
-    - Art. 50
-    articulos_destino:
-    - Art. 13
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo IV. Del acceso de funcionarios docentes a otros cuerpos
-      del mismo grupo y nivel de complemento de destino.
-    articulos_origen:
-    - Art. 50
-    articulos_destino:
-    - Art. 13
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título V
-    articulos_origen:
-    - Art. 55
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título V
-    articulos_origen:
-    - Art. 55
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título V
-    articulos_origen:
-    - Art. 55
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título V
-    capitulo_origen: Capítulo I. Normas generales.
-    articulos_origen:
-    - Art. 56
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título V
-    capitulo_origen: Capítulo I. Normas generales.
-    articulos_origen:
-    - Art. 56
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título V
-    capitulo_origen: Capítulo I. Normas generales.
-    articulos_origen:
-    - Art. 56
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título II. de este Reglamento.
-    articulos_origen:
-    - Art. 58
-    disposiciones_destino:
-    - D. Adicional primera
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título II. de este Reglamento.
-    articulos_origen:
-    - Art. 58
-    disposiciones_destino:
-    - D. Adicional primera
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título II. de este Reglamento.
-    articulos_origen:
-    - Art. 58
-    disposiciones_destino:
-    - D. Adicional primera
   - norma_id: norm-es-1998-10720
     titulo_origen: Título II. de este Reglamento.
     capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
@@ -277,128 +62,7 @@ relaciones:
     - D. Transitoria segunda. del Real Decreto 777/1998, de 30 de abril, en su nueva.
     disposiciones_destino:
     - D. Transitoria segunda
-  - norma_id: norm-es-1998-10720
-    titulo_origen: Título II. de este Reglamento.
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento de funcionarios de carrera.
-    articulos_origen:
-    - D. Transitoria segunda. del Real Decreto 777/1998, de 30 de abril, en su nueva.
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título II. de este Reglamento.
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento de funcionarios de carrera.
-    articulos_origen:
-    - D. Transitoria primera. Exigencia de la formación pedagógica y didáctica a que.
-    articulos_destino:
-    - Art. 100
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título II. de este Reglamento.
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento de funcionarios de carrera.
-    articulos_origen:
-    - D. Transitoria primera. Exigencia de la formación pedagógica y didáctica a que.
-    articulos_destino:
-    - Art. 100
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título II. de este Reglamento.
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento de funcionarios de carrera.
-    articulos_origen:
-    - D. Transitoria primera. Exigencia de la formación pedagógica y didáctica a que.
-    articulos_destino:
-    - Art. 100
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título II. de este Reglamento.
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento de funcionarios de carrera.
-    articulos_origen:
-    - D. Transitoria tercera. Del procedimiento de ingreso derivado del artículo 19
-      de.
-    titulo_destino: Título IV
-    capitulo_destino: Capítulo II
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título II. de este Reglamento.
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento de funcionarios de carrera.
-    articulos_origen:
-    - D. Transitoria tercera. Del procedimiento de ingreso derivado del artículo 19
-      de.
-    titulo_destino: Título IV
-    capitulo_destino: Capítulo II
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título II. de este Reglamento.
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento de funcionarios de carrera.
-    articulos_origen:
-    - D. Transitoria tercera. Del procedimiento de ingreso derivado del artículo 19
-      de.
-    titulo_destino: Título IV
-    capitulo_destino: Capítulo II
-  - norma_id: norm-es-2007-5478
-    titulo_origen: Título II. de este Reglamento.
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento de funcionarios de carrera.
-    articulos_origen:
-    - D. Transitoria cuarta. De los procedimientos de ingreso que se convoquen en.
-    articulos_destino:
-    - Art. 2
-  - norma_id: norm-es-lo-3-2020
-    titulo_origen: Título II. de este Reglamento.
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento de funcionarios de carrera.
-    articulos_origen:
-    - D. Adicional undécima. de la Ley Orgánica 3/2020, de 29 de diciembre, por la
-      que se.
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título II. de este Reglamento.
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento de funcionarios de carrera.
-    articulos_origen:
-    - D. Transitoria séptima. Sobre temarios que han de regir la fase de oposición
-      de.
-    titulo_destino: Título IV
-    capitulo_destino: Capítulo II
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título II. de este Reglamento.
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento de funcionarios de carrera.
-    articulos_origen:
-    - D. Transitoria séptima. Sobre temarios que han de regir la fase de oposición
-      de.
-    titulo_destino: Título IV
-    capitulo_destino: Capítulo II
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título II. de este Reglamento.
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento de funcionarios de carrera.
-    articulos_origen:
-    - D. Transitoria séptima. Sobre temarios que han de regir la fase de oposición
-      de.
-    titulo_destino: Título IV
-    capitulo_destino: Capítulo II
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título IV. de este Reglamento sólo se valorarán por este subapartado
-      los años como
-    titulo_destino: Título IV
-    capitulo_destino: Capítulo II
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título IV. de este Reglamento sólo se valorarán por este subapartado
-      los años como
-    titulo_destino: Título IV
-    capitulo_destino: Capítulo II
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título IV. de este Reglamento sólo se valorarán por este subapartado
-      los años como
-    titulo_destino: Título IV
-    capitulo_destino: Capítulo II
   fundamentado_en:
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento
-    articulos_origen:
-    - D. Final primera. Título competencial.
-    articulos_destino:
-    - Art. 149
   - norma_id: norm-es-lo-2-2006
     titulo_origen: Título III
     capitulo_origen: Capítulo I. Normas generales.
@@ -414,41 +78,6 @@ relaciones:
     capitulo_origen: Capítulo I. Normas generales.
     articulos_origen:
     - Art. 17
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo II. Del acceso a los Cuerpos de Catedráticos de Enseñanza
-      Secundaria, de Música y Artes Escénicas, de Artes Plásticas y Diseño y de Escuelas
-      Oficiales de Idiomas.
-    articulos_origen:
-    - Art. 37
-    articulos_destino:
-    - Art. 38
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo II. Del acceso a los Cuerpos de Catedráticos de Enseñanza
-      Secundaria, de Música y Artes Escénicas, de Artes Plásticas y Diseño y de Escuelas
-      Oficiales de Idiomas.
-    articulos_origen:
-    - Art. 37
-    articulos_destino:
-    - Art. 38
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título IV
-    capitulo_origen: Capítulo II. Del acceso a los Cuerpos de Catedráticos de Enseñanza
-      Secundaria, de Música y Artes Escénicas, de Artes Plásticas y Diseño y de Escuelas
-      Oficiales de Idiomas.
-    articulos_origen:
-    - Art. 37
-    articulos_destino:
-    - Art. 38
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título II. de este Reglamento.
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento de funcionarios de carrera.
-    articulos_origen:
-    - D. Transitoria primera. Exigencia de la formación pedagógica y didáctica a que.
-    articulos_destino:
-    - Art. 100
   - norma_id: norm-es-2001-7022
     titulo_origen: Título II. de este Reglamento.
     capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
@@ -457,32 +86,6 @@ relaciones:
     - D. Transitoria primera. Exigencia de la formación pedagógica y didáctica a que.
     articulos_destino:
     - Art. 100
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título II. de este Reglamento.
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento de funcionarios de carrera.
-    articulos_origen:
-    - D. Transitoria primera. Exigencia de la formación pedagógica y didáctica a que.
-    articulos_destino:
-    - Art. 100
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título II. de este Reglamento.
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento de funcionarios de carrera.
-    articulos_origen:
-    - D. Transitoria primera. Exigencia de la formación pedagógica y didáctica a que.
-    articulos_destino:
-    - Art. 100
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título II. de este Reglamento.
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento de funcionarios de carrera.
-    articulos_origen:
-    - D. Transitoria quinta. De la convocatoria excepcional de estabilización de.
-    titulo_destino: Título IV
-    capitulo_destino: Capítulo II
-    articulos_destino:
-    - Art. 61
   - norma_id: norm-es-rdl-5-2015
     titulo_origen: Título II. de este Reglamento.
     capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
@@ -491,52 +94,6 @@ relaciones:
     - D. Transitoria quinta. De la convocatoria excepcional de estabilización de.
     titulo_destino: Título IV
     capitulo_destino: Capítulo II
-    articulos_destino:
-    - Art. 61
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título II. de este Reglamento.
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento de funcionarios de carrera.
-    articulos_origen:
-    - D. Transitoria quinta. De la convocatoria excepcional de estabilización de.
-    titulo_destino: Título IV
-    capitulo_destino: Capítulo II
-    articulos_destino:
-    - Art. 61
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título II. de este Reglamento.
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento de funcionarios de carrera.
-    articulos_origen:
-    - D. Transitoria quinta. De la convocatoria excepcional de estabilización de.
-    titulo_destino: Título IV
-    capitulo_destino: Capítulo II
-    articulos_destino:
-    - Art. 61
-  - norma_id: norm-es-rdleg-5-2015
-    titulo_origen: Título II. de este Reglamento.
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento de funcionarios de carrera.
-    articulos_origen:
-    - D. Transitoria quinta. De la convocatoria excepcional de estabilización de.
-    titulo_destino: Título IV
-    capitulo_destino: Capítulo II
-    articulos_destino:
-    - Art. 61
-  - norma_id: norm-es-rdl-5-2015
-    titulo_origen: Título II. de este Reglamento.
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento de funcionarios de carrera.
-    articulos_origen:
-    - D. Transitoria quinta. De la convocatoria excepcional de estabilización de.
-    articulos_destino:
-    - Art. 61
-  - norma_id: norm-es-rdleg-5-2015
-    titulo_origen: Título II. de este Reglamento.
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento de funcionarios de carrera.
-    articulos_origen:
-    - D. Transitoria quinta. De la convocatoria excepcional de estabilización de.
     articulos_destino:
     - Art. 61
   - norma_id: norm-es-1984-17387
@@ -565,36 +122,6 @@ relaciones:
     - Art. 17
     articulos_destino:
     - Art. 58
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título II. de este Reglamento.
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento de funcionarios de carrera.
-    articulos_origen:
-    - D. Transitoria segunda. Plazo en el que debe reunirse el requisito de estar
-      en.
-    articulos_destino:
-    - Art. 100
-    - Art. 28
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título II. de este Reglamento.
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento de funcionarios de carrera.
-    articulos_origen:
-    - D. Transitoria segunda. Plazo en el que debe reunirse el requisito de estar
-      en.
-    articulos_destino:
-    - Art. 100
-    - Art. 28
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título II. de este Reglamento.
-    capitulo_origen: Capítulo V. De la fase de prácticas, de los expedientes de los
-      procedimientos selectivos y nombramiento de funcionarios de carrera.
-    articulos_origen:
-    - D. Transitoria segunda. Plazo en el que debe reunirse el requisito de estar
-      en.
-    articulos_destino:
-    - Art. 100
-    - Art. 28
   desarrolla:
   - norma_id: norm-es-lo-2-2006
     titulo_origen: Título II. de este Reglamento.
@@ -653,8 +180,6 @@ relaciones:
   - norma_id: norm-es-2009-20550
   - norma_id: norm-es-2015-9453
   - norma_id: norm-es-2026-2622
-  - norma_id: norm-mad-o-123-2015
-  - norma_id: norm-and-o-18-6-2020
   fundamento_de:
   - norma_id: norm-es-1979-29491
   - norma_id: norm-es-1985-7820
@@ -674,7 +199,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-rdl-5-2015
   articulos:
-  - norma_id: '27'
   - norma_id: norm-es-1984-17387
   - norma_id: norm-es-2001-7022
   - norma_id: norm-es-2021-20113
@@ -682,9 +206,8 @@ relaciones:
   - norma_id: norm-es-1998-10720
   - norma_id: norm-es-2007-5478
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-es-1984-17387
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-1984-17387
 - norma_id: norm-es-rdl-5-2015
 - norma_id: norm-es-2001-7022
 - norma_id: norm-es-2021-20113
@@ -692,7 +215,7 @@ fundamentos_derecho:
 - norma_id: norm-es-2007-5478
 - norma_id: norm-es-1998-10720
 ---
-# [Real Decreto 276/2007](./RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md), de 23 de febrero, por el que se aprueba el Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, y se regula el régimen transitorio de ingreso a que se refiere la disposición transitoria decimoséptima de la citada ley.
+# Real Decreto 276/2007, de 23 de febrero, por el que se aprueba el Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la Ley Orgánica 2/2006, de 3 de mayo, de Educación, y se regula el régimen transitorio de ingreso a que se refiere la disposición transitoria decimoséptima de la citada ley.
 
 ## Preámbulo
 
@@ -742,7 +265,7 @@ Disposición transitoria sexta. Sobre especialidades del Cuerpo de Profesores de
 
 ## Anexo VI. . Cuerpo de Profesores Especialistas en Sectores Singulares de Formación Profesional . . . . . . . . .
 
-Artículo único. Aprobación del Reglamento. Se aprueba el Reglamento general de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos de funcionarios docentes a que se refiere la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, cuyo texto se inserta a continuación.
+Artículo único. Aprobación del Reglamento. Se aprueba el Reglamento general de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos de funcionarios docentes a que se refiere la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, cuyo texto se inserta a continuación.
 
 #### Disposición transitoria primera. Sistema de ingreso durante la implantación de la Ley.
 
@@ -764,13 +287,13 @@ Quedan derogadas todas las disposiciones de igual o inferior rango que se oponga
 
 El presente real decreto, así como el Reglamento, que se aprueba en el mismo, se dicta en uso de las competencias que atribuye al Estado el artículo 149.1, 1.ª, 18.ª y 30.ª de la Constitución y en virtud de la habilitación que confiere al Gobierno la disposición adicional
 
-#### Sexta. 1 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, y tiene carácter básico.
+#### Sexta. 1 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, y tiene carácter básico.
 
 Se exceptúan de dicho carácter básico los siguientes artículos del Reglamento: 3.2; 5; 6; 7; 8.1; 8.2; 10.2; 11; 16.2; 36.3, párrafo segundo; 53.2, párrafo tercero; 54.3, párrafo cuarto.
 
 #### Disposición final segunda. Entrada en vigor.
 
-El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado». Dado en Madrid, el 23 de febrero de 2007. JUAN CARLOS R. La Ministra de Educación y Ciencia, MERCEDES CABRERA CALVO-SOTELO REGLAMENTO DE INGRESO, ACCESOS Y ADQUISICIÓN DE NUEVAS ESPECIALIDADES EN LOS CUERPOS DE FUNCIONARIOS DOCENTES A LOS QUE SE REFIERE LA [LEY ORGÁNICA 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), DE 3 DE MAYO, DE EDUCACIÓN
+El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado». Dado en Madrid, el 23 de febrero de 2007. JUAN CARLOS R. La Ministra de Educación y Ciencia, MERCEDES CABRERA CALVO-SOTELO REGLAMENTO DE INGRESO, ACCESOS Y ADQUISICIÓN DE NUEVAS ESPECIALIDADES EN LOS CUERPOS DE FUNCIONARIOS DOCENTES A LOS QUE SE REFIERE LA [LEY ORGÁNICA 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), DE 3 DE MAYO, DE EDUCACIÓN
 
 ## Título I
 
@@ -780,7 +303,7 @@ Normas generales
 
 #### Artículo 1. Objeto y ámbito de aplicación.
 
-El presente Reglamento tiene por objeto la regulación de los procedimientos que se convoquen por las Administraciones educativas para ingreso, accesos y adquisición de nuevas especialidades en los cuerpos de funcionarios docentes a que se refiere la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+El presente Reglamento tiene por objeto la regulación de los procedimientos que se convoquen por las Administraciones educativas para ingreso, accesos y adquisición de nuevas especialidades en los cuerpos de funcionarios docentes a que se refiere la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 ## Título II
 
@@ -920,30 +443,30 @@ título de Grado correspondiente.
 
 2. Para el ingreso en el Cuerpo de Profesores de Enseñanza Secundaria:
 a) Estar en posesión del título de Doctor, Licenciado, Ingeniero, Arquitecto o el título de grado correspondiente u otros títulos equivalentes a efectos de docencia.
-b) Estar en posesión de la formación pedagógica y didáctica a la que se refiere el artículo 100.2 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+b) Estar en posesión de la formación pedagógica y didáctica a la que se refiere el artículo 100.2 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 3. Para el ingreso en el Cuerpo de Profesores Especialistas en Sectores Singulares de Formación Profesional:
 
 a) Estar en posesión de la titulación de Diplomado, Arquitecto Técnico, Ingeniero Técnico o el título de Grado, Licenciado o Licenciada, Ingeniero o Ingeniera y Arquitecto o Arquitecta, correspondiente u otros títulos de Técnico Superior de Formación Profesional declarados equivalentes, a efectos de docencia.
-b) Estar en posesión de la formación pedagógica y didáctica a la que se refiere el artículo 100.2 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, o la establecida para la capacitación pedagógica y didáctica de Técnicos Superiores o equivalente.
+b) Estar en posesión de la formación pedagógica y didáctica a la que se refiere el artículo 100.2 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, o la establecida para la capacitación pedagógica y didáctica de Técnicos Superiores o equivalente.
 
 4. Para el ingreso al Cuerpo de Catedráticos de Música y Artes Escénicas: Estar en posesión del título de Doctor, Licenciado, Ingeniero, Arquitecto o título de Grado correspondiente, u otro título equivalente a efectos de docencia.
 
 5. Para el ingreso en el Cuerpo de Profesores de Música y de Artes Escénicas:
 a) Estar en posesión del título de Doctor, Licenciado, Ingeniero, Arquitecto o título de Grado correspondiente, u otros títulos equivalentes a efectos de docencia.
-b) Con la excepción de quienes ingresen en el cuerpo en especialidades propias de Arte Dramático, estar en posesión de la formación pedagógica y didáctica a la que se refiere el artículo 100 2 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+b) Con la excepción de quienes ingresen en el cuerpo en especialidades propias de Arte Dramático, estar en posesión de la formación pedagógica y didáctica a la que se refiere el artículo 100 2 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 6. Para el ingreso en el Cuerpo de Profesores de Artes Plásticas y Diseño:
 a) Estar en posesión del título de Doctor, Licenciado, Ingeniero, Arquitecto o título de Grado correspondiente, u otros títulos equivalentes a efectos de docencia.
-b) Estar en posesión de la formación pedagógica y didáctica a la que se refiere el artículo 100.2 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+b) Estar en posesión de la formación pedagógica y didáctica a la que se refiere el artículo 100.2 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 7. Para el ingreso en el Cuerpo de Maestros de Taller de Artes Plásticas y Diseño:
 a) Estar en posesión de la titulación de Diplomado Universitario, Arquitecto Técnico, Ingeniero Técnico o el título de Grado correspondiente u otros títulos equivalentes a efectos de docencia.
-b) Estar en posesión de la formación pedagógica y didáctica a la que se refiere el artículo 100.2 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+b) Estar en posesión de la formación pedagógica y didáctica a la que se refiere el artículo 100.2 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 8. Para el ingreso en el Cuerpo de Profesores de Escuelas Oficiales de Idiomas:
 a) Estar en posesión del título de Doctor, Licenciado, Ingeniero, Arquitecto o título de Grado correspondiente, u otros títulos equivalentes a efectos de docencia.
-b) Estar en posesión de la formación pedagógica y didáctica a la que se refiere el artículo 100.2 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+b) Estar en posesión de la formación pedagógica y didáctica a la que se refiere el artículo 100.2 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 #### Artículo 14. Plazo en el que deben reunirse los requisitos.
 
@@ -969,9 +492,9 @@ Del sistema de ingreso
 
 #### Artículo 17. Sistema selectivo.
 
-1. El sistema de selección debe permitir evaluar la idoneidad de los aspirantes para el ejercicio de la docencia. Para ello, los procedimientos de selección han de comprobar no sólo los conocimientos específicos, científicos y técnicos de la especialidad docente a la que se opta, sino también la aptitud pedagógica y el dominio de las técnicas necesarias para el ejercicio docente. En concordancia con lo dispuesto en el artículo 58 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, en los procedimientos selectivos de ingreso a los cuerpos y especialidades que atienden exclusivamente las enseñanzas artísticas superiores, se deberá acreditar, además, la formación y capacidad de tutela en las investigaciones propias de las Enseñanzas Artísticas.
+1. El sistema de selección debe permitir evaluar la idoneidad de los aspirantes para el ejercicio de la docencia. Para ello, los procedimientos de selección han de comprobar no sólo los conocimientos específicos, científicos y técnicos de la especialidad docente a la que se opta, sino también la aptitud pedagógica y el dominio de las técnicas necesarias para el ejercicio docente. En concordancia con lo dispuesto en el artículo 58 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en los procedimientos selectivos de ingreso a los cuerpos y especialidades que atienden exclusivamente las enseñanzas artísticas superiores, se deberá acreditar, además, la formación y capacidad de tutela en las investigaciones propias de las Enseñanzas Artísticas.
 
-2. De conformidad con lo establecido en la disposición adicional duodécima de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, el sistema de ingreso en la Función Pública Docente será el de concurso-oposición convocado por las respectivas Administraciones educativas. Asimismo existirá una fase de prácticas, que podrá incluir cursos de formación, y constituirá parte del proceso selectivo.
+2. De conformidad con lo establecido en la disposición adicional duodécima de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, el sistema de ingreso en la Función Pública Docente será el de concurso-oposición convocado por las respectivas Administraciones educativas. Asimismo existirá una fase de prácticas, que podrá incluir cursos de formación, y constituirá parte del proceso selectivo.
 
 ## Capítulo II. De la fase de oposición.
 
@@ -1096,7 +619,7 @@ Accesos entre los cuerpos de funcionarios docentes
 
 #### Artículo 33. Ámbito de aplicación.
 
-El presente capítulo será de aplicación a los procedimientos de acceso a los cuerpos de funcionarios docentes a que se refiere el apartado 3. de la disposición adicional duodécima de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+El presente capítulo será de aplicación a los procedimientos de acceso a los cuerpos de funcionarios docentes a que se refiere el apartado 3. de la disposición adicional duodécima de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 #### Artículo 34. Reserva de plazas.
 
@@ -1128,7 +651,7 @@ c) Mayor puntuación en los subapartados del baremo, por el orden en que éstos 
 
 #### Artículo 37. Ámbito de aplicación.
 
-El presente capítulo será de aplicación a los procedimientos de acceso a los cuerpos de funcionarios docentes a que se refieren los apartados 1, 2, 3 y 4 de la disposición adicional décima, así como el apartado 2 de la disposición adicional duodécima de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación. A estos efectos y de conformidad con lo dispuesto en el último párrafo del apartado 2 de la disposición adicional duodécima de la Ley, deberá tenerse en cuenta que el número de funcionarios de los cuerpos de catedráticos, a excepción del Cuerpo de Catedráticos de Música y Artes Escénicas, no superará, en cada caso, el 30 por 100 del número total de funcionarios de cada cuerpo de origen, conforme al reparto territorial que corresponda a cada Administración educativa convocante. artículo 38 Requisitos de los participantes. Quienes deseen participar en estas convocatorias deberán reunir los siguientes requisitos:
+El presente capítulo será de aplicación a los procedimientos de acceso a los cuerpos de funcionarios docentes a que se refieren los apartados 1, 2, 3 y 4 de la disposición adicional décima, así como el apartado 2 de la disposición adicional duodécima de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. A estos efectos y de conformidad con lo dispuesto en el último párrafo del apartado 2 de la disposición adicional duodécima de la Ley, deberá tenerse en cuenta que el número de funcionarios de los cuerpos de catedráticos, a excepción del Cuerpo de Catedráticos de Música y Artes Escénicas, no superará, en cada caso, el 30 por 100 del número total de funcionarios de cada cuerpo de origen, conforme al reparto territorial que corresponda a cada Administración educativa convocante. artículo 38 Requisitos de los participantes. Quienes deseen participar en estas convocatorias deberán reunir los siguientes requisitos:
 a) Estar en posesión del título de Doctor, Licenciado, Ingeniero, Arquitecto o título de Grado correspondiente, o titulación equivalente a efectos de docencia.
 b) Pertenecer al correspondiente cuerpo de profesores.
 c) Acreditar una antigüedad mínima de ocho años, en el correspondiente cuerpo, como funcionario de carrera.
@@ -1190,11 +713,11 @@ b) Mayor puntuación en los subapartados del baremo, por el orden en que éstos 
 
 El presente capítulo será de aplicación a los procedimientos de acceso entre los cuerpos de funcionarios docentes a que se refiere el apartado 5 de la disposición adicional
 
-#### Duodécima. de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+#### Duodécima. de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
 
 #### Artículo 50. Requisitos de los participantes.
 
-Los funcionarios de carrera de los cuerpos docentes a que se refiere la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, podrán acceder a otros cuerpos de funcionarios docentes del mismo grupo y nivel de complemento de destino mediante su participación en los procedimientos que se regulan en este capítulo, sin limitación de antigüedad. A estos efectos deberán estar en posesión de las titulaciones que para el ingreso en los distintos cuerpos se establecen en el artículo 13 de este Reglamento, así como acreditar, en su caso, el conocimiento de la lengua cooficial de la Comunidad Autónoma convocante, de acuerdo con su normativa.
+Los funcionarios de carrera de los cuerpos docentes a que se refiere la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, podrán acceder a otros cuerpos de funcionarios docentes del mismo grupo y nivel de complemento de destino mediante su participación en los procedimientos que se regulan en este capítulo, sin limitación de antigüedad. A estos efectos deberán estar en posesión de las titulaciones que para el ingreso en los distintos cuerpos se establecen en el artículo 13 de este Reglamento, así como acreditar, en su caso, el conocimiento de la lengua cooficial de la Comunidad Autónoma convocante, de acuerdo con su normativa.
 
 #### Artículo 51. Sistema selectivo.
 
@@ -1242,13 +765,13 @@ b) En aquellas especialidades que tengan un número superior a 50 temas, deberá
 
 3. Quienes tengan adquirida más de una especialidad por este procedimiento podrán acceder a plazas correspondientes a cualquiera de ellas a través de los mecanismos establecidos para la provisión de puestos de trabajo de los funcionarios docentes, pudiendo establecerse, en su caso, una valoración extraordinaria por esta adquisición. ## Título VI
 
-Del procedimiento de ingreso a que se refiere la disposición transitoria decimoséptima de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación
+Del procedimiento de ingreso a que se refiere la disposición transitoria decimoséptima de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 ## Capítulo I. Normas generales.
 
 #### Artículo 56. Ámbito de aplicación y principios rectores del procedimiento.
 
-1. El presente título será de aplicación al procedimiento selectivo de ingreso a que se refiere la disposición transitoria decimoséptima de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+1. El presente título será de aplicación al procedimiento selectivo de ingreso a que se refiere la disposición transitoria decimoséptima de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 2. Al presente procedimiento le serán de aplicación todas las normas reguladas en el
 
@@ -1260,7 +783,7 @@ Quienes aspiren a participar en los procedimientos selectivos regulados en este 
 
 #### Artículo 58. Sistema selectivo.
 
-Durante los años de implantación de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, que conforme a la disposición adicional primera será de cinco años, el ingreso a la función publica docente se realizará mediante un procedimiento selectivo en el que, en la fase de concurso se valorarán la formación académica y, de forma preferente, la experiencia docente previa en los centros públicos de la misma etapa educativa, hasta los límites legales permitidos. La fase de oposición, que tendrá una sola prueba, versará sobre los contenidos de la especialidad que corresponda, la aptitud pedagógica y el dominio de las técnicas necesarias para el ejercicio de la docencia.
+Durante los años de implantación de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, que conforme a la disposición adicional primera será de cinco años, el ingreso a la función publica docente se realizará mediante un procedimiento selectivo en el que, en la fase de concurso se valorarán la formación académica y, de forma preferente, la experiencia docente previa en los centros públicos de la misma etapa educativa, hasta los límites legales permitidos. La fase de oposición, que tendrá una sola prueba, versará sobre los contenidos de la especialidad que corresponda, la aptitud pedagógica y el dominio de las técnicas necesarias para el ejercicio de la docencia.
 
 ## Capítulo II. De la fase de oposición.
 
@@ -1332,19 +855,19 @@ para el ingreso en determinados cuerpos.
 
 6. Para el ingreso en el Cuerpo de Profesores Técnicos de Formación Profesional y únicamente en aquellos casos en que las Administraciones educativas no hayan llevado a término las cuatro primeras convocatorias de cada especialidad a que se refería la
 
-#### Disposición transitoria segunda. del [Real Decreto 777/1998](./RD777_1998_desarrollan_determinados_aspectos_ordenacion_formacion_profesional.md), de 30 de abril, en su nueva.
+#### Disposición transitoria segunda. del Real Decreto 777/1998, de 30 de abril, en su nueva.
 
 redacción dada por el Real Decreto 334/2004, de 27 de febrero, podrán ser admitidos aquellos aspirantes que, aun careciendo de la titulación exigida con carácter general, acrediten experiencia docente de, al menos, dos años en centros educativos públicos dependientes de la Administración educativa convocante y estén en posesión de las titulaciones de Técnico Especialista o Técnico Superior en una especialidad de formación profesional que pertenezca a la familia profesional correspondiente y además para las especialidades de la familia profesional de Actividades Marítimo Pesqueras las de Patrón de Altura o Patrón Mayor de Cabotaje, entendiendo que el plazo de efectividad de las cuatro convocatorias se circunscribe a la fecha de entrada en vigor del anteriormente citado [Real Decreto 777/1998](./RD777_1998_desarrollan_determinados_aspectos_ordenacion_formacion_profesional.md), de 30 de abril.
 
 #### Disposición transitoria primera. Exigencia de la formación pedagógica y didáctica a que.
 
-se refiere el artículo 100.2 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+se refiere el artículo 100.2 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
-1. Los títulos Profesionales de Especialización Didáctica y el Certificado de Cualificación Pedagógica, que a la entrada en vigor de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, hubieran organizado las universidades al amparo de lo establecido en la [Ley Orgánica 1/1990](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo, el Certificado de Aptitud Pedagógica y otras certificaciones que el Gobierno pueda establecer, serán equivalentes a la formación establecida en el artículo 100.2 de la misma, hasta tanto se regule para cada enseñanza. Estarán exceptuados de la exigencia de este título los maestros y los licenciados en pedagogía y psicopedagogía y quienes estén en posesión de licenciatura o titulación equivalente que incluya formación pedagógica y didáctica.
+1. Los títulos Profesionales de Especialización Didáctica y el Certificado de Cualificación Pedagógica, que a la entrada en vigor de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, hubieran organizado las universidades al amparo de lo establecido en la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, el Certificado de Aptitud Pedagógica y otras certificaciones que el Gobierno pueda establecer, serán equivalentes a la formación establecida en el artículo 100.2 de la misma, hasta tanto se regule para cada enseñanza. Estarán exceptuados de la exigencia de este título los maestros y los licenciados en pedagogía y psicopedagogía y quienes estén en posesión de licenciatura o titulación equivalente que incluya formación pedagógica y didáctica.
 
-2. La acreditación de una experiencia docente previa durante dos cursos académicos completos o, en su defecto, durante 12 meses ejercidos en periodos discontinuos, en centros públicos o privados de enseñanza reglada debidamente autorizados, será igualmente reconocida como equivalente a la formación establecida en el artículo 100.2 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, hasta tanto no se regule para cada enseñanza.
+2. La acreditación de una experiencia docente previa durante dos cursos académicos completos o, en su defecto, durante 12 meses ejercidos en periodos discontinuos, en centros públicos o privados de enseñanza reglada debidamente autorizados, será igualmente reconocida como equivalente a la formación establecida en el artículo 100.2 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, hasta tanto no se regule para cada enseñanza.
 
-3. Asimismo, en tanto no se regule para cada enseñanza la formación establecida en el artículo 100 2 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, queda diferida la. exigencia de esta formación a los aspirantes a ingreso en las especialidades de Tecnología, de Psicología y Pedagogía y las correspondientes a las distintas enseñanzas de Formación Profesional de los Cuerpos de Profesores de Enseñanza Secundaria y de Profesores Técnicos de Formación Profesional, así como para el ingreso en los Cuerpos de Profesores de Música y Artes Escénicas, Profesores y Maestros de Taller de Artes Plásticas y Diseño y Profesores de Escuelas Oficiales de Idiomas.
+3. Asimismo, en tanto no se regule para cada enseñanza la formación establecida en el artículo 100 2 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, queda diferida la. exigencia de esta formación a los aspirantes a ingreso en las especialidades de Tecnología, de Psicología y Pedagogía y las correspondientes a las distintas enseñanzas de Formación Profesional de los Cuerpos de Profesores de Enseñanza Secundaria y de Profesores Técnicos de Formación Profesional, así como para el ingreso en los Cuerpos de Profesores de Música y Artes Escénicas, Profesores y Maestros de Taller de Artes Plásticas y Diseño y Profesores de Escuelas Oficiales de Idiomas.
 
 4. Las Administraciones educativas podrán seguir organizando las enseñanzas conducentes al Certificado de Aptitud Pedagógica, que será equivalente a la formación pedagógica establecida en el citado artículo 100.2, hasta tanto se regule para cada enseñanza.
 
@@ -1352,7 +875,7 @@ se refiere el artículo 100.2 de la [Ley Orgánica 2/2006](../../autonómica/can
 
 #### Disposición transitoria segunda. Plazo en el que debe reunirse el requisito de estar en.
 
-posesión de la formación pedagógica y didáctica a la que se refiere el artículo 100.2 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, para los procesos de ingreso en los cuerpos docentes que se convoquen en el curso 2009-2010. De forma excepcional, en los procesos de ingreso que se convoquen en el curso 2009-2010, los aspirantes deberán reunir y acreditar el requisito de estar en posesión de la formación pedagógica y didáctica a la que se refiere el artículo 100.2 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación en el momento de la publicación de las listas de aspirantes seleccionados que hayan superado las fases de oposición y concurso a que hace referencia el artículo 28 de este Reglamento. Los aspirantes que no acrediten estar en posesión de la formación pedagógica y didáctica a que se refiere el párrafo anterior o que de la documentación aportada se dedujese que carecen de algunos de los requisitos exigidos, no podrán ser nombrados funcionarios de los cuerpos a que se refiere el presente real decreto, quedando anuladas todas sus actuaciones. Si se produjese el caso mencionado en el párrafo anterior, el órgano convocante podrá requerir al órgano de selección relación complementaria de los aspirantes que sigan a los propuestos, para su posible nombramiento como funcionarios.
+posesión de la formación pedagógica y didáctica a la que se refiere el artículo 100.2 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, para los procesos de ingreso en los cuerpos docentes que se convoquen en el curso 2009-2010. De forma excepcional, en los procesos de ingreso que se convoquen en el curso 2009-2010, los aspirantes deberán reunir y acreditar el requisito de estar en posesión de la formación pedagógica y didáctica a la que se refiere el artículo 100.2 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación en el momento de la publicación de las listas de aspirantes seleccionados que hayan superado las fases de oposición y concurso a que hace referencia el artículo 28 de este Reglamento. Los aspirantes que no acrediten estar en posesión de la formación pedagógica y didáctica a que se refiere el párrafo anterior o que de la documentación aportada se dedujese que carecen de algunos de los requisitos exigidos, no podrán ser nombrados funcionarios de los cuerpos a que se refiere el presente real decreto, quedando anuladas todas sus actuaciones. Si se produjese el caso mencionado en el párrafo anterior, el órgano convocante podrá requerir al órgano de selección relación complementaria de los aspirantes que sigan a los propuestos, para su posible nombramiento como funcionarios.
 
 #### Disposición transitoria tercera. Del procedimiento de ingreso derivado del artículo 19 de.
 
@@ -1368,7 +891,7 @@ c) En aquellas especialidades que tengan número superior a 50 temas, deberá el
 2. En la fase de concurso los baremos que fijen las convocatorias se estructurarán en los tres bloques que se indican a continuación, siendo las puntuaciones máximas que pueden obtenerse en cada uno de ellos las siguientes:
 – Experiencia previa: Máximo siete puntos. – Formación académica: Máximo cinco puntos. – Otros méritos: Máximo dos puntos. Los aspirantes no podrán alcanzar más de 10 puntos por la valoración de sus méritos. Respecto a las especificaciones a las que deben ajustarse los baremos de méritos en los procedimientos selectivos de ingreso en los cuerpos docentes a que se refiere el párrafo
 primero de la presente disposición, se ceñirán a lo dispuesto en el anexo I del Reglamento, a excepción de la valoración de la experiencia docente previa, para la que se tendrá en cuenta un máximo de diez años, cada uno de los cuales deberá ser valorado en uno solo de los subapartados de ese bloque conforme a los siguientes criterios:
-– Por cada año de experiencia docente en especialidades del cuerpo al que opta el aspirante, en centros públicos: 0,700 puntos. – Por cada año de experiencia docente en especialidades de distintos cuerpos al que opta el aspirante, en centros públicos: 0,350 puntos. – Por cada año de experiencia docente en especialidades del mismo nivel o etapa educativa que el impartido por el cuerpo al que opta el aspirante, en otros centros: 0,150 puntos. – Por cada año de experiencia docente en especialidades de distinto nivel o etapa educativa que el impartido por el cuerpo al que opta el aspirante, en otros centros: 0,100 puntos. Se entiende por centros públicos los centros a los que se refiere el Capítulo II del Título IV de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, integrados en la red pública de centros creados y sostenidos por las Administraciones educativas. Las convocatorias establecerán la puntuación correspondiente a cada mes/fracción de año de manera proporcional a la valoración total asignada a cada subapartado.
+– Por cada año de experiencia docente en especialidades del cuerpo al que opta el aspirante, en centros públicos: 0,700 puntos. – Por cada año de experiencia docente en especialidades de distintos cuerpos al que opta el aspirante, en centros públicos: 0,350 puntos. – Por cada año de experiencia docente en especialidades del mismo nivel o etapa educativa que el impartido por el cuerpo al que opta el aspirante, en otros centros: 0,150 puntos. – Por cada año de experiencia docente en especialidades de distinto nivel o etapa educativa que el impartido por el cuerpo al que opta el aspirante, en otros centros: 0,100 puntos. Se entiende por centros públicos los centros a los que se refiere el Capítulo II del Título IV de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, integrados en la red pública de centros creados y sostenidos por las Administraciones educativas. Las convocatorias establecerán la puntuación correspondiente a cada mes/fracción de año de manera proporcional a la valoración total asignada a cada subapartado.
 
 3. La puntuación global del concurso-oposición resultará de la ponderación de las puntuaciones de las fases de oposición y concurso, siendo de un 60% para la fase de oposición y de un 40% para la fase de concurso.
 
@@ -1376,7 +899,7 @@ primero de la presente disposición, se ceñirán a lo dispuesto en el anexo I d
 
 aplicación de la Ley 20/2021, de 28 de diciembre, de medidas urgentes para la reducción de la temporalidad en el empleo público.
 
-1. Lo dispuesto en la presente disposición transitoria será de aplicación a los procesos selectivos de ingreso que se convoquen para la ejecución de la estabilización de plazas ocupadas temporalmente previstas en el artículo 2 de la Ley 20/2021, de 28 de diciembre, de medidas urgentes para la reducción de la temporalidad en el empleo público, desde la entrada en vigor del real decreto por el que la misma se añade en el Reglamento aprobado por el [Real Decreto 276/2007](./RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md), de 23 de febrero. Las convocatorias de procedimientos selectivos de ingreso que se hubiesen convocado con anterioridad a la vigencia de esta
+1. Lo dispuesto en la presente disposición transitoria será de aplicación a los procesos selectivos de ingreso que se convoquen para la ejecución de la estabilización de plazas ocupadas temporalmente previstas en el artículo 2 de la Ley 20/2021, de 28 de diciembre, de medidas urgentes para la reducción de la temporalidad en el empleo público, desde la entrada en vigor del real decreto por el que la misma se añade en el Reglamento aprobado por el Real Decreto 276/2007, de 23 de febrero. Las convocatorias de procedimientos selectivos de ingreso que se hubiesen convocado con anterioridad a la vigencia de esta
 
 #### Disposición transitoria .... , se desarrollarán de acuerdo con lo estipulado en las mismas.
 
@@ -1389,7 +912,7 @@ En aquellas especialidades que tengan un número no superior a 25 temas, deberá
 b) En la fase de concurso los baremos que fijen las convocatorias se estructurarán en los tres bloques que se indican a continuación, siendo las puntuaciones máximas que pueden obtenerse en cada uno de ellos las siguientes:
 Experiencia docente previa: máximo siete puntos. Formación académica: máximo dos puntos. Otros méritos: máximo un punto. Las personas aspirantes no podrán alcanzar más de 10 puntos por la valoración de sus méritos. Respecto a las especificaciones a las que deben ajustarse los baremos de méritos en los procedimientos selectivos de ingreso en los cuerpos docentes a que se refiere la presente
 disposición, se ceñirán a lo dispuesto en el anexo I del Reglamento, a excepción de la valoración de la experiencia docente previa, para la que se tendrá en cuenta un máximo de diez años, cada uno de los cuales deberá ser valorado en uno solo de los subapartados de ese bloque conforme a los siguientes criterios:
-Por cada año de experiencia docente en la especialidad del cuerpo a la que opta la persona aspirante, en centros públicos. En el caso de aspirantes que hubieran ejercido en alguna de las especialidades atribuidas al extinguido cuerpo de Profesores Técnicos de Formación Profesional, se valorará la experiencia en estas especialidades para el ingreso a las mismas especialidades en el cuerpo de que se trate: 0,700 puntos. Por cada año de experiencia docente en otras especialidades del mismo cuerpo al que se opta, en centros públicos: 0,350 puntos. Por cada año de experiencia docente en otras especialidades de otros cuerpos diferentes al que se opta, en centros públicos: 0,125 puntos. Por cada año de experiencia docente en especialidades del mismo nivel o etapa educativa que el impartido por el cuerpo al que opta la persona aspirante, en otros centros diferentes a los centros públicos: 0,100 puntos. Se entiende por centros públicos los centros a los que se refiere el capítulo II del título IV de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, integrados en la red pública de centros creados y sostenidos por las administraciones educativas. Las convocatorias establecerán la puntuación correspondiente a cada mes/fracción de año de manera proporcional a la valoración total asignada a cada subapartado. En el baremo de otros méritos, se valorará con 0,75 puntos la superación de la fase de oposición en la misma especialidad del cuerpo a la que se opta, en anteriores procedimientos selectivos de ingreso en cuerpos de la función pública docente celebrados desde 2012, incluido. En el caso de aspirantes que hubieran superado la fase de oposición en alguna de las especialidades atribuidas al extinguido cuerpo de Profesores Técnicos de Formación Profesional, se valorará este mérito para el ingreso a las mismas especialidades en el cuerpo de que se trate, de conformidad con lo dispuesto en este mismo apartado. Dentro del apartado de otros méritos se valorará con un máximo de 1 punto la formación permanente de la persona aspirante, de acuerdo con el subapartado 2.5 del anexo IV del Reglamento.
+Por cada año de experiencia docente en la especialidad del cuerpo a la que opta la persona aspirante, en centros públicos. En el caso de aspirantes que hubieran ejercido en alguna de las especialidades atribuidas al extinguido cuerpo de Profesores Técnicos de Formación Profesional, se valorará la experiencia en estas especialidades para el ingreso a las mismas especialidades en el cuerpo de que se trate: 0,700 puntos. Por cada año de experiencia docente en otras especialidades del mismo cuerpo al que se opta, en centros públicos: 0,350 puntos. Por cada año de experiencia docente en otras especialidades de otros cuerpos diferentes al que se opta, en centros públicos: 0,125 puntos. Por cada año de experiencia docente en especialidades del mismo nivel o etapa educativa que el impartido por el cuerpo al que opta la persona aspirante, en otros centros diferentes a los centros públicos: 0,100 puntos. Se entiende por centros públicos los centros a los que se refiere el capítulo II del título IV de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, integrados en la red pública de centros creados y sostenidos por las administraciones educativas. Las convocatorias establecerán la puntuación correspondiente a cada mes/fracción de año de manera proporcional a la valoración total asignada a cada subapartado. En el baremo de otros méritos, se valorará con 0,75 puntos la superación de la fase de oposición en la misma especialidad del cuerpo a la que se opta, en anteriores procedimientos selectivos de ingreso en cuerpos de la función pública docente celebrados desde 2012, incluido. En el caso de aspirantes que hubieran superado la fase de oposición en alguna de las especialidades atribuidas al extinguido cuerpo de Profesores Técnicos de Formación Profesional, se valorará este mérito para el ingreso a las mismas especialidades en el cuerpo de que se trate, de conformidad con lo dispuesto en este mismo apartado. Dentro del apartado de otros méritos se valorará con un máximo de 1 punto la formación permanente de la persona aspirante, de acuerdo con el subapartado 2.5 del anexo IV del Reglamento.
 c) La puntuación global del concurso-oposición resultará de la ponderación de las puntuaciones de las fases de oposición y concurso, siendo de un 60 % para la fase de oposición y de un 40 % para la fase de concurso, con una puntuación final entre 0 y 10 puntos.
 
 3. En las comunidades autónomas con lengua cooficial, las administraciones educativas establecerán la forma de acreditar el conocimiento de la respectiva lengua cooficial.
@@ -1406,7 +929,7 @@ empleo temporal de larga duración a que se refieren las disposiciones adicional
 a) El baremo para la valoración de los méritos del concurso que fije la convocatoria se estructurará en los tres bloques que se indican a continuación, siendo las puntuaciones máximas que pueden obtenerse en cada uno de ellos las siguientes:
 Experiencia docente previa: máximo siete puntos. Formación académica: máximo tres puntos. Otros méritos: máximo cinco puntos. Las personas aspirantes no podrán alcanzar más de 15 puntos por la valoración de sus méritos.
 b) Para el baremo de la experiencia docente previa se tendrá en cuenta un máximo de diez años, cada uno de los cuales deberá ser valorado en uno solo de los subapartados de ese bloque conforme a los siguientes criterios:
-Por cada año de experiencia docente en la especialidad del cuerpo a la que opta la persona aspirante, en centros públicos. En el caso de aspirantes que hubieran ejercido en alguna de las especialidades atribuidas al extinguido cuerpo de Profesores Técnicos de Formación Profesional, se valorará la experiencia en estas especialidades para el ingreso a las mismas especialidades en el cuerpo de que se trate: 0,700 puntos. Por cada año de experiencia docente en otras especialidades del mismo cuerpo al que se opta, en centros públicos: 0,350 puntos. Por cada año de experiencia docente en otras especialidades de otros cuerpos diferentes al que se opta, en centros públicos: 0,125 puntos. Por cada año de experiencia docente en especialidades del mismo nivel o etapa educativa que el impartido por el cuerpo al que opta el aspirante, en otros centros diferentes a los centros públicos: 0,100 puntos. Se entiende por centros públicos los centros a los que se refiere el capítulo II del título IV de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, integrados en la red pública de centros creados y sostenidos por las administraciones educativas. Las convocatorias establecerán la puntuación correspondiente a cada mes/fracción de año de manera proporcional a la valoración total asignada a cada subapartado.
+Por cada año de experiencia docente en la especialidad del cuerpo a la que opta la persona aspirante, en centros públicos. En el caso de aspirantes que hubieran ejercido en alguna de las especialidades atribuidas al extinguido cuerpo de Profesores Técnicos de Formación Profesional, se valorará la experiencia en estas especialidades para el ingreso a las mismas especialidades en el cuerpo de que se trate: 0,700 puntos. Por cada año de experiencia docente en otras especialidades del mismo cuerpo al que se opta, en centros públicos: 0,350 puntos. Por cada año de experiencia docente en otras especialidades de otros cuerpos diferentes al que se opta, en centros públicos: 0,125 puntos. Por cada año de experiencia docente en especialidades del mismo nivel o etapa educativa que el impartido por el cuerpo al que opta el aspirante, en otros centros diferentes a los centros públicos: 0,100 puntos. Se entiende por centros públicos los centros a los que se refiere el capítulo II del título IV de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, integrados en la red pública de centros creados y sostenidos por las administraciones educativas. Las convocatorias establecerán la puntuación correspondiente a cada mes/fracción de año de manera proporcional a la valoración total asignada a cada subapartado.
 c) El baremo de la formación académica se ceñirá a lo dispuesto en el anexo I del Reglamento.
 d) En el baremo de otros méritos, se valorará con 2,5 puntos la superación de la fase de oposición en la misma especialidad del cuerpo a la que se opta, en un procedimiento selectivo de ingreso en cuerpos de la función pública docente, hasta un máximo de dos procedimientos, en las convocatorias celebradas desde 2012, incluido. En el caso de aspirantes que hubieran superado la fase de oposición en alguna de las especialidades atribuidas al extinguido cuerpo de Profesores Técnicos de Formación Profesional, se valorará este mérito para el ingreso a las mismas especialidades en el cuerpo de que se trate, de conformidad con lo dispuesto en este mismo apartado d). Dentro del apartado de otros méritos se valorará con un máximo de 2 puntos la formación permanente de la persona aspirante, de acuerdo con el subapartado 2.5 del anexo IV del Reglamento.
 
@@ -1430,7 +953,7 @@ Enseñanza Secundaria. Las especialidades de Cocina y pastelería, Estética, Fa
 
 #### Disposición adicional undécima. de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se.
 
-modifica la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, se considerarán como especialidades del Cuerpo de Profesores de Enseñanza Secundaria, siéndoles de aplicación lo dispuesto en el apartado 1 de la disposición adicional única del presente Reglamento.
+modifica la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, se considerarán como especialidades del Cuerpo de Profesores de Enseñanza Secundaria, siéndoles de aplicación lo dispuesto en el apartado 1 de la disposición adicional única del presente Reglamento.
 
 #### Disposición transitoria séptima. Sobre temarios que han de regir la fase de oposición de.
 
@@ -1449,7 +972,7 @@ Experiencia previa: Máximo cinco puntos. Formación académica: Máximo cinco p
 
 **1.3** Por cada año de experiencia docente en especialidades del mismo nivel o etapa educativa que el impartido por el cuerpo al que opta el aspirante, en otros centros: 0,500 puntos.
 
-**1.4** Por cada año de experiencia docente en especialidades de distinto nivel o etapa educativa que el impartido por el cuerpo al que opta el aspirante, en otros centros: 0,250 puntos. Se entiende por centros públicos los centros a los que se refiere el Capítulo II del Título IV de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, integrados en la red pública de centros creados y sostenidos por las Administraciones educativas. A los efectos de este apartado se tendrá en cuenta un máximo de cinco años, cada uno de los cuales deberá ser valorado en uno solo de los subapartados anteriores. Las convocatorias establecerán la puntuación correspondiente a cada mes/fracción de año de manera proporcional a la valoración total asignada a cada subapartado. II. Formación académica
+**1.4** Por cada año de experiencia docente en especialidades de distinto nivel o etapa educativa que el impartido por el cuerpo al que opta el aspirante, en otros centros: 0,250 puntos. Se entiende por centros públicos los centros a los que se refiere el Capítulo II del Título IV de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, integrados en la red pública de centros creados y sostenidos por las Administraciones educativas. A los efectos de este apartado se tendrá en cuenta un máximo de cinco años, cada uno de los cuales deberá ser valorado en uno solo de los subapartados anteriores. Las convocatorias establecerán la puntuación correspondiente a cada mes/fracción de año de manera proporcional a la valoración total asignada a cada subapartado. II. Formación académica
 
 **2.1** Expediente académico en el título alegado, siempre que el título alegado se corresponda con el nivel de titulación exigido con carácter general para ingreso en el cuerpo (Doctor, Licenciado, Ingeniero o Arquitecto, para cuerpos docentes Grupo A, o Diplomado Universitario, Ingeniero Técnico o Arquitecto Técnico, para cuerpos docentes Grupo B). Las convocatorias establecerán una puntuación de hasta 1,500 puntos, por expediente académico, en correspondencia con la nota media alcanzada en dicho expediente.
 
@@ -1510,7 +1033,7 @@ Experiencia previa: Máximo siete puntos. Formación académica y permanente: M�
 
 **1.3** Por cada año de experiencia docente en especialidades del mismo nivel educativo que el impartido por el cuerpo al que opta el aspirante, en otros centros: 0,150 puntos.
 
-**1.4** Por cada año de experiencia docente en especialidades de distinto nivel educativo que el impartido por el cuerpo al que opta el aspirante, en otros centros: 0,100 puntos. Se entiende por centros públicos los centros a los que se refiere el Capítulo II del Título IV de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, integrados en la red pública de centros creados y sostenidos por las Administraciones educativas. Las convocatorias establecerán la puntuación correspondiente a cada mes/fracción de año de manera proporcional a la valoración total asignada a cada subapartado. II. Formación académica y permanente
+**1.4** Por cada año de experiencia docente en especialidades de distinto nivel educativo que el impartido por el cuerpo al que opta el aspirante, en otros centros: 0,100 puntos. Se entiende por centros públicos los centros a los que se refiere el Capítulo II del Título IV de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, integrados en la red pública de centros creados y sostenidos por las Administraciones educativas. Las convocatorias establecerán la puntuación correspondiente a cada mes/fracción de año de manera proporcional a la valoración total asignada a cada subapartado. II. Formación académica y permanente
 
 **2.1** Expediente académico en el título alegado, siempre que el título alegado se corresponda con el nivel de titulación exigido con carácter general para ingreso en el cuerpo (Doctor, Licenciado, Ingeniero o Arquitecto, para cuerpos docentes Grupo A, o Diplomado Universitario, Ingeniero Técnico o Arquitecto Técnico, para cuerpos docentes Grupo B). Las convocatorias establecerán una puntuación de hasta 1,500 puntos, por expediente académico, en correspondencia con la nota media alcanzada en dicho expediente.
 
@@ -1586,35 +1109,35 @@ Título de Técnico Superior de Artes Plásticas y de Diseño y Título declarad
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título IV, Capítulo II) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Transitoria .... , se desarrollarán de acuerdo con lo estipulado en las mismas.)*
-- **Desarrolla**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título IV, Capítulo II) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Transitoria .... , se desarrollarán de acuerdo con lo estipulado en las mismas.)*
-- **Desarrolla**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título IV, Capítulo II) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Transitoria .... , se desarrollarán de acuerdo con lo estipulado en las mismas.)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Adicional única) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Adicional undécima. de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se.)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Adicional única) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Adicional undécima. de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se.)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Adicional única) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Adicional undécima. de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se.)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149) desde *(Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento, D. Final primera. Título competencial.)*
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título III, Capítulo I. Normas generales., Art. 17)*
-- **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título III, Capítulo I. Normas generales., Art. 17)*
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título III, Capítulo I. Normas generales., Art. 17)*
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 38) desde *(Título IV, Capítulo II. Del acceso a los Cuerpos de Catedráticos de Enseñanza Secundaria, de Música y Artes Escénicas, de Artes Plásticas y Diseño y de Escuelas Oficiales de Idiomas., Art. 37)*
-- **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 38) desde *(Título IV, Capítulo II. Del acceso a los Cuerpos de Catedráticos de Enseñanza Secundaria, de Música y Artes Escénicas, de Artes Plásticas y Diseño y de Escuelas Oficiales de Idiomas., Art. 37)*
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 38) desde *(Título IV, Capítulo II. Del acceso a los Cuerpos de Catedráticos de Enseñanza Secundaria, de Música y Artes Escénicas, de Artes Plásticas y Diseño y de Escuelas Oficiales de Idiomas., Art. 37)*
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 100) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Transitoria primera. Exigencia de la formación pedagógica y didáctica a que.)*
-- **Fundamentado en**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md) (Art. 100) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Transitoria primera. Exigencia de la formación pedagógica y didáctica a que.)*
-- **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 100) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Transitoria primera. Exigencia de la formación pedagógica y didáctica a que.)*
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 100) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Transitoria primera. Exigencia de la formación pedagógica y didáctica a que.)*
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título IV, Capítulo II, Art. 61) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Transitoria quinta. De la convocatoria excepcional de estabilización de.)*
-- **Fundamentado en**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md) (Título IV, Capítulo II, Art. 61) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Transitoria quinta. De la convocatoria excepcional de estabilización de.)*
-- **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título IV, Capítulo II, Art. 61) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Transitoria quinta. De la convocatoria excepcional de estabilización de.)*
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título IV, Capítulo II, Art. 61) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Transitoria quinta. De la convocatoria excepcional de estabilización de.)*
-- **Fundamentado en**: `norm-es-rdleg-5-2015` (Título IV, Capítulo II, Art. 61) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Transitoria quinta. De la convocatoria excepcional de estabilización de.)*
-- **Fundamentado en**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md) (Art. 61) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Transitoria quinta. De la convocatoria excepcional de estabilización de.)*
-- **Fundamentado en**: `norm-es-rdleg-5-2015` (Art. 61) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Transitoria quinta. De la convocatoria excepcional de estabilización de.)*
+### Relaciones Directas
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**BOE-A-2007-5478**](./RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
+- **Cita**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
+- **Cita**: [**BOE-A-1998-10720**](./RD777_1998_desarrollan_determinados_aspectos_ordenacion_formacion_profesional.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Fundamentado en**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Fundamentado en**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
 - **Fundamentado en**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
 - **Fundamentado en**: [**BOE-A-1998-10720**](./RD777_1998_desarrollan_determinados_aspectos_ordenacion_formacion_profesional.md)
 - **Fundamentado en**: [**BOE-A-2007-5478**](./RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
 - **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Concordancia**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Concordancia**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Concordancia**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Desarrollado por**: [**BOE-A-2007-5478**](./RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
+- **Desarrollado por**: [**BOE-A-2009-20550**](./Osn_edu_aprueba_temario_fase_oposicion_procedimiento.md)
+- **Desarrollado por**: [**BOE-A-2015-9453**](./Osn_ecd_aprueban_temarios_han_regir_procedimientos_2.md)
+- **Desarrollado por**: [**BOE-A-2026-2622**](../04_organizacion_escolar_y_funcionamiento/RD68_2026_regula_inspeccion_educativa.md)
 - **Fundamento de**: [**BOE-A-1979-29491**](./DOC1_instrumento_ratificacion_acuerdo_entre_estado_espanol.md)
 - **Fundamento de**: [**BOE-A-1985-7820**](./RD598_1985_incompatibilidades_personal_servicio_administracion_estado_seguridad.md)
 - **Fundamento de**: [**BOE-A-1993-23257**](./RD850_1993_aprueban_temarios_han_regir_procedimientos_ingreso.md)
@@ -1630,66 +1153,21 @@ Título de Técnico Superior de Artes Plásticas y de Diseño y Título declarad
 - **Fundamento de**: [**BOE-A-2024-10684**](../03_ordenacion_curricular_y_ensenanzas/RD499_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
 - **Fundamento de**: [**BOE-A-2024-10685**](../03_ordenacion_curricular_y_ensenanzas/RD500_2024_modifican_determinados_reales_decretos_establecen_titulos.md)
 - **Fundamento de**: [**RD476_2013 Cualificacion del Profesorado en Centros Privados**](../02_gestion_y_administracion_centros/RD476_2013_regulan_condiciones_cualificacion_formacion_profesorado_centros.md)
-- **En concordancia con**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 58) desde *(Título III, Capítulo I. Normas generales., Art. 17)*
-- **En concordancia con**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 58) desde *(Título III, Capítulo I. Normas generales., Art. 17)*
-- **En concordancia con**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 58) desde *(Título III, Capítulo I. Normas generales., Art. 17)*
-- **En concordancia con**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 100, Art. 28) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Transitoria segunda. Plazo en el que debe reunirse el requisito de estar en.)*
-- **En concordancia con**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 100, Art. 28) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Transitoria segunda. Plazo en el que debe reunirse el requisito de estar en.)*
-- **En concordancia con**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 100, Art. 28) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Transitoria segunda. Plazo en el que debe reunirse el requisito de estar en.)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Cita a**: [**BOE-A-2007-5478**](./RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento, D. Transitoria séptima. Sobre temarios que han de regir la fase de oposición de los procedimientos.)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento, D. Transitoria séptima. Sobre temarios que han de regir la fase de oposición de los procedimientos.)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento, D. Transitoria séptima. Sobre temarios que han de regir la fase de oposición de los procedimientos.)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento, D. Final primera. Título competencial.)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento, D. Final primera. Título competencial.)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento, D. Final primera. Título competencial.)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento, D. Final segunda. Entrada en vigor.)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento, D. Final segunda. Entrada en vigor.)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento, D. Final segunda. Entrada en vigor.)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título I, Capítulo I. Objeto y ámbito de aplicación., Art. 1)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título I, Capítulo I. Objeto y ámbito de aplicación., Art. 1)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título I, Capítulo I. Objeto y ámbito de aplicación., Art. 1)*
-- **Cita a**: `norm-es-c-1978` desde *(Título II, Capítulo II. De los órganos de selección artículo 4 Clases. La selección de los participantes en los distintos procedimientos a que se refiere este Reglamento será realizada por tribunales y, en su caso, por comisiones de selección u órganos equivalentes nombrados al efecto por la correspondiente Administración educativa. LEGISLACIÓN CONSOLIDADA., Art. 5)*
-- **Cita a**: `norm-es-c-1978` desde *(Título II, Capítulo II. De los órganos de selección artículo 4 Clases. La selección de los participantes en los distintos procedimientos a que se refiere este Reglamento será realizada por tribunales y, en su caso, por comisiones de selección u órganos equivalentes nombrados al efecto por la correspondiente Administración educativa. LEGISLACIÓN CONSOLIDADA., Art. 6)*
-- **Cita a**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md) (Art. 19) desde *(Título II, Capítulo II. De los órganos de selección artículo 4 Clases. La selección de los participantes en los distintos procedimientos a que se refiere este Reglamento será realizada por tribunales y, en su caso, por comisiones de selección u órganos equivalentes nombrados al efecto por la correspondiente Administración educativa. LEGISLACIÓN CONSOLIDADA., Art. 7)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 100) desde *(Título II, Capítulo V. De los requisitos que han de reunir los participantes., Art. 13)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 100) desde *(Título II, Capítulo V. De los requisitos que han de reunir los participantes., Art. 13)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 100) desde *(Título II, Capítulo V. De los requisitos que han de reunir los participantes., Art. 13)*
-- **Cita a**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md) (Art. 18) desde *(Título III, Capítulo IV. De la calificación de las distintas fases y selección de los aspirantes para la realización de la fase de prácticas., Art. 27)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título IV, Capítulo I. Del acceso de los funcionarios de los cuerpos docentes a otros cuerpos docentes incluidos en un grupo de clasificación superior., Art. 33)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título IV, Capítulo I. Del acceso de los funcionarios de los cuerpos docentes a otros cuerpos docentes incluidos en un grupo de clasificación superior., Art. 33)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título IV, Capítulo I. Del acceso de los funcionarios de los cuerpos docentes a otros cuerpos docentes incluidos en un grupo de clasificación superior., Art. 33)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título IV, Capítulo IV. Del acceso de funcionarios docentes a otros cuerpos del mismo grupo y nivel de complemento de destino., Art. 49)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título IV, Capítulo IV. Del acceso de funcionarios docentes a otros cuerpos del mismo grupo y nivel de complemento de destino., Art. 49)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título IV, Capítulo IV. Del acceso de funcionarios docentes a otros cuerpos del mismo grupo y nivel de complemento de destino., Art. 49)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 13) desde *(Título IV, Capítulo IV. Del acceso de funcionarios docentes a otros cuerpos del mismo grupo y nivel de complemento de destino., Art. 50)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 13) desde *(Título IV, Capítulo IV. Del acceso de funcionarios docentes a otros cuerpos del mismo grupo y nivel de complemento de destino., Art. 50)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 13) desde *(Título IV, Capítulo IV. Del acceso de funcionarios docentes a otros cuerpos del mismo grupo y nivel de complemento de destino., Art. 50)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título V, Art. 55)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título V, Art. 55)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título V, Art. 55)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título V, Capítulo I. Normas generales., Art. 56)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título V, Capítulo I. Normas generales., Art. 56)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título V, Capítulo I. Normas generales., Art. 56)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Adicional primera) desde *(Título II. de este Reglamento., Art. 58)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Adicional primera) desde *(Título II. de este Reglamento., Art. 58)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Adicional primera) desde *(Título II. de este Reglamento., Art. 58)*
-- **Cita a**: [**BOE-A-1998-10720**](./RD777_1998_desarrollan_determinados_aspectos_ordenacion_formacion_profesional.md) (D. Transitoria segunda) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Transitoria segunda. del [Real Decreto 777/1998](./RD777_1998_desarrollan_determinados_aspectos_ordenacion_formacion_profesional.md), de 30 de abril, en su nueva.)*
-- **Cita a**: [**BOE-A-1998-10720**](./RD777_1998_desarrollan_determinados_aspectos_ordenacion_formacion_profesional.md) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Transitoria segunda. del [Real Decreto 777/1998](./RD777_1998_desarrollan_determinados_aspectos_ordenacion_formacion_profesional.md), de 30 de abril, en su nueva.)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 100) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Transitoria primera. Exigencia de la formación pedagógica y didáctica a que.)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 100) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Transitoria primera. Exigencia de la formación pedagógica y didáctica a que.)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 100) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Transitoria primera. Exigencia de la formación pedagógica y didáctica a que.)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título IV, Capítulo II) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Transitoria tercera. Del procedimiento de ingreso derivado del artículo 19 de.)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título IV, Capítulo II) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Transitoria tercera. Del procedimiento de ingreso derivado del artículo 19 de.)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título IV, Capítulo II) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Transitoria tercera. Del procedimiento de ingreso derivado del artículo 19 de.)*
-- **Cita a**: [**BOE-A-2007-5478**](./RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md) (Art. 2) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Transitoria cuarta. De los procedimientos de ingreso que se convoquen en.)*
-- **Cita a**: `norm-es-lo-3-2020` desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Adicional undécima. de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se.)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título IV, Capítulo II) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Transitoria séptima. Sobre temarios que han de regir la fase de oposición de.)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título IV, Capítulo II) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Transitoria séptima. Sobre temarios que han de regir la fase de oposición de.)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título IV, Capítulo II) desde *(Título II. de este Reglamento., Capítulo V. De la fase de prácticas, de los expedientes de los procedimientos selectivos y nombramiento de funcionarios de carrera., D. Transitoria séptima. Sobre temarios que han de regir la fase de oposición de.)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Título IV, Capítulo II) desde *(Título IV. de este Reglamento sólo se valorarán por este subapartado los años como)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Título IV, Capítulo II) desde *(Título IV. de este Reglamento sólo se valorarán por este subapartado los años como)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Título IV, Capítulo II) desde *(Título IV. de este Reglamento sólo se valorarán por este subapartado los años como)*
+- **Fundamentos derecho**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+- **Articulos**: [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
+- **Articulos**: [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Articulos**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**BOE-A-1998-10720**](./RD777_1998_desarrollan_determinados_aspectos_ordenacion_formacion_profesional.md)
+- **Articulos**: [**BOE-A-2007-5478**](./RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-1984-17387**](../01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
+- [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+- [**BOE-A-2001-7022**](../02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**BOE-A-2007-5478**](./RD592_2007_eci_aprueba_temario_ha_regir_procedimiento.md)
+- [**BOE-A-1998-10720**](./RD777_1998_desarrollan_determinados_aspectos_ordenacion_formacion_profesional.md)
+

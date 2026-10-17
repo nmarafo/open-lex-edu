@@ -30,7 +30,6 @@ tags:
 relaciones:
   fundamentado_en:
   - norma_id: norm-es-l-39-2015
-  - norma_id: norm-mad-l-1-1983
 fundamentos_derecho:
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-es-l-39-2015
@@ -433,4 +432,15 @@ La Consejera de Presidencia, 	EUGENIA CARBALLEDO BERLANGA
 La Presidenta, 		ISABEL DÍAZ AYUSO
 
 (03/10.572/21)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+
+### Fundamentos de Derecho
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](./L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 

@@ -26,10 +26,9 @@ tags:
 relaciones:
   desarrolla:
   - norma_id: norm-es-lo-2-2006
-  fundamentado_en:
-  - norma_id: norm-es-constitucion-1978
+fundamentos_derecho:
+- norma_id: norm-gal-l3-1986
 ---
-
 ## Preámbulo
 
 [Bloque 1: #preambulo]
@@ -86,7 +85,7 @@ Finalmente, se dispone la incorporación a los planes de convivencia de los cent
 
 VII
 
-El cuarto y último título de la ley aborda la regulación de la participación directa de las familias en la enseñanza y en el proceso educativo; de esta forma se desarrolla mediante un instrumento específico el mandato establecido en el artículo 118 de la Ley orgánica de educación para hacer efectiva la colaboración entre la familia y la escuela. La ley incorpora de este modo una nueva fórmula de participación que resulta respetuosa con las previsiones, contenidas en la legislación con rango de ley orgánica emanada del legislador estatal, relativas a la participación indirecta de la comunidad educativa a través de representantes de los distintos colectivos en los consejos escolares de centros. Del mismo modo el presente texto es compatible y respetuoso con la participación indirecta que establece la Ley 3/1986, de 18 de diciembre, de consejos escolares de Galicia, que se institucionaliza mediante órganos colegiados en los que participan los representantes de las familias y de los restantes estamentos de la comunidad educativa, Consejo Escolar de Galicia y consejos escolares de centros. Como ya se adelantó al citar los principios y fines inspiradores de la presente ley, en este título se habilita expresamente a la Administración educativa para que pueda establecer procedimientos de consulta y participación directa de las familias dirigidos a hacer efectiva su implicación en el proceso educativo, procedimientos cuyos resultados podrán tener carácter meramente orientativo o, cuando así se estime, un mayor grado de vinculación para la administración y los centros educativos, y que, en todo caso, contarán con las garantías para su correcta realización que resulten exigibles de acuerdo con la finalidad y el carácter de los mismos.
+El cuarto y último título de la ley aborda la regulación de la participación directa de las familias en la enseñanza y en el proceso educativo; de esta forma se desarrolla mediante un instrumento específico el mandato establecido en el artículo 118 de la Ley orgánica de educación para hacer efectiva la colaboración entre la familia y la escuela. La ley incorpora de este modo una nueva fórmula de participación que resulta respetuosa con las previsiones, contenidas en la legislación con rango de ley orgánica emanada del legislador estatal, relativas a la participación indirecta de la comunidad educativa a través de representantes de los distintos colectivos en los consejos escolares de centros. Del mismo modo el presente texto es compatible y respetuoso con la participación indirecta que establece la [Ley 3/1986](../02_gestion_y_administracion_centros/L3_1986_consejos_escolares_galicia.md), de 18 de diciembre, de consejos escolares de Galicia, que se institucionaliza mediante órganos colegiados en los que participan los representantes de las familias y de los restantes estamentos de la comunidad educativa, Consejo Escolar de Galicia y consejos escolares de centros. Como ya se adelantó al citar los principios y fines inspiradores de la presente ley, en este título se habilita expresamente a la Administración educativa para que pueda establecer procedimientos de consulta y participación directa de las familias dirigidos a hacer efectiva su implicación en el proceso educativo, procedimientos cuyos resultados podrán tener carácter meramente orientativo o, cuando así se estime, un mayor grado de vinculación para la administración y los centros educativos, y que, en todo caso, contarán con las garantías para su correcta realización que resulten exigibles de acuerdo con la finalidad y el carácter de los mismos.
 
 Conviene aclarar varios extremos en relación con estos procedimientos, para evitar cualquier interpretación equivocada de su significado y alcance. En primer lugar, su implantación es potestativa para la Administración educativa. En segundo lugar, su objeto son siempre aspectos concretos de la enseñanza, lo que deja a salvo la autonomía de los centros educativos para desarrollar esa programación general y, por supuesto, la libertad docente y pedagógica del profesorado. En tercer lugar, su naturaleza jurídica no puede equipararse a la de un referéndum ni a la de una simple encuesta de opinión, sino que es estrictamente administrativa y procedimental; se trata de un cauce de participación directa de los ciudadanos de acuerdo con los principios de una administración democrática y participativa.
 
@@ -835,3 +834,14 @@ Subir
 Santiago de Compostela, 30 de junio de 2011.–El Presidente, Alberto Núñez Feijóo.
 
 Subir
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**L3/1986**](../02_gestion_y_administracion_centros/L3_1986_consejos_escolares_galicia.md)
+

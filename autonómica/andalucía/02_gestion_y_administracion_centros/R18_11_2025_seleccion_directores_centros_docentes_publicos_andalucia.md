@@ -26,7 +26,12 @@ fundamentos_derecho:
 - norma_id: norm-and-o-9-11-2020
 - norma_id: norm-and-o-9-2-2022
 - norma_id: norm-es-l-39-2015
+relaciones: {}
+categoria: 02_gestion_y_administracion_centros
+fecha_promulgacion: '2025-11-24'
+comunidad_autonoma: Andalucía
 ---
+
 # Resolución de 18 de noviembre de 2025, de la Dirección General del Profesorado y Gestión de Recursos Humanos, por la que se convoca concurso de méritos para la selección de Directores y Directoras de centros docentes públicos no universitarios de titularidad de la Junta de Andalucía.
 
 ## Preámbulo
@@ -251,3 +256,14 @@ nombramientos
 28 de mayo de 2026
 Resolución de nombramiento de directores y directoras
 Hasta el 4 de junio de 2026
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md)
+- [**D152_2020 Acceso Funcion Directiva Equipos Directivos Centros Docentes Andalucia**](./D152_2020_acceso_funcion_directiva_equipos_directivos_centros_docentes_andalucia.md)
+- [**O9_11_2020 Acceso Evaluacion Formacion Equipos Directivos Andalucia**](./O9_11_2020_acceso_evaluacion_formacion_equipos_directivos_andalucia.md)
+- [**O9_2_2022 Admision Pruebas Acceso Ensenanzas Artisticas Superiores Andalucia**](../03_ordenacion_curricular_y_ensenanzas/O9_2_2022_admision_pruebas_acceso_ensenanzas_artisticas_superiores_andalucia.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)

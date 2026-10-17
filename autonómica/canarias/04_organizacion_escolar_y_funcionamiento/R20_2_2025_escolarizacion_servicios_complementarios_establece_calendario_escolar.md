@@ -53,8 +53,6 @@ relaciones:
   - norma_id: norm-can-d-84-2024
     disposiciones_destino:
     - D. Transitoria única
-  cita:
-  - norma_id: norm-es-c-1978
   fundamentado_en:
   - norma_id: norm-can-d-123-2023
   - norma_id: norm-can-d-84-2024
@@ -69,7 +67,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-can-d-123-2023
   - norma_id: norm-can-d-84-2024
@@ -83,7 +80,6 @@ fundamentos_derecho:
 - norma_id: norm-can-d-84-2024
 - norma_id: norm-can-o-2013-10-09
 - norma_id: norm-can-res-boc-2025-061-88
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
@@ -92,11 +88,11 @@ fundamentos_derecho:
 
 ## Preámbulo
 
-Consejería de Educación, Formación Profesional, Actividad Física y Deportes Complementarios.- [Resolución de 20 de febrero de 2025](R19_3_2025_escolarizacion_servicios_complementarios_corrige_error_resolucion.md), por la que se establece el calendario escolar y se dictan instrucciones para la organización y desarrollo de las actividades de comienzo y finalización del curso 2025-2026, para los centros de enseñanzas no universitarias de la Comunidad Autónoma de Canarias. Vista la necesidad de establecer el calendario escolar del curso 2025-2026, para la adecuada coordinación de los centros educativos de la Comunidad Autónoma de Canarias, teniendo en cuenta las propuestas trasladadas por los centros directivos con competencia en las distintas enseñanzas incluidas en la presente Resolución, y conforme al siguiente ANTECEDENTE DE HECHO Único.- La organización y planificación de las actividades escolares corresponde a los centros docentes en el ejercicio de su autonomía. No obstante, para la temporalización de estas actividades se precisa fijar unas normas básicas que garanticen la necesaria coherencia organizativa de todos los centros docentes. FUNDAMENTOS DE DERECHO
+Consejería de Educación, Formación Profesional, Actividad Física y Deportes Complementarios.- Resolución de 20 de febrero de 2025, por la que se establece el calendario escolar y se dictan instrucciones para la organización y desarrollo de las actividades de comienzo y finalización del curso 2025-2026, para los centros de enseñanzas no universitarias de la Comunidad Autónoma de Canarias. Vista la necesidad de establecer el calendario escolar del curso 2025-2026, para la adecuada coordinación de los centros educativos de la Comunidad Autónoma de Canarias, teniendo en cuenta las propuestas trasladadas por los centros directivos con competencia en las distintas enseñanzas incluidas en la presente Resolución, y conforme al siguiente ANTECEDENTE DE HECHO Único.- La organización y planificación de las actividades escolares corresponde a los centros docentes en el ejercicio de su autonomía. No obstante, para la temporalización de estas actividades se precisa fijar unas normas básicas que garanticen la necesaria coherencia organizativa de todos los centros docentes. FUNDAMENTOS DE DERECHO
 Primero.- La disposición adicional quinta de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece que las Administraciones educativas fijarán anualmente el calendario escolar, que comprenderá un mínimo de 175 días lectivos para las enseñanzas obligatorias.
 Segundo.- La Dirección General de Administración de Centros, Escolarización y Servicios Complementarios es competente para, entre otras atribuciones, gestionar y controlar el régimen administrativo y de gobierno de los centros educativos públicos no universitarios, así como proponer la normativa relativa a la organización y funcionamiento de dichos centros, de acuerdo con lo dispuesto en el artículo 18 l.
 
-Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, aprobado por el [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md), de 10 de junio, en relación con la disposición transitoria única del [Decreto 123/2023](../01_marco_normativo_general_y_organico/D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md), de 17 de julio, por la que se determina la estructura orgánica y sedes de las Consejerías del Gobierno de Canarias. Por lo que se dictan las presentes instrucciones con el calendario escolar que debe regir para el año académico 2025-2026, así como la organización y desarrollo de las actividades de comienzo y finalización del citado curso escolar en los centros docentes, públicos y privados, de enseñanzas no universitarias de Canarias, y en ejercicio de las competencias atribuidas,
+Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, aprobado por el [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md), de 10 de junio, en relación con la disposición transitoria única del [Decreto 123/2023](../01_marco_normativo_general_y_organico/D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md), de 17 de julio, por la que se determina la estructura orgánica y sedes de las Consejerías del Gobierno de Canarias. Por lo que se dictan las presentes instrucciones con el calendario escolar que debe regir para el año académico 2025-2026, así como la organización y desarrollo de las actividades de comienzo y finalización del citado curso escolar en los centros docentes, públicos y privados, de enseñanzas no universitarias de Canarias, y en ejercicio de las competencias atribuidas,
 RESUELVO:
 
 #### Primero. Objeto y ámbito de aplicación.
@@ -131,7 +127,7 @@ ENSEÑANZAS DE FORMACIÓN PROFESIONAL Y DE RÉGIMEN ESPECIAL Enseñanzas Fecha d
 
 incorpore por primera vez a un centro educativo y que presente dificultades de adaptación, deberá acogerse a las medidas acordadas por el equipo directivo, a propuesta del equipo educativo, oída la familia.
 
-8. En los niveles de Educación Infantil y Educación Primaria, y en los Centros de Educación Especial, las clases se impartirán en régimen de jornada intensiva en el periodo que va desde la fecha de inicio de las actividades propiamente lectivas hasta el 12 de septiembre, y a partir del 15 de junio, hasta la finalización de las actividades lectivas (19 de junio). Durante la jornada intensiva, el horario lectivo del alumnado se disminuirá en una hora diaria al final de la jornada, realizándose las correspondientes adaptaciones. Con respecto al horario del profesorado, la hora lectiva de disminución pasará a tener la consideración de no obligada permanencia en el centro. A partir de la finalización de las actividades lectivas y hasta el 30 de junio, el horario presencial del profesorado se verá disminuido, igualmente, en una hora, teniendo la hora de disminución la consideración de no obligada permanencia en el centro, con dedicación especial a dejar finalizados todos los trámites y gestiones de final de curso, así como los referidos a la memoria final. En el periodo comprendido entre la incorporación y el inicio de las clases, las horas de carácter no lectivo y de periodicidad fija (exclusiva) podrán ser organizadas por cada centro, según acuerdo del Claustro, en función de sus necesidades organizativas. En el mes de junio, las horas de carácter no lectivo y de periodicidad fija (exclusiva) tendrán la consideración de no obligada permanencia en el centro, excepto las correspondientes a una de las semanas, que tendrá como función principal la de atender a padres, madres o tutores legales, una vez evaluado el alumnado, de conformidad con el horario de atención a las familias establecido en el artículo 14.2 de la [Orden de 9 de octubre de 2013](O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md). El día 15 de septiembre se iniciará la jornada no intensiva de clases.
+8. En los niveles de Educación Infantil y Educación Primaria, y en los Centros de Educación Especial, las clases se impartirán en régimen de jornada intensiva en el periodo que va desde la fecha de inicio de las actividades propiamente lectivas hasta el 12 de septiembre, y a partir del 15 de junio, hasta la finalización de las actividades lectivas (19 de junio). Durante la jornada intensiva, el horario lectivo del alumnado se disminuirá en una hora diaria al final de la jornada, realizándose las correspondientes adaptaciones. Con respecto al horario del profesorado, la hora lectiva de disminución pasará a tener la consideración de no obligada permanencia en el centro. A partir de la finalización de las actividades lectivas y hasta el 30 de junio, el horario presencial del profesorado se verá disminuido, igualmente, en una hora, teniendo la hora de disminución la consideración de no obligada permanencia en el centro, con dedicación especial a dejar finalizados todos los trámites y gestiones de final de curso, así como los referidos a la memoria final. En el periodo comprendido entre la incorporación y el inicio de las clases, las horas de carácter no lectivo y de periodicidad fija (exclusiva) podrán ser organizadas por cada centro, según acuerdo del Claustro, en función de sus necesidades organizativas. En el mes de junio, las horas de carácter no lectivo y de periodicidad fija (exclusiva) tendrán la consideración de no obligada permanencia en el centro, excepto las correspondientes a una de las semanas, que tendrá como función principal la de atender a padres, madres o tutores legales, una vez evaluado el alumnado, de conformidad con el horario de atención a las familias establecido en el artículo 14.2 de la [Orden de 9 de octubre de 2013](./O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md). El día 15 de septiembre se iniciará la jornada no intensiva de clases.
 
 9. En los centros privados sostenidos con fondos públicos de Educación Infantil y Primaria:
 en el periodo comprendido entre el 9 y el 12 de septiembre de 2025, y en el periodo entre el 15 y el 19 de junio de 2026, las actividades lectivas en dichos centros podrán desarrollarse en jornada intensiva, de forma análoga a lo que se establezca para los centros públicos, si así lo decide el titular del centro.
@@ -257,37 +253,39 @@ segundo semestre Del 22 de junio al 3 de julio Del 6 al 10 de julio Registro y s
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**D123/2023 Estructura Organica del Gobierno de Canarias**](../01_marco_normativo_general_y_organico/D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md)
-- **Fundamentado en**: [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](./O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
-- **Fundamentado en**: [**Resolucion BOC 88**](./R19_3_2025_escolarizacion_servicios_complementarios_corrige_error_resolucion.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **D123/2023 Estructura Organica del Gobierno de Canarias**
+- **Fundamentado en**: **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**
+- **Fundamentado en**: **Resolucion BOC 88**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamentado en**: **L40_2015 Regimen Juridico del Sector Publico**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**D123/2023 Estructura Organica del Gobierno de Canarias**](../01_marco_normativo_general_y_organico/D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md)
-- [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](./O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
-- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- [**Resolucion BOC 88**](./R19_3_2025_escolarizacion_servicios_complementarios_corrige_error_resolucion.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **LO2_2006 Ley Organica de Educacion**
+- **D123/2023 Estructura Organica del Gobierno de Canarias**
+- **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
+- **Resolucion BOC 88**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 18, D. Adicional quinta)
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 18, D. Adicional quinta)
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 18, D. Adicional quinta)
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Concordancia**: [**D123/2023 Estructura Organica del Gobierno de Canarias**](../01_marco_normativo_general_y_organico/D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md)
+- **Concordancia**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
 - **Fundamentado en**: [**D123/2023 Estructura Organica del Gobierno de Canarias**](../01_marco_normativo_general_y_organico/D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md)
 - **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
@@ -298,6 +296,21 @@ segundo semestre Del 22 de junio al 3 de julio Del 6 al 10 de julio Registro y s
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- **En concordancia con**: [**D123/2023 Estructura Organica del Gobierno de Canarias**](../01_marco_normativo_general_y_organico/D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md) (D. Transitoria única)
-- **En concordancia con**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (D. Transitoria única)
-- **Cita a**: `norm-es-c-1978`
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**D123/2023 Estructura Organica del Gobierno de Canarias**](../01_marco_normativo_general_y_organico/D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md)
+- **Articulos**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Articulos**: [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](./O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- **Articulos**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**Resolucion BOC 88**](./R19_3_2025_escolarizacion_servicios_complementarios_corrige_error_resolucion.md)
+
+### Fundamentos de Derecho
+- [**D123/2023 Estructura Organica del Gobierno de Canarias**](../01_marco_normativo_general_y_organico/D123_2023_determina_estructura_organica_sedes_consejerias_gobierno.md)
+- [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- [**O9_10_2013 Desarrollo del Reglamento Organico de Centros (ROC)**](./O9_10_2013_desarrolla_decreto_aprueba_reglamento_organico_centros.md)
+- [**Resolucion BOC 88**](./R19_3_2025_escolarizacion_servicios_complementarios_corrige_error_resolucion.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

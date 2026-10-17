@@ -30,8 +30,9 @@ fundamentos_derecho:
 - norma_id: norm-mad-d61-2019-organizacion-estructura-funcionamiento-inspeccion-educativa-madrid
 - norma_id: norm-mad-o732-2021-desarrollo-decreto-inspeccion-educativa-madrid
 - norma_id: norm-es-l-39-2015
+relaciones: {}
 ---
-# Orden 1227/2021, de 5 de mayo, del Consejero de Educación y Juventud, por la que se corrigen los errores materiales de la [Orden 732/2021](./O732_2021_desarrollo_decreto_inspeccion_educativa_madrid.md), de 24 de marzo, de la Consejería de Educación y Juventud, por la que se desarrolla el [Decreto 61/2019](./D61_2019_organizacion_estructura_funcionamiento_inspeccion_educativa_madrid.md), de 9 de julio, del Consejo de Gobierno, por el que se regula la organización, estructura y funcionamiento de la Inspección Educativa de la Comunidad de Madrid
+# Orden 1227/2021, de 5 de mayo, del Consejero de Educación y Juventud, por la que se corrigen los errores materiales de la Orden 732/2021, de 24 de marzo, de la Consejería de Educación y Juventud, por la que se desarrolla el Decreto 61/2019, de 9 de julio, del Consejo de Gobierno, por el que se regula la organización, estructura y funcionamiento de la Inspección Educativa de la Comunidad de Madrid
 
 ## Preámbulo
 
@@ -50,7 +51,7 @@ Consejo de Gobierno, por el que se regula la organización, estructura y funcion
 la Inspección Educativa de la Comunidad de Madrid, publicada en el BOLETÍN OFICIAL DE
 LA COMUNIDAD DE MADRID de 7 de abril de 2021, de conformidad con lo previsto en el
 
-#### Artículo 109. 2 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Co-
+#### Artículo 109. 2 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Co-
 
 mún de las Administraciones Públicas, procede su corrección en el siguiente sentido:
 Uno.
@@ -131,3 +132,13 @@ Madrid, a 5 de mayo de 2021.
 El Consejero de Educación y Juventud en funciones,
 ENRIQUE OSSORIO CRESPO
 (03/16.654/21)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**Reglamento Organico De La Inspeccion Educativa De La Comunidad De Madrid**](./D61_2019_organizacion_estructura_funcionamiento_inspeccion_educativa_madrid.md)
+- [**Desarrollo De La Organizacion Y Funcionamiento De La Inspeccion Educativa Madrid**](./O732_2021_desarrollo_decreto_inspeccion_educativa_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+

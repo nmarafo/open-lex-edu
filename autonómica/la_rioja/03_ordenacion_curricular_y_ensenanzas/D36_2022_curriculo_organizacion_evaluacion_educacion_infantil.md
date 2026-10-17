@@ -24,18 +24,10 @@ tags:
 - currículo
 - LOMLOE
 - Educación Infantil
-relaciones:
-  desarrolla:
-  - norma_id: norm-es-lo2-2006
-    titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-    descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos
-      de la etapa
+relaciones: {}
 fundamentos_derecho:
-- norma_id: norm-es-lo2-2006
-  titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-  descripcion: Marco orgánico estatal de las enseñanzas mínimas
+- norma_id: norm-es-lo-2-2006
 ---
-
 # Decreto 36/2022, de 29 de junio, por el que se establece el currículo de Educación Infantil y se regulan determinados aspectos sobre su organización y evaluación en la Comunidad Autónoma de La Rioja
 
 Núm.125
@@ -822,7 +814,7 @@ Por esta razón, en la elaboración de las enseñanzas mínimas de la Educación
 funcional de las competencias clave, en la que sus tres dimensiones —la cognitiva o conocimientos; la instrumental o destrezas, y
 la actitudinal o actitudes— se integran en acciones concretas para resolver de manera eficaz una tarea significativa y
 contextualizada orientada al desarrollo integral de niños y niñas, respondiendo así al objetivo establecido para la etapa en la Ley
-Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 Con este mismo objetivo, entre las competencias se han incorporado destrezas esenciales como el pensamiento crítico, la
 resolución de problemas, el trabajo en equipo, las destrezas de comunicación y negociación, las destrezas analíticas, la
 creatividad o las destrezas interculturales. Estas facilitan a niños y niñas el descubrimiento, el conocimiento y la comprensión de
@@ -3124,3 +3116,11 @@ EL/LA DIRECTORA/A
 EL/LA TUTOR/A
 Fdo.: …………………………………………………………..                                                                    Fdo.: …………………………………….…………………..
 Este documento se ha almacenado en el repositorio de documentos electrónicos del Gobierno de La Rioja con código seguro de verificación BOR-A-20220701-I--91 Dirección de verificación: < http://www.larioja.org/verificacion > . El documento consta de un total de 62 pagina(s).
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+

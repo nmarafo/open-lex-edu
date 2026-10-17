@@ -43,9 +43,6 @@ relaciones:
     disposiciones_destino:
     - D. Final primera
   fundamentado_en:
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 149
   - norma_id: norm-es-1988-3987
   - norma_id: norm-es-1988-6938
   - norma_id: norm-es-2002-25289
@@ -56,7 +53,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-ce-1978
   articulos:
-  - norma_id: '27'
   - norma_id: norm-es-1988-3987
   - norma_id: norm-es-1988-6938
   - norma_id: norm-es-2002-25289
@@ -71,15 +67,15 @@ fundamentos_derecho:
 
 ## Preámbulo
 
-Dentro del marco legal fijado por el [Real Decreto 104/1988](RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md), de 29 de enero, sobre homologación y convalidación de títulos y estudios extranjeros de educación no universitaria, el apartado 2 de la Resolución de 29 de abril de 2010, de la Secretaría de Estado de Educación y Formación Profesional, por la que se establecen las instrucciones para el cálculo de la nota media que debe figurar en las credenciales de convalidación y homologación de estudios y títulos extranjeros con el bachiller español, preveía también la aplicación de dichas instrucciones para el cálculo de dicha calificación final de los estudios extranjeros homologables al título de Graduado o Graduada en Educación Secundaria Obligatoria, si bien limitaba esta aplicación únicamente a aquellos casos en los que el solicitante indicase la necesidad de dicha calificación final para la solicitud de plaza en determinadas enseñanzas en centros sostenidos con fondos públicos.
+Dentro del marco legal fijado por el [Real Decreto 104/1988](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md), de 29 de enero, sobre homologación y convalidación de títulos y estudios extranjeros de educación no universitaria, el apartado 2 de la Resolución de 29 de abril de 2010, de la Secretaría de Estado de Educación y Formación Profesional, por la que se establecen las instrucciones para el cálculo de la nota media que debe figurar en las credenciales de convalidación y homologación de estudios y títulos extranjeros con el bachiller español, preveía también la aplicación de dichas instrucciones para el cálculo de dicha calificación final de los estudios extranjeros homologables al título de Graduado o Graduada en Educación Secundaria Obligatoria, si bien limitaba esta aplicación únicamente a aquellos casos en los que el solicitante indicase la necesidad de dicha calificación final para la solicitud de plaza en determinadas enseñanzas en centros sostenidos con fondos públicos.
 
 El artículo 23 l.
 
 Real Decreto 1105/2014, de 26 de diciembre, por el que se establece el currículo básico de la Educación Secundaria Obligatoria y del Bachillerato dispone, en su apartado 2, que en el título deberá constar «la calificación final de Educación Secundaria Obligatoria» procediendo a continuación a regular la ponderación, a tal efecto, entre la media de las calificaciones numéricas obtenidas en cada una de las materias cursadas en Educación Secundaria Obligatoria y la nota obtenida en la evaluación final de Educación Secundaria Obligatoria. Dicha evaluación final queda regulada por el artículo 21 del referido Real Decreto 1105/2014, de 26 de diciembre.
 
-En consonancia con lo anterior se dicta el Real Decreto 310/2016, de 29 de julio, por el que se regulan las evaluaciones finales de Educación Secundaria Obligatoria y de Bachillerato que, en su disposición final primera, determina el calendario de implantación de las evaluaciones finales de Educación Secundaria Obligatoria y de Bachillerato. No obstante, el plazo inicialmente previsto ha sido ampliado por el Real Decreto-ley 5/2016, de 9 de diciembre, de medidas urgentes para la ampliación del calendario de implantación de la [Ley Orgánica 8/2013](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre.
+En consonancia con lo anterior se dicta el Real Decreto 310/2016, de 29 de julio, por el que se regulan las evaluaciones finales de Educación Secundaria Obligatoria y de Bachillerato que, en su disposición final primera, determina el calendario de implantación de las evaluaciones finales de Educación Secundaria Obligatoria y de Bachillerato. No obstante, el plazo inicialmente previsto ha sido ampliado por el Real Decreto-ley 5/2016, de 9 de diciembre, de medidas urgentes para la ampliación del calendario de implantación de la Ley Orgánica 8/2013, de 9 de diciembre.
 
-Derivado de ello, el Real Decreto 562/2017, de 2 de junio, por el que se regulan las condiciones para la obtención de los títulos de Graduado o Graduada en Educación Secundaria Obligatoria y de Bachiller, de acuerdo con lo dispuesto en el Real Decreto-ley 5/2016, de 9 de diciembre, de medidas urgentes para la ampliación del calendario de implantación de la [Ley Orgánica 8/2013](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la mejora de la calidad educativa establece en el artículo 2.2 que «en el título deberá constar la calificación final de Educación Secundaria Obligatoria. La calificación final de la etapa será la media de las calificaciones numéricas obtenidas en cada una de las materias cursadas en Educación Secundaria Obligatoria, expresada en una escala de 1 a 10 con dos decimales, redondeada a la centésima».
+Derivado de ello, el Real Decreto 562/2017, de 2 de junio, por el que se regulan las condiciones para la obtención de los títulos de Graduado o Graduada en Educación Secundaria Obligatoria y de Bachiller, de acuerdo con lo dispuesto en el Real Decreto-ley 5/2016, de 9 de diciembre, de medidas urgentes para la ampliación del calendario de implantación de la Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa establece en el artículo 2.2 que «en el título deberá constar la calificación final de Educación Secundaria Obligatoria. La calificación final de la etapa será la media de las calificaciones numéricas obtenidas en cada una de las materias cursadas en Educación Secundaria Obligatoria, expresada en una escala de 1 a 10 con dos decimales, redondeada a la centésima».
 
 Procede ahora, en consonancia con los cambios normativos anteriormente descritos, adecuar a la nueva regulación los procedimientos de homologación de certificados, títulos o diplomas obtenidos en sistemas educativos extranjeros por los correspondientes españoles de Educación Secundaria Obligatoria, con objeto de que, con carácter general, se haga constar en las credenciales individuales de homologación la calificación final de la etapa.
 
@@ -1537,35 +1533,46 @@ MAx: Máximo aprobatorio extranjero según tabla de anexo I.
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**BOE-A-1988-3987**](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md)
-- **Fundamentado en**: [**BOE-A-1988-6938**](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md)
-- **Fundamentado en**: [**BOE-A-2002-25289**](./RD3305_2002_ecd_modifican_aplicacion_lo_dispuesto_real.md)
-- **Fundamentado en**: [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
-- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **Fundamento de**: [**BOE-A-2018-5111**](./R9_4_2018_secretaria_estado_educacion_formacion_profesional_universidades.md)
+- **Fundamentado en**: **BOE-A-1988-3987**
+- **Fundamentado en**: **BOE-A-1988-6938**
+- **Fundamentado en**: **BOE-A-2002-25289**
+- **Fundamentado en**: **BOE-A-2016-3229**
+- **Fundamentado en**: **CE_1978 Constitucion Espanola**
+- **Fundamento de**: **BOE-A-2018-5111**
 
 ### Fundamentos de Derecho
 
-- [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- [**BOE-A-1988-3987**](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md)
-- [**BOE-A-1988-6938**](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md)
-- [**BOE-A-2002-25289**](./RD3305_2002_ecd_modifican_aplicacion_lo_dispuesto_real.md)
-- [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- **CE_1978 Constitucion Espanola**
+- **BOE-A-1988-3987**
+- **BOE-A-1988-6938**
+- **BOE-A-2002-25289**
+- **BOE-A-2016-3229**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: `norm-es-c-1978` (Art. 149)
+### Relaciones Directas
+- **Cita**: [**BOE-A-1988-6938**](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md)
+- **Cita**: [**BOE-A-1988-3987**](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md)
+- **Cita**: [**BOE-A-2002-25289**](./RD3305_2002_ecd_modifican_aplicacion_lo_dispuesto_real.md)
+- **Cita**: [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- **Concordancia**: [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
 - **Fundamentado en**: [**BOE-A-1988-3987**](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md)
 - **Fundamentado en**: [**BOE-A-1988-6938**](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md)
 - **Fundamentado en**: [**BOE-A-2002-25289**](./RD3305_2002_ecd_modifican_aplicacion_lo_dispuesto_real.md)
 - **Fundamentado en**: [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
 - **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
 - **Fundamento de**: [**BOE-A-2018-5111**](./R9_4_2018_secretaria_estado_educacion_formacion_profesional_universidades.md)
-- **En concordancia con**: [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md) (D. Final primera)
-- **Cita a**: [**BOE-A-1988-6938**](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md)
-- **Cita a**: [**BOE-A-1988-3987**](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md)
-- **Cita a**: [**BOE-A-2002-25289**](./RD3305_2002_ecd_modifican_aplicacion_lo_dispuesto_real.md)
-- **Cita a**: [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md) (Art. 2)
+- **Fundamentos derecho**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Articulos**: [**BOE-A-1988-3987**](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md)
+- **Articulos**: [**BOE-A-1988-6938**](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md)
+- **Articulos**: [**BOE-A-2002-25289**](./RD3305_2002_ecd_modifican_aplicacion_lo_dispuesto_real.md)
+- **Articulos**: [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+
+### Fundamentos de Derecho
+- [**BOE-A-1988-6938**](./RD104_1988_aplicacion_lo_dispuesto_real_decreto_homologacion.md)
+- [**BOE-A-1988-3987**](./RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md)
+- [**BOE-A-2002-25289**](./RD3305_2002_ecd_modifican_aplicacion_lo_dispuesto_real.md)
+- [**BOE-A-2016-3229**](../03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+

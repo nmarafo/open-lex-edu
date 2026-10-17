@@ -26,19 +26,6 @@ tags:
 - madrid
 relaciones:
   cita:
-  - norma_id: norm-mad-d29-2013
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo I
-    articulos_destino:
-    - Art. 27
-  - norma_id: norm-mad-d29-2013
-    capitulo_origen: Capítulo I
-    articulos_destino:
-    - Art. 27
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo I
-    articulos_origen:
-    - Art. 2
   - norma_id: norm-es-lo-2-2006
     capitulo_origen: Capítulo II. Ejercicio de la libertad de elección de centro.
     articulos_origen:
@@ -79,28 +66,6 @@ relaciones:
     - Art. 88
     - Art. 2
     - Art. 29
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 84
-    - Art. 85
-    - Art. 86
-    - Art. 87
-    - Art. 88
-    - Art. 2
-    - Art. 29
-  - norma_id: norm-mad-d29-2013
-    articulos_destino:
-    - Art. 84
-    - Art. 85
-    - Art. 86
-    - Art. 87
-    - Art. 88
-    - Art. 2
-    - Art. 29
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo V. Garantías de la libertad de elección de centro.
-    articulos_origen:
-    - D. Transitoria única.
   fundamentado_en:
   - norma_id: norm-es-lo-2-2006
     capitulo_origen: Capítulo IV. Participación de los centros.
@@ -122,7 +87,6 @@ relaciones:
     - Art. 86
   - norma_id: norm-es-l-39-2015
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
@@ -152,7 +116,7 @@ La libertad de elección de un centro escolar sostenido con fondos públicos pod
 
 #### Artículo 4. Programación anual de la oferta educativa.
 
-1. Corresponde a la Consejería competente en materia de Educación garantizar la efectividad del derecho a la libre elección de centro educativo, mediante la programación anual de la oferta educativa de manera que se asegure la existencia de una oferta suficiente y plural de plazas escolares en centros sostenidos con fondos públicos. 2. Para ello, la Consejería competente en materia de Educación tendrá en cuenta las preferencias por los proyectos educativos expresadas por las familias en anteriores procesos de admisión, sin perjuicio de los criterios establecidos en la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+1. Corresponde a la Consejería competente en materia de Educación garantizar la efectividad del derecho a la libre elección de centro educativo, mediante la programación anual de la oferta educativa de manera que se asegure la existencia de una oferta suficiente y plural de plazas escolares en centros sostenidos con fondos públicos. 2. Para ello, la Consejería competente en materia de Educación tendrá en cuenta las preferencias por los proyectos educativos expresadas por las familias en anteriores procesos de admisión, sin perjuicio de los criterios establecidos en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 #### Artículo 5. Oferta de plazas escolares.
 
@@ -198,7 +162,7 @@ Educación Especial requerirá resolución de la Consejería competente en mater
 
 #### Artículo 13. Servicios de Apoyo a la Escolarización.
 
-1. La Consejería competente en materia de Educación determinará el número y la composición de los Servicios de Apoyo a la Escolarización, que estarán organizados de conformidad con lo establecido en el artículo 86.2 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación. 2. Los Servicios de Apoyo a la Escolarización tendrán las siguientes funciones:
+1. La Consejería competente en materia de Educación determinará el número y la composición de los Servicios de Apoyo a la Escolarización, que estarán organizados de conformidad con lo establecido en el artículo 86.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. 2. Los Servicios de Apoyo a la Escolarización tendrán las siguientes funciones:
 a) Informar a las familias y a los alumnos sobre los centros públicos y concertados, los servicios y enseñanzas que ofrecen y las plazas disponibles en los mismos. b) Garantizar la escolarización de los alumnos que no hayan obtenido plaza en ninguno de los centros solicitados. A tal efecto, informarán a los padres, los tutores o, en su caso, los alumnos acerca de los centros docentes con plazas vacantes, para que opten por alguna de ellas, salvaguardando, en todo caso, el ejercicio efectivo del derecho a la libre elección de centro por parte de las familias. c) Supervisión del proceso de admisión de alumnos, el cumplimiento de las normas que lo regulan y propuesta a la Administración educativa de las medidas que estimen adecuadas. d) Cualesquiera otras que determine la Consejería competente en materia de Educación.
 
 ### Capítulo V. Garantías de la libertad de elección de centro.
@@ -240,21 +204,20 @@ http://www.bocm.es D. L.: M. 19.462-1983 ISSN 1989-4791 7. Mayor puntuación obt
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 84, Art. 85, Art. 86, Art. 87, Art. 88, Art. 2, Art. 29)
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 84, Art. 85, Art. 86, Art. 87, Art. 88, Art. 2, Art. 29)
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 84, Art. 85, Art. 86, Art. 87, Art. 88, Art. 2, Art. 29)
-- **Desarrolla**: `norm-es-c-1978` (Art. 84, Art. 85, Art. 86, Art. 87, Art. 88, Art. 2, Art. 29)
-- **Desarrolla**: `norm-mad-d29-2013` (Art. 84, Art. 85, Art. 86, Art. 87, Art. 88, Art. 2, Art. 29)
-- **Desarrolla**: `norm-es-c-1978` desde *(Capítulo V. Garantías de la libertad de elección de centro., D. Transitoria única.)*
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 86) desde *(Capítulo IV. Participación de los centros., Art. 13)*
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 86) desde *(Capítulo IV. Participación de los centros., Art. 13)*
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 86) desde *(Capítulo IV. Participación de los centros., Art. 13)*
+### Relaciones Directas
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Cita a**: `norm-mad-d29-2013`
-- **Cita a**: `norm-es-c-1978` (Art. 27) desde *(Capítulo I)*
-- **Cita a**: `norm-mad-d29-2013` (Art. 27) desde *(Capítulo I)*
-- **Cita a**: `norm-es-c-1978` desde *(Capítulo I, Art. 2)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo II. Ejercicio de la libertad de elección de centro., Art. 4)*
-- **Cita a**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Capítulo II. Ejercicio de la libertad de elección de centro., Art. 4)*
-- **Cita a**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Capítulo II. Ejercicio de la libertad de elección de centro., Art. 4)*
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

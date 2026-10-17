@@ -1,7 +1,11 @@
 ---
 id: norm-ast-r1-9-2025
-codigo_sintetizado: R01_09_2025 Coordinacion de bienestar y proteccion del alumnado Asturias
-titulo: Resolución de 1 de septiembre de 2025, de la Consejería de Educación, por la que se dictan instrucciones sobre la figura del coordinador o coordinadora de bienestar y protección del alumnado en los centros educativos del Principado de Asturias
+codigo_sintetizado: R01_09_2025 Coordinacion de bienestar y proteccion del alumnado
+  Asturias
+titulo: Resolución de 1 de septiembre de 2025, de la Consejería de Educación, por
+  la que se dictan instrucciones sobre la figura del coordinador o coordinadora de
+  bienestar y protección del alumnado en los centros educativos del Principado de
+  Asturias
 jurisdiccion: Asturias
 ambito: Autonómico
 organo_emisor: Consejería de Educación
@@ -29,17 +33,19 @@ relaciones:
   - norma_id: norm-es-lo-8-2021
   fundamentado_en:
   - norma_id: norm-ast-d7-2019
+fundamentos_derecho:
+- norma_id: norm-es-lo-8-2021
+- norma_id: norm-ast-d7-2019
 ---
-
 # Resolución de 1 de septiembre de 2025, de la Consejería de Educación, por la que se dictan instrucciones sobre la figura del coordinador o coordinadora de bienestar y protección del alumnado en los centros educativos del Principado de Asturias
 
 ## Preámbulo
 
-La Ley Orgánica 8/2021, de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia (LOPIVI), tiene como objeto garantizar los derechos fundamentales de los niños, niñas y adolescentes a su integridad física, psíquica y moral, frente a cualquier forma de violencia.
+La [Ley Orgánica 8/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md), de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia (LOPIVI), tiene como objeto garantizar los derechos fundamentales de los niños, niñas y adolescentes a su integridad física, psíquica y moral, frente a cualquier forma de violencia.
 
 En el ámbito escolar, el artículo 35 de la citada ley orgánica establece la obligatoriedad de que todos los centros educativos donde cursen estudios personas menores de edad cuenten con una persona coordinadora de bienestar y protección del alumnado, que actuará bajo la directa dependencia y supervisión de la dirección del centro.
 
-En el Principado de Asturias, el Decreto 7/2019, de 6 de febrero, por el que se modifica el marco de derechos y deberes del alumnado y normas de convivencia en centros docentes, establece el compromiso institucional con la erradicación del acoso escolar y el fomento de entornos protectores y seguros.
+En el Principado de Asturias, el [Decreto 7/2019](./D7_2019_modificacion_derechos_deberes_alumnado_normas_convivencia.md), de 6 de febrero, por el que se modifica el marco de derechos y deberes del alumnado y normas de convivencia en centros docentes, establece el compromiso institucional con la erradicación del acoso escolar y el fomento de entornos protectores y seguros.
 
 Para consolidar el despliegue efectivo de esta figura en los colegios e institutos asturianos, resulta procedente dictar instrucciones claras sobre el procedimiento de designación, cometidos específicos, dotación horaria y vías de coordinación con los servicios comunitarios.
 
@@ -86,3 +92,16 @@ f) Promover canales de escucha y participación activa del alumnado en la vida e
 ## Disposición final única. Aplicación efectiva
 
 Las presentes instrucciones serán de obligado cumplimiento a partir de su publicación para todos los centros educativos docentes comprendidos en su ámbito.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- **Fundamentado en**: [**D7/2019**](./D7_2019_modificacion_derechos_deberes_alumnado_normas_convivencia.md)
+
+### Fundamentos de Derecho
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- [**D7/2019**](./D7_2019_modificacion_derechos_deberes_alumnado_normas_convivencia.md)
+

@@ -21,10 +21,6 @@ tags:
 - marco-normativo-general
 - organizacion-administrativa
 relaciones:
-  cita:
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 103
   fundamento_de:
   - norma_id: norm-can-d-135-2016
   - norma_id: norm-can-d-82-1994
@@ -41,7 +37,6 @@ relaciones:
   - norma_id: norm-can-res-096
   - norma_id: norm-can-res-112
   - norma_id: norm-can-res-119
-  - norma_id: norm-can-res-boc-1996-057-140
   - norma_id: norm-can-res-boc-2011-099-72
   - norma_id: norm-can-res-boc-2017-020-2
   - norma_id: norm-can-res-boc-2017-036-75
@@ -74,10 +69,8 @@ relaciones:
   - norma_id: norm-es-l-39-2015
   - norma_id: norm-es-l-40-2015
   - norma_id: norm-can-l-6-2014
-  fundamentos_derecho:
-  - norma_id: norm-can-l-1-1983
+fundamentos_derecho: []
 ---
-
 # Decreto 212/1991, de 11 de septiembre, de organización de los Departamentos de la Administración Autonómica de Canarias (BOC n.º 122, de 16 de septiembre).
 
 ## Preámbulo
@@ -451,13 +444,7 @@ El presente Decreto entrará en vigor al día siguiente de su publicación en el
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Desarrolla**: [**CE_1978 Constitucion Espanola**](../../../estatal/01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](./L6_2014_canaria_educacion_no_universitaria.md)
+### Relaciones Directas
 - **Fundamento de**: [**Decreto BOC 135/2016**](./D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
 - **Fundamento de**: [**D82_1994 Regulacion de los Centros del Profesorado (CEP)**](../08_personal_docente/D82_1994_regulan_creacion_organizacion_funcionamiento_centros_profesorado.md)
 - **Fundamento de**: [**D84_2024 ROC Consejeria de Educacion Canarias**](./D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
@@ -467,14 +454,13 @@ El presente Decreto entrará en vigor al día siguiente de su publicación en el
 - **Fundamento de**: [**Resolucion BOC 38**](../03_ordenacion_curricular_y_ensenanzas/R25_2_2026_establece_distribucion_horaria_estructura_modular_grados_6.md)
 - **Fundamento de**: [**Resolucion BOC 40**](../03_ordenacion_curricular_y_ensenanzas/R25_6_2026_dictan_instrucciones_organizacion_funcionamiento_cursos_acceso.md)
 - **Fundamento de**: [**Resolucion BOC 53**](../03_ordenacion_curricular_y_ensenanzas/R19_11_2025_dictan_instrucciones_organizacion_aplicacion_curso.md)
-- **Fundamento de**: [**Resolucion BOC 59**](../03_ordenacion_curricular_y_ensenanzas/Rsn_numero_convocan_pruebas_obtencion_certificados_nivel.md)
+- **Fundamento de**: [**Resolucion BOC 59**](../03_ordenacion_curricular_y_ensenanzas/R4_12_2025_convocatoria_pruebas_certificados_ingles_eoi_canarias.md)
 - **Fundamento de**: [**Resolucion BOC 63**](../03_ordenacion_curricular_y_ensenanzas/R7_4_2025_dictan_instrucciones_planificacion_realizacion_gestion_ambito.md)
 - **Fundamento de**: [**Resolucion BOC 95**](../04_organizacion_escolar_y_funcionamiento/R2_12_2025_convoca_procedimiento_seleccion_directores_directoras_centros.md)
-- **Fundamento de**: [**Resolucion BOC 96**](../04_organizacion_escolar_y_funcionamiento/Rsn_de2026_convoca_sistema_libre_designacion_provision.md)
+- **Fundamento de**: [**Resolucion BOC 96**](../04_organizacion_escolar_y_funcionamiento/R30_1_2026_convocatoria_puestos_direccion_cifp_canarias.md)
 - **Fundamento de**: [**Resolucion BOC 112**](../05_alumnado_y_servicios_escolares/R6_3_2026_corrige_error_resolucion_convoca_procedimiento_admision.md)
 - **Fundamento de**: [**Resolucion BOC 119**](../05_alumnado_y_servicios_escolares/R8_8_2025_escolarizacion_servicios_complementarios_aprueban_instrucciones_organizacion.md)
-- **Fundamento de**: `norm-can-res-boc-1996-057-140`
-- **Fundamento de**: [**Resolucion BOC 72**](../03_ordenacion_curricular_y_ensenanzas/R12_5_2011_ver_resolucion_correccion_errores.md)
+- **Fundamento de**: [**Resolucion BOC 72**](../03_ordenacion_curricular_y_ensenanzas/R12_5_2011_corrige_error_omision_orden_implantacion_estudios_grado_musica_arte_dramatico_diseno.md)
 - **Fundamento de**: [**Resolucion BOC 2**](./R20_1_2017_innovacion_promocion_educativa_delega_directora_agencia.md)
 - **Fundamento de**: [**Resolucion BOC 75**](../03_ordenacion_curricular_y_ensenanzas/R4_2_2017_dictan_instrucciones_proceso_evaluacion_ensenanzas_deportivas.md)
 - **Fundamento de**: [**Resolucion BOC 4**](./R16_3_2017_delega_competencia_materia_contratos_menores_material.md)
@@ -498,4 +484,10 @@ El presente Decreto entrará en vigor al día siguiente de su publicación en el
 - **Fundamento de**: [**Resolucion BOC 68**](../03_ordenacion_curricular_y_ensenanzas/R25_5_2011_dictan_instrucciones_organizacion_desarrollo_pruebas_acceso.md)
 - **Fundamento de**: [**Resolucion BOC 66**](../03_ordenacion_curricular_y_ensenanzas/R2_6_2011_corrigen_errores_materiales_resolucion_dicta_instrucciones.md)
 - **Fundamento de**: [**Resolucion BOC 16**](../02_gestion_y_administracion_centros/R11_9_2014_infancia_familia_resolucion_establecen_instrucciones_ordenes.md)
-- **Cita a**: `norm-es-c-1978` (Art. 103)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**CE_1978 Constitucion Espanola**](../../../estatal/01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Fundamentado en**: [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](./L6_2014_canaria_educacion_no_universitaria.md)
+

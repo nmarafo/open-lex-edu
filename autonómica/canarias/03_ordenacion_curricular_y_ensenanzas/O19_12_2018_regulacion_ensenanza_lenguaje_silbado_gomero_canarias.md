@@ -1,7 +1,9 @@
 ---
 id: norm-can-o-2018-12-19
 codigo_sintetizado: Orden Enseñanza Silbo Gomero Canarias 2018
-titulo: Orden de 19 de diciembre de 2018, por la que se regula la enseñanza del lenguaje silbado de la isla de La Gomera (Silbo Gomero) en la Educación Primaria y en la Educación Secundaria Obligatoria de la Comunidad Autónoma de Canarias.
+titulo: Orden de 19 de diciembre de 2018, por la que se regula la enseñanza del lenguaje
+  silbado de la isla de La Gomera (Silbo Gomero) en la Educación Primaria y en la
+  Educación Secundaria Obligatoria de la Comunidad Autónoma de Canarias.
 jurisdiccion: Canarias
 ambito: Autonómico
 organo_emisor: Consejería de Educación del Gobierno de Canarias
@@ -22,8 +24,14 @@ tags:
 - curriculo
 anexos_extraidos_pdf: true
 ocr_procesado: true
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-2014-2222
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-can-d-135-2016
+- norma_id: norm-can-l-6-2014
 ---
-
 # Orden de 19 de diciembre de 2018, por la que se regula la enseñanza del lenguaje silbado de la isla de La Gomera (Silbo Gomero) en la Educación Primaria y en la Educación Secundaria Obligatoria de la Comunidad Autónoma de Canarias.
 
 ## Preámbulo
@@ -43,16 +51,16 @@ impartición en la Educación Primaria y la Educación Secundaria Obligatoria (B
 de 30 de agosto), introduce por primera vez el lenguaje silbado en el sistema educativo 
 de La Gomera, dentro del área de Lengua Castellana y Literatura, debido a su alto valor 
 etnográfico, social, cultural y lingüístico.
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación, modificada por la Ley Orgánica 
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por la Ley Orgánica 
 8/2013, de 9 de diciembre, para la mejora de la calidad educativa (BOE nº 106, de 4 de 
 mayo), establece modificaciones importantes en la estructura curricular de las etapas de 
 Educación Primaria y en la de Educación Secundaria Obligatoria. 
-El Real Decreto 126/2014, de 28 de febrero, por el que se establece el currículo básico 
+El [Real Decreto 126/2014](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD126_2014_establece_curriculo_basico_educacion_primaria.md), de 28 de febrero, por el que se establece el currículo básico 
 de la Educación Primaria (BOE nº 52, de 1 de marzo), y el Real Decreto 1105/2014, de 
 26 de diciembre, por el que se establece el currículo básico de la Educación Secundaria 
 Obligatoria y del Bachillerato (BOE nº 3, de 3 de enero de 2015), establecen la estructura 
 curricular para estas etapas educativas. 
-La Ley 6/2014, de 25 de julio, Canaria de Educación no Universitaria (BOE nº 238, 
+La [Ley 6/2014](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md), de 25 de julio, Canaria de Educación no Universitaria (BOE nº 238, 
 de 1 de octubre), establece en su artículo 5, apartado m), que uno de los objetivos del 
 sistema educativo canario debe ser fomentar el conocimiento, el respeto y la valoración 
 del patrimonio cultural y natural de Canarias. Asimismo, en el artículo 27, apartado 7, se 
@@ -108,7 +116,7 @@ aquellos centros educativos sostenidos con fondos públicos de la Comunidad Aut�
 de Canarias que impartan Educación Primaria y Educación Secundaria Obligatoria que así 
 lo deseen, puedan solicitar la oferta de la concreción del currículo de Lengua Castellana y 
 Literatura establecida en el anexo a esta Orden.
-En concordancia con lo expuesto y conforme al artículo 129.1 de la Ley 39/2015, de 
+En concordancia con lo expuesto y conforme al artículo 129.1 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 
 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, 
 ha quedado debidamente justificada la adecuación de la presente Orden a los principios 
 de necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia, 
@@ -132,7 +140,7 @@ Educativa sobre la necesidad de regular la enseñanza del lenguaje silbado de la
 Gomera, y en virtud de las potestades administrativas que me otorga el artículo 32, apartado 
 c), de la Ley 1/1983, de 14 de abril, del Gobierno y de la Administración Pública de la 
 Comunidad Autónoma de Canarias (BOC nº 11, de 30 de abril), y el artículo 6, apartado a) 
-del Decreto 135/2016, de 10 de octubre, por el que se aprueba el Reglamento Orgánico de la 
+del [Decreto 135/2016](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md), de 10 de octubre, por el que se aprueba el Reglamento Orgánico de la 
 Consejería de Educación y Universidades (BOC nº 203, de 19 de octubre), a propuesta del 
 Viceconsejero de Educación y Universidades, 
 D I S P O N G O:
@@ -1080,3 +1088,15 @@ En la dirección https://sede.gobcan.es/sede/verifica_doc puede ser comprobada l
 autenticidad de esta copia, mediante el número de documento electrónico siguiente:
 0uvokCU5GEKTQ2QSTl0AXV-S1n4dQFsYm
 El presente documento ha sido descargado el 02/01/2019 - 10:14:09
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-2014-2222**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD126_2014_establece_curriculo_basico_educacion_primaria.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**Decreto BOC 135/2016**](../01_marco_normativo_general_y_organico/D135_2016_reglamento_organico_consejeria_educacion_universidades_cultura.md)
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+

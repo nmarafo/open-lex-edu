@@ -23,15 +23,10 @@ tags:
 - supervisio
 - acompanyament
 - Catalunya
-relaciones:
-  fundamentado_en:
-  - norma_id: norm-est-lo-2-2006
-    tipo: Ley Orgánica
-    numero: 2/2006
-    titulo: Ley Orgánica 2/2006, de 3 de mayo, de Educación
-  desarrolla: []
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-cat-d155-2010
 ---
-
 # Decret 12/2021, de 2 de març, de la Inspecció d'Educació
 
 ## Preàmbul
@@ -52,11 +47,11 @@ L'article 158 de la Llei 12/2009, del 10 de juliol, d'educació, relaciona les c
 
 El capítol VII del títol X de la Llei d'educació regula la inspecció del sistema educatiu. L'article 177 estableix que el Departament d'Educació exerceix la inspecció del sistema educatiu amb l'objectiu d'assegurar l'aplicació de l'ordenament i garantir l'exercici dels drets i el compliment dels deures que en deriven; i que la inspecció del sistema educatiu està articulada territorialment i l'exerceixen funcionaris del cos d'inspectors d'educació de la Generalitat de Catalunya i del cos d'inspectors al servei de l'Administració educativa, que tenen en l'exercici d'aquesta funció la condició d'autoritat pública. Així mateix, atribueix al Govern la competència per regular l'estructura, les atribucions i el funcionament dels òrgans de la Inspecció d'Educació i les atribucions que corresponen a les persones que l'exerceixen. Els articles 178, 179, 180 i 181 de la Llei d'educació regulen les funcions de la Inspecció d'Educació, les atribucions dels inspectors i inspectores d'educació, els plans d'actuació per mitjà dels quals es desenvolupen les funcions i atribucions de la Inspecció d'Educació, i els trets bàsics de la formació permanent dels inspectors i inspectores d'educació i de l'avaluació de l'activitat inspectora. Finalment, la disposició addicional quinzena de la mateixa Llei preveu que la provisió temporal de llocs d'inspector o inspectora en comissió de serveis s'ha de fer per mitjà de convocatòries de concurs de mèrits específics entre funcionaris dels cossos docents, en els quals s'hi han de valorar la capacitat professional i els mèrits específics com a docents.
 
-Des de la publicació de la Llei d'Educació, l'autonomia de centres, l'enfocament competencial dels currículums i el sistema educatiu inclusiu han estat objecte de desplegament normatiu amb la publicació del Decret 102/2010, de 3 d'agost, d'autonomia dels centres educatius, del Decret 155/2010, de 2 de novembre, de la direcció dels centres educatius públics i del personal directiu professional docent, del Decret 119/2015, de 23 de juny, d'ordenació dels ensenyaments de l'educació primària, del Decret 187/2015, de 25 d'agost, d'ordenació dels ensenyaments de l'educació secundària obligatòria i del Decret 150/2017, de 17 d'octubre, de l'atenció educativa a l'alumnat en el marc d'un sistema educatiu inclusiu.
+Des de la publicació de la Llei d'Educació, l'autonomia de centres, l'enfocament competencial dels currículums i el sistema educatiu inclusiu han estat objecte de desplegament normatiu amb la publicació del Decret 102/2010, de 3 d'agost, d'autonomia dels centres educatius, del [Decret 155/2010](../02_gestion_y_administracion_centros/D155_2010_direccio_centres_educatius_publics_personal_directiu.md), de 2 de novembre, de la direcció dels centres educatius públics i del personal directiu professional docent, del Decret 119/2015, de 23 de juny, d'ordenació dels ensenyaments de l'educació primària, del Decret 187/2015, de 25 d'agost, d'ordenació dels ensenyaments de l'educació secundària obligatòria i del Decret 150/2017, de 17 d'octubre, de l'atenció educativa a l'alumnat en el marc d'un sistema educatiu inclusiu.
 
 Aquesta evolució normativa s'ha produït en paral·lel a un accelerat procés de canvi social i a un nou impuls a favor de la transformació pedagògica i organitzativa dels centres i de les pràctiques docents que han posat de manifest, un cop més, el compromís del món educatiu amb la recerca de la millora de la qualitat en la prestació del servei.
 
-Des de la publicació de la Llei d'Educació, l'autonomia de centres, l'enfocament competencial dels currículums i el sistema educatiu inclusiu han estat objecte de desplegament normatiu amb la publicació del Decret 102/2010, de 3 d'agost, d'autonomia dels centres educatius, del Decret 155/2010, de 2 de novembre, de la direcció dels centres educatius públics i del personal directiu professional docent, del Decret 119/2015, de 23 de juny, d'ordenació dels ensenyaments de l'educació primària, del Decret 187/2015, de 25 d'agost, d'ordenació dels ensenyaments de l'educació secundària obligatòria i del Decret 150/2017, de 17 d'octubre, de l'atenció educativa a l'alumnat en el marc d'un sistema educatiu inclusiu.
+Des de la publicació de la Llei d'Educació, l'autonomia de centres, l'enfocament competencial dels currículums i el sistema educatiu inclusiu han estat objecte de desplegament normatiu amb la publicació del Decret 102/2010, de 3 d'agost, d'autonomia dels centres educatius, del [Decret 155/2010](../02_gestion_y_administracion_centros/D155_2010_direccio_centres_educatius_publics_personal_directiu.md), de 2 de novembre, de la direcció dels centres educatius públics i del personal directiu professional docent, del Decret 119/2015, de 23 de juny, d'ordenació dels ensenyaments de l'educació primària, del Decret 187/2015, de 25 d'agost, d'ordenació dels ensenyaments de l'educació secundària obligatòria i del Decret 150/2017, de 17 d'octubre, de l'atenció educativa a l'alumnat en el marc d'un sistema educatiu inclusiu.
 
 Aquesta evolució normativa s'ha produït en paral·lel a un accelerat procés de canvi social i a un nou impuls a favor de la transformació pedagògica i organitzativa dels centres i de les pràctiques docents que han posat de manifest, un cop més, el compromís del món educatiu amb la recerca de la millora de la qualitat en la prestació del servei.
 
@@ -771,3 +766,11 @@ Vicepresident del Govern en substitució de la presidència de la Generalitat i 
 Josep Bargalló Valls
 
 Conseller d'Educació
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**D155/2010**](../02_gestion_y_administracion_centros/D155_2010_direccio_centres_educatius_publics_personal_directiu.md)
+

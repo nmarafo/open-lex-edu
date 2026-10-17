@@ -22,8 +22,9 @@ tags:
 - participación educativa
 - órganos colegiados
 - país vasco
+relaciones: {}
+fundamentos_derecho: []
 ---
-
 ## Preámbulo
 
 Ley 13/1988, de 28 de octubre, de Consejos Escolares de Euskadi.

@@ -1,10 +1,9 @@
 ---
 id: norm-mad-o3345-2020-seleccion-institutos-bilingues-madrid
 codigo_sintetizado: O3345 2020 Seleccion Institutos Bilingues Madrid
-titulo: Selección institutos bilingües– Orden 3345/2020, de 18 de diciembre, del Consejero
-  de Educación y Juventud, de selección de institutos públicos de Educación Secundaria
-  en los que se llevará a cabo la implantación del Programa Bilingüe español-inglés
-  en el curso 2021-2022
+titulo: Orden 3345/2020, de 18 de diciembre, del Consejero de Educación y Juventud,
+  de selección de institutos públicos de Educación Secundaria en los que se llevará
+  a cabo la implantación del Programa Bilingüe español-inglés en el curso 2021-2022
 jurisdiccion: Madrid
 ambito: Autonómico
 organo_emisor: CONSEJERÍA DE EDUCACIÓN Y JUVENTUD
@@ -26,16 +25,16 @@ tags:
 - bilinguismo
 - madrid
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-mad-o972-2017-organizacion-funcionamiento-institutos-bilingues-madrid
 - norma_id: norm-es-l-39-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2016-3229
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+relaciones: {}
 ---
-# Selección institutos bilingües– Orden 3345/2020, de 18 de diciembre, del Consejero de Educación y Juventud, de selección de institutos públicos de Educación Secundaria en los que se llevará a cabo la implantación del Programa Bilingüe español-inglés en el curso 2021-2022
+# Orden 3345/2020, de 18 de diciembre, del Consejero de Educación y Juventud, de selección de institutos públicos de Educación Secundaria en los que se llevará a cabo la implantación del Programa Bilingüe español-inglés en el curso 2021-2022
 
 ## Preámbulo
 
@@ -84,8 +83,8 @@ por Ley Orgánica 3/1983, de 25 de febrero, conforme al cual, le corresponde la 
 cia de desarrollo legislativo y ejecución de la enseñanza en toda su extensión, niveles y gra-
 dos, modalidades y especialidades, de acuerdo con el artículo 27 de la Constitución y leyes
 orgánicas que conforme el apartado 1 del artículo 81 de la misma la desarrollen.
-Entre la normativa estatal, destacan la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Edu-
-cación (LOE), modificada por la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la mejora
+Entre la normativa estatal, destacan la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Edu-
+cación (LOE), modificada por la Ley Orgánica 8/2013, de 9 de diciembre, para la mejora
 de la calidad educativa (LOMCE), que establece como uno de los fines del sistema educa-
 tivo la capacitación para la comunicación en una o más lenguas extranjeras; así como el
 Real Decreto 1105/2014, de 26 de diciembre, por el que se establece el currículo básico de
@@ -101,7 +100,7 @@ A tal fin, y de conformidad con el artículo 41 de la [Ley 1/1983](../01_marco_n
 Gobierno y Administración,
 DISPONGO:
 
-#### Artículo . #### Artículo . Primero
+Primero
 
 Objeto
 Constituye el objeto de la presente Orden regular la selección de institutos de Educa-
@@ -452,7 +451,7 @@ siguientes finalidades:
 -Selección de institutos públicos de Educación Secundaria en los que se llevará a cabo la implantación del Programa Bilingüe español-inglés en el
 curso 2021-2022
 3. ¿Cuál es la legitimación en la cual se basa la licitud del tratamiento?
-Base de legitimación: [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+Base de legitimación: [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 Base jurídica: RGPD 6.1 e) el tratamiento es necesario para el cumplimiento de una misión realizada en interés público o en el ejercicio de
 poderes públicos conferidos al responsable del tratamiento.
 4. ¿Cómo ejercer sus derechos? ¿Cuáles son sus derechos cuando nos facilita sus datos?
@@ -610,7 +609,7 @@ inglés en el curso 2021-2022
 
 3. ¿Cuál es la legitimación en la cual se basa la licitud del tratamiento?
 
-Base de legitimación: [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+Base de legitimación: [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 Base jurídica: RGPD 6.1 e) el tratamiento es necesario para el cumplimiento de una misión realizada en interés público o en el ejercicio de
 poderes públicos conferidos al responsable del tratamiento.
 
@@ -733,7 +732,7 @@ español-inglés en el curso 2021-2022
 
 3. ¿Cuál es la legitimación en la cual se basa la licitud del tratamiento?
 
-Base de legitimación: [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+Base de legitimación: [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 Base jurídica: RGPD 6.1 e) el tratamiento es necesario para el cumplimiento de una misión realizada en interés público o en el
 ejercicio de poderes públicos conferidos al responsable del tratamiento.
 
@@ -847,7 +846,7 @@ español-inglés en el curso 2021-2022
 
 3. ¿Cuál es la legitimación en la cual se basa la licitud del tratamiento?
 
-Base de legitimación: [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+Base de legitimación: [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 Base jurídica: RGPD 6.1 e) el tratamiento es necesario para el cumplimiento de una misión realizada en interés público o en el
 ejercicio de poderes públicos conferidos al responsable del tratamiento.
 
@@ -951,7 +950,7 @@ inglés en el curso 2021-2022
 
 3. ¿Cuál es la legitimación en la cual se basa la licitud del tratamiento?
 
-Base de legitimación: [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+Base de legitimación: [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 Base jurídica: RGPD 6.1 e) el tratamiento es necesario para el cumplimiento de una misión realizada en interés público o en el ejercicio
 de poderes públicos conferidos al responsable del tratamiento.
 
@@ -1048,7 +1047,7 @@ inglés en el curso 2021-2022
 
 3. ¿Cuál es la legitimación en la cual se basa la licitud del tratamiento?
 
-Base de legitimación: [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+Base de legitimación: [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 Base jurídica: RGPD 6.1 e) el tratamiento es necesario para el cumplimiento de una misión realizada en interés público o en el ejercicio
 de poderes públicos conferidos al responsable del tratamiento.
 
@@ -1161,7 +1160,7 @@ español-inglés en el curso 2021-2022
 
 3. ¿Cuál es la legitimación en la cual se basa la licitud del tratamiento?
 
-Base de legitimación: [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+Base de legitimación: [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 Base jurídica: RGPD 6.1 e) el tratamiento es necesario para el cumplimiento de una misión realizada en interés público o en el
 ejercicio de poderes públicos conferidos al responsable del tratamiento.
 
@@ -1302,7 +1301,7 @@ español-inglés en el curso 2021-2022
 
 3. ¿Cuál es la legitimación en la cual se basa la licitud del tratamiento?
 
-Base de legitimación: [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.
+Base de legitimación: [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 Base jurídica: RGPD 6.1 e) el tratamiento es necesario para el cumplimiento de una misión realizada en interés público o en el
 ejercicio de poderes públicos conferidos al responsable del tratamiento.
 
@@ -1354,3 +1353,17 @@ en la web de la Agencia Española de Protección de Datos http://www.aepd.es, as
 Actividades de Tratamiento del Responsable antes señalado en el siguiente enlace: http://www.comunidad.madrid/protecciondedatos
 
 (03/35.970/20)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [**O972 2017 Organizacion Funcionamiento Institutos Bilingues Madrid**](./O972_2017_organizacion_funcionamiento_institutos_bilingues_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

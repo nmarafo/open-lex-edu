@@ -1,7 +1,9 @@
 ---
 id: norm-can-d-44-2018
 codigo_sintetizado: Decreto Planes Formación Profesional Canarias 2018
-titulo: Decreto 44/2018, de 6 de abril, por el que se establecen y regulan los planes de formación profesional y enseñanzas deportivas de régimen especial en la Comunidad Autónoma de Canarias.
+titulo: Decreto 44/2018, de 6 de abril, por el que se establecen y regulan los planes
+  de formación profesional y enseñanzas deportivas de régimen especial en la Comunidad
+  Autónoma de Canarias.
 jurisdiccion: Canarias
 ambito: Autonómico
 organo_emisor: Consejería de Educación del Gobierno de Canarias
@@ -20,8 +22,13 @@ tags:
 - ensenanzas-deportivas
 anexos_extraidos_pdf: true
 ocr_procesado: true
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-2013-12632
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-can-l-6-2014
 ---
-
 # Decreto 44/2018, de 6 de abril, por el que se establecen y regulan los planes de formación profesional y enseñanzas deportivas de régimen especial en la Comunidad Autónoma de Canarias.
 
 ## Preámbulo
@@ -39,14 +46,14 @@ Autónoma el ejercicio de las competencias de desarrollo legislativo y de ejecuc
 enseñanza en toda la extensión, niveles, grados, modalidades y especialidades, sin perjuicio 
 de lo dispuesto en el artículo 27 de la Constitución y en las Leyes Orgánicas que, conforme 
 al apartado 1 del artículo 81 de la misma, lo desarrollen.
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación, en su redacción actual dada por la 
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en su redacción actual dada por la 
 Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa, establece en 
 su artículo 3.5 que las enseñanzas artísticas superiores de diseño tienen rango de enseñanza 
 superior, y en su artículo 57.4 que dichas enseñanzas conducirán al título Superior de 
 Diseño, en la especialidad que corresponda, y que dicho título queda incluido a todos los 
 efectos en el nivel 2 del Marco Español de Cualificaciones para la Educación Superior y será 
 equivalente al título universitario de Grado.
-La Ley 6/2014, de 25 de julio, Canaria de Educación no Universitaria, en su artículo 
+La [Ley 6/2014](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md), de 25 de julio, Canaria de Educación no Universitaria, en su artículo 
 34, dispone que los objetivos de las enseñanzas artísticas superiores, su organización y el 
 acceso, la evaluación y la obtención del título correspondiente se realizarán de acuerdo con 
 lo recogido en la normativa básica del Estado. Además, en su artículo 36.7, establece que la 
@@ -54,7 +61,7 @@ administración educativa debe adaptar la oferta de las enseñanzas artísticas 
 tradición cultural y artística de Canarias y debe acordar una ordenación de dichas enseñanzas 
 que se ajuste a los principios y criterios de desarrollo del Espacio Europeo de Educación 
 Superior.
-En cumplimiento del mandato contenido en el artículo 58 de la Ley Orgánica 2/2006, de 
+En cumplimiento del mandato contenido en el artículo 58 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 
 3 de mayo, de Educación, se aprobó el Real Decreto 1614/2009, de 26 de octubre, por el que 
 se establece la ordenación de las enseñanzas artísticas superiores reguladas en la citada Ley 
 Orgánica, modificado por el Real Decreto 21/2015, de 23 de enero.
@@ -78,7 +85,7 @@ En desarrollo de las previsiones del anteriormente citado Real Decreto y con el 
 establecer el contenido básico al que deben adecuarse los planes de estudios conducentes 
 a la obtención del título Superior de Diseño, se publicó el Real Decreto 633/2010, de 14 
 de mayo, por el que se regula el contenido básico de las enseñanzas artísticas superiores 
-de grado de diseño establecidas en la Ley Orgánica 2/2006, de 3 de mayo, de Educación. 
+de grado de diseño establecidas en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. 
 Dicho Real Decreto define las competencias transversales y generales del título, así como 
 las competencias específicas y los perfiles profesionales, y se establecen las materias de 
 formación básica y las materias obligatorias de cada especialidad con sus descriptores.
@@ -142,7 +149,7 @@ relacionados con la estructura y organización de sus planes de estudios, de los
 acceso, del trabajo fin de estudios, de las prácticas externas, de la evaluación, de la titulación 
 y del reconocimiento y transferencia de créditos.
 Cabe señalar que en este Decreto se da cumplimiento a los principios de buena regulación 
-a los que se refiere el artículo 129.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento 
+a los que se refiere el artículo 129.1 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento 
 Administrativo Común de las Administraciones Públicas. Así, la disposición es respetuosa 
 con los principios de necesidad, eficacia y proporcionalidad, en tanto que con ella se 
 consigue el fin perseguido, básicamente establecer y regular para el ámbito de la Comunidad 
@@ -178,7 +185,7 @@ impartan estas enseñanzas en el ámbito de la Comunidad Autónoma de Canarias.
 ## Artículo 2.- Centros de enseñanzas artísticas superiores de diseño.
 
 1. Las enseñanzas artísticas superiores de diseño se cursarán en las escuelas superiores 
-de diseño, de conformidad con el artículo 58 de la Ley Orgánica 2/2006, de 3 de mayo, de 
+de diseño, de conformidad con el artículo 58 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de 
 Educación, y el artículo 2 del Real Decreto 633/2010, de 14 de mayo.
 2. Del mismo modo, las enseñanzas artísticas oficiales de máster reguladas en el Real 
 Decreto 1614/2009, de 26 de octubre, se impartirán en dichos centros. Los estudios de 
@@ -214,7 +221,7 @@ reflejados en el Anexo 5º de este Decreto.
 
 ## Artículo 4.- Título Superior de Diseño y Suplemento Europeo al Título.
 
-1. De conformidad con lo dispuesto en el artículo 57.4 de la Ley Orgánica 2/2006, de 3 de 
+1. De conformidad con lo dispuesto en el artículo 57.4 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de 
 mayo, de Educación, y artículo 4 del Real Decreto 633/2010, de 14 de mayo, la superación 
 de las enseñanzas artísticas superiores de diseño en las especialidades de Diseño Gráfico, 
 Diseño de Interiores, Diseño de Moda y Diseño de Producto, dará lugar a la obtención del 
@@ -320,17 +327,17 @@ fin de estudios.
 
 ## Artículo 7.- Requisitos de acceso y prueba específica.
 
-1. Con arreglo a lo establecido en el artículo 57 de la Ley Orgánica 2/2006, de 3 de mayo, 
+1. Con arreglo a lo establecido en el artículo 57 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, 
 de Educación, para acceder a las enseñanzas artísticas superiores oficiales conducentes 
 al título Superior de Diseño es necesario estar en posesión del título de bachiller o haber 
 superado la prueba de acceso a la universidad para mayores de veinticinco años.
 2. Los aspirantes que no reúnan los requisitos anteriores podrán acceder también a las 
 enseñanzas artísticas superiores de diseño si son mayores de 18 años, o cumplen esa edad en el 
 año natural en el que se va a formalizar la matrícula, y superan la prueba a que hace referencia 
-el artículo 69.5 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación. Dicha prueba será 
+el artículo 69.5 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. Dicha prueba será 
 regulada y organizada por la consejería competente en materia de educación y tendrá validez 
 permanente para el acceso a las enseñanzas artísticas superiores en todo el Estado.
-3. De conformidad con lo dispuesto en el artículo 57.2 de la Ley Orgánica 2/2006, de 3 
+3. De conformidad con lo dispuesto en el artículo 57.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 
 de mayo, de Educación, y artículo 5.3 del Real Decreto 633/2010, de 14 de mayo, además 
 https://sede.gobcan.es/boc
 Lunes 16 de abril de 2018
@@ -477,7 +484,7 @@ e investigadores de estas enseñanzas.
 
 ## Artículo 12.- Fomento de la investigación.
 
-1. De acuerdo con lo establecido en el artículo 58.6 de la Ley Orgánica 2/2006, de 3 de 
+1. De acuerdo con lo establecido en el artículo 58.6 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de 
 mayo, de Educación, los centros de enseñanzas artísticas superiores de diseño fomentarán y 
 desarrollarán programas de investigación científica, técnica y de creación en el ámbito de las 
 disciplinas que les sean propias, para contribuir a la generación y difusión del conocimiento 
@@ -489,7 +496,7 @@ tal y como se establece en el artículo 2.4 del Real Decreto 633/2010, de 14 de 
 
 ## Artículo 13.- Alumnado con discapacidad.
 
-1. En el marco de lo establecido en el Real Decreto Legislativo 1/2013, de 29 de 
+1. En el marco de lo establecido en el [Real Decreto Legislativo 1/2013](../../../estatal/07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md), de 29 de 
 noviembre, por el que se aprueba el texto refundido de la Ley General de derechos de las 
 personas con discapacidad y de su inclusión social, deberán cumplirse las disposiciones 
 vigentes en materia de promoción de la accesibilidad.
@@ -8465,3 +8472,14 @@ En la dirección https://sede.gobcan.es/sede/verifica_doc puede ser comprobada l
 autenticidad de esta copia, mediante el número de documento electrónico siguiente:
 0Q86oW8yTwbRfE_NaCKo2URl7mvFyAav5
 El presente documento ha sido descargado el 10/04/2018 - 09:40:00
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-2013-12632**](../../../estatal/07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+

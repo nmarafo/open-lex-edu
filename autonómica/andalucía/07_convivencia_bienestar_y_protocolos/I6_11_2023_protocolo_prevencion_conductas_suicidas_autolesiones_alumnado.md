@@ -29,20 +29,24 @@ tags:
 - andalucia
 relaciones:
   fundamentado_en:
-  - norm-es-lo-8-2021
-  - norm-es-lo-2-2006
-  - norm-and-l17-2007
-  - norm-and-d-19-2007
+  - norma_id: norm-es-lo-8-2021
+  - norma_id: norm-es-lo-2-2006
+  - norma_id: norm-and-l17-2007
 fundamentos_derecho:
 - norma_id: norm-and-l17-2007
 - norma_id: norm-and-d19-2007
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 - norma_id: norm-es-lo-8-2021
+categoria: 07_convivencia_bienestar_y_protocolos
+fecha_promulgacion: '2023-11-06'
+comunidad_autonoma: Andalucía
 ---
+
 # Guía y Protocolo de actuación para la prevención del riesgo de conductas suicidas y autolesiones del alumnado en los centros educativos de Andalucía.
+
+## Preámbulo
 
 ## Protocolo y Directrices
 
@@ -370,7 +374,7 @@ Guía para la prevención del riesgo de conductas suicidas y autolesiones del al
 Asimismo, en coordinación con las Asociaciones de Madres y Padres de Alumnos, deberá
 promover dicha formación entre los progenitores, y quienes ejerzan funciones de tutela,
 guarda o acogimiento.
-Por su parte, la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, modificada por la Ley
+Por su parte, la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por la Ley
 Orgánica 3/2020, de 29 de diciembre, establece en su artículo 71 que las Administraciones educativas
 dispondrán los medios necesarios para que todo el alumnado alcance el máximo desarrollo
 personal, intelectual, social y emocional.
@@ -1886,8 +1890,15 @@ Guía para la prevención del riesgo de conductas suicidas y autolesiones del al
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Fundamentado en**: [**LO8_2021 Protección Integral a la Infancia y Adolescencia frente a la Violencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_violencia.md)
-- **Fundamentado en**: [**LO2_2006 Ley Orgánica de Educación**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)**](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
-- **Fundamentado en**: [**Decreto 19/2007 Convivencia y Cultura de Paz**](D19_2007_promocion_cultura_paz_mejora_convivencia_centros_andalucia.md)
+### Relaciones Directas
+- **Fundamentado en**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+
+### Fundamentos de Derecho
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Decreto 19/2007, de 23 de enero, por el que se adoptan medidas para la promoción de la ...](./D19_2007_promocion_cultura_paz_mejora_convivencia_centros_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)

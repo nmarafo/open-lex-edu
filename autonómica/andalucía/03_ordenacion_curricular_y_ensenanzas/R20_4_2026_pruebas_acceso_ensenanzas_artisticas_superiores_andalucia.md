@@ -27,13 +27,17 @@ fundamentos_derecho:
 - norma_id: norm-and-l17-2007
 - norma_id: norm-and-d-54-2022
 - norma_id: norm-and-o-9-2-2022
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-2024-11613
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+relaciones: {}
+categoria: 03_ordenacion_curricular_y_ensenanzas
+fecha_promulgacion: '2026-04-28'
+comunidad_autonoma: Andalucía
 ---
+
 # Resolución de 20 de abril de 2026, de la Dirección General de Ordenación y Evaluación Educativa, por la que se convocan las pruebas de acceso a las Enseñanzas Artísticas Superiores en la Comunidad Autónoma de Andalucía para el curso 2026/2027, se determinan aspectos de organización de las mismas y se establece el calendario de actuaciones del procedimiento ordinario de acceso, admisión y matriculación en los centros docentes públicos.
 
 ## Preámbulo
@@ -2292,7 +2296,7 @@ enseñanzas artísticas superiores y enseñanzas elementales y profesionales de 
 las convocatorias, la matrícula y prueba de acceso en las enseñanzas artísticas superiores y demás trámites relacionados con los
 procedimientos de admisión en dichas enseñanzas; la licitud de dicho tratamiento se basa en el artículo 6.1.e) del RGPD que
 legitima para el cumplimiento de una misión realizada en interés público o en el ejercicio de poderes públicos conferidos al
-responsable del tratamiento; consecuencia de lo establecido en la [Ley orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación. 
+responsable del tratamiento; consecuencia de lo establecido en la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. 
 d) Puede usted ejercer sus derechos de acceso, rectificación, supresión, portabilidad de sus datos, y la limitación u oposición a su
 tratamiento y a no ser objeto de decisiones individuales automatizadas, como se explica en la siguiente dirección electrónica:
 https://juntadeandalucia.es/protecciondedatos, donde podrá encontrar el formulario recomendado para su ejercicio. 
@@ -2335,3 +2339,18 @@ Deberá declarar que son ciertos cuantos datos figuran en el presente documento,
 5
 5
 ANEXO IX
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**D164_2024 Estructura Organica Consejeria Desarrollo Educativo Andalucia**](../01_marco_normativo_general_y_organico/D164_2024_estructura_organica_consejeria_desarrollo_educativo_andalucia.md)
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [**D54_2022 Ordenacion Ensenanzas Artisticas Superiores Andalucia**](./D54_2022_ordenacion_ensenanzas_artisticas_superiores_andalucia.md)
+- [**O9_2_2022 Admision Pruebas Acceso Ensenanzas Artisticas Superiores Andalucia**](./O9_2_2022_admision_pruebas_acceso_ensenanzas_artisticas_superiores_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-2024-11613**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

@@ -30,7 +30,12 @@ fundamentos_derecho:
 - norma_id: norm-es-1995-8730
 - norma_id: norm-es-rdl-5-2015
 - norma_id: norm-es-lo-1-2004
+relaciones: {}
+categoria: 08_personal_docente
+fecha_promulgacion: '2026-06-17'
+comunidad_autonoma: Andalucía
 ---
+
 # Resolución de 10 de junio de 2026, de la Dirección General del Profesorado y Gestión de Recursos Humanos, por la que se efectúa convocatoria para la adjudicación de destinos provisionales en los Conservatorios Superiores de Música y Danza para el curso académico 2026/2027.
 
 ## Preámbulo
@@ -1142,3 +1147,18 @@ día siguiente al de su publicación, recurso contencioso-administrativo ante el
 jurisdiccional competente, conforme a lo establecido en los artículos 8.2.a), 14 y 46.1 de 
 la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-Administrativa.
 Sevilla, 10 de junio de 2026.- El Director General, Carlos Muñoz Morales.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía.](../01_marco_normativo_general_y_organico/L9_2007_administracion_junta_andalucia_laja.md)
+- [**O20_2_2020 Procedimiento Admision Alumnado Centros Docentes Andalucia**](../05_alumnado_y_servicios_escolares/O20_2_2020_procedimiento_admision_alumnado_centros_docentes_andalucia.md)
+- [Decreto 302/2010, de 1 de junio, por el que se ordena la función pública docente y se r...](./D302_2010_ordenacion_funcion_publica_docente_seleccion_provision_andalucia.md)
+- [**O10_6_2020 Provisión Puestos y Bolsas Trabajo Docentes Andalucía**](./O10_6_2020_bolsas_trabajo_profesorado_interino_andalucia.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-1995-8730**](../../../estatal/01_marco_normativo_general_y_organico/RD365_1995_aprueba_reglamento_situaciones_administrativas_funcionarios_civiles.md)
+- [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)

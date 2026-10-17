@@ -28,18 +28,18 @@ tags:
 - titulacion
 - madrid
 fundamentos_derecho:
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
+- norma_id: norm-es-lo-2-2006
 - norma_id: norm-mad-d248-2023
 - norma_id: norm-mad-d-52-2021
 - norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
 - norma_id: norm-mad-d65-2022
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-l-40-2015
-- norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-rd-217-2022
 - norma_id: norm-es-2010-12201
+relaciones: {}
 ---
 # Orden 3944/2024, de 8 de septiembre, de la Consejería de Educación, Ciencia y Universidades, por la que se regulan las pruebas libres para la obtención del título de Graduado en Educación Secundaria Obligatoria para personas mayores de dieciocho años en la Comunidad de Madrid
 
@@ -51,7 +51,7 @@ ORDEN 3944/2024, de 8 de septiembre, de la Consejería de Educación, Ciencia
 y Universidades, por la que se regulan las pruebas para la obtención del título
 de Graduado en Educación Secundaria Obligatoria destinadas a personas ma-
 yores de dieciocho años en la Comunidad de Madrid.
-El artículo 68.2 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, establece que
+El artículo 68.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece que
 corresponde a las administraciones educativas, en el ámbito de sus competencias, organizar pe-
 riódicamente pruebas para que las personas mayores de dieciocho años puedan obtener direc-
 tamente el título de Graduado en Educación Secundaria Obligatoria (en adelante, ESO). Ade-
@@ -152,7 +152,7 @@ de 11 de octubre, del Consejo de Gobierno, por el que se establece la estructura
 la Consejería de Educación, Ciencia y Universidades,
 DISPONGO:
 
-#### Artículo . Capítulo I
+Capítulo I
 
 Disposiciones generales
 
@@ -590,7 +590,7 @@ para la celebración de las pruebas.
 
 #### Artículo 19. Solicitud para la adaptación de las pruebas
 
-De conformidad con lo dispuesto en los artículos 68.2 y 74.5 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md),
+De conformidad con lo dispuesto en los artículos 68.2 y 74.5 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
 de 3 de mayo, de Educación, se adoptarán las medidas oportunas para adaptar las condicio-
 nes de realización de las pruebas para quienes acrediten debidamente alguna discapacidad
 o necesidad específica de apoyo educativo que les impida realizarlas de modo ordinario, se-
@@ -1067,3 +1067,21 @@ Madrid, a 8 de septiembre de 2024.
 El Consejero de Educación, Ciencia y Universidades,
 EMILIO VICIANA DURO
 (03/14.735/24)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D248_2023 Estructura Organica Consejeria Educacion Ciencia Universidades Madrid**](../01_marco_normativo_general_y_organico/D248_2023_estructura_organica_consejeria_educacion_ciencia_universidades_madrid.md)
+- [**D52_2021 Procedimiento Elaboracion Disposiciones Normativas en Madrid**](../01_marco_normativo_general_y_organico/D52_2021_procedimiento_elaboracion_disposiciones_normativas_madrid.md)
+- [**Ley De Gobierno Y Administracion De La Comunidad De Madrid**](../01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md)
+- [Decreto 65/2022, de 20 de julio, por el que se establece la ordenación y el currículo d...](./D65_2022_ordenacion_curriculo_educacion_secundaria_obligatoria_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

@@ -1,7 +1,8 @@
 ---
 id: norm-can-d-198-2025
 codigo_sintetizado: Decreto Ratio Alumnado Conciertos Canarias 2025
-titulo: Decreto 198/2025, de 23 de diciembre, por el que se regula la relación media de alumnado por unidad escolar para el concierto educativo en Canarias.
+titulo: Decreto 198/2025, de 23 de diciembre, por el que se regula la relación media
+  de alumnado por unidad escolar para el concierto educativo en Canarias.
 jurisdiccion: Canarias
 ambito: Autonómico
 organo_emisor: Consejería de Educación del Gobierno de Canarias
@@ -20,8 +21,17 @@ tags:
 - alumnado-aula
 anexos_extraidos_pdf: true
 ocr_procesado: true
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-2010-4518
+- norma_id: norm-es-2021-11382
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-es-rd-2377-1985
+- norma_id: norm-can-l-4-2023
+- norma_id: norm-can-lo-1-2018
 ---
-
 # Decreto 198/2025, de 23 de diciembre, por el que se regula la relación media de alumnado por unidad escolar para el concierto educativo en Canarias.
 
 ## Preámbulo
@@ -34,7 +44,7 @@ alumnado por unidad escolar en los centros privados concertados de la Comunidad
 Autónoma de Canarias.
 PREÁMBULO
 De conformidad con lo previsto en el artículo 133.3 del Estatuto de Autonomía 
-de Canarias, aprobado por Ley Orgánica 1/2018, de 5 de noviembre, corresponde a la 
+de Canarias, aprobado por [Ley Orgánica 1/2018](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md), de 5 de noviembre, corresponde a la 
 Comunidad Autónoma de Canarias la competencia de desarrollo legislativo y de ejecución, 
 en materia de enseñanza no universitaria, con relación a las enseñanzas obligatorias y no 
 obligatorias que conducen a la obtención de un título académico o profesional con validez 
@@ -45,12 +55,12 @@ educativos; h) La organización de los centros públicos y privados sostenidos c
 públicos o concertados, e i) El control de la gestión de los centros docentes públicos y de 
 los privados sostenidos con fondos públicos o concertados”.
 Esta competencia deberá ejercerse de conformidad con la normativa básica en la materia, 
-en concreto, la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación, 
+en concreto, la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, 
 que estableció un sistema de conciertos educativos dirigido a prestar gratuitamente, por 
 parte de centros privados, el servicio público y social de la educación en condiciones de 
 igualdad y respetando el derecho a la educación y a la libertad de enseñanza. Su Título IV 
 tiene por objeto la regulación de los centros concertados.
-El apartado 4 del artículo 116 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación 
+El apartado 4 del artículo 116 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación 
 (en adelante, LOE), establece que: “Corresponde a las Comunidades Autónomas dictar 
 las normas necesarias para el desarrollo del régimen de conciertos educativos, de acuerdo 
 con lo previsto en el presente artículo y en el marco de lo dispuesto en los artículos 108 y 
@@ -60,7 +70,7 @@ rendición de cuentas, planes de actuación y adopción de medidas en función d
 académicos obtenidos, y demás condiciones, con sujeción a las disposiciones reguladoras 
 del régimen de conciertos. En todo caso, las Administraciones educativas recogerán en sus 
 normativas específicas lo dispuesto en el apartado segundo de este artículo”.
-El Real Decreto 2377/1985, de 18 de diciembre, por el que se aprueba el Reglamento 
+El [Real Decreto 2377/1985](../../../estatal/02_gestion_y_administracion_centros/RD2377_1985_aprueba_reglamento_normas_basicas_conciertos_educativos.md), de 18 de diciembre, por el que se aprueba el Reglamento 
 de Normas Básicas sobre Conciertos Educativos, dispone en su Preámbulo que tiene por 
 objeto completar las previsiones legales en los aspectos técnico-jurídicos necesarios, sin 
 perjuicio de que su concreción, desarrollo y ejecución se realice por las Comunidades 
@@ -83,7 +93,7 @@ se tarde algo más en apreciarse los efectos de la expresada reducción poblacio
 En consecuencia, procede revisar y actualizar las cifras correspondientes a la relación 
 media alumnado/unidad escolar (en adelante, ratio), de los centros privados incluidos en 
 el concierto educativo, para adaptarlas al actual marco socioeducativo, así como para dar 
-cumplimento a lo establecido en el referido artículo 16 del citado Real Decreto 2377/1985, 
+cumplimento a lo establecido en el referido artículo 16 del citado [Real Decreto 2377/1985](../../../estatal/02_gestion_y_administracion_centros/RD2377_1985_aprueba_reglamento_normas_basicas_conciertos_educativos.md), 
 que establece como referencia a tener en cuenta por la Administración para determinar las 
 citadas ratios, la existente para los centros públicos de la comarca, municipio o, en su caso, 
 distrito en el que esté situado el centro.
@@ -103,11 +113,11 @@ aplicación las ratios recogidas en esta norma a los expedientes iniciados de of
 modificación del concierto por reducción de unidades del curso 2024/2025, pendientes de 
 resolución a su entrada en vigor.
 La presente norma reglamentaria se adecúa a los principios de buena regulación, 
-de acuerdo con lo previsto en el artículo 129.1 de la Ley 39/2015, de 1 de octubre, del 
+de acuerdo con lo previsto en el artículo 129.1 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del 
 Procedimiento Administrativo Común de las Administraciones Públicas, respondiendo a 
 los principios de necesidad y eficacia, proporcionalidad, seguridad jurídica, transparencia 
 y eficiencia. Al mismo tiempo, este Decreto se ajusta a lo regulado en los artículos 66.1 
-y 80.5 de la Ley 4/2023, de 23 de marzo, de la Presidencia y del Gobierno de Canarias, 
+y 80.5 de la [Ley 4/2023](../01_marco_normativo_general_y_organico/L4_2023_presidencia_gobierno_canarias.md), de 23 de marzo, de la Presidencia y del Gobierno de Canarias, 
 adecuándose a los principios de buena regulación.
 Así, el presente Decreto da respuesta a la realidad que se deja expuesta en los párrafos 
 que anteceden, relacionada con el descenso de la natalidad y la creciente cifra de cierres 
@@ -115,7 +125,7 @@ que anteceden, relacionada con el descenso de la natalidad y la creciente cifra 
 de diciembre de 202554030
 de unidades educativas concertadas; siendo asimismo el instrumento más adecuado para la 
 consecución de este objetivo, ya que se trata de una disposición normativa, cuya aprobación, 
-de acuerdo con la citada Ley 4/2023, de 23 de marzo, de la Presidencia y de Gobierno de 
+de acuerdo con la citada [Ley 4/2023](../01_marco_normativo_general_y_organico/L4_2023_presidencia_gobierno_canarias.md), de 23 de marzo, de la Presidencia y de Gobierno de 
 Canarias, corresponde al Gobierno, al no tratarse de una cuestión meramente organizativa 
 departamental ni existir habilitación legal expresa al titular del departamento competente. 
 En consecuencia, se ajusta a los principios de necesidad y eficacia.
@@ -124,8 +134,8 @@ imprescindible para atender el objetivo que pretende conseguir esta norma, y no 
 vía para su regulación que imponga menos obligaciones o restricciones de derechos a los 
 destinatarios. Por otro lado, cumple con el principio de eficiencia porque no impone cargas 
 administrativas innecesarias o accesorias.
-Este Decreto da cumplimiento a lo regulado en la Ley 1/2010, de 26 de febrero, Canaria 
-de Igualdad entre Mujeres y Hombres, y en la Ley 2/2021, de 7 de junio, de igualdad social 
+Este Decreto da cumplimiento a lo regulado en la [Ley 1/2010](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md), de 26 de febrero, Canaria 
+de Igualdad entre Mujeres y Hombres, y en la [Ley 2/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/L2_2021_igualdad_social_no_discriminacion_razon_identidad.md), de 7 de junio, de igualdad social 
 y no discriminación por razón de identidad de género, expresión de género y características 
 sexuales.
 Por último, da respuesta al principio de seguridad jurídica, pues se incardina en el 
@@ -533,3 +543,18 @@ Fernando Clavijo Batlle.
 EL CONSEJERO DE EDUCACIÓN, FORMACIÓN 
 PROFESIONAL, ACTIVIDAD FÍSICA Y DEPORTES, 
 Hipólito Alejandro Suárez Nuez.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-2010-4518**](../../../estatal/07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
+- [**BOE-A-2021-11382**](../../../estatal/07_convivencia_bienestar_y_protocolos/L2_2021_igualdad_social_no_discriminacion_razon_identidad.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**RD2377_1985 Reglamento de Conciertos Educativos**](../../../estatal/02_gestion_y_administracion_centros/RD2377_1985_aprueba_reglamento_normas_basicas_conciertos_educativos.md)
+- [**L4_2023 Ley del Gobierno de Canarias**](../01_marco_normativo_general_y_organico/L4_2023_presidencia_gobierno_canarias.md)
+- [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+

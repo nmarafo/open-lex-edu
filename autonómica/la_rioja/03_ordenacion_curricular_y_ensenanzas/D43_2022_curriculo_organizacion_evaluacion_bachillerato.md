@@ -24,18 +24,10 @@ tags:
 - currículo
 - LOMLOE
 - Bachillerato
-relaciones:
-  desarrolla:
-  - norma_id: norm-es-lo2-2006
-    titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-    descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos
-      de la etapa
+relaciones: {}
 fundamentos_derecho:
-- norma_id: norm-es-lo2-2006
-  titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-  descripcion: Marco orgánico estatal de las enseñanzas mínimas
+- norma_id: norm-es-lo-2-2006
 ---
-
 # Decreto 43/2022, de 21 de julio, por el que se establece el currículo de Bachillerato y se regulan determinados aspectos sobre su organización, evaluación, promoción y titulación en la Comunidad Autónoma de La Rioja
 
 Núm.140
@@ -1516,7 +1508,7 @@ h) Competencia en conciencia y expresión culturales.
 Estas competencias clave son la adaptación al sistema educativo español de las establecidas en la Recomendación del Consejo de
 la Unión Europea, de 22 de mayo de 2018, relativa a las competencias clave para el aprendizaje permanente. Esta adaptación
 responde a la necesidad de vincular dichas competencias a los retos y desafíos del siglo XXI, así como al contexto de la educación
-formal y, más concretamente, a los principios y fines del sistema educativo establecidos en la Ley Orgánica 2/2006, de 3 de
+formal y, más concretamente, a los principios y fines del sistema educativo establecidos en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de
 mayo, de Educación.
 Si bien la Recomendación se refiere al aprendizaje permanente, que debe producirse a lo largo de toda la vida, el Perfil de salida
 remite al momento preciso del final de la enseñanza básica. Del mismo modo, y dado que las competencias clave se adquieren
@@ -22567,3 +22559,11 @@ Tecnología e Ingeniería II
 Segunda Lengua extranjera I
 Segunda Lengua Extranjera II
 Este documento se ha almacenado en el repositorio de documentos electrónicos del Gobierno de La Rioja con código seguro de verificación BOR-A-20220722-I--111 Dirección de verificación: < http://www.larioja.org/verificacion > . El documento consta de un total de 387 pagina(s).
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+

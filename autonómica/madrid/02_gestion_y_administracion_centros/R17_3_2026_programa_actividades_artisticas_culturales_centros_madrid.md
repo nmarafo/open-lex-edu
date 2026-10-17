@@ -30,6 +30,7 @@ fundamentos_derecho:
 - norma_id: norm-mad-d-95-2025
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-3-2018
+relaciones: {}
 ---
 # Resolución de 17 de marzo de 2026, de la Dirección General de Enseñanzas Artísticas, por la que se convoca la prueba de acceso para formar parte del Programa Educativo “Coro de Niños y Jóvenes de la Comunidad de Madrid” del curso académico 2026-2027
 
@@ -142,3 +143,13 @@ Otra parte de la prueba consistirá en los siguientes ejercicios:
 - Un miembro del tribunal toca una melodía breve de 3 a 5 notas en el piano y el aspirante debe cantarla inmediatamente con la sílaba "la" o "cu". Las melodías presentarán diferentes variaciones rítmicas.
 - Un miembro del tribunal propone arpegios ascendentes y descendentes (ej. Do-Mi-Sol-Mi-Do) y el aspirante lo imita cantando.
 - Un miembro del tribunal toca un intervalo de dos notas al piano y el aspirante lo imita con su voz.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**D95/2025**](../03_ordenacion_curricular_y_ensenanzas/D95_2025_creacion_programa_educativo_actividades_artisticas_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+

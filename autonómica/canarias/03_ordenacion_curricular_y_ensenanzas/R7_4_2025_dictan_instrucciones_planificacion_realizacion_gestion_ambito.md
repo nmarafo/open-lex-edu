@@ -39,7 +39,6 @@ relaciones:
   - norma_id: norm-es-2010-12201
     disposiciones_destino:
     - D. Final cuarta
-  - norma_id: norm-es-c-1978
   modifica:
   - norma_id: norm-es-lo-2-2006
     articulos_destino:
@@ -69,34 +68,13 @@ relaciones:
     disposiciones_destino:
     - D. Final quinta
     - D. Final cuarta
-  - norma_id: norm-es-lo-3-2020
-    articulos_destino:
-    - Art. 38
-    - Art. 17
-    disposiciones_destino:
-    - D. Final quinta
-    - D. Final cuarta
-  - norma_id: norm-es-lo-2-2006
-    articulos_destino:
-    - Art. 37
-  - norma_id: norm-es-2021-20113
-    articulos_destino:
-    - Art. 37
-  - norma_id: norm-es-2010-12201
-    articulos_destino:
-    - Art. 37
-  - norma_id: norm-es-lo-2-2006
-  - norma_id: norm-es-2021-20113
-  - norma_id: norm-es-2010-12201
   - norma_id: norm-es-2001-7022
   cita:
   - norma_id: norm-can-d-84-2024
     articulos_destino:
     - Art. 8
-  - norma_id: norm-es-c-1978
   - norma_id: norm-es-2010-4130
   concordancia:
-  - norma_id: norm-es-c-1978
   - norma_id: norm-es-rd-243-2022
   fundamentado_en:
   - norma_id: norm-es-2016-3229
@@ -113,7 +91,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-can-d-84-2024
   - norma_id: norm-es-2001-7022
@@ -127,7 +104,6 @@ fuente_pdf_oficial: https://sede.gobiernodecanarias.org/boc/boc-a-2025-074-1452.
 fundamentos_derecho:
 - norma_id: norm-can-d-84-2024
 - norma_id: norm-can-d-30-2023
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2001-7022
 - norma_id: norm-es-2016-3229
@@ -154,9 +130,9 @@ a) A las pruebas de acceso a la universidad que se realicen a partir del curso a
 Cuarto.- Resulta igualmente de aplicación el [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril, por el que se establecen la ordenación y las enseñanzas mínimas del Bachillerato, así como el [Decreto 30/2023](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md), de 16 de marzo, por el que se establecen la ordenación y el currículo de la Educación Secundaria Obligatoria y del Bachillerato en la Comunidad Autónoma de Canarias.
 
 Quinto.- En lo que no se oponga a la normativa anteriormente citada, la Orden EDU/3242/2010, de 9 de diciembre, por la que se determina el contenido de la fase específica de la prueba de acceso a la universidad, que podrán realizar quienes estén en posesión de un título de técnico superior de formación profesional, de técnico superior de artes plásticas y diseño o de técnico deportivo superior y equivalentes.
-Sexto.- La Resolución n.º 10/2023, de 15 de marzo de 2023, de la extinta Viceconsejería de Educación, Universidades y Deportes, por la que se actualiza el registro de las actividades de tratamiento de datos personales gestionados por dicho Departamento, que registra la actividad de tratamiento de datos personales "Evaluación de Bachillerato para el acceso a la Universidad", cuya finalidad es el tratamiento de los datos referidos a la gestión de la prueba de la Evaluación de Bachillerato para el Acceso a la Universidad, finalidad necesaria para el cumplimiento de una obligación legal de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes. Por lo expuesto, tras el proceso de coordinación con las universidades canarias y otros centros directivos de esta Consejería de Educación, Formación Profesional, Actividad Física y Deportes, pertenecientes a la comisión organizadora de la Prueba para el Acceso a la Universidad ( COPAU), vista la propuesta de 4 de marzo de 2025, de la Dirección General de Ordenación de las Enseñanzas, Inclusión e Innovación, en el ejercicio de la facultad de dictar instrucciones y directrices atribuida por el artículo 4 l [Decreto.
+Sexto.- La Resolución n.º 10/2023, de 15 de marzo de 2023, de la extinta Viceconsejería de Educación, Universidades y Deportes, por la que se actualiza el registro de las actividades de tratamiento de datos personales gestionados por dicho Departamento, que registra la actividad de tratamiento de datos personales "Evaluación de Bachillerato para el acceso a la Universidad", cuya finalidad es el tratamiento de los datos referidos a la gestión de la prueba de la Evaluación de Bachillerato para el Acceso a la Universidad, finalidad necesaria para el cumplimiento de una obligación legal de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes. Por lo expuesto, tras el proceso de coordinación con las universidades canarias y otros centros directivos de esta Consejería de Educación, Formación Profesional, Actividad Física y Deportes, pertenecientes a la comisión organizadora de la Prueba para el Acceso a la Universidad ( COPAU), vista la propuesta de 4 de marzo de 2025, de la Dirección General de Ordenación de las Enseñanzas, Inclusión e Innovación, en el ejercicio de la facultad de dictar instrucciones y directrices atribuida por el artículo 4 l Decreto.
 
-212/1991](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md), de 11 de septiembre, de organización de los Departamentos de la Administración Autonómica de Canarias, el artículo 8.2.ñ) del Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, aprobado por el [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md), de 10 de junio, ante la necesidad de dirigir las actividades conducentes a la planificación, realización y gestión de la Prueba para el Acceso a la Universidad,
+212/1991, de 11 de septiembre, de organización de los Departamentos de la Administración Autonómica de Canarias, el artículo 8.2.ñ) del Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, aprobado por el [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md), de 10 de junio, ante la necesidad de dirigir las actividades conducentes a la planificación, realización y gestión de la Prueba para el Acceso a la Universidad,
 RESUELVO:
 Primero.- Aprobar las instrucciones relativas a la realización, en el ámbito de la Comunidad Autónoma de Canarias, de la Prueba para el Acceso a la Universidad (en adelante, PAU) aplicables al alumnado que haya cursado el Bachillerato, así como Ciclos Formativos de Grado Superior de Formación Profesional, de Enseñanzas Profesionales de Artes Plásticas y Diseño, y de Enseñanzas Deportivas.
 
@@ -441,11 +417,11 @@ i. En la vía de Música y Artes Escénicas: Análisis Musical II o Artes Escén
 
 3. Las calificaciones obtenidas por el alumnado en el apartado 2, de mejora de la nota de admisión, solamente serán tenidas en cuenta a efectos del cálculo de la nota de admisión a las titulaciones oficiales de grado, sin que en ningún caso modifique la nota obtenida en la fase general de la prueba de acceso. Si el estudiante desea mejorar la calificación de la fase general de la prueba de acceso deberá presentarse íntegramente a la misma.
 
-4. El alumnado que haya obtenido el título de Bachiller de acuerdo con lo establecido en el artículo 23 l [Real.
+4. El alumnado que haya obtenido el título de Bachiller de acuerdo con lo establecido en el artículo 23 l Real.
 
-Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril, podrá sustituir la materia obligatoria de modalidad por la materia que no hubiera escogido previamente al optar entre Historia de España e Historia de la Filosofía.
+Decreto 243/2022, de 5 de abril, podrá sustituir la materia obligatoria de modalidad por la materia que no hubiera escogido previamente al optar entre Historia de España e Historia de la Filosofía.
 
-5. El alumnado procedente del sistema establecido por la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la mejora de la calidad educativa, que escoja para la prueba la modalidad de Artes podrá examinarse de la materia de Fundamentos Artísticos regulada en el [Decreto 30/2023](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md), de 16 de marzo. Asimismo, se ha de tener en cuenta que, en caso de alarma sanitaria, las subcomisiones podrán ajustar la opcionalidad en una reunión de coordinación. Decimoctava.- Calificación de la prueba de acceso y cálculo de la calificación de acceso a la universidad, validez de las calificaciones obtenidas.
+5. El alumnado procedente del sistema establecido por la Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa, que escoja para la prueba la modalidad de Artes podrá examinarse de la materia de Fundamentos Artísticos regulada en el [Decreto 30/2023](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md), de 16 de marzo. Asimismo, se ha de tener en cuenta que, en caso de alarma sanitaria, las subcomisiones podrán ajustar la opcionalidad en una reunión de coordinación. Decimoctava.- Calificación de la prueba de acceso y cálculo de la calificación de acceso a la universidad, validez de las calificaciones obtenidas.
 
 1. Alumnado procedente de Bachillerato.
 
@@ -480,7 +456,7 @@ primero del apartado decimoséptimo):
 • Historia de España o Historia de la Filosofía a elección del alumnado.
 • Lengua Extranjera II, el alumnado indicará en su solicitud la lengua extranjera de la que se examinará pudiendo escoger entre alemán, francés, inglés o italiano.
 • La materia específica obligatoria de segundo curso de bachillerato de la modalidad y, en su caso, vía cursada. En este caso puede mejorar la nota media de la fase general y por tanto su nota de acceso a la universidad (punto primero del apartado decimoctavo de esta Resolución) y además, independientemente de haber mejorado dicha calificación o no, en las materias en las que haya mejorado su calificación, esta nueva calificación será la de referencia para la aplicación de las ponderaciones y cálculo de la nota de admisión. Asimismo, el alumnado que haya realizado la prueba de acceso a la universidad en convocatorias anteriores, podrá presentarse a la fase de opción de la prueba de acceso para mejorar su nota de admisión siguiendo las instrucciones del punto segundo del apartado decimoséptimo de esta Resolución, o bien presentarse tanto a la fase general como a la de opción. Vigesimoprimera.- Acceso a la universidad del alumnado procedente de ordenaciones educativas anteriores. Podrán acceder a las enseñanzas universitarias oficiales de Grado superando la prueba de acceso quienes estén en posesión de cualquiera de los títulos o certificados, correspondientes a planes de estudios de ordenaciones educativas anteriores, que se indican a continuación:
-• Título de Bachiller correspondiente a la ordenación del sistema educativo regulada por la [Ley Orgánica 1/1990](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md), de 3 de octubre, de Ordenación General del Sistema Educativo.
+• Título de Bachiller correspondiente a la ordenación del sistema educativo regulada por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo.
 • Certificado acreditativo de haber superado el Curso de Orientación Universitaria.
 • Certificado acreditativo de haber superado el Curso Preuniversitario.
 • Cualquier otro título que el Ministerio de Educación, Formación Profesional y Deportes declare equivalente, a efectos académicos, al título de Bachiller regulado por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
@@ -489,53 +465,48 @@ primero del apartado decimoséptimo):
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
-- **Fundamentado en**: [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2010-4130**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md)
-- **Fundamentado en**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **Decreto BOC 212/1991**
+- **Fundamentado en**: **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **BOE-A-2001-7022**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2010-4130**
+- **Fundamentado en**: **BOE-A-2016-3229**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
-- [**BOE-A-2010-4130**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md)
-- [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
-- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
-- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **LO2_2006 Ley Organica de Educacion**
+- **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **BOE-A-2001-7022**
+- **BOE-A-2010-4130**
+- **BOE-A-2016-3229**
+- **BOE-A-2021-20113**
+- **RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**
+- **BOE-A-2010-12201**
+- **Decreto BOC 212/1991**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (D. Final cuarta)
-- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (D. Final cuarta)
-- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (D. Final cuarta)
-- **Desarrolla**: `norm-es-c-1978`
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 38, Art. 17, D. Final quinta, D. Final cuarta)
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 38, Art. 17, D. Final quinta, D. Final cuarta)
-- **Modifica**: [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md) (Art. 38, Art. 17, D. Final quinta, D. Final cuarta)
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 38, Art. 17, D. Final quinta, D. Final cuarta)
-- **Modifica**: `norm-es-lo-3-2020` (Art. 38, Art. 17, D. Final quinta, D. Final cuarta)
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 37)
-- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 37)
-- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 37)
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Desarrolla**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
 - **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Modifica**: [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Cita**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Cita**: [**BOE-A-2010-4130**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md)
+- **Concordancia**: [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
 - **Fundamentado en**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
 - **Fundamentado en**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
 - **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
@@ -547,8 +518,25 @@ primero del apartado decimoséptimo):
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **En concordancia con**: `norm-es-c-1978`
-- **En concordancia con**: [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
-- **Cita a**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 8)
-- **Cita a**: `norm-es-c-1978`
-- **Cita a**: [**BOE-A-2010-4130**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Articulos**: [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- **Articulos**: [**BOE-A-2010-4130**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md)
+- **Articulos**: [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- **Articulos**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
+- **Articulos**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**Decreto BOC 212/1991**](../01_marco_normativo_general_y_organico/D212_1991_organizacion_departamentos_administracion_autonomica_canarias.md)
+
+### Fundamentos de Derecho
+- [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- [**D30_2023 Ordenacion y Curriculo de ESO y Bachillerato en Canarias**](./D30_2023_establece_ordenacion_curriculo_educacion_secundaria_obligatoria_bachillerato_canarias.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2001-7022**](../../../estatal/02_gestion_y_administracion_centros/LO1_1990_regula_regimen_equivalencias_estudios_basicos_medios.md)
+- [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-4130**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD102_2010_regula_ordenacion_ensenanzas_acogidas_acuerdo_entre.md)
+- [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+

@@ -25,13 +25,16 @@ clasificacion:
 fundamentos_derecho:
 - norma_id: norm-and-d-164-2024
 - norma_id: norm-and-o-18-9-2025
-- norma_id: norm-can-res-boc-2024-230-25
-- norma_id: norm-can-res-134
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-3-2022
 - norma_id: norm-es-rd-659-2023
+relaciones: {}
+categoria: 03_ordenacion_curricular_y_ensenanzas
+fecha_promulgacion: '2026-04-07'
+comunidad_autonoma: Andalucía
 ---
-# Resolución de 29 de marzo de 2026, de la Dirección General de Formación Profesional y Educación Permanente, por la que se modifican los anexos VIII, IX, X, XI, XII, XIII, XIV, XV, XVII, XVIII, XIX, XX y XXII de la [Orden de 18 de septiembre de 2025](./O18_9_2025_evaluacion_certificacion_titulacion_grados_d_e_fp_andalucia.md), por la que se regula la evaluación, certificación, acreditación y titulación académica del alumnado que cursa enseñanzas de los grados D y E del Sistema de Formación Profesional en la Comunidad Autónoma de Andalucía.
+
+# Resolución de 29 de marzo de 2026, de la Dirección General de Formación Profesional y Educación Permanente, por la que se modifican los anexos VIII, IX, X, XI, XII, XIII, XIV, XV, XVII, XVIII, XIX, XX y XXII de la Orden de 18 de septiembre de 2025, por la que se regula la evaluación, certificación, acreditación y titulación académica del alumnado que cursa enseñanzas de los grados D y E del Sistema de Formación Profesional en la Comunidad Autónoma de Andalucía.
 
 ## Preámbulo
 
@@ -1074,8 +1077,8 @@ CERTIFICA:
 Que D./D.ª ………………………………………………………………….………….., con DNI/NIE/Pasaporte 
 ………………….………. matriculado/a en este centro, ha superado el Grado D o E en 
 ……………………………………………………., regulado por el Real Decreto ………………………..…..…… 
-y la Orden ……………...……………..….. , de conformidad con lo establecido en la [Ley Orgánica 3/2022](../../canarias/08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md), de 
-31 de marzo, de Ordenación e Integración de la Formación Profesional, y el [Real Decreto 659/2023](../../canarias/03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 
+y la Orden ……………...……………..….. , de conformidad con lo establecido en la [Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 
+31 de marzo, de Ordenación e Integración de la Formación Profesional, y el [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 
 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, y ha obtenido las 
 siguientes calificaciones finales:
 CÓDIGO DEL 
@@ -1086,7 +1089,7 @@ NOTA FINAL GRADO D / E
 Nota: La presente certificación académica de asistencia con aprovechamiento se emite en sustitución del: 
 (marcar lo que proceda)
 □Título de Técnico o de Técnico Superior para aquellas personas admitidas a grados D en oferta modu-
-lar en las circunstancias recogidas en el artículo 31.4 del [Real Decreto 659/2023](../../canarias/03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md), de 18 de julio.
+lar en las circunstancias recogidas en el artículo 31.4 del [Real Decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio.
 □Título de Especialista o de Máster de Formación Profesional para aquellas personas admitidas a cur-
 sos de especialización en las circunstancias recogidas en los artículos 120.3.c) y 121.2 c) del Real De-
 creto 659/2023, de 18 de julio.
@@ -1573,3 +1576,14 @@ interponer recurso de alzada ante la persona titular de la Delegación Territori
 materia de educación, de conformidad con lo dispuesto en los artículos 121 y 122 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de 
 octubre, del Procedimiento Administrativo Común de las Administraciones Públicas. La resolución de dicho 
 recurso de alzada pondrá fin a la vía administrativa.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**D164_2024 Estructura Organica Consejeria Desarrollo Educativo Andalucia**](../01_marco_normativo_general_y_organico/D164_2024_estructura_organica_consejeria_desarrollo_educativo_andalucia.md)
+- [**O18_9_2025 Evaluacion Certificacion y Titulacion Grados D y E FP Andalucia**](./O18_9_2025_evaluacion_certificacion_titulacion_grados_d_e_fp_andalucia.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)

@@ -27,19 +27,21 @@ fundamentos_derecho:
 - norma_id: norm-and-l6-2006-gobierno-comunidad-autonoma-andalucia
 - norma_id: norm-and-d-21-2020
 - norma_id: norm-and-o-20-2-2020
-- norma_id: norm-can-l-13-2003
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-can-l-16-2003
-- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-1985-5392
 - norma_id: norm-es-lo-8-1985
 - norma_id: norm-es-2016-3229
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
 - norma_id: norm-es-2021-11382
+relaciones: {}
+categoria: 05_alumnado_y_servicios_escolares
+fecha_promulgacion: '2021-02-05'
+comunidad_autonoma: Andalucía
 ---
-# Decreto-[ley 2/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/L2_2021_igualdad_social_no_discriminacion_razon_identidad.md), de 2 de febrero, por el que se modifican, con carácter urgente, la normativa de admisión del alumnado en los centros docentes públicos y privados concertados de la Comunidad Autónoma de Andalucía y otras disposiciones normativas, y se regulan los estudios con finalidad de diagnóstico precoz o de detección de casos de infección activa (cribados) dentro de la Comunidad Autónoma de Andalucía.
+
+# Decreto-ley 2/2021, de 2 de febrero, por el que se modifican, con carácter urgente, la normativa de admisión del alumnado en los centros docentes públicos y privados concertados de la Comunidad Autónoma de Andalucía y otras disposiciones normativas, y se regulan los estudios con finalidad de diagnóstico precoz o de detección de casos de infección activa (cribados) dentro de la Comunidad Autónoma de Andalucía.
 
 ## Preámbulo
 
@@ -83,8 +85,8 @@ establece en su artículo 9.20.b) que los municipios andaluces asistirán a la C
 competente en materia de educación en la aplicación de los criterios de admisión del 
 alumnado en los centros docentes sostenidos con fondos públicos.
 La normativa básica que ha venido regulando la admisión del alumnado en los centros 
-docentes públicos y privados concertados es la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de 
-Educación, la cual fue modificada por la [Ley Orgánica 8/2013](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md), de 9 de diciembre, para la 
+docentes públicos y privados concertados es la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de 
+Educación, la cual fue modificada por la Ley Orgánica 8/2013, de 9 de diciembre, para la 
 Mejora de la Calidad Educativa.
 En este contexto normativo se aprobó el [Decreto 21/2020](./D21_2020_criterios_admision_alumnado_centros_docentes_andalucia.md), de 17 de febrero, por el 
 que se regulan los criterios y el procedimiento de admisión del alumnado en los centros 
@@ -108,7 +110,7 @@ como prioritario y casi el 98% en alguno de los centros docentes solicitados.
 II
 La normativa básica que regula los procedimientos de admisión del alumnado en los 
 centros docentes públicos y privados concertados ha sido modificada por la Ley Orgánica 
-3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo. 
+3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo. 
 Dicha ley orgánica que, de acuerdo con lo dispuesto en su disposición final sexta, ha 
 entrado en vigor el pasado día 19 de enero de 2021, dispone en su disposición final quinta 
 que las modificaciones relativas a la admisión del alumnado se aplicarán a la entrada en 
@@ -122,11 +124,11 @@ acometer las modificaciones precisas que permitan adaptar la normativa andaluza 
 requerimientos recogidos en la mencionada norma básica.
 La regulación que se introduce en este decreto-ley no afecta a los derechos de la 
 ciudadanía establecidos en la Constitución Española y en el Estatuto de Autonomía para 
-Andalucía, toda vez que los mismos están garantizados por la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), 
+Andalucía, toda vez que los mismos están garantizados por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), 
 de 3 de mayo, el [Decreto 21/2020](./D21_2020_criterios_admision_alumnado_centros_docentes_andalucia.md), de 17 de febrero, y la [Orden de 20 de febrero de 2020](./O20_2_2020_procedimiento_admision_alumnado_centros_docentes_andalucia.md), 
 limitándose la presente norma a adaptar la regulación autonómica sobre la admisión 
 del alumnado a las modificaciones introducidas por la Ley Orgánica 3/2020, de 29 de 
-diciembre, en preceptos básicos de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, así como a 
+diciembre, en preceptos básicos de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, así como a 
 establecer ciertos aspectos organizativos derivados de dichas modificaciones y a concretar 
 alguna cuestión que la experiencia obtenida en el procedimiento de escolarización del 
 curso 2020/21 puso de manifiesto que no estaba suficientemente aclarada.
@@ -175,7 +177,7 @@ medidas de control individual y colectivo.
 El Real Decreto-ley 21/2020, de 9 de junio, de medidas urgentes de prevención, 
 contención y coordinación para hacer frente a la crisis sanitaria ocasionada por el 
 COVID-19, en su artículo 5, dispone que con arreglo a lo previsto por el artículo 65 de la 
-[Ley 16/2003](../../canarias/07_convivencia_bienestar_y_protocolos/L16_2003_prevencion_proteccion_integral_mujeres_contra_violencia.md), de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud, se 
+Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud, se 
 procederá a la adopción de planes y estrategias de actuación para afrontar emergencias 
 sanitarias, mediante actuaciones coordinadas en salud pública, atendiendo a los distintos 
 niveles de riesgo de exposición y de transmisión comunitaria de la enfermedad COVID-19 
@@ -548,7 +550,7 @@ de Andalucía, en relación con la Ley 3/2016, de 9 de junio, que, a pesar del t
 transcurrido, no han tenido reflejo en una modificación normativa hasta la fecha. Se trata, 
 en concreto, de los reseñados como C), I), segundo párrafo, y K).
 En el compromiso reseñado en la letra C), se acuerda la modificación del artículo 3 
-de la [Ley 13/2003](../../canarias/01_marco_normativo_general_y_organico/L13_2003_educacion_formacion_permanente_personas_adultas_canarias.md), de 17 de diciembre, de Defensa y Protección de los Consumidores y 
+de la Ley 13/2003, de 17 de diciembre, de Defensa y Protección de los Consumidores y 
 Usuarios de Andalucía, para adaptarlo al concepto de consumidor contemplado en el Real 
 Decreto Legislativo 1/2007, de 16 de noviembre, de carácter básico. En el compromiso 
 reseñado en la letra I), segundo párrafo, se acuerda que la Junta de Andalucía promoverá 
@@ -776,7 +778,7 @@ D I S P O N G O
 Admisión del alumnado en los centros docentes públicos y privados concertados
 de la Comunidad Autónoma de Andalucía
 
-### Artículo 1. Modificación del [Decreto 21/2020](./D21_2020_criterios_admision_alumnado_centros_docentes_andalucia.md), de 17 de febrero, por el que se regulan los
+### Artículo 1. Modificación del Decreto 21/2020, de 17 de febrero, por el que se regulan los
 
 criterios y el procedimiento de admisión del alumnado en los centros docentes públicos y 
 privados concertados para cursar las enseñanzas de segundo ciclo de educación infantil, 
@@ -804,7 +806,7 @@ imponer a las familias la obligación de hacer aportaciones a fundaciones o asoc
 ni establecer servicios obligatorios, asociados a las enseñanzas, que requieran aportación 
 económica, por parte de las familias del alumnado. En el marco de lo dispuesto en el 
 
-### artículo 51 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación,
+### artículo 51 de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación,
 
 quedan excluidas de esta categoría las actividades extraescolares y los servicios escolares 
 que, en todo caso, tendrán carácter voluntario. Las actividades complementarias que se 
@@ -814,10 +816,10 @@ de forma que no supongan discriminación por motivos económicos.
 supondrá respetar su Plan de Centro y, en su caso, su carácter propio, sin perjuicio de 
 los derechos reconocidos al alumnado y a sus familias en las leyes y lo recogido en el 
 apartado 3 de este artículo.
-11. De acuerdo con el artículo 74.1 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, la 
+11. De acuerdo con el artículo 74.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, la 
 escolarización del alumnado con necesidades educativas especiales, a que se refiere el 
 
-### artículo 73 de dicha Ley Orgánica y el artículo 113.2 de la [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de diciembre,
+### artículo 73 de dicha Ley Orgánica y el artículo 113.2 de la Ley 17/2007, de 10 de diciembre,
 
 de Educación de Andalucía, en los centros docentes específicos de educación especial 
 y en los centros docentes de educación secundaria, cursando la enseñanza básica en 
@@ -951,7 +953,7 @@ supongan una necesidad específica de apoyo educativo.»
 Trece. Los apartados 1 y 2 del artículo 33 quedan redactados de la siguiente forma:
 «1. Con objeto de garantizar las condiciones más favorables para la escolarización 
 del alumnado con necesidades educativas especiales a que se refiere el artículo 73 de 
-la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, y el artículo 113.2 de la [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de 
+la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, y el artículo 113.2 de la [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de 
 diciembre, la admisión de este alumnado se llevará a cabo, en función de la identificación 
 y valoración de sus necesidades que realice el personal con la debida cualificación, en 
 centros docentes ordinarios o, preceptivamente informados y oídos los representantes 
@@ -970,12 +972,12 @@ titularidad del centro privado concertado, previo informe del Consejo Escolar, r
 la admisión de este alumnado junto con la de los demás alumnos o alumnas cuando 
 dispongan de recursos para su escolarización.»
 Catorce. El apartado 1 del artículo 34 queda redactado de la siguiente forma:
-«1. De conformidad con lo establecido en el artículo 127.e) de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), 
+«1. De conformidad con lo establecido en el artículo 127.e) de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), 
 de 3 de mayo, el Consejo Escolar de los centros docentes públicos decidirá sobre la 
 admisión del alumnado en los términos recogidos en el presente Decreto y en su normativa 
 de desarrollo.»
 Quince. El artículo 35 queda redactado de la siguiente forma:
-«De conformidad con lo dispuesto en el artículo 132.i) de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 
+«De conformidad con lo dispuesto en el artículo 132.i) de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 
 3 de mayo, corresponde a la persona que ejerza la dirección del centro docente público, 
 en relación con la admisión del alumnado, ejecutar los acuerdos que adopte el Consejo 
 Escolar, en el ámbito de sus competencias, con sujeción a lo establecido en el presente 
@@ -1039,10 +1041,10 @@ específicas de admisión de alumnos en las etapas postobligatorias”, 86.1 y 8
 “Igualdad en la aplicación de las normas de admisión”, 87.2, 87.3 y 87.4 del “Equilibrio 
 en la admisión de alumnos”, 88.1 de las “Garantías de gratuidad”, 109.1 y 109.2 de la 
 “Programación de la red de centros”, 115.2 del “Carácter propio de los centros docentes 
-privados” y en la disposición adicional vigesimoprimera de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 
+privados” y en la disposición adicional vigesimoprimera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 
 de mayo, de Educación.»
 
-### Artículo 2. Modificación de la [Orden de 20 de febrero de 2020](./O20_2_2020_procedimiento_admision_alumnado_centros_docentes_andalucia.md), por la que se desarrolla
+### Artículo 2. Modificación de la Orden de 20 de febrero de 2020, por la que se desarrolla
 
 el procedimiento de admisión del alumnado en los centros docentes públicos y privados 
 concertados para cursar las enseñanzas de segundo ciclo de educación infantil, educación 
@@ -1051,7 +1053,7 @@ La [Orden de 20 de febrero de 2020](./O20_2_2020_procedimiento_admision_alumnado
 Uno. El párrafo f) del apartado 1 del artículo 5 queda redactada de la siguiente 
 forma:
 «f) Los recursos autorizados para la atención del alumnado con necesidades 
-educativas especiales a que se refiere el artículo 73 de la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de 
+educativas especiales a que se refiere el artículo 73 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de 
 mayo, y el artículo 113.2 de la [Ley 17/2007](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md), de 10 de diciembre.»
 Dos. Se añade un nuevo artículo 15 bis que queda redactado de la siguiente forma:
 «Artículo 15 bis. Acreditación de nacimiento de parto múltiple.
@@ -1240,7 +1242,7 @@ período desde el 1 de agosto al 31 de diciembre de 2020 de al menos un 20% de l
 de ingresos por ventas del mismo período de referencia, en los tres años anteriores al 
 2020, o al año anterior si se trata de una empresa con menos de tres años de actividad.»
 
-### Disposición final segunda. Modificación de la [Ley 13/2003](../../canarias/01_marco_normativo_general_y_organico/L13_2003_educacion_formacion_permanente_personas_adultas_canarias.md), de 17 de diciembre, de
+### Disposición final segunda. Modificación de la Ley 13/2003, de 17 de diciembre, de
 
 Defensa y Protección de los Consumidores y Usuarios de Andalucía.
 Se modifica el apartado a) del artículo 3 queda redactado del siguiente modo:
@@ -1268,7 +1270,7 @@ consumidoras y usuarias en la contratación de préstamos y créditos hipotecari
 vivienda, queda modificada como sigue:
 Uno. La letra a) del artículo 4 queda redactada del siguiente modo:
 «a) Persona consumidora y usuaria: toda persona física, jurídica y entidad sin 
-personalidad jurídica, en los términos del artículo 3 de la [Ley 13/2003](../../canarias/01_marco_normativo_general_y_organico/L13_2003_educacion_formacion_permanente_personas_adultas_canarias.md), de 17 de diciembre, 
+personalidad jurídica, en los términos del artículo 3 de la Ley 13/2003, de 17 de diciembre, 
 que contrate o se proponga contratar un préstamo hipotecario sobre una vivienda, 
 considerando como tal cualquier inmueble de uso residencial.»
 Dos. El apartado 5 del artículo 15 queda redactado del siguiente modo:
@@ -1280,7 +1282,7 @@ modo:
 «2. Las personas prestatarias y garantes que tengan la condición de consumidoras 
 y usuarias tienen derecho a ser informadas, conforme al artículo 17.1 del texto refundido 
 de la Ley General para la Defensa de los Consumidores y Usuarios y otras Leyes 
-complementarias, y al artículo 17.1 de la [Ley 13/2003](../../canarias/01_marco_normativo_general_y_organico/L13_2003_educacion_formacion_permanente_personas_adultas_canarias.md), de 17 de diciembre, de toda 
+complementarias, y al artículo 17.1 de la Ley 13/2003, de 17 de diciembre, de toda 
 transmisión, cesión, ejecución de garantía, emisión de participaciones hipotecarias o 
 certificados de transmisión de hipoteca, y cualquier otro acto o negocio jurídico, voluntario 
 o no, susceptible de alterar total o parcialmente la titularidad del contrato de préstamo 
@@ -1334,7 +1336,7 @@ de duración se sujetarán al mismo.
 vigencia a las de las propias disposiciones reglamentarias que se modifican.
 4. Las previsiones contenidas en el Capítulo II del presente decreto-ley mantendrán 
 su vigencia hasta la finalización de la crisis sanitaria ocasionada por el COVID-19.
-5. La modificación que se efectúa en el presente decreto-ley de la [Ley 13/2003](../../canarias/01_marco_normativo_general_y_organico/L13_2003_educacion_formacion_permanente_personas_adultas_canarias.md), 
+5. La modificación que se efectúa en el presente decreto-ley de la Ley 13/2003, 
 de 17 de diciembre, de Defensa y Protección de los Consumidores y Usuarios de Andalucía 
 por la disposición final segunda y de la Ley 3/2016, de 9 de junio, para la protección de 
 los derechos de las personas consumidoras y usuarias en la contratación de préstamos 
@@ -1347,3 +1349,21 @@ ELÍAS BENDODO BENASAYAG
 Consejero de la Presidencia,
 Administración Pública e Interior
 00185685
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [**D21_2020 Criterios Admision Alumnado Centros Andalucia**](./D21_2020_criterios_admision_alumnado_centros_docentes_andalucia.md)
+- [**O20_2_2020 Procedimiento Admision Alumnado Centros Docentes Andalucia**](./O20_2_2020_procedimiento_admision_alumnado_centros_docentes_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-1985-5392**](../../../estatal/02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**BOE-A-2016-3229**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO462_2016_ecd_regula_procedimiento_incorporacion_alumnado_curso.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**BOE-A-2021-11382**](../../../estatal/07_convivencia_bienestar_y_protocolos/L2_2021_igualdad_social_no_discriminacion_razon_identidad.md)

@@ -1,7 +1,10 @@
 ---
 id: norm-bal-r24-5-2023
-codigo_sintetizado: R24_05_2023 Coordinacio de benestar i proteccio de l'alumnat a les Illes Balears
-titulo: Resolució de 24 de maig de 2023, del conseller d'Educació i Formació Professional, per la qual s'estableix la figura del coordinador o coordinadora de benestar i protecció de l'alumnat en els centres educatius sostinguts amb fons públics de les Illes Balears
+codigo_sintetizado: R24_05_2023 Coordinacio de benestar i proteccio de l'alumnat a
+  les Illes Balears
+titulo: Resolució de 24 de maig de 2023, del conseller d'Educació i Formació Professional,
+  per la qual s'estableix la figura del coordinador o coordinadora de benestar i protecció
+  de l'alumnat en els centres educatius sostinguts amb fons públics de les Illes Balears
 jurisdiccion: Baleares
 ambito: Autonómico
 organo_emisor: Conselleria d'Educació i Formació Professional
@@ -29,8 +32,8 @@ relaciones:
   - norma_id: norm-es-lo-8-2021
   fundamentado_en:
   - norma_id: norm-bal-l1-2022
+fundamentos_derecho: []
 ---
-
 # Resolució de 24 de maig de 2023, del conseller d'Educació i Formació Professional, per la qual s'estableix la figura del coordinador o coordinadora de benestar i protecció de l'alumnat en els centres educatius sostinguts amb fons públics de les Illes Balears
 
 ## Preàmbul
@@ -77,3 +80,12 @@ Totes les dades i actuacions derivades de la coordinació de benestar estaran so
 ## Disposició final única. Vigència
 
 Aquesta resolució entrarà en vigor el mateix dia de la seva publicació en el Butlletí Oficial de les Illes Balears (BOIB).
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- **Fundamentado en**: [**L 1/2022**](../01_marco_normativo_general_y_organico/L1_2022_educacion_illes_balears.md)
+

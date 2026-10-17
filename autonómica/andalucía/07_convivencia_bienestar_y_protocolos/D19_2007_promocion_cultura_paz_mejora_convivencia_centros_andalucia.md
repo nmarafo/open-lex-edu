@@ -25,23 +25,6 @@ tags:
 - centros_docentes
 - andalucia
 relaciones:
-  cita:
-  - norma_id: norm-and-d-19-2007
-  - norma_id: norm-and-d-19-2007
-    articulos_destino:
-    - Art. 19
-  - norma_id: norm-and-d-54-1989
-    titulo_origen: Título VI
-    capitulo_origen: Capítulo II. Organización.
-    articulos_origen:
-    - D. Adicional sexta. Dietas y gastos de desplaza-.
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título VI
-    capitulo_origen: Capítulo II. Organización.
-    articulos_origen:
-    - D. Adicional octava. Constitución del Observato-.
-    disposiciones_destino:
-    - D. Adicional octava
   modifica:
   - norma_id: norm-es-lo-2-2006
     articulos_destino:
@@ -58,11 +41,6 @@ relaciones:
     - Art. 27
     - Art. 81
     - Art. 149
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 27
-    - Art. 81
-    - Art. 149
   - norma_id: norm-and-d-85-1999
     titulo_origen: Título VI
     capitulo_origen: Capítulo II. Organización.
@@ -70,68 +48,7 @@ relaciones:
     - D. Final primera. Modificación del Decreto.
     articulos_destino:
     - Art. 1
-  - norma_id: norm-es-lo-2-2006
-    titulo_origen: Título VI
-    capitulo_origen: Capítulo II. Organización.
-    articulos_origen:
-    - D. Final primera. Modificación del Decreto.
-    articulos_destino:
-    - Art. 1
-    - Art. 2
-    - Art. 6
-    - Art. 8
-    - Art. 13
-    - Art. 18
-    - Art. 21
-    - Art. 26
-  - norma_id: norm-es-2021-20113
-    titulo_origen: Título VI
-    capitulo_origen: Capítulo II. Organización.
-    articulos_origen:
-    - D. Final primera. Modificación del Decreto.
-    articulos_destino:
-    - Art. 1
-    - Art. 2
-    - Art. 6
-    - Art. 8
-    - Art. 13
-    - Art. 18
-    - Art. 21
-    - Art. 26
-  - norma_id: norm-es-2010-12201
-    titulo_origen: Título VI
-    capitulo_origen: Capítulo II. Organización.
-    articulos_origen:
-    - D. Final primera. Modificación del Decreto.
-    articulos_destino:
-    - Art. 1
-    - Art. 2
-    - Art. 6
-    - Art. 8
-    - Art. 13
-    - Art. 18
-    - Art. 21
-    - Art. 26
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título VI
-    capitulo_origen: Capítulo II. Organización.
-    articulos_origen:
-    - D. Final primera. Modificación del Decreto.
-    articulos_destino:
-    - Art. 1
-    - Art. 2
-    - Art. 6
-    - Art. 8
-    - Art. 13
-    - Art. 18
-    - Art. 21
-    - Art. 26
   fundamentado_en:
-  - norma_id: norm-and-l9-1999
-    articulos_origen:
-    - Art. 1
-    articulos_destino:
-    - Art. 21
   - norma_id: norm-es-lo-2-2006
     titulo_origen: Título III
     capitulo_origen: Capítulo IV. Procedimiento para la imposición de las correcciones
@@ -178,11 +95,15 @@ fundamentos_derecho:
 - norma_id: norm-and-d137-2002-apoyo-familias-andaluzas-servicios-educativos
 - norma_id: norm-and-l9-1999-solidaridad-en-la-educacion-andalucia
 - norma_id: norm-and-d-85-1999
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-2010-12201
+categoria: 07_convivencia_bienestar_y_protocolos
+fecha_promulgacion: '2007-02-02'
+comunidad_autonoma: Andalucía
+fuente_pdf_oficial: http://www.juntadeandalucia.es/boja/2007/25/2
 ---
+
 # Decreto 19/2007, de 23 de enero, por el que se adoptan medidas para la promoción de la Cultura de Paz y la Mejora de la Convivencia en los Centros Educativos sostenidos con fondos públicos.
 
 ## Preámbulo
@@ -236,7 +157,7 @@ bre, de fomento de la educación y la cultura de paz, ha esta-
 blecido una serie de medidas destinadas al ámbito educativo 
 y de la investigación, con el objeto de establecer la cultura de 
 paz y no-violencia en nuestra sociedad.
-Asimismo, la [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de 
+Asimismo, la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de 
 Educación, en los párrafos c), k) y l) de su artículo 1 establece 
 como principios del sistema educativo la transmisión y puesta 
 en práctica de valores que favorezcan la libertad personal, la 
@@ -1877,7 +1798,7 @@ Sevilla, 2 de febrero 2007
 BOJA núm. 25 
 Página núm. 23
 concertados, en relación con las enseñanzas reguladas en la 
-[Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación.»
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.»
 Dos. Se modifica el apartado 2 del artículo 2, que queda 
 redactado de la siguiente manera:
 «2. El ejercicio de los derechos y el cumplimiento de los 
@@ -1987,3 +1908,31 @@ En dicha Orden se reconoce, a favor de los niños y niñas
 que ingresen en los citados centros el derecho a la reserva 
 de plaza para cursos posteriores, mediante la presentación de 
 la solicitud conforme al modelo establecido en el Anexo 1 de
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Modifica**: [**D85_1999 Derechos y Deberes Alumnado Andalucía**](./D85_1999_derechos_deberes_alumnado_andalucia.md)
+- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Fundamentado en**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Fundamentado en**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- **Fundamentado en**: [**LO1_1996 Proteccion Juridica del Menor**](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+- **Fundamentado en**: [Ley 17/2007, de 10 de diciembre, de Educación de Andalucía (LEA)](../01_marco_normativo_general_y_organico/L17_2007_educacion_andalucia_lea.md)
+- **Deroga**: [**D85_1999 Derechos y Deberes Alumnado Andalucía**](./D85_1999_derechos_deberes_alumnado_andalucia.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+
+### Fundamentos de Derecho
+- [Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía.](../01_marco_normativo_general_y_organico/L6_2006_gobierno_comunidad_autonoma_andalucia.md)
+- [DECRETO 137/2002, de 30 de abril, de apoyo a las familias andaluzas.](../05_alumnado_y_servicios_escolares/D137_2002_apoyo_familias_andaluzas_servicios_educativos.md)
+- [LEY 9/1999, de 18 de noviembre, de Solidaridad en la Educación.](../06_atencion_diversidad_y_orientacion/L9_1999_solidaridad_en_la_educacion_andalucia.md)
+- [**D85_1999 Derechos y Deberes Alumnado Andalucía**](./D85_1999_derechos_deberes_alumnado_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

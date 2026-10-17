@@ -1,7 +1,9 @@
 ---
 id: norm-can-d-83-2010
 codigo_sintetizado: Decreto Puestos Docentes Singulares Canarias 2010
-titulo: Decreto 83/2010, de 15 de julio, por el que se regulan los puestos de trabajo docentes de carácter singular que prestan servicios en centros del profesorado, equipos de orientación educativa y psicopedagógicos y programas y proyectos educativos.
+titulo: Decreto 83/2010, de 15 de julio, por el que se regulan los puestos de trabajo
+  docentes de carácter singular que prestan servicios en centros del profesorado,
+  equipos de orientación educativa y psicopedagógicos y programas y proyectos educativos.
 jurisdiccion: Canarias
 ambito: Autonómico
 organo_emisor: Consejería de Educación del Gobierno de Canarias
@@ -22,8 +24,12 @@ tags:
 - personal-docente
 anexos_extraidos_pdf: true
 ocr_procesado: true
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-rd-1364-2010
+- norma_id: norm-can-l-13-2003
 ---
-
 # Decreto 83/2010, de 15 de julio, por el que se regulan los puestos de trabajo docentes de carácter singular que prestan servicios en centros del profesorado, equipos de orientación educativa y psicopedagógicos y programas y proyectos educativos.
 
 ## Preámbulo
@@ -36,7 +42,7 @@ de la Comunidad Autónoma de Canarias y su sistema de provisión (BOC 142, de
 21.7.2010)
 La realidad educativa actual tanto a nivel europeo como español y en el ámbito de 
 nuestra Comunidad Autónoma de Canarias, ha sufrido profundas modificaciones y cam-
-bios en los últimos años. La Ley Orgánica 2/2006, de 3 de mayo, de Educación, recoge 
+bios en los últimos años. La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, recoge 
 entre sus principios la aspiración de que todos los ciudadanos de ambos sexos alcancen 
 el máximo desarrollo de sus capacidades individuales y sociales, intelectuales, emocio-
 nales y culturales para lo que necesitan recibir una educación de calidad adaptada a 
@@ -57,7 +63,7 @@ flexible. Asimismo, el tratamiento educativo de determinados alumnos y alumnas p
 sus condiciones personales o sociales requiere la adopción de medidas singulares, de 
 apoyos y servicios específicos, y precisa del desarrollo de programas de intervención 
 educativa en centros o zonas geográficas, tal y como se desprende del Título II de la 
-mencionada Ley Orgánica 2/2006, de 3 de mayo.
+mencionada [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 La normativa general vigente sobre puestos de carácter singular se encuentra en el 
 Real Decreto 895/1989, de 14 de julio, por el que se regula la provisión de puestos de 
 trabajo en Centros Públicos de Preescolar, Educación General Básica y Educación Es-
@@ -75,9 +81,9 @@ mas docentes cuyos puestos de trabajo se consideran de carácter singular y se r
 su sistema de provisión, determinando que la Consejería competente en materia de 
 educación hará pública la relación de los puestos de trabajo docentes de carácter sin -
 gular, y declarando que los puestos de trabajo docentes a los que se refiere el artículo 1 
- (1) Derogado. Véase Real Decreto 1364/2010, de 29 de octubre , por el que se regula el concurso de 
+ (1) Derogado. Véase [Real Decreto 1364/2010](../../../estatal/08_personal_docente/RD1364_2010_regula_concurso_traslados_ambito_estatal_entre.md), de 29 de octubre , por el que se regula el concurso de 
 traslados de ámbito estatal entre personal funcionario de los cuerpos docentes contemplados en la 
-Ley Orgánica 2/2006, de 3 de mayo, de Educación y otros procedimientos de provisión de plazas a 
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación y otros procedimientos de provisión de plazas a 
 cubrir por los mismos (BOE 263, de 30.10.2010).
  (2) Derogado. Véase nota anterior.
 
@@ -86,7 +92,7 @@ Decreto 83/2010 PERSONAL DOCENTE
 de dicho Decreto, serán provistos por concurso de méritos entre funcionarios de carrera 
 de los cuerpos docentes no universitarios que presten servicios en la Comu nidad Autó-
 noma de Canarias.
-La Ley 13/2003, de 4 de abril , de Educación y Formación Permanente de Personas 
+La [Ley 13/2003](../01_marco_normativo_general_y_organico/L13_2003_educacion_formacion_permanente_personas_adultas_canarias.md), de 4 de abril , de Educación y Formación Permanente de Personas 
 Adultas de Canarias, dispone en su artículo 22, que la Administración pública establece-
 rá los requisitos necesarios para acceder a las plazas de Educación de Personas Adul-
 tas y que, en los concursos que se convoquen para la provisión de puestos de trabajo, 
@@ -132,9 +138,9 @@ tes que acrediten, además, las exigencias establecidas para los mismos.
 tal, que será objeto de publicación en el Boletín Oficial de Canarias, determinará los 
 tipos de puestos de trabajo docentes declarados de carácter singular y los requisitos y 
 condiciones que correspondan a cada uno de ellos.
- (3) Derogado. Véase Real Decreto 1364/2010, de 29 de octubre , por el que se regula el concurso de 
+ (3) Derogado. Véase [Real Decreto 1364/2010](../../../estatal/08_personal_docente/RD1364_2010_regula_concurso_traslados_ambito_estatal_entre.md), de 29 de octubre , por el que se regula el concurso de 
 traslados de ámbito estatal entre personal funcionario de los cuerpos docentes contemplados en la 
-Ley Orgánica 2/2006, de 3 de mayo, de Educación y otros procedimientos de provisión de plazas a 
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación y otros procedimientos de provisión de plazas a 
 cubrir por los mismos (BOE 263, de 30.10.2010).
 
  PUESTOS DOCENTES DE CARÁCTER SINGULAR: SISTEMA DE PROVISIÓN Decreto 83/2010
@@ -191,3 +197,13 @@ presente Decreto.
 Disposición Final Segunda. Entrada en vigor.
 El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín 
 Oficial de Canarias.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**RD1364_2010 Regulacion del Concurso de Traslados Docente**](../../../estatal/08_personal_docente/RD1364_2010_regula_concurso_traslados_ambito_estatal_entre.md)
+- [**L13_2003 Educacion de Personas Adultas de Canarias**](../01_marco_normativo_general_y_organico/L13_2003_educacion_formacion_permanente_personas_adultas_canarias.md)
+

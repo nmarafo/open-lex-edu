@@ -35,105 +35,6 @@ relaciones:
     - Art. 20
     - Art. 27
     - Art. 47
-  - norma_id: norm-es-lo-8-1985
-    articulos_origen:
-    - Art. 9
-    articulos_destino:
-    - Art. 9
-  - norma_id: norm-es-lo-8-1985
-    articulos_origen:
-    - Art. 10
-    articulos_destino:
-    - Art. 10
-    - Art. 48
-  - norma_id: norm-es-lo-8-1985
-    articulos_origen:
-    - Art. 14
-    titulo_destino: Título IV
-  - norma_id: norm-es-lo-8-1985
-    capitulo_origen: Capítulo PRIMERO
-    articulos_origen:
-    - Art. 20
-    articulos_destino:
-    - Art. 48
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo PRIMERO
-    articulos_origen:
-    - Art. 26
-    articulos_destino:
-    - Art. 26
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo II. Centros de nueva creación artículo 28 Los centros
-      privados de nueva creación que vayan a impartir enseñanzas comprendidas en la
-      educación básica y deseen acogerse al régimen de conciertos lo solicitarán al
-      iniciarse el procedimiento de autorización administrativa. De no solicitarlo
-      en tal momento, no podrán acogerse a dicho régimen hasta que hayan transcurrido
-      cinco años desde la fecha de su autorización, tal y como establece la disposición
-      adicional quinta de la ley orgánica reguladora del Derecho a la Educación.
-    articulos_origen:
-    - Art. 29
-    articulos_destino:
-    - Art. 29
-  - norma_id: norm-es-lo-8-1985
-    capitulo_origen: Capítulo II. Centros de nueva creación artículo 28 Los centros
-      privados de nueva creación que vayan a impartir enseñanzas comprendidas en la
-      educación básica y deseen acogerse al régimen de conciertos lo solicitarán al
-      iniciarse el procedimiento de autorización administrativa. De no solicitarlo
-      en tal momento, no podrán acogerse a dicho régimen hasta que hayan transcurrido
-      cinco años desde la fecha de su autorización, tal y como establece la disposición
-      adicional quinta de la ley orgánica reguladora del Derecho a la Educación.
-    articulos_origen:
-    - Art. 51
-    articulos_destino:
-    - Art. 51
-    - Art. 62
-  - norma_id: norm-es-lo-8-1985
-    capitulo_origen: Capítulo II. Centros de nueva creación artículo 28 Los centros
-      privados de nueva creación que vayan a impartir enseñanzas comprendidas en la
-      educación básica y deseen acogerse al régimen de conciertos lo solicitarán al
-      iniciarse el procedimiento de autorización administrativa. De no solicitarlo
-      en tal momento, no podrán acogerse a dicho régimen hasta que hayan transcurrido
-      cinco años desde la fecha de su autorización, tal y como establece la disposición
-      adicional quinta de la ley orgánica reguladora del Derecho a la Educación.
-    articulos_origen:
-    - Art. 54
-    articulos_destino:
-    - Art. 54
-    - Art. 63
-  - norma_id: norm-es-lo-8-1985
-    capitulo_origen: Capítulo II. Centros de nueva creación artículo 28 Los centros
-      privados de nueva creación que vayan a impartir enseñanzas comprendidas en la
-      educación básica y deseen acogerse al régimen de conciertos lo solicitarán al
-      iniciarse el procedimiento de autorización administrativa. De no solicitarlo
-      en tal momento, no podrán acogerse a dicho régimen hasta que hayan transcurrido
-      cinco años desde la fecha de su autorización, tal y como establece la disposición
-      adicional quinta de la ley orgánica reguladora del Derecho a la Educación.
-    articulos_origen:
-    - Art. 60
-    articulos_destino:
-    - Art. 14
-  - norma_id: norm-es-lo-8-1985
-    capitulo_origen: Capítulo II. Centros de nueva creación artículo 28 Los centros
-      privados de nueva creación que vayan a impartir enseñanzas comprendidas en la
-      educación básica y deseen acogerse al régimen de conciertos lo solicitarán al
-      iniciarse el procedimiento de autorización administrativa. De no solicitarlo
-      en tal momento, no podrán acogerse a dicho régimen hasta que hayan transcurrido
-      cinco años desde la fecha de su autorización, tal y como establece la disposición
-      adicional quinta de la ley orgánica reguladora del Derecho a la Educación.
-    articulos_origen:
-    - Art. 60
-    articulos_destino:
-    - Art. 25
-  - norma_id: norm-es-lo-8-1985
-    capitulo_origen: Capítulo II. Centros de nueva creación artículo 28 Los centros
-      privados de nueva creación que vayan a impartir enseñanzas comprendidas en la
-      educación básica y deseen acogerse al régimen de conciertos lo solicitarán al
-      iniciarse el procedimiento de autorización administrativa. De no solicitarlo
-      en tal momento, no podrán acogerse a dicho régimen hasta que hayan transcurrido
-      cinco años desde la fecha de su autorización, tal y como establece la disposición
-      adicional quinta de la ley orgánica reguladora del Derecho a la Educación.
-    articulos_origen:
-    - Art. 60
   fundamentado_en:
   - norma_id: norm-es-lo-8-1985
     articulos_origen:
@@ -141,49 +42,11 @@ relaciones:
     articulos_destino:
     - Art. 8
     - Art. 61
-  - norma_id: norm-es-lo-8-1985
-    capitulo_origen: Capítulo PRIMERO
-    articulos_origen:
-    - Art. 26
-    articulos_destino:
-    - Art. 60
-  - norma_id: norm-es-c-1978
-    capitulo_origen: Capítulo PRIMERO
-    articulos_origen:
-    - Art. 26
-    articulos_destino:
-    - Art. 60
-  - norma_id: norm-es-lo-8-1985
-    capitulo_origen: Capítulo II. Centros de nueva creación artículo 28 Los centros
-      privados de nueva creación que vayan a impartir enseñanzas comprendidas en la
-      educación básica y deseen acogerse al régimen de conciertos lo solicitarán al
-      iniciarse el procedimiento de autorización administrativa. De no solicitarlo
-      en tal momento, no podrán acogerse a dicho régimen hasta que hayan transcurrido
-      cinco años desde la fecha de su autorización, tal y como establece la disposición
-      adicional quinta de la ley orgánica reguladora del Derecho a la Educación.
-    articulos_origen:
-    - Art. 60
-    articulos_destino:
-    - Art. 60
-  - norma_id: norm-es-lo-8-1985
-    capitulo_origen: Capítulo II. Centros de nueva creación artículo 28 Los centros
-      privados de nueva creación que vayan a impartir enseñanzas comprendidas en la
-      educación básica y deseen acogerse al régimen de conciertos lo solicitarán al
-      iniciarse el procedimiento de autorización administrativa. De no solicitarlo
-      en tal momento, no podrán acogerse a dicho régimen hasta que hayan transcurrido
-      cinco años desde la fecha de su autorización, tal y como establece la disposición
-      adicional quinta de la ley orgánica reguladora del Derecho a la Educación.
-    articulos_origen:
-    - Art. 60
-    articulos_destino:
-    - Art. 10
   - norma_id: norm-es-ce-1978
   desarrolla:
   - norma_id: norm-es-lo-8-1985
   fundamentos_derecho:
   - norma_id: norm-es-lo-8-1985
-  articulos:
-  - norma_id: '27'
 fundamentos_derecho:
 - norma_id: norm-es-lo-8-1985
 ---
@@ -191,7 +54,7 @@ fundamentos_derecho:
 
 ## Preámbulo
 
-La [Ley orgánica 8/1985](LO8_1985_reguladora_derecho_educacion.md) de 3 de julio, reguladora del Derecho a la Educación, establece en su artículo 20.1 que una programación adecuada de los puestos escolares gratuitos garantizará tanto la efectividad del derecho a la educación como la posibilidad de escoger centro docente. Por otra parte, el artículo 27.3 establece que la programación específica de puestos escolares en los niveles obligatorios y gratuitos deberá tener en cuenta en todo caso la oferta existente de centros públicos y concertados. Finalmente, el artículo 47.1 señala que para el sostenimiento de centros privados con fondos públicos se establecerá un régimen de conciertos al que podrán acogerse todos aquellos que, en orden al servicio público de la educación en los términos previstos por esta ley, impartan la educación básica y reúnan los requisitos previstos en el título IV de la ley orgánica.
+La [Ley orgánica 8/1985](./LO8_1985_reguladora_derecho_educacion.md) de 3 de julio, reguladora del Derecho a la Educación, establece en su artículo 20.1 que una programación adecuada de los puestos escolares gratuitos garantizará tanto la efectividad del derecho a la educación como la posibilidad de escoger centro docente. Por otra parte, el artículo 27.3 establece que la programación específica de puestos escolares en los niveles obligatorios y gratuitos deberá tener en cuenta en todo caso la oferta existente de centros públicos y concertados. Finalmente, el artículo 47.1 señala que para el sostenimiento de centros privados con fondos públicos se establecerá un régimen de conciertos al que podrán acogerse todos aquellos que, en orden al servicio público de la educación en los términos previstos por esta ley, impartan la educación básica y reúnan los requisitos previstos en el título IV de la ley orgánica.
 
 La referida ley orgánica hace, pues, del concierto educativo el instrumento jurídico preciso para aquellos centros privados que desean impartir la educación básica en régimen de gratuidad, satisfaciéndose así en los niveles obligatorios y gratuitos, el derecho a la educación, así como a escoger, sin discriminación alguna, centro docente distinto de los creados por los poderes públicos al mismo tiempo que se garantiza la participación de alumnos, padres y profesores en el control y gestión de dichos centros, de acuerdo con lo dispuesto en el artículo 26.2 de la expresada ley.
 
@@ -235,15 +98,15 @@ disposición adicional primera, punto uno, de la ley orgánica reguladora del De
 
 #### Artículo 7. Lo dispuesto en este reglamento será de aplicación en todo el territorio español. Las Administraciones educativas competentes dictarán las disposiciones necesarias para su ejecución.
 
-#### Artículo 8. La cuestiones litigiosas derivadas de la aplicación del régimen de conciertos, sin perjuicio de lo dispuesto en el artículo 61 de la [ley orgánica 8/1985](./LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, serán resueltas por el órgano competente para la aprobación de los conciertos educativos, cuyos actos pondrán fin a la vía administrativa. Contra dichos actos podrá interponerse recurso contencioso-administrativo, de acuerdo con la ley reguladora de dicha jurisdicción, sin perjuicio de los recursos que procedan en virtud de la ley 62/1978, de 26 de diciembre, de Protección Jurisdiccional de los Derechos Fundamentales.
+#### Artículo 8. La cuestiones litigiosas derivadas de la aplicación del régimen de conciertos, sin perjuicio de lo dispuesto en el artículo 61 de la ley orgánica 8/1985, de 3 de julio, serán resueltas por el órgano competente para la aprobación de los conciertos educativos, cuyos actos pondrán fin a la vía administrativa. Contra dichos actos podrá interponerse recurso contencioso-administrativo, de acuerdo con la ley reguladora de dicha jurisdicción, sin perjuicio de los recursos que procedan en virtud de la ley 62/1978, de 26 de diciembre, de Protección Jurisdiccional de los Derechos Fundamentales.
 
 **TITULO II**
 
 **Contenido de los conciertos educativos**
 
-#### Artículo 9. Los conciertos educativos tienen por objeto garantizar la impartición de la educación básica obligatoria y gratuita en centros privados mediante la asignación de fondos públicos destinados a este fin por la Administración, en orden a la prestación del servicio público de la educación en los términos previstos en la [ley orgánica 8/1985](./LO8_1985_reguladora_derecho_educacion.md), de 3 de julio.
+#### Artículo 9. Los conciertos educativos tienen por objeto garantizar la impartición de la educación básica obligatoria y gratuita en centros privados mediante la asignación de fondos públicos destinados a este fin por la Administración, en orden a la prestación del servicio público de la educación en los términos previstos en la ley orgánica 8/1985, de 3 de julio.
 
-#### Artículo 10. En el concierto educativo constarán los derechos y obligaciones de ambas partes, con sujeción a lo establecido en este reglamento y demás disposiciones reguladoras del régimen de conciertos, de acuerdo con lo dispuesto en el artículo 48.1 de la [ley orgánica 8/1985](./LO8_1985_reguladora_derecho_educacion.md), de 3 de julio.
+#### Artículo 10. En el concierto educativo constarán los derechos y obligaciones de ambas partes, con sujeción a lo establecido en este reglamento y demás disposiciones reguladoras del régimen de conciertos, de acuerdo con lo dispuesto en el artículo 48.1 de la ley orgánica 8/1985, de 3 de julio.
 
 #### Artículo 11. El concierto educativo obliga a la Administración a asignar fondos públicos para el sostenimiento de los centros concertados, así como el reconocimiento de los beneficios a que se refiere el artículo 50 de la ley orgánica reguladora del Derecho a la Educación.
 
@@ -437,7 +300,7 @@ h) Aquellas otras causas que se establezcan en el concierto.
 
 El titular podrá solicitar la resolución del concierto si estimare que la Administración ha incurrido en causa de extinción del mismo, de acuerdo con lo dispuesto en la letra c) del artículo 47 de este reglamento. En el supuesto de que la Administración denegare la resolución de concierto, el titular podrá interponer contra dicho acto el recurso de reposición previo a la vía contencioso-administrativa.
 
-#### Artículo 51. La rescisión del concierto educativo sólo tendrá lugar cuando se produzca, un incumplimiento grave del mismo, de acuerdo con lo dispuesto en el artículo 62.2 de la [ley orgánica 8/1985](./LO8_1985_reguladora_derecho_educacion.md), de 3 de julio.
+#### Artículo 51. La rescisión del concierto educativo sólo tendrá lugar cuando se produzca, un incumplimiento grave del mismo, de acuerdo con lo dispuesto en el artículo 62.2 de la ley orgánica 8/1985, de 3 de julio.
 
 #### Artículo 52. A efectos de la determinación de posible incumplimiento por parte del titular, la Administración educativa competente, de oficio o a instancia del consejo escolar del centro, constituirá la comisión de conciliación a que se refiere el artículo 61 de la citada ley orgánica.
 
@@ -447,7 +310,7 @@ El titular podrá solicitar la resolución del concierto si estimare que la Admi
 
 3. La instrucción del expediente se realizará de acuerdo con las normas contenidas en el capítulo II, título VI, de la ley de Procedimiento Administrativo.
 
-#### Artículo 54. Si como consecuencia del expediente administrativo a que se refiere el artículo anterior, resultase que el titular del centro ha incumplido gravemente el concierto, la Administración procederá a su rescisión, con efectos, en su caso, desde el siguiente curso académico y adoptará las medidas necesarias de escolarización a que se refiere el artículo 63.1 de la [ley orgánica 8/1985](./LO8_1985_reguladora_derecho_educacion.md), de 3 de julio.
+#### Artículo 54. Si como consecuencia del expediente administrativo a que se refiere el artículo anterior, resultase que el titular del centro ha incumplido gravemente el concierto, la Administración procederá a su rescisión, con efectos, en su caso, desde el siguiente curso académico y adoptará las medidas necesarias de escolarización a que se refiere el artículo 63.1 de la ley orgánica 8/1985, de 3 de julio.
 
 #### Artículo 55. 1. Si del referido expediente administrativo se dedujere que el incumplimiento no fuera grave, la Administración apercibirá al titular del centro para que en el plazo que en cada caso se determine, que no podrá ser inferior a un mes, subsane las causas de dicho incumplimiento. La no subsanación dará lugar a nuevo apercibimiento que, de no ser atendido en el plazo de otro mes, originará la no renovación del concierto.
 
@@ -565,37 +428,27 @@ JOSE MARIA MARAVALL HERRERO
 
 ### Relaciones Directas
 
-- **Desarrolla**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md)
-- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **Fundamento de**: [**Resolucion BOC 20**](../../autonómica/canarias/02_gestion_y_administracion_centros/R28_7_2010_modifica_modelo_ha_ajustarse_certificacion_acuerdo.md)
-- **Fundamento de**: [**Resolucion BOC 21**](../../autonómica/canarias/02_gestion_y_administracion_centros/R28_7_2022_modifica_parcialmente_resolucion_aprueba_publica_normas.md)
+- **Desarrolla**: **LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**
+- **Fundamentado en**: **CE_1978 Constitucion Espanola**
+- **Fundamento de**: **Resolucion BOC 20**
+- **Fundamento de**: **Resolucion BOC 21**
 
 ### Fundamentos de Derecho
 
-- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md)
-- [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**
+- **CE_1978 Constitucion Espanola**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md)
-- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md) (Art. 8, Art. 61) desde *(Art. 8)*
-- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md) (Art. 60) desde *(Capítulo PRIMERO, Art. 26)*
-- **Fundamentado en**: `norm-es-c-1978` (Art. 60) desde *(Capítulo PRIMERO, Art. 26)*
-- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md) (Art. 60) desde *(Capítulo II. Centros de nueva creación artículo 28 Los centros privados de nueva creación que vayan a impartir enseñanzas comprendidas en la educación básica y deseen acogerse al régimen de conciertos lo solicitarán al iniciarse el procedimiento de autorización administrativa. De no solicitarlo en tal momento, no podrán acogerse a dicho régimen hasta que hayan transcurrido cinco años desde la fecha de su autorización, tal y como establece la disposición adicional quinta de la ley orgánica reguladora del Derecho a la Educación., Art. 60)*
-- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md) (Art. 10) desde *(Capítulo II. Centros de nueva creación artículo 28 Los centros privados de nueva creación que vayan a impartir enseñanzas comprendidas en la educación básica y deseen acogerse al régimen de conciertos lo solicitarán al iniciarse el procedimiento de autorización administrativa. De no solicitarlo en tal momento, no podrán acogerse a dicho régimen hasta que hayan transcurrido cinco años desde la fecha de su autorización, tal y como establece la disposición adicional quinta de la ley orgánica reguladora del Derecho a la Educación., Art. 60)*
+### Relaciones Directas
+- **Cita**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md)
+- **Fundamentado en**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md)
 - **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md) (Título IV, Art. 20, Art. 27, Art. 47)
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md) (Art. 9) desde *(Art. 9)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md) (Art. 10, Art. 48) desde *(Art. 10)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md) (Título IV) desde *(Art. 14)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md) (Art. 48) desde *(Capítulo PRIMERO, Art. 20)*
-- **Cita a**: `norm-es-c-1978` (Art. 26) desde *(Capítulo PRIMERO, Art. 26)*
-- **Cita a**: `norm-es-c-1978` (Art. 29) desde *(Capítulo II. Centros de nueva creación artículo 28 Los centros privados de nueva creación que vayan a impartir enseñanzas comprendidas en la educación básica y deseen acogerse al régimen de conciertos lo solicitarán al iniciarse el procedimiento de autorización administrativa. De no solicitarlo en tal momento, no podrán acogerse a dicho régimen hasta que hayan transcurrido cinco años desde la fecha de su autorización, tal y como establece la disposición adicional quinta de la ley orgánica reguladora del Derecho a la Educación., Art. 29)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md) (Art. 51, Art. 62) desde *(Capítulo II. Centros de nueva creación artículo 28 Los centros privados de nueva creación que vayan a impartir enseñanzas comprendidas en la educación básica y deseen acogerse al régimen de conciertos lo solicitarán al iniciarse el procedimiento de autorización administrativa. De no solicitarlo en tal momento, no podrán acogerse a dicho régimen hasta que hayan transcurrido cinco años desde la fecha de su autorización, tal y como establece la disposición adicional quinta de la ley orgánica reguladora del Derecho a la Educación., Art. 51)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md) (Art. 54, Art. 63) desde *(Capítulo II. Centros de nueva creación artículo 28 Los centros privados de nueva creación que vayan a impartir enseñanzas comprendidas en la educación básica y deseen acogerse al régimen de conciertos lo solicitarán al iniciarse el procedimiento de autorización administrativa. De no solicitarlo en tal momento, no podrán acogerse a dicho régimen hasta que hayan transcurrido cinco años desde la fecha de su autorización, tal y como establece la disposición adicional quinta de la ley orgánica reguladora del Derecho a la Educación., Art. 54)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md) (Art. 14) desde *(Capítulo II. Centros de nueva creación artículo 28 Los centros privados de nueva creación que vayan a impartir enseñanzas comprendidas en la educación básica y deseen acogerse al régimen de conciertos lo solicitarán al iniciarse el procedimiento de autorización administrativa. De no solicitarlo en tal momento, no podrán acogerse a dicho régimen hasta que hayan transcurrido cinco años desde la fecha de su autorización, tal y como establece la disposición adicional quinta de la ley orgánica reguladora del Derecho a la Educación., Art. 60)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md) (Art. 25) desde *(Capítulo II. Centros de nueva creación artículo 28 Los centros privados de nueva creación que vayan a impartir enseñanzas comprendidas en la educación básica y deseen acogerse al régimen de conciertos lo solicitarán al iniciarse el procedimiento de autorización administrativa. De no solicitarlo en tal momento, no podrán acogerse a dicho régimen hasta que hayan transcurrido cinco años desde la fecha de su autorización, tal y como establece la disposición adicional quinta de la ley orgánica reguladora del Derecho a la Educación., Art. 60)*
-- **Cita a**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md) desde *(Capítulo II. Centros de nueva creación artículo 28 Los centros privados de nueva creación que vayan a impartir enseñanzas comprendidas en la educación básica y deseen acogerse al régimen de conciertos lo solicitarán al iniciarse el procedimiento de autorización administrativa. De no solicitarlo en tal momento, no podrán acogerse a dicho régimen hasta que hayan transcurrido cinco años desde la fecha de su autorización, tal y como establece la disposición adicional quinta de la ley orgánica reguladora del Derecho a la Educación., Art. 60)*
+- **Desarrolla**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md)
+- **Fundamentos derecho**: [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md)
+
+### Fundamentos de Derecho
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](./LO8_1985_reguladora_derecho_educacion.md)
+

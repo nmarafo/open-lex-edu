@@ -25,8 +25,10 @@ tags:
 relaciones:
   fundamentado_en:
   - norma_id: norm-clm-l-7-2010
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-clm-l-7-2010
 ---
-
 ## Preámbulo
 
 [Bloque 1: #pr]
@@ -39,9 +41,9 @@ La Constitución Española de 1978, en su artículo 27, apartado 1, consagra la 
 
 El Estatuto de Autonomía de Castilla-La Mancha, aprobado por Ley Orgánica 9/1982, de 10 de agosto, en su artículo 37.1, establece que corresponde a la Comunidad Autónoma la competencia de desarrollo legislativo y ejecutivo de la enseñanza en toda su extensión, niveles y grados, modalidades y especialidades, de acuerdo con lo dispuesto en el artículo 27 de la Constitución.
 
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación, establece en su artículo 104, apartado 1, que las administraciones educativas velarán para que el profesorado reciba el trato, la consideración y el respeto acordes con la importancia social de su tarea que tiene encomendada por la sociedad. En su punto 2 de ese mismo artículo, se establece que las administraciones educativas prestarán una atención prioritaria a la mejora de las condiciones en que el profesorado realiza su trabajo y al estímulo de una creciente consideración y reconocimiento social de la función docente.
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece en su artículo 104, apartado 1, que las administraciones educativas velarán para que el profesorado reciba el trato, la consideración y el respeto acordes con la importancia social de su tarea que tiene encomendada por la sociedad. En su punto 2 de ese mismo artículo, se establece que las administraciones educativas prestarán una atención prioritaria a la mejora de las condiciones en que el profesorado realiza su trabajo y al estímulo de una creciente consideración y reconocimiento social de la función docente.
 
-La Ley 7/2010, de 20 de julio, de Educación de Castilla-La Mancha, en su artículo 5, f) estable el reconocimiento social y de su autoridad y la exigencia profesional del profesorado, fomentando su formación y evaluación. En el artículo 11, sobre los deberes del alumnado, señala entre ellos, la colaboración con el profesorado, respetando su autoridad. En el artículo 16, funciones del profesorado y apoyo a la profesionalidad, establece en su punto 3 que el Consejo de Gobierno regulará los supuestos, las condiciones y el alcance de la autoridad del profesorado en el ejercicio de sus funciones.
+La [Ley 7/2010](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md), de 20 de julio, de Educación de Castilla-La Mancha, en su artículo 5, f) estable el reconocimiento social y de su autoridad y la exigencia profesional del profesorado, fomentando su formación y evaluación. En el artículo 11, sobre los deberes del alumnado, señala entre ellos, la colaboración con el profesorado, respetando su autoridad. En el artículo 16, funciones del profesorado y apoyo a la profesionalidad, establece en su punto 3 que el Consejo de Gobierno regulará los supuestos, las condiciones y el alcance de la autoridad del profesorado en el ejercicio de sus funciones.
 
 La Consejería con competencias en materia de educación no universitaria entiende que el derecho a la educación es un derecho fundamental que condiciona en cierto modo el ejercicio de los demás derechos fundamentales, puesto que es difícil concebir el pleno acceso a estos y su debida utilización sin el requisito previo de educarse para poder ejercerlos libremente. Para ello, la educación necesita dos pilares: un clima de convivencia positivo dentro del centro y un profesorado respetado y reconocido socialmente, que goce de la necesaria autoridad para garantizar los altos objetivos finales de la educación en las instituciones escolares.
 
@@ -71,7 +73,7 @@ Subir
 
 1. Esta ley tiene por objeto reconocer la autoridad del profesorado no universitario y establecer las condiciones básicas de su ejercicio profesional.
 
-2. Esta ley será de aplicación a los centros docentes no universitarios de la Comunidad Autónoma de Castilla-La Mancha, debidamente autorizados, que impartan alguna de las enseñanzas contempladas en la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+2. Esta ley será de aplicación a los centros docentes no universitarios de la Comunidad Autónoma de Castilla-La Mancha, debidamente autorizados, que impartan alguna de las enseñanzas contempladas en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 3. A los efectos de esta ley, tendrán también la consideración de centros educativos los espacios ubicados en centros hospitalarios, centros de reforma de menores y los centros penitenciarios donde se impartan alguna de las enseñanzas relacionadas en el apartado anterior.
 
@@ -85,7 +87,7 @@ Subir
 
 ### Artículo 2. Principios generales.
 
-Los principios generales que inspiran esta ley, en el marco general del derecho a la educación recogido en el artículo 27.1 de la Constitución Española, y en los artículos 4 y 5 de la Ley 7/2010, de Educación de Castilla-La Mancha son:
+Los principios generales que inspiran esta ley, en el marco general del derecho a la educación recogido en el artículo 27.1 de la Constitución Española, y en los artículos 4 y 5 de la [Ley 7/2010](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md), de Educación de Castilla-La Mancha son:
 
 a) El derecho al estudio, como derecho inherente a la persona en nuestra sociedad.
 
@@ -248,3 +250,15 @@ Subir
 Toledo, 10 de mayo de 2012.–La Presidenta, María Dolores de Cospedal García.
 
 Subir
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Fundamentado en**: [**L7_2010 Ley de Educacion de Castilla-La Mancha**](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L7_2010 Ley de Educacion de Castilla-La Mancha**](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md)
+

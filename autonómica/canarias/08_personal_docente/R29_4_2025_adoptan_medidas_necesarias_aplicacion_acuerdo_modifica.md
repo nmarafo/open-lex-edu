@@ -49,7 +49,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-can-d-84-2024
   - norma_id: norm-es-l-39-2015
   - norma_id: norm-can-res-boc-2022-158-132
@@ -75,7 +74,7 @@ Segundo.- Prestando atención a lo expuesto anteriormente, la Orden de 21 de dic
 Igualmente, establece los objetivos estratégicos vinculados a la consecución de objetivos específicos, expuestos en la citada Orden.
 Tercero.- Con fecha 18 de julio de 2022, la Administración Educativa y los Sindicatos adoptaron Acuerdo para la mejora del Sistema Público Educativo de Canarias.
 Cuarto.- La Orden de 21 de diciembre de 2021 fue desarrollada posteriormente en la Resolución de la Dirección General de Personal de 27 de julio de 2022, por la que se aprueban nuevos criterios para la dotación de profesorado en sintonía con el Acuerdo de 18 de julio de 2022, entre Administración y Sindicatos, para la mejora del sistema público educativo de Canarias, que fijó entre sus objetivos estratégicos:
-OE_01) La mejora de la calidad, la equidad y la inclusión en el sistema educativo canario, vinculados a determinados objetivos específicos. La citada [Resolución de 27 de julio de 2022](R27_7_2022_aprueban_nuevos_criterios_dotacion_profesorado_conformidad.md) acordó:
+OE_01) La mejora de la calidad, la equidad y la inclusión en el sistema educativo canario, vinculados a determinados objetivos específicos. La citada [Resolución de 27 de julio de 2022](./R27_7_2022_aprueban_nuevos_criterios_dotacion_profesorado_conformidad.md) acordó:
 "Primero.- Aprobar el nuevo catálogo para la determinación de las plantillas correspondientes al Cuerpo de Maestros en centros públicos no universitarios (Anexo I).
 Segundo.- Aprobar nuevos criterios para la configuración de las plantillas orgánicas correspondientes a la especialidad Orientación Educativa en centros públicos no universitarios (Anexo II).
 Tercero.- Aprobar nuevos criterios para la configuración de las plantillas orgánicas correspondientes a la Especialidad Pedagogía Terapéutica y Audición y Lenguaje en centros públicos no universitarios (Anexo III).
@@ -102,7 +101,7 @@ Tercero.- El Acuerdo de 8 de abril de 2025, suscrito entre la Administración Ed
 En concreto, el citado Acuerdo de 8 de abril de 2025 realiza las siguientes consideraciones:
 1.ª) Se hace necesario seguir incrementando los recursos personales para reforzar la equidad y la capacidad inclusiva, dando respuesta a las necesidades educativas y particularidades de nuestro alumnado. En este sentido, resaltar la presentación de un plan plurianual de reducción de ratios máximas alumnado-profesorado para los tres próximos cursos escolares, que engloba a las etapas de Educación Infantil y toda la educación obligatoria. Una reducción que permitirá a Canarias estar al frente de las Comunidades donde el profesorado atiende a un menor número de alumnado en sus aulas. 2.ª) Se hace necesario seguir incrementando los recursos humanos dirigidos a la atención a la diversidad que permita al alumnado el máximo desarrollo posible de sus capacidades personales. A este respecto, se establecen nuevos criterios de asignación de personal orientador, profesorado de la Especialidad Pedagogía Terapéutica y profesorado de Audición y Lenguaje. 3.ª) Se hace necesario una distribución eficaz de los recursos que vaya en la dirección de compensar las desigualdades entre centros educativos. Para ello, se propone la asignación de horarios adicionales al quince por ciento de los centros educativos que presentan peores resultados en las evaluaciones de diagnóstico. Por ello, de conformidad con lo dispuesto en el artículo 8 l.
 
-Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, aprobado por [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md), de 10 de junio,
+Reglamento Orgánico de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, aprobado por [Decreto 84/2024](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md), de 10 de junio,
 RESUELVO:
 Primero.- Aprobar nuevos criterios para la configuración de las plantillas orgánicas correspondientes a la Especialidad Orientación Educativa en centros públicos no universitarios (Anexo II de la [Resolución de 27 de julio de 2022](./R27_7_2022_aprueban_nuevos_criterios_dotacion_profesorado_conformidad.md)) en los siguientes términos:
 Tipo de centro N.º Orientadores/as N.º Alumnos EOEP (CEIP, CEP, EEI) 1 Cada 250 alumnos/as IES 0,5 Entre 1 y 100 1 Entre 100 y 500 1+0,5 Entre 500 y 800 2 Más de 800 CEO 0,5 Menos de 100 1 De 100 a 400 2 Más de 400 CEE 1 Hasta 60 2 61 o más N.º Grupos N.º Especialistas De 8 a 16 1 De 17 a 25 2 Más de 25 3
@@ -127,37 +126,48 @@ Quinto.- Ordenar la publicación de la presente Resolución en el Boletín Ofici
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**Resolucion BOC 132**](./R27_7_2022_aprueban_nuevos_criterios_dotacion_profesorado_conformidad.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Fundamentado en**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Desarrolla**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
-- **Desarrolla**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentado en**: **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **Resolucion BOC 132**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Fundamentado en**: **RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Desarrolla**: **RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**
+- **Desarrolla**: **RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**D84_2024 Reglamento Organico de la Consejeria de Educacion**](../01_marco_normativo_general_y_organico/D84_2024_aprueba_reglamento_organico_formacion_profesional_actividad.md)
-- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- [**Resolucion BOC 132**](./R27_7_2022_aprueban_nuevos_criterios_dotacion_profesorado_conformidad.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **D84_2024 Reglamento Organico de la Consejeria de Educacion**
+- **L39_2015 Procedimiento Administrativo Comun**
+- **Resolucion BOC 132**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
-- **Desarrolla**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Modifica**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md) (Art. 3)
+### Relaciones Directas
+- **Modifica**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Cita**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Cita**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - **Fundamentado en**: [**Resolucion BOC 132**](./R27_7_2022_aprueban_nuevos_criterios_dotacion_profesorado_conformidad.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - **Fundamentado en**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Cita a**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
-- **Cita a**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md) (Art. 121, Art. 122)
+- **Desarrolla**: [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+- **Desarrolla**: [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Articulos**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Articulos**: [**Resolucion BOC 132**](./R27_7_2022_aprueban_nuevos_criterios_dotacion_profesorado_conformidad.md)
+
+### Fundamentos de Derecho
+- [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- [**Resolucion BOC 132**](./R27_7_2022_aprueban_nuevos_criterios_dotacion_profesorado_conformidad.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+

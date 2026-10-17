@@ -25,41 +25,10 @@ tags:
 - titulacion
 relaciones:
   cita:
-  - norma_id: norm-es-c-1978
-    titulo_destino: Título I
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 31
-  - norma_id: norm-es-c-1978
-    articulos_destino:
-    - Art. 137
-    - Art. 156
-  - norma_id: norm-es-c-1978
-    capitulo_destino: Capítulo III
-    articulos_destino:
-    - Art. 2
   - norma_id: norm-es-2010-4518
     titulo_origen: Título I
     articulos_origen:
     - Art. 6
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título I
-    articulos_origen:
-    - Art. 13
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    capitulo_origen: Capítulo I. Personal del sector público limitativo.
-    articulos_origen:
-    - Art. 22
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título VI
-    articulos_origen:
-    - Art. 33
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título I
-    capitulo_origen: Capítulo VI. Tasas, precios públicos y privados.
-    articulos_origen:
-    - Art. 41
   - norma_id: norm-es-lo-2-2006
     titulo_origen: Título II
     capitulo_origen: Capítulo I. Impuesto sobre la renta de las personas físicas.
@@ -81,40 +50,6 @@ relaciones:
     - Art. 45
     articulos_destino:
     - Art. 3
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    capitulo_origen: Capítulo II. Impuesto sobre sucesiones y donaciones.
-    seccion_origen: Sección II. Adquisiciones lucrativas inter vivos
-    articulos_origen:
-    - Art. 25
-    articulos_destino:
-    - Art. 26 quater
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    capitulo_origen: Capítulo II. Impuesto sobre sucesiones y donaciones.
-    seccion_origen: Sección II. Adquisiciones lucrativas inter vivos
-    articulos_origen:
-    - Art. 26 quater
-    articulos_destino:
-    - Art. 26 quater
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    capitulo_origen: Capítulo II. Impuesto sobre sucesiones y donaciones.
-    seccion_origen: Sección II. Adquisiciones lucrativas inter vivos
-    articulos_origen:
-    - Art. 26 quater
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    capitulo_origen: Capítulo IV. Impuesto sobre transmisiones patrimoniales y actos
-      jurídicos documentados.
-    articulos_origen:
-    - Art. 48
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título III
-    capitulo_origen: Capítulo Único
-    seccion_origen: 'Sección I. Exenciones interiores artículo 50 Exenciones en operaciones
-      interiores. Uno. Están exentas del Impuesto General Indirecto Canario las siguientes
-      operaciones:'
   - norma_id: norm-es-1985-5392
     titulo_origen: Título III
     capitulo_origen: Capítulo Único
@@ -123,22 +58,6 @@ relaciones:
       operaciones:'
     articulos_destino:
     - Art. 6
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título III
-    capitulo_origen: Capítulo Único
-    seccion_origen: 'Sección I. Exenciones interiores artículo 50 Exenciones en operaciones
-      interiores. Uno. Están exentas del Impuesto General Indirecto Canario las siguientes
-      operaciones:'
-    articulos_destino:
-    - Art. 6
-  desarrolla:
-  - norma_id: norm-es-c-1978
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título II
-    capitulo_origen: Capítulo II. Impuesto sobre sucesiones y donaciones.
-    seccion_origen: Sección I. Adquisiciones por causa de muerte
-    articulos_origen:
-    - Art. 22
   modifica:
   - norma_id: norm-es-2010-4518
     titulo_origen: Título I
@@ -146,20 +65,6 @@ relaciones:
     - Art. 11
     articulos_destino:
     - Art. 11
-  - norma_id: norm-es-2010-4518
-    titulo_origen: Título I
-    articulos_origen:
-    - Art. 11
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título I
-    capitulo_origen: Capítulo VI. Tasas, precios públicos y privados.
-    articulos_origen:
-    - Art. 42
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título I
-    capitulo_origen: Capítulo VI. Tasas, precios públicos y privados.
-    articulos_origen:
-    - Art. 45
   - norma_id: norm-es-lo-2-2006
     titulo_origen: Título I
     capitulo_origen: Capítulo VI. Tasas, precios públicos y privados.
@@ -175,20 +80,6 @@ relaciones:
     capitulo_origen: Capítulo VI. Tasas, precios públicos y privados.
     articulos_origen:
     - Art. 90
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título III
-    capitulo_origen: Capítulo Único
-    seccion_origen: 'Sección I. Exenciones interiores artículo 50 Exenciones en operaciones
-      interiores. Uno. Están exentas del Impuesto General Indirecto Canario las siguientes
-      operaciones:'
-  - norma_id: norm-es-c-1978
-    titulo_origen: Título III
-    capitulo_origen: Capítulo Único
-    seccion_origen: 'Sección I. Exenciones interiores artículo 50 Exenciones en operaciones
-      interiores. Uno. Están exentas del Impuesto General Indirecto Canario las siguientes
-      operaciones:'
-    articulos_destino:
-    - Art. 7
   fundamentado_en:
   - norma_id: norm-es-1985-5392
   - norma_id: norm-es-2010-12201
@@ -201,16 +92,12 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-es-ce-1978
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-1985-5392
   - norma_id: norm-es-2021-20113
   - norma_id: norm-es-2010-12201
   - norma_id: norm-es-2010-4518
 fundamentos_derecho:
-- norma_id: norm-and-l12-2007-promocion-igualdad-genero-andalucia
-- norma_id: norm-can-l-2-1987
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-1985-5392
 - norma_id: norm-es-2021-20113
@@ -235,7 +122,7 @@ En el título I, con la rúbrica «Organización administrativa», se recogen ta
 
 El título II está destinado a las medidas en materia de personal, y aparece estructurado en dos capítulos.
 
-El primer capítulo recoge las medidas que afectan al personal del sector público limitativo, recogiendo distintas previsiones relativas a la racionalización y distribución de efectivos, la modificación de la [Ley 2/1987](../../autonómica/canarias/01_marco_normativo_general_y_organico/L2_1987_funcion_publica_canaria.md), de 30 de marzo, de la Función Pública Canaria, en materia de jubilación, permisos, licencias y duración de los procesos selectivos y concursos de méritos. Asimismo, se realizan varias modificaciones legales tendentes a la reducción transitoria de las retribuciones del personal.
+El primer capítulo recoge las medidas que afectan al personal del sector público limitativo, recogiendo distintas previsiones relativas a la racionalización y distribución de efectivos, la modificación de la Ley 2/1987, de 30 de marzo, de la Función Pública Canaria, en materia de jubilación, permisos, licencias y duración de los procesos selectivos y concursos de méritos. Asimismo, se realizan varias modificaciones legales tendentes a la reducción transitoria de las retribuciones del personal.
 
 Ante la necesidad de garantizar la sostenibilidad de los gastos públicos, en una situación de crisis económica como la actual han de adoptarse medidas que garanticen el cumplimiento del objetivo de estabilidad presupuestaria. Esta situación excepcional y transitoria es la razón en la que se ampara el establecimiento de medidas legales que permitan reducir el déficit público.
 
@@ -535,9 +422,9 @@ d) Vocales:
 
 e) **Secretaria.** La persona designada por la Presidencia del Instituto de entre el personal al servicio del Instituto Canario de Hemodonación y Hemoterapia, con voz y sin voto.
 
-#### Artículo 4. Modificación de la [Ley 2/1987](../../autonómica/canarias/01_marco_normativo_general_y_organico/L2_1987_funcion_publica_canaria.md), de 30 de marzo, de la Función Pública Canaria.
+#### Artículo 4. Modificación de la Ley 2/1987, de 30 de marzo, de la Función Pública Canaria.
 
-Se modifica la [Ley 2/1987](../../autonómica/canarias/01_marco_normativo_general_y_organico/L2_1987_funcion_publica_canaria.md), de 30 de marzo, de la Función Pública Canaria, en los términos siguientes:
+Se modifica la Ley 2/1987, de 30 de marzo, de la Función Pública Canaria, en los términos siguientes:
 
 Uno. El artículo 95 queda.
 
@@ -741,7 +628,7 @@ Tres. La disposición adicional cuarta queda con la redacción siguiente:
 
 2. Reglamentariamente se establecerá la composición, funciones, organización y régimen de actuación de este órgano consultivo.»
 
-#### Artículo 11. Modificación de la [Ley 1/2010](../07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md), de 26 de febrero, Canaria de Igualdad entre Mujeres y Hombres.
+#### Artículo 11. Modificación de la Ley 1/2010, de 26 de febrero, Canaria de Igualdad entre Mujeres y Hombres.
 
 Se modifica la [Ley 1/2010](../07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md), de 26 de febrero, Canaria de Igualdad entre Mujeres y Hombres, en la forma siguiente:
 
@@ -819,9 +706,9 @@ No obstante lo anterior, los departamentos procederán a la racionalización de 
 
 En ambos supuestos, continuarán percibiendo las retribuciones correspondientes a su puesto de trabajo, sin perjuicio de la percepción de las indemnizaciones por razón del servicio a que tengan derecho, en su caso.
 
-#### Artículo 15. Modificación de la [Ley 2/1987](../../autonómica/canarias/01_marco_normativo_general_y_organico/L2_1987_funcion_publica_canaria.md), de 30 de marzo, de la Función Pública Canaria.
+#### Artículo 15. Modificación de la Ley 2/1987, de 30 de marzo, de la Función Pública Canaria.
 
-Se modifica la [Ley 2/1987](../../autonómica/canarias/01_marco_normativo_general_y_organico/L2_1987_funcion_publica_canaria.md), de 30 de marzo, de la Función Pública Canaria, en los siguientes términos:
+Se modifica la Ley 2/1987, de 30 de marzo, de la Función Pública Canaria, en los siguientes términos:
 
 Uno. El artículo 36 queda.
 
@@ -3573,7 +3460,7 @@ Tres. Se modifica el artículo 7, que queda redactado en los términos siguien
 
 #### «Artículo 7. Deducción por gastos de estudios.
 
-1. Los contribuyentes podrán deducirse por cada descendiente o adoptado soltero menor de 25 años, que dependa económicamente de él y que curse los estudios de educación superior previstos en el apartado 5 del artículo 3 de la [Ley Orgánica 2/2006](../../autonómica/canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de Educación, fuera de la isla en la que se encuentre la residencia habitual del contribuyente, la cantidad de 1.500 euros.
+1. Los contribuyentes podrán deducirse por cada descendiente o adoptado soltero menor de 25 años, que dependa económicamente de él y que curse los estudios de educación superior previstos en el apartado 5 del artículo 3 de la [Ley Orgánica 2/2006](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, fuera de la isla en la que se encuentre la residencia habitual del contribuyente, la cantidad de 1.500 euros.
 
 La deducción, que se aplicará en la declaración correspondiente al periodo impositivo en que se inicie el curso académico, tendrá como límite el 40 por ciento de la cuota íntegra autonómica. Se asimilan a descendientes aquellas personas vinculadas con el contribuyente por razón de tutela o acogimiento, en los términos previstos en la legislación vigente.
 
@@ -4835,7 +4722,7 @@ m) Las entregas de bienes y las prestaciones de servicios con destino a los cent
 
 n) El transporte de viajeros y mercancías por vía marítima o aérea entre las islas del archipiélago canario.
 
-En ningún caso es aplicable el tipo de gravamen del cero al transporte marítimo de pasajeros de carácter turístico, recreativo o de ocio, educativo o de instrucción al que se refiere el artículo 20 de la [Ley 12/2007](../../autonómica/andalucía/01_marco_normativo_general_y_organico/L12_2007_promocion_igualdad_genero_andalucia.md), de 24 de abril, de Ordenación del Transporte Marítimo de Canarias, ni al transporte aéreo de carácter turístico, recreativo o de ocio, educativo o de instrucción.
+En ningún caso es aplicable el tipo de gravamen del cero al transporte marítimo de pasajeros de carácter turístico, recreativo o de ocio, educativo o de instrucción al que se refiere el artículo 20 de la Ley 12/2007, de 24 de abril, de Ordenación del Transporte Marítimo de Canarias, ni al transporte aéreo de carácter turístico, recreativo o de ocio, educativo o de instrucción.
 
 #### Artículo 53. Tipo de gravamen reducido del 2,75 por ciento.
 
@@ -4909,7 +4796,7 @@ En ningún caso se incluye el servicio de mensajería, recadería y reparto.
 
 d) Los transportes terrestres turísticos en los términos establecidos en la Ley 13/2007, de 17 de mayo, de Ordenación del Transporte por Carretera de Canarias.
 
-e) Los transportes marítimos de pasajeros de carácter turístico, recreativo o de ocio, educativo o de instrucción al que se refiere el artículo 20 de la [Ley 12/2007](../../autonómica/andalucía/01_marco_normativo_general_y_organico/L12_2007_promocion_igualdad_genero_andalucia.md), de 24 de abril, de Ordenación del Transporte Marítimo de Canarias.
+e) Los transportes marítimos de pasajeros de carácter turístico, recreativo o de ocio, educativo o de instrucción al que se refiere el artículo 20 de la Ley 12/2007, de 24 de abril, de Ordenación del Transporte Marítimo de Canarias.
 
 f) Los transportes aéreos de carácter turístico, recreativo o de ocio, educativo o de instrucción.
 
@@ -5473,6 +5360,40 @@ Santa Cruz de Tenerife, 25 de junio de 2012.–El Presidente del Gobierno, Pauli
 
 ### Relaciones Directas
 
+- **Fundamentado en**: **BOE-A-1985-5392**
+- **Fundamentado en**: **BOE-A-2010-12201**
+- **Fundamentado en**: **BOE-A-2010-4518**
+- **Fundamentado en**: **BOE-A-2021-20113**
+- **Fundamentado en**: **CE_1978 Constitucion Espanola**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamento de**: **BOE-A-2012-8745**
+- **Fundamento de**: **Resolucion BOC 6**
+- **Fundamento de**: **Resolucion BOC 2**
+
+### Fundamentos de Derecho
+
+- **CE_1978 Constitucion Espanola**
+- **L2_1987 Ley de la Funcion Publica Canaria**
+- **LO2_2006 Ley Organica de Educacion**
+- **BOE-A-1985-5392**
+- **BOE-A-2021-20113**
+- **BOE-A-2010-12201**
+- **BOE-A-2010-4518**
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Cita**: [**BOE-A-2010-4518**](../07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Cita**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Cita**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Cita**: [**BOE-A-1985-5392**](../02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md)
+- **Modifica**: [**BOE-A-2010-4518**](../07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
+- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**BOE-A-1985-5392**](../02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md)
 - **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - **Fundamentado en**: [**BOE-A-2010-4518**](../07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
@@ -5480,58 +5401,17 @@ Santa Cruz de Tenerife, 25 de junio de 2012.–El Presidente del Gobierno, Pauli
 - **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamento de**: [**BOE-A-2012-8745**](./L2_2012_presupuestos_generales_estado_ano.md)
-- **Fundamento de**: [**Resolucion BOC 6**](../../autonómica/canarias/02_gestion_y_administracion_centros/R24_2_2017_resolucion_crea_sello_electronico_innovacion_promocion.md)
-- **Fundamento de**: [**Resolucion BOC 2**](../../autonómica/canarias/01_marco_normativo_general_y_organico/R20_1_2017_innovacion_promocion_educativa_delega_directora_agencia.md)
+- **Fundamentos derecho**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**BOE-A-1985-5392**](../02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md)
+- **Articulos**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- **Articulos**: [**BOE-A-2010-4518**](../07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
 
 ### Fundamentos de Derecho
-
-- [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- [**L2_1987 Ley de la Funcion Publica Canaria**](../../autonómica/canarias/01_marco_normativo_general_y_organico/L2_1987_funcion_publica_canaria.md)
 - [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - [**BOE-A-1985-5392**](../02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md)
 - [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - [**BOE-A-2010-4518**](../07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
 
----
-
-## Relaciones Normativas y Fundamentos de Derecho
-
-### Estructura y Concordancias Granulares
-- **Desarrolla**: `norm-es-c-1978`
-- **Desarrolla**: `norm-es-c-1978` desde *(Título II, Capítulo II. Impuesto sobre sucesiones y donaciones., Art. 22)*
-- **Modifica**: [**BOE-A-2010-4518**](../07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md) (Art. 11) desde *(Título I, Art. 11)*
-- **Modifica**: [**BOE-A-2010-4518**](../07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md) desde *(Título I, Art. 11)*
-- **Modifica**: `norm-es-c-1978` desde *(Título I, Capítulo VI. Tasas, precios públicos y privados., Art. 42)*
-- **Modifica**: `norm-es-c-1978` desde *(Título I, Capítulo VI. Tasas, precios públicos y privados., Art. 45)*
-- **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Título I, Capítulo VI. Tasas, precios públicos y privados., Art. 90)*
-- **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) desde *(Título I, Capítulo VI. Tasas, precios públicos y privados., Art. 90)*
-- **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) desde *(Título I, Capítulo VI. Tasas, precios públicos y privados., Art. 90)*
-- **Modifica**: `norm-es-c-1978` desde *(Título III, Capítulo Único)*
-- **Modifica**: `norm-es-c-1978` (Art. 7) desde *(Título III, Capítulo Único)*
-- **Fundamentado en**: [**BOE-A-1985-5392**](../02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md)
-- **Fundamentado en**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
-- **Fundamentado en**: [**BOE-A-2010-4518**](../07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md)
-- **Fundamentado en**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
-- **Fundamentado en**: [**CE_1978 Constitucion Espanola**](../01_marco_normativo_general_y_organico/DOC1_constitucion_espanola.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamento de**: [**BOE-A-2012-8745**](./L2_2012_presupuestos_generales_estado_ano.md)
-- **Cita a**: `norm-es-c-1978` (Título I)
-- **Cita a**: `norm-es-c-1978` (Art. 31)
-- **Cita a**: `norm-es-c-1978` (Art. 137, Art. 156)
-- **Cita a**: `norm-es-c-1978` (Capítulo III, Art. 2)
-- **Cita a**: [**BOE-A-2010-4518**](../07_convivencia_bienestar_y_protocolos/L1_2010_canaria_igualdad_entre_mujeres_hombres.md) desde *(Título I, Art. 6)*
-- **Cita a**: `norm-es-c-1978` desde *(Título I, Art. 13)*
-- **Cita a**: `norm-es-c-1978` desde *(Título II, Capítulo I. Personal del sector público limitativo., Art. 22)*
-- **Cita a**: `norm-es-c-1978` desde *(Título VI, Art. 33)*
-- **Cita a**: `norm-es-c-1978` desde *(Título I, Capítulo VI. Tasas, precios públicos y privados., Art. 41)*
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) (Art. 3) desde *(Título II, Capítulo I. Impuesto sobre la renta de las personas físicas., Art. 45)*
-- **Cita a**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md) (Art. 3) desde *(Título II, Capítulo I. Impuesto sobre la renta de las personas físicas., Art. 45)*
-- **Cita a**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md) (Art. 3) desde *(Título II, Capítulo I. Impuesto sobre la renta de las personas físicas., Art. 45)*
-- **Cita a**: `norm-es-c-1978` (Art. 26 quater) desde *(Título II, Capítulo II. Impuesto sobre sucesiones y donaciones., Art. 25)*
-- **Cita a**: `norm-es-c-1978` (Art. 26 quater) desde *(Título II, Capítulo II. Impuesto sobre sucesiones y donaciones., Art. 26 quater)*
-- **Cita a**: `norm-es-c-1978` desde *(Título II, Capítulo II. Impuesto sobre sucesiones y donaciones., Art. 26 quater)*
-- **Cita a**: `norm-es-c-1978` desde *(Título II, Capítulo IV. Impuesto sobre transmisiones patrimoniales y actos jurídicos documentados., Art. 48)*
-- **Cita a**: `norm-es-c-1978` desde *(Título III, Capítulo Único)*
-- **Cita a**: [**BOE-A-1985-5392**](../02_gestion_y_administracion_centros/L7_1985_reguladora_bases_regimen_local.md) (Art. 6) desde *(Título III, Capítulo Único)*
-- **Cita a**: `norm-es-c-1978` (Art. 6) desde *(Título III, Capítulo Único)*

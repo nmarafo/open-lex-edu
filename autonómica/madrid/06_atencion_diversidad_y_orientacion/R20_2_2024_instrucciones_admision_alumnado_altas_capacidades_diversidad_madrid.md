@@ -33,6 +33,7 @@ fundamentos_derecho:
 - norma_id: norm-mad-d-243-2023
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-3-2018
+relaciones: {}
 ---
 # Resolución de 20 de febrero de 2024, de la Dirección General de Educación Infantil, Primaria y Especial, por la que se dictan instrucciones para el acceso al Centro Regional de Enriquecimiento Educativo para el alumnado con Altas Capacidades Intelectuales de la Comunidad de Madrid (CREACIM) a partir del curso escolar 2024-2025
 
@@ -598,3 +599,15 @@ Pueden consultar la información adicional y detallada de la información y de l
 en la web de la Agencia Española de Protección de Datos https://www.aepd.es,así como la información sobre el Registro de
 Actividades de Tratamiento del Responsable antes señalado en el siguiente enlace: www.comunidad.madrid/protecciondedatos
 (03/3.131/24)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**D248_2023 Estructura Organica Consejeria Educacion Ciencia Universidades Madrid**](../01_marco_normativo_general_y_organico/D248_2023_estructura_organica_consejeria_educacion_ciencia_universidades_madrid.md)
+- [Decreto 23/2023, de 22 de marzo, por el que se regula la atención a las diferencias ind...](./D23_2023_atencion_diferencias_individuales_alumnos_madrid.md)
+- [**D243/2023**](./D243_2023_creacion_centro_regional_enriquecimiento_educativo_altas_capacidades_madrid.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+

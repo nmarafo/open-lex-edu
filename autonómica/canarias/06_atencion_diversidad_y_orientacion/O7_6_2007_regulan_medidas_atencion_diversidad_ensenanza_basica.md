@@ -13,7 +13,7 @@ fecha_disposicion: '2007-06-07'
 fecha_publicacion: '2007-06-22'
 boletin: BOC
 numero_boletin: '124'
-estado: Vigente
+estado: Derogada
 redaccion: pdf_oficial_boc
 fuente_oficial: https://www.gobiernodecanarias.org/boc/2007/124/001.html
 fuente_juriscan: https://www.gobiernodecanarias.org/juriscan/ficha.jsp?id=57493
@@ -69,7 +69,6 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '22'
   - norma_id: norm-can-l-14-1990
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-2021-20113
@@ -78,29 +77,16 @@ fuente_pdf_oficial: https://www.gobiernodecanarias.org/boc/2007/124/boc-2007-124
 anexos_extraidos_pdf: true
 fundamentos_derecho:
 - norma_id: norm-can-l-14-1990
-- norma_id: norm-mad-l1-1983-gobierno-administracion-comunidad-madrid
+derogada_por: Decreto 25/2018, de 26 de febrero (norm-can-d-25-2018)
 ---
 # Orden de 7 de junio de 2007, por la que se regulan las medidas de atención a la diversidad en la enseñanza básica en la Comunidad Autónoma de Canarias.
 
 ## Preámbulo
 
-• Accesibilidad
-• Mapa web
-• Contacto
-• Versión texto
-• Inicio
-• Archivo
-• Búsqueda Estás en:
-• Inicio
-• Archivo
-• Año 2007
-• 2007/124. Jueves 21 de Junio de 2007
-• 1001 <p>Menú de búsqueda y navegación</p>
-• Siguiente Deportes
 
 1001 - ORDEN de 7 de junio de 2007, por la que se regulan las medidas de atención a la diversidad en la enseñanza básica en la Comunidad Autónoma de Canarias. [image] Descargar en formato pdf El Decreto 126/2007, de 24 de mayo, por el que se establece la ordenación y el currículo de la Educación Primaria en la Comunidad Autónoma de Canarias, y el Decreto 127/2007, de 24 de mayo, por el que se establece la ordenación y el currículo de la Educación Secundaria Obligatoria en la Comunidad Autónoma de Canarias reconocen como uno de los principios fundamentales en la intervención educativa el de atención a la diversidad del alumnado; ambas normas constituyen el marco general de la regulación en esta materia, que requiere un desarrollo complementario mediante una orden que defina y describa las características de las medidas de atención a la diversidad que los centros educativos plasmarán en un plan que se adapte a sus peculiaridades y necesidades. En un tercer nivel se dictará anualmente una resolución que concrete aquellos aspectos que, siendo susceptibles de modificación, no procede que sean objeto de esta regulación de carácter más permanente en el tiempo. La finalidad de las medidas de atención a la diversidad en la enseñanza básica se centra en armonizar una respuesta a necesidades educativas concretas del alumnado con el desarrollo y la consecución de las competencias básicas y del título de Graduado en Educación Secundaria Obligatoria. Constituye una novedad respecto a la regulación precedente la extensión del ámbito de aplicación a los centros privados concertados en las condiciones que determinen sus conciertos, para hacer efectivo el principio de equidad en la educación que preside el desarrollo reglamentario del nuevo sistema educativo. En el capítulo primero de la orden se establece el catálogo de medidas de atención a la diversidad en una enumeración abierta respetuosa con la autonomía organizativa y curricular de los centros docentes, si bien se describen en cada una de ellas todos los
 
-aspectos necesarios para lograr su efectiva aplicación con criterios objetivos. La última sección permite a los centros el ejercicio de su autonomía al disponer de una asignación horaria que podrán destinar al desarrollo de otras medidas de atención a la diversidad diferentes a las planteadas en los artículos anteriores. En cuanto al segundo capítulo, contiene en un primer nivel de desarrollo aquellas disposiciones de carácter procedimental relacionadas con la autorización de las medidas de atención a la diversidad de los centros escolares; estas disposiciones serán objeto de concreción en la convocatoria anual que al efecto dicte la Dirección General de Ordenación e Innovación Educativa. En su virtud, de acuerdo con las competencias atribuidas en el artículo 32 de la [Ley 1/1983](../../madrid/01_marco_normativo_general_y_organico/L1_1983_gobierno_administracion_comunidad_madrid.md), de 14 de abril, del Gobierno y de la.
+aspectos necesarios para lograr su efectiva aplicación con criterios objetivos. La última sección permite a los centros el ejercicio de su autonomía al disponer de una asignación horaria que podrán destinar al desarrollo de otras medidas de atención a la diversidad diferentes a las planteadas en los artículos anteriores. En cuanto al segundo capítulo, contiene en un primer nivel de desarrollo aquellas disposiciones de carácter procedimental relacionadas con la autorización de las medidas de atención a la diversidad de los centros escolares; estas disposiciones serán objeto de concreción en la convocatoria anual que al efecto dicte la Dirección General de Ordenación e Innovación Educativa. En su virtud, de acuerdo con las competencias atribuidas en el artículo 32 de la Ley 1/1983, de 14 de abril, del Gobierno y de la.
 
 Administración Pública de la Comunidad Autónoma de Canarias (B.O.C. de 30 de mayo), en el artículo 29 de la [Ley 14/1990](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md), de 26 de julio, de Régimen Jurídico de las Administraciones Públicas de Canarias (B.O.C. de 20 de agosto), en los artículos 4 y 5 del Decreto 113/2006, de 26 de julio, por el que se aprueba el Reglamento Orgánico de la Consejería de Educación, Cultura y Deportes, en su redacción actual (B.O.C. de 1 de agosto), y en uso de la habilitación prevista en la Disposición Final Primera del Decreto 126/2007, de 24 de mayo y del Decreto 127/2007, de 24 de mayo,
 DISPONGO:
@@ -379,14 +365,15 @@ Primera.- Se autoriza a los centros directivos de esta Consejería y, en especia
 #### Segunda. Esta Orden entrará en vigor el día siguiente al de su publicación en el Boletín Oficial de Canarias. Santa Cruz de Tenerife, a 7 de junio de 2007. EL CONSEJERO DE EDUCACIÓN, CULTURA Y DEPORTES en funciones, Isaac Cristóbal Godoy Delgado. Ver anexos - página 15408
 
 © Gobierno de Canarias
-• Aviso Legal
-• Sugerencias y Reclamaciones
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
+### Relaciones Directas
+- **Cita**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- **Cita**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
+- **Cita**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
@@ -394,6 +381,12 @@ Primera.- Se autoriza a los centros directivos de esta Consejería y, en especia
 - **Fundamentado en**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**LO1_1996 Proteccion Juridica del Menor**](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
-- **Cita a**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md) (Art. 29, Art. 4, Art. 5, D. Final Primera)
-- **Cita a**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md) (Art. 29, Art. 4, Art. 5, D. Final Primera)
-- **Cita a**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) desde *(Capítulo II. Incorporación de las medidas AL plan de atención a la diversidad., D. Derogatoria . A medida que se aplique el calendario de implantación de la Ley.)*
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+- **Articulos**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Articulos**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- **Articulos**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+
+### Fundamentos de Derecho
+- [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
+

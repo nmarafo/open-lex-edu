@@ -25,18 +25,10 @@ tags:
 - Educación Infantil
 - Educación Primaria
 - Cantabria
-relaciones:
-  desarrolla:
-  - norma_id: norm-es-lo2-2006
-    titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-    descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos
-      de la etapa
+relaciones: {}
 fundamentos_derecho:
-- norma_id: norm-es-lo2-2006
-  titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-  descripcion: Marco orgánico estatal de las enseñanzas mínimas
+- norma_id: norm-es-lo-2-2006
 ---
-
 # Decreto 25/2010, de 31 de marzo, por el que se aprueba el Reglamento Orgánico de los centros públicos que imparten Educación Infantil y Primaria en Cantabria
 
 ## Preámbulo
@@ -47,7 +39,7 @@ Véase disposición adicional segunda de D [CANTABRIA] 80/2014, 26 diciembre, qu
 
 El Estatuto de Autonomía para Cantabria , aprobado por Ley Orgánica 8/1981, de 30 de diciembre dispone, en su artículo 28.1 que corresponde a la Comunidad Autónoma de Cantabria la competencia de desarrollo legislativo y ejecución de la enseñanza en toda su extensión, niveles, grados, modalidades y especialidades, sin perjuicio de lo establecido en los artículos 27 y 149.1.30ª de la Constitución , en la que se atribuye al Estado la facultad de dictar la normativa básica.
 
-La Ley Orgánica 2/2006, de 3 de mayo , de Educación, dedica su Título V a la participación, autonomía y gobierno de los centros, determinando que la comunidad educativa participará en el gobierno de los centros a través del Consejo escolar y que los centros dispondrán de autonomía pedagógica, de organización y de gestión. De igual modo, establece los órganos colegiados de gobierno y de coordinación docente de los centros públicos y regula los aspectos fundamentales referidos a la dirección de los centros públicos. Finalmente, dedica el Título VI a la evaluación del sistema educativo.
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , de Educación, dedica su Título V a la participación, autonomía y gobierno de los centros, determinando que la comunidad educativa participará en el gobierno de los centros a través del Consejo escolar y que los centros dispondrán de autonomía pedagógica, de organización y de gestión. De igual modo, establece los órganos colegiados de gobierno y de coordinación docente de los centros públicos y regula los aspectos fundamentales referidos a la dirección de los centros públicos. Finalmente, dedica el Título VI a la evaluación del sistema educativo.
 
 La Ley de Cantabria 6/2008, de 26 de diciembre , de Educación de Cantabria, determina, anuaen su artículo 134, que los centros educativos elaborarán al principio de cada curso una Programación general l que incluirá el Proyecto educativo o sus modificaciones, las Normas de organización y funcionamiento del centro, el Proyecto de gestión y todas las actuaciones, planes, programas y proyectos acordados y aprobados. Por otro lado, la mencionada Ley dedica el Capítulo III del Título VII a los diferentes órganos de coordinación de los centros públicos que impartan Educación infantil, Educación primaria y Educación secundaria. Asimismo, dispone, en su artículo 145, que la evaluación del sistema educativo proporcionará a todos los miembros de la comunidad educativa, en particular, y a la sociedad de Cantabria en general, una información que favorezca, entre otros aspectos, la mejora continua y constante de los procesos de enseñanza y aprendizaje, la organización de los centros educativos y servicios y apoyos educativos complementarios, así como la orientación de las políticas educativas.
 
@@ -112,3 +104,11 @@ Segunda Desarrollo normativo Se autoriza al titular de la Consejería de Educaci
 Tercera Entrada en vigor El presente Decreto entrará en vigor el día 30 de mayo de 2010.
 
 Santander, 31 de marzo de 2010. El presidente del Consejo de Gobierno La vicepresidenta, (PS artículo 28, de la Ley 6/2002, de 10 de diciembre , de Régimen Jurídico del Gobierno y de la Administración de la Comunidad Autónoma de Cantabria), Dolores Gorostiaga Saiz. La consejera de Educación, Rosa Eva Díaz Tezanos.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+

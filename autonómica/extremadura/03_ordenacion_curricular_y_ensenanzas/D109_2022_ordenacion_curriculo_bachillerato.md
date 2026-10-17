@@ -23,18 +23,21 @@ tags:
 - currículo
 - LOMLOE
 - Bachillerato
-relaciones:
-  desarrolla:
-  - norma_id: norm-es-lo2-2006
-    titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-    descripcion: Desarrollo y concreción autonómica de las enseñanzas y currículos
-      de la etapa
+relaciones: {}
 fundamentos_derecho:
-- norma_id: norm-es-lo2-2006
-  titulo_destino: Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)
-  descripcion: Marco orgánico estatal de las enseñanzas mínimas
+- norma_id: norm-es-2007-6115
+- norma_id: norm-es-2009-3424
+- norma_id: norm-es-2010-11426
+- norma_id: norm-es-2015-8043
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-1-2004
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-es-lo-8-2021
+- norma_id: norm-es-rd-243-2022
+- norma_id: norm-ext-l-4-2011
 ---
-
 # Decreto 109/2022, de 22 de agosto, por el que se establecen la ordenación y el currículo del Bachillerato para la Comunidad Autónoma de Extremadura
 
 DECRETO 109/2022, DE 22 DE AGOSTO, POR EL QUE SE ESTABLECEN LA
@@ -191,7 +194,7 @@ competencia de desarrollo normativo y ejecución en materia de educación, en to
 extensión, niveles, grados, modalidades y especialidades, sin perjuicio de lo dispuesto
 en los artículos 27 y 149.1.30 de la Constitución española y las leyes orgánicas que lo
 desarrollen.
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación, modificada por la Ley Orgánica
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por la Ley Orgánica
 3/2020, de 29 de diciembre, de Educación, introduce en la anterior redacción de la
 norma importantes cambios, muchos de ellos derivados, tal y como indica la propia ley
 en su exposición de motivos, de la conveniencia de revisar las medidas previstas en el
@@ -219,7 +222,7 @@ currículo correspondiente para su ámbito territorial, del que formarán parte 
 básicos antes mencionados. Finalmente, corresponderá a los propios centros
 desarrollar y completar, en su caso, el currículo de las diferentes etapas y ciclos en el
 uso de su autonomía, y tal y como se recoge en la propia ley.
-El Real Decreto 243/2022, de 5 de abril, por el que se establecen la ordenación y las
+El [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril, por el que se establecen la ordenación y las
 enseñanzas mínimas del Bachillerato, establece los objetivos, fines y principios
 generales y pedagógicos de esta etapa. Por otro lado, se definen los aprendizajes
 
@@ -242,13 +245,13 @@ todas las materias de los dos cursos de Bachillerato. No obstante, se contempla 
 posibilidad de que, excepcionalmente, el equipo docente del alumno o la alumna pueda
 decidir colegiadamente la titulación de un alumno o alumna que haya superado todas
 las materias salvo una, siempre que se den las condiciones descritas en el artículo 22.3
-del Real Decreto 243/2022, de 5 de abril.
-En el marco de lo establecido en el Real Decreto 243/2022, de 5 de abril, y en el ejercicio
+del [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril.
+En el marco de lo establecido en el [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril, y en el ejercicio
 de sus competencias, corresponde a la Consejería competente en materia de educación
 concretar los elementos constitutivos del currículo y aprobar su desarrollo para su
 aplicación en los centros docentes de la Comunidad Autónoma de Extremadura.
 Constituye un referente prioritario del currículo la apuesta de la comunidad educativa
-extremeña por el fomento del plurilingüismo, tal como establece la Ley 4/2011, de 7 de
+extremeña por el fomento del plurilingüismo, tal como establece la [Ley 4/2011](../01_marco_normativo_general_y_organico/L4_2011_educacion_extremadura.md), de 7 de
 marzo, de Educación de Extremadura en su título IV, capítulo II. El currículo, según se
 dice en el artículo 74.3, perseguirá la adquisición de la competencia comunicativa en al
 menos dos lenguas extranjeras, de acuerdo con los objetivos de la Unión Europea.
@@ -257,7 +260,7 @@ importancia de la materia de Segunda Lengua Extranjera en este currículo, con s
 atención al portugués.
 Otro aspecto prioritario de la Ley de Educación de Extremadura es la promoción del uso
 educativo de las tecnologías de la información y la comunicación (TIC), cuya importancia
-en relación con el currículo es igualmente reconocida en el Real Decreto 243/2022, de
+en relación con el currículo es igualmente reconocida en el [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de
 5 de abril, al incluir entre los objetivos generales de la etapa, en su artículo 7, letra g), lo
 siguiente: “Utilizar con solvencia y responsabilidad las tecnologías de la información y la
 comunicación”.
@@ -336,7 +339,7 @@ DISPONGO:
 de Bachillerato en Extremadura, de acuerdo con lo dispuesto en los artículos 6 y en el
 ## capítulo IV del Título I de la Ley Orgánica 2/2006, de 3 de mayo, de Educación y en el
 
-Real Decreto 243/2022, de 5 de abril, por el que se establecen la ordenación y las
+[Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril, por el que se establecen la ordenación y las
 enseñanzas mínimas del Bachillerato.
 2. Este decreto será de aplicación en todos los centros docentes que impartan las
 enseñanzas de Bachillerato en la Comunidad Autónoma de Extremadura.
@@ -523,7 +526,7 @@ menos, la forma de atención a la diversidad del alumnado, medidas relativas a l
 tutorial, los planes de convivencia, el plan de igualdad y el plan de lectura. Dicho
 proyecto deberá respetar los principios de no discriminación y de inclusión educativa
 como valores fundamentales, así como los principios y objetivos recogidos en la Ley
-citada en el apartado anterior y en la Ley Orgánica 8/1985, de 3 de julio, reguladora del
+citada en el apartado anterior y en la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del
 Derecho a la Educación, especificando medidas académicas que se adoptarán para
 favorecer y formar en la igualdad, particularmente de mujeres y hombres.
 3. Los centros adoptarán las medidas necesarias para compensar las carencias que
@@ -872,7 +875,7 @@ que el alumno o alumna supere una prueba donde acredite que tiene la competencia
 suficiente para cursar con garantías de aprovechamiento la nueva lengua extranjera
 solicitada. Dicha prueba será elaborada, aplicada y evaluada por el departamento
 didáctico correspondiente.
-5. En cumplimiento de lo establecido en el artículo 77 de la Ley 4/2011, de 7 de marzo,
+5. En cumplimiento de lo establecido en el artículo 77 de la [Ley 4/2011](../01_marco_normativo_general_y_organico/L4_2011_educacion_extremadura.md), de 7 de marzo,
 de Educación de Extremadura, en los centros sostenidos con fondos públicos, dentro
 de la oferta correspondiente a la materia de Segunda Lengua Extranjera, una de las
 lenguas ofertadas ha de ser necesariamente el portugués. La Administración educativa
@@ -1261,7 +1264,7 @@ su progreso. Tendrán, además, derecho a conocer las decisiones relativas a su
 evaluación y promoción, así como al acceso a los documentos oficiales de su evaluación
 y a las pruebas y documentos de las evaluaciones que se les realicen, en la parte
 referida al alumno o alumna de que se trate, sin perjuicio del respeto a las garantías
-establecidas en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos
+establecidas en la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos
 Personales y garantía de los derechos digitales, y demás normativa aplicable en materia
 de protección de datos de carácter personal.
 2. Los derechos referidos en el apartado anterior se hacen también extensivos al
@@ -1278,13 +1281,13 @@ decisiones de promoción, certificación u obtención del título correspondient
 
 1. Los documentos oficiales de evaluación son las actas de evaluación, el expediente
 académico, el historial académico y el informe personal por traslado, recogidos en los
-artículos 29, 30, 31, 32 y 33 del Real Decreto 243/2022, de 5 de abril. Dichos
+artículos 29, 30, 31, 32 y 33 del [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril. Dichos
 documentos serán desarrollados mediante la orden reguladora en materia de evaluación
 que establecerá la Consejería competente en materia de educación. Igualmente,
 desarrollará los procedimientos oportunos para garantizar la autenticidad de los
 documentos oficiales de evaluación, la integridad de los datos recogidos en los mismos
 y la supervisión y custodia, así como su conservación y traslado en caso de supresión
-o extinción del centro tal como recoge el artículo 34 del Real Decreto 243/2022, de 5 de
+o extinción del centro tal como recoge el artículo 34 del [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de
 abril.
 2. El historial académico, y en su caso el informe personal por traslado, se consideran
 documentos básicos para garantizar la movilidad del alumnado por todo el territorio
@@ -1295,8 +1298,8 @@ correspondiente.
 4. Dichos documentos podrán ser sustituidos por sus equivalentes realizados por
 medios electrónicos, informáticos o telemáticos, siempre que quede garantizada su
 autenticidad, integridad y conservación, y se cumplan las garantías y los requisitos
-establecidos por la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos
-Personales y garantía de los derechos digitales, por la Ley 39/2015, de 1 de octubre,
+establecidos por la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos
+Personales y garantía de los derechos digitales, por la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre,
 del Procedimiento Administrativo Común de las Administraciones Públicas, y por la
 normativa que las desarrolla.
 5. El expediente electrónico estará constituido, al menos, por los datos contenidos en
@@ -1314,7 +1317,7 @@ No Presentado (NP).
 1. La Consejería competente en materia de educación facilitará a los centros el ejercicio
 
 de su autonomía pedagógica, de organización y de gestión, en los términos recogidos
-en la Ley Orgánica 2/2006, de 3 de mayo, y en las normas que la desarrollan, favorecerá
+en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, y en las normas que la desarrollan, favorecerá
 el trabajo en equipo del profesorado y estimularán su actividad investigadora a partir de
 la práctica docente.
 2. Dicha Consejería contribuirá al desarrollo y adaptación del currículo por parte de los
@@ -1344,7 +1347,7 @@ favorecer la coordinación entre las diferentes etapas.
 ## Disposición adicional primera. Enseñanzas de religión.
 
 1. Las enseñanzas de religión se incluirán en el Bachillerato de acuerdo con lo
-establecido en la disposición adicional primera del Real Decreto 243/2022, de 5 de abril.
+establecido en la disposición adicional primera del [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril.
 2. Los centros docentes garantizarán que los padres, madres o tutores legales, o en su
 caso los alumnos y las alumnas, si fueran mayores de edad, al inicio del curso, puedan
 manifestar su voluntad de cursar o no la materia de Religión en alguna de las
@@ -1453,12 +1456,12 @@ edad del alumnado al que vayan dirigidos, así como al currículo establecido pa
 caso en el presente decreto.
 3. Asimismo, los materiales curriculares deberán reflejar y fomentar el respeto a los
 principios, valores, libertades, derechos y deberes constitucionales, así como a los
-principios y valores declarados en estos textos legales: la Ley Orgánica 2/2006, de 3 de
-mayo, de Educación; la Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de
-Protección Integral contra la Violencia de Género; la Ley Orgánica 3/2007, de 22 de
+principios y valores declarados en estos textos legales: la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de
+mayo, de Educación; la [Ley Orgánica 1/2004](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre, de Medidas de
+Protección Integral contra la Violencia de Género; la [Ley Orgánica 3/2007](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md), de 22 de
 marzo, para la igualdad efectiva de mujeres y hombres; la Ley 8/2011, de 23 de marzo,
 de Igualdad entre Mujeres y Hombres y contra la Violencia de Género en Extremadura,
-y la Ley Orgánica 8/2021, de 4 de junio, de protección integral a la infancia y la
+y la [Ley Orgánica 8/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md), de 4 de junio, de protección integral a la infancia y la
 adolescencia frente a la violencia. Valores todos ellos a los que ha de ajustarse toda la
 actividad educativa.
 4. La edición elegida de los libros de texto no podrá ser sustituida durante un periodo
@@ -1484,17 +1487,17 @@ departamentos de coordinación didáctica se ajuste a lo establecido en el Real 
 el ejercicio de la docencia en la Educación Secundaria Obligatoria, el Bachillerato, la
 Formación Profesional y las enseñanzas de régimen especial y se establecen las
 especialidades de los cuerpos docentes de Enseñanza Secundaria, modificado por el
-Real Decreto 665/2015, de 17 de julio, por el que se desarrollan determinadas
+[Real Decreto 665/2015](../../../estatal/02_gestion_y_administracion_centros/RD665_2015_desarrollan_determinadas_disposiciones_relativas_ejercicio_docencia.md), de 17 de julio, por el que se desarrollan determinadas
 disposiciones relativas al ejercicio de la docencia en la Educación Secundaria
 
 Obligatoria, el Bachillerato, la Formación Profesional y las enseñanzas de régimen
 especial, a la formación inicial del profesorado y a las especialidades de los cuerpos
 docentes de Enseñanza Secundaria.
 2. Por lo que respecta a las exigencias de titulación y especialización de los profesores
-de los centros privados, se ha de tener en cuenta el Real Decreto 860/2010, de 2 de
+de los centros privados, se ha de tener en cuenta el [Real Decreto 860/2010](../../../estatal/02_gestion_y_administracion_centros/RD860_2010_regulan_condiciones_formacion_inicial_profesorado_centros.md), de 2 de
 julio, por el que se regulan las condiciones de formación inicial del profesorado de los
 centros privados para ejercer la docencia en las enseñanzas de Educación Secundaria
-Obligatoria o de Bachillerato, modificado por el Real Decreto 665/2015, de 17 de julio.
+Obligatoria o de Bachillerato, modificado por el [Real Decreto 665/2015](../../../estatal/02_gestion_y_administracion_centros/RD665_2015_desarrollan_determinadas_disposiciones_relativas_ejercicio_docencia.md), de 17 de julio.
 3. La atribución a las diferentes especialidades docentes de determinadas materias
 optativas se realizará como sigue:
 a) Inteligencia Artificial: profesorado de las especialidades de Tecnología, Matemáticas,
@@ -1509,7 +1512,7 @@ han sido relacionados anteriormente.
 En lo referente a las convalidaciones y exenciones entre las enseñanzas profesionales
 de Música y Danza y algunas materias del Bachillerato, así como los efectos que sobre
 la materia de Educación Física deba tener la condición de deportista de alto rendimiento,
-se estará a lo dispuesto en el Real Decreto 242/2009, de 27 de febrero, por el que se
+se estará a lo dispuesto en el [Real Decreto 242/2009](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD242_2009_establecen_convalidaciones_entre_ensenanzas_profesionales_musica.md), de 27 de febrero, por el que se
 establecen convalidaciones entre las enseñanzas profesionales de Música y de Danza
 y la Educación Secundaria Obligatoria y el Bachillerato, así como los efectos que sobre
 la materia de Educación Física deben tener la condición de deportista de alto nivel o alto
@@ -1521,7 +1524,7 @@ tener la condición de deportista de alto nivel o alto rendimiento y las enseña
 profesionales de danza.
 ## Disposición adicional séptima. Simultaneidad de estudios.
 
-En virtud de lo dispuesto en el artículo 47 de la Ley Orgánica 2/2006, de 3 de mayo, el
+En virtud de lo dispuesto en el artículo 47 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, el
 alumnado que curse enseñanzas profesionales de Música o Danza podrá simultanear
 estas enseñanzas con el Bachillerato, de acuerdo con lo regulado en la Orden de 12 de
 julio de 2010, por la que se regula el procedimiento de convalidación entre las
@@ -52048,3 +52051,22 @@ Matemáticas Aplicadas a las Ciencias
 Sociales II
 Tecnología e Ingeniería I
 Tecnología e Ingeniería II
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-2007-6115**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+- [**BOE-A-2009-3424**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD242_2009_establecen_convalidaciones_entre_ensenanzas_profesionales_musica.md)
+- [**BOE-A-2010-11426**](../../../estatal/02_gestion_y_administracion_centros/RD860_2010_regulan_condiciones_formacion_inicial_profesorado_centros.md)
+- [**BOE-A-2015-8043**](../../../estatal/02_gestion_y_administracion_centros/RD665_2015_desarrollan_determinadas_disposiciones_relativas_ejercicio_docencia.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
+- [**L4_2011 Ley de Educacion de Extremadura**](../01_marco_normativo_general_y_organico/L4_2011_educacion_extremadura.md)
+

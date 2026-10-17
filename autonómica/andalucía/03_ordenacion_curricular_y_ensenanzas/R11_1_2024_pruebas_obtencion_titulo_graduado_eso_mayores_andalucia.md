@@ -1,5 +1,5 @@
 ---
-id: norm-and-r11-1-2024-pruebas-obtencion-titulo-graduado-eso-mayores-andalucia
+id: norm-and-r-11-1-2024
 titulo: Resolución de 11 de enero de 2024, de Dirección General de Ordenación, Inclusión,
   Participación y Evaluación Educativa, por la que se convocan, para el año 2024,
   las pruebas para la obtención del Título de Graduado en Educación Secundaria Obligatoria
@@ -17,7 +17,7 @@ fecha_disposicion: '2024-01-11'
 fecha_publicacion: '2024-01-19'
 boletin: BOJA
 numero_boletin: '14'
-estado: Vigente
+estado: Derogada
 redaccion: original
 fuente_oficial: http://www.juntadeandalucia.es/boja/2024/14/13
 fuente_pdf_oficial: http://www.juntadeandalucia.es/boja/2024/14/BOJA24-014-00008-40105-01_00295487.pdf
@@ -26,14 +26,18 @@ clasificacion:
   subcategoria: Educación Secundaria Obligatoria
 fundamentos_derecho:
 - norma_id: norm-and-o-16-9-2019
-- norma_id: norm-can-o-2011-12-20-premios-extraordinarios-bachillerato
-- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-l-39-2015
 - norma_id: norm-es-2021-20113
 - norma_id: norm-es-rd-217-2022
 - norma_id: norm-es-2010-12201
+relaciones: {}
+categoria: 03_ordenacion_curricular_y_ensenanzas
+fecha_promulgacion: '2024-01-19'
+comunidad_autonoma: Andalucía
 ---
-# Resolución de 11 de enero de 2024, de Dirección General de Ordenación, Inclusión, Participación y Evaluación Educativa, por la que se convocan, para el año 2024, las pruebas para la obtención del Título de Graduado en Educación Secundaria Obligatoria para personas mayores de dieciocho años y se establecen determinados aspectos de su organización, en virtud de lo establecido en la [Orden de 16 de septiembre de 2019](./O16_9_2019_pruebas_obtencion_titulo_graduado_eso_mayores_andalucia.md), que las regula y por la que se determina proceso específico de obtención de clave iANDE dirigido a las personas interesadas en la inscripción de las pruebas extraordinarias de obtención de título.
+
+# Resolución de 11 de enero de 2024, de Dirección General de Ordenación, Inclusión, Participación y Evaluación Educativa, por la que se convocan, para el año 2024, las pruebas para la obtención del Título de Graduado en Educación Secundaria Obligatoria para personas mayores de dieciocho años y se establecen determinados aspectos de su organización, en virtud de lo establecido en la Orden de 16 de septiembre de 2019, que las regula y por la que se determina proceso específico de obtención de clave iANDE dirigido a las personas interesadas en la inscripción de las pruebas extraordinarias de obtención de título.
 
 ## Preámbulo
 
@@ -48,7 +52,7 @@ establecido en la [Orden de 16 de septiembre de 2019](./O16_9_2019_pruebas_obten
 que se determina proceso específico de obtención de clave iANDE dirigido a 
 las personas interesadas en la inscripción de las pruebas extraordinarias de 
 obtención de título.
-La [Ley Orgánica 2/2006](../../canarias/05_alumnado_y_servicios_escolares/O20_12_2011_crean_premios_extraordinarios_bachillerato_comunidad_autonoma_canarias.md), de 3 de mayo, de educación, en su redacción dada por la Ley 
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación, en su redacción dada por la Ley 
 Orgánica 3/2020, de 29 de diciembre, en el artículo 66.1 establece que la educación de 
 personas adultas tiene la finalidad de ofrecer a todas las personas mayores de dieciocho 
 años la posibilidad de adquirir, actualizar, completar o ampliar sus conocimientos 
@@ -513,3 +517,15 @@ los mismos, como los relojes que aportan algunas de estas prestaciones. Todos es
 elementos deben estar fuera del alcance de quienes se están examinando. En este 
 sentido, todas las personas participantes deberán mantener los pabellones auditivos 
 despejados para la verificación de que no se usan dispositivos auditivos no permitidos.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**O16_9_2019 Pruebas Graduado ESO Mayores Andalucia**](./O16_9_2019_pruebas_obtencion_titulo_graduado_eso_mayores_andalucia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
+- [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
+- [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

@@ -37,12 +37,11 @@ relaciones:
   fundamentos_derecho:
   - norma_id: norm-can-l-6-2014
   articulos:
-  - norma_id: '1'
   - norma_id: norm-es-rd-2377-1985
 fuente_pdf_oficial: https://sede.gobiernodecanarias.org/boc/boc-a-2010-158-4691.pdf
 fuente_juriscan: http://www.gobiernodecanarias.org/juriscan/ficha.jsp?id=63878
+fundamentos_derecho: []
 ---
-
 # Resolución de 28 de julio de 2010, de la Dirección General de Promoción Educativa, por la que se modifica el modelo al que ha de ajustarse la certificación del acuerdo del Consejo Escolar de los centros privados concertados, en relación a la justificación de las cantidades recibidas en concepto de «otros gastos» (BOC n.º 158, de 12 de agosto).
 
 ## Preámbulo
@@ -51,9 +50,9 @@ Consejería de Educación, Universidades, Cultura y Deportes Resolución de 28 d
 Primero.- Por Orden de la Consejería de Educación, Cultura y Deportes de 31 de diciembre de 1990 (BOC nº 16, de 6.2.91), se reguló el procedimiento de justificación de las cantidades que en concepto de "otros gastos" perciben los centros privados concertados de Canarias, atribuyéndose a esta Dirección General, en su disposición adicional, facultades para dictar las instrucciones precisas para el desarrollo y aplicación de la misma.
 Segundo.- En virtud de la delegación atribuida en la disposición adicional de la mencionada Orden de 31 de diciembre de 1990, se dictó, por esta Dirección General, la Resolución de 10 de julio de 1995, por la que se aprueba el modelo al que han de ajustarse las certificaciones acreditativas de los acuerdos adoptados por los Consejos Escolares de centros concertados en relación con la justificación de los gastos realizados con cargo a las cantidades recibidas de esta Consejería (BOC nº 106, de 14.8.95).
 Tercero.- Se hace necesario, sin embargo, modificar y simplificar el modelo aprobado en la mencionada Resolución, de tal manera que los centros privados concertados puedan justificar las cantidades recibidas por todos los niveles educativos en un único impreso, con un único certificado del Consejo Escolar. FUNDAMENTOS DE DERECHO
-Primero.- El artículo 40 l [Real.
+Primero.- El artículo 40 l Real.
 
-Decreto 2377/1985](../../../estatal/02_gestion_y_administracion_centros/RD2377_1985_aprueba_reglamento_normas_basicas_conciertos_educativos.md), de 18 de diciembre, por el que se aprueba el Reglamento de Normas Básicas sobre Conciertos Educativos (BOE nº 310, de 27.12.85), que establece lo siguiente:
+Decreto 2377/1985, de 18 de diciembre, por el que se aprueba el Reglamento de Normas Básicas sobre Conciertos Educativos (BOE nº 310, de 27.12.85), que establece lo siguiente:
 "Las cantidades abonadas por la Administración para los otros gastos del centro concertado se justificarán, al final de cada curso escolar, mediante aportación por el titular de la certificación del acuerdo del Consejo Escolar aprobatorio de las cuentas."
 Segundo.- El artículo 2 l.
 
@@ -105,26 +104,29 @@ DIFERENCIA ENTRE LOS INGRESOS RECIBIDOS Y LOS GASTOS REALIZADOS EN EL FUNCIONAMI
 
 ### Relaciones Directas
 
-- **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- **Fundamentado en**: [**RD2377_1985 Reglamento de Conciertos Educativos**](../../../estatal/02_gestion_y_administracion_centros/RD2377_1985_aprueba_reglamento_normas_basicas_conciertos_educativos.md)
-- **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Desarrolla**: [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
+- **Fundamentado en**: **L6_2014 Ley Canaria de Educacion**
+- **Fundamentado en**: **RD2377_1985 Reglamento de Conciertos Educativos**
+- **Fundamentado en**: **LO2_2006 Ley Organica de Educacion**
+- **Fundamentado en**: **L39_2015 Procedimiento Administrativo Comun**
+- **Desarrolla**: **LO2_2006 Ley Organica de Educacion**
+- **Desarrolla**: **RD132_2010 Requisitos Minimos de Centros Docentes**
 
 ### Fundamentos de Derecho
 
-- [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
-- [**RD2377_1985 Reglamento de Conciertos Educativos**](../../../estatal/02_gestion_y_administracion_centros/RD2377_1985_aprueba_reglamento_normas_basicas_conciertos_educativos.md)
+- **L6_2014 Ley Canaria de Educacion**
+- **RD2377_1985 Reglamento de Conciertos Educativos**
 
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Estructura y Concordancias Granulares
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Desarrolla**: [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
+### Relaciones Directas
 - **Fundamentado en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - **Fundamentado en**: [**RD2377_1985 Reglamento de Conciertos Educativos**](../../../estatal/02_gestion_y_administracion_centros/RD2377_1985_aprueba_reglamento_normas_basicas_conciertos_educativos.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Desarrolla**: [**RD132_2010 Requisitos Minimos de Centros Docentes**](../../../estatal/02_gestion_y_administracion_centros/RD132_2010_establecen_requisitos_minimos_centros_impartan_ensenanzas.md)
+- **Fundamentos derecho**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
+- **Articulos**: [**RD2377_1985 Reglamento de Conciertos Educativos**](../../../estatal/02_gestion_y_administracion_centros/RD2377_1985_aprueba_reglamento_normas_basicas_conciertos_educativos.md)
+

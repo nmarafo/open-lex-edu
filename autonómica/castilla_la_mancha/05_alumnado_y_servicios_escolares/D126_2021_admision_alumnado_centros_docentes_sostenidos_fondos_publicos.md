@@ -1,7 +1,9 @@
 ---
 id: norm-clm-d126-2021
 codigo_sintetizado: D126/2021
-titulo: Decreto 126/2021, de 28 de diciembre, por el que se regula la admisión del alumnado en centros docentes no universitarios sostenidos con fondos públicos de la Comunidad Autónoma de Castilla-La Mancha
+titulo: Decreto 126/2021, de 28 de diciembre, por el que se regula la admisión del
+  alumnado en centros docentes no universitarios sostenidos con fondos públicos de
+  la Comunidad Autónoma de Castilla-La Mancha
 jurisdiccion: Castilla-La Mancha
 ambito: Autonómico
 organo_emisor: Consejería de Educación, Cultura y Deportes
@@ -23,15 +25,15 @@ tags:
 - centros-sostenidos-fondos-publicos
 - baremacion
 - Castilla-La Mancha
-relaciones:
-  fundamentado_en:
-  - norma_id: norm-est-lo-2-2006
-    tipo: Ley Orgánica
-    numero: 2/2006
-    titulo: Ley Orgánica 2/2006, de 3 de mayo, de Educación
-  desarrolla: []
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-2015-8470
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-clm-l-7-2010
 ---
-
 # Decreto 126/2021, de 28 de diciembre, por el que se regula la admisión del alumnado en centros docentes no universitarios sostenidos con fondos públicos de la Comunidad Autónoma de Castilla-La Mancha
 
 ## Preámbulo
@@ -48,7 +50,7 @@ Infantil, Educación Primaria, Educación Secundaria Obligatoria y Bachillerato 
 
 Castilla-La Mancha. [2022/40]
 
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación, modificada por la Ley Orgánica 3/2020, de 29 de diciembre,
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por la Ley Orgánica 3/2020, de 29 de diciembre,
 
 establece en el Capítulo I, del Título preliminar, artículo 1.a), 1. a) bis y 1b) como principios y fines del sistema educativo
 
@@ -68,7 +70,7 @@ culturales, económicas y sociales, con especial atención a las que se deriven 
 
 Con el fin de hacer efectivo el principio de equidad en el ejercicio del derecho a la educación, en el Capítulo I, Título II
 
-de la Ley Orgánica 2/2006, de 3 de mayo, hace referencia al alumnado con necesidad específica de apoyo educativo y
+de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, hace referencia al alumnado con necesidad específica de apoyo educativo y
 
 recoge las acciones dirigidas hacia las personas, grupos, entornos sociales y ámbitos territoriales que se encuentren en
 
@@ -82,13 +84,13 @@ forma que se eviten desigualdades derivadas de factores sociales, económicos, c
 
 otra índole.
 
-Para atender la igualdad de oportunidades en el mundo rural, el artículo 82 de la Ley Orgánica 2/2006, de 3 de mayo,
+Para atender la igualdad de oportunidades en el mundo rural, el artículo 82 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo,
 
 establece que se tendrá en cuenta el carácter específico de la escuela rural, proporcionándole los medios y sistemas
 
 organizativos necesarios para atender a sus necesidades particulares y garantizar la igualdad de oportunidades.
 
-La Ley Orgánica 2/2006, de 3 de mayo, en su artículo 84.1, establece que las Administraciones educativas regularán
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, en su artículo 84.1, establece que las Administraciones educativas regularán
 
 la admisión de alumnos y alumnas en centros públicos y privados concertados de tal forma que garantice el derecho
 
@@ -124,13 +126,13 @@ o étnico, sexo, religión, opinión, discapacidad, edad, enfermedad, orientaci�
 
 otra condición o circunstancia personal o social.
 
-El artículo 127 de la Ley Orgánica 2/2006, de 3 de mayo en su apartado e) establece que corresponde a los consejos
+El artículo 127 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo en su apartado e) establece que corresponde a los consejos
 
 escolares de los centros públicos la competencia para decidir sobre la admisión del alumnado con sujeción a lo
 
 establecido en esta Ley y disposiciones que la desarrollen. En los centros docentes privados concertados el artículo 57,
 
-apartado c) de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación, establece que corresponde
+apartado c) de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, establece que corresponde
 
 AÑO XLI  Núm. 5 10 de enero de 2022 565
 
@@ -172,7 +174,7 @@ la misma lo desarrollen y sin perjuicio de las facultades que atribuye al Estado
 
 ## artículo 149 y de la Alta Inspección para su cumplimiento y garantía.
 
-La Ley 7/2010, de 20 de Julio, de Educación de Castilla-La Mancha,  regula el modelo educativo, y se estructura
+La [Ley 7/2010](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md), de 20 de Julio, de Educación de Castilla-La Mancha,  regula el modelo educativo, y se estructura
 
 como respuesta a la voluntad de progreso de Castilla-La Mancha y a las necesidades de su configuración territorial
 
@@ -188,9 +190,9 @@ Dentro del marco competencial, se aprobó el Decreto 1/2017, de 10 de enero, que
 
 de admisión del alumnado en centros docentes públicos y privados concertados no universitarios de Castilla-La
 
-Mancha, adaptándose a las modificaciones normativas introducidas en la Ley Orgánica 2/2006, de 3 de mayo, por
+Mancha, adaptándose a las modificaciones normativas introducidas en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, por
 
-la Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa, y por la Ley 26/2015, de 28 de
+la Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa, y por la [Ley 26/2015](../../../estatal/01_marco_normativo_general_y_organico/L26_2015_modificacion_sistema_proteccion_infancia_adolescencia.md), de 28 de
 
 julio, de modificación del sistema de protección a la infancia y la adolescencia, la necesidad de impulsar los ejes
 
@@ -204,7 +206,7 @@ La aprobación de este decreto, que deroga expresamente el anterior,  responde a
 
 admisión del alumnado en los centros docentes públicos y privados concertados no universitarios de Castilla-La
 
-Mancha a la Ley Orgánica 3/2020, de 29 de diciembre de modificación de la Ley Orgánica 2/2006, de 3 de mayo,
+Mancha a la Ley Orgánica 3/2020, de 29 de diciembre de modificación de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo,
 
 con la finalidad de ampliar los criterios de valoración y desempate entre las personas solicitantes y reforzar el acceso
 
@@ -324,7 +326,7 @@ las enseñanzas de carácter gratuito, imponer a las familias la obligación de 
 
 asociaciones, ni establecer servicios obligatorios asociados a las enseñanzas que requieran aportación económica
 
-por parte de las familias del alumnado. En el marco de lo dispuesto en el artículo 51 de la Ley Orgánica 8/1985, de 3
+por parte de las familias del alumnado. En el marco de lo dispuesto en el artículo 51 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3
 
 de julio, reguladora del Derecho a la Educación, quedan excluidas de esta categoría las actividades extraescolares,
 
@@ -374,7 +376,7 @@ centros adscritos o soliciten modalidades de Bachillerato que no se ofertan en o
 
 en cuyo caso todos concurrirán en igualdad de condiciones y según los criterios marcados por este decreto.
 
-4. Igualmente, de conformidad con el artículo 85, apartado 3, de la Ley Orgánica 2/2006, de 3 de mayo, aquellos
+4. Igualmente, de conformidad con el artículo 85, apartado 3, de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, aquellos
 
 alumnos y alumnas que cursen simultáneamente enseñanzas regladas de música y danza y enseñanzas de
 
@@ -410,7 +412,7 @@ teniendo en cuenta las consignaciones presupuestarias existentes y atendiendo a 
 
 economía en el uso de los recursos públicos.
 
-2. Según lo establecido  en el artículo 87.2 , párrafo segundo, de la Ley Orgánica 2/2006, de 3 de mayo, la Consejería
+2. Según lo establecido  en el artículo 87.2 , párrafo segundo, de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, la Consejería
 
 competente en materia de educación podrá autorizar un incremento de hasta un diez por ciento del número máximo
 
@@ -528,7 +530,7 @@ j) La condición de víctima de violencia de género o de terrorismo.
 
 AÑO XLI  Núm. 5 10 de enero de 2022 569
 
-2. En las enseñanzas de Bachillerato, de acuerdo con el artículo 85, apartado 1, de la Ley Orgánica 2/2006, de 3 de
+2. En las enseñanzas de Bachillerato, de acuerdo con el artículo 85, apartado 1, de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de
 
 mayo, se considerará también como criterio de admisión el expediente académico.
 
@@ -554,7 +556,7 @@ miembros de la familia o a un cambio de residencia derivado de actos de violenci
 
 escolar.
 
-Según lo dispuesto en la disposición adicional vigésimo primera de la Ley Orgánica 2/2006, de 3 de mayo, el
+Según lo dispuesto en la disposición adicional vigésimo primera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, el
 
 alumnado afectado por cambios de centro derivados de actos de violencia de género, terrorismo o acoso escolar no
 
@@ -570,7 +572,7 @@ declarados todos o parte de ellos por los solicitantes para su valoración indep
 
 en el artículo 11.
 
-6. De conformidad con el artículo 84, apartado 5, de la Ley Orgánica 2/2006, de 3 de mayo, los centros públicos
+6. De conformidad con el artículo 84, apartado 5, de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, los centros públicos
 
 adscritos a otros centros públicos, que impartan etapas diferentes, se considerarán únicos a efectos de aplicación
 
@@ -582,7 +584,7 @@ de los criterios de admisión anteriormente citados.
 
 1. El consejo escolar de los centros públicos decidirá sobre la admisión del alumnado de su centro, con sujeción a lo
 
-establecido en la Ley Orgánica 2/2006, de 3 de mayo, en este decreto y en su normativa de desarrollo.
+establecido en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, en este decreto y en su normativa de desarrollo.
 
 2. En los centros privados concertados, corresponde a sus titulares esta competencia, debiendo el consejo escolar
 
@@ -678,11 +680,11 @@ telemático del formulario que estará disponible en la plataforma educativa hab
 
 modelo que se determine en la correspondiente convocatoria anual. Las solicitudes también podrán presentarse a
 
-través de cualquiera de los medios previstos en el artículo 16.4 de la Ley 39/2015, de 1 de octubre, del Procedimiento
+través de cualquiera de los medios previstos en el artículo 16.4 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento
 
 Administrativo Común de las Administraciones públicas, en la forma prevista en la correspondiente convocatoria.
 
-4. De conformidad con lo establecido en el artículo 86.3 de la Ley Orgánica 2/2006, de 3 de mayo, las solicitudes
+4. De conformidad con lo establecido en el artículo 86.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, las solicitudes
 
 podrán presentarse ante el centro en el que se desee la escolarización, ante las Comisiones Provinciales de
 
@@ -1044,11 +1046,11 @@ obligaciones que le asigna el Reglamento (UE) 2016/679 del Parlamento Europeo y 
 
 libre circulación de estos datos y por el que se deroga la Directiva 95/46/CE (Reglamento general de protección de
 
-datos) y la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos
+datos) y la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos
 
 digitales.
 
-2. De conformidad con lo dispuesto en el artículo 5.1 de la Ley Orgánica 3/2018, de 5 de diciembre, el responsable
+2. De conformidad con lo dispuesto en el artículo 5.1 de la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, el responsable
 
 del tratamiento de datos, así como las personas que intervengan en cualquier fase de este, estarán sujetos al deber
 
@@ -1142,7 +1144,7 @@ incurrirse.
 
 2. La infracción de tales normas por los titulares de los centros concertados podrá dar lugar a las sanciones previstas
 
-en el artículo 62, apartados 4, 5 y 6, de la Ley Orgánica 8/1985, de 3 de julio.
+en el artículo 62, apartados 4, 5 y 6, de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio.
 
 ## Disposición derogatoria única. Derogación normativa.
 
@@ -1175,3 +1177,16 @@ La Consejera de Educación, Cultura y Deportes
 ROSA ANA RODRÍGUEZ PÉREZ
 
 AÑO XLI  Núm. 5 10 de enero de 2022 576
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-2015-8470**](../../../estatal/01_marco_normativo_general_y_organico/L26_2015_modificacion_sistema_proteccion_infancia_adolescencia.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**L7_2010 Ley de Educacion de Castilla-La Mancha**](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md)
+

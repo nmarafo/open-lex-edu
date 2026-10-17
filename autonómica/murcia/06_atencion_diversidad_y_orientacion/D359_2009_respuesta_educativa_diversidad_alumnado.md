@@ -28,10 +28,11 @@ tags:
 relaciones:
   desarrolla:
   - norma_id: norm-es-lo-2-2006
-  fundamentado_en:
-  - norma_id: norm-es-constitucion-1978
+fundamentos_derecho:
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-mur-l-7-2007
 ---
-
 ## Preámbulo
 
 Decreto 359/2009, de 30 de octubre, por el que se establece y regula la respuesta educativa a la diversidad del alumnado en la Comunidad Autónoma de la Región de Murcia.
@@ -42,11 +43,11 @@ El Sistema educativo de la Región de Murcia viene construyéndose desde el punt
 
 Por Real Decreto 938/1999, de 4 de junio , se traspasaron las funciones y servicios de la Administración del Estado a la Comunidad Autónoma de la Región de Murcia en materia de enseñanza no universitaria y por Decreto 52/1999, de 2 de julio , se aceptaron dichas competencias y se atribuyeron a la Consejería de Educación y Cultura las funciones y servicios transferidos.
 
-En el marco normativo de la Ley Orgánica 2/2006, de 3 de mayo , referente inmediato para todas las actuaciones de las Comunidades Autónomas, esta Administración aborda por primera vez en nuestro ordenamiento con el rango reglamentario de decreto la intervención de ésta sobre una realidad socioeducativa evidente: la diversidad del alumnado, a la que si bien viene dándose respuesta institucional, al abrigo del mandato de desarrollo de la precitada Ley Orgánica se abre la oportunidad de rediseñar la respuesta, y precisar medidas e instrumentos para el logro de los objetivos de educación en igualdad de oportunidades, partiendo de que la Educación es un servicio público esencial de la comunidad que debe ser asequible a todos, sin distinción ninguna de condiciones sociales o políticas, de credo o culturales; acceso en igualdad que se correlaciona con la obligación de los poderes públicos de garantizar su prestación con regularidad y continuidad, y adaptada progresivamente a los cambios sociales y necesidades del alumnado.
+En el marco normativo de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo , referente inmediato para todas las actuaciones de las Comunidades Autónomas, esta Administración aborda por primera vez en nuestro ordenamiento con el rango reglamentario de decreto la intervención de ésta sobre una realidad socioeducativa evidente: la diversidad del alumnado, a la que si bien viene dándose respuesta institucional, al abrigo del mandato de desarrollo de la precitada Ley Orgánica se abre la oportunidad de rediseñar la respuesta, y precisar medidas e instrumentos para el logro de los objetivos de educación en igualdad de oportunidades, partiendo de que la Educación es un servicio público esencial de la comunidad que debe ser asequible a todos, sin distinción ninguna de condiciones sociales o políticas, de credo o culturales; acceso en igualdad que se correlaciona con la obligación de los poderes públicos de garantizar su prestación con regularidad y continuidad, y adaptada progresivamente a los cambios sociales y necesidades del alumnado.
 
 Es por tanto un imperativo para la actuación de la Administración educativa el fomento de los valores que la Ley Orgánica de Educación establece y que son objetivo fundamental de la educación para los agentes educativos: lograr la necesaria cohesión social, entendiendo por ésta el fomento de la convivencia democrática, el respeto a las diferencias individuales y la promoción de la solidaridad e inclusión, evitando la discriminación. La educación ha de combinar la calidad con la equidad en la oferta educativa, logrando que todos los ciudadanos puedan recibir una educación y una formación de calidad.
 
-El presente Decreto ha sido permeable a otras normas no materialmente educativas, que se toman como referencias inspiradoras y de necesario cumplimiento, como la Ley 13/1982, de 7 de abril, de integración social de los minusválidos , la Ley 51/2003, de 2 de diciembre, de igualdad de oportunidades, no discriminación y accesibilidad universal de las personas con discapacidad y la norma básica regional Ley 7/2007, de 4 de abril , para la Igualdad entre Mujeres y Hombres, y de Protección contra la Violencia de Género en la Región de Murcia.
+El presente Decreto ha sido permeable a otras normas no materialmente educativas, que se toman como referencias inspiradoras y de necesario cumplimiento, como la Ley 13/1982, de 7 de abril, de integración social de los minusválidos , la Ley 51/2003, de 2 de diciembre, de igualdad de oportunidades, no discriminación y accesibilidad universal de las personas con discapacidad y la norma básica regional [Ley 7/2007](../07_convivencia_bienestar_y_protocolos/L7_2007_igualdad_mujeres_hombres_proteccion_violencia_genero.md), de 4 de abril , para la Igualdad entre Mujeres y Hombres, y de Protección contra la Violencia de Género en la Región de Murcia.
 
 Asimismo, respecto al ordenamiento regional, cabe señalar que este decreto establece una relación de complementariedad con otras disposiciones vigentes con las que debe guardar armonía, como los decretos aprobatorios de los currículos de las diversas enseñanzas, el Decreto 254/2008, de 1 de agosto , por el que se establece el currículo del Segundo Ciclo de la Educación Infantil en la Comunidad Autónoma de la Región de Murcia, el Decreto 286/2007 de 7 de septiembre , por el que se establece el currículo de la Educación Primaria en la Comunidad Autónoma de la Región de Murcia, el Decreto 291/2007, de 14 de septiembre , por el que se establece el currículo de la Educación Secundaria Obligatoria en la Comunidad Autónoma de la Región de Murcia y el Decreto 262/2008, de 5 de septiembre , por el que se establece el currículo del Bachillerato en la Comunidad Autónoma de la Región de Murcia. Asimismo, respecto a los antecedentes normativos regionales, hacer constar la existencia de diferentes normas con rango de orden que fueron abordando, con cierta dispersión, medidas y servicios para atender las necesidades específicas de los alumnos y alumnas, por lo que la presente disposición reglamentaria ha recogido igualmente aquellos preceptos que se han demostrado eficaces.
 
@@ -118,7 +119,7 @@ El presente Decreto es de aplicación en todos los centros docentes públicos y 
 
 Conforme establece el
 
-artículo 71.2 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 71.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , se considera alumnado con necesidad específica de apoyo educativo, receptor de medidas de atención educativa diferente a la ordinaria, todo aquél que requiera por un período de su escolarización o a lo largo de toda ella determinados apoyos y atenciones educativas por presentar:
 
@@ -182,7 +183,7 @@ Las medidas de atención a la diversidad estarán orientadas a las necesidades e
 
 Los centros educativos actuarán ante la diversidad del alumnado respondiendo de manera equitativa ante los nuevos retos y dificultades que la misma pueda generar. Para ello, el Proyecto Educativo de centro acogerá positivamente el respeto a los principios de no discriminación y de inclusión educativa como valores fundamentales, conforme establece el
 
-artículo 121.2 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 121.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 .
 
@@ -190,7 +191,7 @@ artículo 121.2 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
 
 Sin perjuicio de lo dispuesto en el
 
-artículo 71.4 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 71.4 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , se considera a los centros docentes, en el ejercicio de su autonomía, los agentes directos e inmediatos de la atención a la diversidad y les corresponde, en su ámbito de actuación, adoptar las medidas generales de atención a la diversidad facilitando el acceso y permanencia en el sistema educativo de su alumnado, las medidas de apoyo ordinario proporcionando una atención individualizada a la diversidad de su alumnado y las medidas de apoyo específico ofreciendo al alumnado que presenta necesidad específica de apoyo educativo una respuesta educativa adecuada con objeto de que alcance el máximo desarrollo de sus capacidades personales y las competencias básicas y objetivos de etapa.
 
@@ -422,7 +423,7 @@ Son destinatarios de estas medidas de apoyo específico todo el alumnado escolar
 
 Conforme a lo establecido en el
 
-artículo 27.3 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 27.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , los programas de diversificación curricular estarán orientados a la consecución del título de Graduado en Educación Secundaria Obligatoria.
 
@@ -452,7 +453,7 @@ Corresponde a los centros educativos adecuar los programas de diversificación c
 
 Conforme a lo establecido en el
 
-artículo 30.1 de la Ley Orgánica 2/2006, de Educación
+artículo 30.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de Educación
 
 , corresponde a la Consejería con competencias en educación organizar los programas de cualificación profesional inicial destinados al alumnado mayor de dieciséis años, cumplidos antes del 31 de diciembre del año del inicio del programa, que no hayan obtenido el título de Graduado en Educación Secundaria Obligatoria.
 
@@ -464,7 +465,7 @@ artículo 14.2 del Real Decreto 1631/2006, de 29 de diciembre
 
 , por el que se establecen las enseñanzas mínimas correspondientes a la Educación Secundaria Obligatoria, excepcionalmente, y con el acuerdo de alumnos y padres o tutores legales, dicha edad podrá reducirse a quince años para aquellos alumnos que una vez cursado segundo, no estén en condiciones de promocionar a tercero y hayan repetido ya una vez en la etapa. En todo caso, su incorporación requerirá la evaluación tanto académica como psicopedagógica y la intervención de la Consejería con competencias en educación, en los términos que ésta establezca, y el compromiso por parte del alumno de cursar los módulos a los que hace referencia el
 
-artículo 30.3.c) de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 30.3.c) de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 .
 
@@ -490,7 +491,7 @@ En esta oferta, se organizarán los programas de cualificación profesional en s
 
 Conforme a lo establecido en el
 
-artículo 71.3 de la Ley Orgánica 2/2006, de Educación
+artículo 71.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de Educación
 
 , la atención integral al alumnado con necesidad específica de apoyo educativo se iniciará desde el mismo momento en que dicha necesidad sea identificada y se regirá por los principios de normalización e inclusión.
 
@@ -502,7 +503,7 @@ La Consejería con competencias en educación establecerá los procedimientos de
 
 De conformidad con lo establecido en el artículo 71.4. de la
 
-Ley Orgánica 2/2006, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de Educación
 
 , se asegurará la participación de los padres o tutores legales en las decisiones que afecten a los procesos educativos de este alumnado. Asimismo, se adoptarán las medidas oportunas para que los padres y madres o tutores legales de estos alumnos reciban el adecuado asesoramiento individualizado, así como la información necesaria que les ayude en la educación de sus hijos.
 
@@ -542,7 +543,7 @@ La evaluación y promoción de los alumnos y alumnas con necesidades específica
 
 La evaluación y promoción del alumnado con necesidades educativas especiales, a los que se refiere el
 
-artículo 73 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 73 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , tendrá como referente los objetivos y criterios de evaluación fijados en las adaptaciones curriculares significativas realizadas por el equipo docente. Las materias con adaptaciones curriculares significativas se consignarán en los documentos de evaluación con un asterisco (*) junto a las calificaciones de las mismas.
 
@@ -550,7 +551,7 @@ artículo 73 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
 
 Asimismo y conforme establece el
 
-artículo 74.3 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 74.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , la evaluación del alumnado que presenta necesidades educativas especiales permitirá proporcionarles la orientación adecuada y modificar el plan de actuación así como la modalidad de escolarización, de modo que pueda favorecerse, siempre que sea posible, el acceso del alumnado a un régimen de mayor integración.
 
@@ -572,7 +573,7 @@ LE0000617198_20180318
 
 Conforme establece el
 
-artículo 73 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 73 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , se entiende por alumnado que presenta necesidades educativas especiales, aquél que requiera, por un periodo de su escolarización o a lo largo de toda ella, determinados apoyos y atenciones educativas específicas derivadas de discapacidad o trastornos graves de la conducta.
 
@@ -596,7 +597,7 @@ Cuando las necesidades educativas especiales del alumnado sean consideradas grav
 
 Conforme establece el
 
-artículo 74.1 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 74.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , la escolarización de este alumnado en unidades o centros de educación especial, que podrá extenderse hasta los veintiún años, sólo se llevará a cabo cuando sus necesidades no puedan ser atendidas en el marco de las medidas de atención a la diversidad de los centros ordinarios.
 
@@ -644,7 +645,7 @@ LE0000550314_20150410
 
 Conforme a lo establecido en el
 
-artículo 76 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 76 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , la Consejería con competencias en educación adoptará las medidas necesarias para identificar al alumnado con altas capacidades intelectuales y valorar de forma temprana sus necesidades. Asimismo, desarrollará en los centros educativos programas y planes de actuación específicos adecuados a dichas necesidades.
 
@@ -668,7 +669,7 @@ La adaptación curricular específica deberá contemplar la ampliación y/o enri
 
 En caso necesario, previa emisión de los informes pertinentes, corresponde a la Consejería con competencias en educación impulsar la adopción por el Gobierno de medidas de flexibilización de la duración de cada etapa, conforme al
 
-artículo 77 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 77 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 .
 
@@ -678,7 +679,7 @@ artículo 77 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
 
 De conformidad con lo establecido en el
 
-artículo 79 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 79 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , la Consejería con competencias en educación desarrollará programas específicos para los alumnos que presenten graves carencias lingüísticas o en sus competencias o conocimientos básicos, a fin de facilitar su integración en el curso correspondiente.
 
@@ -722,7 +723,7 @@ Constitución Española
 
 De acuerdo con lo establecido en el
 
-artículo 79.3 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 79.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , se adoptarán las medidas necesarias para que los padres o tutores legales del alumnado que se incorpora tardíamente al sistema educativo reciban el asesoramiento necesario sobre los derechos, deberes y oportunidades que comporta la incorporación al sistema educativo español.
 
@@ -750,7 +751,7 @@ Asimismo, en el proceso de admisión de los alumnos y alumnas cuyas condiciones 
 
 Se garantizará una adecuada y equilibrada escolarización entre los centros públicos y los centros privados concertados del alumnado con necesidad específica de apoyo educativo, de conformidad con lo establecido en el
 
-artículo 87.1 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 87.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 . A este fin se recabarán los informes y estudios necesarios para elaborar mapas e instrumentos de planificación generales para que la oferta a este alumnado en cada uno de los centros públicos y privados concertados sea adecuada a sus necesidades, removiendo, en su caso, los obstáculos que dificulten los objetivos de equilibrio general, de inclusión y normalización.
 
@@ -770,7 +771,7 @@ Corresponde a los centros educativos, en su ámbito de actuación, facilitar a p
 
 Sin perjuicio de lo dispuesto en el
 
-artículo 84 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 84 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , para la escolarización del alumnado con necesidades específicas de apoyo educativo se tendrán en cuenta los siguientes principios:
 
@@ -808,7 +809,7 @@ La preferencia de las aulas abiertas especializadas en centros ordinarios sobre 
 
 Conforme a lo establecido en el
 
-artículo 74.1 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 74.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , la escolarización del alumnado que presenta necesidades educativas especiales se regirá por los principios de normalización e inclusión y asegurará su no discriminación y la igualdad efectiva en el acceso y permanencia en el sistema educativo, pudiendo introducirse medidas de flexibilización de las distintas etapas educativas, cuando se considere necesario.
 
@@ -828,7 +829,7 @@ La escolarización del alumnado con necesidades educativas especiales se ajustar
 
 Cuando la evaluación psicopedagógica y el dictamen de escolarización, realizado por los profesionales de la orientación educativa determinen que el alumnado presenta necesidades educativas especiales se escolarizará con los apoyos necesarios en un centro ordinario. Conforme a lo dispuesto en el
 
-artículo 74.1 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 74.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , sólo se llevará a cabo la escolarización en centros de educación especial, aulas abiertas especializadas en centros ordinarios o modalidad combinada cuando sus necesidades educativas no puedan ser atendidas en el marco de las medidas de atención a la diversidad de los centros ordinarios.
 
@@ -844,7 +845,7 @@ El dictamen de escolarización incluirá los datos de identificación del alumno
 
 Con la finalidad de facilitar la integración social y laboral de este alumnado, de conformidad con lo establecido en el
 
-artículo 74.5 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 74.5 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , se favorecerá que el alumnado con necesidades educativas especiales pueda continuar su escolarización de manera adecuada en las enseñanzas postobligatorias, así como adaptar las condiciones de realización de las pruebas establecidas en la citada Ley para aquellas personas con discapacidad que así lo requieran.
 
@@ -852,7 +853,7 @@ artículo 74.5 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
 
 Para ello, se establecerá una reserva de plazas en las enseñanzas de Formación Profesional, conforme a lo establecido en el
 
-artículo 75.2 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 75.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 y en la normativa regional de desarrollo.
 
@@ -862,7 +863,7 @@ y en la normativa regional de desarrollo.
 
 De acuerdo con lo establecido en el
 
-artículo 76 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 76 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , se adoptarán las medidas necesarias para identificar al alumnado con altas capacidades intelectuales y valorar de forma temprana sus necesidades.
 
@@ -878,7 +879,7 @@ La escolarización de este alumnado se realizará en centros educativos preferen
 
 Conforme a lo establecido en el
 
-artículo 77 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 77 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , en la escolarización del alumnado con altas capacidades intelectuales, la Administración educativa ejercerá activamente las competencias que la normativa estatal le permita para flexibilizar la duración de cada una de las etapas del sistema educativo, con independencia de su edad.
 
@@ -892,7 +893,7 @@ La escolarización del alumnado que se integra de forma tardía al sistema educa
 
 De conformidad con lo establecido en el
 
-artículo 78.1 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 78.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , se favorecerá la incorporación al sistema educativo de los alumnos que, por proceder de otros países o por cualquier otro motivo, se incorporen de forma tardía al sistema educativo español. Dicha incorporación se garantizará, en todo caso, en la edad de escolarización obligatoria.
 
@@ -900,7 +901,7 @@ artículo 78.1 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
 
 Conforme a lo establecido en el
 
-artículo 78.2 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 78.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , la escolarización de este alumnado se realizará atendiendo a sus circunstancias, conocimientos, edad e historial académico, de modo que se pueda incorporar al curso más adecuado a sus características y conocimientos previos, con los apoyos oportunos, y de esta forma continuar con aprovechamiento su educación.
 
@@ -912,7 +913,7 @@ artículo 78.2 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
 
 Conforme a lo establecido en el Capítulo II, Compensación de las desigualdades en Educación, de la
 
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , se desarrollarán acciones de carácter compensatorio dirigidas al alumnado con necesidades específicas de apoyo educativo por presentar situaciones desfavorables que supongan una desventaja y desigualdad inicial educativas.
 
@@ -928,7 +929,7 @@ Asimismo, se realizarán proyectos de educación compensatoria específicos para
 
 Conforme a lo establecido en el
 
-artículo 81.4 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 81.4 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , se dotará a los centros públicos y privados concertados de los recursos humanos y materiales necesarios para compensar la situación de los alumnos que tengan especiales dificultades para alcanzar los objetivos de la educación obligatoria, debido a sus condiciones sociales.
 
@@ -936,7 +937,7 @@ artículo 81.4 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
 
 De acuerdo con lo establecido en el
 
-artículo 82.1 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 82.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , se tendrá en cuenta el carácter particular de la escuela rural a fin de proporcionar los medios y sistemas organizativos necesarios para atender a sus necesidades específicas y garantizar la igualdad de oportunidades.
 
@@ -1154,7 +1155,7 @@ El desarrollo curricular de estos centros se estructurará en etapas y ciclos qu
 
 La etapa de Educación Infantil incluirá, dentro de los objetivos generales establecidos en el
 
-artículo 13 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 13 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , la adaptación de los alumnos y alumnas al contexto escolar, la progresiva adquisición de hábitos de autonomía y el desarrollo de la comunicación, las relaciones sociales y las pautas elementales de convivencia.
 
@@ -1176,7 +1177,7 @@ Los Programas de Cualificación Profesional Inicial, en su modalidad de educaci�
 
 De acuerdo con lo establecido en el
 
-artículo 74 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 74 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , se garantizará la escolarización del alumnado con necesidades educativas especiales en un entorno lo más normalizado posible. Para ello, la escolarización de este alumnado se realizará a través de las unidades ordinarias y sólo cuando ello sea necesario, mediante unidades especializadas en centros ordinarios o en centros de educación especial.
 
@@ -1212,11 +1213,11 @@ Con el objeto de favorecer al máximo la integración y la participación del al
 
 La orientación educativa y profesional, reconocida como derecho básico de los alumnos por la
 
-Ley Orgánica 8/1985, de 3 de julio, Reguladora del Derecho a la Educación, en su artículo 6.3, letra d)
+[Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, Reguladora del Derecho a la Educación, en su artículo 6.3, letra d)
 
 , se concibe como medio necesario para el logro de una formación personalizada, que propicia una educación integral en conocimientos, destrezas y valores, conforme a lo establecido en el artículo 1. f), de la
 
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , relativo a los principios del sistema educativo español.
 
@@ -1468,7 +1469,7 @@ La orientación educativa y profesional estará dirigida a la personalización d
 
 De conformidad con el
 
-artículo 72.1 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 72.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , la Consejería con competencias en educación dispondrá del profesorado de las especialidades correspondientes y de profesionales cualificados, así como de los medios y materiales precisos para la adecuada atención del alumnado con necesidad específica de apoyo educativo.
 
@@ -1476,7 +1477,7 @@ artículo 72.1 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
 
 De conformidad con el
 
-artículo 72.2 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 72.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , se dotará a los centros educativos de los recursos personales necesarios para la atención educativa al alumnado con necesidad específica de apoyo. Corresponde a la Administración educativa establecer los criterios para determinar estas dotaciones, siendo los mismos para los centros públicos y privados concertados en los términos previstos en dicha Ley.
 
@@ -1498,7 +1499,7 @@ Corresponde a la Consejería con competencias en educación establecer mediante 
 
 De acuerdo con el
 
-artículo 110.2 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 110.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , se promoverán programas para adecuar las condiciones físicas y tecnológicas de los centros, incluido el transporte escolar, y dotarlos de los recursos materiales y de acceso al currículo adecuados a las necesidades del alumnado que escolariza, especialmente en el caso de personas con discapacidad, de modo que no se conviertan en factor de discriminación y garanticen una atención inclusiva y universalmente accesible a todos los alumnos.
 
@@ -1530,7 +1531,7 @@ Asimismo, se promoverán estudios, proyectos y planes de accesibilidad, eliminac
 
 Conforme a lo establecido en el
 
-artículo 112.2 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 112.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , la Consejería con competencias en educación facilitará la relación de los centros educativos con su entorno y la utilización por parte del centro de los recursos próximos, tanto propios como de otras Administraciones públicas. Para ello, establecerá planes para la captación de recursos del entorno, dinamizando y optimizando su uso con objeto de mejorar la calidad de las medidas de atención a la diversidad en los centros, sin perjuicio de los recursos aportados por la Administración educativa.
 
@@ -1540,7 +1541,7 @@ artículo 112.2 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
 
 De conformidad con el
 
-artículo 72.4 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 72.4 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , la Consejería con competencias en educación promoverá la formación del profesorado y de otros profesionales relacionada con el tratamiento del alumnado con necesidad específica de apoyo educativo.
 
@@ -1576,7 +1577,7 @@ Se crearán espacios en Internet que favorezcan la formación a distancia del pr
 
 De conformidad con el
 
-artículo 71.4 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 71.4 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , se asegurará la participación de los padres o tutores legales en las decisiones que afecten a la escolarización y a los procesos educativos del alumnado con necesidad específica de apoyo educativo. Igualmente se adoptarán las medidas oportunas para que los padres o tutores legales de estos alumnos reciban el adecuado asesoramiento individualizado, así como la información necesaria que les ayude en la educación de sus hijos.
 
@@ -1602,7 +1603,7 @@ Corresponde a la Consejería con competencias en educación propiciar los encuen
 
 Con el fin de hacer efectivo el principio del esfuerzo compartido por alumnado, familias, profesores, centros, Administraciones, instituciones y el conjunto de la sociedad establecido en el
 
-artículo 1, apartado h, de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 1, apartado h, de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , la Consejería con competencias en educación promoverá la colaboración con las distintas administraciones públicas e instituciones y organismos públicos y privados, de nivel estatal, autonómico o local, tanto para garantizar la adecuada atención a la diversidad del alumnado en igualdad de oportunidades como para dar respuestas concretas a las necesidades específicas de apoyo educativo, favoreciendo en todo momento la inclusión educativa y la inserción sociolaboral de los mismos.
 
@@ -1610,7 +1611,7 @@ artículo 1, apartado h, de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
 
 De conformidad con lo establecido en el artículo
 
-artículo 8.1 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 8.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , la Consejería con competencias en educación coordinará sus actuaciones con las Corporaciones locales, con respecto a los ámbitos competenciales de cada administración, con objeto de lograr una mayor eficacia y aprovechamiento de los recursos destinados a la atención educativa del alumnado con necesidad específica de apoyo educativo. En el marco de dicha coordinación podrán desarrollarse actuaciones conjuntas que podrán instrumentalizarse a través de los órganos competentes.
 
@@ -1626,7 +1627,7 @@ Los Planes regionales recogerán los objetivos, procedimientos y metodologías d
 
 De conformidad con lo establecido en el artículo
 
-artículo 9 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 9 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , y en el marco de sus competencias, la Administración educativa podrá participar en programas de cooperación territorial con otras Administraciones educativas a través de la suscripción de convenios o acuerdos de colaboración de acuerdo a la legislación vigente con objeto de dar respuesta a las necesidades del alumnado y contribuir a la solidaridad interterritorial en la compensación educativa.
 
@@ -1634,7 +1635,7 @@ artículo 9 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
 
 De acuerdo con lo establecido en el
 
-artículo 72.5 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 72.5 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , la Consejería con competencias en educación colaborará con entidades públicas o privadas sin ánimo de lucro o asociaciones para facilitar la escolarización y una mejor incorporación del alumnado con necesidad específica de apoyo educativo al centro educativo a través de convenios y concesión de subvenciones destinadas a tal fin.
 
@@ -1650,7 +1651,7 @@ Corresponde a los centros educativos recoger en su Proyecto Educativo las decisi
 
 De conformidad con las finalidades de la evaluación del sistema educativo establecidas en el
 
-artículo 140 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 140 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 
 , la Consejería con competencias en educación realizará evaluaciones sobre el catálogo de medidas establecidas en esta norma así como sobre su implantación y desarrollo en los centros educativos.
 
@@ -1680,10 +1681,23 @@ La valoración extraída del catálogo de medidas y de su aplicación en cada ce
 
 La Consejería con competencias en educación informará a los centros de la valoración de sus medidas a través de los cauces administrativos correspondientes.
 
-Disposición adicional Datos personales del alumnado con necesidades específicas de apoyo educativo 1. Conforme a lo establecido en la Disposición adicional vigésimo tercera de la Ley Orgánica 2/2006, de 3 de mayo, de Educación , los centros docentes podrán recabar cuantos datos personales del alumnado con necesidad específica de apoyo educativo sean necesarios para el ejercicio de su función educativa, así como de otras circunstancias cuyo conocimiento sea necesario para la orientación y educación de estos alumnos. 2. Los padres o tutores legales y los propios alumnos deberán colaborar en la facilitación y obtención de la información a la que hace referencia esta disposición adicional. 3. La incorporación de un alumno con necesidad específica de apoyo educativo a un centro docente supondrá el consentimiento para el tratamiento de sus datos y, en su caso, la cesión de datos procedentes del centro en el que hubiera estado escolarizado con anterioridad, en los términos establecidos en la legislación sobre protección de datos. 4. Para el tratamiento de los datos del alumnado con necesidades específicas de apoyo educativo se aplicará lo dispuesto en la normativa educativa así como las normas técnicas y organizativas que establecen las leyes en materia de protección de datos de carácter personal, garantizando su seguridad y confidencialidad. 5. El profesorado y, el resto de personal que en el ejercicio de sus funciones acceda a datos personales y familiares de este alumnado, que puedan afectar al honor e intimidad de los menores o sus familias, quedarán sujetos al deber de sigilo conforme establecen las leyes.
+Disposición adicional Datos personales del alumnado con necesidades específicas de apoyo educativo 1. Conforme a lo establecido en la Disposición adicional vigésimo tercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación , los centros docentes podrán recabar cuantos datos personales del alumnado con necesidad específica de apoyo educativo sean necesarios para el ejercicio de su función educativa, así como de otras circunstancias cuyo conocimiento sea necesario para la orientación y educación de estos alumnos. 2. Los padres o tutores legales y los propios alumnos deberán colaborar en la facilitación y obtención de la información a la que hace referencia esta disposición adicional. 3. La incorporación de un alumno con necesidad específica de apoyo educativo a un centro docente supondrá el consentimiento para el tratamiento de sus datos y, en su caso, la cesión de datos procedentes del centro en el que hubiera estado escolarizado con anterioridad, en los términos establecidos en la legislación sobre protección de datos. 4. Para el tratamiento de los datos del alumnado con necesidades específicas de apoyo educativo se aplicará lo dispuesto en la normativa educativa así como las normas técnicas y organizativas que establecen las leyes en materia de protección de datos de carácter personal, garantizando su seguridad y confidencialidad. 5. El profesorado y, el resto de personal que en el ejercicio de sus funciones acceda a datos personales y familiares de este alumnado, que puedan afectar al honor e intimidad de los menores o sus familias, quedarán sujetos al deber de sigilo conforme establecen las leyes.
 
 Disposición transitoria Realización del Plan de Atención a la Diversidad El Plan de Atención a la Diversidad previsto en el artículo 4 de este Decreto, se realizará por los centros docentes públicos y privados concertados que impartan enseñanzas de Educación Infantil, Educación Primaria, Educación Secundaria Obligatoria, Bachillerato, Formación Profesional, Educación de Personas Adultas y Educación Especial durante el curso académico 2010-2011, de acuerdo con las instrucciones que al efecto se establezcan, facilitando su inclusión en la Programación General Anual de los centros.
 
 Disposición derogatoria Derogación normativa Quedan derogadas las demás normas de igual o inferior rango que se opongan a lo establecido en el presente Decreto.
 
 Disposición final Entrada en vigor El presente Decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial de la Región de Murcia».
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**L7_2007 Igualdad y Violencia de Genero Murcia**](../07_convivencia_bienestar_y_protocolos/L7_2007_igualdad_mujeres_hombres_proteccion_violencia_genero.md)
+

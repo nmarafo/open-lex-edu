@@ -22,8 +22,9 @@ tags:
 - normalización lingüística
 - ordenación de enseñanzas
 - país vasco
+relaciones: {}
+fundamentos_derecho: []
 ---
-
 ## Preámbulo
 
 Ley 10/1982, de 24 de noviembre, básica de normalización del uso del Euskera.

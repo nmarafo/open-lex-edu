@@ -24,11 +24,11 @@ tags:
 - violencia de genero
 - prevencion
 - murcia
-relaciones:
-  fundamentado_en:
-  - norma_id: norm-es-constitucion-1978
+relaciones: {}
+fundamentos_derecho:
+- norma_id: norm-es-1995-25444
+- norma_id: norm-es-lo-1-2004
 ---
-
 ## Preámbulo
 
 Ley 7/2007, de 4 de abril, para la Igualdad entre Mujeres y Hombres, y de Protección contra la Violencia de Género en la Región de Murcia.
@@ -63,9 +63,9 @@ Esta Norma Fundamental impone la obligación de los poderes públicos de promove
 
 También nuestra Constitución consagra el derecho de toda persona a la vida y a la integridad física y moral, sin que pueda ser sometida a tratos inhumanos o degradantes en su artículo 15 y el derecho a la libertad y la seguridad en el artículo 17.
 
-En los últimos años se han producido en el derecho español avances legislativos en materia de lucha contra la violencia de género. Así, se han introducido diversas reformas legislativas en el Código Penal de 1995 (RCL 1995, 3170 y RCL 1996, 777) y en la Ley de Enjuiciamiento Criminal , debiendo destacarse la Ley Orgánica 11/2003, de 29 de septiembre (RCL 2003, 2332), de Medidas Concretas en Materia de Seguridad Ciudadana, Violencia Doméstica e Integración Social de Extranjeros, así como la Ley Orgánica 15/2003, de 25 de noviembre (RCL 2003, 2744 y RCL 2004, 695, 903), por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre , del Código Penal .
+En los últimos años se han producido en el derecho español avances legislativos en materia de lucha contra la violencia de género. Así, se han introducido diversas reformas legislativas en el Código Penal de 1995 (RCL 1995, 3170 y RCL 1996, 777) y en la Ley de Enjuiciamiento Criminal , debiendo destacarse la Ley Orgánica 11/2003, de 29 de septiembre (RCL 2003, 2332), de Medidas Concretas en Materia de Seguridad Ciudadana, Violencia Doméstica e Integración Social de Extranjeros, así como la Ley Orgánica 15/2003, de 25 de noviembre (RCL 2003, 2744 y RCL 2004, 695, 903), por la que se modifica la [Ley Orgánica 10/1995](../../../estatal/01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md), de 23 de noviembre , del Código Penal .
 
-Las herramientas jurídicas de suma importancia, al permitir la protección integral e inmediata de las víctimas de malos tratos, son la Ley 27/2003, de 31 de julio (RCL 2003, 1994 y RCL 2004, 1244), Reguladora de la Orden de Protección de las Víctimas de la Violencia Doméstica y, especialmente, la Ley Orgánica 1/2004, de 28 de diciembre (RCL 2004, 2661 y RCL 2005, 735), de Medidas de Protección Integral Contra la Violencia de Género.
+Las herramientas jurídicas de suma importancia, al permitir la protección integral e inmediata de las víctimas de malos tratos, son la Ley 27/2003, de 31 de julio (RCL 2003, 1994 y RCL 2004, 1244), Reguladora de la Orden de Protección de las Víctimas de la Violencia Doméstica y, especialmente, la [Ley Orgánica 1/2004](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre (RCL 2004, 2661 y RCL 2005, 735), de Medidas de Protección Integral Contra la Violencia de Género.
 
 El Estatuto de Autonomía de la Región de Murcia reitera el mandato constitucional dirigido a los poderes públicos de la Región de Murcia de promover las condiciones para que la libertad y la igualdad sean reales y efectivas en la Región.
 
@@ -718,3 +718,12 @@ Murcia, 4 de abril de 2007.
 El Presidente,
 
 Ramón Luis Valcárcel Siso.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-1995-25444**](../../../estatal/01_marco_normativo_general_y_organico/LO10_1995_codigo_penal.md)
+- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+
