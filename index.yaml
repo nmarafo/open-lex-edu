@@ -1,5 +1,5 @@
 version: '1.0'
-total_normas: 1078
+total_normas: 1121
 normas:
   norm-and-d-154-2022:
     id: norm-and-d-154-2022
@@ -463,6 +463,27 @@ normas:
     subcategoria: Dirección y liderazgo pedagógico
     tags: []
     path: autonómica/andalucía/02_gestion_y_administracion_centros/R18_11_2025_seleccion_directores_centros_docentes_publicos_andalucia.md
+  norm-and-r19-11-2026-seleccion-directores:
+    id: norm-and-r19-11-2026-seleccion-directores
+    codigo_sintetizado: R19_11_2026 Concurso Méritos Selección Directores Andalucía
+    titulo: Resolución de 19 de noviembre de 2026, de la Dirección General del Profesorado
+      y Gestión de Recursos Humanos, por la que se convoca concurso de méritos para
+      la selección de Directores y Directoras de centros docentes públicos no universitarios
+      de titularidad de la Junta de Andalucía.
+    jurisdiccion: Andalucía
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-26'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Dirección escolar y equipos directivos
+    tags:
+    - funcion-directiva
+    - seleccion-directores
+    - equipos-directivos
+    - andalucia
+    path: autonómica/andalucía/02_gestion_y_administracion_centros/R19_11_2026_concurso_meritos_seleccion_directores_centros_publicos_andalucia.md
   norm-and-r23-4-2018-indicadores-homologados-autoevaluacion-centros-docentes-andalucia:
     id: norm-and-r23-4-2018-indicadores-homologados-autoevaluacion-centros-docentes-andalucia
     codigo_sintetizado: ''
@@ -500,6 +521,27 @@ normas:
     subcategoria: Centros concertados y convenios
     tags: []
     path: autonómica/andalucía/02_gestion_y_administracion_centros/R3_12_2025_convocatoria_suscripcion_modificacion_conciertos_educativos_andalucia.md
+  norm-and-r6-11-2026-curso-funcion-directiva:
+    id: norm-and-r6-11-2026-curso-funcion-directiva
+    codigo_sintetizado: R6_11_2026 Curso Formación Función Directiva 2026-2027 Andalucía
+    titulo: Resolución de 6 de noviembre de 2026, de la Dirección General de Innovación
+      y Formación del Profesorado, por la que se convoca curso de formación sobre
+      el desarrollo de la función directiva establecido en el artículo 134.1 de la
+      Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+    jurisdiccion: Andalucía
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-13'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Dirección escolar y equipos directivos
+    tags:
+    - funcion-directiva
+    - formacion-profesorado
+    - equipos-directivos
+    - andalucia
+    path: autonómica/andalucía/02_gestion_y_administracion_centros/R6_11_2026_convoca_curso_formacion_desarrollo_funcion_directiva_andalucia.md
   norm-and-d100-2023-ordenacion-curriculo-educacion-infantil-andalucia:
     id: norm-and-d100-2023-ordenacion-curriculo-educacion-infantil-andalucia
     codigo_sintetizado: ''
@@ -676,6 +718,27 @@ normas:
     - ordenacion
     - andalucia
     path: autonómica/andalucía/03_ordenacion_curricular_y_ensenanzas/D55_2012_ordenacion_ensenanzas_deportivas_regimen_especial_andalucia.md
+  norm-and-ins-2026-11-06-bachibac:
+    id: norm-and-ins-2026-11-06-bachibac
+    codigo_sintetizado: I6_11_2026 Programa Bachibac Andalucía
+    titulo: Instrucción de 6 de noviembre de 2026, de la Dirección General de Ordenación
+      Educativa, por la que se regulan determinados aspectos de las enseñanzas del
+      Programa de doble titulación de Bachiller y de Baccalauréat en centros docentes
+      de la Comunidad Autónoma de Andalucía.
+    jurisdiccion: Andalucía
+    ambito: Autonómico
+    tipo_disposicion: Instrucción
+    fecha_publicacion: '2026-11-06'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Bachillerato y bilingüismo
+    tags:
+    - bachibac
+    - bachillerato
+    - plurilinguismo
+    - andalucia
+    path: autonómica/andalucía/03_ordenacion_curricular_y_ensenanzas/I6_11_2026_programa_doble_titulacion_bachiller_baccalaureat_bachibac_andalucia.md
   norm-and-o-11-11-2020:
     id: norm-and-o-11-11-2020
     codigo_sintetizado: ''
@@ -1099,6 +1162,48 @@ normas:
     subcategoria: Educación Secundaria Obligatoria
     tags: []
     path: autonómica/andalucía/03_ordenacion_curricular_y_ensenanzas/R11_1_2024_pruebas_obtencion_titulo_graduado_eso_mayores_andalucia.md
+  norm-and-r12-11-2026-modulo-1724-prl-construccion-fp:
+    id: norm-and-r12-11-2026-modulo-1724-prl-construccion-fp
+    codigo_sintetizado: R12_11_2026 Incorpora Módulo 1724 PRL Construcción FP Andalucía
+    titulo: Resolución de 12 de noviembre de 2026, de la Dirección General de Formación
+      Profesional y Educación Permanente, por la que se incorpora el módulo profesional
+      1724 «Prevención de Riesgos Laborales en Construcción» a los proyectos aprobados
+      por Resolución de 20 de octubre de 2026.
+    jurisdiccion: Andalucía
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-12'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional
+    tags:
+    - formacion-profesional
+    - prevencion-riesgos-laborales
+    - andalucia
+    path: autonómica/andalucía/03_ordenacion_curricular_y_ensenanzas/R12_11_2026_incorpora_modulo_1724_prevencion_riesgos_construccion_fp_andalucia.md
+  norm-and-r12-11-2026-ofertas-extraordinarias-fp-certificados:
+    id: norm-and-r12-11-2026-ofertas-extraordinarias-fp-certificados
+    codigo_sintetizado: R12_11_2026 Ofertas Extraordinarias FP Certificados Profesionales
+      Andalucía
+    titulo: Resolución de 12 de noviembre de 2026, de la Dirección General de Formación
+      Profesional y Educación Permanente, sobre el procedimiento de solicitud, concesión
+      e impartición de ofertas formativas de carácter extraordinario en el ámbito
+      de la Formación Profesional vinculadas al Catálogo Nacional de Estándares de
+      Competencias Profesionales en centros docentes.
+    jurisdiccion: Andalucía
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-12'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional
+    tags:
+    - formacion-profesional
+    - certificados-profesionales
+    - andalucia
+    path: autonómica/andalucía/03_ordenacion_curricular_y_ensenanzas/R12_11_2026_ofertas_formativas_extraordinarias_fp_certificados_profesionales_andalucia.md
   norm-and-r-17-11-2023:
     id: norm-and-r-17-11-2023
     codigo_sintetizado: ''
@@ -1159,6 +1264,29 @@ normas:
     subcategoria: Enseñanzas Artísticas
     tags: []
     path: autonómica/andalucía/03_ordenacion_curricular_y_ensenanzas/R20_4_2026_pruebas_acceso_ensenanzas_artisticas_superiores_andalucia.md
+  norm-and-r25-11-2026-modifica-ofertas-fp-certificados:
+    id: norm-and-r25-11-2026-modifica-ofertas-fp-certificados
+    codigo_sintetizado: R25_11_2026 Modifica R12/11/2026 Ofertas Extraordinarias FP
+      Andalucía
+    titulo: Resolución de 25 de noviembre de 2026, de la Dirección General de Formación
+      Profesional y Educación Permanente, por la que se modifica la Resolución de
+      12 de noviembre de 2026, de la Dirección General de Formación Profesional y
+      Educación Permanente, sobre el procedimiento de solicitud, concesión e impartición
+      de ofertas formativas de carácter extraordinario en el ámbito de la Formación
+      Profesional.
+    jurisdiccion: Andalucía
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-25'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional
+    tags:
+    - formacion-profesional
+    - certificados-profesionales
+    - andalucia
+    path: autonómica/andalucía/03_ordenacion_curricular_y_ensenanzas/R25_11_2026_modifica_resolucion_12_11_2026_ofertas_extraordinarias_fp_andalucia.md
   norm-and-r29-3-2026-evaluacion-acreditacion-titulacion-grados-d-e-formacion-profesional-andalucia:
     id: norm-and-r29-3-2026-evaluacion-acreditacion-titulacion-grados-d-e-formacion-profesional-andalucia
     codigo_sintetizado: ''
@@ -1178,6 +1306,30 @@ normas:
     subcategoria: Formación Profesional
     tags: []
     path: autonómica/andalucía/03_ordenacion_curricular_y_ensenanzas/R29_3_2026_evaluacion_acreditacion_titulacion_grados_d_e_formacion_profesional_andalucia.md
+  norm-and-r6-11-2026-pruebas-certificacion-ele-eoi:
+    id: norm-and-r6-11-2026-pruebas-certificacion-ele-eoi
+    codigo_sintetizado: R6_11_2026 Pruebas Certificación Español Lengua Extranjera
+      EOI Andalucía
+    titulo: Resolución de 6 de noviembre de 2026, de la Dirección General de Ordenación
+      y Evaluación Educativa, por la que se convocan las pruebas de certificación
+      en las enseñanzas de Español como lengua extranjera que se imparten en el primer
+      cuatrimestre del curso 2026/2027 y se establecen determinados aspectos sobre
+      su organización y evaluación.
+    jurisdiccion: Andalucía
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-13'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Enseñanzas de idiomas (EOI)
+    tags:
+    - idiomas
+    - eoi
+    - pruebas-certificacion
+    - evaluacion
+    - andalucia
+    path: autonómica/andalucía/03_ordenacion_curricular_y_ensenanzas/R6_11_2026_pruebas_certificacion_espanol_lengua_extranjera_eoi_andalucia.md
   norm-and-res-2026-09-07-modulos-optativos-fp-grado-d:
     id: norm-and-res-2026-09-07-modulos-optativos-fp-grado-d
     codigo_sintetizado: R7_9_2026 Oferta y Concreción Curricular Módulos Optativos
@@ -1376,6 +1528,26 @@ normas:
     - escuelas_hogar
     - andalucia
     path: autonómica/andalucía/04_organizacion_escolar_y_funcionamiento/D54_2012_reglamento_organico_residencias_escolares_andalucia.md
+  norm-and-ins-2026-09-08-efemerides-2026-2027:
+    id: norm-and-ins-2026-09-08-efemerides-2026-2027
+    codigo_sintetizado: I8_9_2026 Celebración Efemérides 2026-2027 Andalucía
+    titulo: Instrucción de 8 de septiembre de 2026, de la Viceconsejería de Educación,
+      para la celebración de efemérides durante el curso 2026-2027 en los centros
+      docentes no universitarios de la Comunidad Autónoma Andaluza.
+    jurisdiccion: Andalucía
+    ambito: Autonómico
+    tipo_disposicion: Instrucción
+    fecha_publicacion: '2026-09-08'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Calendario escolar y actividades complementarias
+    tags:
+    - efemerides
+    - organizacion-escolar
+    - curso-2026-2027
+    - andalucia
+    path: autonómica/andalucía/04_organizacion_escolar_y_funcionamiento/I8_9_2026_celebracion_efemerides_curso_2026_2027_andalucia.md
   norm-and-l1-2020-bioclimatizacion-condiciones-ambientales-centros-andalucia:
     id: norm-and-l1-2020-bioclimatizacion-condiciones-ambientales-centros-andalucia
     codigo_sintetizado: ''
@@ -1572,6 +1744,29 @@ normas:
     subcategoria: Inspección educativa
     tags: []
     path: autonómica/andalucía/04_organizacion_escolar_y_funcionamiento/R3_8_2026_plan_general_actuacion_inspeccion_educativa_andalucia_2026_2027.md
+  norm-and-r7-9-2026-elecciones-consejos-escolares:
+    id: norm-and-r7-9-2026-elecciones-consejos-escolares
+    codigo_sintetizado: R7_9_2026 Elecciones Consejos Escolares 2026-2027 Andalucía
+    titulo: Resolución de 7 de septiembre de 2026, de la Dirección General de Inclusión,
+      Convivencia y Participación, por la que se establece el calendario para el desarrollo
+      de las elecciones de representantes en los Consejos Escolares de los centros
+      docentes sostenidos con fondos públicos de la Comunidad Autónoma de Andalucía,
+      a excepción de los centros específicos de educación permanente de personas adultas,
+      para el curso 2026/2027.
+    jurisdiccion: Andalucía
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-11'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Órganos de gobierno y participación
+    tags:
+    - consejo-escolar
+    - elecciones
+    - participacion
+    - andalucia
+    path: autonómica/andalucía/04_organizacion_escolar_y_funcionamiento/R7_9_2026_calendario_elecciones_consejos_escolares_2026_2027_andalucia.md
   norm-and-d137-2002-apoyo-familias-andaluzas-servicios-educativos:
     id: norm-and-d137-2002-apoyo-familias-andaluzas-servicios-educativos
     codigo_sintetizado: ''
@@ -1787,6 +1982,29 @@ normas:
     - bachillerato
     - andalucia
     path: autonómica/andalucía/05_alumnado_y_servicios_escolares/O20_2_2020_procedimiento_admision_alumnado_centros_docentes_andalucia.md
+  norm-and-o2-11-2026-erasmus-plus:
+    id: norm-and-o2-11-2026-erasmus-plus
+    codigo_sintetizado: O2_11_2026 Aportación Erasmus+ FP y EEAA Superiores Andalucía
+    titulo: Orden de 2 de noviembre de 2026, por la que se determina el importe, para
+      el curso 2026/2027, de la aportación por parte de la Administración de la Junta
+      de Andalucía para el fomento de la movilidad académica europea en el Programa
+      «Erasmus+» del alumnado matriculado en los centros docentes de la Comunidad
+      Autónoma de Andalucía que imparten ciclos formativos de grado superior y enseñanzas
+      artísticas superiores.
+    jurisdiccion: Andalucía
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-11-06'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: Becas, ayudas y movilidad
+    tags:
+    - erasmus-plus
+    - movilidad
+    - formacion-profesional
+    - andalucia
+    path: autonómica/andalucía/05_alumnado_y_servicios_escolares/O2_11_2026_aportacion_junta_movilidad_erasmus_fp_eeaa_andalucia.md
   norm-and-o-3-8-2010:
     id: norm-and-o-3-8-2010
     codigo_sintetizado: ''
@@ -1803,6 +2021,30 @@ normas:
     subcategoria: Comedores y servicios complementarios
     tags: []
     path: autonómica/andalucía/05_alumnado_y_servicios_escolares/O3_8_2010_servicios_complementarios_aula_matinal_comedor_andalucia.md
+  norm-and-r13-11-2026-adscripcion-eso-bachillerato:
+    id: norm-and-r13-11-2026-adscripcion-eso-bachillerato
+    codigo_sintetizado: R13_11_2026 Adscripción Centros Concertados ESO a Bachillerato
+      2027-2028 Andalucía
+    titulo: Resolución de 13 de noviembre de 2026, de la Dirección General de Planificación,
+      Centros y Enseñanza Concertada, de adscripción de centros docentes concertados
+      de educación secundaria obligatoria a centros sostenidos con fondos públicos
+      de bachillerato, a partir del curso académico 2027-28.
+    jurisdiccion: Andalucía
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-13'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: Admisión y escolarización
+    tags:
+    - admision-alumnado
+    - adscripcion
+    - eso
+    - bachillerato
+    - centros-concertados
+    - andalucia
+    path: autonómica/andalucía/05_alumnado_y_servicios_escolares/R13_11_2026_adscripcion_centros_concertados_eso_bachillerato_2027_2028_andalucia.md
   norm-and-r-19-1-2026-calendario-admision-alumnado-centros-docentes-andalucia-2026-2027:
     id: norm-and-r-19-1-2026-calendario-admision-alumnado-centros-docentes-andalucia-2026-2027
     codigo_sintetizado: R19_1_2026 Calendario Admision Alumnado Centros Docentes Andalucia
@@ -1846,6 +2088,29 @@ normas:
     subcategoria: Admisión y escolarización
     tags: []
     path: autonómica/andalucía/05_alumnado_y_servicios_escolares/R27_1_2026_ratios_procedimiento_admision_alumnado_infantil_andalucia_2026_2027.md
+  norm-and-r7-10-2026-ayudas-desplazamiento-fp:
+    id: norm-and-r7-10-2026-ayudas-desplazamiento-fp
+    codigo_sintetizado: R7_10_2026 Ayudas Desplazamiento FCT y Empresa FP Andalucía
+    titulo: Resolución de 7 de octubre de 2026, de la Dirección General de Formación
+      Profesional y Educación Permanente, por la que se convocan ayudas por desplazamiento,
+      en régimen de concurrencia competitiva, a las personas que cursan enseñanzas
+      sostenidas con fondos públicos para la realización del módulo profesional de
+      Formación en Centros de Trabajo o la Formación en Empresa u Organismo Equiparado
+      de los Grados D y E de Formación Profesional durante el curso escolar 2025/2026.
+    jurisdiccion: Andalucía
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-16'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: Becas, ayudas y transporte escolar
+    tags:
+    - becas-y-ayudas
+    - formacion-profesional
+    - fct
+    - andalucia
+    path: autonómica/andalucía/05_alumnado_y_servicios_escolares/R7_10_2026_ayudas_desplazamiento_fct_formacion_empresa_fp_andalucia.md
   norm-and-d-147-2002:
     id: norm-and-d-147-2002
     codigo_sintetizado: ''
@@ -2369,6 +2634,45 @@ normas:
     subcategoria: Formación del profesorado
     tags: []
     path: autonómica/andalucía/08_personal_docente/D93_2013_regulacion_formacion_profesorado_sistema_andaluz_andalucia.md
+  norm-and-ins-2026-09-03-formacion-centro:
+    id: norm-and-ins-2026-09-03-formacion-centro
+    codigo_sintetizado: I3_9_2026 Formación en Centro Andalucía
+    titulo: Instrucciones de 3 de septiembre de 2026, de la Dirección General de Innovación
+      y Formación del Profesorado, para el desarrollo de las actividades de Formación
+      en Centro.
+    jurisdiccion: Andalucía
+    ambito: Autonómico
+    tipo_disposicion: Instrucción
+    fecha_publicacion: '2026-09-03'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Formación permanente e innovación del profesorado
+    tags:
+    - formacion-en-centro
+    - formacion-profesorado
+    - cep
+    - andalucia
+    path: autonómica/andalucía/08_personal_docente/I3_9_2026_desarrollo_actividades_formacion_en_centro_andalucia.md
+  norm-and-ins-2026-09-03-grupos-trabajo:
+    id: norm-and-ins-2026-09-03-grupos-trabajo
+    codigo_sintetizado: I3_9_2026 Grupos de Trabajo Centros Docentes Andalucía
+    titulo: Instrucciones de 3 de septiembre de 2026, de la Dirección General de Innovación
+      y Formación del Profesorado, para el desarrollo de Grupos de Trabajo.
+    jurisdiccion: Andalucía
+    ambito: Autonómico
+    tipo_disposicion: Instrucción
+    fecha_publicacion: '2026-09-03'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Formación permanente e innovación del profesorado
+    tags:
+    - grupos-trabajo
+    - formacion-profesorado
+    - cep
+    - andalucia
+    path: autonómica/andalucía/08_personal_docente/I3_9_2026_desarrollo_grupos_trabajo_centros_docentes_andalucia.md
   norm-and-l3-2021:
     id: norm-and-l3-2021
     codigo_sintetizado: ''
@@ -2547,6 +2851,28 @@ normas:
     subcategoria: Formación permanente del profesorado
     tags: []
     path: autonómica/andalucía/08_personal_docente/O31_7_2014_tercer_plan_andaluz_formacion_permanente_profesorado.md
+  norm-and-o7-11-2026-temario-inspeccion-educativa:
+    id: norm-and-o7-11-2026-temario-inspeccion-educativa
+    codigo_sintetizado: O7_11_2026 Temario Oposiciones Inspectores Anexo II Andalucía
+    titulo: Orden de 7 de noviembre de 2026, por la que se aprueba para el ámbito
+      de gestión de la Consejería de Educación de la Junta de Andalucía, el contenido
+      de los temas que se incorporan al Anexo II de Orden EFD/968/2026, de 14 de septiembre,
+      por la que se aprueba el temario de la fase de oposición del procedimiento selectivo
+      de acceso al Cuerpo de Inspectores de Educación.
+    jurisdiccion: Andalucía
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-11-13'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Inspección educativa y oposiciones
+    tags:
+    - inspeccion-educativa
+    - oposiciones
+    - temario
+    - andalucia
+    path: autonómica/andalucía/08_personal_docente/O7_11_2026_temas_anexo_ii_temario_oposicion_inspectores_educacion_andalucia.md
   norm-and-r10-6-2026-adjudicacion-destinos-provisionales-personal-docente-andalucia:
     id: norm-and-r10-6-2026-adjudicacion-destinos-provisionales-personal-docente-andalucia
     codigo_sintetizado: ''
@@ -2564,6 +2890,27 @@ normas:
     subcategoria: Provisión de puestos y traslados
     tags: []
     path: autonómica/andalucía/08_personal_docente/R10_6_2026_adjudicacion_destinos_provisionales_personal_docente_andalucia.md
+  norm-and-r17-8-2026-fase-practicas:
+    id: norm-and-r17-8-2026-fase-practicas
+    codigo_sintetizado: R17_8_2026 Fase de Prácticas Ingreso Docente Andalucía
+    titulo: Resolución de 17 de agosto de 2026, de la Dirección General del Profesorado
+      y Gestión de Recursos Humanos, por la que se regula la organización de la fase
+      de prácticas del personal seleccionado en el procedimiento selectivo de ingreso
+      convocado por Orden de 20 de febrero de 2026.
+    jurisdiccion: Andalucía
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-08-21'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Fase de prácticas e ingreso docente
+    tags:
+    - fase-practicas
+    - oposiciones
+    - personal-docente
+    - andalucia
+    path: autonómica/andalucía/08_personal_docente/R17_8_2026_organizacion_fase_practicas_personal_seleccionado_docente_andalucia.md
   norm-and-r19-1-2026-acceso-extraordinario-bolsas-trabajo-cuerpos-docentes-andalucia:
     id: norm-and-r19-1-2026-acceso-extraordinario-bolsas-trabajo-cuerpos-docentes-andalucia
     codigo_sintetizado: ''
@@ -2599,6 +2946,52 @@ normas:
     subcategoria: Formación del profesorado
     tags: []
     path: autonómica/andalucía/08_personal_docente/R20_2_2026_acreditacion_nivel_c1_competencia_digital_docente_andalucia.md
+  norm-and-r23-10-2026-concurso-traslados-docentes:
+    id: norm-and-r23-10-2026-concurso-traslados-docentes
+    codigo_sintetizado: R23_10_2026 Concurso Traslados Cuerpos Docentes Andalucía
+    titulo: Resolución de 23 de octubre de 2026, de la Dirección General del Profesorado
+      y Gestión de Recursos Humanos, por la que se convoca concurso de traslados del
+      personal funcionario de carrera de los cuerpos de Catedráticos y Profesores
+      de Enseñanza Secundaria, cuerpo, a extinguir, de Profesores Técnicos de Formación
+      Profesional, Catedráticos y Profesores de Escuelas Oficiales de Idiomas, Catedráticos
+      y Profesores de Música y Artes Escénicas, Catedráticos, Profesores y Maestros
+      de Taller de Artes Plásticas y Diseño, Maestros y Profesores Especialistas en
+      Sectores Singulares de Formación Profesional, para la provisión de puestos de
+      trabajo en centros docentes públicos.
+    jurisdiccion: Andalucía
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-29'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Provisión de puestos y movilidad
+    tags:
+    - concurso-traslados
+    - personal-docente
+    - andalucia
+    path: autonómica/andalucía/08_personal_docente/R23_10_2026_concurso_traslados_cuerpos_docentes_andalucia.md
+  norm-and-r23-10-2026-concurso-traslados-inspectores:
+    id: norm-and-r23-10-2026-concurso-traslados-inspectores
+    codigo_sintetizado: R23_10_2026 Concurso Traslados Inspectores Andalucía
+    titulo: Resolución de 23 de octubre de 2026, de la Dirección General del Profesorado
+      y Gestión de Recursos Humanos, por la que se convoca concurso de traslados de
+      personal funcionario docente perteneciente a los Cuerpos de Inspectores al servicio
+      de la Administración educativa e Inspectores de Educación para la provisión
+      de puestos de trabajo vacantes en la Comunidad Autónoma de Andalucía.
+    jurisdiccion: Andalucía
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-29'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Provisión de puestos y movilidad
+    tags:
+    - concurso-traslados
+    - inspeccion-educativa
+    - andalucia
+    path: autonómica/andalucía/08_personal_docente/R23_10_2026_concurso_traslados_cuerpos_inspectores_educacion_andalucia.md
   norm-and-res-2024-08-28-fase-practicas:
     id: norm-and-res-2024-08-28-fase-practicas
     codigo_sintetizado: R28_8_2024 Regulacion Organizacion Fase Practicas Cuerpos
@@ -2641,6 +3034,29 @@ normas:
     subcategoria: Provisión de puestos y traslados
     tags: []
     path: autonómica/andalucía/08_personal_docente/R30_10_2025_concurso_traslados_personal_funcionario_docente_andalucia.md
+  norm-and-r30-9-2024-manual-jornada-horarios:
+    id: norm-and-r30-9-2024-manual-jornada-horarios
+    codigo_sintetizado: R30_9_2024 Manual Cumplimiento Jornada y Horarios Centros
+      Andalucía
+    titulo: Resolución de 30 de septiembre de 2024, de la Dirección General del Profesorado
+      y Gestión de Recursos Humanos, por la que se aprueba el Manual para la gestión
+      del cumplimiento de jornada y horarios en los centros docentes públicos y servicios
+      de apoyo a la educación dependientes de la Consejería con competencias en materia
+      de educación de la Junta de Andalucía.
+    jurisdiccion: Andalucía
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2024-10-07'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Jornada laboral, permisos y licencias
+    tags:
+    - jornada-laboral
+    - horarios
+    - personal-docente
+    - andalucia
+    path: autonómica/andalucía/08_personal_docente/R30_9_2024_manual_gestion_cumplimiento_jornada_horarios_centros_andalucia.md
   norm-and-r-3-3-2026:
     id: norm-and-r-3-3-2026
     codigo_sintetizado: ''
@@ -2658,6 +3074,30 @@ normas:
     subcategoria: Enseñanzas de Régimen Especial
     tags: []
     path: autonómica/andalucía/08_personal_docente/R3_3_2026_acceso_extraordinario_bolsas_trabajo_especialidades_cuerpos_docentes_andalucia.md
+  norm-and-r6-10-2026-modifica-manual-jornada:
+    id: norm-and-r6-10-2026-modifica-manual-jornada
+    codigo_sintetizado: R6_10_2026 Modifica Manual Cumplimiento Jornada y Horarios
+      Andalucía
+    titulo: Resolución de 6 de octubre de 2026, de la Dirección General del Profesorado
+      y Gestión de Recursos Humanos, por la que se modifica la Resolución de 30 de
+      septiembre de 2024, por la que se aprueba el Manual para la gestión del cumplimiento
+      de jornada y horarios en los centros docentes públicos y servicios de apoyo
+      a la educación dependientes de la Consejería con competencias en materia de
+      educación de la Junta de Andalucía.
+    jurisdiccion: Andalucía
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-09'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Jornada laboral, permisos y licencias
+    tags:
+    - jornada-laboral
+    - horarios
+    - personal-docente
+    - andalucia
+    path: autonómica/andalucía/08_personal_docente/R6_10_2026_modifica_manual_gestion_jornada_horarios_centros_andalucia.md
   norm-ara-d141-2026:
     id: norm-ara-d141-2026
     codigo_sintetizado: D141/2026 Estructura Orgánica Departamento Educación Aragón
@@ -15185,6 +15625,24 @@ normas:
     - ratios
     - madrid
     path: autonómica/madrid/02_gestion_y_administracion_centros/D18_2008_requisitos_minimos_centros_primer_ciclo_educacion_infantil_madrid.md
+  norm-mad-d-31-2019:
+    id: norm-mad-d-31-2019
+    codigo_sintetizado: D31_2019 Conciertos Educativos Madrid
+    titulo: Decreto 31/2019, de 9 de abril, del Consejo de Gobierno, por el que se
+      regula el régimen de conciertos educativos en la Comunidad de Madrid.
+    jurisdiccion: Madrid
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2019-04-12'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Centros concertados y subvencionados
+    tags:
+    - conciertos-educativos
+    - centros-concertados
+    - madrid
+    path: autonómica/madrid/02_gestion_y_administracion_centros/D31_2019_regimen_conciertos_educativos_madrid.md
   norm-mad-d63-2004:
     id: norm-mad-d63-2004
     codigo_sintetizado: D63_2004 Seleccion Nombramiento y Cese de Directores de Centros
@@ -15208,6 +15666,26 @@ normas:
     - centros-publicos
     - madrid
     path: autonómica/madrid/02_gestion_y_administracion_centros/D63_2004_seleccion_nombramiento_cese_directores_centros_docentes_publicos_madrid.md
+  norm-mad-d-86-2026:
+    id: norm-mad-d-86-2026
+    codigo_sintetizado: D86_2026 Modifica Decreto 31/2019 Conciertos Educativos Madrid
+    titulo: Decreto 86/2026, de 21 de octubre, del Consejo de Gobierno, por el que
+      se modifica el Decreto 31/2019, de 9 de abril, del Consejo de Gobierno, por
+      el que se regula el régimen de conciertos educativos en la Comunidad de Madrid,
+      para ampliar su vigencia y la de los convenios.
+    jurisdiccion: Madrid
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2026-10-23'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Centros concertados y subvencionados
+    tags:
+    - conciertos-educativos
+    - centros-concertados
+    - madrid
+    path: autonómica/madrid/02_gestion_y_administracion_centros/D86_2026_modifica_decreto_31_2019_conciertos_educativos_madrid.md
   norm-mad-d94-2025-regulacion-jornada-escolar-centros-docentes-madrid:
     id: norm-mad-d94-2025-regulacion-jornada-escolar-centros-docentes-madrid
     codigo_sintetizado: D94 2025 Regulacion Jornada Escolar Centros Docentes Madrid
@@ -15739,6 +16217,45 @@ normas:
     - formacion_profesional
     - comunidad_de_madrid
     path: autonómica/madrid/03_ordenacion_curricular_y_ensenanzas/D9_2025_planes_estudio_titulos_formacion_profesional_grado_basico_madrid.md
+  norm-mad-ins-2026-09-18-institutos-innovacion-tecnologica:
+    id: norm-mad-ins-2026-09-18-institutos-innovacion-tecnologica
+    codigo_sintetizado: I18_9_2026 Institutos Innovación Tecnológica 2026-2027 Madrid
+    titulo: Instrucciones de 18 de septiembre de 2026, de la Dirección General de
+      Educación Secundaria, Formación Profesional y Régimen Especial, sobre las actuaciones
+      a desarrollar en los Institutos de Innovación Tecnológica durante el curso 2026-2027.
+    jurisdiccion: Madrid
+    ambito: Autonómico
+    tipo_disposicion: Instrucción
+    fecha_publicacion: '2026-09-18'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Innovación tecnológica y programas educativos
+    tags:
+    - innovacion-tecnologica
+    - secundaria
+    - madrid
+    path: autonómica/madrid/03_ordenacion_curricular_y_ensenanzas/I18_9_2026_actuaciones_institutos_innovacion_tecnologica_2026_2027_madrid.md
+  norm-mad-ins-2026-09-18-excelencia-bachillerato:
+    id: norm-mad-ins-2026-09-18-excelencia-bachillerato
+    codigo_sintetizado: I18_9_2026 Programa Excelencia en Bachillerato 2026-2027 Madrid
+    titulo: Instrucciones de 18 de septiembre de 2026, de la Dirección General de
+      Educación Secundaria, Formación Profesional y Régimen Especial, sobre organización
+      y funcionamiento del Programa de Excelencia en Bachillerato en Institutos de
+      Educación Secundaria de la Comunidad de Madrid para el curso académico 2026-2027.
+    jurisdiccion: Madrid
+    ambito: Autonómico
+    tipo_disposicion: Instrucción
+    fecha_publicacion: '2026-09-18'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Bachillerato
+    tags:
+    - bachillerato
+    - excelencia-bachillerato
+    - madrid
+    path: autonómica/madrid/03_ordenacion_curricular_y_ensenanzas/I18_9_2026_organizacion_funcionamiento_programa_excelencia_bachillerato_madrid.md
   norm-mad-ins-2026-002:
     id: norm-mad-ins-2026-002
     codigo_sintetizado: Instrucciones Bachillerato Adultos 2026-2027 Madrid
@@ -16146,6 +16663,28 @@ normas:
     - ingles
     - madrid
     path: autonómica/madrid/03_ordenacion_curricular_y_ensenanzas/O5958_2010_regulacion_colegios_publicos_bilingues_madrid.md
+  norm-mad-r10-11-2026-pruebas-eso-mayores-2027:
+    id: norm-mad-r10-11-2026-pruebas-eso-mayores-2027
+    codigo_sintetizado: R10_11_2026 Pruebas Graduado ESO Mayores 18 Años 2027 Madrid
+    titulo: Resolución de 10 de noviembre de 2026, de la Dirección General de Educación
+      Secundaria, Formación Profesional y Régimen Especial, por la que se convocan
+      para el año 2027 las pruebas para la obtención del título de Graduado en Educación
+      Secundaria Obligatoria, destinadas a personas mayores de dieciocho años, en
+      la Comunidad de Madrid.
+    jurisdiccion: Madrid
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-24'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Educación de personas adultas
+    tags:
+    - educacion-adultos
+    - pruebas-libres
+    - eso
+    - madrid
+    path: autonómica/madrid/03_ordenacion_curricular_y_ensenanzas/R10_11_2026_pruebas_titulo_graduado_eso_mayores_2027_madrid.md
   norm-mad-r11-3-2026-evaluacion-conocimientos-competencias-centros-madrid:
     id: norm-mad-r11-3-2026-evaluacion-conocimientos-competencias-centros-madrid
     codigo_sintetizado: R11 3 2026 Evaluacion Conocimientos Competencias Centros Madrid
@@ -16218,6 +16757,30 @@ normas:
     - evaluacion_linguistica
     - madrid
     path: autonómica/madrid/03_ordenacion_curricular_y_ensenanzas/R12_11_2025_pruebas_certificacion_lengua_inglesa_institutos_bilingues_madrid.md
+  norm-mad-r12-11-2026-pruebas-acceso-fp-artes-plasticas:
+    id: norm-mad-r12-11-2026-pruebas-acceso-fp-artes-plasticas
+    codigo_sintetizado: R12_11_2026 Pruebas Acceso FP y Artes Plásticas 2026-2027
+      Madrid
+    titulo: Resolución conjunta de 12 de noviembre de 2026, de la Dirección General
+      de Educación Secundaria, Formación Profesional y Régimen Especial y la Dirección
+      General de Enseñanzas Artísticas, por la que se convocan en la Comunidad de
+      Madrid en el curso académico 2026-2027 las pruebas de acceso a ciclos formativos
+      de formación profesional y a las enseñanzas profesionales de artes plásticas
+      y diseño.
+    jurisdiccion: Madrid
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-27'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional y Enseñanzas Artísticas
+    tags:
+    - formacion-profesional
+    - artes-plasticas-diseno
+    - pruebas-acceso
+    - madrid
+    path: autonómica/madrid/03_ordenacion_curricular_y_ensenanzas/R12_11_2026_pruebas_acceso_ciclos_fp_artes_plasticas_diseno_madrid.md
   norm-mad-r12-12-2025-pruebas-acceso-ciclos-formativos-formacion-profesional-madrid:
     id: norm-mad-r12-12-2025-pruebas-acceso-ciclos-formativos-formacion-profesional-madrid
     codigo_sintetizado: R12 12 2025 Pruebas Acceso Ciclos Formativos Formacion Profesional
@@ -16286,6 +16849,28 @@ normas:
     - titulacion
     - madrid
     path: autonómica/madrid/03_ordenacion_curricular_y_ensenanzas/R20_1_2026_pruebas_titulo_bachiller_mayores_madrid.md
+  norm-mad-r2-11-2026-pruebas-c1-ingles-eoi:
+    id: norm-mad-r2-11-2026-pruebas-c1-ingles-eoi
+    codigo_sintetizado: R2_11_2026 Pruebas Certificación C1 Inglés EOI Madrid
+    titulo: Resolución de 2 de noviembre de 2026, de la Dirección General de Educación
+      Secundaria, Formación Profesional y Régimen Especial, sobre el procedimiento
+      de admisión y matrícula de alumnos libres en las pruebas de certificación de
+      nivel C1 en el idioma inglés en las Escuelas Oficiales de Idiomas de la Comunidad
+      de Madrid en febrero 2027.
+    jurisdiccion: Madrid
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-19'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Enseñanzas de idiomas (EOI)
+    tags:
+    - idiomas
+    - eoi
+    - certificacion-c1
+    - madrid
+    path: autonómica/madrid/03_ordenacion_curricular_y_ensenanzas/R2_11_2026_admision_matricula_libres_pruebas_c1_ingles_eoi_madrid.md
   norm-mad-r30-11-2022-regulacion-pruebas-acceso-formacion-profesional-madrid:
     id: norm-mad-r30-11-2022-regulacion-pruebas-acceso-formacion-profesional-madrid
     codigo_sintetizado: R30 11 2022 Regulacion Pruebas Acceso Formacion Profesional
@@ -16311,6 +16896,54 @@ normas:
     - ordenacion_acceso
     - madrid
     path: autonómica/madrid/03_ordenacion_curricular_y_ensenanzas/R30_11_2022_regulacion_pruebas_acceso_formacion_profesional_madrid.md
+  norm-mad-r4-11-2026-bilingue-eso-concertados:
+    id: norm-mad-r4-11-2026-bilingue-eso-concertados
+    codigo_sintetizado: R4_11_2026 Continuidad Bilingüismo ESO Concertados Madrid
+    titulo: Resolución de 4 de noviembre de 2026, de la Dirección General de Educación
+      Concertada, Becas y Ayudas al Estudio, por la que se dictan instrucciones para
+      la tramitación de las solicitudes de autorización para la continuidad de la
+      enseñanza bilingüe en la etapa de Educación Secundaria Obligatoria en los centros
+      privados concertados bilingües del ámbito de gestión de la Comunidad de Madrid
+      para el curso escolar 2027-2028.
+    jurisdiccion: Madrid
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-16'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Programas de bilingüismo
+    tags:
+    - bilinguismo
+    - eso
+    - centros-concertados
+    - madrid
+    path: autonómica/madrid/03_ordenacion_curricular_y_ensenanzas/R4_11_2026_instrucciones_continuidad_ensenanza_bilingue_eso_concertados_madrid.md
+  norm-mad-r4-11-2026-bilingue-infantil-primaria-concertados:
+    id: norm-mad-r4-11-2026-bilingue-infantil-primaria-concertados
+    codigo_sintetizado: R4_11_2026 Bilingüismo Infantil y Primaria Concertados Madrid
+    titulo: Resolución de 4 de noviembre de 2026, de la Dirección General de Educación
+      Concertada, Becas y Ayudas al Estudio, por la que se dictan instrucciones para
+      la tramitación de las solicitudes de autorización y excepción de la extensión
+      de la enseñanza bilingüe en el segundo ciclo de Educación Infantil, así como
+      para las solicitudes de autorización de implantación de la enseñanza bilingüe
+      en centros privados concertados de la Comunidad de Madrid para el curso escolar
+      2027-2028.
+    jurisdiccion: Madrid
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-16'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Programas de bilingüismo
+    tags:
+    - bilinguismo
+    - educacion-infantil
+    - educacion-primaria
+    - centros-concertados
+    - madrid
+    path: autonómica/madrid/03_ordenacion_curricular_y_ensenanzas/R4_11_2026_instrucciones_ensenanza_bilingue_infantil_primaria_concertados_madrid.md
   norm-mad-r7-11-2025-pruebas-libres-titulo-graduado-eso-mayores-madrid:
     id: norm-mad-r7-11-2025-pruebas-libres-titulo-graduado-eso-mayores-madrid
     codigo_sintetizado: R7 11 2025 Pruebas Libres Titulo Graduado Eso Mayores Madrid
@@ -17022,6 +17655,51 @@ normas:
     - centros-publicos
     - madrid
     path: autonómica/madrid/05_alumnado_y_servicios_escolares/O956_2017_precios_privados_alimentacion_comedor_centros_publicos_madrid.md
+  norm-mad-r11-11-2026-admision-centros-sostenidos-2027-2028:
+    id: norm-mad-r11-11-2026-admision-centros-sostenidos-2027-2028
+    codigo_sintetizado: R11_11_2026 Admisión Infantil, Primaria, ESO y Bachillerato
+      2027-2028 Madrid
+    titulo: Resolución de 11 de noviembre de 2026, de la Viceconsejería de Política
+      y Organización Educativa, por la que se dictan instrucciones sobre la participación
+      en el proceso de admisión de alumnos en centros docentes sostenidos con fondos
+      públicos que imparten segundo ciclo de Educación Infantil, Educación Primaria,
+      Educación Secundaria Obligatoria, Bachillerato y Educación Especial de la Comunidad
+      de Madrid para el curso escolar 2027/2028.
+    jurisdiccion: Madrid
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-24'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: Admisión y escolarización
+    tags:
+    - admision-alumnado
+    - escolarizacion
+    - madrid
+    path: autonómica/madrid/05_alumnado_y_servicios_escolares/R11_11_2026_instrucciones_admision_infantil_primaria_eso_bachillerato_2027_2028_madrid.md
+  norm-mad-r11-11-2026-admision-primer-ciclo-infantil-2027-2028:
+    id: norm-mad-r11-11-2026-admision-primer-ciclo-infantil-2027-2028
+    codigo_sintetizado: R11_11_2026 Admisión Primer Ciclo Infantil 2027-2028 Madrid
+    titulo: Resolución de 11 de noviembre de 2026, de la Viceconsejería de Política
+      y Organización Educativa, por la que se dictan instrucciones sobre la participación
+      en el proceso de admisión de alumnos de primer ciclo de Educación Infantil en
+      centros públicos y en centros privados sostenidos con fondos públicos de la
+      Comunidad de Madrid para el curso escolar 2027/2028.
+    jurisdiccion: Madrid
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-24'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: Admisión y escolarización
+    tags:
+    - admision-alumnado
+    - educacion-infantil
+    - escolarizacion
+    - madrid
+    path: autonómica/madrid/05_alumnado_y_servicios_escolares/R11_11_2026_instrucciones_admision_primer_ciclo_infantil_2027_2028_madrid.md
   norm-mad-r11-2-2026-instrucciones-admision-primer-ciclo-infantil-madrid:
     id: norm-mad-r11-2-2026-instrucciones-admision-primer-ciclo-infantil-madrid
     codigo_sintetizado: R11 2 2026 Instrucciones Admision Primer Ciclo Infantil Madrid
@@ -17225,6 +17903,27 @@ normas:
     - crecovi
     - comunidad_de_madrid
     path: autonómica/madrid/06_atencion_diversidad_y_orientacion/D46_2015_coordinacion_prestacion_atencion_temprana_comunidad_madrid.md
+  norm-mad-ins-2026-10-14-programa-refuerza-eso:
+    id: norm-mad-ins-2026-10-14-programa-refuerza-eso
+    codigo_sintetizado: I14_10_2026 Programa REFUERZA ESO 2026-2027 Madrid
+    titulo: Instrucciones de 14 de octubre de 2026, de la Dirección General de Educación
+      Secundaria, Formación Profesional y Régimen Especial, para el desarrollo del
+      Programa REFUERZA en centros docentes públicos de la Comunidad de Madrid autorizados
+      a impartir la Educación Secundaria Obligatoria en el curso 2026-2027.
+    jurisdiccion: Madrid
+    ambito: Autonómico
+    tipo_disposicion: Instrucción
+    fecha_publicacion: '2026-10-14'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 06_atencion_diversidad_y_orientacion
+    subcategoria: Compensación educativa y refuerzo pedagógico
+    tags:
+    - programa-refuerza
+    - atencion-diversidad
+    - eso
+    - madrid
+    path: autonómica/madrid/06_atencion_diversidad_y_orientacion/I14_10_2026_desarrollo_programa_refuerza_eso_2026_2027_madrid.md
   norm-mad-ins-2026-005:
     id: norm-mad-ins-2026-005
     codigo_sintetizado: Instrucciones Aulas Compensacion Educativa 2026-2027 Madrid
@@ -17693,6 +18392,27 @@ normas:
     - listas_interinos
     - madrid
     path: autonómica/madrid/08_personal_docente/D42_2013_seleccion_funcionarios_docentes_interinos_madrid.md
+  norm-mad-d-93-2026:
+    id: norm-mad-d-93-2026
+    codigo_sintetizado: D93_2026 Contratación Personas Expertas FP Madrid
+    titulo: Decreto 93/2026, de 30 de octubre, del Consejo de Gobierno, sobre los
+      términos de contratación de personas expertas en los centros educativos de la
+      Comunidad de Madrid que impartan enseñanzas no universitarias en el ámbito de
+      la formación profesional.
+    jurisdiccion: Madrid
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2026-11-03'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Acceso, contratación y profesorado especialista
+    tags:
+    - formacion-profesional
+    - personas-expertas
+    - profesorado
+    - madrid
+    path: autonómica/madrid/08_personal_docente/D93_2026_contratacion_personas_expertas_centros_formacion_profesional_madrid.md
   norm-mad-o2107-2019-regulacion-red-centros-practicas-academicas-universitarias-madrid:
     id: norm-mad-o2107-2019-regulacion-red-centros-practicas-academicas-universitarias-madrid
     codigo_sintetizado: O2107 2019 Regulacion Red Centros Practicas Academicas Universitarias
@@ -17806,6 +18526,92 @@ normas:
     - profesorado_interino
     - madrid
     path: autonómica/madrid/08_personal_docente/O3795_2018_constitucion_gestion_listas_espera_personal_docente_interino_madrid.md
+  norm-mad-ord-4252-2026:
+    id: norm-mad-ord-4252-2026
+    codigo_sintetizado: O4252_2026 Servicios Mínimos Huelga Educación Madrid
+    titulo: Orden 4252/2026, de 7 de octubre, de la Consejera de Educación, Ciencia
+      y Universidades, por la que se establecen los servicios mínimos esenciales en
+      los centros docentes y educativos públicos no universitarios de la Comunidad
+      de Madrid, con ocasión de las huelgas convocadas a partir del día 14 de octubre
+      de 2026.
+    jurisdiccion: Madrid
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-10-09'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Condiciones laborales y servicios esenciales
+    tags:
+    - servicios-minimos
+    - huelga
+    - personal-docente
+    - madrid
+    path: autonómica/madrid/08_personal_docente/O4252_2026_servicios_minimos_centros_docentes_publicos_huelga_madrid.md
+  norm-mad-ord-4891-2026:
+    id: norm-mad-ord-4891-2026
+    codigo_sintetizado: O4891_2026 Selección Personas Expertas Especialidades FP Madrid
+    titulo: Orden 4891/2026, de 9 de noviembre, de la Consejera de Educación, Ciencia
+      y Universidades, por la que se convoca para el curso 2026-2027 el proceso de
+      selección de personas expertas del sector productivo y personas expertas sénior
+      de empresa para impartir enseñanzas en especialidades de formación profesional
+      en centros educativos públicos no universitarios.
+    jurisdiccion: Madrid
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-11-12'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Acceso, contratación y profesorado especialista
+    tags:
+    - formacion-profesional
+    - personas-expertas
+    - madrid
+    path: autonómica/madrid/08_personal_docente/O4891_2026_seleccion_personas_expertas_especialidades_formacion_profesional_madrid.md
+  norm-mad-ord-4892-2026:
+    id: norm-mad-ord-4892-2026
+    codigo_sintetizado: O4892_2026 Selección Personas Expertas Módulos FP Madrid
+    titulo: Orden 4892/2026, de 9 de noviembre, de la Consejera de Educación, Ciencia
+      y Universidades, por la que se convoca para el curso 2026-2027 el proceso de
+      selección de personas expertas del sector productivo y personas expertas sénior
+      de empresa para impartir enseñanzas en módulos profesionales de formación profesional
+      en centros educativos públicos no universitarios.
+    jurisdiccion: Madrid
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-11-12'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Acceso, contratación y profesorado especialista
+    tags:
+    - formacion-profesional
+    - personas-expertas
+    - madrid
+    path: autonómica/madrid/08_personal_docente/O4892_2026_seleccion_personas_expertas_modulos_profesionales_fp_madrid.md
+  norm-mad-ord-4977-2026:
+    id: norm-mad-ord-4977-2026
+    codigo_sintetizado: O4977_2026 Modifica Orden 4252/2026 Servicios Mínimos Madrid
+    titulo: Orden 4977/2026, de 17 de noviembre, de la Consejera de Educación, Ciencia
+      y Universidades, por la que se modifica la Orden 4252/2026, de 7 de octubre,
+      por la que se establecen los servicios mínimos esenciales en los centros docentes
+      y educativos públicos no universitarios de la Comunidad de Madrid, con ocasión
+      de las huelgas convocadas a partir del día 14 de octubre de 2026.
+    jurisdiccion: Madrid
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-11-19'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Condiciones laborales y servicios esenciales
+    tags:
+    - servicios-minimos
+    - huelga
+    - personal-docente
+    - madrid
+    path: autonómica/madrid/08_personal_docente/O4977_2026_modifica_orden_4252_2026_servicios_minimos_centros_docentes_madrid.md
   norm-mad-res-2026-09-10-concurso-asesores-formacion-ismie-ctif:
     id: norm-mad-res-2026-09-10-concurso-asesores-formacion-ismie-ctif
     codigo_sintetizado: R10_9_2026 Concurso Méritos Asesores Formación ISMIE y CTIF
@@ -17941,6 +18747,68 @@ normas:
     - recursos_humanos
     - comunidad_de_madrid
     path: autonómica/madrid/08_personal_docente/R19_10_2023_bases_convocatorias_listas_extraordinarias_interinos_docentes_madrid.md
+  norm-mad-r19-10-2026-concurso-traslados-inspectores:
+    id: norm-mad-r19-10-2026-concurso-traslados-inspectores
+    codigo_sintetizado: R19_10_2026 Concurso Traslados Inspectores Madrid
+    titulo: Resolución de 19 de octubre de 2026, de la Dirección General de Recursos
+      Humanos, por la que se convoca concurso de traslados de ámbito estatal para
+      funcionarios de los Cuerpos de Inspectores de Educación.
+    jurisdiccion: Madrid
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-04'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Provisión de puestos y movilidad
+    tags:
+    - concurso-traslados
+    - inspeccion-educativa
+    - madrid
+    path: autonómica/madrid/08_personal_docente/R19_10_2026_concurso_traslados_inspectores_educacion_madrid.md
+  norm-mad-r20-10-2026-concurso-traslados-docentes:
+    id: norm-mad-r20-10-2026-concurso-traslados-docentes
+    codigo_sintetizado: R20_10_2026 Concurso Traslados Cuerpos Docentes Madrid
+    titulo: Resolución de 20 de octubre de 2026, de la Dirección General de Recursos
+      Humanos, por la que se convoca concurso de traslados de ámbito estatal de los
+      Cuerpos de Maestros, Catedráticos, Profesores de Enseñanza Secundaria, Técnicos
+      de Formación Profesional (a extinguir), Especialistas en sectores singulares
+      de Formación Profesional, Escuelas Oficiales de Idiomas, Música y Artes Escénicas
+      y Artes Plásticas y Diseño.
+    jurisdiccion: Madrid
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-04'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Provisión de puestos y movilidad
+    tags:
+    - concurso-traslados
+    - personal-docente
+    - madrid
+    path: autonómica/madrid/08_personal_docente/R20_10_2026_concurso_traslados_cuerpos_docentes_madrid.md
+  norm-mad-r21-10-2026-modifica-interinos:
+    id: norm-mad-r21-10-2026-modifica-interinos
+    codigo_sintetizado: R21_10_2026 Modifica Titulaciones Interinidad Docentes Madrid
+    titulo: Resolución de 21 de octubre de 2026, de la Dirección General de Recursos
+      Humanos, por la que se modifica el Anexo I de la Resolución de 29 de abril de
+      2026, por la que se regulan las listas de aspirantes a desempeñar puestos docentes
+      en régimen de interinidad de determinados cuerpos docentes no universitarios,
+      para el curso escolar 2026-2027.
+    jurisdiccion: Madrid
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-06'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Profesorado interino y listas de espera
+    tags:
+    - profesorado-interino
+    - titulaciones
+    - madrid
+    path: autonómica/madrid/08_personal_docente/R21_10_2026_modifica_titulaciones_interinidad_cuerpos_docentes_madrid.md
   norm-mad-r22-1-2026-comisiones-servicio-centros-especial-dificultad-madrid:
     id: norm-mad-r22-1-2026-comisiones-servicio-centros-especial-dificultad-madrid
     codigo_sintetizado: R22 1 2026 Comisiones Servicio Centros Especial Dificultad
@@ -17962,6 +18830,30 @@ normas:
     - centros_penitenciarios
     - madrid
     path: autonómica/madrid/08_personal_docente/R22_1_2026_convocatoria_listas_extraordinarias_interinos_especialidades_enero_madrid.md
+  norm-mad-r22-9-2026-cese-voluntario-destino-definitivo:
+    id: norm-mad-r22-9-2026-cese-voluntario-destino-definitivo
+    codigo_sintetizado: R22_9_2026 Cese Voluntario Destino Definitivo Docentes Madrid
+    titulo: Resolución de 22 de septiembre de 2026, de la Dirección General de Recursos
+      Humanos, por la que se regula el procedimiento para la obtención del cese voluntario
+      en su destino definitivo de los funcionarios docentes de los Cuerpos de Catedráticos,
+      Profesores de Enseñanza Secundaria, Técnicos de Formación Profesional (a extinguir),
+      Especialistas en Sectores Singulares de Formación Profesional, Escuelas Oficiales
+      de Idiomas, Música y Artes Escénicas, Artes Plásticas y Diseño y Maestros, dependientes
+      de la Consejería de Educación, Ciencia y Universidades.
+    jurisdiccion: Madrid
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-05'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Provisión de puestos y movilidad
+    tags:
+    - cese-voluntario
+    - destino-definitivo
+    - personal-docente
+    - madrid
+    path: autonómica/madrid/08_personal_docente/R22_9_2026_procedimiento_cese_voluntario_destino_definitivo_docentes_madrid.md
   norm-mad-r23-7-2026-clasificacion-centros-puestos-especial-dificultad-madrid:
     id: norm-mad-r23-7-2026-clasificacion-centros-puestos-especial-dificultad-madrid
     codigo_sintetizado: ''
@@ -18051,6 +18943,26 @@ normas:
     - tutor-de-practicas
     - evaluacion-docente
     path: autonómica/madrid/08_personal_docente/R27_7_2026_regula_fase_practicas_aspirantes_cuerpo_maestros_madrid.md
+  norm-mad-r3-11-2026-ingreso-catedraticos-musica:
+    id: norm-mad-r3-11-2026-ingreso-catedraticos-musica
+    codigo_sintetizado: R3_11_2026 Ingreso Catedráticos Música y Artes Escénicas Madrid
+    titulo: Resolución de 3 de noviembre de 2026, de la Dirección General de Recursos
+      Humanos, por la que se convoca procedimiento de ingreso al Cuerpo de Catedráticos
+      de Música y Artes Escénicas.
+    jurisdiccion: Madrid
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-18'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Oposiciones y acceso
+    tags:
+    - oposiciones
+    - catedraticos
+    - musica-artes-escenicas
+    - madrid
+    path: autonómica/madrid/08_personal_docente/R3_11_2026_ingreso_cuerpo_catedraticos_musica_artes_escenicas_madrid.md
   norm-mad-d43-2022:
     id: norm-mad-d43-2022
     codigo_sintetizado: ''
@@ -22883,6 +23795,26 @@ normas:
     - personal-no-docente
     - profesorado
     path: estatal/08_personal_docente/L4_2019_mejora_condiciones_desempeno_docencia_ensenanza_ambito.md
+  norm-es-2026-19351:
+    id: norm-es-2026-19351
+    codigo_sintetizado: BOE-A-2026-19351
+    titulo: Orden EFD/968/2026, de 14 de septiembre, por la que se aprueba el temario
+      de la fase de oposición del procedimiento selectivo de acceso al Cuerpo de Inspectores
+      de Educación.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-09-17'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Inspección educativa y oposiciones
+    tags:
+    - inspeccion-educativa
+    - oposiciones
+    - temario
+    - cuerpo-inspectores
+    path: estatal/08_personal_docente/O14_9_2026_orden_efd_968_2026_temario_oposicion_cuerpo_inspectores_educacion.md
   norm-es-1996-3102:
     id: norm-es-1996-3102
     codigo_sintetizado: BOE-A-1996-3102
@@ -23037,7 +23969,7 @@ normas:
     ambito: Estatal
     tipo_disposicion: Real Decreto / Orden
     fecha_publicacion: '2009-12-21'
-    estado: Vigente
+    estado: Derogada
     redaccion: consolidada
     categoria_canonica: 08_personal_docente
     subcategoria: Oposiciones y acceso
@@ -24139,6 +25071,12 @@ relaciones_grafo:
 - origen: norm-and-o-9-2-2022
   tipo: fundamentado_en
   destino: norm-es-l-39-2015
+- origen: norm-and-r12-11-2026-ofertas-extraordinarias-fp-certificados
+  tipo: modificada_por
+  destino: norm-and-r25-11-2026-modifica-ofertas-fp-certificados
+- origen: norm-and-r25-11-2026-modifica-ofertas-fp-certificados
+  tipo: modifica
+  destino: norm-and-r12-11-2026-ofertas-extraordinarias-fp-certificados
 - origen: norm-and-res-2026-09-07-modulos-optativos-fp-grado-d
   tipo: fundamentado_en
   destino: norm-es-lo-3-2022
@@ -24998,12 +25936,24 @@ relaciones_grafo:
 - origen: norm-and-o-24-5-2011
   tipo: fundamentado_en
   destino: norm-es-l-39-2015
+- origen: norm-and-o7-11-2026-temario-inspeccion-educativa
+  tipo: desarrolla
+  destino: norm-es-2026-19351
+- origen: norm-and-o7-11-2026-temario-inspeccion-educativa
+  tipo: desarrolla
+  destino: norm-es-2026-2622
 - origen: norm-and-res-2024-08-28-fase-practicas
   tipo: fundamentado_en
   destino: norm-es-rd-276-2007
 - origen: norm-and-res-2024-08-28-fase-practicas
   tipo: fundamentado_en
   destino: norm-es-lo-2-2006
+- origen: norm-and-r30-9-2024-manual-jornada-horarios
+  tipo: modificada_por
+  destino: norm-and-r6-10-2026-modifica-manual-jornada
+- origen: norm-and-r6-10-2026-modifica-manual-jornada
+  tipo: modifica
+  destino: norm-and-r30-9-2024-manual-jornada-horarios
 - origen: norm-ara-r29-4-2025
   tipo: fundamentado_en
   destino: norm-ara-d45-2024
@@ -44370,9 +45320,15 @@ relaciones_grafo:
 - origen: norm-mad-d149-2000
   tipo: desarrolla
   destino: norm-es-rd-132-2010
+- origen: norm-mad-d-31-2019
+  tipo: modificada_por
+  destino: norm-mad-d-86-2026
 - origen: norm-mad-d63-2004
   tipo: desarrolla
   destino: norm-es-lo-2-2006
+- origen: norm-mad-d-86-2026
+  tipo: modifica
+  destino: norm-mad-d-31-2019
 - origen: norm-mad-d94-2025-regulacion-jornada-escolar-centros-docentes-madrid
   tipo: deroga
   destino: norm-mad-o11994-2012-regulacion-jornada-escolar-centros-infantil-primaria-madrid
@@ -45986,12 +46942,30 @@ relaciones_grafo:
 - origen: norm-mad-d120-2017
   tipo: desarrollada_por
   destino: norm-mad-o2453-2018
+- origen: norm-mad-d-93-2026
+  tipo: desarrolla
+  destino: norm-es-lo-3-2022
+- origen: norm-mad-d-93-2026
+  tipo: desarrolla
+  destino: norm-mad-d21-2025
 - origen: norm-mad-o2107-2019-regulacion-red-centros-practicas-academicas-universitarias-madrid
   tipo: derogada_por
   destino: norm-mad-ins-2026-001
 - origen: norm-mad-o2453-2018
   tipo: desarrolla
   destino: norm-mad-d120-2017
+- origen: norm-mad-ord-4252-2026
+  tipo: modificada_por
+  destino: norm-mad-ord-4977-2026
+- origen: norm-mad-ord-4891-2026
+  tipo: desarrolla
+  destino: norm-mad-d-93-2026
+- origen: norm-mad-ord-4892-2026
+  tipo: desarrolla
+  destino: norm-mad-d-93-2026
+- origen: norm-mad-ord-4977-2026
+  tipo: modifica
+  destino: norm-mad-ord-4252-2026
 - origen: norm-mad-res-2026-09-10-concurso-asesores-formacion-ismie-ctif
   tipo: fundamentado_en
   destino: norm-es-lo-2-2006
@@ -57532,6 +58506,12 @@ relaciones_grafo:
 - origen: norm-es-2019-3307
   tipo: articulos
   destino: norm-es-2012-5337
+- origen: norm-es-2026-19351
+  tipo: desarrolla
+  destino: norm-es-2026-2622
+- origen: norm-es-2026-19351
+  tipo: deroga
+  destino: norm-es-2009-20550
 - origen: norm-es-1996-3102
   tipo: modifica
   destino: norm-es-lo-2-2006
@@ -57754,6 +58734,12 @@ relaciones_grafo:
 - origen: norm-es-2007-22450
   tipo: fundamentos_derecho
   destino: norm-es-lo-2-2006
+- origen: norm-es-2009-20550
+  tipo: derogada_por
+  destino: norm-es-2026-19351
+  descripcion: Derogada expresamente por la Disposición derogatoria única de la Orden
+    EFD/968/2026, de 14 de septiembre (BOE nº 230, de 17 de septiembre de 2026; entrada
+    en vigor el 7 de octubre de 2026).
 - origen: norm-es-2009-20550
   tipo: modifica
   destino: norm-es-lo-2-2006

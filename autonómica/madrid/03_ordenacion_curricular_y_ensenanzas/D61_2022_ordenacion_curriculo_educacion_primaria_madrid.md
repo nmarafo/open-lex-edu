@@ -81,6 +81,7 @@ fundamentos_derecho:
 - norma_id: norm-es-rd-157-2022
 - norma_id: norm-es-2021-18812
 - norma_id: norm-es-2010-12201
+- norma_id: norm-mad-d-31-2019
 ---
 # Decreto 61/2022, de 13 de julio, del Consejo de Gobierno, por el que se establece para la Comunidad de Madrid el currículo de Primaria.
 
@@ -930,7 +931,7 @@ educativa, comprenderá un mínimo de 175 días lectivos para la etapa de Educac
 
 1.
 El régimen previsto en el Decreto 3/2021, de 13 de enero, del Consejo de Gobier-
-no, por el que se modifica el Decreto 31/2019, de 9 de abril, por el que se regula el régimen
+no, por el que se modifica el [Decreto 31/2019](../02_gestion_y_administracion_centros/D31_2019_regimen_conciertos_educativos_madrid.md), de 9 de abril, por el que se regula el régimen
 de conciertos educativos en la Comunidad de Madrid, será de aplicación a todos los con-
 ciertos educativos vigentes en el momento de la entrada en vigor del mencionado Decreto,
 con independencia de que tuvieran un plazo de vigencia diferente al ordinario fijado me-
@@ -7278,4 +7279,5 @@ Religión
 - [**RD157_2022 Ensenanzas Minimas de Educacion Primaria**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
 - [**BOE-A-2021-18812**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md)
 - [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
+- [**D31_2019 Conciertos Educativos Madrid**](../02_gestion_y_administracion_centros/D31_2019_regimen_conciertos_educativos_madrid.md)
 

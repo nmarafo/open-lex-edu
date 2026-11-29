@@ -11,7 +11,7 @@ organo_emisor: Ministerio de Educación, Formación Profesional y Deportes / Con
 tipo_disposicion: Real Decreto / Orden
 fecha_publicacion: '2009-12-21'
 boletin: BOE
-estado: Vigente
+estado: Derogada
 redaccion: consolidada
 fuente_oficial: https://www.boe.es/buscar/act.php?id=BOE-A-2009-20550
 clasificacion:
@@ -24,6 +24,11 @@ tags:
 - oposiciones-y-acceso
 - profesorado
 relaciones:
+  derogada_por:
+  - norma_id: norm-es-2026-19351
+    descripcion: Derogada expresamente por la Disposición derogatoria única de la
+      Orden EFD/968/2026, de 14 de septiembre (BOE nº 230, de 17 de septiembre de
+      2026; entrada en vigor el 7 de octubre de 2026).
   modifica:
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-es-2021-20113
@@ -61,6 +66,9 @@ fundamentos_derecho:
 - norma_id: norm-es-2007-5478
 ---
 # Orden EDU/3429/2009, de 11 de diciembre, por la que se aprueba el temario de la fase de oposición del procedimiento selectivo de acceso al Cuerpo de Inspectores de Educación.
+
+> [!WARNING] **NORMA DEROGADA**: Derogada expresamente por la Disposición derogatoria única de la Orden EFD/968/2026, de 14 de septiembre (BOE de 17 de septiembre de 2026, entrada en vigor el 7 de octubre de 2026).
+
 
 ## Preámbulo
 
@@ -285,6 +293,7 @@ Parte B del temario de la fase de oposición del procedimiento de Acceso al Cuer
 ## Relaciones Normativas y Fundamentos de Derecho
 
 ### Relaciones Directas
+- **Derogada por**: [**BOE-A-2026-19351**](./O14_9_2026_orden_efd_968_2026_temario_oposicion_cuerpo_inspectores_educacion.md)
 - **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Modifica**: [**BOE-A-2021-20113**](../03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Modifica**: [**BOE-A-2010-12201**](../05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

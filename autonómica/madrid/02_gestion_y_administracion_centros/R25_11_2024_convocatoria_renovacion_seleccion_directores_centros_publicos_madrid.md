@@ -42,6 +42,7 @@ fundamentos_derecho:
 - norma_id: norm-es-rd-276-2007
 - norma_id: norm-es-rdl-5-2015
 - norma_id: norm-mad-r26-7-2024-plan-anual-actuacion-inspeccion-educativa-madrid
+- norma_id: norm-es-rd-894-2014
 ---
 # Resolución de 25 de noviembre de 2024, de la Dirección General de Recursos Humanos, por la que se convocan procedimientos para la renovación y la selección del puesto de dirección de los centros educativos públicos no universitarios de la Comunidad de Madrid
 
@@ -144,7 +145,7 @@ Hombres.
 rantía de los Derechos Digitales.
 — [Ley Orgánica 8/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md), de 4 de junio, de Protección Integral a la Infancia y la Ado-
 lescencia frente a la Violencia.
-— Real Decreto 894/2014, de 17 de octubre, por el que se desarrollan las característi-
+— [Real Decreto 894/2014](../../../estatal/04_organizacion_escolar_y_funcionamiento/RD894_2014_caracteristicas_curso_formacion_funcion_directiva.md), de 17 de octubre, por el que se desarrollan las característi-
 cas del curso de formación sobre el desarrollo de la función directiva establecido
 en el artículo 134.1.c) de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, así
 como de los correspondientes cursos de actualización de competencias directivas.
@@ -1400,9 +1401,9 @@ Estar en posesión de una certificación acreditativa de haber superado un curso
 formación sobre el desarrollo de la función directiva, impartido por el Ministerio
 de Educación y Formación Profesional o por las Administraciones educativas de
 las Comunidades Autónomas, cuya duración mínima sea de 120 horas y cuyo con-
-tenido mínimo se ajuste a lo dispuesto en el Anexo II del Real Decreto 894/2014,
+tenido mínimo se ajuste a lo dispuesto en el Anexo II del [Real Decreto 894/2014](../../../estatal/04_organizacion_escolar_y_funcionamiento/RD894_2014_caracteristicas_curso_formacion_funcion_directiva.md),
 de 17 de octubre.
-De conformidad, con el artículo 2.6 del Real Decreto 894/2014, de 17 de octubre,
+De conformidad, con el artículo 2.6 del [Real Decreto 894/2014](../../../estatal/04_organizacion_escolar_y_funcionamiento/RD894_2014_caracteristicas_curso_formacion_funcion_directiva.md), de 17 de octubre,
 los cursos de formación superados tendrán una validez indefinida.
 No obstante, una vez transcurrido el plazo de ocho años desde la expedición de la
 certificación correspondiente, deberá llevarse a cabo la actualización de los con-
@@ -1426,7 +1427,7 @@ dirección y gestión de centros educativos. Quienes acrediten este Máster o t�
 postgrado quedarán exentos de la realización y evaluación de todos los módulos
 troncales del curso de formación sobre el desarrollo de la función directiva, a ex-
 cepción del “Módulo VI: proyecto de dirección” reflejado en los Anexos II y III del
-Real Decreto 894/2014, de 17 de octubre, siendo precisa la acreditación específica
+[Real Decreto 894/2014](../../../estatal/04_organizacion_escolar_y_funcionamiento/RD894_2014_caracteristicas_curso_formacion_funcion_directiva.md), de 17 de octubre, siendo precisa la acreditación específica
 de la formación correspondiente al “Módulo VI: proyecto de dirección”.
 19.2.
 Plazo de presentación de la acreditación del programa de formación.
@@ -4479,7 +4480,7 @@ CÓMO ACREDITAR LA FUNCIÓN DIRECTIVA
 
 HORAS
 MÓDULOS
-(Real Decreto 894/2014, de
+([Real Decreto 894/2014](../../../estatal/04_organizacion_escolar_y_funcionamiento/RD894_2014_caracteristicas_curso_formacion_funcion_directiva.md), de
 17 de octubre)
 Certificación acreditativa de haber
 superado un Curso de Formación
@@ -4524,7 +4525,7 @@ correspondiente la formación para el desarrollo de la función directiva, segú
 Curso de formación sobre el desarrollo de la función directiva, impartido por el Ministerio de Educación
 y Formación Profesional o por las Administraciones educativas de las Comunidades Autónomas, con una
 duración mínima de 120 horas y los seis módulos formativos, siendo el Módulo VI el proyecto de dirección.
-De conformidad, con el artículo 2.6 del Real Decreto 894/2014, de 17 de octubre, los cursos de formación
+De conformidad, con el artículo 2.6 del [Real Decreto 894/2014](../../../estatal/04_organizacion_escolar_y_funcionamiento/RD894_2014_caracteristicas_curso_formacion_funcion_directiva.md), de 17 de octubre, los cursos de formación
 superados tendrán una validez indefinida.
 No obstante, una vez transcurrido el plazo de ocho años desde la expedición de la certificación
 correspondiente, deberá llevarse a cabo la actualización de los contenidos sobre los que se ejercen las
@@ -4566,4 +4567,5 @@ Decreto 894/2014, de 17 de octubre.
 - [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
 - [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
 - [**R26 7 2024 Plan Anual Actuacion Inspeccion Educativa Madrid**](../04_organizacion_escolar_y_funcionamiento/R26_7_2024_plan_anual_actuacion_inspeccion_educativa_madrid.md)
+- [**BOE-A-2014-11494**](../../../estatal/04_organizacion_escolar_y_funcionamiento/RD894_2014_caracteristicas_curso_formacion_funcion_directiva.md)
 

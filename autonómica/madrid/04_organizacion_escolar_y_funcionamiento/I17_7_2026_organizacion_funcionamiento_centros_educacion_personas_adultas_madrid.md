@@ -38,6 +38,7 @@ fundamentos_derecho:
 - norma_id: norm-es-2010-12201
 - norma_id: norm-es-2023-9553
 - norma_id: norm-es-rd-83-1996
+- norma_id: norm-es-rd-534-2024
 ---
 # Instrucciones de 17 de julio de 2026, de la Dirección General de Educación Secundaria, Formación Profesional y Régimen Especial, sobre la organización y funcionamiento de los Centros de Educación de Personas Adultas (CEPA), en régimen presencial, semipresencial y a distancia, curso 2026-2027.
 
@@ -549,7 +550,7 @@ realizarse con la formalización de la matrícula y no con la solicitud de plaza
 Para estas enseñanzas no se podrán constituir grupos con menos de 35 alumnos y la dedicación 
 horaria a las mismas será, con carácter general , de 9 horas a la semana . Los contenidos de este 
 curso se centrarán de modo prioritario en los ejercicios  que componen la parte general de la 
-prueba a que se refiere el artículo 28 del Real Decreto 534/2024, de 11 de junio, por el que se 
+prueba a que se refiere el artículo 28 del [Real Decreto 534/2024](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD534_2024_requisitos_acceso_admision_ensenanzas_universitarias_grado.md), de 11 de junio, por el que se 
 regulan los requisitos de acceso a las enseñanzas universitarias oficiales de Grado, las 
 características básicas de la prueba de acceso y la normativa básica de los procedimientos de 
 admisión (BOE de 12 de junio). 
@@ -1016,4 +1017,5 @@ SRES. /SRAS. DIRECTORES/AS DE ÁREA TERRITORIAL
 - [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - [**BOE-A-2023-9553**](../../../estatal/08_personal_docente/RD286_2023_regula_asignacion_materias_educacion_secundaria_obligatoria.md)
 - [**RD83_1996 Reglamento Organico de los Institutos de Educacion Secundaria**](../../../estatal/02_gestion_y_administracion_centros/RD83_1996_reglamento_organico_institutos_educacion_secundaria.md)
+- [**BOE-A-2024-11858**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD534_2024_requisitos_acceso_admision_ensenanzas_universitarias_grado.md)
 
