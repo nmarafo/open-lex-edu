@@ -1,5 +1,5 @@
 version: '1.0'
-total_normas: 1045
+total_normas: 1078
 normas:
   norm-and-d-154-2022:
     id: norm-and-d-154-2022
@@ -4252,6 +4252,31 @@ normas:
     - roc_consejeria
     - canarias
     path: autonómica/canarias/01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md
+  norm-can-dl-11-2026:
+    id: norm-can-dl-11-2026
+    codigo_sintetizado: DL11_2026 Modifica Ley Temporalidad y Función Pública
+    titulo: Decreto ley 11/2026, de 16 de noviembre, de modificación de la Ley 2/2025,
+      de 26 de junio, de medidas urgentes para la reducción de la temporalidad, la
+      gestión eficiente y la calidad en el empleo público de la Administración Pública
+      de la Comunidad Autónoma de Canarias, así como para la protección de la infancia
+      en el ámbito de los juegos de azar y apuestas, y de adopción de medidas complementarias
+      para garantizar la eficacia y eficiencia en la gestión de los recursos públicos.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Decreto-ley
+    fecha_publicacion: '2026-11-17'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 01_marco_normativo_general_y_organico
+    subcategoria: Empleados públicos
+    tags:
+    - empleo publico
+    - funcion publica canaria
+    - temporalidad
+    - empleados publicos
+    - personal docente
+    - canarias
+    path: autonómica/canarias/01_marco_normativo_general_y_organico/DL11_2026_modifica_ley_temporalidad_empleo_publico_funcion_publica_canaria.md
   norm-can-l-12-2019:
     id: norm-can-l-12-2019
     codigo_sintetizado: L12/2019
@@ -4380,6 +4405,29 @@ normas:
     - situacion-administrativa
     - titulacion
     path: autonómica/canarias/01_marco_normativo_general_y_organico/L2_1987_funcion_publica_canaria.md
+  norm-can-l-2-2025:
+    id: norm-can-l-2-2025
+    codigo_sintetizado: L2_2025 Reducción Temporalidad Empleo Público
+    titulo: Ley 2/2025, de 26 de junio, de medidas urgentes para la reducción de la
+      temporalidad, la gestión eficiente y la calidad en el empleo público de la Administración
+      Pública de la Comunidad Autónoma de Canarias, así como para la protección de
+      la infancia en el ámbito de los juegos de azar y apuestas.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Ley
+    fecha_publicacion: '2025-07-01'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 01_marco_normativo_general_y_organico
+    subcategoria: Empleados públicos
+    tags:
+    - empleo publico
+    - temporalidad
+    - funcion publica canaria
+    - empleados publicos
+    - proteccion infancia
+    - canarias
+    path: autonómica/canarias/01_marco_normativo_general_y_organico/L2_2025_medidas_urgentes_reduccion_temporalidad_empleo_publico_canarias.md
   norm-can-l-4-2023:
     id: norm-can-l-4-2023
     codigo_sintetizado: L4_2023 Ley del Gobierno de Canarias
@@ -4666,6 +4714,27 @@ normas:
     - formacion-profesional
     - creacion-centros
     path: autonómica/canarias/02_gestion_y_administracion_centros/D154_2022_creacion_centros_integrados_formacion_profesional_canarias.md
+  norm-can-d-164-2026:
+    id: norm-can-d-164-2026
+    codigo_sintetizado: D164_2026 Modifica Reglamento ACCUEE
+    titulo: Decreto 164/2026, de 26 de octubre, por el que se modifica el Reglamento
+      de organización y funcionamiento de la Agencia Canaria de Calidad Universitaria
+      y Evaluación Educativa (ACCUEE), aprobado por Decreto 250/2017, de 26 de diciembre.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2026-11-03'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Evaluación y calidad del sistema
+    tags:
+    - accuee
+    - evaluacion educativa
+    - calidad educativa
+    - organizacion y funcionamiento
+    - canarias
+    path: autonómica/canarias/02_gestion_y_administracion_centros/D164_2026_modifica_reglamento_organizacion_funcionamiento_accuee.md
   norm-can-d-168-2009:
     id: norm-can-d-168-2009
     codigo_sintetizado: D168_2009 Prevencion de Riesgos Laborales en la Administracion
@@ -4851,6 +4920,31 @@ normas:
     - unidades-escolares
     - planificacion-educativa
     path: autonómica/canarias/02_gestion_y_administracion_centros/O10_11_2025_autorizacion_implantacion_aulas_canarias.md
+  norm-can-o-2026-11-11-modificacion-concierto-educativo:
+    id: norm-can-o-2026-11-11-modificacion-concierto-educativo
+    codigo_sintetizado: O11_11_2026 Modificación Concierto Educativo
+    titulo: Orden de 11 de noviembre de 2026, por la que se procede a la modificación
+      del concierto educativo para las enseñanzas de segundo ciclo de Educación Infantil,
+      Educación Primaria, Educación Secundaria Obligatoria, Educación Especial, Bachillerato
+      y Formación Profesional, para los cursos 2026/2027 al 2028/2029.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-11-24'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Centros privados concertados
+    tags:
+    - conciertos educativos
+    - centros concertados
+    - infantil
+    - primaria
+    - eso
+    - bachillerato
+    - fp
+    - canarias
+    path: autonómica/canarias/02_gestion_y_administracion_centros/O11_11_2026_modificacion_concierto_educativo_cursos_2026_2027_al_2028_2029.md
   norm-can-o-2016-05-12:
     id: norm-can-o-2016-05-12
     codigo_sintetizado: Orden Consejos Escolares 2016
@@ -4892,6 +4986,28 @@ normas:
     - internamiento-educativo
     - organizacion-centros
     path: autonómica/canarias/02_gestion_y_administracion_centros/O1_3_2011_normas_funcionamiento_interno_centros_internamiento_educativo_menores_infractores.md
+  norm-can-o-2026-09-25-modifica-cer-2026-2027:
+    id: norm-can-o-2026-09-25-modifica-cer-2026-2027
+    codigo_sintetizado: O25_9_2026 Modifica CER 2026-2027
+    titulo: Orden de 25 de septiembre de 2026, por la que se modifica el anexo de
+      la Orden de 6 de agosto de 2026, que actualiza la configuración de los Colectivos
+      de Escuelas Rurales del ámbito de la Comunidad Autónoma de Canarias, para el
+      curso escolar 2026-2027.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-10-07'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Colectivos de Escuelas Rurales (CER)
+    tags:
+    - escuelas rurales
+    - cer
+    - organizacion de centros
+    - curso 2026-2027
+    - canarias
+    path: autonómica/canarias/02_gestion_y_administracion_centros/O25_9_2026_modifica_anexo_configuracion_colectivos_escuelas_rurales_2026_2027.md
   norm-can-o-2026-08-06-colectivos-escuelas-rurales:
     id: norm-can-o-2026-08-06-colectivos-escuelas-rurales
     codigo_sintetizado: O6_8_2026 Configuracion Colectivos Escuelas Rurales 2026-2027
@@ -5375,6 +5491,29 @@ normas:
     - profesorado
     - roc
     path: autonómica/canarias/02_gestion_y_administracion_centros/R9_5_1995_autorizan_determinados_ingresos_fijan_precios_maximos.md
+  norm-can-c-2026-09-30-aplicacion-rd452-2026-artes-plasticas:
+    id: norm-can-c-2026-09-30-aplicacion-rd452-2026-artes-plasticas
+    codigo_sintetizado: C30_9_2026 Aplicación RD 452/2026 Artes Plásticas
+    titulo: Circular de 30 de septiembre de 2026, por la que se dictan instrucciones
+      para la aplicación del Real Decreto 452/2026, de 3 de junio, por el que se establece
+      la ordenación de las Enseñanzas Profesionales de Artes Plásticas y Diseño y
+      para el desarrollo de determinados aspectos organizativos de dichas enseñanzas
+      durante el curso 2026-2027.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Circular
+    fecha_publicacion: '2026-10-01'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Enseñanzas Artísticas
+    tags:
+    - ensenanzas artisticas
+    - artes plasticas y diseno
+    - rd 452/2026
+    - curso 2026-2027
+    - canarias
+    path: autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/C30_9_2026_instrucciones_aplicacion_rd_452_2026_artes_plasticas_diseno_2026_2027.md
   norm-can-d-142-2018:
     id: norm-can-d-142-2018
     codigo_sintetizado: D142_2018 Ordenacion y Curriculo de Idiomas de Regimen Especial
@@ -5672,6 +5811,28 @@ normas:
     - lenguas-extranjeras
     - canarias
     path: autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/O21_9_2016_reconocimiento_acreditacion_competencia_linguistica_mcerl_canarias.md
+  norm-can-o-2026-10-22-aulas-piloto-primer-ciclo-infantil:
+    id: norm-can-o-2026-10-22-aulas-piloto-primer-ciclo-infantil
+    codigo_sintetizado: O22_10_2026 Aulas Piloto 1.er Ciclo Infantil
+    titulo: Orden de 22 de octubre de 2026, por la que se autoriza la implantación
+      de aulas, del primer ciclo de Educación Infantil, con carácter de experiencia
+      piloto, en determinados centros docentes dependientes de esta Consejería, del
+      curso 2026-2027 en adelante.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-11-04'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Educación Infantil
+    tags:
+    - educacion infantil
+    - primer ciclo infantil
+    - aulas piloto
+    - escolarizacion temprana
+    - canarias
+    path: autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/O22_10_2026_implantacion_aulas_primer_ciclo_infantil_experiencia_piloto_2026_2027.md
   norm-can-o-22-2-2008:
     id: norm-can-o-22-2-2008
     codigo_sintetizado: O22/02/2008
@@ -5738,6 +5899,29 @@ normas:
     - criterios-evaluacion
     - competencias-clave
     path: autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/O31_5_2023_regulacion_evaluacion_promocion_titulacion_canarias.md
+  norm-can-o-2009-02-03-requisitos-primer-ciclo-infantil:
+    id: norm-can-o-2009-02-03-requisitos-primer-ciclo-infantil
+    codigo_sintetizado: O3_2_2009 Requisitos Centros 1.er Ciclo Infantil
+    titulo: Orden de 3 de febrero de 2009, por la que se establece la adecuación de
+      los requisitos para la creación o autorización de centros que imparten el primer
+      ciclo de Educación Infantil en la Comunidad Autónoma de Canarias, así como la
+      determinación del régimen transitorio regulados en el Decreto 201/2008, de 30
+      de septiembre.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2009-02-11'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Educación Infantil
+    tags:
+    - educacion infantil
+    - primer ciclo infantil
+    - autorizacion de centros
+    - requisitos minimos
+    - canarias
+    path: autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/O3_2_2009_requisitos_creacion_autorizacion_centros_primer_ciclo_infantil.md
   norm-can-o-2007-11-07-evaluacion-basica:
     id: norm-can-o-2007-11-07-evaluacion-basica
     codigo_sintetizado: O7_11_2007 Regulacion Evaluacion y Promocion Ensenanza Basica
@@ -5761,6 +5945,32 @@ normas:
     - titulacion-eso
     - canarias
     path: autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/O7_11_2007_regulacion_evaluacion_promocion_ensenanza_basica_canarias.md
+  norm-can-o-2026-11-09-subvenciones-empresas-fp:
+    id: norm-can-o-2026-11-09-subvenciones-empresas-fp
+    codigo_sintetizado: O9_11_2026 Subvenciones Empresas FP Grados D y E
+    titulo: Orden de 9 de noviembre de 2026, por la que se convoca, mediante el procedimiento
+      de concurrencia no competitiva, subvenciones a empresas y organismos equiparados
+      del sector privado que hayan participado en la formación del alumnado de ciclos
+      formativos de grados D y E de Formación Profesional, de centros docentes sostenidos
+      con fondos públicos de la Comunidad Autónoma de Canarias, en el curso 2025/2026,
+      sustituyendo los costes adicionales que se generan a raíz de la obligación de
+      dar de alta en el sistema de la Seguridad Social a este alumnado.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-11-17'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional
+    tags:
+    - formacion profesional
+    - subvenciones
+    - empresas
+    - formacion en empresa
+    - seguridad social
+    - canarias
+    path: autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/O9_11_2026_subvenciones_empresas_formacion_alumnado_ciclos_fp_grados_d_e.md
   norm-can-res-027:
     id: norm-can-res-027
     codigo_sintetizado: Resolucion BOC 27
@@ -6287,6 +6497,55 @@ normas:
     - grado-medio
     - oposiciones
     path: autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R21_4_2022_dictan_instrucciones_organizacion_funcionamiento_curso_especifico.md
+  norm-can-r-2026-10-22-fp-adaptada-atencion-sociosanitaria:
+    id: norm-can-r-2026-10-22-fp-adaptada-atencion-sociosanitaria
+    codigo_sintetizado: R22_10_2026 Itinerario FP Adaptada Sociosanitaria
+    titulo: Resolución de 22 de octubre de 2026, de la Dirección General de Formación
+      Profesional y Enseñanzas de Régimen Especial, por la que se implanta en la Comunidad
+      Autónoma de Canarias el itinerario de la Formación Profesional Adaptada «Atención
+      sociosanitaria a personas dependientes en instituciones sociales» destinada
+      a personas con experiencia vivida en salud mental, y se dictan instrucciones
+      para su admisión y matrícula.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-05'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional
+    tags:
+    - formacion profesional adaptada
+    - salud mental
+    - atencion sociosanitaria
+    - admision y matricula
+    - inclusion
+    - canarias
+    path: autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R22_10_2026_implanta_itinerario_fp_adaptada_atencion_sociosanitaria_salud_mental.md
+  norm-can-r-2026-09-22-amplia-grados-d-e-fp:
+    id: norm-can-r-2026-09-22-amplia-grados-d-e-fp
+    codigo_sintetizado: R22_9_2026 Amplía Instrucciones Grados D y E FP
+    titulo: Resolución de 22 de septiembre de 2026, de la Dirección General de Formación
+      Profesional y Enseñanzas de Régimen Especial, por la que se amplía la Resolución
+      de 30 de octubre de 2024, que dicta instrucciones y orientaciones para la implantación
+      y desarrollo de los grados D y E, a partir del curso escolar 2024/2025, y se
+      establece la distribución horaria y modular de los currículos, en el ámbito
+      de la Comunidad Autónoma de Canarias.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-14'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional
+    tags:
+    - formacion profesional
+    - grados d y e
+    - distribucion horaria
+    - curriculo
+    - canarias
+    path: autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R22_9_2026_amplia_instrucciones_implantacion_grados_d_e_formacion_profesional.md
   norm-can-res-juriscan-49002-54:
     id: norm-can-res-juriscan-49002-54
     codigo_sintetizado: Resolucion BOC 54
@@ -6827,6 +7086,108 @@ normas:
     - roc
     - titulacion
     path: autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R28_11_2022_adaptan_documentos_oficiales_evaluacion_educacion_basica.md
+  norm-can-r-2026-10-29-grados-c-b-nivel-1-bloque-1:
+    id: norm-can-r-2026-10-29-grados-c-b-nivel-1-bloque-1
+    codigo_sintetizado: R29_10_2026 Grados C y B Nivel 1 (Bloque 1)
+    titulo: Resolución de 29 de octubre de 2026, de la Viceconsejería de Formación
+      Profesional y Cualificaciones Profesionales, por la que establece la distribución
+      horaria y estructura modular de los Grados C (certificados profesionales) y
+      sus correspondientes Grados B (certificados de competencia), de nivel 1, de
+      las familias profesionales de Actividades Físicas y Deportivas; Comercio y Marketing;
+      Imagen Personal; Instalación y Mantenimiento; Química y Sanidad.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-12'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional
+    tags:
+    - formacion profesional
+    - grados c
+    - grados b
+    - certificados profesionales
+    - distribucion horaria
+    - canarias
+    path: autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R29_10_2026_distribucion_horaria_modular_grados_c_b_nivel_1_bloque_1.md
+  norm-can-r-2026-10-29-grados-c-b-nivel-1-bloque-2:
+    id: norm-can-r-2026-10-29-grados-c-b-nivel-1-bloque-2
+    codigo_sintetizado: R29_10_2026 Grados C y B Nivel 1 (Bloque 2)
+    titulo: Resolución de 29 de octubre de 2026, de la Viceconsejería de Formación
+      Profesional y Cualificaciones Profesionales, por la que establece la distribución
+      horaria y estructura modular de los Grados C (certificados profesionales) y
+      sus correspondientes Grados B (certificados de competencia), de nivel 1, de
+      las familias profesionales Administración y Gestión; Agraria; Informática y
+      Comunicaciones; Madera, Mueble y Corcho y Marítimo Pesquera.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-12'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional
+    tags:
+    - formacion profesional
+    - grados c
+    - grados b
+    - certificados profesionales
+    - distribucion horaria
+    - canarias
+    path: autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R29_10_2026_distribucion_horaria_modular_grados_c_b_nivel_1_bloque_2.md
+  norm-can-r-2026-10-29-grados-c-b-nivel-1-bloque-3:
+    id: norm-can-r-2026-10-29-grados-c-b-nivel-1-bloque-3
+    codigo_sintetizado: R29_10_2026 Grados C y B Nivel 1 (Bloque 3)
+    titulo: Resolución de 29 de octubre de 2026, de la Viceconsejería de Formación
+      Profesional y Cualificaciones Profesionales, por la que establece la distribución
+      horaria y estructura modular de los Grados C (certificados profesionales) y
+      sus correspondientes Grados B (certificados de competencia), de nivel 1, de
+      las familias profesionales Artes Gráficas; Fabricación Mecánica; Hostelería
+      y Turismo; Servicios Socioculturales y a la Comunidad y Transporte y Mantenimiento
+      de Vehículos.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-12'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional
+    tags:
+    - formacion profesional
+    - grados c
+    - grados b
+    - certificados profesionales
+    - distribucion horaria
+    - canarias
+    path: autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R29_10_2026_distribucion_horaria_modular_grados_c_b_nivel_1_bloque_3.md
+  norm-can-r-2026-10-29-instrucciones-bachibac-2026-2027:
+    id: norm-can-r-2026-10-29-instrucciones-bachibac-2026-2027
+    codigo_sintetizado: R29_10_2026 Instrucciones Bachibac 2026-2027
+    titulo: Resolución n.º 1240/2026, de la Dirección General de Ordenación de las
+      Enseñanzas, Inclusión e Innovación, por la que se dictan instrucciones para
+      la organización y el desarrollo del Programa Bachibac en los centros educativos
+      de la Comunidad Autónoma de Canarias, así como para la organización y realización
+      de la prueba externa para la obtención del título de «Baccalauréat», durante
+      el curso escolar 2026-2027.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-29'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Bachillerato
+    tags:
+    - bachibac
+    - baccalaureat
+    - bachillerato
+    - plurilinguismo
+    - prueba externa
+    - curso 2026-2027
+    - canarias
+    path: autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R29_10_2026_instrucciones_programa_bachibac_prueba_externa_baccalaureat_2026_2027.md
   norm-can-res-043:
     id: norm-can-res-043
     codigo_sintetizado: Resolucion BOC 43
@@ -6850,6 +7211,32 @@ normas:
     - formacion-profesional
     - profesorado
     path: autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R29_7_2025_comunidad_autonoma_canarias_celebrar_curso_escolar.md
+  norm-can-r-2026-10-02-rubricas-infantil-diversificacion:
+    id: norm-can-r-2026-10-02-rubricas-infantil-diversificacion
+    codigo_sintetizado: R2_10_2026 Rúbricas Evaluación Infantil y Diversificación
+    titulo: Resolución de 2 de octubre de 2026, de la Dirección General de Ordenación
+      de las Enseñanzas, Inclusión e Innovación, por la que se establecen las rúbricas
+      de los criterios de evaluación de las etapas de Educación Infantil y de los
+      ámbitos del Programa de Diversificación Curricular, para orientar y facilitar
+      la evaluación y la calificación objetiva del alumnado, en la Comunidad Autónoma
+      de Canarias, en el marco de los Decretos 196/2022, de 13 de octubre, y 30/2023,
+      de 16 de marzo.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-20'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Evaluación y promoción
+    tags:
+    - rubricas
+    - criterios de evaluacion
+    - educacion infantil
+    - diversificacion curricular
+    - evaluacion
+    - canarias
+    path: autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R2_10_2026_rubricas_criterios_evaluacion_infantil_diversificacion_curricular.md
   norm-can-res-030:
     id: norm-can-res-030
     codigo_sintetizado: Resolucion BOC 30
@@ -7110,6 +7497,29 @@ normas:
     - fp-basica
     - profesorado
     path: autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md
+  norm-can-r-2026-10-06-certificacion-prl-fp-grado-d:
+    id: norm-can-r-2026-10-06-certificacion-prl-fp-grado-d
+    codigo_sintetizado: R6_10_2026 Certificación PRL en FP Grado D
+    titulo: Resolución de 6 de octubre de 2026, de la Dirección General de Formación
+      Profesional y Enseñanzas de Régimen Especial, por la que se establece el procedimiento
+      para la certificación académica de la formación específica en prevención de
+      riesgos laborales asociada al perfil profesional de los diferentes títulos de
+      las ofertas de Formación Profesional de Grado D.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-21'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional
+    tags:
+    - formacion profesional
+    - grado d
+    - prevencion de riesgos laborales
+    - certificacion academica
+    - canarias
+    path: autonómica/canarias/03_ordenacion_curricular_y_ensenanzas/R6_10_2026_certificacion_academica_prevencion_riesgos_laborales_fp_grado_d.md
   norm-can-res-boc-2017-220-70:
     id: norm-can-res-boc-2017-220-70
     codigo_sintetizado: Resolucion BOC 70
@@ -7875,6 +8285,50 @@ normas:
     - formacion-profesional
     - profesorado
     path: autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R26_5_2026_convoca_proceso_aprueba_calendario_renovacion_consejos_escolares_centros_sostenidos_fondos_publicos.md
+  norm-can-r-2026-10-27-memoria-plan-inspeccion-2025-2026:
+    id: norm-can-r-2026-10-27-memoria-plan-inspeccion-2025-2026
+    codigo_sintetizado: R27_10_2026 Memoria Plan Inspección 2025-2026
+    titulo: Resolución n.º 120/2026, del Viceconsejero de Educación, por la que se
+      aprueba la Memoria del Plan de Trabajo Anual de la Inspección de Educación para
+      el curso escolar 2025-2026.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-27'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Inspección educativa
+    tags:
+    - inspeccion educativa
+    - memoria plan trabajo
+    - curso 2025-2026
+    - canarias
+    path: autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R27_10_2026_aprueba_memoria_plan_trabajo_anual_inspeccion_educacion_2025_2026.md
+  norm-can-r-2026-07-27-instrucciones-matricula-cial:
+    id: norm-can-r-2026-07-27-instrucciones-matricula-cial
+    codigo_sintetizado: R27_7_2026 Instrucciones Matrícula y CIAL
+    titulo: Resolución n.º 98/2026, de 27 de julio de 2026, de la Viceconsejería de
+      Educación, por la que se dictan instrucciones a los centros educativos de la
+      Comunidad Autónoma de Canarias relativas al proceso de actualización de matrícula
+      y solicitud de Código de Identificación del Alumnado (CIAL) y a la gestión del
+      directorio del alumnado.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-07-27'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Instrucciones de organización y funcionamiento
+    tags:
+    - cial
+    - matricula
+    - directorio del alumnado
+    - pincel ekade
+    - organizacion escolar
+    - canarias
+    path: autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R27_7_2026_instrucciones_actualizacion_matricula_solicitud_cial_directorio_alumnado.md
   norm-can-res-boc-2026-116-87:
     id: norm-can-res-boc-2026-116-87
     codigo_sintetizado: Resolucion BOC 87
@@ -7954,6 +8408,29 @@ normas:
     - profesorado
     - roc
     path: autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R30_1_2026_convocatoria_puestos_direccion_cifp_canarias.md
+  norm-can-r-2026-08-31-figura-coordinadora-patrimonio:
+    id: norm-can-r-2026-08-31-figura-coordinadora-patrimonio
+    codigo_sintetizado: R31_8_2026 Coordinación Patrimonio Canario 2026-2027
+    titulo: Resolución n.º 1010/2026, de la Dirección General de Ordenación de las
+      Enseñanzas, Inclusión e Innovación, por la que se aprueban las instrucciones
+      para regular la labor de la figura coordinadora de Patrimonio Natural, Social
+      y Cultural Canario en los centros educativos no universitarios sostenidos con
+      fondos públicos de la Comunidad Autónoma de Canarias para el curso 2026-2027.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-08-31'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Instrucciones de organización y funcionamiento
+    tags:
+    - patrimonio canario
+    - coordinacion docente
+    - instrucciones curso
+    - curso 2026-2027
+    - canarias
+    path: autonómica/canarias/04_organizacion_escolar_y_funcionamiento/R31_8_2026_instrucciones_figura_coordinadora_patrimonio_natural_social_cultural_canario.md
   norm-can-res-boc-2024-117-93:
     id: norm-can-res-boc-2024-117-93
     codigo_sintetizado: Resolucion BOC 93
@@ -8149,6 +8626,30 @@ normas:
     - organizacion-escolar
     - ayudas-comedor
     path: autonómica/canarias/05_alumnado_y_servicios_escolares/O25_2_2003_regula_organizacion_funcionamiento_comedores_escolares_centros.md
+  norm-can-o-2026-10-27-becas-capacitacion-mas21-fp-adaptada:
+    id: norm-can-o-2026-10-27-becas-capacitacion-mas21-fp-adaptada
+    codigo_sintetizado: O27_10_2026 Becas Capacitación +21 FP Adaptada
+    titulo: Orden de 27 de octubre de 2026, por la que se convocan, mediante procedimiento
+      de concurrencia no competitiva, becas al alumnado participante en el proyecto
+      «Itinerarios Formativos de Capacitación +21», de la formación profesional adaptada,
+      en centros educativos públicos no universitarios de la Comunidad Autónoma de
+      Canarias, ejecutados durante la oferta formativa 2025/2026, y se aprueban sus
+      correspondientes bases.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-11-10'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: Becas, ayudas y subvenciones
+    tags:
+    - becas
+    - formacion profesional adaptada
+    - capacitacion +21
+    - alumnado neae
+    - canarias
+    path: autonómica/canarias/05_alumnado_y_servicios_escolares/O27_10_2026_becas_proyecto_itinerarios_formativos_capacitacion_mas21_fp_adaptada.md
   norm-can-o-2007-03-27:
     id: norm-can-o-2007-03-27
     codigo_sintetizado: Orden Admisión 2007
@@ -8453,6 +8954,31 @@ normas:
     - plantillas-docentes
     - profesorado
     path: autonómica/canarias/05_alumnado_y_servicios_escolares/R17_2_2025_escolarizacion_servicios_complementarios_dictan_instrucciones_especificas.md
+  norm-can-r-2026-09-17-comensales-tva-cee-2026-2027:
+    id: norm-can-r-2026-09-17-comensales-tva-cee-2026-2027
+    codigo_sintetizado: R17_9_2026 Comensales TVA en CEE 2026-2027
+    titulo: Resolución n.º 709/2026, de la Dirección General de Administración de
+      Centros, Escolarización y Servicios Complementarios, por la que se establecen
+      las instrucciones de los procedimientos de admisión del alumnado comensal y
+      los criterios de libramiento a los centros públicos con alumnado de Tránsito
+      a la Vida Adulta escolarizado en los Centros de Educación Especial para el curso
+      escolar 2026-2027.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-17'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: Comedores y desayunos escolares
+    tags:
+    - comedores escolares
+    - transito a la vida adulta
+    - centros de educacion especial
+    - gratuidad comedor
+    - curso 2026-2027
+    - canarias
+    path: autonómica/canarias/05_alumnado_y_servicios_escolares/R17_9_2026_instrucciones_admision_comensales_tva_centros_educacion_especial_2026_2027.md
   norm-can-res-boc-2026-037-105:
     id: norm-can-res-boc-2026-037-105
     codigo_sintetizado: Resolucion BOC 105
@@ -8516,6 +9042,31 @@ normas:
     - procedimiento-administrativo
     - profesorado
     path: autonómica/canarias/05_alumnado_y_servicios_escolares/R18_3_2025_corrigen_errores_instrucciones_proceso_admision_alumnado.md
+  norm-can-r-2026-10-01-corrige-admision-infantil-2026-2027:
+    id: norm-can-r-2026-10-01-corrige-admision-infantil-2026-2027
+    codigo_sintetizado: R1_10_2026 Corrección Admisión 1.er Ciclo Infantil
+    titulo: Resolución de 1 de octubre de 2026, de la Dirección General de Administración
+      de Centros, Escolarización y Servicios Complementarios, por la que se corrige
+      error en la Resolución de 25 de septiembre de 2026, que dicta instrucciones
+      específicas y convoca el procedimiento extraordinario de admisión del alumnado
+      del primer ciclo de Educación Infantil, en centros docentes dependientes de
+      la Consejería de Educación, Formación Profesional, Actividad Física y Deportes,
+      para el curso 2026-2027.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-13'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: Admisión y escolarización del alumnado
+    tags:
+    - admision alumnado
+    - primer ciclo infantil
+    - correccion errores
+    - curso 2026-2027
+    - canarias
+    path: autonómica/canarias/05_alumnado_y_servicios_escolares/R1_10_2026_corrige_error_admision_extraordinaria_primer_ciclo_infantil_2026_2027.md
   norm-can-res-boc-2018-106-114:
     id: norm-can-res-boc-2018-106-114
     codigo_sintetizado: Resolucion BOC 114
@@ -8974,6 +9525,30 @@ normas:
     - profesorado
     - servicios-complementarios
     path: autonómica/canarias/05_alumnado_y_servicios_escolares/R8_8_2025_escolarizacion_servicios_complementarios_aprueban_instrucciones_organizacion.md
+  norm-can-r-2026-11-09-admision-extraordinaria-ii-infantil:
+    id: norm-can-r-2026-11-09-admision-extraordinaria-ii-infantil
+    codigo_sintetizado: R9_11_2026 Admisión Extraordinaria II 1.er Ciclo Infantil
+    titulo: Resolución de 9 de noviembre de 2026, de la Dirección General de Administración
+      de Centros, Escolarización y Servicios Complementarios, por la que se dictan
+      instrucciones específicas y se convoca el procedimiento extraordinario de admisión
+      II del alumnado del primer ciclo de Educación Infantil en centros docentes dependientes
+      de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes,
+      para el curso 2026-2027.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-16'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: Admisión y escolarización del alumnado
+    tags:
+    - admision alumnado
+    - primer ciclo infantil
+    - procedimiento extraordinario
+    - curso 2026-2027
+    - canarias
+    path: autonómica/canarias/05_alumnado_y_servicios_escolares/R9_11_2026_instrucciones_procedimiento_extraordinario_admision_ii_primer_ciclo_infantil.md
   norm-can-d-104-2010:
     id: norm-can-d-104-2010
     codigo_sintetizado: D104_2010 Atencion a la Diversidad en Ensenanza No Universitaria
@@ -9184,6 +9759,28 @@ normas:
     - refuerzo-educativo
     - titulacion
     path: autonómica/canarias/06_atencion_diversidad_y_orientacion/O7_6_2007_regulan_medidas_atencion_diversidad_ensenanza_basica.md
+  norm-can-r-2026-09-17-atencion-educativa-no-presencial:
+    id: norm-can-r-2026-09-17-atencion-educativa-no-presencial
+    codigo_sintetizado: R17_9_2026 Atención Educativa No Presencial
+    titulo: Resolución n.º 1041/2026, de la Dirección General de Ordenación de las
+      Enseñanzas, Inclusión e Innovación, por la que se regula la atención educativa
+      no presencial del alumnado de los centros educativos sostenidos con fondos públicos
+      de la Comunidad Autónoma de Canarias.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-17'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 06_atencion_diversidad_y_orientacion
+    subcategoria: Medidas de atención a la diversidad
+    tags:
+    - atencion domiciliaria
+    - atencion no presencial
+    - hospitalaria
+    - inclusion
+    - canarias
+    path: autonómica/canarias/06_atencion_diversidad_y_orientacion/R17_9_2026_regula_atencion_educativa_no_presencial_alumnado_canarias.md
   norm-can-res-juriscan-69937-120:
     id: norm-can-res-juriscan-69937-120
     codigo_sintetizado: Resolucion BOC 120
@@ -9262,6 +9859,51 @@ normas:
     - equipos-directivos
     - neae
     path: autonómica/canarias/06_atencion_diversidad_y_orientacion/R28_5_2015_ordena_publicacion_convenio_colaboracion_entre_universidades.md
+  norm-can-r-2026-10-29-proyecto-neae-mas21:
+    id: norm-can-r-2026-10-29-proyecto-neae-mas21
+    codigo_sintetizado: R29_10_2026 Proyecto NEAE+21
+    titulo: Resolución n.º 1241/2026, de la Dirección General de Ordenación de las
+      Enseñanzas, Inclusión e Innovación, por la que se regula la organización y el
+      funcionamiento del Proyecto NEAE+21.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-29'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 06_atencion_diversidad_y_orientacion
+    subcategoria: Alumnado con NEAE
+    tags:
+    - neae+21
+    - discapacidad intelectual
+    - personas adultas
+    - cepa
+    - atencion a la diversidad
+    - canarias
+    path: autonómica/canarias/06_atencion_diversidad_y_orientacion/R29_10_2026_organizacion_funcionamiento_proyecto_neae_mas21_canarias.md
+  norm-can-r-2026-07-30-instrucciones-terapeutas-ocupacionales:
+    id: norm-can-r-2026-07-30-instrucciones-terapeutas-ocupacionales
+    codigo_sintetizado: R30_7_2026 Terapeutas Ocupacionales Enseñanza Básica
+    titulo: Resolución n.º 978/2026, de la Dirección General de Ordenación de las
+      Enseñanzas, Inclusión e Innovación, por la que se dictan instrucciones para
+      la intervención de los terapeutas y las terapeutas ocupacionales en los centros
+      públicos que imparten la enseñanza básica en la Comunidad Autónoma de Canarias.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-07-30'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 06_atencion_diversidad_y_orientacion
+    subcategoria: Terapeutas y otros profesionales
+    tags:
+    - terapeutas ocupacionales
+    - neae
+    - ensenanza basica
+    - atencion a la diversidad
+    - inclusion
+    - canarias
+    path: autonómica/canarias/06_atencion_diversidad_y_orientacion/R30_7_2026_instrucciones_intervencion_terapeutas_ocupacionales_ensenanza_basica.md
   norm-can-res-boc-2018-086-122:
     id: norm-can-res-boc-2018-086-122
     codigo_sintetizado: Resolucion BOC 122
@@ -9319,7 +9961,7 @@ normas:
     ambito: Autonómico
     tipo_disposicion: Decreto
     fecha_publicacion: '2011-06-02'
-    estado: Vigente
+    estado: Derogada
     redaccion: pdf_oficial_boc
     categoria_canonica: 07_convivencia_bienestar_y_protocolos
     subcategoria: Convivencia escolar y disciplina
@@ -9336,6 +9978,29 @@ normas:
     - prevencion-riesgos-laborales
     - profesorado
     path: autonómica/canarias/07_convivencia_bienestar_y_protocolos/D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md
+  norm-can-d-169-2026:
+    id: norm-can-d-169-2026
+    codigo_sintetizado: D169_2026 Convivencia Escolar y Bienestar
+    titulo: Decreto 169/2026, de 30 de octubre, por el que se regula la convivencia
+      escolar y se promueve el bienestar en el ámbito educativo de la Comunidad Autónoma
+      de Canarias.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2026-11-09'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: Convivencia escolar y disciplina
+    tags:
+    - convivencia escolar
+    - bienestar educativo
+    - derechos y deberes
+    - disciplina
+    - mediación
+    - acoso escolar
+    - canarias
+    path: autonómica/canarias/07_convivencia_bienestar_y_protocolos/D169_2026_convivencia_escolar_bienestar_ambito_educativo_canarias.md
   norm-can-i-2026-08-31-organizacion-funcionamiento-personal-psicologia-educativa:
     id: norm-can-i-2026-08-31-organizacion-funcionamiento-personal-psicologia-educativa
     codigo_sintetizado: ''
@@ -9658,6 +10323,31 @@ normas:
     - orientaciones-y-gu-as-de-actuaci-n
     - profesorado
     path: autonómica/canarias/07_convivencia_bienestar_y_protocolos/R21_6_2018_dictan_instrucciones_organizacion_funcionamiento_dirigidas_centros.md
+  norm-can-r-2026-11-24-modifica-figura-bienestar:
+    id: norm-can-r-2026-11-24-modifica-figura-bienestar
+    codigo_sintetizado: R24_11_2026 Modifica Coordinador Bienestar 2026-2027
+    titulo: Resolución n.º 1390/2026, de la Dirección General de Ordenación de las
+      Enseñanzas, Inclusión e Innovación, por la que se modifica la Resolución n.º
+      1012/2026, de 31 de agosto, por la que se aprueban las instrucciones para regular
+      la labor de la figura coordinadora para el bienestar y la protección del alumnado,
+      para el curso 2026-2027, en los centros educativos no universitarios sostenidos
+      con fondos públicos de la Comunidad Autónoma de Canarias.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-24'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: Convivencia escolar y disciplina
+    tags:
+    - coordinador de bienestar
+    - bienestar emocional
+    - orientacion educativa
+    - lopivi
+    - curso 2026-2027
+    - canarias
+    path: autonómica/canarias/07_convivencia_bienestar_y_protocolos/R24_11_2026_modifica_instrucciones_figura_coordinadora_bienestar_proteccion_alumnado.md
   norm-can-prot-2024-001:
     id: norm-can-prot-2024-001
     codigo_sintetizado: Protocolo PIRS Canarias
@@ -9918,6 +10608,27 @@ normas:
     - oposiciones
     - canarias
     path: autonómica/canarias/08_personal_docente/D88_2026_aprueba_oferta_empleo_publico_personal_docente_no_universitario_2026.md
+  norm-can-l-8-2026:
+    id: norm-can-l-8-2026
+    codigo_sintetizado: L8_2026 Autoridad y Apoyo al Profesorado
+    titulo: Ley 8/2026, de 30 de octubre, de reconocimiento de la autoridad y apoyo
+      al profesorado de la Comunidad Autónoma de Canarias.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Ley
+    fecha_publicacion: '2026-11-12'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Autoridad y apoyo al profesorado
+    tags:
+    - autoridad docente
+    - profesorado
+    - apoyo al profesorado
+    - convivencia escolar
+    - asistencia jurídica
+    - canarias
+    path: autonómica/canarias/08_personal_docente/L8_2026_reconocimiento_autoridad_apoyo_profesorado_canarias.md
   norm-can-o-2010-05-10:
     id: norm-can-o-2010-05-10
     codigo_sintetizado: Orden Provisión Provisional 2010
@@ -10276,6 +10987,29 @@ normas:
     - roc
     - titulacion
     path: autonómica/canarias/08_personal_docente/R15_5_1998_establecen_criterios_reconocimiento_certificacion_actividades_formacion.md
+  norm-can-r-2026-09-16-fase-practicas-cuerpo-inspectores:
+    id: norm-can-r-2026-09-16-fase-practicas-cuerpo-inspectores
+    codigo_sintetizado: R16_9_2026 Fase Prácticas Inspectores 2026
+    titulo: Resolución n.º 5805/2026, de la Dirección General de Personal y Formación
+      del Profesorado de la Consejería de Educación, Formación Profesional, Actividad
+      Física y Deportes del Gobierno de Canarias, por la que se establece la fase
+      práctica del procedimiento selectivo para el ingreso en el Cuerpo de Inspectores,
+      convocado por Orden de 27 de mayo de 2026.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-16'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Fase de prácticas
+    tags:
+    - fase de practicas
+    - cuerpo de inspectores
+    - inspeccion educativa
+    - oposiciones
+    - canarias
+    path: autonómica/canarias/08_personal_docente/R16_9_2026_regulacion_fase_practicas_cuerpo_inspectores_educacion_canarias.md
   norm-can-res-juriscan-61148-128:
     id: norm-can-res-juriscan-61148-128
     codigo_sintetizado: Resolucion BOC 128
@@ -10373,6 +11107,54 @@ normas:
     - plantillas-docentes
     - profesorado
     path: autonómica/canarias/08_personal_docente/R25_5_2017_regula_programa_mejora_estabilidad_claustros_docentes.md
+  norm-can-r-2026-10-26-concurso-traslados-docente:
+    id: norm-can-r-2026-10-26-concurso-traslados-docente
+    codigo_sintetizado: R26_10_2026 Concurso General Traslados Docente
+    titulo: Resolución de 26 de octubre de 2026, de la Dirección General de Personal
+      y Formación del Profesorado, por la que se convoca concurso general de traslados
+      para el personal funcionario docente, dependiente de la Comunidad Autónoma de
+      Canarias, de los Cuerpos de Catedráticos y Profesores de Enseñanza Secundaria,
+      de Escuelas Oficiales de Idiomas, de Música y Artes Escénicas, de Artes Plásticas
+      y Diseño, Profesores Especialistas en Sectores Singulares de Formación Profesional,
+      Maestros de Taller de Artes Plásticas y Diseño y Maestros.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-04'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Concurso de traslados
+    tags:
+    - concurso de traslados
+    - personal docente
+    - provision de plazas
+    - curso 2026-2027
+    - canarias
+    path: autonómica/canarias/08_personal_docente/R26_10_2026_concurso_general_traslados_personal_funcionario_docente_canarias.md
+  norm-can-r-2026-10-26-concurso-traslados-inspectores:
+    id: norm-can-r-2026-10-26-concurso-traslados-inspectores
+    codigo_sintetizado: R26_10_2026 Concurso Traslados Inspectores
+    titulo: Resolución de 26 de octubre de 2026, de la Dirección General de Personal
+      y Formación del Profesorado, por la que se convoca concurso de traslados para
+      el personal funcionario docente de los Cuerpos de Inspectores de Educación y
+      de Inspectores al servicio de la Administración educativa de la Comunidad Autónoma
+      de Canarias.
+    jurisdiccion: Canarias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-04'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Concurso de traslados
+    tags:
+    - concurso de traslados
+    - inspeccion educativa
+    - inspectores de educacion
+    - curso 2026-2027
+    - canarias
+    path: autonómica/canarias/08_personal_docente/R26_10_2026_concurso_traslados_cuerpos_inspectores_educacion_canarias.md
   norm-can-r-27-2-2025:
     id: norm-can-r-27-2-2025
     codigo_sintetizado: R27/02/2025
@@ -24782,6 +25564,16 @@ relaciones_grafo:
 - origen: norm-can-d-84-2024
   tipo: fundamentado_en
   destino: norm-es-l-40-2015
+- origen: norm-can-dl-11-2026
+  tipo: modifica
+  destino: norm-can-l-2-2025
+  descripcion: Modifica diversos preceptos de la Ley 2/2025, de 26 de junio, de medidas
+    urgentes para la reducción de la temporalidad en el empleo público.
+- origen: norm-can-dl-11-2026
+  tipo: modifica
+  destino: norm-can-l-2-1987
+  descripcion: Modifica la Ley 2/1987, de 30 de marzo, de la Función Pública Canaria
+    (Disposición final primera).
 - origen: norm-can-l-14-1990
   tipo: cita
   destino: norm-can-lo-1-2018
@@ -24957,6 +25749,11 @@ relaciones_grafo:
   tipo: articulos
   destino: norm-es-lo-1-1996
 - origen: norm-can-l-2-1987
+  tipo: modificada_por
+  destino: norm-can-dl-11-2026
+  descripcion: Modifica determinados artículos de la Ley 2/1987 mediante la Disposición
+    final primera del Decreto ley 11/2026, de 16 de noviembre.
+- origen: norm-can-l-2-1987
   tipo: cita
   destino: norm-es-1984-17387
 - origen: norm-can-l-2-1987
@@ -25027,6 +25824,11 @@ relaciones_grafo:
 - origen: norm-can-l-2-1987
   tipo: articulos
   destino: norm-es-1984-17387
+- origen: norm-can-l-2-2025
+  tipo: modificada_por
+  destino: norm-can-dl-11-2026
+  descripcion: Modificada y derogada parcialmente por el Decreto ley 11/2026, de 16
+    de noviembre.
 - origen: norm-can-l-4-2023
   tipo: cita
   destino: norm-can-lo-1-2018
@@ -26177,6 +26979,11 @@ relaciones_grafo:
 - origen: norm-can-d-132-2026
   tipo: fundamentado_en
   destino: norm-es-lo-3-2022
+- origen: norm-can-d-164-2026
+  tipo: modifica
+  destino: norm-can-d-250-2017
+  descripcion: Modifica el Reglamento de organización y funcionamiento de la ACCUEE
+    aprobado por Decreto 250/2017.
 - origen: norm-can-d-168-2009
   tipo: desarrolla
   destino: norm-es-l-31-1995
@@ -26204,6 +27011,11 @@ relaciones_grafo:
 - origen: norm-can-d-168-2009
   tipo: fundamentos_derecho
   destino: norm-es-l-31-1995
+- origen: norm-can-d-250-2017
+  tipo: modificada_por
+  destino: norm-can-d-164-2026
+  descripcion: Modifica el Reglamento de organización y funcionamiento de la ACCUEE
+    mediante el Decreto 164/2026, de 26 de octubre.
 - origen: norm-can-d-276-1997
   tipo: desarrolla
   destino: norm-es-lo-8-1985
@@ -26244,6 +27056,16 @@ relaciones_grafo:
   destino: norm-es-1999-23750
   articulos_destino:
   - Art. 54
+- origen: norm-can-o-2026-09-25-modifica-cer-2026-2027
+  tipo: modifica
+  destino: norm-can-o-2026-08-06-colectivos-escuelas-rurales
+  descripcion: Modifica el anexo de la Orden de 6 de agosto de 2026 sobre Colectivos
+    de Escuelas Rurales.
+- origen: norm-can-o-2026-08-06-colectivos-escuelas-rurales
+  tipo: modificada_por
+  destino: norm-can-o-2026-09-25-modifica-cer-2026-2027
+  descripcion: Modificado el anexo mediante Orden de 25 de septiembre de 2026 (BOC
+    n.º 201, de 7 de octubre de 2026).
 - origen: norm-can-o-2026-08-06-colectivos-escuelas-rurales
   tipo: fundamentado_en
   destino: norm-can-d-84-2024
@@ -27612,6 +28434,14 @@ relaciones_grafo:
 - origen: norm-can-o-2016-09-21-acreditacion-idiomas
   tipo: fundamentado_en
   destino: norm-can-l-6-2014
+- origen: norm-can-o-2026-10-22-aulas-piloto-primer-ciclo-infantil
+  tipo: desarrolla
+  destino: norm-can-d-201-2008
+  descripcion: Implanta aulas piloto del primer ciclo en el marco del Decreto 201/2008.
+- origen: norm-can-o-2026-10-22-aulas-piloto-primer-ciclo-infantil
+  tipo: desarrolla
+  destino: norm-can-o-2009-02-03-requisitos-primer-ciclo-infantil
+  descripcion: Aplica los requisitos de la Orden de 3 de febrero de 2009.
 - origen: norm-can-o-2023-05-31
   tipo: desarrolla
   destino: norm-can-d-196-2022
@@ -27621,6 +28451,11 @@ relaciones_grafo:
 - origen: norm-can-o-2023-05-31
   tipo: desarrolla
   destino: norm-can-d-30-2023
+- origen: norm-can-o-2009-02-03-requisitos-primer-ciclo-infantil
+  tipo: desarrolla
+  destino: norm-can-d-201-2008
+  descripcion: Desarrolla los requisitos y régimen transitorio del Decreto 201/2008,
+    de 30 de septiembre.
 - origen: norm-can-o-2007-11-07-evaluacion-basica
   tipo: desarrolla
   destino: norm-es-lo-2-2006
@@ -29820,6 +30655,11 @@ relaciones_grafo:
 - origen: norm-can-res-boc-2022-087-31
   tipo: articulos
   destino: norm-es-lo-3-2022
+- origen: norm-can-r-2026-09-22-amplia-grados-d-e-fp
+  tipo: modifica
+  destino: norm-can-res-boc-2024-226-44
+  descripcion: Amplía la Resolución de 30 de octubre de 2024 sobre implantación de
+    grados D y E.
 - origen: norm-can-res-juriscan-49002-54
   tipo: desarrolla
   destino: norm-es-lo-2-2006
@@ -32987,6 +33827,16 @@ relaciones_grafo:
 - origen: norm-can-res-043
   tipo: articulos
   destino: norm-es-2010-12201
+- origen: norm-can-r-2026-10-02-rubricas-infantil-diversificacion
+  tipo: desarrolla
+  destino: norm-can-d-196-2022
+  descripcion: Establece las rúbricas de los criterios de evaluación para la Educación
+    Infantil.
+- origen: norm-can-r-2026-10-02-rubricas-infantil-diversificacion
+  tipo: desarrolla
+  destino: norm-can-d-30-2023
+  descripcion: Establece las rúbricas de los ámbitos del Programa de Diversificación
+    Curricular en la ESO.
 - origen: norm-can-res-030
   tipo: modifica
   destino: norm-can-l-6-2014
@@ -33308,6 +34158,11 @@ relaciones_grafo:
 - origen: norm-can-res-boc-2026-141-29
   tipo: articulos
   destino: norm-can-d-212-1991
+- origen: norm-can-res-boc-2024-226-44
+  tipo: modificada_por
+  destino: norm-can-r-2026-09-22-amplia-grados-d-e-fp
+  descripcion: Ampliada por la Resolución de 22 de septiembre de 2026 (BOC n.º 205,
+    de 14 de octubre de 2026).
 - origen: norm-can-res-boc-2024-226-44
   tipo: desarrolla
   destino: norm-can-res-boc-2024-230-25
@@ -38147,6 +39002,11 @@ relaciones_grafo:
 - origen: norm-can-res-boc-2025-061-106
   tipo: articulos
   destino: norm-can-d-212-1991
+- origen: norm-can-r-2026-10-01-corrige-admision-infantil-2026-2027
+  tipo: modifica
+  destino: norm-can-res-2026-09-25-admision-extraordinaria-infantil
+  descripcion: Corrige error en la Resolución de 25 de septiembre de 2026 de admisión
+    extraordinaria.
 - origen: norm-can-res-boc-2018-106-114
   tipo: modifica
   destino: norm-es-lo-2-2006
@@ -38765,6 +39625,11 @@ relaciones_grafo:
 - origen: norm-can-res-boc-2026-132-101
   tipo: articulos
   destino: norm-can-d-212-1991
+- origen: norm-can-res-2026-09-25-admision-extraordinaria-infantil
+  tipo: modificada_por
+  destino: norm-can-r-2026-10-01-corrige-admision-infantil-2026-2027
+  descripcion: Corrección de errores mediante Resolución de 1 de octubre de 2026 (BOC
+    n.º 204, de 13 de octubre de 2026).
 - origen: norm-can-res-2026-09-25-admision-extraordinaria-infantil
   tipo: fundamentado_en
   destino: norm-can-d-9-2022
@@ -39590,6 +40455,11 @@ relaciones_grafo:
 - origen: norm-can-res-119
   tipo: articulos
   destino: norm-can-d-212-1991
+- origen: norm-can-r-2026-11-09-admision-extraordinaria-ii-infantil
+  tipo: desarrolla
+  destino: norm-can-d-9-2022
+  descripcion: Aplica el Decreto 9/2022 de admisión en procedimiento extraordinario
+    II.
 - origen: norm-can-d-174-2018-absentismo
   tipo: desarrolla
   destino: norm-can-l-6-2014
@@ -40331,6 +41201,12 @@ relaciones_grafo:
   tipo: articulos
   destino: norm-can-d-212-1991
 - origen: norm-can-d-114-2011
+  tipo: derogada_por
+  destino: norm-can-d-169-2026
+  descripcion: Derogado expresamente por la Disposición derogatoria única del Decreto
+    169/2026, de 30 de octubre (BOC n.º 223, de 9 de noviembre de 2026; entrada en
+    vigor 29 de noviembre de 2026).
+- origen: norm-can-d-114-2011
   tipo: modifica
   destino: norm-es-lo-2-2006
   articulos_destino:
@@ -40536,6 +41412,21 @@ relaciones_grafo:
 - origen: norm-can-d-114-2011
   tipo: articulos
   destino: norm-es-2010-12201
+- origen: norm-can-d-169-2026
+  tipo: deroga
+  destino: norm-can-d-114-2011
+  descripcion: Deroga expresamente el Decreto 114/2011, de 11 de mayo (Disposición
+    derogatoria única; entrada en vigor 29/11/2026).
+- origen: norm-can-d-169-2026
+  tipo: desarrolla
+  destino: norm-can-l-6-2014
+  descripcion: Desarrolla la convivencia escolar y participación educativa de la Ley
+    6/2014.
+- origen: norm-can-d-169-2026
+  tipo: desarrolla
+  destino: norm-es-lo-8-2021
+  descripcion: Integra el marco de protección y bienestar del alumnado conforme a
+    la LOPIVI.
 - origen: norm-can-i-2026-08-31-organizacion-funcionamiento-personal-psicologia-educativa
   tipo: fundamenta_en
   destino: norm-can-l-6-2014
@@ -41063,6 +41954,11 @@ relaciones_grafo:
 - origen: norm-can-res-boc-2018-124-126
   tipo: articulos
   destino: norm-can-d-212-1991
+- origen: norm-can-r-2026-11-24-modifica-figura-bienestar
+  tipo: modifica
+  destino: norm-can-r-2026-08-31-figura-coordinadora-bienestar-proteccion-alumnado
+  descripcion: Añade la coordinación con el personal de orientación educativa en la
+    Instrucción Quinta de la Resolución n.º 1012/2026.
 - origen: norm-can-prot-2024-001
   tipo: fundamentado_en
   destino: norm-es-lo-8-2021
@@ -41072,6 +41968,11 @@ relaciones_grafo:
 - origen: norm-can-prot-2024-001
   tipo: fundamentado_en
   destino: norm-can-l-6-2014
+- origen: norm-can-r-2026-08-31-figura-coordinadora-bienestar-proteccion-alumnado
+  tipo: modificada_por
+  destino: norm-can-r-2026-11-24-modifica-figura-bienestar
+  descripcion: Modificada por la Resolución n.º 1390/2026, de 24 de noviembre de 2026,
+    incorporando la coordinación con el personal de orientación educativa.
 - origen: norm-can-r-2026-08-31-figura-coordinadora-bienestar-proteccion-alumnado
   tipo: fundamenta_en
   destino: norm-can-l-6-2014
@@ -41368,6 +42269,16 @@ relaciones_grafo:
   destino: norm-can-l-6-2014
   articulos_destino:
   - Art. 54
+- origen: norm-can-l-8-2026
+  tipo: desarrolla
+  destino: norm-es-lo-2-2006
+  descripcion: Desarrolla la consideración y autoridad pública del profesorado prevista
+    en el artículo 104 de la LOE-LOMLOE.
+- origen: norm-can-l-8-2026
+  tipo: desarrolla
+  destino: norm-can-l-6-2014
+  descripcion: Desarrolla la autoridad pública y reconocimiento social del profesorado
+    en el marco de la Ley Canaria de Educación.
 - origen: norm-can-o-2026-05-27-oposiciones-cuerpo-inspectores
   tipo: fundamentado_en
   destino: norm-can-d-52-2009
@@ -41913,6 +42824,11 @@ relaciones_grafo:
 - origen: norm-can-res-juriscan-30668-127
   tipo: articulos
   destino: norm-es-2001-7022
+- origen: norm-can-r-2026-09-16-fase-practicas-cuerpo-inspectores
+  tipo: desarrolla
+  destino: norm-can-o-2026-05-27-oposiciones-cuerpo-inspectores
+  descripcion: Regula la fase de prácticas del procedimiento selectivo convocado por
+    la Orden de 27 de mayo de 2026.
 - origen: norm-can-res-juriscan-61148-128
   tipo: cita
   destino: norm-can-d-84-2024

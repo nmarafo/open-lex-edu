@@ -12,7 +12,7 @@ fecha_disposicion: '2011-05-11'
 fecha_publicacion: '2011-06-02'
 boletin: BOC
 numero_boletin: '108'
-estado: Vigente
+estado: Derogada
 redaccion: pdf_oficial_boc
 fuente_oficial: https://www.gobiernodecanarias.org/boc/2011/108/001.html
 fuente_juriscan: https://www.gobiernodecanarias.org/juriscan/ficha.jsp?id=65525
@@ -32,6 +32,11 @@ tags:
 - prevencion-riesgos-laborales
 - profesorado
 relaciones:
+  derogada_por:
+  - norma_id: norm-can-d-169-2026
+    descripcion: Derogado expresamente por la Disposición derogatoria única del Decreto
+      169/2026, de 30 de octubre (BOC n.º 223, de 9 de noviembre de 2026; entrada
+      en vigor 29 de noviembre de 2026).
   modifica:
   - norma_id: norm-es-lo-2-2006
     articulos_destino:
@@ -981,6 +986,7 @@ Este Decreto entrará en vigor a los veinte días siguientes al de su publicaci�
 ## Relaciones Normativas y Fundamentos de Derecho
 
 ### Relaciones Directas
+- **Derogada por**: [**D169_2026 Convivencia Escolar y Bienestar**](./D169_2026_convivencia_escolar_bienestar_ambito_educativo_canarias.md)
 - **Modifica**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Modifica**: [**BOE-A-2021-20113**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md)
 - **Modifica**: [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)

@@ -30,6 +30,10 @@ tags:
 - LOPIVI
 - curso 2026-2027
 relaciones:
+  modificada_por:
+  - norma_id: norm-can-r-2026-11-24-modifica-figura-bienestar
+    descripcion: Modificada por la Resolución n.º 1390/2026, de 24 de noviembre de
+      2026, incorporando la coordinación con el personal de orientación educativa.
   fundamenta_en:
   - norma_id: norm-can-l-6-2014
   - norma_id: norm-can-d-114-2011
@@ -462,6 +466,7 @@ RESOLUCION - Nº: 1012 / 2026 - Tomo: 1 - Libro: 583 - Fecha: 31/08/2026 12:37:3
 ## Relaciones Normativas y Fundamentos de Derecho
 
 ### Relaciones Directas
+- **Modificada por**: [**R24_11_2026 Modifica Coordinador Bienestar 2026-2027**](./R24_11_2026_modifica_instrucciones_figura_coordinadora_bienestar_proteccion_alumnado.md)
 - **Fundamenta en**: [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - **Fundamenta en**: [**D114_2011 Decreto de Convivencia Escolar**](./D114_2011_regula_convivencia_ambito_educativo_comunidad_autonoma.md)
 

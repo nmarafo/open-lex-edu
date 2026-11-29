@@ -27,6 +27,10 @@ tags:
 - canarias
 - curso 2026-2027
 relaciones:
+  modificada_por:
+  - norma_id: norm-can-o-2026-09-25-modifica-cer-2026-2027
+    descripcion: Modificado el anexo mediante Orden de 25 de septiembre de 2026 (BOC
+      n.º 201, de 7 de octubre de 2026).
   fundamentado_en:
   - norma_id: norm-can-d-84-2024
     articulos_destino:
@@ -651,6 +655,7 @@ SANTO DOMINGO
 ## Relaciones Normativas y Fundamentos de Derecho
 
 ### Relaciones Directas
+- **Modificada por**: [**O25_9_2026 Modifica CER 2026-2027**](./O25_9_2026_modifica_anexo_configuracion_colectivos_escuelas_rurales_2026_2027.md)
 - **Fundamentado en**: [**D84_2024 ROC Consejeria de Educacion Canarias**](../01_marco_normativo_general_y_organico/D84_2024_reglamento_organico_consejeria_educacion_canarias.md)
 - **Fundamentado en**: [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
 - **Fundamentado en**: [**L4_2023 Ley del Gobierno de Canarias**](../01_marco_normativo_general_y_organico/L4_2023_presidencia_gobierno_canarias.md)

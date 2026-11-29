@@ -26,6 +26,7 @@ fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-can-d-196-2022
 - norma_id: norm-can-l-1-1997
+- norma_id: norm-can-o-2009-02-03-requisitos-primer-ciclo-infantil
 ---
 # Decreto 201/2008, de 30 de septiembre, por el que se establecen los contenidos educativos y los requisitos de los centros que imparten el primer ciclo de Educación Infantil en la Comunidad Autónoma de Canarias (BOC n.º 203, de 9 de octubre)
 
@@ -186,7 +187,7 @@ ciclo de Educación Infantil.
 
 1. La Educación Infantil contribuirá a desarro llar en los niños y niñas las siguientes 
 capacidades  que les permitan:
- (2) Téngase en cuenta la Orden de 3 de febrero de 2009, de la Consejería de Educación, Universida -
+ (2) Téngase en cuenta la [Orden de 3 de febrero de 2009](./O3_2_2009_requisitos_creacion_autorizacion_centros_primer_ciclo_infantil.md), de la Consejería de Educación, Universida -
 des, Cultura y Deportes, por la que se establece la adecuación de los requisitos para la creación o 
 autorización de centros que imparten el primer ciclo de Educación Infantil en la C.A.C., así como la 
 determinación del régimen transitorio regulados en el presente Decreto, modificada por la Orden de 
@@ -520,7 +521,7 @@ En lo referente al tratamiento de los datos de carácter personal y a la segurid
 fidencialidad de éstos, se estará a lo dispuesto en la legislación vigente en materia de 
 protección de datos de carácter personal y, en todo caso, a lo establecido en la Disposi-
 ción Adicional Vigesimotercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Edu ca ción.
- (10) Téngase en cuenta la Orden de 3 de febrero de 2009, de la Consejería de Educación, Universida -
+ (10) Téngase en cuenta la [Orden de 3 de febrero de 2009](./O3_2_2009_requisitos_creacion_autorizacion_centros_primer_ciclo_infantil.md), de la Consejería de Educación, Universida -
 des, Cultura y Deportes, por la que se establece la adecuación de los requisitos para la creación o 
 autorización de centros que imparten el primer ciclo de Educación Infantil en la C.A.C., así como la 
 determinación del régimen transitorio regulados en el presente Decreto, modificada por la Orden de 
@@ -570,7 +571,7 @@ petente en materia educativa (12).
 2. En todo caso, este reconocimiento tiene efectos sólo para el mismo número de uni-
 dades autorizadas con anterioridad y siempre que se mantenga el estricto cumplimiento 
 de las condiciones que permitieron su autorización como guarderías, pero respetando 
- (11) Téngase en cuenta la Orden de 3 de febrero de 2009, de la Consejería de Educación, Universida -
+ (11) Téngase en cuenta la [Orden de 3 de febrero de 2009](./O3_2_2009_requisitos_creacion_autorizacion_centros_primer_ciclo_infantil.md), de la Consejería de Educación, Universida -
 des, Cultura y Deportes, por la que se establece la adecuación de los requisitos para la creación o 
 autorización de centros que imparten el primer ciclo de Educación Infantil en la C.A.C., así como la 
 determinación del régimen transitorio regulados en el presente Decreto, modificada por la Orden de 
@@ -1087,4 +1088,5 @@ llama, para qué sirve, etc.
 - [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - [**D196_2022 Ordenacion y Curriculo de Educacion Infantil en Canarias**](./D196_2022_establece_ordenacion_curriculo_educacion_infantil_comunidad.md)
 - [**L1_1997 Ley de Atencion Integral a los Menores de Canarias**](../01_marco_normativo_general_y_organico/L1_1997_atencion_integral_menores.md)
+- [**O3_2_2009 Requisitos Centros 1.er Ciclo Infantil**](./O3_2_2009_requisitos_creacion_autorizacion_centros_primer_ciclo_infantil.md)
 

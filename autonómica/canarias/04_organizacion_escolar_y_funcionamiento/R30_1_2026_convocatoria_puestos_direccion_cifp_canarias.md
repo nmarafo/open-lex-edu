@@ -127,6 +127,7 @@ fundamentos_derecho:
 - norma_id: norm-es-2010-12201
 - norma_id: norm-es-lo-8-2021
 - norma_id: norm-can-o-28-9-2017
+- norma_id: norm-es-rd-894-2014
 ---
 # Resolución de 30 de enero de2026, de la Dirección General de Personal y Formación del Profesorado, por la que se convoca, por el sistema de libre designación, la provisión de puestos de dirección de centros públicos integrados de formación profesional de la Comunidad Autónoma de Canarias para el periodo de mandato 2026-2030 (BOC n.º 29, de 12 de febrero).
 
@@ -225,7 +226,7 @@ a) Pertenecer a alguno de los cuerpos de personal funcionario docente dependient
 b) Tener una antigüedad de, al menos, cinco años como funcionario o funcionaria de carrera de un cuerpo docente al que se refiere la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 c) Haber ejercido con anterioridad algún cargo directivo, al menos durante dos años, en centros públicos docentes donde se haya impartido Formación Profesional.
 d) Estar habilitado o acreditado como director o directora de centros públicos docentes:
-Las personas seleccionadas deberán acreditar, antes de que se produzca el nombramiento, estar en posesión de la certificación acreditativa de haber superado el curso de formación sobre el desarrollo de la función directiva, conforme a lo establecido en el Real Decreto 894/2014, de 17 de octubre, así como de los correspondientes cursos de actualización de competencias directivas, en su caso. De no poseerse la citada acreditación, las personas que resulten admitidas en el presente procedimiento deberán cursar la actividad formativa señalada en el párrafo anterior. A tal fin, el Servicio de Perfeccionamiento de la Dirección General de Personal y Formación del Profesorado promoverá convocatoria de formación para que quienes resulten seleccionados dispongan de la misma con anterioridad a que se produzca el nombramiento.
+Las personas seleccionadas deberán acreditar, antes de que se produzca el nombramiento, estar en posesión de la certificación acreditativa de haber superado el curso de formación sobre el desarrollo de la función directiva, conforme a lo establecido en el [Real Decreto 894/2014](../../../estatal/04_organizacion_escolar_y_funcionamiento/RD894_2014_caracteristicas_curso_formacion_funcion_directiva.md), de 17 de octubre, así como de los correspondientes cursos de actualización de competencias directivas, en su caso. De no poseerse la citada acreditación, las personas que resulten admitidas en el presente procedimiento deberán cursar la actividad formativa señalada en el párrafo anterior. A tal fin, el Servicio de Perfeccionamiento de la Dirección General de Personal y Formación del Profesorado promoverá convocatoria de formación para que quienes resulten seleccionados dispongan de la misma con anterioridad a que se produzca el nombramiento.
 e) Acreditar no haber sido condenado por sentencia firme por algún delito contra la libertad e indemnidad sexual, conforme a lo dispuesto en el artículo 57.1 de la [Ley Orgánica 8/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md), de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia, mediante la aportación de una certificación negativa del Registro Central de Delincuentes Sexuales o una autorización que permita la comprobación automática de la inexistencia de antecedentes en el citado registro.
 f) No haber sido cesado en el cargo de dirección por incumplimiento grave de las funciones en los últimos cuatro años.
 g) No tener nombramiento como director o directora que se extienda a fecha posterior a la prevista para la toma de posesión en la presente convocatoria.
@@ -432,4 +433,5 @@ V ACANTES
 - [**BOE-A-2010-12201**](../../../estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md)
 - [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
 - [**O28/09/2017**](./O28_9_2017_procedimiento_seleccion_nombramiento_renovacion_directores_cifp_canarias.md)
+- [**BOE-A-2014-11494**](../../../estatal/04_organizacion_escolar_y_funcionamiento/RD894_2014_caracteristicas_curso_formacion_funcion_directiva.md)
 

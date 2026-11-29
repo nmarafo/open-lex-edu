@@ -25,6 +25,7 @@ fundamentos_derecho:
 - norma_id: norm-es-2012-9282
 - norma_id: norm-es-2014-7684
 - norma_id: norm-es-l-39-2015
+- norma_id: norm-can-l-2-2025
 ---
 # Decreto 113/2013, de 15 de noviembre, de evaluación médica del personal del sector público de la Comunidad Autónoma de Canarias (BOC n.º 227, de 25 de noviembre)
 
@@ -79,7 +80,7 @@ las Comisiones de Evaluación Médica, así como las normas para el ejercicio de
  (1) El presente Decreto se transcribe con las modificaciones introducidas por las siguientes disposicio -
 nes:
 - Resolución de 27 de enero de 2014, de la Inspección General de Servicios (BOC 24, de 5.2.2014).
-- Ley 2/2025, de 26 de junio, de medidas urgentes para la reducción de la temporalidad, la gestión efi-
+- [Ley 2/2025](../01_marco_normativo_general_y_organico/L2_2025_medidas_urgentes_reduccion_temporalidad_empleo_publico_canarias.md), de 26 de junio, de medidas urgentes para la reducción de la temporalidad, la gestión efi-
 ciente y la calidad en el empleo público de la Administración Pública de la Comunidad Autónoma de 
 Canarias, así como para la protección de la infancia en el ámbito de los juegos de azar y apuestas.
 
@@ -185,7 +186,7 @@ público en los que se exijan pruebas médicas como fase o prueba del procedimie
 selectivo.
 2. El reconocimiento y evaluación se efectuará de acuerdo con lo que se establezca 
 en la correspondiente convocatoria pública para el acceso .
- (2) La letra b) del artículo 4 se transcribe con las modificaciones introducidas por la Ley 2/2025, de 26 de 
+ (2) La letra b) del artículo 4 se transcribe con las modificaciones introducidas por la [Ley 2/2025](../01_marco_normativo_general_y_organico/L2_2025_medidas_urgentes_reduccion_temporalidad_empleo_publico_canarias.md), de 26 de 
 junio, de medidas urgentes para la reducción de la temporalidad, la gestión eficiente y la calidad en el 
 empleo público de la Administración Pública de la Comunidad Autónoma de Canarias, así como para 
 la protección de la infancia en el ámbito de los juegos de azar y apuestas.
@@ -241,7 +242,7 @@ riesgos laborales.
 b) Cuando se fundamente en la salud de la persona solicitante por motivos distintos 
 del expresado en la letra anterior, o en la enfermedad o discapacidad que ocasione una 
 merma significativa en la autonomía personal del cónyuge o familiares de primer grado 
- (3) El artículo 6 se transcribe con las modificaciones introducidas por la Ley 2/2025, de 26 de junio , de 
+ (3) El artículo 6 se transcribe con las modificaciones introducidas por la [Ley 2/2025](../01_marco_normativo_general_y_organico/L2_2025_medidas_urgentes_reduccion_temporalidad_empleo_publico_canarias.md), de 26 de junio , de 
 medidas urgentes para la reducción de la temporalidad, la gestión eficiente y la calidad en el empleo 
 público de la Administración Pública de la Comunidad Autónoma de Canarias, así como para la pro -
 tección de la infancia en el ámbito de los juegos de azar y apuestas.
@@ -1009,4 +1010,5 @@ tres de la Disposición Final Primera, que entrará en vigor el 1 de enero de 20
 - [**BOE-A-2012-9282**](../../../estatal/08_personal_docente/L4_2012_medidas_administrativas_fiscales.md)
 - [**BOE-A-2014-7684**](../../../estatal/08_personal_docente/RD625_2014_regulan_determinados_aspectos_gestion_control_procesos.md)
 - [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L2_2025 Reducción Temporalidad Empleo Público**](../01_marco_normativo_general_y_organico/L2_2025_medidas_urgentes_reduccion_temporalidad_empleo_publico_canarias.md)
 

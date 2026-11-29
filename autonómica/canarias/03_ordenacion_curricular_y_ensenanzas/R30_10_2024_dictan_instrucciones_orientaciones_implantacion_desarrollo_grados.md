@@ -26,6 +26,10 @@ tags:
 - grado-superior
 - profesorado
 relaciones:
+  modificada_por:
+  - norma_id: norm-can-r-2026-09-22-amplia-grados-d-e-fp
+    descripcion: Ampliada por la Resolución de 22 de septiembre de 2026 (BOC n.º 205,
+      de 14 de octubre de 2026).
   desarrolla:
   - norma_id: norm-can-res-boc-2024-230-25
     articulos_destino:
@@ -1211,6 +1215,7 @@ d. Respiración artificial.
 ## Relaciones Normativas y Fundamentos de Derecho
 
 ### Relaciones Directas
+- **Modificada por**: [**R22_9_2026 Amplía Instrucciones Grados D y E FP**](./R22_9_2026_amplia_instrucciones_implantacion_grados_d_e_formacion_profesional.md)
 - **Desarrolla**: [**Resolucion BOC 25**](./R5_11_2024_dictan_instrucciones_orientaciones_formacion_dual_empresas.md)
 - **Desarrolla**: [**Resolucion BOC 134**](../08_personal_docente/R30_6_2023_ordenacion_gestion_determinadas_listas_empleo_tras.md)
 - **Desarrolla**: [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)

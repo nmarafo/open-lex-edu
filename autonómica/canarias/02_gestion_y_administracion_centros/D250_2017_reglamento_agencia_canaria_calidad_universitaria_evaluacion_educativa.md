@@ -23,7 +23,11 @@ tags:
 - agencia-canaria
 anexos_extraidos_pdf: true
 ocr_procesado: true
-relaciones: {}
+relaciones:
+  modificada_por:
+  - norma_id: norm-can-d-164-2026
+    descripcion: Modifica el Reglamento de organización y funcionamiento de la ACCUEE
+      mediante el Decreto 164/2026, de 26 de octubre.
 fundamentos_derecho:
 - norma_id: norm-es-2012-9282
 - norma_id: norm-es-l-39-2015
@@ -765,6 +769,9 @@ en sus bienes y derechos, así como en las relaciones jurídicas en las que fuer
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Modificada por**: [**D164_2026 Modifica Reglamento ACCUEE**](./D164_2026_modifica_reglamento_organizacion_funcionamiento_accuee.md)
 
 ### Fundamentos de Derecho
 - [**BOE-A-2012-9282**](../../../estatal/08_personal_docente/L4_2012_medidas_administrativas_fiscales.md)

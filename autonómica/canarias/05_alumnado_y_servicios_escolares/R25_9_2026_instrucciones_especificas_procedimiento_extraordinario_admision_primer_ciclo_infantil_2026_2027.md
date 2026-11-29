@@ -34,6 +34,10 @@ tags:
 - curso-2026-2027
 - canarias
 relaciones:
+  modificada_por:
+  - norma_id: norm-can-r-2026-10-01-corrige-admision-infantil-2026-2027
+    descripcion: Corrección de errores mediante Resolución de 1 de octubre de 2026
+      (BOC n.º 204, de 13 de octubre de 2026).
   fundamentado_en:
   - norma_id: norm-can-d-9-2022
 fundamentos_derecho:
@@ -327,6 +331,7 @@ RECURSOS ante las Direcciones Territoriales de Educación.
 ## Relaciones Normativas y Fundamentos de Derecho
 
 ### Relaciones Directas
+- **Modificada por**: [**R1_10_2026 Corrección Admisión 1.er Ciclo Infantil**](./R1_10_2026_corrige_error_admision_extraordinaria_primer_ciclo_infantil_2026_2027.md)
 - **Fundamentado en**: [**D9_2022 Admision del Alumnado en Canarias**](./D9_2022_regula_admision_alumnado_centros_docentes_publicos.md)
 
 ### Fundamentos de Derecho

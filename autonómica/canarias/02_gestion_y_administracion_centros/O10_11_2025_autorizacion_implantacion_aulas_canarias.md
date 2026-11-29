@@ -32,6 +32,7 @@ fundamentos_derecho:
 - norma_id: norm-can-l-14-1990
 - norma_id: norm-can-l-6-2014
 - norma_id: norm-can-lo-1-2018
+- norma_id: norm-can-o-2009-02-03-requisitos-primer-ciclo-infantil
 ---
 # Orden de 10 de noviembre de 2025, por la que se autoriza la implantación de aulas y unidades en centros docentes de la Comunidad Autónoma de Canarias.
 
@@ -164,7 +165,7 @@ una red pública de infraestructuras.
 Cuarto.- Esta etapa educativa se desarrolla de conformidad con el [Decreto 201/2008](../03_ordenacion_curricular_y_ensenanzas/D201_2008_contenidos_educativos_requisitos_centros_primer_ciclo_educacion_infantil.md), 
 de 30 de septiembre, por el que se establecen los contenidos educativos y los requisitos de 
 los centros que imparten el primer ciclo de Educación Infantil en la Comunidad Autónoma 
-de Canarias, y la Orden de 3 de febrero de 2009, por la que se establece la adecuación de 
+de Canarias, y la [Orden de 3 de febrero de 2009](../03_ordenacion_curricular_y_ensenanzas/O3_2_2009_requisitos_creacion_autorizacion_centros_primer_ciclo_infantil.md), por la que se establece la adecuación de 
 los requisitos para la creación o autorización de centros que imparten el primer ciclo de 
 Educación Infantil en la Comunidad Autónoma de Canarias, así como la determinación 
 del régimen transitorio regulados en el [Decreto 201/2008](../03_ordenacion_curricular_y_ensenanzas/D201_2008_contenidos_educativos_requisitos_centros_primer_ciclo_educacion_infantil.md), de 30 de septiembre, junto 
@@ -774,4 +775,5 @@ LAS PALMAS DE GRAN CANARIA 35015280 CEIP EUROPA – NÉSTOR ÁLAMO 1 13
 - [**L14_1990 Regimen Juridico Administraciones Canarias**](../01_marco_normativo_general_y_organico/L14_1990_regimen_juridico_administraciones_publicas_canarias.md)
 - [**L6_2014 Ley Canaria de Educacion**](../01_marco_normativo_general_y_organico/L6_2014_canaria_educacion_no_universitaria.md)
 - [**LO1_2018 Estatuto de Autonomia de Canarias**](../01_marco_normativo_general_y_organico/LO1_2018_reforma_estatuto_autonomia_canarias.md)
+- [**O3_2_2009 Requisitos Centros 1.er Ciclo Infantil**](../03_ordenacion_curricular_y_ensenanzas/O3_2_2009_requisitos_creacion_autorizacion_centros_primer_ciclo_infantil.md)
 

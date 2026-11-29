@@ -33,6 +33,10 @@ tags:
 - situacion-administrativa
 - titulacion
 relaciones:
+  modificada_por:
+  - norma_id: norm-can-dl-11-2026
+    descripcion: Modifica determinados artículos de la Ley 2/1987 mediante la Disposición
+      final primera del Decreto ley 11/2026, de 16 de noviembre.
   cita:
   - norma_id: norm-es-1984-17387
   - norma_id: norm-can-lo-1-2018
@@ -1382,6 +1386,7 @@ Presidente del Gobierno
 ## Relaciones Normativas y Fundamentos de Derecho
 
 ### Relaciones Directas
+- **Modificada por**: [**DL11_2026 Modifica Ley Temporalidad y Función Pública**](./DL11_2026_modifica_ley_temporalidad_empleo_publico_funcion_publica_canaria.md)
 - **Cita**: [**BOE-A-1984-17387**](../../../estatal/01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
 - **Cita**: [**LO1_2018 Estatuto de Autonomia de Canarias**](./LO1_2018_reforma_estatuto_autonomia_canarias.md)
 - **Fundamentado en**: [**BOE-A-1984-17387**](../../../estatal/01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
