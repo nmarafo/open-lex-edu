@@ -5371,6 +5371,9 @@ Cualquier otra función que le sea encomendada en relación con las anteriores.
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
+### Relaciones Directas
+- **Derogada por**: [**D273_2025 Reestructuracio Departament Educacio i Formacio Professional Catalunya**](./D273_2025_reestructuracio_departament_educacio_formacio_professional_catalunya.md)
+
 ### Fundamentos de Derecho
 - [**BOE-A-2024-11613**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md)
 - [**L 12/2009**](./L12_2009_educacion_cataluna.md)

@@ -34,17 +34,19 @@ relaciones:
   - norma_id: norm-es-lo-2-2006
 fundamentos_derecho:
 - norma_id: norm-gal-d-13-2022
+- norma_id: norm-es-2019-3307
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-2-2006
 ---
-
 # Orde do 21 de outubro de 2022 pola que se desenvolve o Decreto 13/2022, do 3 de febreiro, e se regula o procedemento para a admisión do alumnado en centros docentes sostidos con fondos públicos que imparten ensinanzas de segundo ciclo de educación infantil, de educación primaria, de educación secundaria obrigatoria e de bacharelato.
 
 ## Preámbulo
 
 La Comunidad Autónoma de Galicia tiene competencia plena para la regulación y administración de la enseñanza en toda su extensión, niveles y grados, modalidades y especialidades, de conformidad con el artículo 31 del Estatuto de autonomía.
 
-El Decreto 13/2022, de 3 de febrero, por el que se regula la admisión de alumnado en centros docentes sostenidos con fondos públicos que imparten enseñanzas de segundo ciclo de educación infantil, de educación primaria, de educación secundaria obligatoria y de bachillerato, incorporó a la normativa autonómica sobre admisión las modificaciones introducidas en la Ley orgánica 2/2006, de 3 de mayo, de educación, por la Ley orgánica 3/2020, de 29 de diciembre.
+El [Decreto 13/2022](./D13_2022_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 3 de febrero, por el que se regula la admisión de alumnado en centros docentes sostenidos con fondos públicos que imparten enseñanzas de segundo ciclo de educación infantil, de educación primaria, de educación secundaria obligatoria y de bachillerato, incorporó a la normativa autonómica sobre admisión las modificaciones introducidas en la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación, por la Ley orgánica 3/2020, de 29 de diciembre.
 
-La presente orden, de acuerdo con los principios de la buena regulación del artículo 129.1 de la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas, y con la finalidad de mejorar la seguridad jurídica, accesibilidad, transparencia, simplicidad y eficacia, afronta, por una parte, la necesidad de incorporar las modificaciones del Decreto 13/2022, de 3 de febrero, concretando el concepto de unidad unidad familiar, definiendo los criterios de admisión y la forma de acreditarlos y regulando el procedimiento de escolarización (de reserva, de admisión ordinaria y de escolarización extraordinaria), y la adjudicación de puesto en el centro.
+La presente orden, de acuerdo con los principios de la buena regulación del artículo 129.1 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas, y con la finalidad de mejorar la seguridad jurídica, accesibilidad, transparencia, simplicidad y eficacia, afronta, por una parte, la necesidad de incorporar las modificaciones del [Decreto 13/2022](./D13_2022_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 3 de febrero, concretando el concepto de unidad unidad familiar, definiendo los criterios de admisión y la forma de acreditarlos y regulando el procedimiento de escolarización (de reserva, de admisión ordinaria y de escolarización extraordinaria), y la adjudicación de puesto en el centro.
 
 Por otra parte, aborda la conveniencia de disponer de una norma actualizada que incluya los diversos cambios derivados de la implantación de la administración electrónica, que afectaron a lo largo de estos últimos años tanto a la forma de actuar de la Administración y de los centros docentes gestores de este procedimiento, como a la forma de actuar de las familias; también la conveniencia de trasladarle las mejoras introducidas en la aplicación informática de gestión de la admisión. Además, pretende mejorar la estructura y sistemática de la norma y del procedimiento que regula.
 
@@ -52,7 +54,7 @@ Los tiempos de tramitación de este procedimiento, más concretamente la necesid
 
 De acuerdo con lo previsto en el artículo 41.2 y 42.4 de la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia, la iniciativa normativa estuvo expuesta en consulta pública previa y en trámite de información pública a través del Portal de transparencia y Gobierno abierto. Además, fue sometida a informe de impacto de género, de sostenibilidad financiera, tecnológico y funcional y de legalidad.
 
-En consecuencia, a propuesta de la Dirección General de Centros y Recursos Humanos, en uso de las facultades conferidas en la disposición final primera del Decreto 13/2022, de 3 de febrero,
+En consecuencia, a propuesta de la Dirección General de Centros y Recursos Humanos, en uso de las facultades conferidas en la disposición final primera del [Decreto 13/2022](./D13_2022_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 3 de febrero,
 
 ACUERDO:
 
@@ -212,7 +214,7 @@ En la notificación de esta resolución deberá indicarse expresamente que pone 
 
 ### Artículo 9. Publicación de actos
 
-1. De conformidad con lo establecido en el artículo 45.1.b) de la Ley 39/2015, de 1 de octubre, reguladora del procedimiento administrativo común de las administraciones públicas, se publicarán en el tablón de anuncios, que únicamente será visible en el interior del recinto escolar: el listado del alumnado con puesto reservado, la relación del alumnado de cada curso con el número de la solicitud de admisión asignado por la aplicación admisionalumnado en el momento de su grabación y el listado provisional y definitivo del alumnado admitido con la puntuación total y del alumnado no admitido.
+1. De conformidad con lo establecido en el artículo 45.1.b) de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, reguladora del procedimiento administrativo común de las administraciones públicas, se publicarán en el tablón de anuncios, que únicamente será visible en el interior del recinto escolar: el listado del alumnado con puesto reservado, la relación del alumnado de cada curso con el número de la solicitud de admisión asignado por la aplicación admisionalumnado en el momento de su grabación y el listado provisional y definitivo del alumnado admitido con la puntuación total y del alumnado no admitido.
 
 2. Asimismo, estarán disponibles a través de la aplicación informática admisionalumnado (https://www.edu.xunta.es/admisionalumnado):
 
@@ -230,7 +232,7 @@ c) El listado del alumnado con puesto reservado y el listado provisional y defin
 
 3. En el caso de optar por la notificación en papel, se practicará la notificación según lo establecido en la normativa reguladora del procedimiento administrativo común.
 
-4. De conformidad con el artículo 45.2 de la Ley 4/2019, de 17 de julio, de administración digital de Galicia, las notificaciones electrónicas se practicarán mediante la comparecencia en la sede electrónica de la Xunta de Galicia y a través del sistema de notificaciones electrónicas de Galicia, Notifica.gal. Este sistema remitirá a las personas interesadas avisos de la puesta a disposición de las notificaciones a la cuenta de correo electrónico y/o teléfono móvil que consten en la solicitud. Estos avisos no tendrán, en ningún caso, efectos de notificación practicada y su falta no impedirá que la notificación sea considerada plenamente válida.
+4. De conformidad con el artículo 45.2 de la [Ley 4/2019](../../../estatal/08_personal_docente/L4_2019_mejora_condiciones_desempeno_docencia_ensenanza_ambito.md), de 17 de julio, de administración digital de Galicia, las notificaciones electrónicas se practicarán mediante la comparecencia en la sede electrónica de la Xunta de Galicia y a través del sistema de notificaciones electrónicas de Galicia, Notifica.gal. Este sistema remitirá a las personas interesadas avisos de la puesta a disposición de las notificaciones a la cuenta de correo electrónico y/o teléfono móvil que consten en la solicitud. Estos avisos no tendrán, en ningún caso, efectos de notificación practicada y su falta no impedirá que la notificación sea considerada plenamente válida.
 
 5. Las notificaciones por medios electrónicos se entenderán practicadas en el momento en el que se produzca el acceso a su contenido, y se entenderán rechazadas cuando transcurran diez días naturales desde la puesta a disposición de la notificación sin que se acceda a su contenido.
 
@@ -238,7 +240,7 @@ c) El listado del alumnado con puesto reservado y el listado provisional y defin
 
 ### Artículo 11. Notificaciones practicadas por centros docentes
 
-La notificación de requerimientos y demás decisiones de los centros docentes motivadas por el procedimiento de escolarización del alumnado se practicará en papel, por los medios previstos en la Ley 39/2015, de 1 de octubre, reguladora del procedimiento administrativo común de las administraciones públicas.
+La notificación de requerimientos y demás decisiones de los centros docentes motivadas por el procedimiento de escolarización del alumnado se practicará en papel, por los medios previstos en la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, reguladora del procedimiento administrativo común de las administraciones públicas.
 
 ## CAPÍTULO II
 
@@ -826,7 +828,7 @@ La persona solicitante o quien actúe en su representación, la otra persona pro
 
 ### Disposición adicional cuarta. Actualización de modelos normalizados
 
-De conformidad con la disposición adicional sexta de la Ley 4/2019, de 17 de julio, de administración digital de Galicia, los modelos normalizados aplicables en la tramitación de los procedimientos regulados en esta disposición podrán ser actualizados a fin de mantenerlos adaptados a la normativa vigente. A estos efectos será suficiente la publicación de los modelos actualizados en la sede electrónica de la Xunta de Galicia, donde estarán permanentemente accesibles para todas las personas interesadas, sin que sea necesaria una nueva publicación en el Diario Oficial de Galicia.
+De conformidad con la disposición adicional sexta de la [Ley 4/2019](../../../estatal/08_personal_docente/L4_2019_mejora_condiciones_desempeno_docencia_ensenanza_ambito.md), de 17 de julio, de administración digital de Galicia, los modelos normalizados aplicables en la tramitación de los procedimientos regulados en esta disposición podrán ser actualizados a fin de mantenerlos adaptados a la normativa vigente. A estos efectos será suficiente la publicación de los modelos actualizados en la sede electrónica de la Xunta de Galicia, donde estarán permanentemente accesibles para todas las personas interesadas, sin que sea necesaria una nueva publicación en el Diario Oficial de Galicia.
 
 ### Disposición adicional quinta. Principios de colaboración y de reciprocidad
 
@@ -860,3 +862,7 @@ Profesional y Universidades
 
 ### Fundamentos de Derecho
 - [**D13_2022 Admision de Alumnado**](./D13_2022_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md)
+- [**BOE-A-2019-3307**](../../../estatal/08_personal_docente/L4_2019_mejora_condiciones_desempeno_docencia_ensenanza_ambito.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+

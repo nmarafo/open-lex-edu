@@ -30,8 +30,15 @@ relaciones:
 fundamentos_derecho:
 - norma_id: norm-clm-l-7-2010
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-l-19-2013
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-l-40-2015
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-es-lo-8-2021
+- norma_id: norm-es-rdl-5-2015
+- norma_id: norm-clm-l-3-2012
 ---
-
 # Orden 119/2022, de 14 de junio, de la Consejería de Educación, Cultura y Deportes, de regulación de la organización y el funcionamiento de las escuelas oficiales de idiomas en la comunidad autónoma de Castilla-La Mancha.
 
 ## Preámbulo
@@ -45,18 +52,18 @@ Preámbulo.
 El Estatuto de Autonomía de Castilla–La Mancha, en su artículo 37.1. establece, entre otras cuestiones, que corresponde
 a la Comunidad Autónoma de Castilla- La Mancha la competencia de desarrollo legislativo y ejecución de la enseñanza
 en toda su extensión, niveles y grados, modalidades y especialidades.
-La ley Orgánica 8/1985, de 3 de julio, reguladora del derecho a la educación, en su artículo 19, establece que el principio
+La [ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del derecho a la educación, en su artículo 19, establece que el principio
 de participación de los miembros de la comunidad escolar inspirará las actividades educativas y la organización y
 funcionamiento de los centros públicos.
-La Ley Orgánica 2/2006, de 3 de mayo y los cambios que introduce la ley Orgánica 3/2020 de 29 de diciembre, establece
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo y los cambios que introduce la ley Orgánica 3/2020 de 29 de diciembre, establece
 como principios generales y fines de la educación, la participación y autonomía de los centros públicos, la prevención
 de conflictos y la resolución pacífica de los mismos, y la igualdad de los derechos y oportunidades y el fomento de la
 igualdad efectiva entre hombres y mujeres.
-La Ley Orgánica 2/2006 de 3 de mayo, de educación en su artículo 104.1 establece que las Administraciones educativas
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) de 3 de mayo, de educación en su artículo 104.1 establece que las Administraciones educativas
 velarán por que el profesado reciba el trato, la consideración y el respeto acordes con la importancia social de su tarea.
-En este sentido tanto el artículo 123.4 de la Ley Orgánica 2/2006, de 3 de mayo, así como la Ley 3/2012 de autoridad
+En este sentido tanto el artículo 123.4 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, así como la [Ley 3/2012](../08_personal_docente/L3_2012_autoridad_profesorado.md) de autoridad
 del profesorado, establece marco para avanzar en el reconocimiento social y en la dignificación de la labor docente.
-Asimismo, la Ley Orgánica 2/2006, de 3 de mayo, recoge en los apartados 1, 2 ,3 y 4 de su artículo 120, que los
+Asimismo, la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, recoge en los apartados 1, 2 ,3 y 4 de su artículo 120, que los
 centros dispondrán de autonomía pedagógica, de organización y de gestión en el marco de la legislación vigente y en
 los términos recogidos en la presente ley y en las normas que la desarrollen. Los centros dispondrán de autonomía
 para elaborar, aprobar y ejecutar un proyecto educativo y un proyecto de gestión, así como las normas de organización
@@ -66,7 +73,7 @@ viabilidad a los proyectos educativos y propuestas de organización, debiendo re
 Los centros, en el ejercicio de su autonomía, pueden adoptar experimentaciones, innovaciones pedagógicas, programas
 educativos, planes de trabajo, formas de organización, normas de convivencia o ampliación del calendario escolar o del
 horario lectivo de ámbitos, áreas o materias, dentro de las posibilidades que permita la normativa aplicable.
-La Ley 7/2010, de 20 de julio, de Educación de Castilla-La Mancha, dedica su título III a los centros docentes, regulando
+La [Ley 7/2010](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md), de 20 de julio, de Educación de Castilla-La Mancha, dedica su título III a los centros docentes, regulando
 aspectos básicos y principios generales referidos a la autonomía y el gobierno de los centros. De manera específica,
 en su artículo 102, establece que la Consejería competente en materia de educación podrá establecer y concretar, con
 carácter general, las líneas básicas y los procedimientos para el ejercicio de la autonomía de los centros, y en su artículo
@@ -100,7 +107,7 @@ Todas estas consideraciones están estrechamente relacionadas con el centro educ
 dinamiza a toda la comunidad educativa, así como punto de referencia de la innovación y el cambio, como elementos
 fundamentales del modelo educativo de nuestra comunidad.
 Con la aprobación de esta norma se da cumplimiento a los principios de buena regulación normativa previstos en
-el artículo 129 de la Ley 39/2015, de 1 de octubre del Procedimiento Administrativo Común de las Administraciones
+el artículo 129 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre del Procedimiento Administrativo Común de las Administraciones
 Públicas. Por un lado, se da cumplimiento a los principios de necesidad y eficacia, dado que esta iniciativa se
 justifica en la necesidad de adecuar la regulación existente a la multitud de normativa aprobada con posterioridad a
 la regulación que se deroga. La regulación propuesta se ajusta igualmente al principio de proporcionalidad, puesto
@@ -148,7 +155,7 @@ curso escolar.
 Oficiales de Idiomas.
 2. La Consejería con competencias en materia de educación podrá establecer otras denominaciones genéricas para
 diferentes tipos de centros docentes que ofrezcan enseñanzas agrupadas de manera distinta a las definidas en los
-puntos anteriores, de acuerdo con el artículo 111.5 de la Ley Orgánica 2/2006, de 3 de mayo.
+puntos anteriores, de acuerdo con el artículo 111.5 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 3. La Consejería con competencias en materia de educación podrá determinar las siglas concretas que se
 correspondan con cada denominación genérica.
 4. Los centros docentes públicos dependientes de la Consejería con competencias en materia de educación tendrán
@@ -238,7 +245,7 @@ AÑO XLI  Núm. 118
 6. Los centros docentes de nueva creación dispondrán de un período de tres cursos académicos para la elaboración
 del Proyecto educativo que deberá ser aprobado por dos tercios del Consejo escolar.
 7. Los centros docentes que desarrollen acciones de calidad educativa previstas en los artículos 120 y 122 bis
-de la Ley Orgánica 2/2006, de 3 de mayo, incorporarán al Proyecto educativo los compromisos alcanzados con
+de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, incorporarán al Proyecto educativo los compromisos alcanzados con
 la Administración educativa. A tal fin, los centros docentes que desarrollen estas acciones deberán presentar una
 planificación estratégica que incluirá los objetivos perseguidos, los resultados que se pretenden obtener, la gestión
 que se ha de desarrollar con las correspondientes medidas para lograr los resultados esperados, así como el marco
@@ -379,7 +386,7 @@ mayor difusión entre la comunidad educativa.
 por la dirección del centro, a propuesta de la jefatura de estudios, y que ejercerá las funciones de coordinación del
 Plan digital de centro, de los proyectos de formación del centro, del asesoramiento al profesorado en las modalidades
 de formación y de la colaboración con el Centro Regional de Formación del Profesorado.
-2. En aplicación de la Ley Orgánica 8/2021, de 4 de junio, en cada centro se designará un coordinador/a de bienestar
+2. En aplicación de la [Ley Orgánica 8/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md), de 4 de junio, en cada centro se designará un coordinador/a de bienestar
 y protección que será el responsable del desarrollo del programa convivencia.
 3. Los centros docentes que tengan autorizados proyectos y programas de innovación educativa o curricular,
 contemplarán los responsables de las coordinaciones que se deriven de sus convocatorias específicas.
@@ -621,13 +628,13 @@ permanencia en los centros en la misma proporción en que estén distribuidos lo
 3. El profesorado que se incorpora a otro destino lo hará una vez concluidas las tareas derivadas de la convocatoria
 extraordinaria de evaluación del alumnado, y siempre antes de que comiencen las actividades lectivas con alumnos
 en su nuevo centro.
-4. En cumplimiento de lo que establece el artículo 105.e) de la Ley Orgánica 2/2006, de 3 de mayo, el profesorado
+4. En cumplimiento de lo que establece el artículo 105.e) de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, el profesorado
 mayor de cincuenta y cinco años podrá disponer de una reducción de la jornada lectiva con la correspondiente
 disminución proporcional de sus retribuciones. Se podrá solicitar a la Administración educativa siempre que se
 cuente con la edad requerida a 31 de agosto. La solicitud se presentará en el plazo que se establezca a fin de contar
 con la autorización correspondiente antes del comienzo de las actividades lectivas.
 5. De acuerdo con lo dispuesto en el apartado h) del artículo 48.1 del Estatuto Básico del Empleado Público,
-aprobado por Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la
+aprobado por [Real Decreto Legislativo 5/2015](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md), de 30 de octubre, por el que se aprueba el texto refundido de la
 Ley del Estatuto Básico del Empleado Público, el funcionario que, por razones de guarda legal, tenga el cuidado
 directo de algún menor de doce años, de persona mayor que requiera especial dedicación, o de una persona con
 discapacidad que no desempeñe actividad retribuida, tendrá derecho a la reducción de su jornada de trabajo, con
@@ -752,13 +759,13 @@ AÑO XLI  Núm. 118
 21538
 
 6. Las comunicaciones del centro con otros órganos de la Administración pública se realizarán a través de medios
-electrónicos atendiendo al artículo 3 de la Ley 40/2015 y en los términos establecidos en el artículo 43 de la citada
-Ley 40/2015.
+electrónicos atendiendo al artículo 3 de la [Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md) y en los términos establecidos en el artículo 43 de la citada
+[Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md).
 ### Artículo 25. Protección de datos de carácter personal.
 El tratamiento de los datos personales estará sujeto a lo establecido en el Reglamento (UE) 2016/679, de 27 de abril
 de 2016, relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la
 libre circulación de estos datos y por el que se deroga la Directiva 95/46/CE (Reglamento general de protección de
-datos), en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos
+datos), en la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos
 digitales y en las demás disposiciones que se dicten en su desarrollo.
 ## Capítulo II. Autonomía de gestión.
 ### Artículo 26. Proyecto de gestión
@@ -823,7 +830,7 @@ cumplirá los requisitos que determine la normativa vigente, atendidas las carac
 ## Capítulo I. Órganos de gobierno.
 ### Artículo 29. Órganos de gobierno.
 1. Los órganos de gobierno de los centros públicos son el Equipo directivo, el claustro de profesorado y el Consejo
-escolar, de acuerdo con lo establecido en el artículo 119.6 y 131 de la Ley Orgánica 2/2006, de 3 de mayo.
+escolar, de acuerdo con lo establecido en el artículo 119.6 y 131 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 2. Los órganos de gobierno, en el ámbito de sus funciones y atribuciones, se regirán, sin menoscabo de los principios
 generales previstos en la normativa vigente, por los siguientes principios de actuación:
 a) Velar por el cumplimiento de lo establecido en la Constitución, el Estatuto de Autonomía, las leyes y otras
@@ -898,7 +905,7 @@ por la secretaria o secretario del centro en el acta de la sesión correspondien
 que lo justifican.
 m) El profesorado que forma parte del Equipo directivo del centro no podrá abstenerse a las votaciones correspondientes
 a este órgano colegiado, excepto cuando se le pueda aplicar cualquiera de los motivos de abstención regulados en
-la Ley 40/2015, de 1 de octubre.
+la [Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md), de 1 de octubre.
 n) De cada sesión que realice el Claustro, levantará acta la persona que realice la función de secretaría, que hará
 constar, necesariamente: las personas asistentes, el orden del día de la reunión, las circunstancias del lugar y
 AÑO XLI  Núm. 118
@@ -916,19 +923,19 @@ el presidente, el texto que se corresponda fielmente con su intervención, y as�
 una copia a esta.
 p) Los acuerdos que recoja el acta estarán a disposición de los miembros del respectivo Claustro que lo soliciten, para
 su consulta. Igualmente, las personas interesadas, en los casos en que proceda conforme a lo establecido en el artículo
-53.1.a) de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas
+53.1.a) de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas
 o la legislación específica correspondiente, podrán obtener certificación de los acuerdos adoptados u obtener copia
 literal completa o parcial de las actas correspondientes. Las restantes personas que soliciten asimismo el acceso a las
 actas y acuerdos adoptados por el Claustro tendrán este derecho en los supuestos en los que proceda conforme a lo
-establecido en la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno y
+establecido en la [Ley 19/2013](../../../estatal/01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md), de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno y
 en la Ley 4/2016, de 15 de diciembre, de Transparencia y Buen Gobierno de Castilla-La Mancha.
-q) De conformidad con lo establecido en el artículo 18 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del
+q) De conformidad con lo establecido en el artículo 18 de la [Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md), de 1 de octubre, de Régimen Jurídico del
 Sector Público, el claustro podrá decidir por mayoría de sus miembros la grabación de las sesiones.
 r) En caso de que las sesiones del Claustro se graben únicamente como medio auxiliar para la confección del acta por
 parte de la persona responsable de la secretaría, el archivo con la grabación se suprimirá una vez aprobada el acta.
 s) Cuando se hubiese optado por la grabación de las sesiones celebradas o por la utilización de documentos en
 soporte electrónico, la misma no eximirá a la persona responsable de la secretaría del centro de realizar un acta
-escrita con los aspectos formales que señala la Ley 40/2015. El tiempo de custodia de la grabación será el mismo
+escrita con los aspectos formales que señala la [Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md). El tiempo de custodia de la grabación será el mismo
 que el utilizado para las actas y deberán conservarse de forma que se garantice la integridad y autenticidad de los
 ficheros electrónicos correspondientes y el acceso a los mismos por parte de los miembros del órgano colegiado.
 ### Artículo 33. Equipo directivo. Carácter y composición.
@@ -940,9 +947,9 @@ o directora, el o la jefe de estudios, el secretario o secretaria, pudiéndose i
 acuerdo con el número de unidades ordinarias del centro.
 3. El Equipo directivo trabajará de forma coordinada en el cumplimiento de sus funciones, conforme a las instrucciones
 del director o directora y las funciones específicas legalmente establecidas en esta orden, sin perjuicio de las
-competencias que corresponden al director del centro, de acuerdo con el artículo 132 de la Ley orgánica 2/2006 de
+competencias que corresponden al director del centro, de acuerdo con el artículo 132 de la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) de
 3 de mayo de Educación, y al resto de cargos directivos.
-4. El Equipo directivo recibirá la consideración que procede en base a las disposiciones de la ley 3/2012, de Autoridad
+4. El Equipo directivo recibirá la consideración que procede en base a las disposiciones de la [ley 3/2012](../08_personal_docente/L3_2012_autoridad_profesorado.md), de Autoridad
 del profesorado, e igualmente la debida protección por parte de la Administración educativa.
 5. Corresponde a la dirección del centro asignar la distribución de tareas, las reducciones por desempeño de función
 directiva y el horario de los miembros del Equipo directivo. Asimismo, se debe garantizar la presencia de, al menos,
@@ -1232,7 +1239,7 @@ las jefaturas de departamento de coordinación didáctica, que podrá renovarse 
 de Delegación provincial competente en materia de educación efectuará los correspondientes nombramientos.
 2. La jefatura de departamento de coordinación didáctica será desempeñada por profesorado del mismo perteneciente
 al cuerpo de catedráticos de escuelas oficiales de idiomas de acuerdo con el punto 2 de la disposición adicional
-octava de la Ley Orgánica 2/2006, de 3 de mayo. En su ausencia, la jefatura será desempeñada por profesorado del
+octava de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo. En su ausencia, la jefatura será desempeñada por profesorado del
 Cuerpo de profesores de escuelas oficiales de idiomas que sea funcionario o funcionaria de carrera. Cuando en un
 departamento haya más de un profesor o profesora con estas condiciones, la jefatura será desempeñada por aquella
 persona a quien designe la persona responsable de la dirección, oído el departamento. Si no existiera profesorado
@@ -1364,9 +1371,9 @@ y/o certificación.
 especialidad de canto; con los centros de educación de personas adultas para la enseñanza de idiomas; con los
 centros educativos sostenidos con fondos públicos de la Comunidad Autónoma de Castilla-La Mancha que tengan
 alumnado al que le corresponda realizar las pruebas de certificación de nivel de idiomas; y para desarrollar cuantas
-medidas se deriven de la aplicación del artículo 62 de la Ley Orgánica 2/2006, de 3 de mayo.
+medidas se deriven de la aplicación del artículo 62 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 ### Disposición adicional tercera. Persona responsable de la coordinación de bienestar y protección.
-1. De acuerdo con lo establecido en el artículo 35.3 de la Ley Orgánica 8/2021, de 4 de junio, el Coordinador o
+1. De acuerdo con lo establecido en el artículo 35.3 de la [Ley Orgánica 8/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md), de 4 de junio, el Coordinador o
 Coordinadora de bienestar y protección actuará, en todo caso, con respeto a lo establecido en la normativa vigente
 en materia de protección de datos.
 AÑO XLI  Núm. 118
@@ -1376,7 +1383,7 @@ AÑO XLI  Núm. 118
 2. A estos efectos, se tendrá en cuenta lo siguiente:
 a) Las actividades de tratamiento de datos que sea necesario realizar para el ejercicio de las funciones del
 Coordinador o Coordinadora de bienestar y protección y para el cumplimiento de las obligaciones impuestas en la
-Ley Orgánica 8/2021, de 4 de junio a la Administración y a los centros educativos incluidos en el ámbito de actuación
+[Ley Orgánica 8/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md), de 4 de junio a la Administración y a los centros educativos incluidos en el ámbito de actuación
 de esta Consejería, se darán de alta en el Registro de Actividades de Tratamiento de esta Administración. El órgano
 responsable de estos tratamientos de datos será la Viceconsejería de Educación.
 b) La Viceconsejería de Educación adoptará las medidas necesarias para garantizar que se informe a toda la
@@ -1384,7 +1391,7 @@ comunidad educativa de los tratamientos de datos personales que se realicen en l
 artículos 12 a 14 del Reglamento (UE) 2016/679, del Parlamento Europeo y del Consejo, de 27 de abril de 2016,
 relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre
 circulación de estos datos y por el que se deroga la Directiva 95/46/CE (Reglamento general de protección de datos)
-y en el artículo 11 de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de
+y en el artículo 11 de la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos Personales y garantía de
 los derechos digitales. Esta información se facilitará de forma concisa, transparente, inteligible y de fácil acceso,
 con un lenguaje claro y sencillo, en particular la información dirigida específicamente a los menores de edad del
 centro. Las personas responsables de la dirección de los centros educativos y el Coordinador o Coordinadora de
@@ -1393,15 +1400,15 @@ el responsable de los tratamientos de datos personales correspondientes.
 c) Así mismo, la Viceconsejería de Educación impartirá las instrucciones necesarias y adoptará las medidas
 organizativas y técnicas apropiadas para garantizar la integridad, seguridad y confidencialidad de los datos personales
 tratados, tanto en el desempeño de las funciones del Coordinador o Coordinadora de bienestar y protección, como
-en cualquiera de los tratamientos relacionados con el cumplimiento de lo dispuesto en la Ley Orgánica 8/2021, de
+en cualquiera de los tratamientos relacionados con el cumplimiento de lo dispuesto en la [Ley Orgánica 8/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md), de
 4 de junio.
 A estos efectos, tanto el Coordinador o Coordinadora de bienestar y protección como todas las personas que
 intervengan en los tratamientos de datos a los que se refiere dicha Ley Orgánica, quedarán sujetos al deber de
-confidencialidad establecido en el artículo 5 de la Ley Orgánica 3/2018, de 5 de diciembre aun después de la
+confidencialidad establecido en el artículo 5 de la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre aun después de la
 finalización de los tratamientos de datos correspondientes.
 Igualmente, los medios tecnológicos que se utilicen para el ejercicio de las funciones del Coordinador o Coordinadora
 de bienestar y protección, como en cualquiera de los tratamientos relacionados con el cumplimiento de lo dispuesto
-en la Ley Orgánica 8/2021, de 4 de junio, deberán asegurar la confidencialidad de los datos personales y el
+en la [Ley Orgánica 8/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md), de 4 de junio, deberán asegurar la confidencialidad de los datos personales y el
 establecimiento de perfiles de seguridad adecuados para garantizar la protección contra el tratamiento no autorizado
 o ilícito y contra la pérdida, destrucción o daño accidental de los datos personales.
 ### Disposición derogatoria única.
@@ -1420,3 +1427,23 @@ ROSA ANA RODRÍGUEZ PÉREZ
 AÑO XLI  Núm. 118
 22 de junio de 2022
 21551
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**L7_2010 Ley de Educacion de Castilla-La Mancha**](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md)
+
+### Fundamentos de Derecho
+- [**L7_2010 Ley de Educacion de Castilla-La Mancha**](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L19_2013 Transparencia y Buen Gobierno**](../../../estatal/01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+- [**L3_2012 Autoridad del Profesorado**](../08_personal_docente/L3_2012_autoridad_profesorado.md)
+

@@ -36,6 +36,7 @@ fundamentos_derecho:
 - norma_id: norm-gal-d150-2022
 - norma_id: norm-gal-d155-2022
 - norma_id: norm-gal-d156-2022
+- norma_id: norm-gal-d324-1996
 ---
 # Orden de 4 de junio de 2026 por la que se aprueba el calendario escolar para el curso 2026/27 en los centros docentes sostenidos con fondos públicos en la Comunidad Autónoma de Galicia
 
@@ -235,7 +236,7 @@ b) El profesorado de los CIFP que desempeñe alguna de las funciones de coordina
 
 1. Quedan derogados los números 1.4 y 3.4 del capítulo I, Proyectos de gestión del centro educativo, y los números 2.1.2, 2.1.6 y la referencia a las veinticinco horas lectivas del número 2.1.9 del epígrafe 2.1, Horario del profesorado, del capítulo V del anexo de la Orden de 22 de julio de 1997 por la que se regulan determinados aspectos de organización y funcionamiento de las escuelas de educación infantil, de los colegios de educación primaria y de los colegios de educación infantil y primaria dependientes de la Consellería de Educación y Ordenación Universitaria.
 
-2. Queda derogado el número 33 del epígrafe I, Régimen de funcionamiento, y los números 68, 79, 83, 84 y 86 del epígrafe Horarios del profesorado de las Instrucciones que regulan la organización y el funcionamiento de los institutos de educación secundaria, aprobadas en la Orden de 1 de agosto de 1997 por la que se dictan instrucciones para el desarrollo del Decreto 324/1996 por el que se aprueba el Reglamento orgánico de los institutos de educación secundaria y se establece su organización y funcionamiento.
+2. Queda derogado el número 33 del epígrafe I, Régimen de funcionamiento, y los números 68, 79, 83, 84 y 86 del epígrafe Horarios del profesorado de las Instrucciones que regulan la organización y el funcionamiento de los institutos de educación secundaria, aprobadas en la Orden de 1 de agosto de 1997 por la que se dictan instrucciones para el desarrollo del [Decreto 324/1996](../02_gestion_y_administracion_centros/D324_1996_reglamento_organico_institutos_educacion_secundaria_galicia.md) por el que se aprueba el Reglamento orgánico de los institutos de educación secundaria y se establece su organización y funcionamiento.
 
 3. Quedan derogados el artículo 34 sobre los aspectos del proyecto educativo de centro; el artículo 95; la referencia a las veinticinco horas del artículo 97; el artículo 98; el artículo 100; el artículo 104; las reducciones horarias semanales del profesorado con responsabilidades directivas, de las jefaturas de departamentos, de coordinación del equipo de normalización lingüística, de la jefatura del equipo de actividades extraescolares y complementarias; del profesorado encargado del servicio de biblioteca y de la representación del profesorado en el consejo escolar del artículo 105 y el artículo 107 del anexo de la Orden de 3 de octubre de 2000 por la que se dictan instrucciones para el desarrollo del Decreto 7/1999 por el que se implantan y regulan los centros públicos integrados de enseñanzas no universitarias.
 
@@ -318,4 +319,5 @@ Santiago de Compostela, 4 de junio de 2026
 - [**D150_2022**](../03_ordenacion_curricular_y_ensenanzas/D150_2022_ordenacion_curriculo_educacion_infantil.md)
 - [**D155_2022**](../03_ordenacion_curricular_y_ensenanzas/D155_2022_ordenacion_curriculo_educacion_primaria.md)
 - [**D156_2022**](../03_ordenacion_curricular_y_ensenanzas/D156_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md)
+- [**D324_1996 Reglamento Organico Institutos Educacion Secundaria Galicia**](../02_gestion_y_administracion_centros/D324_1996_reglamento_organico_institutos_educacion_secundaria_galicia.md)
 

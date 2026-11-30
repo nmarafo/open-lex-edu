@@ -32,25 +32,28 @@ relaciones:
 fundamentos_derecho:
 - norma_id: norm-es-rd-157-2022
 - norma_id: norm-gal-d155-2022
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-gal-d-229-2011
+- norma_id: norm-gal-o8-9-2021
 ---
-
 # Orde do 26 de maio de 2023 pola que se desenvolve o Decreto 155/2022, do 15 de setembro, polo que se establece a ordenación e o currículo da educación primaria na Comunidade Autónoma de Galicia e se regula a avaliación nesa etapa.
 
 ## Preámbulo
 
-La Ley orgánica 2/2006, de 3 de mayo, de educación, modificada por la Ley orgánica 3/2020, de 29 de diciembre, creó una nueva estructura curricular y afectó, entre otros, a varios aspectos de la educación primaria como son los principios y los objetivos, la organización y la evaluación.
+La [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación, modificada por la Ley orgánica 3/2020, de 29 de diciembre, creó una nueva estructura curricular y afectó, entre otros, a varios aspectos de la educación primaria como son los principios y los objetivos, la organización y la evaluación.
 
-El Real decreto 157/2022, de 1 de marzo, por el que se establecen la ordenación y las enseñanzas mínimas de la educación primaria, aprobó a nivel estatal las enseñanzas mínimas para esta etapa educativa, determinando los aspectos básicos del currículo, estableciendo sus objetivos, fines y principios generales y pedagógicos, y encomendando a las administraciones educativas establecer los currículos que serán de aplicación en su ámbito de gestión.
+El [Real decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo, por el que se establecen la ordenación y las enseñanzas mínimas de la educación primaria, aprobó a nivel estatal las enseñanzas mínimas para esta etapa educativa, determinando los aspectos básicos del currículo, estableciendo sus objetivos, fines y principios generales y pedagógicos, y encomendando a las administraciones educativas establecer los currículos que serán de aplicación en su ámbito de gestión.
 
-El Decreto 155/2022, de 15 de septiembre, por el que se establecen la ordenación y el currículo de la educación primaria en la Comunidad Autónoma de Galicia, concretó las intenciones del Sistema educativo gallego para esta etapa, estableciendo su organización, completando las enseñanzas mínimas y facultando a la persona titular de la consellería con competencias en materia de educación para dictar cuantas disposiciones sean precisas en lo relativo al desarrollo del decreto.
+El [Decreto 155/2022](./D155_2022_ordenacion_curriculo_educacion_primaria.md), de 15 de septiembre, por el que se establecen la ordenación y el currículo de la educación primaria en la Comunidad Autónoma de Galicia, concretó las intenciones del Sistema educativo gallego para esta etapa, estableciendo su organización, completando las enseñanzas mínimas y facultando a la persona titular de la consellería con competencias en materia de educación para dictar cuantas disposiciones sean precisas en lo relativo al desarrollo del decreto.
 
 En el contexto de este nuevo marco normativo, esta orden desarrolla y concreta la regulación de aspectos referidos a la organización de esta etapa, el desarrollo del currículo, la evaluación y la información y participación de las madres, los padres y las personas tutoras legales, así como los procedimientos de revisión y reclamación y a los correspondientes modelos de actas, documentos e informes de evaluación.
 
-La presente orden se adecúa a los principios de buena regulación previstos en el artículo 129 de la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas y en el artículo 37 de la Ley 14/2013, de 26 de diciembre, de racionalización del sector público autonómico. Respeto a los principios de necesidad y eficacia, se trata de una norma necesaria para concretar el marco normativo autonómico establecido por el Decreto 155/2022, de 15 de septiembre. Cumpliendo con el principio de proporcionalidad, contiene la regulación imprescindible para alcanzar su objeto, no existiendo ninguna alternativa reguladora menos restrictiva de derechos. Conforme al principio de seguridad jurídica resulta coherente con el ordenamiento jurídico actual. Asimismo, la orden respeta el principio de eficiencia al permitir una gestión más eficiente de los recursos públicos.
+La presente orden se adecúa a los principios de buena regulación previstos en el artículo 129 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas y en el artículo 37 de la Ley 14/2013, de 26 de diciembre, de racionalización del sector público autonómico. Respeto a los principios de necesidad y eficacia, se trata de una norma necesaria para concretar el marco normativo autonómico establecido por el [Decreto 155/2022](./D155_2022_ordenacion_curriculo_educacion_primaria.md), de 15 de septiembre. Cumpliendo con el principio de proporcionalidad, contiene la regulación imprescindible para alcanzar su objeto, no existiendo ninguna alternativa reguladora menos restrictiva de derechos. Conforme al principio de seguridad jurídica resulta coherente con el ordenamiento jurídico actual. Asimismo, la orden respeta el principio de eficiencia al permitir una gestión más eficiente de los recursos públicos.
 
 Cumple también con los principios de transparencia y accesibilidad, que se garantizaron a través de la exposición del proyecto en el Portal de transparencia y gobierno abierto de la Xunta de Galicia, al amparo de lo dispuesto en el artículo 41.5 de la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia, y en la mesa sectorial docente no universitaria.
 
-En consecuencia, como conselleiro de Cultura, Educación, Formación Profesional y Universidades, haciendo uso de las competencias que me confiere el artículo 34.6 de la Ley 1/1983, de 22 de febrero, reguladora de la Xunta y de su Presidencia, y de la habilitación contenida en la disposición final segunda del Decreto 155/2022, de 15 de septiembre, por el que se establecen la ordenación y el currículo de la educación primaria en la Comunidad Autónoma de Galicia,
+En consecuencia, como conselleiro de Cultura, Educación, Formación Profesional y Universidades, haciendo uso de las competencias que me confiere el artículo 34.6 de la Ley 1/1983, de 22 de febrero, reguladora de la Xunta y de su Presidencia, y de la habilitación contenida en la disposición final segunda del [Decreto 155/2022](./D155_2022_ordenacion_curriculo_educacion_primaria.md), de 15 de septiembre, por el que se establecen la ordenación y el currículo de la educación primaria en la Comunidad Autónoma de Galicia,
 
 ACUERDO:
 
@@ -60,7 +63,7 @@ Disposiciones generales
 
 ### Artículo 1. Objeto
 
-Esta orden tiene por objeto desarrollar el Decreto 155/2022, de 15 de septiembre, por el que se establecen la ordenación y el currículo de la educación primaria en la Comunidad Autónoma de Galicia.
+Esta orden tiene por objeto desarrollar el [Decreto 155/2022](./D155_2022_ordenacion_curriculo_educacion_primaria.md), de 15 de septiembre, por el que se establecen la ordenación y el currículo de la educación primaria en la Comunidad Autónoma de Galicia.
 
 Asimismo, regula la evaluación de la etapa educativa de la educación primaria en la Comunidad Autónoma de Galicia.
 
@@ -100,7 +103,7 @@ i) Música y Danza.
 
 3. Las actividades escolares en la etapa de educación primaria se desarrollarán, como mínimo, a lo largo de veinticinco horas semanales, teniendo en cuenta los siguientes aspectos:
 
-a) El número de sesiones lectivas semanales de cada una de estas áreas es el que figura en el anexo III del Decreto 155/2022, de 15 de septiembre. Este horario debe entenderse como el tiempo semanal necesario para el trabajo en cada una de las áreas, sin olvidarse del carácter global e integrador de la etapa.
+a) El número de sesiones lectivas semanales de cada una de estas áreas es el que figura en el anexo III del [Decreto 155/2022](./D155_2022_ordenacion_curriculo_educacion_primaria.md), de 15 de septiembre. Este horario debe entenderse como el tiempo semanal necesario para el trabajo en cada una de las áreas, sin olvidarse del carácter global e integrador de la etapa.
 
 b) La distribución de las áreas en cada jornada y durante la semana se realizará atendiendo exclusivamente a razones pedagógicas y organizativas. En ese sentido, los centros docentes, en el uso de su autonomía, podrán organizar el horario lectivo en cada jornada en sesiones o en medias sesiones que se podrán agrupar con el fin de potenciar estrategias metodológicas para el desarrollo de las competencias o de trabajo interdisciplinario.
 
@@ -164,7 +167,7 @@ Desarrollo del currículo
 
 2. El claustro de profesorado garantizará mediante la concreción curricular la coherencia en la actuación docente.
 
-3. La concreción curricular, que será única para cada centro, incluirá, como mínimo, los aspectos recogidos en el artículo 14 del Decreto 155/2022, de 15 de septiembre.
+3. La concreción curricular, que será única para cada centro, incluirá, como mínimo, los aspectos recogidos en el artículo 14 del [Decreto 155/2022](./D155_2022_ordenacion_curriculo_educacion_primaria.md), de 15 de septiembre.
 
 4. Los centros docentes sostenidos con fondos públicos utilizarán la aplicación informática de programaciones que pone a disposición la consellería con competencias en materia de educación para la elaboración y, en su caso, para la modificación de la concreción curricular. Esta aplicación informática también se utilizará para su supervisión por parte de la Inspección educativa.
 
@@ -178,7 +181,7 @@ Desarrollo del currículo
 
 3. El profesorado, bajo la coordinación de la persona responsable de la coordinación del ciclo, tendrá en cuenta para el diseño y la modificación de las programaciones didácticas los siguientes aspectos:
 
-a) Lo dispuesto en el Decreto 155/2022, de 15 de septiembre, y en la normativa que lo desarrolla.
+a) Lo dispuesto en el [Decreto 155/2022](./D155_2022_ordenacion_curriculo_educacion_primaria.md), de 15 de septiembre, y en la normativa que lo desarrolla.
 
 b) Lo dispuesto en los correspondientes reglamentos orgánicos.
 
@@ -188,7 +191,7 @@ d) Las decisiones y los criterios generales establecidos en la concreción curri
 
 e) La información recogida en el seguimiento de la programación y en la memoria final del curso anterior.
 
-4. La programación didáctica incluirá, como mínimo, los aspectos recogidos en el artículo 15 del Decreto 155/2022, de 15 de septiembre.
+4. La programación didáctica incluirá, como mínimo, los aspectos recogidos en el artículo 15 del [Decreto 155/2022](./D155_2022_ordenacion_curriculo_educacion_primaria.md), de 15 de septiembre.
 
 5. El profesorado realizará el seguimiento de las programaciones didácticas en sus grupos de alumnado reflejando el grado de cumplimiento respeto a lo planificado, la justificación razonada en el caso de producirse alguna desviación y las propuestas de modificación y/o mejora.
 
@@ -204,7 +207,7 @@ Asimismo, se informará de los criterios de promoción establecidos en la concre
 
 1. La metodología didáctica será fundamentalmente comunicativa, inclusiva, activa y participativa, y dirigida al logro de los objetivos y de las competencias clave. En este sentido, se prestará atención al desarrollo de metodologías que permitan integrar los elementos del currículo mediante el diseño de tareas y actividades relacionadas con la resolución de problemas en contextos de la vida real. Asimismo, la acción educativa procurará la integración de las distintas experiencias y aprendizajes del alumnado, tendrá en cuenta sus diferentes ritmos y preferencias de aprendizaje, favorecerá la capacidad de aprender por sí mismo, fomentará el trabajo colaborativo y en equipo, y potenciará el aprendizaje significativo que promueva la autonomía y la reflexión.
 
-A estos efectos, en el diseño de las actividades de cada área o ámbito, el profesorado tendrá que considerar la relación existente entre los objetivos del área y las competencias clave a través de los descriptores operativos del perfil de salida y las líneas de actuación en el proceso de enseñanza y aprendizaje, que se presentan en las orientaciones pedagógicas para cada área en el anexo II del Decreto 155/2022, de 15 de septiembre, y seleccionar aquellos criterios de evaluación del currículo que se ajusten a la finalidad buscada, así como emplearlos para verificar los aprendizajes del alumnado y su nivel de desempeño.
+A estos efectos, en el diseño de las actividades de cada área o ámbito, el profesorado tendrá que considerar la relación existente entre los objetivos del área y las competencias clave a través de los descriptores operativos del perfil de salida y las líneas de actuación en el proceso de enseñanza y aprendizaje, que se presentan en las orientaciones pedagógicas para cada área en el anexo II del [Decreto 155/2022](./D155_2022_ordenacion_curriculo_educacion_primaria.md), de 15 de septiembre, y seleccionar aquellos criterios de evaluación del currículo que se ajusten a la finalidad buscada, así como emplearlos para verificar los aprendizajes del alumnado y su nivel de desempeño.
 
 2. Con el objeto de fomentar la integración de las competencias clave, los centros docentes dedicarán un tiempo del horario lectivo, en los términos recogidos en su concreción curricular, a la realización de proyectos significativos para el alumnado y a la resolución colaborativa de problemas, reforzando la autoestima, la autonomía, la reflexión y la responsabilidad.
 
@@ -218,7 +221,7 @@ Asimismo, para favorecer una adquisición eficaz de las competencias clave, debe
 
 ### Artículo 11. Planes educativos
 
-1. Los centros docentes deberán incluir dentro de su proyecto educativo y funcional un plan de lectura, un plan de biblioteca, un plan digital y un plan de actividades físicas y hábitos saludables, de acuerdo a los artículos 33, 34 y 35 del Decreto 155/2022, de 15 de septiembre.
+1. Los centros docentes deberán incluir dentro de su proyecto educativo y funcional un plan de lectura, un plan de biblioteca, un plan digital y un plan de actividades físicas y hábitos saludables, de acuerdo a los artículos 33, 34 y 35 del [Decreto 155/2022](./D155_2022_ordenacion_curriculo_educacion_primaria.md), de 15 de septiembre.
 
 2. Estos planes serán únicos para cada centro docente y deberán desarrollar aspectos concretos de la etapa de educación primaria, así como de las otras etapas educativas que se ofertan en dicho centro, en su caso.
 
@@ -304,7 +307,7 @@ b) Continua: el profesorado debe ser conocedor del progreso y de las dificultade
 
 c) Formativa: el profesorado debe emplear la información sobre la evolución del aprendizaje del alumnado para reorientar, ajustar y mejorar el proceso de aprendizaje adaptándolo a las características personales de cada alumna y alumno.
 
-3. Los referentes para la valoración del grado de adquisición de las competencias clave y el logro de los objetivos de las áreas y de la etapa en la evaluación de las áreas o de los ámbitos serán los criterios de evaluación que figuran en el anexo II del Decreto 155/2022, de 15 de septiembre.
+3. Los referentes para la valoración del grado de adquisición de las competencias clave y el logro de los objetivos de las áreas y de la etapa en la evaluación de las áreas o de los ámbitos serán los criterios de evaluación que figuran en el anexo II del [Decreto 155/2022](./D155_2022_ordenacion_curriculo_educacion_primaria.md), de 15 de septiembre.
 
 Los referentes en el caso del alumnado con adaptación curricular serán los incluidos en dicha adaptación, sin que esto pueda impedirle la promoción al curso o a la etapa siguiente.
 
@@ -316,7 +319,7 @@ Los referentes en el caso del alumnado con adaptación curricular serán los inc
 
 1. Todas las áreas del currículo deben contribuir en cada uno de los cursos de la etapa al desarrollo por parte del alumnado del adecuado grado de adquisición de las competencias clave.
 
-2. La evaluación del grado de adquisición de las competencias clave en cada uno de los cursos de la etapa debe estar integrada con la evaluación de cada una de las áreas, en la medida en que, de conformidad con el anexo II del Decreto 155/2022, de 15 de septiembre, los criterios de evaluación de cada área están relacionados unívocamente con los objetivos de dicha área, y estos están relacionados con las competencias clave a través de los correspondientes descriptores operativos recogidos en el perfil de salida.
+2. La evaluación del grado de adquisición de las competencias clave en cada uno de los cursos de la etapa debe estar integrada con la evaluación de cada una de las áreas, en la medida en que, de conformidad con el anexo II del [Decreto 155/2022](./D155_2022_ordenacion_curriculo_educacion_primaria.md), de 15 de septiembre, los criterios de evaluación de cada área están relacionados unívocamente con los objetivos de dicha área, y estos están relacionados con las competencias clave a través de los correspondientes descriptores operativos recogidos en el perfil de salida.
 
 3. La selección de los criterios de evaluación y de los contenidos establecidos en la programación didáctica del área para el diseño de las actividades de enseñanza, aprendizaje y evaluación y de los métodos pedagógicos, debe asegurar, en el nivel correspondiente, el desarrollo de las competencias clave, teniendo en cuenta las relaciones curriculares a las que se refiere el número anterior.
 
@@ -344,7 +347,7 @@ En estas sesiones de evaluación, con carácter general, se contará con el ases
 
 ### Artículo 20. Evaluación inicial
 
-1. La evaluación inicial en la etapa de educación primaria se realizará en consonancia con lo establecido en el artículo 12 de la Orden de 8 de septiembre de 2021, por la que se desarrolla el Decreto 229/2011, de 7 de diciembre, por el que se regula la atención a la diversidad del alumnado de los centros docentes de la Comunidad Autónoma de Galicia en los que se imparten las enseñanzas establecidas en la Ley orgánica 2/2006, de 3 de mayo, de educación.
+1. La evaluación inicial en la etapa de educación primaria se realizará en consonancia con lo establecido en el artículo 12 de la [Orden de 8 de septiembre de 2021](../06_atencion_diversidad_y_orientacion/O8_9_2021_desarrollo_decreto_229_2011_atencion_diversidad_alumnado_galicia.md), por la que se desarrolla el [Decreto 229/2011](../06_atencion_diversidad_y_orientacion/D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre, por el que se regula la atención a la diversidad del alumnado de los centros docentes de la Comunidad Autónoma de Galicia en los que se imparten las enseñanzas establecidas en la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación.
 
 2. El equipo docente del grupo realizará una sesión de evaluación inicial para analizar los datos y la información obtenida durante las primeras sesiones lectivas del curso académico, así como otra información relevante de la que se disponga, con la finalidad de adecuar las enseñanzas de cada área o ámbito al alumnado y facilitar la progresión satisfactoria de su proceso de aprendizaje. En esta sesión se adoptarán, de forma coordinada, aquellas medidas de apoyo, refuerzo y recuperación que se consideren oportunas para cada alumna o alumno, así como las relativas al ajuste del desarrollo del currículo.
 
@@ -402,11 +405,11 @@ Sobresaliente: 9 o 10.
 
 4. El alumnado que no alcance la promoción permanecerá un año más en el mismo curso. La permanencia en el mismo curso se considerará una medida de carácter excepcional y se tomará si, tras aplicar las medidas comunes suficientes, adecuadas y personalizadas para atender el desfase curricular o las dificultades de aprendizaje de la alumna o del alumno, el equipo docente considera que la permanencia un año más en el mismo curso es la medida más adecuada para favorecer su desarrollo. En ese caso, el equipo docente elaborará, bajo la coordinación del profesorado tutor, un plan específico de refuerzo para que, durante ese curso, la alumna o el alumno pueda alcanzar el grado de adquisición de las competencias clave correspondientes.
 
-Para la elaboración y el seguimiento de dicho plan específico de refuerzo se seguirá lo establecido en el artículo 50 de la Orden de 8 de septiembre de 2021.
+Para la elaboración y el seguimiento de dicho plan específico de refuerzo se seguirá lo establecido en el artículo 50 de la [Orden de 8 de septiembre de 2021](../06_atencion_diversidad_y_orientacion/O8_9_2021_desarrollo_decreto_229_2011_atencion_diversidad_alumnado_galicia.md).
 
 ### Artículo 25. Evaluación de diagnóstico
 
-En el cuarto curso de educación primaria, todos los centros docentes realizarán una evaluación de diagnóstico de las competencias clave adquiridas por su alumnado, según se disponga. Esta evaluación tendrá carácter informativo, formativo y orientativo para los centros docentes, para el profesorado, para el alumnado y sus familias o personas tutoras legales, y para el conjunto de la comunidad educativa. Esta evaluación, de carácter censal, tendrá como marco de referencia lo establecido de acuerdo con el artículo 144.1 de la Ley orgánica 2/2006, de 3 de mayo.
+En el cuarto curso de educación primaria, todos los centros docentes realizarán una evaluación de diagnóstico de las competencias clave adquiridas por su alumnado, según se disponga. Esta evaluación tendrá carácter informativo, formativo y orientativo para los centros docentes, para el profesorado, para el alumnado y sus familias o personas tutoras legales, y para el conjunto de la comunidad educativa. Esta evaluación, de carácter censal, tendrá como marco de referencia lo establecido de acuerdo con el artículo 144.1 de la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 
 ### Artículo 26. Evaluación del proceso de enseñanza y de la práctica docente
 
@@ -438,11 +441,11 @@ b) El informe final de ciclo regulado en el artículo 22 se ajustará en su cont
 
 c) El informe final de etapa regulado en el artículo 22 se ajustará en su contenido al modelo recogido en el anexo III.
 
-d) El expediente académico regulado en el artículo 28 del Decreto 155/2022, de 15 de septiembre, se ajustará en su contenido al modelo que se establece en el anexo IV.
+d) El expediente académico regulado en el artículo 28 del [Decreto 155/2022](./D155_2022_ordenacion_curriculo_educacion_primaria.md), de 15 de septiembre, se ajustará en su contenido al modelo que se establece en el anexo IV.
 
-e) El historial académico regulado en el artículo 29 del Decreto 155/2022, de 15 de septiembre, se ajustará en su contenido al modelo que se establece en el anexo V.
+e) El historial académico regulado en el artículo 29 del [Decreto 155/2022](./D155_2022_ordenacion_curriculo_educacion_primaria.md), de 15 de septiembre, se ajustará en su contenido al modelo que se establece en el anexo V.
 
-f) El informe personal por traslado regulado en el artículo 31 del Decreto 155/2022, de 15 de septiembre, se ajustará en su contenido al modelo que se establece en el anexo VI.
+f) El informe personal por traslado regulado en el artículo 31 del [Decreto 155/2022](./D155_2022_ordenacion_curriculo_educacion_primaria.md), de 15 de septiembre, se ajustará en su contenido al modelo que se establece en el anexo VI.
 
 2. Los centros sostenidos con fondos públicos que impartan la etapa de educación primaria cubrirán los documentos e informes de evaluación a través de la aplicación de gestión académica de la enseñanza (GADE).
 
@@ -554,11 +557,11 @@ Esta resolución se comunicará de forma inmediata a la dirección del centro pa
 
 Cuando, a la vista de la resolución adoptada por la jefatura territorial, pueda ser necesario modificar alguna de las decisiones previas adoptadas, el equipo docente se reunirá en sesión extraordinaria.
 
-6. De conformidad con el artículo 119.3 de la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas, el ejercicio del derecho a la revisión y reclamación de calificaciones no puede resolverse con una calificación menor de la inicialmente obtenida.
+6. De conformidad con el artículo 119.3 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas, el ejercicio del derecho a la revisión y reclamación de calificaciones no puede resolverse con una calificación menor de la inicialmente obtenida.
 
 ### Disposición adicional primera. Proyecto Competencial y enseñanzas de religión
 
-El alumnado cursará, además de las áreas indicadas en el artículo 3, el área de Proyecto Competencial o las enseñanzas de religión, según la elección de la madre, del padre o de la persona tutora legal, tal y como establece la disposición adicional segunda del Decreto 155/2022, de 15 de septiembre, en cada uno de los cursos de la etapa.
+El alumnado cursará, además de las áreas indicadas en el artículo 3, el área de Proyecto Competencial o las enseñanzas de religión, según la elección de la madre, del padre o de la persona tutora legal, tal y como establece la disposición adicional segunda del [Decreto 155/2022](./D155_2022_ordenacion_curriculo_educacion_primaria.md), de 15 de septiembre, en cada uno de los cursos de la etapa.
 
 ### Disposición adicional segunda. Abreviaturas de la denominación de las áreas en los documentos e informes de evaluación
 
@@ -598,7 +601,7 @@ En todo caso, la forma abreviada de los ámbitos resultantes de agrupar las áre
 
 ### Disposición transitoria única. Aplicabilidad normativa
 
-Las normas a las que se refieren los números 1, 2 y 3 de la disposición derogatoria única serán de aplicación durante el curso académico 2022/23, sin perjuicio de lo dispuesto en el Decreto 155/2022, de 15 de septiembre.
+Las normas a las que se refieren los números 1, 2 y 3 de la disposición derogatoria única serán de aplicación durante el curso académico 2022/23, sin perjuicio de lo dispuesto en el [Decreto 155/2022](./D155_2022_ordenacion_curriculo_educacion_primaria.md), de 15 de septiembre.
 
 ### Disposición derogatoria única. Derogación normativa
 
@@ -637,3 +640,8 @@ Conselleiro de Cultura, Educación, Formación Profesional y Universidades
 ### Fundamentos de Derecho
 - [**RD157_2022 Ensenanzas Minimas de Educacion Primaria**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
 - [**D155_2022**](./D155_2022_ordenacion_curriculo_educacion_primaria.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D229_2011 Atencion a la Diversidad**](../06_atencion_diversidad_y_orientacion/D229_2011_atencion_diversidad_alumnado_centros_docentes.md)
+- [**O8_09_2021 Desarrollo Decreto 229_2011 Atencion a la Diversidad Alumnado Galicia**](../06_atencion_diversidad_y_orientacion/O8_9_2021_desarrollo_decreto_229_2011_atencion_diversidad_alumnado_galicia.md)
+

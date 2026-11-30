@@ -33,8 +33,11 @@ relaciones:
   - norma_id: norm-ext-l-4-2011
 fundamentos_derecho:
 - norma_id: norm-ext-d-128-2021
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-l-40-2015
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-ext-l-4-2011
 ---
-
 # Orden de 3 de enero de 2022 por la que se regula el procedimiento para la admisión del alumnado de Educación Infantil, Educación Primaria, Educación Secundaria Obligatoria y Bachillerato en centros docentes sostenidos con fondos públicos en la Comunidad Autónoma de Extremadura.
 
 ## Preámbulo
@@ -193,7 +196,7 @@ necesidad específica de apoyo educativo derivada de altas capacidades intelectu
 NÚMERO 4
 Viernes, 7 de enero de 2022
 1148
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación, en su redacción dada por la Ley Orgáni­
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en su redacción dada por la Ley Orgáni­
 ca 3/2020, de 29 de diciembre, regula en el título II, capítulo III, la escolarización en centros
 públicos y privados concertados, estableciendo en el artículo 84.1 que las Administraciones
 educativas regularán la admisión de alumnos y alumnas en centros públicos y privados con­
@@ -209,7 +212,7 @@ desarrollo normativo y ejecución en materia de educación en toda su extensión
 grados, modalidades y especialidades. En particular, el régimen de organización y control de
 los centros educativos, del personal docente, de las materias de interés regional, de las acti­
 vidades complementarias y de las becas con fondos propios.
-En el ámbito de la Comunidad Autónoma de Extremadura se ha aprobado el Decreto 128/2021,
+En el ámbito de la Comunidad Autónoma de Extremadura se ha aprobado el [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md),
 de 17 de noviembre, por el que se regula la admisión del alumnado de Educación Infantil,
 Educación Primaria, Educación Secundaria Obligatoria y Bachillerato en centros docentes sos­
 tenidos con fondos públicos en la Comunidad Autónoma de Extremadura, estableciendo el
@@ -228,7 +231,7 @@ tivas relacionadas con el mismo. Se organiza la escolarización del alumnado que
 necesidad específica de apoyo educativo con una distribución adecuada y equilibrada entre los
 centros docentes sostenidos con fondos públicos con el fin de asegurar la calidad educativa
 para todos, la cohesión social y la igualdad de oportunidades. Asimismo, y tras la incorpo­
-ración en el Decreto 128/2021, de 17 de noviembre, de la escolarización del primer ciclo de
+ración en el [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17 de noviembre, de la escolarización del primer ciclo de
 Educación Infantil en las Escuelas Infantiles dependientes de la Consejería competente en
 
 NÚMERO 4
@@ -314,7 +317,7 @@ a la presentación de la solicitud a la que se refiere el artículo 16.4 únicam
 NÚMERO 4
 Viernes, 7 de enero de 2022
 1151
-medios señalados en el artículo 16 de la Ley 39/2015, de 1 de octubre, del Procedimiento
+medios señalados en el artículo 16 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento
 Administrativo Común de las Administraciones Públicas y el Decreto 257/2009, de 18 de
 diciembre, por el que se implanta un Sistema de Registro Único y se regulan las funciones
 administrativas del mismo en el ámbito de la Administración de la Comunidad Autónoma de
@@ -331,7 +334,7 @@ fija la entrada en vigor de la orden el mismo día de su publicación en el Diar
 madura, para favorecer su aplicabilidad inmediata para el próximo proceso de escolarización
 del curso escolar 2022/2023.
 Esta norma se ajusta a los principios de buena regulación en el ejercicio de la potestad regla­
-mentaria recogidos en el artículo 129 de la Ley 39/2015, de 1 de octubre, del Procedimiento
+mentaria recogidos en el artículo 129 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento
 Administrativo Común de las Administraciones Públicas. El principio de necesidad trae su
 causa de la aprobación de la Ley 3/2020, cuya disposición final quinta establece que los pro­
 cedimientos de admisión iniciados con posterioridad a su entrada en vigor deben aplicar las
@@ -363,7 +366,7 @@ de Extremadura.
 2. Quedan excluidas del ámbito de aplicación de la presente orden la Educación Secundaria
 Obligatoria para personas adultas y el Bachillerato para personas adultas.
 ### Artículo 2. Determinación de plazas escolares vacantes.
-1. De acuerdo con el artículo 5 del Decreto 128/2021, de 17 de noviembre, la Secretaría
+1. De acuerdo con el artículo 5 del [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17 de noviembre, la Secretaría
 General de Educación, a propuesta de las Delegaciones Provinciales de Educación, deter­
 minará, para cada curso académico, la oferta de plazas escolares vacantes en los centros
 docentes sostenidos con fondos públicos.
@@ -373,7 +376,7 @@ centros docentes sostenidos con fondos públicos. A tal efecto, siempre que las 
 de escolarización lo permitan, la proporción máxima de dicho alumnado en cada centro
 educativo no podrá superar el veinte por ciento del total escolarizado en las enseñanzas
 reguladas en esta orden.
-3. La Secretaría General de Educación, de acuerdo con el artículo 5.4 del Decreto 128/2021,
+3. La Secretaría General de Educación, de acuerdo con el artículo 5.4 del [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md),
 de 17 de noviembre, podrá autorizar, a propuesta de la correspondiente Delegación Pro­
 vincial de Educación, previo informe de la comisión de escolarización, un incremento de
 hasta un diez por ciento del número máximo de plazas escolares por grupo en los centros
@@ -394,7 +397,7 @@ cación, para cada curso escolar, las zonas de escolarización y las zonas limí
 para cada etapa educativa que se imparta en los centros sostenidos con fondos públicos
 ubicados en aquellas localidades donde exista más de uno o excepcionalmente en zonas
 que excedan el ámbito territorial de la provincia en los términos establecidos en el artículo
-5.2 del Decreto 128/2021, de 17 de noviembre.
+5.2 del [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17 de noviembre.
 2. En un mismo municipio o ámbito territorial, cada zona de escolarización será común para
 todos los centros sostenidos con fondos públicos que estén ubicados dentro de los límites
 de la misma.
@@ -420,7 +423,7 @@ procedimientos de admisión.
 educación dará publicidad de las mismas en su página web, en su Portal de Escolarización
 y en las Delegaciones Provinciales de Educación antes de la apertura del plazo de admisión
 de solicitudes de cada uno de los procedimientos. De conformidad con el artículo 3.4 c) del
-Decreto 128/2021, de 17 de noviembre, cada centro docente publicará su zona de escola­
+[Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17 de noviembre, cada centro docente publicará su zona de escola­
 rización y zonas limítrofes para cada enseñanza.
 
 NÚMERO 4
@@ -445,7 +448,7 @@ establecido en el artículo 16 de esta orden.
 3. A los efectos de admisión del alumnado no podrán establecerse adscripciones del primer al
 segundo ciclo de Educación Infantil. Para acceder al segundo ciclo de Educación Infantil en
 centros docentes sostenidos con fondos públicos se deberá participar en el procedimiento
-de admisión establecido en el Decreto 128/2021, de 17 de noviembre con la excepción
+de admisión establecido en el [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17 de noviembre con la excepción
 contemplada en su artículo 2.8.
 4. La Secretaría General de Educación, una vez recibidas todas las propuestas de adscrip­
 ción remitidas por las Delegaciones Provinciales de Educación, podrá aprobarlas mediante
@@ -454,7 +457,7 @@ procedimientos.
 5. Una vez aprobadas, la Consejería competente en materia de educación dará publicidad de
 las mismas en su página web, en su Portal de Escolarización y en las Delegaciones Provin­
 ciales de Educación antes de la apertura del plazo de admisión de solicitudes de cada uno
-de los procedimientos. De conformidad con el artículo 3.4 d) del Decreto 128/2021, de 17
+de los procedimientos. De conformidad con el artículo 3.4 d) del [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17
 de noviembre, cada centro docente publicará su zona de escolarización y zonas limítrofes
 para cada enseñanza.
 ### Artículo 5. Oficinas de escolarización.
@@ -474,7 +477,7 @@ nes ejerzan la guarda y/o acogimiento del menor.
 1. Previamente, y durante todo el proceso de escolarización, todos los centros docentes
 sostenidos con fondos públicos facilitarán a los padres, madres, tutores legales o quienes
 ejerzan la guarda y/o acogimiento del menor, o al alumnado si es mayor de edad, la infor­
-mación a la que se refiere el artículo 3 del Decreto 128/2021, de 17 de noviembre. Asimis­
+mación a la que se refiere el artículo 3 del [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17 de noviembre. Asimis­
 mo, expondrán en su tablón de anuncios y en todos los sistemas de información pública de
 que dispongan, al menos la siguiente información:
 
@@ -525,10 +528,10 @@ contenido de sus respectivos proyectos educativos a los padres, madres, tutores 
 quienes ejerzan la guarda y/o acogimiento del menor solicitante y, en su caso, a la persona
 solicitante, si fuese mayor de edad.
 3. Los titulares de los centros privados concertados que hayan definido su carácter propio, de
-conformidad con el artículo 115 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación,
+conformidad con el artículo 115 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación,
 informarán del mismo en los términos establecidos en el apartado precedente.
 ### Artículo 7. Comisiones de escolarización.
-1. De acuerdo con el artículo 13 del Decreto 128/2021, de 17 de noviembre, se crearán co­
+1. De acuerdo con el artículo 13 del [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17 de noviembre, se crearán co­
 misiones de escolarización cuyo ámbito de actuación podrá ser local, del distrito educativo
 o provincial. Estas comisiones se constituirán con anterioridad al inicio del plazo que se
 determine para la presentación de solicitudes de admisión y en la fecha que establezca la
@@ -573,13 +576,13 @@ ción del profesorado. No obstante, podrán asistir como observadores un represe
 de cada una de las organizaciones sindicales en el ámbito educativo.
 3. Asumirá la Secretaría con voz, pero sin voto, una funcionaria o un funcionario de la Conse­
 jería competente en materia de educación que designará la Presidencia.
-4. Conforme a lo dispuesto en el artículo 86 de la Ley Orgánica 2/2006, de 3 de mayo, de
+4. Conforme a lo dispuesto en el artículo 86 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de
 Educación, en su redacción dada por la Ley Orgánica 3/2020, de 29 de diciembre, en la
 composición de las comisiones escolarización se establecerá una representación equilibra­
 da entre mujeres y hombres.
 5. A las comisiones de escolarización les será de aplicación el régimen de funcionamiento de
 los órganos colegiados establecido en los artículos 15 al 19, así como los artículos 23 y 24
-de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.
+de la [Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md), de 1 de octubre, de Régimen Jurídico del Sector Público.
 6. Las comisiones de escolarización deberán tener una sede abierta en horario de atención al
 público en los términos que se determinen mediante resolución de la Secretaría General de
 Educación que convoque el procedimiento anual de admisión.
@@ -621,7 +624,7 @@ clo de Educación Infantil se reservará una plaza por cada unidad escolar, para
 enseñanzas y/o etapas reguladas en esta orden se reservarán dos plazas por cada uni­
 dad escolar con que cuenten los centros educativos sostenidos con fondos públicos con el
 objetivo de propiciar la distribución equilibrada de este alumnado entre todos los centros
-educativos, tal como recoge el apartado 4 del artículo 24 de la Ley 4/2011, de 7 de marzo,
+educativos, tal como recoge el apartado 4 del artículo 24 de la [Ley 4/2011](../01_marco_normativo_general_y_organico/L4_2011_educacion_extremadura.md), de 7 de marzo,
 de Educación de Extremadura.
 3. La persona solicitante que desee optar a estas plazas reservadas deberá presentar el mo­
 delo normalizado de solicitud en los términos descritos en el artículo 16 de esta orden,
@@ -1165,7 +1168,7 @@ fuese mayor de edad deberán señalar expresamente los criterios de admisión qu
 le sean aplicados para su baremación y marcar, si procede, que se acogen a una de las
 reservas de plaza previstas en esta orden. Asimismo, deberá adjuntar la documentación
 acreditativa de los criterios de admisión para cada uno de los centros solicitados conforme
-a lo establecido en el artículo 7.4 del Decreto 128/2021, de 17 de noviembre así como
+a lo establecido en el artículo 7.4 del [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17 de noviembre así como
 copia del libro de familia que incluirá todas las páginas escritas, pudiendo sustituirse las
 páginas no escritas por una diligencia en la última página escrita en la que el funcionario
 o la funcionaria que la autentique deje constancia de qué páginas están en blanco o docu­
@@ -1176,7 +1179,7 @@ con los que figuren en su documento nacional de identidad, libro de familia o do
 equivalente. La solicitud presentada quedará vinculada por los datos que se hayan hecho
 constar en la misma.
 La acreditación de la identidad de la persona solicitante será recabada de oficio por la
-Administración acorde a lo establecido en el artículo 7.4 del Decreto 128/2021, de 17 de
+Administración acorde a lo establecido en el artículo 7.4 del [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17 de
 noviembre, salvo que las personas interesadas manifiesten su oposición, en cuyo caso se
 deberá aportar documento oficial en el que figuren nombre, apellidos, número del DNI y
 fecha de nacimiento.
@@ -1209,7 +1212,7 @@ en el centro de origen en el que la persona solicitante esté matriculada. En am
 cedimientos, el centro correspondiente dejará constancia de la fecha y hora de entrada
 de la solicitud.
 Asimismo, podrá presentarse mediante cualquiera de los medios previstos en el artículo 16
-de la Ley 39/2015, de 1 de octubre y en el Decreto 257/2009, de 18 de diciembre, por el
+de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre y en el Decreto 257/2009, de 18 de diciembre, por el
 que se implanta un Sistema de Registro Único y se regulan las funciones administrativas
 del mismo en el ámbito de la Administración de la Comunidad Autónoma de Extremadura
 además, podrá presentarse ante la comisión de escolarización correspondiente y dentro del
@@ -1279,7 +1282,7 @@ efectos el último día del mes en el que se haya presentado dicha solicitud.
 Escuelas Infantiles dependientes de la consejería competente en materia de educación, se
 reservará el 5% del total de las plazas con que cuenten los centros educativos.
 2. Aquellas familias que se encuentren en alguno de los casos recogidos en el artículo 9 del
-Decreto 128/2021, de 17 de noviembre y deseen solicitar una plaza por la vía de urgencia
+[Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17 de noviembre y deseen solicitar una plaza por la vía de urgencia
 social para el primer ciclo de Educación Infantil en las Escuelas Infantiles dependientes de
 la Consejería competente en materia de educación deberán presentar una única solicitud
 durante la vigencia del curso escolar y según lo establecido en el apartado 4 letra b) del
@@ -1295,7 +1298,7 @@ diente y a la vista de los informes y de la documentación justificativa de dich
 ### Artículo 19. Alumnado que curse simultáneamente enseñanzas de Educación Se­
 cundaria Obligatoria o Bachillerato y enseñanzas regladas de música o danza o de
 programas deportivos de alto rendimiento.
-1. Según lo dispuesto en la disposición adicional tercera del Decreto 128/2021, de 17 de no­
+1. Según lo dispuesto en la disposición adicional tercera del [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17 de no­
 viembre, la Consejería competente en materia de educación podrá determinar cada año en
 qué centros y el número de plazas de educación secundaria y bachillerato que se reserva
 para el alumnado que curse enseñanzas artísticas profesionales y/o programas deportivos
@@ -1336,7 +1339,7 @@ tutores legales o quienes ejerzan la guarda y/o acogimiento del menor, una disca
 sobrevenida de cualquiera de los miembros de la familia o un cambio de residencia deriva­
 do de actos de violencia de género.
 Dichas solicitudes recibidas no se baremarán y serán ordenadas acorde a lo establecido en
-el artículo 17.2 del Decreto 128/2021, de 17 de noviembre y atendiendo a la fecha y hora
+el artículo 17.2 del [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17 de noviembre y atendiendo a la fecha y hora
 de presentación de las mismas.
 No se atenderá una solicitud fuera del plazo de presentación del procedimiento de admisión
 correspondiente si el solicitante ya hubiera presentado otra dentro del plazo para el mismo
@@ -1386,7 +1389,7 @@ Viernes, 7 de enero de 2022
 ### Artículo 22. Acreditación de la existencia de hermanos o hermanas de la persona
 solicitante con matrícula en el centro.
 1. Para la acreditación de la existencia de hermanos o hermanas en los términos recogidos
-en el artículo 10 del Decreto 128/2021, de 17 de noviembre, se comprobará de oficio por
+en el artículo 10 del [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17 de noviembre, se comprobará de oficio por
 la Administración educativa cuando la persona solicitante lo autorice en el espacio habili­
 tado en el modelo normalizado de solicitud. En caso de ejercer su derecho de oposición o
 cuando no se pueda obtener la información de oficio, se deberá aportar copia del libro de
@@ -1397,7 +1400,7 @@ la tutela, guarda y/o acogimiento del menor y en el que conste dicha relación, 
 certificado del centro educativo donde conste matriculados dichos hermanos o hermanas.
 2. Este criterio de admisión se valorará de manera independiente para cada centro consignado
 en el modelo normalizado de solicitud.
-3. Conforme a lo dispuesto en el artículo 84.2 de la Ley Orgánica 2/2006, de 3 de mayo, de
+3. Conforme a lo dispuesto en el artículo 84.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de
 Educación, en su redacción dada por la Ley Orgánica 3/2020, de 29 de diciembre, la pun­
 tuación obtenida por este criterio no podrá suponer más del 30% del total de la puntuación
 máxima.
@@ -1405,7 +1408,7 @@ máxima.
 quienes ejerzan la guarda y/o acogimiento del menor que trabajen en el centro.
 1. Para la acreditación de la existencia de padres, madres, tutores legales o quienes ejerzan
 la guarda y/o acogimiento del menor que trabajen en el centro, recogidos en el artículo 10
-del Decreto 128/2021, de 17 de noviembre, se comprobará de oficio por la Administración
+del [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17 de noviembre, se comprobará de oficio por la Administración
 educativa cuando la persona solicitante lo autorice en el espacio habilitado en el modelo
 normalizado de solicitud. En caso de ejercer su derecho de oposición o cuando no se pue­
 da obtener la información de oficio, deberá aportar certificación del centro educativo que
@@ -1434,14 +1437,14 @@ padres, madres, tutores legales o quienes ejerzan la guarda y/o acogimiento del
 menor.
 1. Para la valoración de este criterio de admisión, la persona solicitante deberá optar por la
 proximidad domiciliaria del domicilio familiar en el modelo normalizado de solicitud.
-2. Para la acreditación de este criterio recogido en el artículo 10 del Decreto 128/2021, de 17
+2. Para la acreditación de este criterio recogido en el artículo 10 del [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17
 de noviembre se comprobará de oficio por la Administración educativa cuando la persona
 solicitante lo autorice en el espacio habilitado en el modelo normalizado de solicitud. En
 caso de ejercer su derecho de oposición o cuando no se pueda obtener la información de
 oficio, deberá aportar copia del certificado de empadronamiento expedido por el Ayunta­
 miento que corresponda en un plazo máximo de un mes anterior a la fecha de finalización
 del plazo de presentación de solicitudes. Asimismo, deberá acreditar aquellos supuestos
-recogidos en el primer párrafo del artículo 10.5 del Decreto 128/2021, de 17 de noviembre.
+recogidos en el primer párrafo del artículo 10.5 del [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17 de noviembre.
 3. En los casos de menores cuya medida de protección a la infancia sea el acogimiento resi­
 dencial, el domicilio del centro de protección en el que resida tendrá la consideración de
 domicilio familiar, para lo cual deberá presentar certificación del centro de acogida.
@@ -1452,7 +1455,7 @@ padres, madres, tutores legales o quienes ejerzan la guarda y/o acogimiento del
 menor.
 1. Para la valoración de este criterio de admisión, la persona solicitante deberá optar por la
 proximidad domiciliaria del domicilio del lugar de trabajo.
-2. Para la acreditación de este criterio recogido en el artículo 10 del Decreto 128/2021, de 17
+2. Para la acreditación de este criterio recogido en el artículo 10 del [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17
 de noviembre, se deberá aportar certificación expedida al efecto por la empresa o estable­
 
 NÚMERO 4
@@ -1483,14 +1486,14 @@ y las disposiciones que las desarrollan.
 la unidad familiar de oficio, será necesaria la autorización expresa a la Administración
 educativa para que recabe de la Agencia Estatal de Administración Tributaria la información
 de carácter tributario de todas las personas que componían la unidad familiar en las
-fechas a que se refiere en el artículo 10.6 del Decreto 128/2021, de 17 de noviembre, así
+fechas a que se refiere en el artículo 10.6 del [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17 de noviembre, así
 como declarar responsablemente en la solicitud de admisión que cumple sus obligaciones
 tributarias.
 En caso de no autorizarlo o cuando no se pueda obtener la información de oficio, se deberá
 aportar certificación expedida por la Agencia Estatal de la Administración Tributaria o copia
 de la declaración del Impuesto sobre la Renta de las Personas Físicas de cada uno de los
 miembros de la unidad familiar correspondientes al ejercicio fiscal acorde a lo regulado en
-el artículo 10.6 del Decreto 128/2021, de 17 de noviembre.
+el artículo 10.6 del [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17 de noviembre.
 En el supuesto de que la Agencia Estatal de Administración Tributaria no disponga de la
 
 NÚMERO 4
@@ -1508,12 +1511,12 @@ de la unidad.
 establecido en la normativa tributaria y la renta per cápita de la unidad familiar que se
 considerará será la suma de la base imponible general y la base imponible del ahorro de la
 declaración o declaraciones del Impuesto sobre la Renta de las Personas Físicas del ejer­
-cicio fiscal al que se refiere el artículo 10.6 del Decreto 128/2021, de 17 de noviembre.
+cicio fiscal al que se refiere el artículo 10.6 del [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17 de noviembre.
 5. En el caso de que no exista obligación de presentar declaración por el Impuesto sobre la
 Renta de las Personas Físicas, la renta de la unidad familiar que se considerará será la que
 se obtenga por agregación de las rentas de cada uno de los miembros de la misma que
 obtengan ingresos de cualquier naturaleza en el ejercicio fiscal correspondiente.
-6. Según el artículo 10.6 del Decreto 128/2021, de 17 de noviembre, la renta per cápita anual
+6. Según el artículo 10.6 del [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17 de noviembre, la renta per cápita anual
 de la unidad familiar se obtendrá dividiendo la renta anual de la unidad familiar entre el
 número de miembros que la componen.
 ### Artículo 27. Acreditación de la condición de acogimiento familiar del alumno o de la
@@ -1523,7 +1526,7 @@ deberá aportar copia de la sentencia o resolución judicial o administrativa qu
 ### Artículo 28. Acreditación de la condición reconocida de discapacidad del alumno o
 de la alumna o de alguno de sus padres, madres, tutores legales o quienes ejerzan
 la guarda y/o acogimiento del menor, o hermanos o hermanas.
-1. Para la acreditación de este criterio recogido en el artículo 10 del Decreto 128/2021, de 17
+1. Para la acreditación de este criterio recogido en el artículo 10 del [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17
 de noviembre se comprobará de oficio por la Administración educativa cuando la persona
 solicitante lo autorice en el espacio habilitado en el modelo normalizado de solicitud. En
 caso de ejercer su derecho de oposición o cuando no se pueda obtener la información de
@@ -1540,14 +1543,14 @@ los nombres, apellidos y NIF, NIE o pasaporte de las personas con discapacidad q
 de considerarse, el grado de discapacidad en vigor y la relación familiar con la persona
 solicitante.
 ### Artículo 29. Acreditación de la pertenencia a familia numerosa legalmente reconocida.
-Para la acreditación de este criterio recogido en el artículo 10 del Decreto 128/2021, de 17 de
+Para la acreditación de este criterio recogido en el artículo 10 del [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17 de
 noviembre se comprobará de oficio por la Administración educativa cuando la persona solici­
 tante lo autorice en el espacio habilitado en el modelo normalizado de solicitud. En caso de
 ejercer su derecho de oposición o cuando no se pueda obtener la información de oficio, para
 su acreditación se deberá aportar copia del título de familia numerosa o de la certificación
 de esta circunstancia o de la tarjeta acreditativa de tal condición, que deberá estar en vigor.
 ### Artículo 30. Acreditación de nacimiento de parto múltiple.
-Para la acreditación de este criterio recogido en el artículo 10 del Decreto 128/2021, de 17 de
+Para la acreditación de este criterio recogido en el artículo 10 del [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17 de
 noviembre, se deberá aportar:
 
 a) Para el caso de nacimientos múltiples la copia del libro de familia que incluirá todas las
@@ -1560,7 +1563,7 @@ quier documento oficial acreditativo de la misma.
 b) Para el caso de adopción múltiple o guarda con fines de adopción múltiple la resolución,
 judicial o administrativa, por la que se acuerda la adopción o la guarda respectivamente.
 ### Artículo 31. Acreditación de condición de familia monoparental.
-Para la acreditación de este criterio recogido en el artículo 10 del Decreto 128/2021, de 17 de
+Para la acreditación de este criterio recogido en el artículo 10 del [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17 de
 noviembre, se deberá aportar en todos los casos una copia del Libro de Familia que incluirá
 todas las páginas escritas, pudiendo sustituirse las páginas no escritas por una diligencia en
 la última página escrita en la que el funcionario o la funcionaria que la autentique deje cons­
@@ -1591,7 +1594,7 @@ dependencia o gran invalidez: certificado expedido por el Instituto Nacional de 
 ridad Social.
 ### Artículo 32. Acreditación de situación de víctima de violencia de género.
 Para la acreditación de este criterio por parte de algún miembro de la unidad familiar recogido
-en el artículo 10 del Decreto 128/2021, de 17 de noviembre, se acreditará mediante una sen­
+en el artículo 10 del [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17 de noviembre, se acreditará mediante una sen­
 tencia condenatoria por un delito de violencia de género, una orden de protección o cualquier
 otra resolución judicial que acuerde una medida cautelar a favor de la víctima, o bien por el
 informe del Ministerio Fiscal que indique la existencia de indicios de que la demandante es
@@ -1600,11 +1603,11 @@ género mediante informe de los servicios sociales, de los servicios especializa
 servicios de acogida destinados a víctimas de violencia de género de la Administración Pública
 competente.
 ### Artículo 33. Acreditación de situación de víctima de violencia de terrorismo.
-Para la acreditación de este criterio recogido en el artículo 10 del Decreto 128/2021, de 17 de
+Para la acreditación de este criterio recogido en el artículo 10 del [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17 de
 noviembre, se deberá aportar copia de la resolución administrativa por la que se reconoce la
 condición de víctima del terrorismo expedida por el Ministerio del Interior.
 ### Artículo 34. Acreditación del expediente académico.
-1. Para la acreditación de este criterio recogido en el artículo 10 del Decreto 128/2021, de 17
+1. Para la acreditación de este criterio recogido en el artículo 10 del [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17
 de noviembre se tendrá en cuenta la nota media del tercer curso de la Educación Secunda­
 ria Obligatoria o estudios equivalentes para la persona solicitante de enseñanzas de prime­
 ro de Bachillerato o la nota media del cuarto curso de la Educación Secundaria Obligatoria
@@ -1654,7 +1657,7 @@ saria para ocupar una plaza vacante, el recién nacido quedará en la lista de e
 NÚMERO 4
 Viernes, 7 de enero de 2022
 1184
-4. Según lo establecido en el artículo 11.3 del Decreto 128/2021, de 17 de noviembre, en el
+4. Según lo establecido en el artículo 11.3 del [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17 de noviembre, en el
 caso de que personas nacidas de parto múltiple solicitantes de plaza para el mismo centro
 y curso obtuvieran distinta puntuación total por aplicación del baremo de los criterios de
 admisión, se le asignará la mayor puntuación total al resto de las solicitudes.
@@ -1819,7 +1822,7 @@ facilitará a cada centro la relación de centros solicitados como subsidiarios 
 de los alumnos o alumnas que lo han solicitado como prioritario incluyendo, en su caso, la
 puntuación otorgada.
 Asimismo, en dicha lista provisional de puntuaciones y según lo establecido en el artícu­
-lo 15.4 del Decreto 128/2021, de 17 de noviembre, se publicará para el primer ciclo de
+lo 15.4 del [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17 de noviembre, se publicará para el primer ciclo de
 Educación Infantil en las Escuelas Infantiles dependientes de la Consejería competente en
 materia de educación la cuota mensual del precio público a satisfacer.
 2. En los tres días hábiles posteriores a dicha publicación, las personas solicitantes podrán
@@ -1866,11 +1869,11 @@ las listas de espera de las posiciones anteriores al centro adjudicado.
 3. Dichas listas estarán ordenadas para cada centro educativo solicitado y cada curso por la
 puntuación total obtenida tras la aplicación de cada uno de los criterios de admisión, las
 situaciones de empate se resolverán aplicando ordenadamente los criterios de desempate
-según el artículo 12 del Decreto 128/2021, de 17 de noviembre, además en estas listas se
+según el artículo 12 del [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17 de noviembre, además en estas listas se
 publicará la puntuación obtenida por el alumnado en cada uno de los centros solicitados y
 de cada uno de los criterios de admisión en los términos recogidos el apartado 2 del artículo
 35 de esta orden.
-Asimismo, en dichas listas y según lo establecido en el artículo 15.4 del Decreto 128/2021,
+Asimismo, en dichas listas y según lo establecido en el artículo 15.4 del [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md),
 de 17 de noviembre se publicará para el primer ciclo de Educación Infantil en las Escuelas
 Infantiles dependientes de la Consejería competente en materia de educación la cuota
 mensual del precio público a satisfacer.
@@ -1906,7 +1909,7 @@ ofertadas disponibles en los centros más próximos al domicilio familiar o del 
 de trabajo. En su defecto, se le asignará plaza en un centro de las zonas limítrofes.
 5. Cuando la persona solicitante sea adjudicataria de una plaza escolar, deberá formalizar la
 matrícula acorde a lo establecido en el artículo 45 de esta orden.
-6. De conformidad con el artículo 19 del Decreto 128/2021, de 17 de noviembre, contra los
+6. De conformidad con el artículo 19 del [Decreto 128/2021](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 17 de noviembre, contra los
 acuerdos y decisiones sobre admisión del alumnado, así como los de las comisiones de
 escolarización, podrá interponerse recurso de alzada ante la persona titular de la corres­
 pondiente Delegación Provincial de Educación, cuya resolución pondrá fin a la vía adminis­
@@ -1993,7 +1996,7 @@ cas y académicas a las que se refieren los artículos 22 a 34 de esta orden se 
 mediante una declaración responsable según modelo normalizado que se establezca en la
 resolución por la que se convoque el proceso de admisión de este alumnado.
 2. La presentación de la solicitud a la que se refiere el artículo 16.4 de esta orden se realizará
-únicamente por cualquiera de los medios previstos en el artículo 16 de la Ley 39/2015, de
+únicamente por cualquiera de los medios previstos en el artículo 16 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de
 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas y
 el Decreto 257/2009, de 18 de diciembre, por el que se implanta un Sistema de Registro
 Único y se regulan las funciones administrativas del mismo en el ámbito de la Administra­
@@ -2049,3 +2052,8 @@ MARÍA ESTHER GUTIÉRREZ MORAN
 
 ### Fundamentos de Derecho
 - [**D128_2021 Admision del Alumnado**](./D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L4_2011 Ley de Educacion de Extremadura**](../01_marco_normativo_general_y_organico/L4_2011_educacion_extremadura.md)
+

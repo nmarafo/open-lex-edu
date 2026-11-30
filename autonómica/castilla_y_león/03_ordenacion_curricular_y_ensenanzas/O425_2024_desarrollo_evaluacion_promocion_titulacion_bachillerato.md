@@ -31,8 +31,9 @@ relaciones:
 fundamentos_derecho:
 - norma_id: norm-es-rd-243-2022
 - norma_id: norm-cyl-d40-2022
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-cyl-d-14-2022
 ---
-
 # Orden EDU/425/2024, de 9 de mayo, por la que se desarrolla la evaluación, la promoción y la titulación en el Bachillerato en la Comunidad de Castilla y León.
 
 ## Preámbulo
@@ -46,14 +47,14 @@ A. DISPOSICIONES GENERALES
 CONSEJERÍA DE EDUCACIÓN
 ORDEN EDU/425/2024, de 9 de mayo, por la que se desarrolla la evaluación, la
 promoción y la titulación en el Bachillerato en la Comunidad de Castilla y León.
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación, tras su modificación por la Ley
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, tras su modificación por la Ley
 Orgánica 3/2020, de 29 de diciembre, introduce importantes cambios en la evaluación
 y en la titulación, dedicando los artículos 36 y 37 a su regulación en bachillerato,
 respectivamente.
-El Real Decreto 243/2022, de 5 de abril, por el que se establecen la ordenación y las
+El [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril, por el que se establecen la ordenación y las
 enseñanzas mínimas del Bachillerato, regula, en sus artículos 20, 21 y 22 la evaluación,
 la promoción y la titulación, respectivamente.
-Por su parte, el Decreto 40/2022, de 29 de septiembre, por el que se establece la
+Por su parte, el [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre, por el que se establece la
 ordenación y el currículo del bachillerato en la Comunidad de Castilla y León, dedica
 el Capítulo IV a la evaluación, promoción y titulación en esta etapa, siendo preciso su
 desarrollo.
@@ -74,7 +75,7 @@ se ha recabado dictamen del Consejo Escolar de Castilla y León de conformidad c
 ### artículo 8.1.a) de la Ley 3/1999, de 17 de marzo, del Consejo Escolar de Castilla y León.
 En su virtud, en ejercicio de las facultades conferidas por la Ley 3/2001, de 3 de julio,
 del Gobierno y de la Administración de la Comunidad de Castilla y León, y de conformidad
-con lo establecido en el Decreto 14/2022, de 5 de mayo, por el que establece la estructura
+con lo establecido en el [Decreto 14/2022](../01_marco_normativo_general_y_organico/D14_2022_estructura_organica_consejeria_educacion.md), de 5 de mayo, por el que establece la estructura
 orgánica de la Consejería de Educación,
 CV: BOCYL-D-17052024-4
 
@@ -98,7 +99,7 @@ parte del quehacer diario del aula.
 La evaluación tiene como objetivos la mejora del aprendizaje de todos y cada uno
 de los alumnos, la mejora de los procesos de enseñanza y, en última instancia, la mejora
 del sistema educativo.
-2. De conformidad con el artículo 31.1 del Decreto 40/2022, de 29 de septiembre,
+2. De conformidad con el artículo 31.1 del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre,
 por el que se establece la ordenación y el currículo del bachillerato en la Comunidad
 de Castilla y León, la evaluación en esta etapa será continua, diferenciada, criterial y
 orientadora.
@@ -127,7 +128,7 @@ Núm. 95
 Pág. 161
 Viernes, 17 de mayo de 2024
 ### Artículo 3. Elementos de la evaluación de los aprendizajes del alumnado.
-1. De conformidad con el artículo 31.2 del Decreto 40/2022, de 29 de septiembre, en
+1. De conformidad con el artículo 31.2 del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre, en
 esta etapa la evaluación de los aprendizajes del alumnado tendrá como referente último
 la consecución de los objetivos establecidos para la etapa y el grado de adquisición de
 las competencias previstas en los descriptores operativos.
@@ -246,12 +247,12 @@ que se establezca a estos efectos en la propuesta curricular.
 correspondan se extenderán en los documentos oficiales de evaluación.
 ### Artículo 8. Promoción y permanencia del alumnado.
 1. En lo referente a la promoción del alumnado en el bachillerato se atenderá a lo
-regulado en el artículo 32 del Decreto 40/2022, de 29 de septiembre.
+regulado en el artículo 32 del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre.
 2. Los centros educativos incorporarán a la propuesta curricular los criterios y el
 procedimiento a seguir para determinar la promoción del alumnado.
 ### Artículo 9. Obtención del título de Bachiller.
 1. En lo referente a la obtención del título de Bachiller se aplicará lo establecido en
-el artículo 33 del Decreto 40/2022, de 29 de septiembre.
+el artículo 33 del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre.
 2. Para obtener el título de Bachiller será necesaria la evaluación positiva en todas
 las materias de los dos cursos de bachillerato.
 CV: BOCYL-D-17052024-4
@@ -260,7 +261,7 @@ Boletín Oficial de Castilla y León
 Núm. 95
 Pág. 164
 Viernes, 17 de mayo de 2024
-3. De conformidad con el artículo 22.3 del Real Decreto 243/2022, de 5 de abril,
+3. De conformidad con el artículo 22.3 del [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril,
 excepcionalmente, el equipo docente podrá decidir la obtención del título de Bachiller por
 un alumno que haya superado todas las materias salvo una, siempre que se cumplan
 además todas las condiciones siguientes:
@@ -396,7 +397,7 @@ la jefatura del departamento. De todo ello se dejará constancia en el libro de 
 departamento de coordinación didáctica.
 Para la elaboración del informe, el profesorado del departamento de coordinación
 didáctica, teniendo en cuenta lo establecido en la respectiva programación didáctica en
-relación con los apartados 2 al 7 del artículo 31 del Decreto 40/2022, de 29 de septiembre,
+relación con los apartados 2 al 7 del artículo 31 del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre,
 prestará especial consideración a:
 a)	La correcta aplicación de los criterios de evaluación sobre los que se ha llevado
 a cabo la evaluación del proceso de aprendizaje del alumno.
@@ -426,7 +427,7 @@ la jefatura de estudios dará traslado de la misma a quien ejerza la tutoría de
 del alumno y procederá a convocar una sesión extraordinaria de evaluación en la
 que el equipo docente revisará las actuaciones seguidas para la toma de la decisión,
 teniendo en cuenta lo establecido en la propuesta curricular en relación con el artículo
-31.8 y el artículo 33 del Decreto 40/2022, de 29 de septiembre, y prestando especial
+31.8 y el artículo 33 del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre, y prestando especial
 consideración a:
 a)	La correcta valoración y calificación de los criterios de evaluación vinculados con
 las competencias clave con calificación negativa.
@@ -491,7 +492,7 @@ edad, a los padres, madres o personas que ejerzan la tutela legal del alumnado y
 ejerza la dirección del centro.
 7. El área de inspección educativa de la dirección provincial de educación analizará
 el expediente y las alegaciones que en él se contengan y emitirá su informe en función de
-lo determinado en los artículos 31 y 32 o 31 y 33, según proceda, del Decreto 40/2022, de
+lo determinado en los artículos 31 y 32 o 31 y 33, según proceda, del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de
 29 de septiembre, y el cumplimiento por parte del centro de lo establecido en la presente
 Orden.
 8. En el caso de que la reclamación sea estimada se insertarán las diligencias
@@ -522,7 +523,7 @@ alumnado podrán interponer recurso de alzada en los mismos términos que los in
 en el artículo 14.9.
 ### Artículo 16. Documentos e informes de evaluación en la etapa.
 1. Los documentos oficiales de evaluación son los establecidos en el artículo 29 del
-Real Decreto 243/2022, de 5 de abril.
+[Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril.
 2. En los documentos oficiales de evaluación los resultados se expresarán mediante
 calificaciones numéricas de cero a diez sin decimales, y se considerarán negativas las
 calificaciones inferiores a cinco.
@@ -531,7 +532,7 @@ extranjeras o en lenguas cooficiales de otras Comunidades Autónomas, los docume
 oficiales de evaluación incorporarán dicha referencia en los términos que establezca la
 normativa reguladora de los respectivos programas.
 4. Los documentos oficiales e informes de evaluación, según lo establecido en
-el artículo 35.3 del Decreto 40/2022, de 29 de septiembre, incluyen la referencia a la
+el artículo 35.3 del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre, incluyen la referencia a la
 normativa que establece el currículo y la evaluación de bachillerato para la Comunidad
 de Castilla y León.
 5. La cumplimentación de las actas de evaluación y de los historiales y expedientes
@@ -600,7 +601,7 @@ lo permiten, el traslado se podrá realizar por medios telemáticos mediante la 
 electrónica del conjunto de datos del alumnado que, grabados en la aplicación informática,
 son necesarios para la elaboración del historial académico.
 2. El informe personal por traslado, además de lo establecido en el artículo 33.2
-del Real Decreto 243/2022, de 5 de abril, recogerá los datos identificativos del centro de
+del [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril, recogerá los datos identificativos del centro de
 origen y del alumno.
 3. El informe personal por traslado será cumplimentado y firmado por quien ejerza
 la tutoría del grupo con el visto bueno de quien ejerza la dirección, según el modelo
@@ -652,7 +653,7 @@ el número de alumnos es inferior a 20 sólo se podrá conceder a un alumno.
 el procedimiento para dirimir los empates que se pudieran producir en las calificaciones
 del alumnado.
 ### Artículo 23. Evaluación del proceso de enseñanza y de la práctica docente.
-1. De acuerdo con lo establecido en el artículo 31.13 del Decreto 40/2022, de 29 de
+1. De acuerdo con lo establecido en el artículo 31.13 del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de
 septiembre, el profesorado evaluará su propia práctica docente como punto de partida
 para su mejora.
 2. El plan de evaluación del proceso de enseñanza y de la práctica docente se
@@ -689,7 +690,7 @@ Los centros privados adecuarán la aplicación de esta orden a su organización,
 teniendo en cuenta la legislación específica que los regula.
 Segunda.– Anulación de matrícula de bachillerato.
 1. Con el fin de no agotar los cuatro años de permanencia en régimen ordinario en
-la etapa, según lo dispuesto en el artículo 32.4 de la Ley Orgánica 2/2006, de 3 de mayo,
+la etapa, según lo dispuesto en el artículo 32.4 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo,
 el alumnado podrá solicitar a la dirección del centro la anulación de la matrícula, cuando
 exista alguna de las siguientes circunstancias:
 a)	Enfermedad prolongada de carácter físico o psíquico.
@@ -969,7 +970,7 @@ En __________, a ____ del ____ de 20____
 que han sido objeto de adaptación curricular (*).
 (5) Incluir “Promociona” en primer curso y “Titula” en segundo curso.
 (6) Incluir, en caso de titulación, en segundo curso:
-(a) Nota media según artículo 35.2 del Decreto 40/2022, de 29 de septiembre. (b) Nota media normalizada según artículo 35.2 del Decreto 40/2022, de 29 de septiembre. (c) Consígnese la expresión MH (Matrícula de Honor) cuando
+(a) Nota media según artículo 35.2 del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre. (b) Nota media normalizada según artículo 35.2 del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre. (c) Consígnese la expresión MH (Matrícula de Honor) cuando
 corresponda.
 (7) Incorporar filas según el número de alumnos del grupo.
 CV: BOCYL-D-17052024-4
@@ -1568,7 +1569,7 @@ BACHILLERATO
 Año académico: 20___ – 20___
 Régimen:
 Currículo de Castilla y León
-Decreto 40/2022, de 29 de septiembre
+[Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre
 Normativa de evaluación
 Orden EDU/…./2024 de …….
 Modalidad de  ________________________
@@ -2022,7 +2023,7 @@ EXPEDIENTE ACADÉMICO DEL ALUMNO
 Nº de expediente:
 
 Currículo de Castilla y León
-Decreto 40/2022, de 29 de diciembre
+[Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de diciembre
 Normativa de evaluación
 Orden EDU/…./2024 de …….
 
@@ -2175,20 +2176,20 @@ materia convalidada, EX si tiene exención total y Ex-P si la exención es parci
 –  Los resultados se expresarán mediante calificaciones numéricas de cero a diez sin decimales, y se considerarán negativas
 las calificaciones inferiores a cinco. Cuando el alumnado no se presente a las pruebas extraordinarias se consignará NP
 (No presentado)
-(1) Especificar una materia del artículo 15.1.b, 16.1.b, 17.1.b, 18.1.b o 19.1.b del Decreto 40/2022, de 29 de septiembre según
+(1) Especificar una materia del artículo 15.1.b, 16.1.b, 17.1.b, 18.1.b o 19.1.b del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre según
 la modalidad cursada.
-(2) Especificar dos materias del artículo 15.1.c, 16.1.c, 17.1.c, 18.1.c o 19.1.c del Decreto 40/2022, de 29 de septiembre según
+(2) Especificar dos materias del artículo 15.1.c, 16.1.c, 17.1.c, 18.1.c o 19.1.c del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre según
 la modalidad cursada.
-(3) Especificar una materia del artículo 15.1.d, 16.1.d, 17.1.d, 18.1.d o 19.1.d del Decreto 40/2022, de 29 de septiembre y una
-materia del artículo 15.1.e, 16.1.e, 17.1.e, 18.1.e o 19.1.e del Decreto 40/2022, de 29 de septiembre según la modalidad
+(3) Especificar una materia del artículo 15.1.d, 16.1.d, 17.1.d, 18.1.d o 19.1.d del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre y una
+materia del artículo 15.1.e, 16.1.e, 17.1.e, 18.1.e o 19.1.e del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre según la modalidad
 cursada. En su caso, incluir la/s materia/s optativa/s propia/s del centro
-(4) Especificar una materia del artículo 15.2.b, 16.2.b, 17.2.b, 18.2.b o 19.2.b del Decreto 40/2022, de 29 de septiembre según
+(4) Especificar una materia del artículo 15.2.b, 16.2.b, 17.2.b, 18.2.b o 19.2.b del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre según
 la modalidad cursada.
-(5) Especificar dos materias del artículo 15.2.c, 16.2.c, 17.2.c, 18.2.c o 19.2.c del Decreto 40/2022, de 29 de septiembre según
+(5) Especificar dos materias del artículo 15.2.c, 16.2.c, 17.2.c, 18.2.c o 19.2.c del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre según
 la modalidad cursada.
-(6) Especificar una materia del artículo 15.2.d, 16.2.d, 17.2.d, 18.2.d, o 19.2.d del Decreto 40/2022, de 29 de septiembre según
+(6) Especificar una materia del artículo 15.2.d, 16.2.d, 17.2.d, 18.2.d, o 19.2.d del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre según
 la modalidad cursada. En su caso, incluir la/s materia/s optativa/s propia del centro.
-(7) Según el artículo 35.2 del Decreto 40/2022, de 29 de septiembre.
+(7) Según el artículo 35.2 del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre.
 
 CURSO PRIMERO
 Año académico: 20__– 20 __
@@ -2514,7 +2515,7 @@ Viernes, 17 de mayo de 2024
 HISTORIAL ACADÉMICO DE BACHILLERATO
 
 Currículo de Castilla y León
-Decreto 40/2022, de 29 de diciembre
+[Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de diciembre
 Normativa de evaluación
 Orden EDU/…./2024 de …….
 
@@ -2551,20 +2552,20 @@ materia convalidada, EX si tiene exención total y Ex-P si la exención es parci
 –  Los resultados se expresarán mediante calificaciones numéricas de cero a diez sin decimales, y se considerarán negativas
 las calificaciones inferiores a cinco. Cuando el alumnado no se presente a las pruebas extraordinarias se consignará NP
 (No presentado)
-(1) Especificar una materia del artículo 15.1.b, 16.1.b, 17.1.b, 18.1.b o 19.1.b del Decreto 40/2022, de 29 de septiembre según
+(1) Especificar una materia del artículo 15.1.b, 16.1.b, 17.1.b, 18.1.b o 19.1.b del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre según
 la modalidad cursada.
-(2) Especificar dos materias del artículo 15.1.c, 16.1.c, 17.1.c, 18.1.c o 19.1.c del Decreto 40/2022, de 29 de septiembre según
+(2) Especificar dos materias del artículo 15.1.c, 16.1.c, 17.1.c, 18.1.c o 19.1.c del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre según
 la modalidad cursada.
-(3) Especificar una materia del artículo 15.1.d, 16.1.d, 17.1.d, 18.1.d o 19.1.d del Decreto 40/2022, de 29 de septiembre y una
-materia del artículo 15.1.e, 16.1.e, 17.1.e, 18.1.e o 19.1.e del Decreto 40/2022, de 29 de septiembre según la modalidad
+(3) Especificar una materia del artículo 15.1.d, 16.1.d, 17.1.d, 18.1.d o 19.1.d del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre y una
+materia del artículo 15.1.e, 16.1.e, 17.1.e, 18.1.e o 19.1.e del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre según la modalidad
 cursada. En su caso, incluir la/s materia/s optativa/s propia/s del centro
-(4) Especificar una materia del artículo 15.2.b, 16.2.b, 17.2.b, 18.2.b o 19.2.b del Decreto 40/2022, de 29 de septiembre según
+(4) Especificar una materia del artículo 15.2.b, 16.2.b, 17.2.b, 18.2.b o 19.2.b del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre según
 la modalidad cursada.
-(5) Especificar dos materias del artículo 15.2.c, 16.2.c, 17.2.c, 18.2.c o 19.2.c del Decreto 40/2022, de 29 de septiembre según
+(5) Especificar dos materias del artículo 15.2.c, 16.2.c, 17.2.c, 18.2.c o 19.2.c del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre según
 la modalidad cursada.
-(6) Especificar una materia del artículo 15.2.d, 16.2.d, 17.2.d, 18.2.d, o 19.2.d del Decreto 40/2022, de 29 de septiembre según
+(6) Especificar una materia del artículo 15.2.d, 16.2.d, 17.2.d, 18.2.d, o 19.2.d del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre según
 la modalidad cursada. En su caso, incluir la/s materia/s optativa/s propia del centro.
-(7) Según el artículo 35.2 del Decreto 40/2022, de 29 de septiembre.
+(7) Según el artículo 35.2 del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre.
 
 ## ANEXO IV
 CV: BOCYL-D-17052024-4
@@ -2822,7 +2823,7 @@ INFORME PERSONAL POR TRASLADO
 BACHILLERATO EN RÉGIMEN (1)…
 
 Currículo de Castilla y León
-Decreto 40/2022, de 29 de diciembre
+[Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de diciembre
 Normativa de evaluación
 Orden EDU/…./2024 de …….
 
@@ -3176,7 +3177,7 @@ En __________, a ____ del ____ de 20____
 que han sido objeto de adaptación curricular (*).
 (4) Incluir “Promociona” y “Titula” según corresponda.
 (5) Incluir en caso de titulación:
-(a) Nota media según artículo 35.2 del Decreto 40/2022, de 29 de septiembre. (b) Nota media normalizada según artículo 35.2 del Decreto 40/2022, de 29 de septiembre. (c) Consígnese la expresión M H (Matrícula de Honor) cuando
+(a) Nota media según artículo 35.2 del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre. (b) Nota media normalizada según artículo 35.2 del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre. (c) Consígnese la expresión M H (Matrícula de Honor) cuando
 corresponda.
 (6) Incorporar filas según el número de alumnos del grupo.
 CV: BOCYL-D-17052024-4
@@ -4065,7 +4066,7 @@ Comunidad de Castilla y León)
 INFORME DE LOS RESULTADOS ESTADÍSTICOS
 BACHILLERATO EN RÉGIMEN NOCTURNO: MODELO A
 Currículo de Castilla y León
-Decreto 40/2022, de 29 de diciembre
+[Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de diciembre
 Normativa de evaluación
 Orden EDU/…/2024, de ….
 Año académico: 20___ – 20___
@@ -4545,7 +4546,7 @@ EXPEDIENTE ACADÉMICO DEL ALUMNO
 Nº de expediente:
 
 Currículo de Castilla y León
-Decreto 40/2022, de 29 de diciembre
+[Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de diciembre
 Normativa de evaluación
 Orden EDU/…./2024 de …….
 
@@ -4996,7 +4997,7 @@ Fdo.:_____________________
 
 (Sello del Centro)
 (Sello del Centro)
-(1): Según el artículo 35.2. del Decreto 40/2022, de 29 de septiembre
+(1): Según el artículo 35.2. del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre
 REPETICIÓN DEL BLOQUE TERCERO                                                   Año académico: 20 ___ – 20 __
 Modalidad de
 Régimen:
@@ -5038,7 +5039,7 @@ Fdo.:_____________________
 
 (Sello del Centro)
 (Sello del Centro)
-(1): Según el artículo 35.2. del Decreto 40/2022, de 29 de septiembre
+(1): Según el artículo 35.2. del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre
 CV: BOCYL-D-17052024-4
 
 Boletín Oficial de Castilla y León
@@ -5087,7 +5088,7 @@ Fdo.:_____________________
 (Sello del Centro)
 (Sello del Centro)
 
-(1): Según el artículo 35.2. del Decreto 40/2022, de 29 de septiembre
+(1): Según el artículo 35.2. del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre
 
 CV: BOCYL-D-17052024-4
 
@@ -5102,7 +5103,7 @@ BACHILLERATO EN RÉGIMEN NOCTURNO: MODELO A
 HISTORIAL ACADÉMICO DE BACHILLERATO
 
 Currículo de Castilla y León
-Decreto 40/2022, de 29 de diciembre
+[Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de diciembre
 Normativa de evaluación
 Orden EDU/…./2024 de …….
 
@@ -5350,7 +5351,7 @@ Matrícula de Honor:
 Nota media del bachillerato (1): ____
 Nota media normalizada del bachillerato (1): ____
 
-(1) Según el artículo 35.2 del Decreto 40/2022, de 29 de septiembre.
+(1) Según el artículo 35.2 del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre.
 
 
 
@@ -5385,7 +5386,7 @@ Matrícula de Honor:
 Nota media del bachillerato (1): ____
 Nota media normalizada del bachillerato (1): ____
 
-(1) Según el artículo 35.2 del Decreto 40/2022, de 29 de septiembre.
+(1) Según el artículo 35.2 del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre.
 
 
 CV: BOCYL-D-17052024-4
@@ -5424,7 +5425,7 @@ Matrícula de Honor:
 Nota media del bachillerato (1): ____
 Nota media normalizada del bachillerato (1): ____
 
-(1) Según el artículo 35.2 del Decreto 40/2022, de 29 de septiembre.
+(1) Según el artículo 35.2 del [Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de septiembre.
 
 
 OBSERVACIONES
@@ -5459,7 +5460,7 @@ INFORME PERSONAL POR TRASLADO
 BACHILLERATO EN RÉGIMEN NOCTURNO: MODELO A
 
 Currículo de Castilla y León
-Decreto 40/2022, de 29 de diciembre
+[Decreto 40/2022](./D40_2022_ordenacion_curriculo_bachillerato.md), de 29 de diciembre
 Normativa de evaluación
 Orden EDU/…./2024 de …….
 
@@ -5611,3 +5612,6 @@ CV: BOCYL-D-17052024-4
 ### Fundamentos de Derecho
 - [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
 - [**D40_2022**](./D40_2022_ordenacion_curriculo_bachillerato.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D14_2022 Estructura Organica Consejeria Educacion**](../01_marco_normativo_general_y_organico/D14_2022_estructura_organica_consejeria_educacion.md)
+

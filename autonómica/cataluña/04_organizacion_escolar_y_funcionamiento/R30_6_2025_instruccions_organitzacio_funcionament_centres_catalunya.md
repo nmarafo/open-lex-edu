@@ -13,7 +13,7 @@ fecha_disposicion: '2025-06-30'
 fecha_publicacion: '2025-07-04'
 boletin: DOGC
 numero_boletin: '9445'
-estado: Vigente
+estado: Derogada
 redaccion: oficial
 fuente_oficial: https://portaldogc.gencat.cat/utilsEZA/dogc/2025/9445/25181045.pdf
 clasificacion:
@@ -30,6 +30,10 @@ relaciones:
   fundamentado_en:
   - norma_id: norm-cat-l12-2009
   - norma_id: norm-es-lo-2-2006
+  derogado_por:
+  - norma_id: norm-cat-r-2026-07-07-doigc
+    motivo: Superada para el curso 2026-2027 por la Resolució de 7 de juliol de 2026,
+      por la que se aprueban los DOIGC 2026-2027.
 fundamentos_derecho: []
 ---
 # Resolució de 30 de juny de 2025, per la qual s'aproven les instruccions per a l'organització i el funcionament dels centres educatius públics d'Educació Infantil, Primària, Secundària Obligatòria i Batxillerat per al curs 2025-2026 a Catalunya.
@@ -75,4 +79,5 @@ La present resolució tindrà efectes a partir de l'1 de setembre de 2025 per a 
 - **Desarrolla**: [**D 102/2010**](../02_gestion_y_administracion_centros/D102_2010_autonomia_centros_educativos.md)
 - **Fundamentado en**: [**L 12/2009**](../01_marco_normativo_general_y_organico/L12_2009_educacion_cataluna.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Derogado por**: [**R07_07_2026 Documents Organitzacio i Gestio Centres DOIGC 2026-2027 Catalunya**](./R7_7_2026_documents_organitzacio_gestio_centres_2026_2027.md)
 

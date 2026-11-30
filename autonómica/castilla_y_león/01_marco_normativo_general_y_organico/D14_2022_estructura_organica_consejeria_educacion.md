@@ -301,3 +301,11 @@ Fdo.: Jesús Julio Carnero García
 BOCYL-D-06052022-9.pdf -845 KB
 
 BOCYL-D-06052022-9.xml -23 KB
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Derogada por**: [**D18/2026 Estructura Orgánica Consejería de Educación CyL**](./D18_2026_estructura_organica_consejeria_educacion.md)
+

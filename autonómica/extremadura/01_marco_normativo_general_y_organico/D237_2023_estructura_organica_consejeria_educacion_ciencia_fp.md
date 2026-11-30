@@ -1044,6 +1044,7 @@ MARÍA GUARDIOLA MARTÍN
 
 ### Relaciones Directas
 - **Fundamentado en**: [**L4_2011 Ley de Educacion de Extremadura**](./L4_2011_educacion_extremadura.md)
+- **Derogada por**: [**D112/2026 Estructura Orgánica Consejería Educación y FP Extremadura**](./D112_2026_estructura_organica_consejeria_educacion_fp.md)
 
 ### Fundamentos de Derecho
 - [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)

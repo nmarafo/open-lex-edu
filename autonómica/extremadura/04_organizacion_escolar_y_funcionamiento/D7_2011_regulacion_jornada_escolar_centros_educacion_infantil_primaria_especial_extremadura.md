@@ -26,13 +26,10 @@ tags:
 - horario escolar
 - educacion infantil
 - educacion primaria
-relaciones:
-  desarrolla:
-  - norma_id: norm-ext-l4-2011
+relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 ---
-
 # Decreto 7/2011, de 28 de enero, por el que se regula la jornada escolar en los centros sostenidos con fondos públicos de Educación Infantil y Primaria, así como en los específicos de Educación Especial, de la Comunidad Autónoma de Extremadura.
 
 ## Preámbulo
@@ -242,3 +239,11 @@ Jueves, 3 de febrero de 2011
 3105
 NÚMERO 23
 ■
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+

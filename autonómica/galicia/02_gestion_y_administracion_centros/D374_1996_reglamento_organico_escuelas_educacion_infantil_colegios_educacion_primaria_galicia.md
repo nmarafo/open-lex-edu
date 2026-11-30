@@ -30,8 +30,8 @@ relaciones:
   - norma_id: norm-es-lo-2-2006
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-gal-d324-1996
 ---
-
 # Decreto 374/1996, de 17 de octubre, por el que se aprueba el Reglamento orgánico de las escuelas de educación infantil y de los colegios de educación primaria.
 
 ## Preámbulo
@@ -660,7 +660,7 @@ Procedimiento de elección, constitución, renovación, sustitución y funcionam
 
 Artículo 48º
 
-El procedimiento de elección, constitución, renovación y sustitución de los órganos colegiados de gobierno se regirá por lo dispuesto en el Decreto 92/1988, de 28 de abril, modificado por el Decreto 324/1996, de 26 de julio, por el que se aprueba el Reglamento orgánico de los institutos de educación secundaria.
+El procedimiento de elección, constitución, renovación y sustitución de los órganos colegiados de gobierno se regirá por lo dispuesto en el Decreto 92/1988, de 28 de abril, modificado por el [Decreto 324/1996](./D324_1996_reglamento_organico_institutos_educacion_secundaria_galicia.md), de 26 de julio, por el que se aprueba el Reglamento orgánico de los institutos de educación secundaria.
 
 Artículo 49º
 
@@ -1317,3 +1317,15 @@ Cuarta.
 Las modificaciones derivadas de la aplicación de la disposición transitoria segunda serán reguladas mediante orden de la Consellería de Educación y Ordenación Universitaria.
 
 7551
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D324_1996 Reglamento Organico Institutos Educacion Secundaria Galicia**](./D324_1996_reglamento_organico_institutos_educacion_secundaria_galicia.md)
+

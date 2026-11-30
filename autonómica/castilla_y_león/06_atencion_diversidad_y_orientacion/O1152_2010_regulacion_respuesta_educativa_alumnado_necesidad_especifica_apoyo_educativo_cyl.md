@@ -32,8 +32,8 @@ relaciones:
   - norma_id: norm-es-lo-2-2006
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-rd-82-1996
 ---
-
 # Orden EDU/1152/2010, de 3 de agosto, por la que se regula la respuesta educativa al alumnado con necesidad específica de apoyo educativo escolarizado en el segundo ciclo de Educación Infantil, Educación Primaria, Educación Secundaria Obligatoria, Bachillerato y Enseñanzas de Educación Especial, en los centros docentes de la Comunidad de Castilla y León.
 
 ## Preámbulo
@@ -50,7 +50,7 @@ al alumnado con necesidad específica de apoyo educativo escolarizado en el segu
 de Educación Infantil, Educación Primaria, Educación Secundaria Obligatoria, Bachillerato
 y Enseñanzas de Educación Especial, en los centros docentes de la Comunidad de Castilla
 y León.
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación, recoge en su Preámbulo
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, recoge en su Preámbulo
 como uno de sus principios fundamentales la exigencia de proporcionar una educación
 de calidad y adaptada a las necesidades de los ciudadanos. Asimismo reconoce que una
 adecuada respuesta educativa se concibe a partir del concepto de inclusión, siendo la
@@ -285,7 +285,7 @@ Actuaciones generales, medidas y Plan de Atención a la Diversidad
 Son actuaciones generales de atención al alumnado con necesidad específica de
 apoyo educativo las siguientes:
 a) 	La distribución equilibrada de este alumnado entre los centros sostenidos con
-fondos públicos, conforme al artículo 87.1 de la Ley Orgánica 2/2006, de 3 de
+fondos públicos, conforme al artículo 87.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de
 mayo, de Educación.
 b)	La provisión de recursos que favorezcan la comunicación, la movilidad y el acceso
 al currículo de este alumnado.
@@ -612,7 +612,7 @@ Atención al alumnado con necesidad específica de apoyo educativo
 Sección Primera.– Alumnado con necesidades educativas especiales. Centros y Unidades de
 Educación Especial
 ### Artículo 15.– Ámbito.
-De conformidad con el artículo 73 de la Ley Orgánica 2/2006, de Educación, se
+De conformidad con el artículo 73 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de Educación, se
 entiende por alumnado con necesidades educativas especiales aquel que requiere, por un
 período de su escolarización o a lo largo de toda ella, determinados apoyos y atenciones
 educativas específicas derivadas de discapacidad o trastornos graves de conducta.
@@ -667,7 +667,7 @@ establecidos al respecto en la normativa que regula la admisión del alumnado en
 centros sostenidos con fondos públicos.
 ### Artículo 17.– Centros y unidades de educación especial.
 1. Además de los centros de educación especial establecidos en el artículo 111.4 de
-la Ley Orgánica 2/2006, de 3 de mayo, de Educación, en determinadas circunstancias, y
+la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en determinadas circunstancias, y
 de acuerdo con lo establecido en el artículo 74.1 de la citada Ley, la Consejería competente
 en materia de educación podrá habilitar o crear unidades de educación especial en centros
 ordinarios para la escolarización del alumnado señalado en el artículo 16.2, que tendrán
@@ -677,7 +677,7 @@ general, la enseñanza de educación básica obligatoria y, a su finalización, 
 cuya formación se dirija al desarrollo de la autonomía personal y la integración social y
 laboral.
 3. La educación básica obligatoria tendrá una duración de diez años. Comenzará
-y finalizará en las edades establecidas por la Ley Orgánica 2/2006, de 3 de mayo,
+y finalizará en las edades establecidas por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo,
 con carácter general y con las mismas prórrogas de escolarización establecidos en la
 enseñanza ordinaria. Se organizará en ciclos que constituirán unidades de organización y
 planificación de la enseñanza, teniendo en cuenta las características del alumnado y del
@@ -869,7 +869,7 @@ necesidades durante su embarazo y en los dos años siguientes al parto.
 Reglamento Orgánico de los centros de educación especial.
 En tanto no se elabore el Reglamento Orgánico propio de los centros de educación
 especial, será de aplicación el Reglamento Orgánico de las Escuelas de Educación Infantil
-y de los Colegios de Educación Primaria, aprobado por Real Decreto 82/1996 de 26 de
+y de los Colegios de Educación Primaria, aprobado por [Real Decreto 82/1996](../../../estatal/02_gestion_y_administracion_centros/RD82_1996_reglamento_organico_escuelas_educacion_infantil_colegios_educacion_primaria.md) de 26 de
 enero.
 CV: BOCYL-D-13082010-1
 
@@ -998,3 +998,15 @@ Trastornos Graves de la Personalidad
 plurideficiencia, la proporción establecida para disponer de un Ayudante Técnico Educativo
 podrá reducirse a 1/6
 CV: BOCYL-D-13082010-1
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**RD82_1996 Reglamento Organico de Escuelas de Educacion Infantil y Colegios de Educacion Primaria**](../../../estatal/02_gestion_y_administracion_centros/RD82_1996_reglamento_organico_escuelas_educacion_infantil_colegios_educacion_primaria.md)
+

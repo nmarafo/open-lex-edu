@@ -15,7 +15,7 @@ fecha_disposicion: '2025-09-01'
 fecha_publicacion: '2025-09-08'
 boletin: DOCM
 numero_boletin: '175'
-estado: Vigente
+estado: Derogada
 redaccion: original
 fuente_oficial: https://docm.castillalamancha.es/
 clasificacion:
@@ -31,6 +31,10 @@ tags:
 relaciones:
   fundamentado_en:
   - norma_id: norm-clm-l-7-2010
+  derogado_por:
+  - norma_id: norm-clm-o-104-2026
+    motivo: Superada para el curso 2026/2027 por la Orden 104/2026, de 3 de julio,
+      de medidas educativas, organizativas y de gestión.
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-clm-d-85-2018
@@ -101,6 +105,7 @@ La presente resolución surtirá efectos a partir del inicio del curso escolar d
 
 ### Relaciones Directas
 - **Fundamentado en**: [**L7_2010 Ley de Educacion de Castilla-La Mancha**](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md)
+- **Derogado por**: [**O104_2026 Instrucciones Medidas Educativas Organizativas Curso 2026-2027 CLM**](./O104_2026_instrucciones_medidas_educativas_organizativas_curso_2026_2027.md)
 
 ### Fundamentos de Derecho
 - [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)

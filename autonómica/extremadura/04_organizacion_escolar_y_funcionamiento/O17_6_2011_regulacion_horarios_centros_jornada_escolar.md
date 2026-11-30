@@ -30,9 +30,9 @@ tags:
 relaciones:
   desarrolla:
   - norma_id: norm-ext-l-4-2011
-fundamentos_derecho: []
+fundamentos_derecho:
+- norma_id: norm-ext-d7-2011
 ---
-
 # Orden de 17 de junio de 2011 por la que se regulan los horarios de los centros, del alumnado y del profesorado en los centros sostenidos con fondos públicos que imparten segundo ciclo de educación infantil y educación primaria en la Comunidad Autónoma de Extremadura.
 
 ## Preámbulo
@@ -51,7 +51,7 @@ des complementarias y de las becas con fondos propios.
 Por Real Decreto 1801/1999, de 26 de noviembre, se traspasan las funciones y servicios en
 materia de enseñanza no universitaria de la Administración del Estado a la Comunidad Autó-
 noma de Extremadura.
-El Decreto 7/2011, de 28 de enero, por el que se regula la jornada escolar en los centros
+El [Decreto 7/2011](./D7_2011_regulacion_jornada_escolar_centros_educacion_infantil_primaria_especial_extremadura.md), de 28 de enero, por el que se regula la jornada escolar en los centros
 sostenidos con fondos públicos de educación infantil y primaria, así como específicos de
 educación especial de Extremadura, establece con carácter general la jornada continuada,
 con sesiones lectivas durante la mañana, si bien los centros podrán solicitar acogerse al
@@ -85,11 +85,11 @@ HORARIO GENERAL
 primaria, así como en los específicos de educación especial, de Extremadura, será la
 jornada continuada, con sesiones lectivas durante la mañana. En todo caso, los centros
 que así lo deseen podrán solicitar el modelo de jornada partida con actividades lectivas de
-mañana y tarde, según se prevé en el Capítulo III del Decreto 7/2011, de 28 de enero.
+mañana y tarde, según se prevé en el Capítulo III del [Decreto 7/2011](./D7_2011_regulacion_jornada_escolar_centros_educacion_infantil_primaria_especial_extremadura.md), de 28 de enero.
 2. Atendiendo a las particularidades de cada centro y al mejor aprovechamiento de las
 actividades docentes, el equipo directivo, oído el claustro, propondrá la distribución de
 la jornada escolar y el horario general al consejo escolar para su aprobación. Tal como
-se recoge en el artículo 4.1 del Decreto 7/2011, de 28 de enero, la jornada escolar
+se recoge en el artículo 4.1 del [Decreto 7/2011](./D7_2011_regulacion_jornada_escolar_centros_educacion_infantil_primaria_especial_extremadura.md), de 28 de enero, la jornada escolar
 permitirá la realización de todas las actividades lectivas que se programen para dar
 cumplimiento a lo establecido en el proyecto educativo, los proyectos curriculares y la
 programación general anual.
@@ -126,12 +126,12 @@ ciones de madres y padres cada uno de los servicios e instalaciones del colegio.
 junio, el horario general aprobado por el consejo escolar para el curso siguiente. La Dele-
 gación Provincial comprobará y ratificará, previo informe del servicio de inspección, que el
 horario permite la realización de todas las actividades programadas y que se respetan los
-criterios establecidos en el Decreto 7/2011, de 28 de enero, y en la presente orden. En
+criterios establecidos en el [Decreto 7/2011](./D7_2011_regulacion_jornada_escolar_centros_educacion_infantil_primaria_especial_extremadura.md), de 28 de enero, y en la presente orden. En
 caso contrario, la delegación provincial de educación devolverá al centro el horario general
 para su revisión y adoptará las medidas oportunas.
 3. La delegación provincial de educación al autorizar el horario general podrá armonizarlo por
 localidades, distritos, barrios o zonas si lo estima conveniente, sin perjuicio de lo estable-
-cido en el artículo 5.3 del Decreto 7/2011, de 28 de enero.
+cido en el artículo 5.3 del [Decreto 7/2011](./D7_2011_regulacion_jornada_escolar_centros_educacion_infantil_primaria_especial_extremadura.md), de 28 de enero.
 4. En los centros donde no esté constituido el consejo escolar, la dirección, oído el claustro,
 solicitará a la delegación provincial de educación, en los primeros diez días de septiembre,
 la aprobación de la jornada escolar y del horario general del centro.
@@ -211,7 +211,7 @@ HORARIOS DE LAS MAESTRAS Y MAESTROS
 Los maestros y maestras con destino en el centro deberán incorporarse a los centros en la
 fecha que determine el calendario escolar, aprobado por la dirección general de Política Educa-
 tiva para el inicio del curso académico y cumplir la jornada de obligada permanencia en el
-centro establecida en el Decreto 7/2011, de 28 de enero, desde esa fecha hasta la finalización
+centro establecida en el [Decreto 7/2011](./D7_2011_regulacion_jornada_escolar_centros_educacion_infantil_primaria_especial_extremadura.md), de 28 de enero, desde esa fecha hasta la finalización
 de las actividades académicas fijadas en el citado calendario, para realizar las tareas que
 tienen encomendadas: asistir a las reuniones previstas y elaborar las programaciones, memo-
 rias y proyectos regulados en el reglamento de organización y funcionamiento.
@@ -495,3 +495,7 @@ NÚMERO 125
 
 ### Relaciones Directas
 - **Desarrolla**: [**L4_2011 Ley de Educacion de Extremadura**](../01_marco_normativo_general_y_organico/L4_2011_educacion_extremadura.md)
+
+### Fundamentos de Derecho
+- [**D7_2011 Regulacion Jornada Escolar Centros Infantil Primaria y Especial Extremadura**](./D7_2011_regulacion_jornada_escolar_centros_educacion_infantil_primaria_especial_extremadura.md)
+

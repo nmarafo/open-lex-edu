@@ -31,7 +31,6 @@ relaciones:
   - norma_id: norm-es-rd-217-2022
 fundamentos_derecho: []
 ---
-
 # Ordre ENS/108/2018, de 4 de juliol, per la qual es determinen el procediment, els documents i els requisits formals del procés d'avaluació a l'educació secundària obligatòria.
 
 ## Preámbulo
@@ -720,3 +719,4 @@ Insuficient / Insuficiente (IN): 1, 2, 3 o 4
 
 ### Relaciones Directas
 - **Desarrolla**: [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
+

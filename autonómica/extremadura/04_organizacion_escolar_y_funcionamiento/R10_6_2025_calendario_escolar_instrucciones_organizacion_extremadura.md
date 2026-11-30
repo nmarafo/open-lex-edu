@@ -100,6 +100,7 @@ Esta resolución entrará en vigor el día siguiente al de su publicación en el
 
 ### Relaciones Directas
 - **Fundamentado en**: [**D237_2023 Estructura Organica Consejeria Educacion**](../01_marco_normativo_general_y_organico/D237_2023_estructura_organica_consejeria_educacion_ciencia_fp.md)
+- **Derogada por**: [**R15_06_2026 Calendario Escolar Extremadura 2026-2027**](./R15_6_2026_calendario_escolar_instrucciones_extremadura.md)
 
 ### Fundamentos de Derecho
 - [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)

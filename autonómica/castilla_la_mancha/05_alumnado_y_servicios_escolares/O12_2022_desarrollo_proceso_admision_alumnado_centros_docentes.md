@@ -33,8 +33,9 @@ relaciones:
   - norma_id: norm-es-lo-2-2006
 fundamentos_derecho:
 - norma_id: norm-clm-d126-2021
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-2-2006
 ---
-
 # Orden 12/2022, de 18 de enero, de la Consejería de Educación, Cultura y Deportes, por la que se desarrolla el proceso de admisión del alumnado en los centros docentes que imparten las enseñanzas de segundo ciclo de Educación Infantil, Educación Primaria, Educación Secundaria Obligatoria y Bachillerato sostenidos con fondos públicos en la comunidad autónoma de Castilla-La Mancha.
 
 ## Preámbulo
@@ -45,11 +46,11 @@ Orden 12/2022, de 18 de enero, de la Consejería de Educación, Cultura y Deport
 admisión del alumnado en los centros docentes públicos y privados concertados que imparten enseñanzas de
 segundo ciclo de Educación Infantil, Educación Primaria, Educación Secundaria Obligatoria y Bachillerato en la
 comunidad autónoma de Castilla-La Mancha. [2022/485]
-La Comunidad Autónoma de Castilla-La Mancha ha aprobado el Decreto 126/2021, de 28 de diciembre, por el que se
+La Comunidad Autónoma de Castilla-La Mancha ha aprobado el [Decreto 126/2021](./D126_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 28 de diciembre, por el que se
 regulan los criterios y el procedimiento de admisión del alumnado en los centros docentes públicos y privados concertados
 que imparten enseñanzas de segundo ciclo de Educación Infantil, Educación Primaria, Educación Secundaria Obligatoria
 y Bachillerato en la Comunidad Autónoma de Castilla-La Mancha, norma que tiene por objeto desarrollar lo establecido
-en la Ley Orgánica 2/2006, de 3 de mayo, de Educación, modificada por la Ley Orgánica 3/2020, de 29 de diciembre.
+en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por la Ley Orgánica 3/2020, de 29 de diciembre.
 El Decreto recoge la necesidad de adaptar la admisión del alumnado en los centros docentes públicos y privados
 concertados no universitarios de Castilla-La Mancha, a las modificaciones normativas introducidas en la Ley Orgánica
 2/2006, de 3 de mayo, por la Ley Orgánica 3/2020, de 29 de diciembre, y a la necesidad de impulsar los ejes básicos del
@@ -71,16 +72,16 @@ necesidades.
 Para la consecución de los fines indicados, el Decreto establece procedimientos de coordinación y apoyo administrativo
 entre las Delegaciones Provinciales de la Consejería competente en materia de educación, los centros educativos y las
 respectivas Comisiones de Garantías de Admisión.
-La presente orden tiene como objeto desarrollar y concretar los procedimientos que establece el Decreto 126/2021,
+La presente orden tiene como objeto desarrollar y concretar los procedimientos que establece el [Decreto 126/2021](./D126_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md),
 de 28 de diciembre, de conformidad con lo dispuesto en su disposición final primera, para garantizar su eficaz
 funcionamiento.
 En la tramitación de esta orden se ha recabado el Dictamen del Consejo Escolar de Castilla-La Mancha.
-Por todo ello, en ejercicio de la habilitación prevista en la disposición final primera del Decreto 126/2021, de 28 de
+Por todo ello, en ejercicio de la habilitación prevista en la disposición final primera del [Decreto 126/2021](./D126_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 28 de
 diciembre, dispongo:
 ## Capítulo I
 Criterios generales para la admisión del alumnado.
 ### Artículo 1. Objeto y ámbito de aplicación.
-La presente orden tiene por objeto desarrollar lo dispuesto en el Decreto 126/2021, de 28 de diciembre, regulador
+La presente orden tiene por objeto desarrollar lo dispuesto en el [Decreto 126/2021](./D126_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 28 de diciembre, regulador
 de los criterios y el proceso de admisión del alumnado en los centros docentes públicos y privados concertados que
 AÑO XLI  Núm. 15
 24 de enero de 2022
@@ -97,7 +98,7 @@ que, salvo regulación específica, será la cumplida en el año natural en el q
 de las condiciones académicas o superación de pruebas de acceso o aptitud para iniciar el nivel o curso al que se
 pretende acceder, cuando así lo contemple el ordenamiento jurídico vigente.
 Del mismo modo, se garantiza la no discriminación por motivos socioeconómicos, conforme a lo dispuesto en el
-artículo 2, apartado 7 del Decreto 126/2021, de 28 de diciembre.
+artículo 2, apartado 7 del [Decreto 126/2021](./D126_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 28 de diciembre.
 ### Artículo 3. Convocatoria.
 1. La Consejería competente en materia de educación publicará anualmente en el Diario Oficial de Castilla-La
 Mancha la convocatoria para solicitar puestos escolares en los centros públicos y privados concertados que imparten
@@ -119,7 +120,7 @@ el segundo ciclo de Educación Infantil, las enseñanzas obligatorias y Bachille
 localidades en las que haya más de un centro público o privado concertado, considerando la población escolar en
 función de la evolución urbana y demográfica de la localidad y de su entorno, así como la capacidad autorizada de
 cada uno de los centros y delimitará las áreas limítrofes a las anteriores. A este respecto, sin perjuicio de lo dispuesto
-en el artículo 5, apartados 1 y 2 del Decreto 126/2021, de 28 de diciembre, las resoluciones que se dicten deberán
+en el artículo 5, apartados 1 y 2 del [Decreto 126/2021](./D126_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 28 de diciembre, las resoluciones que se dicten deberán
 garantizar que cualquier domicilio quede comprendido en un área de influencia con una oferta suficiente de centros
 y, al menos, en el área de influencia de un centro público.
 2. No obstante lo dispuesto en el apartado anterior, la delimitación de las áreas de influencia y limítrofes para los
@@ -131,7 +132,7 @@ Provincial de la Consejería competente en materia de educación y formar parte,
 una de sus áreas de influencia.
 4. Asimismo, las personas titulares de las Delegaciones Provinciales de la Consejería competente en materia de
 educación determinarán los centros adscritos, a los efectos de ordenar y facilitar la admisión del alumnado en los
-centros que tengan esta consideración, de acuerdo con lo establecido en el artículo 6 del Decreto 126/2021, de 28
+centros que tengan esta consideración, de acuerdo con lo establecido en el artículo 6 del [Decreto 126/2021](./D126_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 28
 de diciembre.
 AÑO XLI  Núm. 15
 24 de enero de 2022
@@ -155,7 +156,7 @@ en un entorno accesible.
 En aquellos grupos en los que se escolarice alumnado con necesidades específicas de apoyo educativo, derivadas
 de discapacidad o trastornos graves de conducta, se reducirá el número máximo de alumnos o alumnas por aula en
 un puesto escolar.
-2. Igualmente, y de conformidad con el artículo 85, apartado 3 de la Ley Orgánica 2/2006, de 3 de mayo, de
+2. Igualmente, y de conformidad con el artículo 85, apartado 3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de
 Educación, aquel alumnado que curse simultáneamente enseñanzas profesionales de Música y Danza y enseñanzas
 de Educación Secundaria Obligatoria, tendrá prioridad para ser admitido en los centros que impartan enseñanzas de
 Educación Secundaria que la Consejería competente en materia de educación determine. El mismo tratamiento se
@@ -254,7 +255,7 @@ cualquier caso, deberán constituirse en aquellas localidades en las que la dema
 educativo del ámbito de actuación de la Comisión supere la oferta.
 2. Las personas titulares de las Delegaciones Provinciales de la Consejería competente en materia de educación
 determinarán su composición, en función de las características sociales y demográficas de la localidad y nombrarán
-a todos sus miembros. De acuerdo con el artículo 9, apartado 4 del Decreto 126/2021, de 28 de diciembre, las
+a todos sus miembros. De acuerdo con el artículo 9, apartado 4 del [Decreto 126/2021](./D126_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 28 de diciembre, las
 Comisiones Locales de Garantías de Admisión contarán con la representación de la Delegación Provincial de la
 Consejería competente en materia de educación, de los centros públicos, de los centros privados concertados,
 de los padres y madres, de los profesores y profesoras y de las Administraciones locales. Podrá formar parte
@@ -394,7 +395,7 @@ Secretaría Virtual.
 El acceso a la plataforma telemática por cualquiera de los medios indicados en el párrafo anterior, posibilitará la
 identificación y firma electrónica de las solicitudes, así como su presentación en el registro electrónico, sin que sea
 necesario imprimir, ni deba presentarse posteriormente de forma presencial en un registro, conforme a lo previsto
-en los artículos 9, 10 y 16 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las
+en los artículos 9, 10 y 16 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las
 Administraciones Públicas.
 La documentación que, en su caso, deba presentarse acompañando a las solicitudes, deberá ser digitalizada y
 presentada a través de la plataforma telemática como archivos adjuntos a las solicitudes.
@@ -406,7 +407,7 @@ AÑO XLI  Núm. 15
 1948
 
 Las solicitudes también podrán presentarse a través de cualquiera de los medios presenciales previstos en el artículo
-16, apartado 4, de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones
+16, apartado 4, de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones
 públicas, en la forma prevista en la correspondiente convocatoria. De optar por cualquiera de estos medios, las
 solicitudes deberán acompañarse de la documentación que, en su caso corresponda, de acuerdo con lo previsto en
 la correspondiente convocatoria.
@@ -414,13 +415,13 @@ Los centros docentes deberán ser informados de las solicitudes de admisión que
 5. Los diferentes plazos, la forma de presentación de solicitudes y la documentación que, en su caso deba aportarse,
 serán los que se especifiquen en la correspondiente convocatoria anual.
 ### Artículo 13. Control y verificación de la documentación.
-1. De acuerdo con el artículo 28, de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común
+1. De acuerdo con el artículo 28, de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común
 de las Administraciones Públicas, la Administración educativa podrá realizar las comprobaciones pertinentes, en
 relación con la información o documentación obrante o elaborada en cualquier Administración, entidad u organismo
 público relativa a los datos que se declaran en la solicitud salvo que las personas interesadas se opongan o, en
 caso de requerirlo una ley especial, no autoricen expresamente dicha comprobación de oficio, en cuyo caso deberán
 presentar, junto a su solicitud, la documentación acreditativa de los criterios que se valoran en el artículo 11, apartado
-1 del Decreto 126/2021, de 28 de diciembre. De la misma manera, cualquier otra documentación que sea necesaria
+1 del [Decreto 126/2021](./D126_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 28 de diciembre. De la misma manera, cualquier otra documentación que sea necesaria
 para acreditar los requisitos de participación o los criterios de baremación y no sea emitida por una administración
 pública o no esté disponible en las correspondientes plataformas de intermediación de datos, redes corporativas u
 otros sistemas electrónicos habilitados al efecto, deberá ser aportada por la persona solicitante.
@@ -433,7 +434,7 @@ correspondiente.
 4. Cuando la documentación no sea aportada o no se ajuste a lo establecido, se requerirá a la persona interesada
 para que la aporte o subsane en el plazo de diez días. En el supuesto de que no se atienda a dicho requerimiento
 en el plazo conferido para ello, no se baremará el apartado correspondiente con la valoración prevista al efecto en
-el artículo 11 Decreto 126/2021, de 28 de diciembre.
+el artículo 11 [Decreto 126/2021](./D126_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 28 de diciembre.
 5. Las direcciones de los centros públicos y los titulares de los centros privados concertados podrán requerir a las
 personas solicitantes, cuanta documentación complementaria sea precisa para la justificación de todos o parte de
 los criterios de admisión, a instancia de las Comisiones de Garantías de Admisión, por motivo de denuncia o cuando
@@ -466,7 +467,7 @@ con anterioridad al inicio del curso escolar para el que se solicita puesto esco
 1. Finalizado el plazo de presentación de solicitudes, y en aras de garantizar una adecuada y equilibrada distribución
 del alumnado con necesidad específica de apoyo educativo, en cada Delegación Provincial de la Consejería
 competente en materia de educación, se constituirá una comisión específica, conforme a lo especificado en el
-artículo 14, apartado 2 del Decreto 126/2021, de 28 de diciembre, presidida por un representante del Servicio de
+artículo 14, apartado 2 del [Decreto 126/2021](./D126_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 28 de diciembre, presidida por un representante del Servicio de
 Inspección de Educación y con la participación de asesores y asesoras de Inclusión Educativa, que decidirá la
 escolarización del alumnado con necesidades educativas especiales en función del número de puestos ofertados,
 de la petición del centro realizada por las personas solicitantes y de los respectivos informes psicopedagógicos y/o
@@ -490,7 +491,7 @@ caso, del mismo modo que lo dispuesto en el artículo 5, apartado 4 de la presen
 3. Para el resto de las personas solicitantes, los consejos escolares de los centros públicos y los titulares de los
 centros privados concertados verificarán la valoración provisional de los criterios de admisión alegados por los
 solicitantes de sus propios centros que será facilitada por la Consejería competente en materia de educación
-conforme al baremo establecido en el artículo 11 del Decreto 126/2021, de 28 de diciembre.
+conforme al baremo establecido en el artículo 11 del [Decreto 126/2021](./D126_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 28 de diciembre.
 4. Para la valoración del expediente académico en la admisión a las enseñanzas de Bachillerato se establecen los
 siguientes tramos y correspondencias:
 a) Nota media entre 5 y 5,99: 1 punto.
@@ -532,7 +533,7 @@ privados concertados realizarán una propuesta de resolución a las reclamacione
 garantizar su respuesta coordinada con las respectivas Delegaciones y Comisiones de Garantías de Admisión
 provinciales.
 10. Una vez resueltas las reclamaciones a la baremación provisional y las situaciones de empate entre solicitantes
-mediante los procedimientos establecidos en el artículo 12, apartados 2 y 3 del Decreto 126/2021, de 28 de
+mediante los procedimientos establecidos en el artículo 12, apartados 2 y 3 del [Decreto 126/2021](./D126_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 28 de
 diciembre, y para una mayor garantía y transparencia del proceso de admisión, la Consejería competente en materia
 de educación facilitará a los consejos escolares de los centros públicos, a los titulares de los centros privados
 concertados y a la correspondiente Comisión de Garantías de Admisión, la baremación definitiva de las solicitudes y
@@ -654,7 +655,7 @@ en este proceso de vacantes resultantes y, en el caso de no obtener plaza escola
 educativa, con la supervisión de la correspondiente Comisión de Garantías de Admisión, les adjudicará una plaza
 escolar.
 6. Las personas titulares de las Delegaciones Provinciales de la Consejería competente en materia de educación,
-conforme al procedimiento especificado en el artículo 11, apartado 8 del Decreto 126/2021, de 28 de diciembre,
+conforme al procedimiento especificado en el artículo 11, apartado 8 del [Decreto 126/2021](./D126_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 28 de diciembre,
 escolarizará de oficio a aquellas personas solicitantes cuya instancia no haya sido valorada al haberse detectado
 falsedad en los datos aportados o por ocultación de información de las que haya podido deducirse intención de
 engaño en beneficio propio, y cuya reclamación al respecto, en caso de haber sido presentada, hubiera sido
@@ -682,7 +683,7 @@ Delegaciones Provinciales de la Consejería competente en materia de educación 
 tras los plazos de matriculación de las plazas adjudicadas en el proceso de vacantes resultantes y una vez iniciado
 el curso escolar, así como de las solicitudes de puesto escolar que se realicen, para su gestión coordinada y con la
 supervisión de la Comisión Provincial de Garantías de Admisión.
-De acuerdo con el artículo 4, apartado 2 del Decreto 126/2021, de 28 de diciembre, las Delegaciones Provinciales
+De acuerdo con el artículo 4, apartado 2 del [Decreto 126/2021](./D126_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 28 de diciembre, las Delegaciones Provinciales
 de la Consejería competente en materia de educación autorizarán, como medida extraordinaria, un incremento de
 hasta un diez por ciento del número máximo de alumnos por aula en los centros públicos y privados concertados,
 siempre que no haya vacantes suficientes en una misma área de escolarización, bien para atender necesidades
@@ -737,3 +738,6 @@ AÑO XLI  Núm. 15
 
 ### Fundamentos de Derecho
 - [**D126/2021**](./D126_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+

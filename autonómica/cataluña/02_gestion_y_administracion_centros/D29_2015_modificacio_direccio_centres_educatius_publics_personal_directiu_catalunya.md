@@ -32,12 +32,11 @@ fundamentos_derecho:
 - norma_id: norm-cat-l12-2009
 - norma_id: norm-cat-d155-2010
 ---
-
 # Decret 29/2015, de 3 de març, de modificació del Decret 155/2010, de 2 de novembre, de la direcció dels centres educatius públics i del personal directiu professional docent.
 
 ## Preámbulo
 
-La nova redacció dels articles 133, 134.1, 135 i 136 de la Llei orgànica 2/2006, de 3 de maig, d’educació (LOE), introdueix modificacions importants en el procediment de selecció de la direcció del centre públic i en el seu nomenament, que fan necessari modificar el Decret 155/2010, de 2 novembre, de la direcció dels centres educatius públics i del personal directiu professional docent, per tal d’adequar-lo a les previsions bàsiques de la LOE.
+La nova redacció dels articles 133, 134.1, 135 i 136 de la Llei orgànica 2/2006, de 3 de maig, d’educació (LOE), introdueix modificacions importants en el procediment de selecció de la direcció del centre públic i en el seu nomenament, que fan necessari modificar el [Decret 155/2010](./D155_2010_direccio_centres_educatius_publics_personal_directiu.md), de 2 novembre, de la direcció dels centres educatius públics i del personal directiu professional docent, per tal d’adequar-lo a les previsions bàsiques de la LOE.
 
 Entre altres novetats, en el procediment de selecció de la direcció s’introdueix, com a requisit per poder participar en el concurs de mèrits, tenir la certificació acreditativa d’haver superat un curs de formació sobre l’exercici de la funció directiva, impartit per les administracions educatives de les comunitats autònomes o pel Ministeri d’Educació, Cultura i Esport.
 
@@ -59,7 +58,7 @@ Per tal d’incrementar el nombre de centres on es presenten candidatures amb pr
 
 Finalment, per tal de procedir a un major reconeixement dels docents que han exercit la direcció un mínim de vuit cursos escolars amb avaluació positiva, s’han incorporat els requisits d’un segon procediment per a l’acreditació de directiu professional docent.
 
-En conseqüència, aquest Decret modifica els articles 13, 14, 15, 16, 17, 18, 19, 20, 21, 27, 36 i l’annex 2 del Decret 155/2010, de 2 de novembre, afegeix una nova disposició addicional vuitena referida a les habilitacions i acreditacions de directors expedides a l’entrada en vigor de la Llei orgànica 8/2013 i també afegeix una nova disposició transitòria 4, que regula la valoració com a mèrit de la certificació d’un curs de formació sobre la funció directiva, l’excepció temporal del requisit de l’esmentada certificació acreditativa d’haver superat un curs de formació directiva i el programa específic de formació per a la incorporació a l’exercici de la direcció d’aquells candidats que no disposin de cap dels requisits, acreditacions o habilitacions previstes a l’article 14.1.d), i deroga l’article 28, sobre el programa específic de formació per a la incorporació a l’exercici de la direcció.
+En conseqüència, aquest Decret modifica els articles 13, 14, 15, 16, 17, 18, 19, 20, 21, 27, 36 i l’annex 2 del [Decret 155/2010](./D155_2010_direccio_centres_educatius_publics_personal_directiu.md), de 2 de novembre, afegeix una nova disposició addicional vuitena referida a les habilitacions i acreditacions de directors expedides a l’entrada en vigor de la Llei orgànica 8/2013 i també afegeix una nova disposició transitòria 4, que regula la valoració com a mèrit de la certificació d’un curs de formació sobre la funció directiva, l’excepció temporal del requisit de l’esmentada certificació acreditativa d’haver superat un curs de formació directiva i el programa específic de formació per a la incorporació a l’exercici de la direcció d’aquells candidats que no disposin de cap dels requisits, acreditacions o habilitacions previstes a l’article 14.1.d), i deroga l’article 28, sobre el programa específic de formació per a la incorporació a l’exercici de la direcció.
 
 Aquest Decret es dicta en virtut de la competència atribuïda a la Generalitat de Catalunya per l’article 131, apartats 2 i 3, de l’Estatut d’autonomia de Catalunya, i d’acord amb les previsions de la Llei 12/2009, del 10 de juliol, d’educació, sobre la selecció i nomenament del director o directora, el projecte de direcció i la formació de l’exercici de la funció directiva, i s’ha tramitat d’acord amb l’article 59 i següents de la Llei 26/2010, del 3 d’agost, de règim jurídic i de procediment de les administracions públiques de Catalunya, i amb la Llei 13/2008, de 5 de novembre, de la presidència de la Generalitat i del Govern, amb el dictamen del Consell Escolar de Catalunya, efectuat el tràmit previ de consulta i participació amb els representants del personal al servei de les administracions públiques, i amb l’informe de la Comissió de Govern Local.
 
@@ -69,7 +68,7 @@ Decreto:
 
 Article 1
 
-Es modifiquen els articles 13, 14, 15, 16, 17, 18, 19, 20, 21, 27, 36 i l’annex 2 del Decret 155/2010, de 2 de novembre, que queden redactats de la manera següent:
+Es modifiquen els articles 13, 14, 15, 16, 17, 18, 19, 20, 21, 27, 36 i l’annex 2 del [Decret 155/2010](./D155_2010_direccio_centres_educatius_publics_personal_directiu.md), de 2 de novembre, que queden redactats de la manera següent:
 
 “Article 13
 
@@ -393,7 +392,7 @@ de participació i valoració de mèrits en les convocatòries que es realitzin 
 
 ### Disposició derogatòria
 
-Es deroga l’article 28 del Decret 155/2010, de 2 de novembre.
+Es deroga l’article 28 del [Decret 155/2010](./D155_2010_direccio_centres_educatius_publics_personal_directiu.md), de 2 de novembre.
 
 ### Disposició final
 
@@ -408,3 +407,15 @@ President de la Generalitat de Catalunya
 Irene Rigau i Oliver
 
 Consellera d’Ensenyament
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Modifica**: [**D155/2010**](./D155_2010_direccio_centres_educatius_publics_personal_directiu.md)
+
+### Fundamentos de Derecho
+- [**L 12/2009**](../01_marco_normativo_general_y_organico/L12_2009_educacion_cataluna.md)
+- [**D155/2010**](./D155_2010_direccio_centres_educatius_publics_personal_directiu.md)
+

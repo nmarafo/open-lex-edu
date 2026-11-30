@@ -26,9 +26,7 @@ tags:
 - personal docente
 - centros educativos
 - Extremadura
-relaciones:
-  deroga:
-  - norma_id: norm-ext-d237-2023
+relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-ext-d-237-2023

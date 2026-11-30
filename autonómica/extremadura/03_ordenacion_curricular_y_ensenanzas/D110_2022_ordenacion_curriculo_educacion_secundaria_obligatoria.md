@@ -13,7 +13,7 @@ fecha_disposicion: '2022-08-22'
 fecha_publicacion: '2022-08-25'
 boletin: DOE
 numero_boletin: '164'
-estado: Vigente
+estado: Modificada
 redaccion: pdf_oficial_doe
 fuente_oficial: https://doe.juntaex.es/pdfs/doe/2022/1640o/22040165.pdf
 clasificacion:
@@ -24,7 +24,11 @@ tags:
 - currículo
 - LOMLOE
 - Educación Secundaria Obligatoria
-relaciones: {}
+relaciones:
+  modificado_por:
+  - norma_id: norm-ext-d-155-2026
+    motivo: Modificado por el Decreto 155/2026, de 28 de julio, por el que se modifica
+      el Decreto 110/2022 de ordenación y currículo de la ESO.
 fundamentos_derecho:
 - norma_id: norm-es-2007-6115
 - norma_id: norm-es-2010-11426
@@ -40,7 +44,6 @@ fundamentos_derecho:
 - norma_id: norm-ext-d-128-2021
 - norma_id: norm-ext-l-4-2011
 ---
-
 # Decreto 110/2022, de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación Secundaria Obligatoria para la Comunidad Autónoma de Extremadura
 
 ## Preámbulo
@@ -141,7 +144,7 @@ de la Constitución española y las leyes orgánicas que lo desarrollen.
 Mediante el Real Decreto 1801/1999, de 26 de noviembre, se efectuó el traspaso de funcio­
 nes y servicios de la Administración del Estado a la Comunidad Autónoma de Extremadura en
 materia de enseñanza no universitaria.
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación, modificada por la Ley Orgánica 3/2020,
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por la Ley Orgánica 3/2020,
 de 29 de diciembre, introduce en la anterior redacción de la norma importantes cambios,
 muchos de ellos derivados, tal y como indica la propia ley en su exposición de motivos, de
 la conveniencia de revisar las medidas previstas en el texto original con objeto de adaptar el
@@ -166,7 +169,7 @@ de establecer el currículo correspondiente para su ámbito territorial, del que
 los aspectos básicos antes mencionados. Finalmente, corresponderá a los propios centros
 desarrollar y completar, en su caso, el currículo de las diferentes etapas y ciclos en el uso de
 su autonomía, tal y como se recoge en la propia ley.
-El Real Decreto 217/2022, de 29 de marzo, por el que se establece la ordenación y las en­
+El [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo, por el que se establece la ordenación y las en­
 señanzas mínimas de la Educación Secundaria Obligatoria, establece los objetivos, fines y
 
 NÚMERO 164
@@ -188,12 +191,12 @@ una medida de carácter excepcional, por lo que solo se podrá utilizar una vez 
 curso y dos veces como máximo a lo largo de la enseñanza obligatoria. Para la titulación será
 preciso que el alumnado alcance las competencias y los objetivos de la etapa. En cualquier
 caso, las decisiones serán adoptadas de manera colegiada por el equipo docente.
-En el marco de lo establecido en el Real Decreto 217/2022 de 29 de marzo, y en el ejercicio
+En el marco de lo establecido en el [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md) de 29 de marzo, y en el ejercicio
 de sus competencias, corresponde a la Consejería competente en materia de educación con­
 cretar los elementos constitutivos del currículo y aprobar su desarrollo para su aplicación en
 los centros docentes de la Comunidad Autónoma de Extremadura.
 Constituye un referente prioritario del currículo la apuesta de la comunidad educativa extre­
-meña por el fomento del plurilingüismo, tal como establece la Ley 4/2011, de 7 de marzo, de
+meña por el fomento del plurilingüismo, tal como establece la [Ley 4/2011](../01_marco_normativo_general_y_organico/L4_2011_educacion_extremadura.md), de 7 de marzo, de
 Educación de Extremadura en su título IV, capítulo II. El currículo, según se dice en el artículo
 74.3, perseguirá la adquisición de la competencia comunicativa en al menos dos lenguas ex­
 tranjeras, de acuerdo con los objetivos de la Unión Europea. Consecuentemente, atendiendo
@@ -201,7 +204,7 @@ a ese contexto de ciudadanía europea, se afianza la importancia de la Segunda L
 tranjera en este currículo, con singular atención al portugués.
 Otro aspecto prioritario de la Ley de Educación de Extremadura es la promoción del uso
 educativo de las Tecnologías de la Información y la Comunicación (TIC), cuya importancia
-en relación con el currículo es igualmente reconocida en el Real Decreto 217/2022, al incluir
+en relación con el currículo es igualmente reconocida en el [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), al incluir
 entre los objetivos generales de la etapa, en su artículo 7, letra e), lo siguiente: “Desarrollar
 destrezas básicas en la utilización de las fuentes de información para, con sentido crítico, ad­
 quirir nuevos conocimientos. Desarrollar las competencias tecnológicas básicas y avanzar en
@@ -274,7 +277,7 @@ madurez, conocimientos y habilidades que le permitan completar la construcción 
 identidad y le faciliten la elaboración de proyectos de vida personales vinculados a valores demo­
 cráticos y de igualdad de derechos en el marco de una sociedad en constante evolución.
 El presente decreto se adecúa a los principios de buena regulación contenidos en el artículo
-129 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Ad­
+129 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Ad­
 ministraciones Públicas; en particular, a los principios de necesidad, eficacia, proporcionali­
 dad, seguridad jurídica, transparencia y eficiencia.
 Así, de acuerdo con los principios de necesidad y eficacia, la iniciativa normativa se encuentra
@@ -302,8 +305,8 @@ Principios generales
 ### Artículo 1. Objeto y ámbito de aplicación.
 1. El objeto del presente decreto es establecer la ordenación y el currículo para la Educación
 Secundaria Obligatoria en Extremadura, de acuerdo con lo dispuesto en los artículos 6 y en
-el capítulo III del Título I de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, en su
-redacción vigente, y en el Real Decreto 217/2022, de 29 de marzo, por el que se establecen
+el capítulo III del Título I de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en su
+redacción vigente, y en el [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo, por el que se establecen
 la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria.
 2. Este decreto será de aplicación en todos los centros docentes que impartan las enseñanzas
 de Educación Secundaria Obligatoria en la Comunidad Autónoma de Extremadura.
@@ -428,7 +431,7 @@ nos y alumnas que manifiesten dificultades especiales de aprendizaje o de integr
 actividad ordinaria de los centros, del alumnado de alta capacidad intelectual y del alumna­
 do con discapacidad, así como del alumnado de incorporación tardía al sistema educativo.
 ### Artículo 6. Objetivos de la Educación Secundaria Obligatoria.
-De conformidad con el artículo 7 del Real Decreto 217/2022, de 29 de marzo, la Educación Se­
+De conformidad con el artículo 7 del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo, la Educación Se­
 cundaria Obligatoria contribuirá a desarrollar en el alumnado las capacidades que le permita:
 
 a) Asumir responsablemente sus deberes, conocer y ejercer sus derechos en el respeto a
@@ -515,7 +518,7 @@ menta el resto de decisiones curriculares, así como las estrategias y orientaci
 dológicas en la práctica lectiva.
 3. En el anexo I de este decreto se definen cada una de las competencias clave y el Perfil de
 salida del alumnado al término de la enseñanza básica.
-4. Las enseñanzas mínimas establecidas en el Real Decreto 217/2022, tienen por objeto ga­
+4. Las enseñanzas mínimas establecidas en el [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), tienen por objeto ga­
 rantizar el desarrollo de las competencias clave previsto en el Perfil de salida del citado real
 decreto. El presente decreto establece el currículo de la Educación Secundaria Obligatoria
 para Extremadura. Los centros lo concretarán en su proyecto educativo teniendo como
@@ -558,7 +561,7 @@ lores, del desarrollo sostenible, de la igualdad entre mujeres y hombres, de la 
 trato y no discriminación y de la prevención de la violencia contra las niñas y las mujeres,
 del acoso y del ciberacoso escolar, así como de la cultura de paz y los derechos humanos. El
 proyecto educativo del centro recogerá asimismo la estrategia digital del centro, de acuer­
-do con lo establecido en el artículo 111 bis.5 de la Ley Orgánica 2/2006, de 3 de mayo.
+do con lo establecido en el artículo 111 bis.5 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 2. Dicho proyecto, que deberá hacerse público por los medios que el centro estime oportunos
 y siempre antes del inicio del curso escolar, estará enmarcado en unas líneas estratégicas
 y tendrá en cuenta las características del entorno social, económico, natural y cultural del
@@ -571,7 +574,7 @@ NÚMERO 164
 Jueves 25 de agosto de 2022
 42546
 inclusión educativa como valores fundamentales, así como los principios y objetivos recogidos
-en la Ley citada en el punto anterior y en la Ley Orgánica 8/1985 de 3 de julio, reguladora del
+en la Ley citada en el punto anterior y en la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md) de 3 de julio, reguladora del
 Derecho a la Educación, especificando medidas académicas que se adoptarán para favorecer
 y formar en la igualdad particularmente entre mujeres y hombres.
 3. Los centros adoptarán las medidas necesarias para compensar las carencias que pudieran
@@ -954,7 +957,7 @@ rada, aplicada y evaluada por el departamento de coordinación didáctica corres
 NÚMERO 164
 Jueves 25 de agosto de 2022
 42555
-6. En cumplimiento de lo establecido en el artículo 77 de la Ley 4/2011, de 7 de marzo, de
+6. En cumplimiento de lo establecido en el artículo 77 de la [Ley 4/2011](../01_marco_normativo_general_y_organico/L4_2011_educacion_extremadura.md), de 7 de marzo, de
 Educación de Extremadura, en los centros sostenidos con fondos públicos, dentro de la
 oferta correspondiente a la materia Segunda Lengua Extranjera, una de las lenguas ofer­
 tadas ha de ser necesariamente el portugués. La Consejería competente en materia de
@@ -1010,7 +1013,7 @@ de la plantilla del centro.
 1. El calendario escolar de los centros educativos, que concretará anualmente la Consejería
 competente en materia de educación, fijará un mínimo de 175 días lectivos para las en­
 señanzas obligatorias, de acuerdo con lo establecido en la disposición adicional cuarta del
-Real Decreto 217/2022.
+[Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md).
 2. Con carácter general, el horario escolar semanal para el alumnado de cada uno de los cur­
 sos de la Educación Secundaria Obligatoria comprenderá 30 periodos lectivos, distribuidos
 de lunes a viernes, de 55 minutos efectivos de duración cada uno, incluido el periodo lec­
@@ -1155,7 +1158,7 @@ nera flexible y para adoptar las medidas de atención a la diversidad de caráct
 específica de apoyo educativo- que se consideren más adecuadas y permitan el mayor
 aprovechamiento de los recursos de que se disponga.
 ### Artículo 21. Atención al alumnado con necesidad específica de apoyo educativo.
-1. De acuerdo con lo establecido en el artículo 71 de la Ley Orgánica 2/2006, de 3 de mayo, de
+1. De acuerdo con lo establecido en el artículo 71 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de
 Educación, se entiende por alumnado con necesidad específica de apoyo educativo aquellos
 alumnos y alumnas que requieran una atención educativa diferente a la ordinaria, bien sea
 por presentar necesidades educativas especiales, por retraso madurativo, por trastornos
@@ -1315,11 +1318,11 @@ tido por el respectivo profesorado de Apoyo al Área de Ciencias o Tecnología; 
 de carácter práctico será impartido por el profesorado de la especialidad de Apoyo al Área
 Práctica, todos ellos integrados en el Departamento de Orientación. En este último caso
 podrá contarse, en su defecto, con el profesorado de la especialidad de Tecnología.
-11. En cualquier caso, se estará a lo dispuesto sobre el particular en el Real Decreto 1834/2008,
+11. En cualquier caso, se estará a lo dispuesto sobre el particular en el [Real Decreto 1834/2008](../../../estatal/02_gestion_y_administracion_centros/RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md),
 de 8 de noviembre, por el que se definen las condiciones de formación para el ejercicio
 de la docencia en la Educación Secundaria Obligatoria, el Bachillerato, la Formación Pro­
 fesional y las enseñanzas de régimen especial y se establecen las especialidades de los
-cuerpos docentes de Enseñanza Secundaria, modificado por el Real Decreto 665/2015, de
+cuerpos docentes de Enseñanza Secundaria, modificado por el [Real Decreto 665/2015](../../../estatal/02_gestion_y_administracion_centros/RD665_2015_desarrollan_determinadas_disposiciones_relativas_ejercicio_docencia.md), de
 17 de julio, por el que se desarrollan determinadas disposiciones relativas al ejercicio de
 la docencia en la Educación Secundaria Obligatoria, el Bachillerato, la Formación Profe­
 sional y las enseñanzas de régimen especial, a la formación inicial del profesorado y a las
@@ -1528,7 +1531,7 @@ Jueves 25 de agosto de 2022
 42570
 medida favorece la adquisición de las competencias clave establecidas para la etapa. En
 este caso se podrá prolongar un año el límite de edad al que se refiere el artículo 4.2 de la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 8. En todo caso, la permanencia en el mismo curso se planificará de manera que las condicio­
 nes curriculares se adapten a las necesidades del alumnado y estén orientadas a la supera­
 ción de las dificultades detectadas, así como al avance y profundización en los aprendizajes
@@ -1571,7 +1574,7 @@ número de años cursados y el nivel de adquisición de las competencias clave d
 el Perfil de salida.
 5. Quienes, una vez finalizado el proceso de evaluación de cuarto curso de Educación Secun­
 daria Obligatoria, no hayan obtenido el título y hayan superado los límites de edad esta­
-blecidos en el artículo 4.2 de la Ley Orgánica 2/2006, de 3 de mayo, teniendo en cuenta
+blecidos en el artículo 4.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, teniendo en cuenta
 asimismo la prolongación excepcional de la permanencia en la etapa establecida en el
 ### artículo 29.7 de este Decreto, podrán hacerlo en los dos cursos siguientes a través de la
 realización de pruebas o actividades extraordinarias de las materias que no hayan supera­
@@ -1584,7 +1587,7 @@ ción, que será responsabilidad de la Consejería competente en materia de educ
 carácter informativo, formativo y orientador para los centros, para el profesorado, para el
 alumnado y sus familias o tutores legales y para el conjunto de la comunidad educativa. Esta
 evaluación, de carácter censal, tendrá como marco de referencia el establecido en el artículo
-144.1 de la Ley Orgánica 2/2006, de 3 de mayo.
+144.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 ### Artículo 32. Derecho del alumnado a una evaluación objetiva.
 Para favorecer y garantizar el efectivo cumplimiento del derecho que asiste al alumnado a una
 evaluación objetiva y a que su dedicación, esfuerzo y rendimiento sean valorados y recono­
@@ -1605,14 +1608,14 @@ NÚMERO 164
 Jueves 25 de agosto de 2022
 42572
 al alumno o alumna de que se trate, sin perjuicio del respeto a las garantías establecidas en la
-Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los
+[Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos Personales y garantía de los
 derechos digitales, y demás normativa aplicable en materia de protección de datos de carácter
 personal. A tal fin, el acceso a las actas de evaluación podrá sustituirse por un boletín individua­
 lizado con la información del acta referida al alumno o alumna de que se trate.
 ### Artículo 34. Documentos e informes de evaluación.
 1. Los documentos oficiales de evaluación son las actas de evaluación, el expediente acadé­
 mico, el historial académico y el informe personal por traslado, regulados todos ellos en los
-artículos 31, 32 y 34 del Real Decreto 217/2022. Dichos documentos serán desarrollados
+artículos 31, 32 y 34 del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md). Dichos documentos serán desarrollados
 mediante la orden reguladora en materia de evaluación que establecerá la Consejería com­
 petente en materia de educación. Igualmente, desarrollará los procedimientos oportunos
 para garantizar la autenticidad de los documentos oficiales de evaluación, la integridad de
@@ -1625,13 +1628,13 @@ Los documentos oficiales de evaluación deberán recoger siempre la norma de la 
 competente en materia de educación que establece el currículo correspondiente. Cuando
 hayan de surtir efectos fuera del ámbito de una comunidad autónoma cuya lengua tenga
 estatutariamente atribuido carácter oficial, se estará a lo dispuesto en el artículo 15.3 de
-la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Adminis­
+la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Adminis­
 traciones Públicas.
 3. Los documentos oficiales de evaluación podrán ser sustituidos por sus equivalentes realizados
 por medios electrónicos, informáticos o telemáticos, siempre que quede garantizada su au­
 tenticidad, integridad y conservación, y se cumplan las garantías y los requisitos establecidos
-por la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía
-de los derechos digitales, por la Ley 39/2015, de 1 de octubre, del Procedimiento Administra­
+por la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos Personales y garantía
+de los derechos digitales, por la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administra­
 tivo Común de las Administraciones Públicas, y por la normativa que las desarrolla.
 4. El expediente electrónico estará constituido, al menos, por los datos contenidos en los do­
 cumentos oficiales de evaluación, y cumplirá con lo establecido en el Real Decreto 4/2010,
@@ -1685,7 +1688,7 @@ y los centros establecerán mecanismos para favorecer la coordinación entre las
 etapas.
 ### Disposición adicional primera. Enseñanzas de religión.
 1. Las enseñanzas de religión se incluirán en la Educación Secundaria Obligatoria de acuerdo
-con lo establecido en la Disposición adicional primera del Real Decreto 217/2022, de 29 de
+con lo establecido en la Disposición adicional primera del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de
 marzo, por el que se establece la ordenación y las enseñanzas mínimas de la Educación
 Secundaria Obligatoria.
 2. Los centros docentes garantizarán que los padres, madres o tutores legales, o en su caso
@@ -1734,7 +1737,7 @@ normativa que rija con carácter general para esta etapa educativa. Deberá ser 
 con los valores del proyecto educativo del centro y ajustarse a lo establecido en la Progra­
 mación General Anual.
 ### Disposición adicional segunda. Educación de personas adultas.
-1. De acuerdo con lo dispuesto en el artículo 68.1 de la Ley Orgánica 2/2006, de 3 de mayo,
+1. De acuerdo con lo dispuesto en el artículo 68.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo,
 las personas adultas que quieran adquirir las competencias y los conocimientos corres­
 pondientes a la Educación Secundaria Obligatoria contarán con una oferta adaptada a sus
 condiciones y necesidades, que se regirá por los principios de igualdad de oportunidades,
@@ -1742,7 +1745,7 @@ no discriminación, accesibilidad universal, movilidad y transparencia, y podrá
 a través de la enseñanza presencial, semipresencial y también mediante la educación a
 distancia. Estas enseñanzas serán impartidas en centros docentes ordinarios o específicos,
 de acuerdo con lo establecido por la Consejería competente en materia de educación.
-2. Según establece la disposición adicional tercera del Real Decreto 217/2022, de 29 de mar­
+2. Según establece la disposición adicional tercera del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de mar­
 zo, con objeto de que el alumnado adquiera una visión integrada del saber que le permita
 desarrollar las competencias y afrontar con éxito los principales retos y desafíos globales
 del siglo XXI, las enseñanzas de esta etapa se organizarán de forma modular en tres ám­
@@ -1765,7 +1768,7 @@ c) Ámbito Científico-tecnológico, en el que se integrarán las enseñanzas r
 Geología, Matemáticas y Tecnología y Digitalización.
 3. Las Administraciones educativas incorporarán a los correspondientes ámbitos, si así lo
 consideran conveniente, aspectos curriculares de las restantes materias a las que hacen
-referencia los artículos 8 y 9 del Real Decreto 217/2022, de 29 de marzo.
+referencia los artículos 8 y 9 del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo.
 4. La organización de estas enseñanzas deberá permitir su realización en dos cursos, garanti­
 zando, en todo caso, el logro de las competencias establecidas en el Perfil de salida.
 5. La Consejería competente en materia de educación establecerá los procedimientos para el
@@ -1805,11 +1808,11 @@ del alumnado al que vayan dirigidos, así como al currículo establecido para ca
 el presente decreto.
 3. Asimismo, los materiales curriculares deberán reflejar y fomentar el respeto a los princi­
 pios, valores, libertades, derechos y deberes constitucionales, así como a los principios
-y valores declarados en estos textos legales: la Ley Orgánica 2/2006, de 3 de mayo, de
-Educación; la Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral
-contra la Violencia de Género; la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad
+y valores declarados en estos textos legales: la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de
+Educación; la [Ley Orgánica 1/2004](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre, de Medidas de Protección Integral
+contra la Violencia de Género; la [Ley Orgánica 3/2007](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md), de 22 de marzo, para la igualdad
 efectiva de mujeres y hombres; la Ley 8/2011, de 23 de marzo, de Igualdad entre mujeres
-y hombres y contra la violencia de género en Extremadura y la Ley Orgánica 8/2021, de 4
+y hombres y contra la violencia de género en Extremadura y la [Ley Orgánica 8/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md), de 4
 de junio, de protección integral a la infancia y la adolescencia frente a la violencia. Valores
 todos ellos a los que ha de ajustarse toda la actividad educativa.
 4. La edición elegida de los libros de texto no podrá ser sustituida durante un periodo míni­
@@ -1828,11 +1831,11 @@ proceso de enseñanza y aprendizaje, velando por el respeto a los principios y v
 tenidos en la Constitución española y a lo dispuesto en el presente decreto.
 ### Disposición adicional cuarta. Atribución docente y asignación de materias.
 1. La dirección de los centros docentes velará por que la asignación de materias a los departa­
-mentos de coordinación didáctica se ajuste a lo establecido en el Real Decreto 1834/2008,
+mentos de coordinación didáctica se ajuste a lo establecido en el [Real Decreto 1834/2008](../../../estatal/02_gestion_y_administracion_centros/RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md),
 de 8 de noviembre, por el que se definen las condiciones de formación para el ejercicio
 de la docencia en la Educación Secundaria Obligatoria, el Bachillerato, la Formación Pro­
 fesional y las enseñanzas de régimen especial y se establecen las especialidades de los
-cuerpos docentes de Enseñanza Secundaria, modificado por el Real Decreto 665/2015, de
+cuerpos docentes de Enseñanza Secundaria, modificado por el [Real Decreto 665/2015](../../../estatal/02_gestion_y_administracion_centros/RD665_2015_desarrollan_determinadas_disposiciones_relativas_ejercicio_docencia.md), de
 17 de julio, por el que se desarrollan determinadas disposiciones relativas al ejercicio de la
 
 NÚMERO 164
@@ -1842,10 +1845,10 @@ docencia en la Educación Secundaria Obligatoria, el Bachillerato, la Formación
 y las enseñanzas de régimen especial, a la formación inicial del profesorado y a las espe­
 cialidades de los cuerpos docentes de Enseñanza Secundaria.
 2. Por lo que respecta a las exigencias de titulación y especialización de los profesores de los
-centros privados, se ha de tener en cuenta el Real Decreto 860/2010, de 2 de julio, por el
+centros privados, se ha de tener en cuenta el [Real Decreto 860/2010](../../../estatal/02_gestion_y_administracion_centros/RD860_2010_regulan_condiciones_formacion_inicial_profesorado_centros.md), de 2 de julio, por el
 que se regulan las condiciones de formación inicial del profesorado de los centros privados
 para ejercer la docencia en las enseñanzas de Educación Secundaria Obligatoria o de Ba­
-chillerato, modificado por el Real Decreto 665/2015, de 17 de julio.
+chillerato, modificado por el [Real Decreto 665/2015](../../../estatal/02_gestion_y_administracion_centros/RD665_2015_desarrollan_determinadas_disposiciones_relativas_ejercicio_docencia.md), de 17 de julio.
 3. La atribución a las diferentes especialidades docentes de determinadas materias optativas
 se realizará como sigue:
 
@@ -10847,7 +10850,7 @@ que deben orientar las propuestas de los centros a su alumnado y en todas las et
 “la innovación e inclusión educativa, la igualdad entre hombres y mujeres, el emprendimiento, la
 creatividad, la investigación, la educación para el consumo responsable y el desarrollo sostenible,
 la educación para la salud, emocional y en valores, la potenciación del aprendizaje significativo”.
-Dentro del contexto extremeño, la ley 4/2011, de 7 de marzo, de Educación de Extremadura,
+Dentro del contexto extremeño, la [ley 4/2011](../01_marco_normativo_general_y_organico/L4_2011_educacion_extremadura.md), de 7 de marzo, de Educación de Extremadura,
 se contemplan como aspectos prioritarios en el currículo la “capacidad emprendedora y la
 inteligencia emocional como ejes transversales”, así como se recoge “el deber de respetar los
 diversos ritmos de aprendizaje, atendiendo a la diversidad del alumnado en función de sus
@@ -31695,6 +31698,9 @@ Comunicación en Lengua Extranjera
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
+### Relaciones Directas
+- **Modificado por**: [**D155_2026 Modificacion Ordenacion y Curriculo ESO Extremadura**](./D155_2026_modificacion_ordenacion_curriculo_educacion_secundaria_obligatoria.md)
+
 ### Fundamentos de Derecho
 - [**BOE-A-2007-6115**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
 - [**BOE-A-2010-11426**](../../../estatal/02_gestion_y_administracion_centros/RD860_2010_regulan_condiciones_formacion_inicial_profesorado_centros.md)
@@ -31709,3 +31715,4 @@ Comunicación en Lengua Extranjera
 - [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
 - [**D128_2021 Admision del Alumnado**](../05_alumnado_y_servicios_escolares/D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md)
 - [**L4_2011 Ley de Educacion de Extremadura**](../01_marco_normativo_general_y_organico/L4_2011_educacion_extremadura.md)
+

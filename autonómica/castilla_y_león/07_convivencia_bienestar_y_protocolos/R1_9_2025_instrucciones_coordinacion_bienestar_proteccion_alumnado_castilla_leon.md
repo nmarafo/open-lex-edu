@@ -15,7 +15,7 @@ fecha_disposicion: '2025-09-01'
 fecha_publicacion: '2025-09-05'
 boletin: BOCYL
 numero_boletin: '172'
-estado: Vigente
+estado: Derogada
 redaccion: original
 fuente_oficial: https://www.educa.jcyl.es/
 clasificacion:
@@ -33,6 +33,11 @@ relaciones:
   - norma_id: norm-es-lo-8-2021
   fundamentado_en:
   - norma_id: norm-cyl-d-51-2007
+  derogado_por:
+  - norma_id: norm-cyl-i-2026-08-28-equidad-orientacion-bienestar
+    motivo: Superada para el curso 2026/2027 por la Instrucción de 28 de agosto de
+      2026, de la Dirección General de Bienestar Educativo, sobre equidad y orientación
+      educativa.
 fundamentos_derecho:
 - norma_id: norm-es-lo-8-2021
 - norma_id: norm-cyl-d-51-2007
@@ -95,6 +100,7 @@ Las presentes instrucciones surtirán efectos a partir del inicio del curso esco
 ### Relaciones Directas
 - **Desarrolla**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
 - **Fundamentado en**: [**D51_2007 Derechos Deberes Convivencia Escolar**](./D51_2007_derechos_deberes_alumnos_normas_convivencia_disciplina.md)
+- **Derogado por**: [**R28_08_2026 Instruccion Equidad Orientacion Educativa y Bienestar 2026-2027 CyL**](../06_atencion_diversidad_y_orientacion/R28_8_2026_instruccion_equidad_orientacion_educativa_bienestar_2026_2027.md)
 
 ### Fundamentos de Derecho
 - [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)

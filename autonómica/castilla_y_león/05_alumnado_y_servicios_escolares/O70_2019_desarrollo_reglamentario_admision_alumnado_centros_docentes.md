@@ -31,8 +31,9 @@ relaciones:
   - norma_id: norm-es-lo-2-2006
 fundamentos_derecho:
 - norma_id: norm-cyl-d52-2018
+- norma_id: norm-es-l-40-2015
+- norma_id: norm-cyl-l-3-1999
 ---
-
 # Orden EDU/70/2019, de 30 de enero, por la que se desarrolla el Decreto 52/2018, de 27 de diciembre, por el que se regula la admisión del alumnado en centros docentes sostenidos con fondos públicos de la Comunidad de Castilla y León.
 
 ## Preámbulo
@@ -44,7 +45,7 @@ Viernes, 1 de febrero de 2019
 I. COMUNIDAD DE CASTILLA Y LEÓN
 A. DISPOSICIONES GENERALES
 CONSEJERÍA DE EDUCACIÓN
-ORDEN EDU/70/2019, de 30 de enero, por la que se desarrolla el Decreto 52/2018,
+ORDEN EDU/70/2019, de 30 de enero, por la que se desarrolla el [Decreto 52/2018](./D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md),
 de 27 de diciembre, por el que se regula la admisión del alumnado en centros docentes
 sostenidos con fondos públicos de la Comunidad de Castilla y León.
 El acceso a un centro docente es requisito necesario para que el alumnado pueda
@@ -55,7 +56,7 @@ docentes, en la equidad en el acceso a los mismos y en el reparto equilibrado de
 con especial necesidad de apoyo educativo.
 La Comunidad de Castilla y León, en uso de las competencias atribuidas por el
 ### artículo 73 de la Ley Orgánica 14/2007, de 30 de noviembre, de reforma del Estatuto
-de Autonomía de Castilla y León, ha regulado mediante el Decreto 52/2018, de 27 de
+de Autonomía de Castilla y León, ha regulado mediante el [Decreto 52/2018](./D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 27 de
 diciembre, la admisión del alumnado en centros docentes sostenidos con fondos públicos
 de la Comunidad de Castilla y León. En aras de conseguir una mayor calidad en la gestión
 establece un completo catálogo de principios reguladores que, además de la garantía de
@@ -133,17 +134,17 @@ Boletín Oficial de Castilla y León
 Núm. 22
 Pág. 3580
 Viernes, 1 de febrero de 2019
-Castilla y León, de conformidad con el artículo 8.1.a) de la Ley 3/1999, de 17 de marzo, del
+Castilla y León, de conformidad con el artículo 8.1.a) de la [Ley 3/1999](../02_gestion_y_administracion_centros/L3_1999_consejo_escolar_castilla_leon.md), de 17 de marzo, del
 Consejo Escolar de Castilla y León.
 En atención a lo anteriormente indicado, de conformidad con la disposición final
-primera del Decreto 52/2018, de 27 de diciembre, y en atención a las atribuciones conferidas
+primera del [Decreto 52/2018](./D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 27 de diciembre, y en atención a las atribuciones conferidas
 en el artículo 26 de la Ley 3/2001, de 3 de julio, del Gobierno y de la Administración de la
 Comunidad de Castilla y León,
 DISPONGO
 ## CAPÍTULO I
 Disposiciones de carácter general
 ### Artículo 1. Objeto.
-La presente orden tiene por objeto desarrollar el Decreto 52/2018, de 27 de diciembre,
+La presente orden tiene por objeto desarrollar el [Decreto 52/2018](./D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 27 de diciembre,
 por el que se regula la admisión del alumnado en centros docentes sostenidos con fondos
 públicos de la Comunidad de Castilla y León.
 ### Artículo 2. Ámbito de aplicación.
@@ -159,7 +160,7 @@ alumnado con necesidades educativas especiales.
 Composición y funcionamiento de los órganos de apoyo al proceso de admisión
 ### Artículo 3. Comisión Autonómica de Admisión.
 1. La Comisión Autonómica de Admisión a la que se refiere el artículo 5 del
-Decreto 52/2018, de 27 de diciembre, estará integrada por:
+[Decreto 52/2018](./D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 27 de diciembre, estará integrada por:
 a)	La persona titular de la dirección general competente en materia de admisión,
 que actuará como presidente, quien podrá delegar esta función en un funcionario
 que preste servicios en dicha dirección general.
@@ -183,19 +184,19 @@ personas que presten servicios en cada dirección provincial de educación y col
 en la gestión del proceso de admisión para realizar labores de asesoramiento en temas
 concretos.
 4. La Comisión Autonómica de Admisión tendrá, además de las funciones
-establecidas en el artículo 5.4 del Decreto 52/2018, de 27 de diciembre, las siguientes:
+establecidas en el artículo 5.4 del [Decreto 52/2018](./D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 27 de diciembre, las siguientes:
 a)	Facilitar el intercambio periódico de información sobre el procedimiento de
 admisión entre los gestores del mismo.
 b)	Realizar la puesta en común de experiencias y las soluciones adoptadas, así
 como evaluar sus posibilidades de implantación general.
 5. La organización y funcionamiento de esta Comisión se regirá por lo dispuesto en
-la sección 3.ª del capítulo II del título preliminar de la Ley 40/2015, de 1 de octubre, de
+la sección 3.ª del capítulo II del título preliminar de la [Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md), de 1 de octubre, de
 Régimen Jurídico del Sector Público, y en el capítulo IV del título V de la Ley 3/2001, de
 3 de julio, del Gobierno y de la Administración de la Comunidad de Castilla y León.
 ### Artículo 4. Comisiones de escolarización.
 1. Las personas titulares de las direcciones provinciales de educación constituirán
 durante el proceso ordinario de admisión las comisiones de escolarización a las que se
-refiere el artículo 6 del Decreto 52/2018, de 27 de diciembre, en el plazo que se determine
+refiere el artículo 6 del [Decreto 52/2018](./D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 27 de diciembre, en el plazo que se determine
 al efecto en las actuaciones de planificación a que se refiere el artículo 6.
 2. Las comisiones de escolarización estarán integradas por:
 a)	La persona titular de la dirección provincial de educación o persona en quien
@@ -246,7 +247,7 @@ direcciones de los centros públicos y de las personas titulares de los centros 
 incluidos en su ámbito de actuación, a efectos de facilitar la coordinación y desarrollo de
 sus funciones en la admisión del alumnado.
 4. Las comisiones de escolarización tendrán, en su ámbito respectivo, además de
-las funciones establecidas en el artículo 6.4 del Decreto 52/2018, de 27 de diciembre, las
+las funciones establecidas en el artículo 6.4 del [Decreto 52/2018](./D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 27 de diciembre, las
 siguientes:
 a)	Garantizar el cumplimiento de las normas sobre admisión del alumnado.
 b)	Supervisar el número de plazas vacantes y sus posibles modificaciones.
@@ -273,7 +274,7 @@ celeridad posible, podrá formar una subcomisión para la realización de las fu
 determinadas en el apartado 4, letras b) a g), de la que formarán parte uno o varios de sus
 miembros según establezca el presidente de la misma.
 6. La organización y funcionamiento de las comisiones de escolarización se regirá
-por lo dispuesto en la sección 3.ª del capítulo II del título preliminar de la Ley 40/2015, de
+por lo dispuesto en la sección 3.ª del capítulo II del título preliminar de la [Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md), de
 1 de octubre, de Régimen Jurídico del Sector Público y en el capítulo IV del título V de la
 Ley 3/2001, de 3 de julio, del Gobierno y de la Administración de la Comunidad de Castilla
 y León.
@@ -290,7 +291,7 @@ Actuaciones previas
 ### Artículo 6. Planificación de actuaciones.
 1. La dirección general competente en materia de admisión planificará las actuaciones
 que han de llevarse a cabo en los procesos de admisión conforme a lo que se determina
-en esta orden y en el Decreto 52/2018, de 27 de diciembre y establecerá los plazos y las
+en esta orden y en el [Decreto 52/2018](./D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 27 de diciembre y establecerá los plazos y las
 fechas en que deben realizarse cada una de ellas al objeto de que tengan un desarrollo
 homogéneo en todas las provincias de la Comunidad de Castilla y León.
 2. La planificación de actuaciones se plasmará en una resolución que se publicará
@@ -313,7 +314,7 @@ Boletín Oficial de Castilla y León
 Núm. 22
 Pág. 3584
 Viernes, 1 de febrero de 2019
-2. De conformidad con el artículo 10 del Decreto 52/2018, de 27 de diciembre,
+2. De conformidad con el artículo 10 del [Decreto 52/2018](./D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 27 de diciembre,
 la persona titular de cada dirección provincial de educación establecerá las unidades
 territoriales de admisión de su ámbito de gestión, de acuerdo a las siguientes condiciones:
 a)	El establecimiento de unidades territoriales de admisión afectará a todo el territorio
@@ -339,7 +340,7 @@ normativa reguladora de dichos servicios.
 alumnado, centro adscrito, y uno de destino, centro de adscripción, con objeto de garantizar
 a dicho alumnado la continuidad entre las etapas de enseñanza obligatoria que su centro
 de origen no imparta, así como la coordinación pedagógica entre los centros docentes.
-2. De conformidad con el artículo 12 del Decreto 52/2018, de 27 de diciembre, la
+2. De conformidad con el artículo 12 del [Decreto 52/2018](./D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 27 de diciembre, la
 persona titular de cada dirección provincial de educación establecerá las adscripciones
 necesarias en su ámbito de gestión, de acuerdo a las siguientes condiciones:
 a)	Se establecerán adscripciones entre los centros docentes que impartan una
@@ -362,12 +363,12 @@ Núm. 22
 Pág. 3585
 Viernes, 1 de febrero de 2019
 3. La adscripción que afecte a un centro privado concertado se realizará conforme a lo
-establecido en el artículo 12.1, párrafo segundo, del Decreto 52/2018, de 27 de diciembre.
+establecido en el artículo 12.1, párrafo segundo, del [Decreto 52/2018](./D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 27 de diciembre.
 4. La persona titular de cada dirección provincial de educación determinará las
 actuaciones necesarias para garantizar la coordinación pedagógica entre los centros
 públicos adscritos.
 ### Artículo 9. Tipificación y determinación de centros.
-1. De conformidad con lo señalado en el artículo 12.4 del Decreto 52/2018, de 27 de
+1. De conformidad con lo señalado en el artículo 12.4 del [Decreto 52/2018](./D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 27 de
 diciembre, los centros serán tipificados para la admisión del alumnado por las personas
 titulares de las direcciones provinciales de educación, en función de sus características y
 recursos, con alguna de las circunstancias que en el mismo se establecen.
@@ -413,7 +414,7 @@ Pág. 3586
 Viernes, 1 de febrero de 2019
 ### Artículo 11. Determinación de plazas vacantes.
 1. Con carácter previo al inicio del proceso ordinario de admisión de cada año, de
-conformidad con lo establecido en el artículo 11 del Decreto 52/2018, de 27 de diciembre, y
+conformidad con lo establecido en el artículo 11 del [Decreto 52/2018](./D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 27 de diciembre, y
 en este artículo, la persona titular de la dirección provincial de educación determinará, oídas
 las direcciones de los centros docentes públicos y las personas titulares de los centros
 docentes privados concertados, las plazas vacantes de cada centro en las enseñanzas
@@ -431,7 +432,7 @@ c)	 La necesidad de atender al alumnado de centros adscritos.
 d)	La reserva de plazas para alumnado con necesidad específica de apoyo
 educativo.
 e)	La reserva de plaza para los supuestos establecidos en el artículo 11.2 del
-Decreto 52/2018, de 27 de diciembre.
+[Decreto 52/2018](./D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 27 de diciembre.
 f)	 La necesidad de facilitar la continuidad de la enseñanza bilingüe u otros
 programas educativos cuando se produzca un cambio de etapa.
 g)	Aquellos otros que pueda establecer la dirección general competente en materia
@@ -477,7 +478,7 @@ titular de la correspondiente Delegación Territorial de la Junta de Castilla y 
 resolución pondrá fin a la vía administrativa. En caso de modificarse el acto recurrido, se
 comunicará a todos los centros docentes.
 ### Artículo 14. Información básica y compromisos.
-1. De conformidad con el artículo 7 del Decreto 52/2018, de 27 de diciembre, tendrán
+1. De conformidad con el artículo 7 del [Decreto 52/2018](./D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 27 de diciembre, tendrán
 la consideración de información básica los siguientes aspectos:
 a)	El proyecto educativo del centro docente que incluirá su reglamento de régimen
 interior.
@@ -496,7 +497,7 @@ docente imparta sostenidas con fondos públicos según la resolución aprobada a
 efecto por la persona titular de la dirección provincial de educación.
 g)	El criterio complementario determinado una vez que haya sido aprobado por la
 dirección provincial de educación.
-2. El compromiso de aceptación al que se refiere el artículo 8 del Decreto 52/2018, de
+2. El compromiso de aceptación al que se refiere el artículo 8 del [Decreto 52/2018](./D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de
 27 de diciembre, se entenderá realizado mediante la presentación de la solicitud admisión.
 CV: BOCYL-D-01022019-1
 
@@ -580,7 +581,7 @@ reservadas a estos efectos en los centros docentes y a los centros no ordinarios
 dispuestos al efecto, en su caso. La ocultación de la necesidad educativa del alumnado
 podrá conllevar la pérdida de la plaza adjudicada.
 ### Artículo 17. Presentación de las solicitudes.
-1. De conformidad con el artículo 15.3 del Decreto 52/2018, de 27 de diciembre,
+1. De conformidad con el artículo 15.3 del [Decreto 52/2018](./D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 27 de diciembre,
 se presentará una solicitud por persona, en el plazo que se determine por la consejería
 competente en materia de educación.
 La presentación de la solicitud de admisión implica la conformidad con los aspectos
@@ -629,7 +630,7 @@ de recibo de presentación. La falta de recepción del mensaje de confirmación
 o, en su caso, la aparición de un mensaje de error o deficiencia de transmisión
 implica que no se ha producido la recepción correctamente, debiendo realizarse
 la presentación en otro momento o utilizando otros medios disponibles.
-3. De conformidad con el artículo 15.3 del Decreto 52/2018, de 27 de diciembre,
+3. De conformidad con el artículo 15.3 del [Decreto 52/2018](./D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 27 de diciembre,
 la presentación de más de una solicitud para acceder a las mismas enseñanzas o la
 presentación fuera de plazo, dará lugar a la pérdida de los derechos de prioridad que
 pudieran corresponder al solicitante. Sólo en el supuesto de que se quiera optar alternativa
@@ -664,10 +665,10 @@ opción, adjuntando la copia de ésta.
 3. El desistimiento de una solicitud cuando se hubieran presentado varias no alterará
 la condición de duplicadas.
 ### Artículo 19. Acreditación de los criterios de admisión y su valoración.
-1. Los criterios de admisión establecidos en el artículo 17 del Decreto 52/2018, de
+1. Los criterios de admisión establecidos en el artículo 17 del [Decreto 52/2018](./D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de
 27 de diciembre, se valorarán con sujeción al baremo que figura en el Anexo II y la
 acreditación se realizará conforme a lo que se determina en este artículo.
-2. Según lo establecido en el artículo 17.4 del Decreto 52/2018, de 27 de diciembre,
+2. Según lo establecido en el artículo 17.4 del [Decreto 52/2018](./D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 27 de diciembre,
 a efectos de aplicación de los criterios prioritarios de admisión un centro sostenido con
 fondos públicos adscrito a otro centro que imparta etapas diferentes, igualmente sostenidas
 con fondos públicos, se considerarán un único centro. Para bachillerato en su modalidad
@@ -812,7 +813,7 @@ con cero puntos a los centros de adscripción que le correspondan.
 puntuación obtenida, podrán presentar reclamación por escrito en el plazo máximo de
 cinco días hábiles ante el centro, que será resuelta por la dirección del centro público o la
 persona titular del centro privado concertado, en el plazo máximo de cinco días hábiles,
-según establece el artículo 18.3 del Decreto 52/2018, de 27 de diciembre. La resolución se
+según establece el artículo 18.3 del [Decreto 52/2018](./D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 27 de diciembre. La resolución se
 publicará en los tablones de anuncios de los centros correspondientes.
 ### Artículo 22. Unidades familiares con posibles adjudicaciones dispersas.
 Los alumnos o alumnas pertenecientes a una misma unidad familiar para los que
@@ -822,7 +823,7 @@ centro docente, se les ofrecerá la posibilidad de modificar su petición con ob
 a otros centros con vacantes suficientes para su escolarización conjunta, o de desistir de
 alguna o todas sus solicitudes si así lo consideran.
 ### Artículo 23. Adjudicación de plaza escolar.
-1. A tenor de lo establecido en el artículo 13.1 del Decreto 52/2018, de 27 de
+1. A tenor de lo establecido en el artículo 13.1 del [Decreto 52/2018](./D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 27 de
 diciembre, el alumnado con necesidad específica de apoyo educativo tendrá plazas
 vacantes reservadas para su escolarización. Las plazas reservadas no cubiertas en
 centros ordinarios pasarán a ofrecerse con carácter general, salvo un diez por ciento de las
@@ -832,7 +833,7 @@ acuerdo al procedimiento establecido en la normativa específica en la materia.
 2. La adjudicación de plaza escolar al resto del alumnado se realizará de forma
 ordenada para cada centro docente solicitado en función de la puntuación obtenida en
 aplicación del baremo establecido en el anexo II, una vez tenidas en cuenta las prioridades
-del artículo 16 del Decreto 52/2018, de 27 de diciembre, que se aplicarán de la siguiente
+del artículo 16 del [Decreto 52/2018](./D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 27 de diciembre, que se aplicarán de la siguiente
 forma:
 a)	Alumnado procedente de centro adscrito en el primer curso de la etapa. El
 alumnado tendrá prioridad para su admisión en los centros que le correspondan,
@@ -901,14 +902,14 @@ optará a los consignados en opciones sucesivas.
 permanecer en el mismo curso por no promocionar, no podrá hacer su uso de la plaza
 adjudicada al no cumplir los requisitos de acceso con los que participó, manteniendo el
 derecho de permanencia en su centro de origen.
-6. Tal como señala el artículo 19.5 del Decreto 52/2018, de 27 de diciembre, el
+6. Tal como señala el artículo 19.5 del [Decreto 52/2018](./D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 27 de diciembre, el
 alumnado que no esté escolarizado en la localidad o que no pueda continuar la
 escolarización en el mismo centro por cambio de etapa y no obtenga plaza en la resolución
 del proceso ordinario deberá presentar solicitud excepcional de admisión si pretende
 cursar enseñanzas obligatorias. La participación en el caso de enseñanzas no obligatorias
 resultará potestativa.
 El alumnado tendrá la misma consideración, a los efectos de adjudicación de plaza,
-que el referido en el artículo 20.2 c) del Decreto 52/2018, de 27 de diciembre.
+que el referido en el artículo 20.2 c) del [Decreto 52/2018](./D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 27 de diciembre.
 ### Artículo 24. Participación y adjudicación de plaza al alumnado que no presenta
 solicitud, la presenta fuera de plazo o presenta varias solicitudes.
 1. El alumnado que presenta la solicitud fuera del plazo establecido participará en
@@ -935,7 +936,7 @@ Admisión fuera del proceso ordinario
 ### Artículo 26. Procedimiento de admisión en supuestos excepcionales.
 1. Las necesidades excepcionales de escolarización que se produzcan y no puedan
 ser resueltas mediante el proceso ordinario de admisión se tramitarán conforme a lo
-establecido en el artículo 20 del Decreto 52/2018, de 27 de diciembre.
+establecido en el artículo 20 del [Decreto 52/2018](./D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 27 de diciembre.
 CV: BOCYL-D-01022019-1
 
 Boletín Oficial de Castilla y León
@@ -997,7 +998,7 @@ cuando se trate de acogimiento.
 necesidad de tramitar un cambio de centro docente no requerirán presentar documentación
 acreditativa de la situación correspondiendo el estudio y verificación de cada caso
 concreto a la dirección provincial de educación conforme establece el artículo 20.4 del
-Decreto 52/2018, de 27 de diciembre.
+[Decreto 52/2018](./D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 27 de diciembre.
 5. Las solicitudes presentadas en los centros junto con la documentación que se
 indica en el apartado 3, se remitirá en el plazo máximo de dos días hábiles a la comisión
 de escolarización correspondiente para su tramitación.
@@ -1068,7 +1069,7 @@ conformidad con la plaza adjudicada en un centro docente.
 los requisitos académicos, perderá la plaza al no formalizarse su adjudicación. La
 Administración educativa garantizará de oficio la escolarización del alumnado en un
 centro en el que exista vacante de conformidad con lo establecido en el artículo 9.2 del
-Decreto 52/2018, de 27 de diciembre.
+[Decreto 52/2018](./D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 27 de diciembre.
 4. La matriculación del alumnado se realizará a través de la aplicación informática de
 matriculación que establezca al efecto la consejería competente en materia de educación.
 CV: BOCYL-D-01022019-1
@@ -1242,3 +1243,6 @@ CV: BOCYL-D-01022019-1
 
 ### Fundamentos de Derecho
 - [**D52/2018**](./D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**L3_1999 Consejo Escolar de Castilla y Leon**](../02_gestion_y_administracion_centros/L3_1999_consejo_escolar_castilla_leon.md)
+

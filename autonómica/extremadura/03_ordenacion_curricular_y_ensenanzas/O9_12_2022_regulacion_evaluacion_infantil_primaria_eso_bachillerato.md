@@ -34,8 +34,13 @@ fundamentos_derecho:
 - norma_id: norm-ext-d109-2022
 - norma_id: norm-ext-d110-2022
 - norma_id: norm-ext-d98-2022
+- norma_id: norm-es-2021-18812
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-es-rd-217-2022
+- norma_id: norm-es-rd-243-2022
+- norma_id: norm-es-rd-95-2022
 ---
-
 # Orden de 9 de diciembre de 2022 por la que se regula la evaluación del alumnado en las etapas de Educación Infantil, Educación Primaria, Educación Secundaria Obligatoria y Bachillerato en la Comunidad Autónoma de Extremadura.
 
 ## Preámbulo
@@ -142,43 +147,43 @@ de la Constitución española y las leyes orgánicas que lo desarrollen.
 Mediante el Real Decreto 1801/1999, de 26 de noviembre, se efectuó el traspaso de funcio­
 nes y servicios de la Administración del Estado a la Comunidad Autónoma de Extremadura en
 materia de enseñanza no universitaria.
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación, en su redacción dada por la Ley Orgá­
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en su redacción dada por la Ley Orgá­
 nica 3/2020, de 29 de diciembre, cambia significativamente la regulación de la evaluación,
 la promoción y la titulación en las diferentes etapas educativas, basándola principalmente en
 la consecución de los objetivos y en la adquisición de competencias. El nuevo enfoque com­
 petencial, así como la especial relevancia concedida en dicha ley a la actuación colegiada del
 equipo docente en la responsabilidad de la decisión sobre promoción y titulación, requirieron
-la publicación del Real Decreto 984/2021, de 16 de noviembre, por el que se regulan la eva­
+la publicación del [Real Decreto 984/2021](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md), de 16 de noviembre, por el que se regulan la eva­
 luación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la
 titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional,
 y posteriormente, a nivel autonómico se publicó el Decreto 14/2022, de 18 de febrero, por el
 que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación,
 la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la For­
 mación Profesional en la Comunidad Autónoma de Extremadura.
-El Real Decreto 95/2022, de 1 de febrero, por el que se establece la ordenación y las enseñan­
+El [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1 de febrero, por el que se establece la ordenación y las enseñan­
 zas mínimas de la Educación Infantil, regula la evaluación en su artículo 12. El Real Decreto
 157/2022, de 1 de marzo, por el que se establecen la ordenación y las enseñanzas mínimas de
 la Educación Primaria, regula en sus artículos 14,15, 22, 23, 24, 25, 26, 27, 28, 29 y 30 aspec­
 tos referidos a la evaluación, promoción y documentos e informes de evaluación, entre otros.
-Igualmente, el Real Decreto 217/2022, de 29 de marzo, por el que se establecen la ordenación
+Igualmente, el [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo, por el que se establecen la ordenación
 y las enseñanzas mínimas de la Educación Secundaria Obligatoria, regula en sus artículos 15,16,
 17, 27, 28, 29, 30, 31, 32, 33, 34 y 35 aspectos referidos a la evaluación, promoción, titulación
 y documentos e informes de evaluación, entre otros. Los mismos aspectos están regulados en
-los artículos 20, 21, 22, 23, 27, 28, 29, 30, 31, 32, 33 y 34 del Real Decreto 243/2022, de 5 de
+los artículos 20, 21, 22, 23, 27, 28, 29, 30, 31, 32, 33 y 34 del [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de
 abril, por el que se establecen la ordenación y las enseñanzas mínimas del Bachillerato.
 Estos mismos aspectos están regulados en los diferentes decretos autonómicos que estable­
-cen los currículos de las etapas educativas: Decreto 98/2022, de 20 de julio, por el que se
+cen los currículos de las etapas educativas: [Decreto 98/2022](./D98_2022_ordenacion_curriculo_educacion_infantil.md), de 20 de julio, por el que se
 establecen la ordenación y el currículo de la Educación Infantil para la Comunidad Autónoma
-de Extremadura (artículos 16 y 17: evaluación y promoción); Decreto 107/2022, de 28 de
+de Extremadura (artículos 16 y 17: evaluación y promoción); [Decreto 107/2022](./D107_2022_ordenacion_curriculo_educacion_primaria.md), de 28 de
 
 NÚMERO 239
 Jueves 15 de diciembre de 2022
 61921
 julio, por el que se establecen la ordenación y el currículo de la Educación Primaria para la Co­
-munidad Autónoma de Extremadura (capítulo V: evaluación y promoción); Decreto 110/2022,
+munidad Autónoma de Extremadura (capítulo V: evaluación y promoción); [Decreto 110/2022](./D110_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md),
 de 22 de agosto de 2022, por el que se establecen la ordenación y el currículo de la Educación
 Secundaria Obligatoria para la Comunidad Autónoma de Extremadura (capítulo VI: evalua­
-ción, promoción y titulación); y Decreto 109/2022, de 22 de agosto, por el que se establecen
+ción, promoción y titulación); y [Decreto 109/2022](./D109_2022_ordenacion_curriculo_bachillerato.md), de 22 de agosto, por el que se establecen
 la ordenación y el currículo del Bachillerato para la Comunidad Autónoma de Extremadura
 (capítulo V: evaluación, promoción y titulación). Decretos estos que han ido derogando par­
 cialmente el Decreto 14/2022, de 18 de febrero, en las etapas educativas que regulan, sin
@@ -209,7 +214,7 @@ Primaria el informe de final de etapa, incorporando en los anexos los modelos a 
 ajustarse. Además la orden incorpora tres disposiciones adicionales, una disposición transito­
 ria, una disposición derogatoria y dos finales.
 Esta orden se adecúa a los principios de buena regulación contenidos en el artículo 129 de la
-Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones
+[Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones
 
 NÚMERO 239
 Jueves 15 de diciembre de 2022
@@ -239,11 +244,11 @@ Disposiciones generales
 ### Artículo 1. Objeto y ámbito de aplicación.
 1. La presente orden tiene por objeto regular la evaluación del alumnado en la Educación
 Infantil, Educación Primaria, Educación Secundaria Obligatoria y Bachillerato, en aplicación
-del Decreto 98/2022, de 20 de julio, por el que se establece la ordenación y el currículo de
-la Educación Infantil, del Decreto 107/2022, de 28 de julio, por el que se establece la orde­
-nación y el currículo de la Educación Primaria, del Decreto 110/2022, de 22 de agosto, por
+del [Decreto 98/2022](./D98_2022_ordenacion_curriculo_educacion_infantil.md), de 20 de julio, por el que se establece la ordenación y el currículo de
+la Educación Infantil, del [Decreto 107/2022](./D107_2022_ordenacion_curriculo_educacion_primaria.md), de 28 de julio, por el que se establece la orde­
+nación y el currículo de la Educación Primaria, del [Decreto 110/2022](./D110_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 22 de agosto, por
 el que se establecen la ordenación y el currículo de la Educación Secundaria Obligatoria y
-del Decreto 109/2022, de 22 de agosto por el que se establecen la ordenación y el currículo
+del [Decreto 109/2022](./D109_2022_ordenacion_curriculo_bachillerato.md), de 22 de agosto por el que se establecen la ordenación y el currículo
 del Bachillerato para la Comunidad Autónoma de Extremadura.
 2. Lo establecido en la presente orden será de aplicación en todos los centros docentes que
 impartan las citadas etapas educativas en la Comunidad Autónoma de Extremadura.
@@ -311,7 +316,7 @@ derecho a conocer las decisiones relativas a su evaluación y promoción, a trav
 boletín individualizado, así como al acceso a los documentos oficiales de evaluación y a las
 pruebas y documentos de las evaluaciones que se realicen a sus hijos, hijas, tutelados o
 tuteladas, en la parte referida al alumno o alumna de que se trate, sin perjuicio del respeto
-a las garantías establecidas en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección
+a las garantías establecidas en la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección
 de Datos Personales y garantía de los derechos digitales, y demás normativa aplicable en
 materia de protección de datos de carácter personal. A tal fin, el acceso a las actas de eva­
 luación podrá sustituirse por un boletín individualizado con la información del acta referida
@@ -394,7 +399,7 @@ tomado, serán reflejados por el tutor o tutora en un informe individualizado de
 La promoción a la etapa de Educación Primaria será automática. Únicamente en el caso de
 aquellos alumnos y alumnas que presenten necesidades educativas especiales, se permitirá
 la permanencia por un año más en esta etapa, de acuerdo con lo establecido en el citado
-Decreto 98/2022, de 20 julio.
+[Decreto 98/2022](./D98_2022_ordenacion_curriculo_educacion_infantil.md), de 20 julio.
 
 NÚMERO 239
 Jueves 15 de diciembre de 2022
@@ -520,7 +525,7 @@ Obligatoria.
 luación con finalidad diagnóstica a todo el alumnado y en ella se comprobará, al menos,
 el grado de dominio de la competencia en comunicación lingüística y de la competencia
 matemática. Esta evaluación, de carácter censal, tendrá como marco de referencia el esta­
-blecido en el artículo 144.1 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+blecido en el artículo 144.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 2. Esta evaluación, que será responsabilidad de la Consejería competente en materia de
 educación, tendrá un carácter informativo, formativo y orientador para los centros, para
 el profesorado, para el alumnado y sus familias o tutores legales y para el conjunto de la
@@ -759,7 +764,7 @@ el anexo VI, en la que constará el número de años cursados y el nivel de adqu
 competencias clave definidas en el Perfil de salida.
 5. Quienes, una vez finalizado el proceso de evaluación de cuarto curso de Educación Se­
 cundaria Obligatoria, no hayan obtenido el título, y hayan superado los límites de edad
-establecidos en el artículo 4.2 de la Ley Orgánica 2/2006, de 3 de mayo, teniendo en
+establecidos en el artículo 4.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, teniendo en
 cuenta asimismo la prolongación excepcional de la permanencia en la etapa que prevé la
 propia ley en el artículo 28.5, podrán hacerlo en los dos cursos siguientes a través de la
 realización de pruebas extraordinarias de las materias que no hayan superado, de acuerdo
@@ -770,7 +775,7 @@ organización que dicha Consejería disponga.
 lizarán una evaluación con finalidad diagnóstica a todo el alumnado y en ella se comprobará,
 al menos, el grado de dominio de la competencia en comunicación lingüística y de la com­
 petencia matemática. Esta evaluación, de carácter censal, tendrá como marco de referencia
-el establecido en el artículo 144.1 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+el establecido en el artículo 144.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 NÚMERO 239
 Jueves 15 de diciembre de 2022
@@ -945,8 +950,8 @@ constará el nombre y apellidos del firmante, así como la referencia al cargo o
 docente. Estos documentos y sus procedimientos de validación podrán ser sustituidos por
 sus equivalentes realizados por medios electrónicos, informáticos o telemáticos, siempre
 que quede garantizada su autenticidad, integridad y conservación y se cumplan las garan­
-tías y los requisitos establecidos por la Ley Orgánica 3/2018, de 5 de diciembre, de Protec­
-ción de Datos Personales y garantía de los derechos digitales, por la Ley 39/2015, de 1 de
+tías y los requisitos establecidos por la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protec­
+ción de Datos Personales y garantía de los derechos digitales, por la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de
 octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, y por
 la normativa que las desarrolla.
 5. Los centros docentes sostenidos con fondos públicos introducirán los datos requeridos en
@@ -1149,7 +1154,7 @@ EDUCACIÓN INFANTIL
 
 FICHA PERSONAL DEL ALUMNO/A
 
-Decreto 98/2022, de 20 de julio, por el que se establecen la ordenación y el currículo de la Educación Infantil para la Comunidad Autónoma de
+[Decreto 98/2022](./D98_2022_ordenacion_curriculo_educacion_infantil.md), de 20 de julio, por el que se establecen la ordenación y el currículo de la Educación Infantil para la Comunidad Autónoma de
 Extremadura.
 
 DATOS IDENTIFICATIVOS DEL ALUMNO/A
@@ -1222,7 +1227,7 @@ EDUCACIÓN INFANTIL
 
 RESUMEN DE LA ESCOLARIDAD
 
-Decreto 98/2022, de 20 de julio, por el que se establecen la ordenación y el currículo de la Educación Infantil para la Comunidad Autónoma de
+[Decreto 98/2022](./D98_2022_ordenacion_curriculo_educacion_infantil.md), de 20 de julio, por el que se establecen la ordenación y el currículo de la Educación Infantil para la Comunidad Autónoma de
 Extremadura.
 
 RESUMEN DE LA ESCOLARIDAD DEL ____________ CICLO DE EDUCACIÓN INFANTIL
@@ -1249,7 +1254,7 @@ EDUCACIÓN PRIMARIA
 INFORME DE FINAL DE CICLO SOBRE EL GRADO DE ADQUISICIÓN DE LAS
 COMPETENCIAS
 
-Decreto 107/2022, de 28 de julio, por el que se establecen la ordenación y el currículo de la Educación Primaria para la Comunidad Autónoma de
+[Decreto 107/2022](./D107_2022_ordenacion_curriculo_educacion_primaria.md), de 28 de julio, por el que se establecen la ordenación y el currículo de la Educación Primaria para la Comunidad Autónoma de
 Extremadura.
 
 DATOS DEL CENTRO
@@ -1427,7 +1432,7 @@ EDUCACIÓN PRIMARIA
 INFORME DE FINAL DE ETAPA SOBRE EL GRADO DE ADQUISICIÓN DE LAS
 COMPETENCIAS
 
-Decreto 107/2022, de 28 de julio, por el que se establecen la ordenación y el currículo de la Educación Primaria para la Comunidad Autónoma de
+[Decreto 107/2022](./D107_2022_ordenacion_curriculo_educacion_primaria.md), de 28 de julio, por el que se establecen la ordenación y el currículo de la Educación Primaria para la Comunidad Autónoma de
 Extremadura.
 
 DATOS DEL CENTRO
@@ -1605,7 +1610,7 @@ Jueves 15 de diciembre de 2022
 EDUCACIÓN SECUNDARIA OBLIGATORIA
 CONSEJO ORIENTADOR
 
-Decreto 110/2022, de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación
+[Decreto 110/2022](./D110_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación
 Secundaria Obligatoria para la Comunidad Autónoma de Extremadura.
 
 DATOS PERSONALES DEL ALUMNO / DE LA ALUMNA
@@ -1813,7 +1818,7 @@ Jueves 15 de diciembre de 2022
 ## ANEXO VI
 EDUCACIÓN SECUNDARIA OBLIGATORIA
 CERTIFICACIÓN OFICIAL DE ESCOLARIZACIÓN
-Decreto 110/2022, de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación Secundaria Obligatoria
+[Decreto 110/2022](./D110_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación Secundaria Obligatoria
 para la Comunidad Autónoma de Extremadura.
 Datos identificativos del centro
 Centro:
@@ -1839,7 +1844,7 @@ Código postal:
 Teléfono:
 
 Fechas de escolarización
-Con fecha ____________  el/la alumno/a se incorpora a la etapa de Educación Secundaria Obligatoria, de acuerdo con el Decreto 110/2022,
+Con fecha ____________  el/la alumno/a se incorpora a la etapa de Educación Secundaria Obligatoria, de acuerdo con el [Decreto 110/2022](./D110_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md),
 de 22 de agosto, por el que se establecen la ordenación y el currículo de Educación Secundaria Obligatoria para la comunidad autónoma de
 Extremadura, permaneciendo escolarizado/a hasta ___________
 
@@ -1901,7 +1906,7 @@ Jueves 15 de diciembre de 2022
 EDUCACIÓN PRIMARIA
 ACTAS DE EVALUACIÓN FINAL
 
-Decreto 107/2022, de 28 de julio, por el que se establecen la ordenación y el currículo de la Educación Primaria para la Comunidad
+[Decreto 107/2022](./D107_2022_ordenacion_curriculo_educacion_primaria.md), de 28 de julio, por el que se establecen la ordenación y el currículo de la Educación Primaria para la Comunidad
 Autónoma de Extremadura.
 
 ACTA DE EVALUACIÓN FINAL DE ________
@@ -2035,7 +2040,7 @@ Jueves 15 de diciembre de 2022
 ## ANEXO VIII
 EDUCACIÓN SECUNDARIA OBLIGATORIA
 ACTA DE EVALUACIÓN FINAL DE PRIMER CURSO
-Decreto 110/2022, de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación Secundaria Obligatoria para la Comunidad Autónoma de Extremadura.
+[Decreto 110/2022](./D110_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación Secundaria Obligatoria para la Comunidad Autónoma de Extremadura.
 
 Grupo:
 Año Académico:
@@ -2225,7 +2230,7 @@ Jueves 15 de diciembre de 2022
 ## ANEXO VIII
 EDUCACIÓN SECUNDARIA OBLIGATORIA
 ACTA DE EVALUACIÓN FINAL DE SEGUNDO CURSO
-Decreto 110/2022, de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación Secundaria Obligatoria para la Comunidad Autónoma de Extremadura.
+[Decreto 110/2022](./D110_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación Secundaria Obligatoria para la Comunidad Autónoma de Extremadura.
 
 Grupo:
 Año Académico:
@@ -2422,7 +2427,7 @@ Jueves 15 de diciembre de 2022
 ## ANEXO VIII
 EDUCACIÓN SECUNDARIA OBLIGATORIA
 ACTA DE EVALUACIÓN FINAL DE TERCER CURSO
-Decreto 110/2022, de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación Secundaria Obligatoria para la Comunidad Autónoma de Extremadura.
+[Decreto 110/2022](./D110_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación Secundaria Obligatoria para la Comunidad Autónoma de Extremadura.
 
 Grupo:
 Año Académico:
@@ -2618,7 +2623,7 @@ Jueves 15 de diciembre de 2022
 EDUCACIÓN SECUNDARIA OBLIGATORIA
 ACTA DE EVALUACIÓN FINAL DE CUARTO CURSO
 
-Decreto 110/2022, de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación Secundaria Obligatoria para la Comunidad Autónoma de Extremadura.
+[Decreto 110/2022](./D110_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación Secundaria Obligatoria para la Comunidad Autónoma de Extremadura.
 
 Grupo:
 Año Académico:
@@ -2839,7 +2844,7 @@ Jueves 15 de diciembre de 2022
 EDUCACIÓN SECUNDARIA OBLIGATORIA
 ACTA DE EVALUACIÓN FINAL DE PRIMER CURSO DEL PROGRAMA DE DIVERSIFICACIÓN CURRICULAR
 
-Decreto 110/2022, de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación Secundaria Obligatoria para la Comunidad Autónoma de Extremadura.
+[Decreto 110/2022](./D110_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación Secundaria Obligatoria para la Comunidad Autónoma de Extremadura.
 
 Grupo:
 Año Académico:
@@ -2962,7 +2967,7 @@ Jueves 15 de diciembre de 2022
 EDUCACIÓN SECUNDARIA OBLIGATORIA
 ACTA DE EVALUACIÓN FINAL DE SEGUNDO CURSO DEL PROGRAMA DE DIVERSIFICACIÓN CURRICULAR
 
-Decreto 110/2022, de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación Secundaria Obligatoria para la Comunidad Autónoma de Extremadura.
+[Decreto 110/2022](./D110_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación Secundaria Obligatoria para la Comunidad Autónoma de Extremadura.
 
 Grupo:
 Año Académico:
@@ -3085,7 +3090,7 @@ Jueves 15 de diciembre de 2022
 
 EDUCACIÓN SECUNDARIA OBLIGATORIA
 ACTA DE EVALUACIÓN DE MATERIAS PENDIENTES DE PRIMER CURSO
-Decreto 110/2022, de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación Secundaria Obligatoria para la Comunidad Autónoma de Extremadura.
+[Decreto 110/2022](./D110_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación Secundaria Obligatoria para la Comunidad Autónoma de Extremadura.
 
 Grupo:
 Año Académico:
@@ -3273,7 +3278,7 @@ Jueves 15 de diciembre de 2022
 
 EDUCACIÓN SECUNDARIA OBLIGATORIA
 ACTA DE EVALUACIÓN DE MATERIAS PENDIENTES DE SEGUNDO CURSO
-Decreto 110/2022, de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación Secundaria Obligatoria para la Comunidad Autónoma de Extremadura.
+[Decreto 110/2022](./D110_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación Secundaria Obligatoria para la Comunidad Autónoma de Extremadura.
 
 Grupo:
 Año Académico:
@@ -3467,7 +3472,7 @@ Jueves 15 de diciembre de 2022
 
 EDUCACIÓN SECUNDARIA OBLIGATORIA
 ACTA DE EVALUACIÓN DE MATERIAS PENDIENTES DE TERCER CURSO
-Decreto 110/2022, de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación Secundaria Obligatoria para la Comunidad Autónoma de Extremadura.
+[Decreto 110/2022](./D110_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación Secundaria Obligatoria para la Comunidad Autónoma de Extremadura.
 
 Grupo:
 Año Académico:
@@ -3671,7 +3676,7 @@ Jueves 15 de diciembre de 2022
 BACHILLERATO
 
 ACTA DE EVALUACIÓN FINAL DE PRIMER CURSO
-DECRETO 109/2022, de 22 de agosto, por el que se establecen la ordenación y el currículo del Bachillerato para la Comunidad Autónoma de Extremadura
+[DECRETO 109/2022](./D109_2022_ordenacion_curriculo_bachillerato.md), de 22 de agosto, por el que se establecen la ordenación y el currículo del Bachillerato para la Comunidad Autónoma de Extremadura
 
 AÑO ACADÉMICO:
 GRUPO:
@@ -3985,7 +3990,7 @@ Jueves 15 de diciembre de 2022
 BACHILLERATO
 
 ACTA DE EVALUACIÓN FINAL DE SEGUNDO CURSO
-DECRETO 109/2022, de 22 de agosto, por el que se establecen la ordenación y el currículo del Bachillerato para la Comunidad Autónoma de Extremadura
+[DECRETO 109/2022](./D109_2022_ordenacion_curriculo_bachillerato.md), de 22 de agosto, por el que se establecen la ordenación y el currículo del Bachillerato para la Comunidad Autónoma de Extremadura
 
 AÑO ACADÉMICO:
 GRUPO:
@@ -4335,7 +4340,7 @@ BACHILLERATO
 
 ACTA DE EVALUACIÓN DE MATERIAS PENDIENTES DE PRIMER CURSO
 
-DECRETO 109/2022, de 22 de agosto, por el que se establecen la ordenación y el currículo del Bachillerato para la Comunidad Autónoma de Extremadura
+[DECRETO 109/2022](./D109_2022_ordenacion_curriculo_bachillerato.md), de 22 de agosto, por el que se establecen la ordenación y el currículo del Bachillerato para la Comunidad Autónoma de Extremadura
 
 AÑO ACADÉMICO:
 GRUPO:
@@ -4656,7 +4661,7 @@ Jueves 15 de diciembre de 2022
 EDUCACIÓN PRIMARIA
 EXPEDIENTE ACADÉMICO DEL ALUMNO/A
 
-Decreto 107/2022, de 28 de julio, por el que se establecen la ordenación y el currículo de la Educación Primaria para la Comunidad
+[Decreto 107/2022](./D107_2022_ordenacion_curriculo_educacion_primaria.md), de 28 de julio, por el que se establecen la ordenación y el currículo de la Educación Primaria para la Comunidad
 Autónoma de Extremadura.
 
 DATOS DEL CENTRO
@@ -4704,7 +4709,7 @@ Domicilio:
 Tfno.:
 
 Con fecha ……..de…………..de 20….. .el alumno/la alumna se incorpora a las enseñanzas de Educación Primaria de
-acuerdo con el Decreto 107/2022, de 28 de julio, por el que se establecen la ordenación y el currículo de Educación
+acuerdo con el [Decreto 107/2022](./D107_2022_ordenacion_curriculo_educacion_primaria.md), de 28 de julio, por el que se establecen la ordenación y el currículo de Educación
 Primaria para la Comunidad Autónoma de Extremadura.
 
 ANTECEDENTES DE ESCOLARIZACIÓN EN EDUCACIÓN INFANTIL Y PRIMARIA
@@ -5056,7 +5061,7 @@ Jueves 15 de diciembre de 2022
 EDUCACIÓN SECUNDARIA OBLIGATORIA
 EXPEDIENTE ACADÉMICO DEL ALUMNADO
 
-DECRETO 110/2022, de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación Secundaria Obligatoria para la Comunidad Autónoma de
+[DECRETO 110/2022](./D110_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación Secundaria Obligatoria para la Comunidad Autónoma de
 Extremadura
 
 CENTRO
@@ -5141,7 +5146,7 @@ Domicilio
 Teléfono:
 
 Con fecha………… de …………….. de 20…, el/la alumno/a se incorpora a las enseñanzas de Educación Secundaria Obligatoria de
-acuerdo con el Decreto 110/2022, de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación Secundaria
+acuerdo con el [Decreto 110/2022](./D110_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación Secundaria
 Obligatoria para la Comunidad Autónoma de Extremadura.
 
 ANTECEDENTES DE ESCOLARIZACIÓN EN EDUCACIÓN PRIMARIA Y EN EDUCACIÓN SECUNDARIA OBLIGATORIA
@@ -5923,7 +5928,7 @@ BACHILLERATO
 
 EXPEDIENTE ACADÉMICO DEL ALUMNADO
 
-Decreto 109/2022, de 22 de agosto, por el que se establecen la ordenación y el currículo del Bachillerato para la Comunidad
+[Decreto 109/2022](./D109_2022_ordenacion_curriculo_bachillerato.md), de 22 de agosto, por el que se establecen la ordenación y el currículo del Bachillerato para la Comunidad
 Autónoma de Extremadura.
 
 CENTRO:
@@ -6562,7 +6567,7 @@ Jueves 15 de diciembre de 2022
 EDUCACIÓN PRIMARIA
 HISTORIAL ACADÉMICO
 
-Decreto 107/2022, de 28 de julio, por el que se establecen la ordenación y el currículo de la Educación Primaria para la
+[Decreto 107/2022](./D107_2022_ordenacion_curriculo_educacion_primaria.md), de 28 de julio, por el que se establecen la ordenación y el currículo de la Educación Primaria para la
 Comunidad Autónoma de Extremadura.
 
 DATOS IDENTIFICATIVOS DEL ALUMNO/A
@@ -6599,7 +6604,7 @@ Localidad:
 Provincia:
 
 Con fecha ……..de…………..de 20…...el alumno/la alumna se incorpora a las enseñanzas de Educación Primaria de
-acuerdo con el Decreto 107/2022, de 28 de julio,  por el que se establecen la ordenación y el currículo de Educación
+acuerdo con el [Decreto 107/2022](./D107_2022_ordenacion_curriculo_educacion_primaria.md), de 28 de julio,  por el que se establecen la ordenación y el currículo de Educación
 Primaria para la Comunidad Autónoma de Extremadura.
 
 REGISTRO DE ESCOLARIZACIÓN
@@ -6946,7 +6951,7 @@ Jueves 15 de diciembre de 2022
 EDUCACIÓN SECUNDARIA OBLIGATORIA
 HISTORIAL ACADÉMICO
 
-DECRETO 110/2022, de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación Secundaria Obligatoria para
+[DECRETO 110/2022](./D110_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación Secundaria Obligatoria para
 la Comunidad Autónoma de Extremadura.
 
 DATOS IDENTIFICATIVOS DEL ALUMNO/A
@@ -6999,7 +7004,7 @@ Localidad
 Provincia
 
 Con fecha __  _ de ___________ de 20____, el alumno / la alumna se incorpora a la etapa de Educación Secundaria Obligatoria de
-acuerdo con el Decreto 110/2022, de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación Secundaria
+acuerdo con el [Decreto 110/2022](./D110_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación Secundaria
 Obligatoria para la Comunidad Autónoma de Extremadura.
 
 REGISTRO DE ESCOLARIZACIÓN
@@ -7705,7 +7710,7 @@ Tercer Curso:
 
 Cuarto Curso:
 
-Con esta fecha se hace entrega al alumno/a de la certificación oficial de escolarización a la que se refiere el artículo 30.4 del Decreto 110/2022, de 22 de julio.
+Con esta fecha se hace entrega al alumno/a de la certificación oficial de escolarización a la que se refiere el artículo 30.4 del [Decreto 110/2022](./D110_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 22 de julio.
 
 ______________________________________,  a _____ de __________________________ de 20_____
 
@@ -7750,7 +7755,7 @@ Jueves 15 de diciembre de 2022
 
 BACHILLERATO
 HISTORIAL ACADÉMICO
-Decreto 109/2022, de 22 de agosto, por el que se establecen la ordenación y el currículo del Bachillerato para la Comunidad Autónoma de Extremadura.
+[Decreto 109/2022](./D109_2022_ordenacion_curriculo_bachillerato.md), de 22 de agosto, por el que se establecen la ordenación y el currículo del Bachillerato para la Comunidad Autónoma de Extremadura.
 
 DATOS IDENTIFICATIVOS DEL ALUMNO/A
 
@@ -7809,7 +7814,7 @@ Localidad
 Provincia
 
 Con fecha ___ de ___________ de 20____, el alumno / la alumna se incorpora a la etapa de Bachillerato de acuerdo con el
-Decreto 109/2022, de 22 de agosto, por el que se establecen la ordenación y el currículo del Bachillerato para la Comunidad
+[Decreto 109/2022](./D109_2022_ordenacion_curriculo_bachillerato.md), de 22 de agosto, por el que se establecen la ordenación y el currículo del Bachillerato para la Comunidad
 Autónoma de Extremadura.
 
 REGISTRO DE ESCOLARIZACIÓN
@@ -8485,7 +8490,7 @@ Jueves 15 de diciembre de 2022
 EDUCACIÓN SECUNDARIA OBLIGATORIA
 INFORME PERSONAL POR TRASLADO
 
-DECRETO 110/2022, de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación Secundaria Obligatoria para la Comunidad
+[DECRETO 110/2022](./D110_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 22 de agosto, por el que se establecen la ordenación y el currículo de la Educación Secundaria Obligatoria para la Comunidad
 Autónoma de Extremadura.
 
 DATOS PERSONALES
@@ -8633,7 +8638,7 @@ Jueves 15 de diciembre de 2022
 ## ANEXO XVIII
 BACHILLERATO
 INFORME PERSONAL POR TRASLADO
-Decreto 109/2022, de 22 de agosto, por el que se establecen la ordenación y el currículo del Bachillerato para la Comunidad Autónoma de
+[Decreto 109/2022](./D109_2022_ordenacion_curriculo_bachillerato.md), de 22 de agosto, por el que se establecen la ordenación y el currículo del Bachillerato para la Comunidad Autónoma de
 Extremadura.
 DATOS PERSONALES
 Apellidos
@@ -8746,3 +8751,10 @@ Fdo.: ______________________________
 - [**D109_2022**](./D109_2022_ordenacion_curriculo_bachillerato.md)
 - [**D110_2022**](./D110_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md)
 - [**D98_2022**](./D98_2022_ordenacion_curriculo_educacion_infantil.md)
+- [**BOE-A-2021-18812**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
+- [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
+- [**RD95_2022 Ensenanzas Minimas de Educacion Infantil**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md)
+

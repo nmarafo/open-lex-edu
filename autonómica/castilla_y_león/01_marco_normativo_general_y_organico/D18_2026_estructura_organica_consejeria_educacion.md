@@ -25,9 +25,7 @@ tags:
 - formacion profesional
 - inspeccion educativa
 - Castilla y Leon
-relaciones:
-  deroga:
-  - norma_id: norm-cyl-d14-2022
+relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-cyl-d-14-2022
 ---

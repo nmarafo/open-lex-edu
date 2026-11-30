@@ -30,6 +30,7 @@ fundamentos_derecho:
 - norma_id: norm-es-lo-8-1985
 - norma_id: norm-es-rd-95-2022
 - norma_id: norm-clm-l-7-2010
+- norma_id: norm-clm-o184-2022
 ---
 # Decreto 80/2022, de 12 de julio, por el que se establece la ordenación y el currículo de Educación Infantil en la comunidad autónoma de Castilla-La Mancha
 
@@ -391,7 +392,7 @@ El proceso de evaluación deberá contribuir a mejorar el proceso de enseñanza 
 
 Las madres, padres o tutoras y tutores legales deberán participar y apoyar la evolución del proceso educativo de sus hijos, hijas, tutelados o tuteladas, así como conocer las decisiones relativas a la evaluación y colaborar en las medidas que adopten los centros, para facilitar su progreso educativo.
 
-Véase Orden 184/2022, 27 septiembre, de la Consejería de Educación, Cultura y Deportes, por la que se regula la evaluación en la etapa de Educación Infantil en la comunidad autónoma de Castilla-La Mancha («D.O.C.M.» 30 septiembre).
+Véase [Orden 184/2022](./O184_2022_regulacion_evaluacion_educacion_infantil_castilla_la_mancha.md), 27 septiembre, de la Consejería de Educación, Cultura y Deportes, por la que se regula la evaluación en la etapa de Educación Infantil en la comunidad autónoma de Castilla-La Mancha («D.O.C.M.» 30 septiembre).
 
 LE0000738526_20221001
 
@@ -553,4 +554,5 @@ Anexo  III Situaciones de aprendizaje. La adquisición efectiva de las competenc
 - [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
 - [**RD95_2022 Ensenanzas Minimas de Educacion Infantil**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md)
 - [**L7_2010 Ley de Educacion de Castilla-La Mancha**](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md)
+- [**O184_2022 Regulacion Evaluacion Educacion Infantil CLM**](./O184_2022_regulacion_evaluacion_educacion_infantil_castilla_la_mancha.md)
 

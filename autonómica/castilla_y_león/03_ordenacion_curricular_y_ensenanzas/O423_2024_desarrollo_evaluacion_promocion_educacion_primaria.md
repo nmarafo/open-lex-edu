@@ -31,8 +31,9 @@ fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-rd-157-2022
 - norma_id: norm-cyl-d38-2022
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-cyl-d-14-2022
 ---
-
 # Orden EDU/423/2024, de 9 de mayo, por la que se desarrolla la evaluación y la promoción en la Educación Primaria en la Comunidad de Castilla y León.
 
 ## Preámbulo
@@ -46,12 +47,12 @@ A. DISPOSICIONES GENERALES
 CONSEJERÍA DE EDUCACIÓN
 ORDEN EDU/423/2024, de 9 de mayo, por la que se desarrolla la evaluación y la
 promoción en la Educación Primaria en la Comunidad de Castilla y León.
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación, tras su modificación por la Ley
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, tras su modificación por la Ley
 Orgánica 3/2020, de 29 de diciembre, introduce importantes cambios en la evaluación y la
 promoción, dedicando el artículo 20 a su regulación en educación primaria.
-El Real Decreto 157/2022, de 1 de marzo, por el que se establecen la ordenación
+El [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo, por el que se establecen la ordenación
 y las enseñanzas mínimas de la Educación Primaria, regula, en sus artículos 14 y 15 la
-evaluación y la promoción, respectivamente. Por su parte, el Decreto 38/2022, de 29 de
+evaluación y la promoción, respectivamente. Por su parte, el [Decreto 38/2022](./D38_2022_ordenacion_curriculo_educacion_primaria.md), de 29 de
 septiembre, por el que se establece la ordenación y el currículo de la educación primaria
 en la Comunidad de Castilla y León, dedica el Capítulo IV a la evaluación y promoción en
 esta etapa, siendo preciso su desarrollo.
@@ -71,7 +72,7 @@ se ha recabado dictamen del Consejo Escolar de Castilla y León de conformidad c
 ### artículo 8.1.a) de la Ley 3/1999, de 17 de marzo, del Consejo Escolar de Castilla y León.
 En su virtud, en ejercicio de las facultades conferidas por la Ley 3/2001, de 3 de julio,
 del Gobierno y de la Administración de la Comunidad de Castilla y León, y de conformidad
-con lo establecido en el Decreto 14/2022, de 5 de mayo, por el que establece la estructura
+con lo establecido en el [Decreto 14/2022](../01_marco_normativo_general_y_organico/D14_2022_estructura_organica_consejeria_educacion.md), de 5 de mayo, por el que establece la estructura
 orgánica de la Consejería de Educación,
 DISPONGO
 ### Artículo 1. Objeto y ámbito de aplicación.
@@ -95,7 +96,7 @@ centro, por lo que será parte del quehacer diario del aula.
 La evaluación tiene como objetivos la mejora del aprendizaje de todos y cada uno
 de los alumnos, la mejora de los procesos de enseñanza y, en última instancia, la mejora
 del sistema educativo.
-2. De conformidad con el artículo 19.1 del Decreto 38/2022, de 29 de septiembre, por
+2. De conformidad con el artículo 19.1 del [Decreto 38/2022](./D38_2022_ordenacion_curriculo_educacion_primaria.md), de 29 de septiembre, por
 el que se establece la ordenación y el currículo de la educación primaria en la Comunidad
 de Castilla y León, la evaluación en esta etapa será global, continua, formativa, criterial
 y orientadora:
@@ -121,7 +122,7 @@ velará por que se respete el carácter global, continuo, formativo, criterial y
 la evaluación, como garantía del derecho a que la dedicación, esfuerzo y rendimiento del
 alumnado sean valorados y reconocidos con objetividad.
 ### Artículo 3. Elementos de la evaluación de los aprendizajes del alumnado.
-1. De conformidad con el artículo 19.1 del Decreto 38/2022, de 29 de septiembre,
+1. De conformidad con el artículo 19.1 del [Decreto 38/2022](./D38_2022_ordenacion_curriculo_educacion_primaria.md), de 29 de septiembre,
 en esta etapa la evaluación de los aprendizajes del alumnado tendrá en cuenta el grado
 de desarrollo de las competencias clave y su progreso en el conjunto de los procesos de
 aprendizaje.
@@ -265,7 +266,7 @@ Pág. 22
 Viernes, 17 de mayo de 2024
 ### Artículo 9. Medidas de refuerzo educativo, plan específico de refuerzo, plan de
 recuperación y plan de enriquecimiento curricular.
-1. En virtud de lo dispuesto en el artículo 19.9 del Decreto 38/2022, de 29 de
+1. En virtud de lo dispuesto en el artículo 19.9 del [Decreto 38/2022](./D38_2022_ordenacion_curriculo_educacion_primaria.md), de 29 de
 septiembre, cuando el progreso del alumnado no sea el adecuado se establecerán
 medidas de refuerzo educativo.
 Estas medidas deberán adoptarse en cualquier momento del curso, tan pronto
@@ -282,7 +283,7 @@ autoestima y la autonomía personal.
 Las medidas de refuerzo educativo se aplicarán por el profesorado que las han
 planificado y se revisarán durante su desarrollo, pudiéndose dar por finalizadas cuando
 el alumno haya superado las dificultades.
-2. De conformidad con lo establecido en el artículo 20.6 del Decreto 38/2022, de 29
+2. De conformidad con lo establecido en el artículo 20.6 del [Decreto 38/2022](./D38_2022_ordenacion_curriculo_educacion_primaria.md), de 29
 de septiembre, cuando un alumno esté repitiendo curso, el equipo docente que le atiende
 diseñará y aplicará un plan específico de refuerzo, según el modelo establecido en el
 ## anexo I, en base a un informe elaborado por el equipo docente que le atendió el curso
@@ -296,7 +297,7 @@ revisará por parte del equipo docente periódicamente, en diferentes momentos d
 y, en todo caso, a la finalización del mismo.
 Durante el curso escolar el alumnado recibirá los apoyos necesarios para adquirir y
 recuperar los aprendizajes que no hubiera alcanzado durante el curso anterior.
-3. En virtud de lo dispuesto en el artículo 20.6 del Decreto 38/2022, de 29 de septiembre,
+3. En virtud de lo dispuesto en el artículo 20.6 del [Decreto 38/2022](./D38_2022_ordenacion_curriculo_educacion_primaria.md), de 29 de septiembre,
 cuando un alumno promocione sin haber adquirido los aprendizajes esperados, el equipo
 docente que le atiende diseñará y aplicará un plan de recuperación de los aprendizajes
 según el modelo establecido en el anexo II.
@@ -314,7 +315,7 @@ revisará por parte del equipo docente periódicamente, en diferentes momentos d
 y, en todo caso, a la finalización del mismo.
 Durante el cuso escolar el alumnado recibirá los apoyos necesarios para adquirir y
 recuperar los aprendizajes que no hubiera alcanzado durante el curso anterior.
-4. De conformidad con lo establecido en el artículo 19.10 del Decreto 38/2022, de 29
+4. De conformidad con lo establecido en el artículo 19.10 del [Decreto 38/2022](./D38_2022_ordenacion_curriculo_educacion_primaria.md), de 29
 de septiembre, cuando un alumno requiera enriquecer su nivel competencial, de acuerdo
 con las decisiones tomadas en la sesión de evaluación final del curso precedente, el equipo
 docente que le atiende diseñará y aplicará un plan de enriquecimiento curricular según el
@@ -329,7 +330,7 @@ diferentes momentos del curso y, en todo caso, a la finalización del mismo.
 1. Los padres, madres o personas que ejerzan la tutela legal del alumnado tendrán
 derecho a conocer las decisiones relativas a su evaluación y promoción, así como acceso
 a los documentos oficiales de su evaluación, en la parte referida al alumno de que se
-trate, sin perjuicio del respeto a las ga­rantías establecidas en la Ley Orgánica 3/2018, de
+trate, sin perjuicio del respeto a las ga­rantías establecidas en la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de
 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales,
 y demás normativa aplicable en materia de protección de datos de carácter personal.
 También tendrán acceso a las pruebas que se les apliquen a sus hijos o tutelados,
@@ -417,7 +418,7 @@ tutoría del grupo del alumno y dará traslado de la misma al profesorado corres
 requiriéndoles a estos últimos un informe sobre la reclamación.
 Para la elaboración del informe, el profesorado, teniendo en cuenta lo establecido en
 la respectiva programación didáctica en relación con los apartados 2 al 5 del artículo 19
-del Decreto 38/2022, de 29 de septiembre, prestará especial consideración a:
+del [Decreto 38/2022](./D38_2022_ordenacion_curriculo_educacion_primaria.md), de 29 de septiembre, prestará especial consideración a:
 a)	La correcta aplicación de los criterios de evaluación sobre los que se ha llevado
 a cabo la evaluación del proceso de aprendizaje del alumno.
 b)	La correcta adecuación de los procedimientos e instrumentos aplicados a los
@@ -440,7 +441,7 @@ dirección del centro dará traslado de la misma a quien ejerza la tutoría del 
 alumno y procederá a convocar una sesión extraordinaria de evaluación en la que el
 equipo docente revisará las actuaciones seguidas para la toma de la decisión, teniendo
 en cuenta lo establecido en la propuesta curricular en relación con el artículo 19.6 y los
-apartados 2 al 5 del artículo 20 del Decreto 38/2022, de 29 de septiembre, y prestando
+apartados 2 al 5 del artículo 20 del [Decreto 38/2022](./D38_2022_ordenacion_curriculo_educacion_primaria.md), de 29 de septiembre, y prestando
 especial consideración a:
 a)	La correcta valoración y calificación de los criterios de evaluación vinculados con
 las competencias clave con calificación negativa.
@@ -505,7 +506,7 @@ que será motivada y notificada a los padres, madres o personas que ejerzan la t
 legal del alumnado y a quien ejerza la dirección del centro.
 7. El área de inspección educativa de la dirección provincial de educación analizará
 el expediente y las alegaciones que en él se contengan y emitirá su informe en función
-de lo determinado en los artículos 19 y 20 del Decreto 38/2022, de 29 de septiembre, y el
+de lo determinado en los artículos 19 y 20 del [Decreto 38/2022](./D38_2022_ordenacion_curriculo_educacion_primaria.md), de 29 de septiembre, y el
 cumplimiento por parte del centro de lo establecido en la presente orden.
 8. En el caso de que la reclamación sea estimada se insertarán las diligencias
 oportunas en los documentos oficiales de evaluación.
@@ -527,7 +528,7 @@ o personas que ejerzan la tutela legal del alumnado podrán interponer recurso d
 en los mismos términos que los indicados en el artículo 14.9.
 ### Artículo 16. Documentos e informes de evaluación en la etapa.
 1. Los documentos oficiales de evaluación son los establecidos en el artículo 25 del
-Real Decreto 157/2022, de 1 de marzo.
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo.
 2. En los documentos oficiales de evaluación los resultados se expresarán únicamente
 con los términos «Insuficiente (IN)», para las calificaciones negativas y «Suficiente (SU)»,
 «Bien (BI)», «Notable (NT)», o «Sobresaliente (SB)», para las calificaciones positivas.
@@ -542,7 +543,7 @@ Núm. 95
 Pág. 28
 Viernes, 17 de mayo de 2024
 4. Los documentos oficiales e informes de evaluación, según lo establecido en
-el artículo 23.4 del Decreto 38/2022, de 29 de septiembre, incluyen la referencia a la
+el artículo 23.4 del [Decreto 38/2022](./D38_2022_ordenacion_curriculo_educacion_primaria.md), de 29 de septiembre, incluyen la referencia a la
 normativa que establece el currículo y la evaluación de educación primaria para la
 Comunidad de Castilla y León.
 5. La cumplimentación de las actas de evaluación y de los historiales y expedientes
@@ -594,7 +595,7 @@ y será entregado a los padres, madres o personas que ejerzan la tutela legal de
 Una copia del mismo se enviará al centro de educación secundaria en el que vaya a
 proseguir sus estudios el alumno, previa petición de dicho centro.
 ### Artículo 20. Informe final de ciclo.
-1. De conformidad con lo establecido en el artículo 20.7 del Decreto 38/2022, de 29
+1. De conformidad con lo establecido en el artículo 20.7 del [Decreto 38/2022](./D38_2022_ordenacion_curriculo_educacion_primaria.md), de 29
 de septiembre, al finalizar cada uno de los ciclos, quien ejerza la tutoría del grupo emitirá
 un informe que contendrá, además de lo establecido en el mencionado artículo, los datos
 identificativos del centro y del alumno y otros aspectos relevantes sobre su evolución
@@ -607,7 +608,7 @@ establecido en el anexo VIII.
 3. Este informe será puesto a disposición del equipo docente del siguiente ciclo,
 como base para la planificación del curso escolar.
 ### Artículo 21. Informe final de etapa.
-1. De conformidad con lo establecido en el artículo 20.8 del Decreto 38/2022, de 29
+1. De conformidad con lo establecido en el artículo 20.8 del [Decreto 38/2022](./D38_2022_ordenacion_curriculo_educacion_primaria.md), de 29
 de septiembre, al finalizar la etapa, además del informe final de tercer ciclo, quien ejerza la
 tutoría del grupo cumplimentará un informe en el cual se recogerán los datos identificativos
 del centro y del alumno, los datos sobre su evolución a lo largo de la etapa incluyendo
@@ -642,7 +643,7 @@ lo permiten, el traslado se podrá realizar por medios telemáticos mediante la 
 electrónica del conjunto de datos del alumnado que, grabados en la aplicación informática,
 son necesarios para la elaboración del historial académico.
 2. El informe personal por traslado, además de lo establecido en el artículo 29.2 del
-Real Decreto 157/2022, de 1 de marzo, recogerá los datos identificativos del centro de
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo, recogerá los datos identificativos del centro de
 origen y del alumno.
 3. El informe personal por traslado será cumplimentado y firmado por quien ejerza
 la tutoría del grupo con el visto bueno de quien ejerza la dirección del centro, según el
@@ -685,7 +686,7 @@ La persona responsable de su conservación y custodia será quien ejerza la jefa
 de estudios del centro.
 ### Artículo 24. Coordinación entre los ciclos de educación primaria y con las etapas de
 educación infantil y educación secundaria obligatoria.
-1. De conformidad con el artículo 4.f) del Decreto 38/2022, de 29 de septiembre, la
+1. De conformidad con el artículo 4.f) del [Decreto 38/2022](./D38_2022_ordenacion_curriculo_educacion_primaria.md), de 29 de septiembre, la
 coordinación entre los ciclos de educación primaria y con las etapas de educación infantil
 y educación secundaria obligatoria, al objeto de garantizar la transición y continuidad
 en el proceso educativo del alumnado, se realizará en los términos que se establece a
@@ -722,7 +723,7 @@ Viernes, 17 de mayo de 2024
 la etapa previa y la posterior con el objetivo de favorecer una transición y continuidad en
 el proceso educativo.
 ### Artículo 25. Evaluación del proceso de enseñanza y de la práctica docente.
-1. De acuerdo con lo establecido en el artículo 19.12 del Decreto 38/2022, de 29 de
+1. De acuerdo con lo establecido en el artículo 19.12 del [Decreto 38/2022](./D38_2022_ordenacion_curriculo_educacion_primaria.md), de 29 de
 septiembre, el profesorado evaluará su propia práctica docente como punto de partida
 para su mejora.
 2. El plan de evaluación del proceso de enseñanza y de la práctica docente se
@@ -1138,7 +1139,7 @@ INFORME DE LOS RESULTADOS ESTADÍSTICOS
 Año académico: 20___ – 20___
 EDUCACIÓN PRIMARIA
 Currículo de Castilla y León
-Decreto 38/2022, de 29 de septiembre
+[Decreto 38/2022](./D38_2022_ordenacion_curriculo_educacion_primaria.md), de 29 de septiembre
 Normativa de evaluación
 Orden EDU/…./2024, de …….
 
@@ -1307,7 +1308,7 @@ INFORME DE LOS RESULTADOS ESTADÍSTICOS
 Año académico: 20___ – 20___
 EDUCACIÓN PRIMARIA
 Currículo de Castilla y León
-Decreto 38/2022, de 29 de septiembre
+[Decreto 38/2022](./D38_2022_ordenacion_curriculo_educacion_primaria.md), de 29 de septiembre
 Normativa de evaluación
 Orden EDU/…./2024, de …….
 
@@ -1475,7 +1476,7 @@ INFORME DE LOS RESULTADOS ESTADÍSTICOS
 Año académico: 20___ – 20___
 EDUCACIÓN PRIMARIA
 Currículo de Castilla y León
-Decreto 38/2022, de 29 de septiembre
+[Decreto 38/2022](./D38_2022_ordenacion_curriculo_educacion_primaria.md), de 29 de septiembre
 Normativa de evaluación
 Orden EDU/…./2024, de …….
 
@@ -1656,7 +1657,7 @@ Viernes, 17 de mayo de 2024
 EXPEDIENTE ACADÉMICO DE EDUCACIÓN PRIMARIA
 
 Currículo de Castilla y León
-Decreto 38/2022, de 29 de septiembre
+[Decreto 38/2022](./D38_2022_ordenacion_curriculo_educacion_primaria.md), de 29 de septiembre
 Normativa de evaluación
 Orden EDU/…./2024, de …….
 DATOS IDENTIFICATIVOS DEL CENTRO
@@ -1941,7 +1942,7 @@ Número de hojas: ____
 Serie numérica: ______________________________________
 
 Currículo de Castilla y León
-Decreto 38/2022, de 29 de septiembre
+[Decreto 38/2022](./D38_2022_ordenacion_curriculo_educacion_primaria.md), de 29 de septiembre
 Normativa de evaluación
 Orden EDU/…./2024, de …….
 ## ANEXO VII
@@ -2216,7 +2217,7 @@ Parentesco / Otra relación
 DNI/NIE/Otros
 
 Currículo de Castilla y León
-Decreto 38/2022, de 29 de septiembre
+[Decreto 38/2022](./D38_2022_ordenacion_curriculo_educacion_primaria.md), de 29 de septiembre
 Normativa de evaluación
 Orden EDU/…./2024, de …….
 ## ANEXO VIII
@@ -2362,7 +2363,7 @@ Médico
 Sociofamiliar
 
 Currículo de Castilla y León
-Decreto 38/2022, de 29 de septiembre
+[Decreto 38/2022](./D38_2022_ordenacion_curriculo_educacion_primaria.md), de 29 de septiembre
 Normativa de evaluación
 Orden EDU/…./2024, de …….
 ## ANEXO IX
@@ -2635,7 +2636,7 @@ SEGUNDA LENGUA EXTRANJERA (4) (…..)
 ÁREA DE REFUERZO
 
 Currículo de Castilla y León
-Decreto 38/2022, de 29 de septiembre
+[Decreto 38/2022](./D38_2022_ordenacion_curriculo_educacion_primaria.md), de 29 de septiembre
 Normativa de evaluación
 Orden EDU/…./2024, de …….
 ## ANEXO X
@@ -2692,3 +2693,6 @@ CV: BOCYL-D-17052024-2
 - [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - [**RD157_2022 Ensenanzas Minimas de Educacion Primaria**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
 - [**D38_2022**](./D38_2022_ordenacion_curriculo_educacion_primaria.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**D14_2022 Estructura Organica Consejeria Educacion**](../01_marco_normativo_general_y_organico/D14_2022_estructura_organica_consejeria_educacion.md)
+

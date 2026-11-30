@@ -34,25 +34,29 @@ relaciones:
 fundamentos_derecho:
 - norma_id: norm-es-rd-243-2022
 - norma_id: norm-gal-d157-2022
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-gal-d-13-2022
+- norma_id: norm-gal-d-229-2011
+- norma_id: norm-gal-o8-9-2021
 ---
-
 # Orde do 26 de maio de 2023 pola que se desenvolve o Decreto 157/2022, do 15 de setembro, polo que se establece a ordenación e o currículo do bacharelato na Comunidade Autónoma de Galicia e se regula a avaliación nesa etapa.
 
 ## Preámbulo
 
-La Ley orgánica 2/2006, de 3 de mayo, de educación, modificada por la Ley orgánica 3/2020, de 29 de diciembre, creó una nueva estructura curricular y afectó, entre otros, a varios aspectos del bachillerato como los principios y objetivos, la organización o la evaluación.
+La [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación, modificada por la Ley orgánica 3/2020, de 29 de diciembre, creó una nueva estructura curricular y afectó, entre otros, a varios aspectos del bachillerato como los principios y objetivos, la organización o la evaluación.
 
-El Real decreto 243/2022, de 5 de abril, por el que se establecen la ordenación y las enseñanzas mínimas del bachillerato, aprobó a nivel estatal las enseñanzas mínimas para esta etapa, determinando los aspectos básicos del currículo, estableciendo sus objetivos, fines y principios generales y pedagógicos, y encomendando a las administraciones educativas establecer los currículos que serán de aplicación en su ámbito de gestión.
+El [Real decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril, por el que se establecen la ordenación y las enseñanzas mínimas del bachillerato, aprobó a nivel estatal las enseñanzas mínimas para esta etapa, determinando los aspectos básicos del currículo, estableciendo sus objetivos, fines y principios generales y pedagógicos, y encomendando a las administraciones educativas establecer los currículos que serán de aplicación en su ámbito de gestión.
 
-En ese contexto, el Decreto 157/2022, de 15 de septiembre, por el que se establecen la ordenación y el currículo del bachillerato en la Comunidad Autónoma de Galicia, concretó las intenciones del Sistema educativo gallego para esta etapa, estableciendo su organización y completando las enseñanzas mínimas, y facultando a la persona titular de la consellería con competencias en materia de educación para dictar cuantas disposiciones sean precisas en lo relativo al desarrollo del decreto.
+En ese contexto, el [Decreto 157/2022](./D157_2022_ordenacion_curriculo_bachillerato.md), de 15 de septiembre, por el que se establecen la ordenación y el currículo del bachillerato en la Comunidad Autónoma de Galicia, concretó las intenciones del Sistema educativo gallego para esta etapa, estableciendo su organización y completando las enseñanzas mínimas, y facultando a la persona titular de la consellería con competencias en materia de educación para dictar cuantas disposiciones sean precisas en lo relativo al desarrollo del decreto.
 
 En el contexto de este nuevo marco normativo, esta orden desarrolla y concreta la regulación de aspectos referidos a la organización de esta etapa, el desarrollo del currículo, la evaluación y el procedimiento de revisión y reclamación, así como a los correspondientes modelos de actas, documentos e informes de evaluación.
 
-La presente orden se adecúa a los principios de buena regulación previstos en el artículo 129 de la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas, y en el artículo 37 de la Ley 14/2013, de 26 de diciembre, de racionalización del sector público autonómico. Respecto a los principios de necesidad y eficacia, se trata de una norma necesaria para concretar el marco normativo autonómico establecido por el Decreto 157/2022, de 15 de septiembre. Cumpliendo con el principio de proporcionalidad, contiene la regulación imprescindible para conseguir su objeto, no existiendo ninguna alternativa reguladora menos restrictiva de derechos. Conforme al principio de seguridad jurídica, resulta coherente con el ordenamiento jurídico actual. Asimismo, la orden respeta el principio de eficiencia al permitir una gestión más eficiente de los recursos públicos.
+La presente orden se adecúa a los principios de buena regulación previstos en el artículo 129 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas, y en el artículo 37 de la Ley 14/2013, de 26 de diciembre, de racionalización del sector público autonómico. Respecto a los principios de necesidad y eficacia, se trata de una norma necesaria para concretar el marco normativo autonómico establecido por el [Decreto 157/2022](./D157_2022_ordenacion_curriculo_bachillerato.md), de 15 de septiembre. Cumpliendo con el principio de proporcionalidad, contiene la regulación imprescindible para conseguir su objeto, no existiendo ninguna alternativa reguladora menos restrictiva de derechos. Conforme al principio de seguridad jurídica, resulta coherente con el ordenamiento jurídico actual. Asimismo, la orden respeta el principio de eficiencia al permitir una gestión más eficiente de los recursos públicos.
 
 Cumple también con los principios de transparencia y accesibilidad, que se garantizaron a través de la exposición del proyecto en el Portal de transparencia y gobierno abierto de la Xunta de Galicia, al amparo de lo dispuesto en el artículo 41.5 de la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia, y en la mesa sectorial docente no universitaria.
 
-En consecuencia, como conselleiro de Cultura, Educación, Formación Profesional y Universidades, haciendo uso de las competencias que me confiere el artículo 34.6 de la Ley 1/1983, de 22 de febrero, reguladora de la Xunta y de su Presidencia, y de la habilitación contenida en la disposición final segunda del Decreto 157/2022, de 15 de septiembre, por el que se establecen la ordenación y el currículo del bachillerato en la Comunidad Autónoma de Galicia,
+En consecuencia, como conselleiro de Cultura, Educación, Formación Profesional y Universidades, haciendo uso de las competencias que me confiere el artículo 34.6 de la Ley 1/1983, de 22 de febrero, reguladora de la Xunta y de su Presidencia, y de la habilitación contenida en la disposición final segunda del [Decreto 157/2022](./D157_2022_ordenacion_curriculo_bachillerato.md), de 15 de septiembre, por el que se establecen la ordenación y el currículo del bachillerato en la Comunidad Autónoma de Galicia,
 
 ACUERDO:
 
@@ -62,7 +66,7 @@ Disposiciones generales
 
 ### Artículo 1. Objeto
 
-Esta orden tiene por objeto desarrollar el Decreto 157/2022, de 15 de septiembre, por el que se establecen la ordenación y el currículo del bachillerato en la Comunidad Autónoma de Galicia.
+Esta orden tiene por objeto desarrollar el [Decreto 157/2022](./D157_2022_ordenacion_curriculo_bachillerato.md), de 15 de septiembre, por el que se establecen la ordenación y el currículo del bachillerato en la Comunidad Autónoma de Galicia.
 
 Asimismo, regula la evaluación de la etapa educativa del bachillerato en la Comunidad Autónoma de Galicia.
 
@@ -78,7 +82,7 @@ Organización
 
 1. El alumnado admitido en un centro docente para cursar las enseñanzas de bachillerato se matriculará en una de las modalidades o vías ofertadas.
 
-2. El alumnado tendrá que cursar en cada uno de los dos cursos las materias comunes, las materias específicas de la modalidad elegida, una obligatoria y dos de opción, y una de las materias optativas, a las que se refieren los artículos 10 y 11 del Decreto 157/2022, de 15 de septiembre.
+2. El alumnado tendrá que cursar en cada uno de los dos cursos las materias comunes, las materias específicas de la modalidad elegida, una obligatoria y dos de opción, y una de las materias optativas, a las que se refieren los artículos 10 y 11 del [Decreto 157/2022](./D157_2022_ordenacion_curriculo_bachillerato.md), de 15 de septiembre.
 
 3. Las alumnas y los alumnos podrán permanecer cursando bachillerato en régimen ordinario durante cuatro años, consecutivos o no.
 
@@ -142,7 +146,7 @@ El alumnado con evaluación negativa en alguna materia específica de modalidad 
 
 ### Artículo 8. Continuidad entre materias
 
-1. El alumnado podrá matricularse en segundo curso de las materias con relación de continuidad que figuran en el anexo III del Decreto 157/2022, de 15 de septiembre, sin haber cursado con anterioridad la materia de primero.
+1. El alumnado podrá matricularse en segundo curso de las materias con relación de continuidad que figuran en el anexo III del [Decreto 157/2022](./D157_2022_ordenacion_curriculo_bachillerato.md), de 15 de septiembre, sin haber cursado con anterioridad la materia de primero.
 
 En este caso, el alumnado deberá matricularse de la correspondiente materia de primero y cursarla como pendiente en las condiciones establecidas en el artículo 11. Esta materia de primero no será computable a los efectos de modificar las condiciones en las que la alumna o el alumno promocionó al segundo curso.
 
@@ -258,7 +262,7 @@ Desarrollo del currículo
 
 1. Los centros docentes, en el uso de su autonomía, desarrollarán y completarán, en su caso, el currículo del bachillerato adaptándolo a las características del alumnado y a su realidad educativa, y fijarán su concreción y la incorporarán a su proyecto educativo y funcional, que impulsará y desarrollará los principios, los objetivos y la metodología propios de un aprendizaje competencial orientado al ejercicio de una ciudadanía activa.
 
-2. La concreción del currículo que realicen los centros docentes en sus proyectos educativos y funcionales tendrá como referente los descriptores operativos de las competencias clave recogidos en el anexo I del Decreto 157/2022, de 15 de septiembre.
+2. La concreción del currículo que realicen los centros docentes en sus proyectos educativos y funcionales tendrá como referente los descriptores operativos de las competencias clave recogidos en el anexo I del [Decreto 157/2022](./D157_2022_ordenacion_curriculo_bachillerato.md), de 15 de septiembre.
 
 ### Artículo 15. Concreción curricular
 
@@ -266,7 +270,7 @@ Desarrollo del currículo
 
 2. El claustro de profesorado garantizará mediante la concreción curricular la coherencia en la actuación docente.
 
-3. La concreción curricular, que será única para cada centro, incluirá, como mínimo, los aspectos recogidos en el artículo 16 del Decreto 157/2022, de 15 de septiembre.
+3. La concreción curricular, que será única para cada centro, incluirá, como mínimo, los aspectos recogidos en el artículo 16 del [Decreto 157/2022](./D157_2022_ordenacion_curriculo_bachillerato.md), de 15 de septiembre.
 
 4. Los centros docentes sostenidos con fondos públicos utilizarán la aplicación informática de programaciones que pone a disposición la consellería con competencias en materia de educación para la elaboración y, en su caso, para la modificación de la concreción curricular. Esta aplicación informática también se utilizará para su supervisión por parte de la Inspección educativa.
 
@@ -280,7 +284,7 @@ Desarrollo del currículo
 
 3. El profesorado, bajo la coordinación de las jefaturas de los departamentos didácticos, tendrá en cuenta para el diseño o la modificación de las programaciones didácticas los siguientes aspectos:
 
-a) Lo dispuesto en el Decreto 157/2022, de 15 de septiembre, y en la normativa que lo desarrolla.
+a) Lo dispuesto en el [Decreto 157/2022](./D157_2022_ordenacion_curriculo_bachillerato.md), de 15 de septiembre, y en la normativa que lo desarrolla.
 
 b) Lo dispuesto en los correspondientes reglamentos orgánicos.
 
@@ -290,7 +294,7 @@ d) Las decisiones y los criterios generales establecidos en la concreción curri
 
 e) La información recogida en el seguimiento de la programación y en la memoria final del curso anterior.
 
-4. La programación didáctica incluirá, como mínimo, los aspectos recogidos en el artículo 17 del Decreto 157/2022, de 15 de septiembre.
+4. La programación didáctica incluirá, como mínimo, los aspectos recogidos en el artículo 17 del [Decreto 157/2022](./D157_2022_ordenacion_curriculo_bachillerato.md), de 15 de septiembre.
 
 5. El profesorado realizará el seguimiento de las programaciones didácticas en sus grupos de alumnado reflejando el grado de cumplimiento respecto a lo planificado, la justificación razonada en el caso de producirse alguna desviación y las propuestas de modificación y/o mejora.
 
@@ -306,7 +310,7 @@ Asimismo, se informará de los criterios de promoción y /o de titulación regul
 
 1. La metodología didáctica favorecerá el trabajo individual y en grupo, el pensamiento autónomo, crítico y riguroso, el uso de técnicas y hábitos de investigación en distintos campos del saber, la capacidad del alumnado de aprender por sí mismo, así como la transferencia y la aplicación de lo aprendido.
 
-A estos efectos, en el diseño de las actividades de cada materia, el profesorado tendrá que considerar la relación existente entre los objetivos de la materia y las competencias clave a través de los descriptores operativos y las líneas de actuación en el proceso de enseñanza y aprendizaje que se establecen en las orientaciones pedagógicas para cada materia en el anexo II del Decreto 157/2022, de 15 de septiembre, y seleccionar aquellos criterios de evaluación del currículo que se ajusten a la finalidad buscada, así como emplearlos para verificar los aprendizajes del alumnado y su nivel de desempeño.
+A estos efectos, en el diseño de las actividades de cada materia, el profesorado tendrá que considerar la relación existente entre los objetivos de la materia y las competencias clave a través de los descriptores operativos y las líneas de actuación en el proceso de enseñanza y aprendizaje que se establecen en las orientaciones pedagógicas para cada materia en el anexo II del [Decreto 157/2022](./D157_2022_ordenacion_curriculo_bachillerato.md), de 15 de septiembre, y seleccionar aquellos criterios de evaluación del currículo que se ajusten a la finalidad buscada, así como emplearlos para verificar los aprendizajes del alumnado y su nivel de desempeño.
 
 2. Las tecnologías de la información y de la comunicación serán una herramienta necesaria para el aprendizaje en todas las materias, tanto por su carácter imprescindible en la educación superior como por su utilidad y relevancia para la vida cotidiana y la inserción laboral.
 
@@ -318,7 +322,7 @@ A estos efectos, en el diseño de las actividades de cada materia, el profesorad
 
 ### Artículo 18. Planes educativos
 
-1. Los centros docentes deberán incluir dentro de su proyecto educativo y funcional un plan de lectura, un plan de biblioteca, un plan digital y un plan de actividades físicas y hábitos saludables, de acuerdo a los artículos 34, 35 y 36 del Decreto 157/2022, de 15 de septiembre.
+1. Los centros docentes deberán incluir dentro de su proyecto educativo y funcional un plan de lectura, un plan de biblioteca, un plan digital y un plan de actividades físicas y hábitos saludables, de acuerdo a los artículos 34, 35 y 36 del [Decreto 157/2022](./D157_2022_ordenacion_curriculo_bachillerato.md), de 15 de septiembre.
 
 2. Estos planes serán únicos para cada centro docente y deberán desarrollar aspectos concretos de la etapa de bachillerato, así como de las otras etapas educativas que se ofertan en dicho centro, en su caso.
 
@@ -404,7 +408,7 @@ b) Formativa: el profesorado debe emplear la información sobre la evolución de
 
 c) Diferenciada según las distintas materias: ya que el profesorado de cada materia decidirá, al término del curso, si la alumna o el alumno ha logrado los objetivos de la materia.
 
-3. Los referentes para la valoración del grado de adquisición de las competencias clave y el logro de los objetivos de las materias y de la etapa en la evaluación de las materias serán los criterios de evaluación que figuran en el anexo II del Decreto 157/2022, de 15 de septiembre.
+3. Los referentes para la valoración del grado de adquisición de las competencias clave y el logro de los objetivos de las materias y de la etapa en la evaluación de las materias serán los criterios de evaluación que figuran en el anexo II del [Decreto 157/2022](./D157_2022_ordenacion_curriculo_bachillerato.md), de 15 de septiembre.
 
 4. Se promoverá el uso generalizado de técnicas e instrumentos de evaluación variados, diversos, flexibles y adaptados a las distintas situaciones de aprendizaje, que permitan la valoración objetiva de todo el alumnado y que garanticen, asimismo, que las condiciones de realización de los procesos asociados a la evaluación se adapten a las necesidades del alumnado con necesidad específica de apoyo educativo.
 
@@ -432,7 +436,7 @@ En estas sesiones de evaluación, con carácter general, se contará con el ases
 
 ### Artículo 26. Evaluación inicial
 
-1. La evaluación inicial se realizará en consonancia con lo establecido en el artículo 12 de la Orden de 8 de septiembre de 2021 por la que se desarrolla el Decreto 229/2011, de 7 de diciembre, por el que se regula la atención a la diversidad del alumnado de los centros docentes de la Comunidad Autónoma de Galicia en los que se imparten las enseñanzas establecidas en la Ley orgánica 2/2006, de 3 de mayo, de educación.
+1. La evaluación inicial se realizará en consonancia con lo establecido en el artículo 12 de la [Orden de 8 de septiembre de 2021](../06_atencion_diversidad_y_orientacion/O8_9_2021_desarrollo_decreto_229_2011_atencion_diversidad_alumnado_galicia.md) por la que se desarrolla el [Decreto 229/2011](../06_atencion_diversidad_y_orientacion/D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre, por el que se regula la atención a la diversidad del alumnado de los centros docentes de la Comunidad Autónoma de Galicia en los que se imparten las enseñanzas establecidas en la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación.
 
 2. El equipo docente del grupo realizará una sesión de evaluación inicial para analizar los datos y la información obtenida durante las primeras sesiones lectivas del curso académico, así como otra información relevante de la que se disponga, con la finalidad de adecuar las enseñanzas de cada materia al alumnado y facilitar la progresión satisfactoria de su proceso de aprendizaje. En esta sesión se adoptarán, de forma coordinada, aquellas medidas de apoyo, refuerzo y recuperación que se consideren oportunas para cada alumna o alumno, así como las relativas al ajuste del desarrollo del currículo.
 
@@ -564,13 +568,13 @@ f) La coordinación con el resto del equipo docente y con las familias o las per
 
 1. Los documentos de evaluación se ajustarán en su contenido a los siguientes modelos:
 
-a) Las actas de evaluación reguladas en el artículo 29 del Decreto 157/2022, de 15 de septiembre, se ajustarán en su contenido al modelo que se establece en el anexo IV.
+a) Las actas de evaluación reguladas en el artículo 29 del [Decreto 157/2022](./D157_2022_ordenacion_curriculo_bachillerato.md), de 15 de septiembre, se ajustarán en su contenido al modelo que se establece en el anexo IV.
 
-b) El expediente académico regulado en el artículo 30 del Decreto 157/2022, de 15 de septiembre, se ajustará en su contenido al modelo que se establece en el anexo V.
+b) El expediente académico regulado en el artículo 30 del [Decreto 157/2022](./D157_2022_ordenacion_curriculo_bachillerato.md), de 15 de septiembre, se ajustará en su contenido al modelo que se establece en el anexo V.
 
-c) El historial académico regulado en el artículo 31 del Decreto 157/2022, de 15 de septiembre, se ajustará en su contenido al modelo que se establece en el anexo VI.
+c) El historial académico regulado en el artículo 31 del [Decreto 157/2022](./D157_2022_ordenacion_curriculo_bachillerato.md), de 15 de septiembre, se ajustará en su contenido al modelo que se establece en el anexo VI.
 
-d) El informe personal por traslado regulado en el artículo 32 del Decreto 157/2022, de 15 de septiembre, se ajustará en su contenido al modelo que se establece en el anexo VII.
+d) El informe personal por traslado regulado en el artículo 32 del [Decreto 157/2022](./D157_2022_ordenacion_curriculo_bachillerato.md), de 15 de septiembre, se ajustará en su contenido al modelo que se establece en el anexo VII.
 
 2. Los centros sostenidos con fondos públicos que impartan la etapa de bachillerato cubrirán los documentos de evaluación a través de la aplicación de gestión académica de la enseñanza (XADE).
 
@@ -672,13 +676,13 @@ Esta resolución se comunicará de forma inmediata a la dirección del centro pa
 
 Cuando, a la vista de la resolución adoptada por la jefatura territorial, pueda ser necesario modificar alguna de las decisiones previas adoptadas, el equipo docente se reunirá en sesión extraordinaria.
 
-6. De conformidad con el artículo 119.3 de la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas, el ejercicio del derecho a la revisión y reclamación de calificaciones no puede resolverse con una calificación menor de la inicialmente obtenida.
+6. De conformidad con el artículo 119.3 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas, el ejercicio del derecho a la revisión y reclamación de calificaciones no puede resolverse con una calificación menor de la inicialmente obtenida.
 
 7. Teniendo en cuenta que el segundo curso de bachillerato es un curso terminal que posibilita iniciar estudios superiores a través de una prueba de acceso, y con la finalidad de permitir la revisión de las reclamaciones a las calificaciones finales con el tiempo suficiente para que la alumna o el alumno conozca su situación académica antes del inicio de la prueba, la consellería con competencias en materia de educación dictará las instrucciones específicas para cada curso académico en las que se establecerán el procedimiento y los plazos que se deben seguir en las reclamaciones de las calificaciones.
 
 ### Disposición adicional primera. Adquisición de otra modalidad en el bachillerato
 
-Las personas que hayan obtenido el título de bachiller por una de las modalidades o vías reguladas en el artículo 9 del Decreto 157/2022, de 15 de septiembre, podrán obtener otra de las modalidades o vías mediante la superación, por el régimen de adultos, de las materias específicas de modalidad de primer y de segundo curso que se requieren para la modalidad elegida.
+Las personas que hayan obtenido el título de bachiller por una de las modalidades o vías reguladas en el artículo 9 del [Decreto 157/2022](./D157_2022_ordenacion_curriculo_bachillerato.md), de 15 de septiembre, podrán obtener otra de las modalidades o vías mediante la superación, por el régimen de adultos, de las materias específicas de modalidad de primer y de segundo curso que se requieren para la modalidad elegida.
 
 Las materias objeto de convalidación o exención se considerarán como materias superadas a efectos de las materias requeridas para la obtención de otra modalidad.
 
@@ -708,7 +712,7 @@ e) En el caso de materias que incorporen I o II, se unirá con un espacio a la a
 
 ### Disposición transitoria única. Aplicabilidad normativa
 
-Las normas a las que se refieren los números 1, 2, 3, 4 y 5 de la disposición derogatoria única serán de aplicación durante el curso académico 2022/23, sin perjuicio de lo dispuesto en el Decreto 157/2022, de 15 de septiembre.
+Las normas a las que se refieren los números 1, 2, 3, 4 y 5 de la disposición derogatoria única serán de aplicación durante el curso académico 2022/23, sin perjuicio de lo dispuesto en el [Decreto 157/2022](./D157_2022_ordenacion_curriculo_bachillerato.md), de 15 de septiembre.
 
 ### Disposición derogatoria única. Derogación normativa
 
@@ -722,7 +726,7 @@ Las normas a las que se refieren los números 1, 2, 3, 4 y 5 de la disposición 
 
 5. Queda derogada la Orden de 25 de enero de 2022 por la que se actualiza la normativa de evaluación en las enseñanzas de educación primaria, de educación secundaria obligatoria y de bachillerato en el Sistema educativo de Galicia.
 
-6. Queda derogado el artículo 44 de la Orden de 21 de octubre de 2022 por la que se desarrolla el Decreto 13/2022, de 3 de febrero, y se regula el procedimiento de admisión del alumnado en los centros docentes sostenidos con fondos públicos que imparten enseñanzas de segundo ciclo de educación infantil, de educación primaria, de educación secundaria obligatoria y de bachillerato reguladas en la Ley orgánica 2/2006, de 3 de mayo, de educación (códigos de procedimiento ED550A, ED550B y ED550C).
+6. Queda derogado el artículo 44 de la Orden de 21 de octubre de 2022 por la que se desarrolla el [Decreto 13/2022](../05_alumnado_y_servicios_escolares/D13_2022_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md), de 3 de febrero, y se regula el procedimiento de admisión del alumnado en los centros docentes sostenidos con fondos públicos que imparten enseñanzas de segundo ciclo de educación infantil, de educación primaria, de educación secundaria obligatoria y de bachillerato reguladas en la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación (códigos de procedimiento ED550A, ED550B y ED550C).
 
 7. Quedan derogadas cuantas disposiciones de igual o inferior rango se opongan a lo dispuesto en esta orden.
 
@@ -777,3 +781,9 @@ b) Diligencia para hacer constar que el día ..................., la materia ...
 ### Fundamentos de Derecho
 - [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
 - [**D157_2022**](./D157_2022_ordenacion_curriculo_bachillerato.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D13_2022 Admision de Alumnado**](../05_alumnado_y_servicios_escolares/D13_2022_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md)
+- [**D229_2011 Atencion a la Diversidad**](../06_atencion_diversidad_y_orientacion/D229_2011_atencion_diversidad_alumnado_centros_docentes.md)
+- [**O8_09_2021 Desarrollo Decreto 229_2011 Atencion a la Diversidad Alumnado Galicia**](../06_atencion_diversidad_y_orientacion/O8_9_2021_desarrollo_decreto_229_2011_atencion_diversidad_alumnado_galicia.md)
+

@@ -31,8 +31,8 @@ relaciones:
   - norma_id: norm-cat-l12-2009
 fundamentos_derecho:
 - norma_id: norm-cat-l12-2009
+- norma_id: norm-cat-d12-2021
 ---
-
 # Decret 273/2025, de 23 de desembre, de reestructuració del Departament d'Educació i Formació Professional.
 
 ## Preàmbul
@@ -2819,7 +2819,7 @@ k) Establir els indicadors operatius de la concreció anual del pla director, en
 
 l) Qualsevol altra funció que li sigui encomanada en relació amb les anteriors.
 
-La Subdirecció General de la Inspecció d'Educació exerceix les funcions que li atribueix el Decret 12/2021, de 2 de març, a l'article 10.
+La Subdirecció General de la Inspecció d'Educació exerceix les funcions que li atribueix el [Decret 12/2021](../04_organizacion_escolar_y_funcionamiento/D12_2021_inspeccio_educacio.md), de 2 de març, a l'article 10.
 
 ## Secció desena
 
@@ -4801,7 +4801,7 @@ Quarta
 
 Inspecció Territorial de Barcelona ciutat
 
-En el cas de la ciutat de Barcelona, l'àmbit de gestió de la qual correspon al Consorci d'Educació de Barcelona, la Inspecció Territorial de Barcelona ciutat depèn orgànicament i funcionalment de la Subdirecció General de la Inspecció d'Educació i té les funcions que preveu la Llei 12/2009, del 10 de juliol, d'educació, i el Decret 12/2021, de 2 de març, pel qual es regula la Inspecció d'Educació.
+En el cas de la ciutat de Barcelona, l'àmbit de gestió de la qual correspon al Consorci d'Educació de Barcelona, la Inspecció Territorial de Barcelona ciutat depèn orgànicament i funcionalment de la Subdirecció General de la Inspecció d'Educació i té les funcions que preveu la Llei 12/2009, del 10 de juliol, d'educació, i el [Decret 12/2021](../04_organizacion_escolar_y_funcionamiento/D12_2021_inspeccio_educacio.md), de 2 de març, pel qual es regula la Inspecció d'Educació.
 
 Cinquena
 
@@ -4882,3 +4882,16 @@ President de la Generalitat de Catalunya
 Esther Niubó Cidoncha
 
 Consellera d'Educació i Formació Professional
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Deroga**: [**D 59/2022**](./D59_2022_reestructuracion_departamento_educacion.md)
+- **Desarrolla**: [**L 12/2009**](./L12_2009_educacion_cataluna.md)
+
+### Fundamentos de Derecho
+- [**L 12/2009**](./L12_2009_educacion_cataluna.md)
+- [**D12/2021**](../04_organizacion_escolar_y_funcionamiento/D12_2021_inspeccio_educacio.md)
+

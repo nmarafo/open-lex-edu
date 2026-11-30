@@ -29,7 +29,6 @@ relaciones:
 fundamentos_derecho:
 - norma_id: norm-clm-l-7-2010
 ---
-
 # Decreto 108/2023, de 25 de julio, por el que se establece la estructura orgánica y distribución de competencias de la Consejería de Educación, Cultura y Deportes.
 
 ## Preámbulo
@@ -500,3 +499,14 @@ Se faculta a la persona titular de la Consejería de Educación y Cultura y Depo
 ## Disposición final segunda
 Entrada en vigor
 Este decreto entrará en vigor el mismo día de su publicación el Diario Oficial de Castilla-La Mancha.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**L7_2010 Ley de Educacion de Castilla-La Mancha**](./L7_2010_educacion_castilla_la_mancha.md)
+
+### Fundamentos de Derecho
+- [**L7_2010 Ley de Educacion de Castilla-La Mancha**](./L7_2010_educacion_castilla_la_mancha.md)
+

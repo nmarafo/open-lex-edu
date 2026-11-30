@@ -30,7 +30,6 @@ relaciones:
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 ---
-
 # Decret 198/1996, de 12 de juny, pel qual s'aprova el reglament orgànic dels centres docents públics que imparteixen educació infantil i primària.
 
 ## Preàmbul
@@ -361,3 +360,14 @@ Aquesta denominació específica pot ésser modificada, a  proposta de l'adminis
 ### Article 54. Òrgans col·legiats de govern
 
 [No vigent]
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Complementa**: [**D 102/2010**](./D102_2010_autonomia_centros_educativos.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+

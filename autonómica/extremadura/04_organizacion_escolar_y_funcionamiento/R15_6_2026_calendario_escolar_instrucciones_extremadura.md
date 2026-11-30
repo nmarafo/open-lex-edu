@@ -585,6 +585,7 @@ JOSÉ PEDRO CATALÁN DURÁN
 
 ### Relaciones Directas
 - **Actualiza**: [**R10_06_2025 Calendario escolar e instrucciones de organizacion en Extremadura**](./R10_6_2025_calendario_escolar_instrucciones_organizacion_extremadura.md)
+- **Deroga**: [**R10_06_2025 Calendario escolar e instrucciones de organizacion en Extremadura**](./R10_6_2025_calendario_escolar_instrucciones_organizacion_extremadura.md)
 
 ### Fundamentos de Derecho
 - [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)

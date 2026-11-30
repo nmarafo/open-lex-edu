@@ -34,25 +34,28 @@ relaciones:
 fundamentos_derecho:
 - norma_id: norm-es-rd-217-2022
 - norma_id: norm-gal-d156-2022
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-gal-d-229-2011
+- norma_id: norm-gal-o8-9-2021
 ---
-
 # Orde do 26 de maio de 2023 pola que se desenvolve o Decreto 156/2022, do 15 de setembro, polo que se establece a ordenación e o currículo da educación secundaria obrigatoria na Comunidade Autónoma de Galicia e se regula a avaliación nesa etapa.
 
 ## Preámbulo
 
-La Ley orgánica 2/2006, de 3 de mayo, de educación, modificada por la Ley orgánica 3/2020, de 29 de diciembre, creó una nueva estructura curricular y afectó, entre otros, a varios aspectos de la educación secundaria obligatoria como son los principios y los objetivos, la organización y la evaluación.
+La [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación, modificada por la Ley orgánica 3/2020, de 29 de diciembre, creó una nueva estructura curricular y afectó, entre otros, a varios aspectos de la educación secundaria obligatoria como son los principios y los objetivos, la organización y la evaluación.
 
-El Real decreto 217/2022, de 29 de marzo, por el que se establecen la ordenación y las enseñanzas mínimas de la educación secundaria obligatoria, aprobó a nivel estatal las enseñanzas mínimas para esta etapa educativa, determinando los aspectos básicos del currículo, estableciendo sus objetivos, fines y principios generales y pedagógicos, y encomendando a las administraciones educativas establecer los currículos que serán de aplicación en su ámbito de gestión.
+El [Real decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo, por el que se establecen la ordenación y las enseñanzas mínimas de la educación secundaria obligatoria, aprobó a nivel estatal las enseñanzas mínimas para esta etapa educativa, determinando los aspectos básicos del currículo, estableciendo sus objetivos, fines y principios generales y pedagógicos, y encomendando a las administraciones educativas establecer los currículos que serán de aplicación en su ámbito de gestión.
 
-El Decreto 156/2022, de 15 de septiembre, por el que se establecen la ordenación y el currículo de la educación secundaria obligatoria en la Comunidad Autónoma de Galicia, concretó las intenciones del sistema educativo gallego para esta etapa estableciendo su organización, completando las enseñanzas mínimas y facultando a la persona titular de la consellería con competencias en materia de educación para dictar cuantas disposiciones sean precisas en lo relativo al desarrollo del decreto.
+El [Decreto 156/2022](./D156_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 15 de septiembre, por el que se establecen la ordenación y el currículo de la educación secundaria obligatoria en la Comunidad Autónoma de Galicia, concretó las intenciones del sistema educativo gallego para esta etapa estableciendo su organización, completando las enseñanzas mínimas y facultando a la persona titular de la consellería con competencias en materia de educación para dictar cuantas disposiciones sean precisas en lo relativo al desarrollo del decreto.
 
 En el contexto de este nuevo marco normativo, esta orden desarrolla y concreta la regulación de aspectos referidos a la organización de esta etapa, el desarrollo del currículo, la evaluación y el procedimiento de revisión y reclamación, así como a los correspondientes modelos de actas, documentos e informes de evaluación.
 
-La presente orden se adecúa a los principios de buena regulación previstos en el artículo 129 de la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas, y en el artículo 37 de la Ley 14/2013, de 26 de diciembre, de racionalización del sector público autonómico. Respecto a los principios de necesidad y eficacia, se trata de una norma necesaria para concretar el marco normativo autonómico establecido por el Decreto 156/2022, de 15 de septiembre. Cumpliendo con el principio de proporcionalidad, contiene la regulación imprescindible para alcanzar su objeto, no existiendo ninguna alternativa reguladora menos restrictiva de derechos. Conforme al principio de seguridad jurídica, resulta coherente con el ordenamiento jurídico actual. Asimismo, la orden respeta el principio de eficiencia al permitir una gestión más eficiente de los recursos públicos.
+La presente orden se adecúa a los principios de buena regulación previstos en el artículo 129 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas, y en el artículo 37 de la Ley 14/2013, de 26 de diciembre, de racionalización del sector público autonómico. Respecto a los principios de necesidad y eficacia, se trata de una norma necesaria para concretar el marco normativo autonómico establecido por el [Decreto 156/2022](./D156_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 15 de septiembre. Cumpliendo con el principio de proporcionalidad, contiene la regulación imprescindible para alcanzar su objeto, no existiendo ninguna alternativa reguladora menos restrictiva de derechos. Conforme al principio de seguridad jurídica, resulta coherente con el ordenamiento jurídico actual. Asimismo, la orden respeta el principio de eficiencia al permitir una gestión más eficiente de los recursos públicos.
 
 Cumple también con los principios de transparencia y accesibilidad, que se garantizaron a través de la exposición del proyecto en el Portal de Transparencia y Gobierno Abierto de la Xunta de Galicia, al amparo de lo dispuesto en el artículo 41.5 de la Ley 16/2010, de 17 de diciembre, de organización y funcionamiento de la Administración general y del sector público autonómico de Galicia, y en la mesa sectorial docente no universitaria.
 
-En consecuencia, como conselleiro de Cultura, Educación, Formación Profesional y Universidades, haciendo uso de las competencias que me confiere el artículo 34.6 de la Ley 1/1983, de 22 de febrero, reguladora de la Xunta y de su Presidencia, y de la habilitación contenida en la disposición final segunda del Decreto 156/2022, de 15 de septiembre, por el que se establecen la ordenación y el currículo de la educación secundaria obligatoria en la Comunidad Autónoma de Galicia,
+En consecuencia, como conselleiro de Cultura, Educación, Formación Profesional y Universidades, haciendo uso de las competencias que me confiere el artículo 34.6 de la Ley 1/1983, de 22 de febrero, reguladora de la Xunta y de su Presidencia, y de la habilitación contenida en la disposición final segunda del [Decreto 156/2022](./D156_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 15 de septiembre, por el que se establecen la ordenación y el currículo de la educación secundaria obligatoria en la Comunidad Autónoma de Galicia,
 
 ACUERDO:
 
@@ -63,7 +66,7 @@ Disposiciones generales
 ### Artículo 1.
 Objeto
 
-Esta orden tiene por objeto desarrollar el Decreto 156/2022, de 15 de septiembre, por el que se establecen la ordenación y el currículo de la educación secundaria obligatoria en la Comunidad Autónoma de Galicia.
+Esta orden tiene por objeto desarrollar el [Decreto 156/2022](./D156_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 15 de septiembre, por el que se establecen la ordenación y el currículo de la educación secundaria obligatoria en la Comunidad Autónoma de Galicia.
 
 Asimismo, regula la evaluación de la etapa educativa de la educación secundaria obligatoria en la Comunidad Autónoma de Galicia.
 
@@ -79,13 +82,13 @@ Organización
 ### Artículo 3.
 Organización general
 
-1. El alumnado tendrá que cursar a lo largo de los cuatro cursos las materias a las que se refieren los artículos 9 y 10 del Decreto 156/2022, de 15 de septiembre.
+1. El alumnado tendrá que cursar a lo largo de los cuatro cursos las materias a las que se refieren los artículos 9 y 10 del [Decreto 156/2022](./D156_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 15 de septiembre.
 
 2. Con carácter general, el alumnado cursará el mismo idioma en la materia Lengua Extranjera en los cuatro cursos de la etapa.
 
 3. La distribución horaria en la etapa de educación secundaria obligatoria se desarrollará teniendo en cuenta los siguientes aspectos:
 
-a) La carga horaria semanal en períodos lectivos para cada una de las materias de los distintos cursos es la que figura en el anexo IV del Decreto 156/2022, de 15 de septiembre. Este horario debe entenderse como el tiempo semanal necesario para el trabajo en cada una de las materias.
+a) La carga horaria semanal en períodos lectivos para cada una de las materias de los distintos cursos es la que figura en el anexo IV del [Decreto 156/2022](./D156_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 15 de septiembre. Este horario debe entenderse como el tiempo semanal necesario para el trabajo en cada una de las materias.
 
 b) La distribución de las materias en cada jornada y durante la semana se realizará atendiendo exclusivamente a razones pedagógicas y organizativas.
 
@@ -121,7 +124,7 @@ c) Promover estrategias que faciliten la coordinación y el trabajo interdiscipl
 
 a) Deberán respetarse los objetivos, los criterios de evaluación y los contenidos de las materias que se integren en estos, así como el horario asignado al conjunto de ellas. Con carácter general, la organización de los elementos curriculares en un ámbito se realizará de manera globalizada.
 
-b) El nombre del ámbito resultante será la concatenación mediante guiones de los nombres de las materias que constituyen dicho ámbito en el orden en que aparecen en los artículos 9 y 10 del Decreto 156/2022, de 15 de septiembre.
+b) El nombre del ámbito resultante será la concatenación mediante guiones de los nombres de las materias que constituyen dicho ámbito en el orden en que aparecen en los artículos 9 y 10 del [Decreto 156/2022](./D156_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 15 de septiembre.
 
 c) La medida no condiciona a todos los grupos del nivel ni tampoco obliga a agrupar todas las materias en ámbitos.
 
@@ -212,9 +215,9 @@ a) El ámbito Científico-Tecnológico, que incluye los aspectos básicos del cu
 
 b) El ámbito Lingüístico y Social, que incluye los aspectos básicos del currículo de las materias de Lengua Castellana y Literatura; Lengua Extranjera; Lengua Gallega y Literatura y Geografía e Historia.
 
-Estos programas incluirán también el resto de materias del tercer o cuarto curso de la educación secundaria obligatoria establecidas en los artículos 9 y 10 del Decreto 156/2022, de 15 de septiembre, que no formen parte de los ámbitos específicos y que el alumnado cursará, con carácter general, en un grupo ordinario. A estos efectos, en el cuarto curso, el alumnado solo elegirá una de las materias de opción, quedando excluidas las materias de Biología y Geología, y de Física y Química.
+Estos programas incluirán también el resto de materias del tercer o cuarto curso de la educación secundaria obligatoria establecidas en los artículos 9 y 10 del [Decreto 156/2022](./D156_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 15 de septiembre, que no formen parte de los ámbitos específicos y que el alumnado cursará, con carácter general, en un grupo ordinario. A estos efectos, en el cuarto curso, el alumnado solo elegirá una de las materias de opción, quedando excluidas las materias de Biología y Geología, y de Física y Química.
 
-4. La carga horaria semanal en períodos lectivos de los ámbitos específicos que componen el programa de diversificación curricular será la suma de la carga horaria de las materias que conforman el ámbito según se establece en el anexo IV del Decreto 156/2022, de 15 de septiembre.
+4. La carga horaria semanal en períodos lectivos de los ámbitos específicos que componen el programa de diversificación curricular será la suma de la carga horaria de las materias que conforman el ámbito según se establece en el anexo IV del [Decreto 156/2022](./D156_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 15 de septiembre.
 
 5. Los grupos que se conformen para desarrollar estos programas, con carácter general, no superarán el número máximo de 10 alumnas o alumnos ni tendrán un número inferior a cinco.
 
@@ -250,7 +253,7 @@ Concreción curricular
 
 2. El claustro de profesorado garantizará, mediante la concreción curricular, la coherencia en la actuación docente.
 
-3. La concreción curricular, que será única para cada centro, incluirá, como mínimo, los aspectos recogidos en el artículo 15 del Decreto 156/2022, de 15 de septiembre.
+3. La concreción curricular, que será única para cada centro, incluirá, como mínimo, los aspectos recogidos en el artículo 15 del [Decreto 156/2022](./D156_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 15 de septiembre.
 
 4. Los centros docentes sostenidos con fondos públicos utilizarán la aplicación informática de programaciones que pone a disposición la consellería con competencias en materia de educación para la elaboración y, en su caso, para la modificación de la concreción curricular. Esta aplicación informática también se utilizará para su supervisión por parte de la Inspección educativa.
 
@@ -265,7 +268,7 @@ Programaciones didácticas
 
 3. El profesorado, bajo la coordinación de las jefaturas de los departamentos didácticos, tendrá en cuenta para el diseño y la modificación de las programaciones didácticas los siguientes aspectos:
 
-a) Lo dispuesto en el Decreto 156/2022, de 15 de septiembre, y en la normativa que lo desarrolla.
+a) Lo dispuesto en el [Decreto 156/2022](./D156_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 15 de septiembre, y en la normativa que lo desarrolla.
 
 b) Lo dispuesto en los correspondientes reglamentos orgánicos.
 
@@ -275,7 +278,7 @@ d) Las decisiones y los criterios generales establecidos en la concreción curri
 
 e) La información recogida en el seguimiento de la programación y en la memoria final del curso anterior.
 
-4. La programación didáctica incluirá, como mínimo, los aspectos recogidos en el artículo 16 del Decreto 156/2022, de 15 de septiembre.
+4. La programación didáctica incluirá, como mínimo, los aspectos recogidos en el artículo 16 del [Decreto 156/2022](./D156_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 15 de septiembre.
 
 5. El profesorado realizará el seguimiento de las programaciones didácticas en sus grupos de alumnado reflejando el grado de cumplimiento respecto a lo planificado, la justificación razonada en el caso de producirse alguna desviación y las propuestas de modificación y/o mejora.
 
@@ -290,9 +293,9 @@ Asimismo, se informará de los criterios de promoción y/o titulación, regulado
 ### Artículo 14.
 Métodos pedagógicos
 
-1. La metodología didáctica buscará desarrollar y asentar progresivamente las bases que faciliten al alumnado una adquisición y un desarrollo adecuados de las competencias clave previstas en el perfil de salida establecido en el anexo I del Decreto 156/2022, de 15 de septiembre. Se procurará la integración de las distintas experiencias y aprendizajes del alumnado, se tendrán en cuenta sus ritmos y preferencias de aprendizaje, se favorecerá la capacidad de aprender por sí mismo, se fomentará el trabajo colaborativo y en equipo, y se potenciará el aprendizaje significativo que promueva la autonomía y la reflexión.
+1. La metodología didáctica buscará desarrollar y asentar progresivamente las bases que faciliten al alumnado una adquisición y un desarrollo adecuados de las competencias clave previstas en el perfil de salida establecido en el anexo I del [Decreto 156/2022](./D156_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 15 de septiembre. Se procurará la integración de las distintas experiencias y aprendizajes del alumnado, se tendrán en cuenta sus ritmos y preferencias de aprendizaje, se favorecerá la capacidad de aprender por sí mismo, se fomentará el trabajo colaborativo y en equipo, y se potenciará el aprendizaje significativo que promueva la autonomía y la reflexión.
 
-A estos efectos, en el diseño de las actividades de cada materia el profesorado tendrá que considerar la relación existente entre los objetivos de la misma y las competencias clave a través de los descriptores operativos y las líneas de actuación en el proceso de enseñanza y aprendizaje que se establecen en las orientaciones pedagógicas para cada materia en los anexos II y III del Decreto 156/2022, de 15 de septiembre, y seleccionar aquellos criterios de evaluación del currículo que se ajusten a la finalidad buscada, así como emplearlos para verificar los aprendizajes del alumnado y su nivel de desempeño.
+A estos efectos, en el diseño de las actividades de cada materia el profesorado tendrá que considerar la relación existente entre los objetivos de la misma y las competencias clave a través de los descriptores operativos y las líneas de actuación en el proceso de enseñanza y aprendizaje que se establecen en las orientaciones pedagógicas para cada materia en los anexos II y III del [Decreto 156/2022](./D156_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 15 de septiembre, y seleccionar aquellos criterios de evaluación del currículo que se ajusten a la finalidad buscada, así como emplearlos para verificar los aprendizajes del alumnado y su nivel de desempeño.
 
 2. Con el objeto de fomentar la integración de las competencias clave, los centros dedicarán un tiempo del horario lectivo, en los términos recogidos en su concreción curricular, a la realización de proyectos significativos y relevantes para el alumnado y a la resolución colaborativa de problemas, reforzando la autoestima, la autonomía, la reflexión y la responsabilidad.
 
@@ -307,7 +310,7 @@ Asimismo, deberán diseñarse actividades de aprendizaje que permitan al alumnad
 ### Artículo 15.
 Planes educativos
 
-1. Los centros docentes deberán incluir dentro de su proyecto educativo y funcional un plan de lectura, un plan de biblioteca, un plan digital y un plan de actividades físicas y hábitos saludables, de acuerdo con los artículos 36, 37 y 38 del Decreto 156/2022, de 15 de septiembre.
+1. Los centros docentes deberán incluir dentro de su proyecto educativo y funcional un plan de lectura, un plan de biblioteca, un plan digital y un plan de actividades físicas y hábitos saludables, de acuerdo con los artículos 36, 37 y 38 del [Decreto 156/2022](./D156_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 15 de septiembre.
 
 2. Estos planes serán únicos para cada centro docente y deberán desarrollar aspectos concretos de la educación secundaria obligatoria, así como de las otras etapas educativas que se ofertan en dicho centro, en su caso.
 
@@ -399,7 +402,7 @@ b) Formativa: el profesorado debe emplear la información sobre la evolución de
 
 c) Integradora: el profesorado debe tener en cuenta como referentes últimos, desde todas y cada una de las materias o ámbitos, la consecución de los objetivos establecidos para la etapa y el grado de adquisición de las competencias clave previstas en el perfil de salida. El carácter integrador de la evaluación no impedirá que el profesorado realice, de manera diferenciada, la evaluación de cada materia o ámbito teniendo en cuenta los criterios de evaluación establecidos en sus currículos.
 
-3. Los referentes para la valoración del grado de adquisición de las competencias clave y el logro de los objetivos de las materias y de los ámbitos y de la etapa en la evaluación de las materias o de los ámbitos serán los criterios de evaluación que figuran en los anexos II y III del Decreto 156/2022, de 15 de septiembre.
+3. Los referentes para la valoración del grado de adquisición de las competencias clave y el logro de los objetivos de las materias y de los ámbitos y de la etapa en la evaluación de las materias o de los ámbitos serán los criterios de evaluación que figuran en los anexos II y III del [Decreto 156/2022](./D156_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 15 de septiembre.
 
 Los referentes de la evaluación en el caso del alumnado con adaptación curricular serán los incluidos en dicha adaptación, sin que ello pueda impedirle la promoción al siguiente curso o la obtención del título de graduada o graduado en educación secundaria obligatoria, teniendo en cuenta lo regulado en los artículos 28 y 29.
 
@@ -412,7 +415,7 @@ Evaluación de las competencias clave
 
 1. Todas las materias o ámbitos del currículo deben contribuir, en cada uno de los cursos de la etapa, al desarrollo por parte del alumnado del adecuado grado de adquisición de las competencias clave.
 
-2. La evaluación del grado de adquisición de las competencias clave en cada uno de los cursos de la etapa debe estar integrada con la evaluación de cada una de las materias o ámbitos, en la medida en que, de conformidad con el anexo II y III del Decreto 156/2022, de 15 de septiembre, los criterios de evaluación de cada materia o ámbito, en un determinado curso de la etapa, están relacionados unívocamente con los objetivos de dicha materia o ámbito, y estos están relacionados con las competencias clave a través de los correspondientes descriptores operativos recogidos en el perfil de salida.
+2. La evaluación del grado de adquisición de las competencias clave en cada uno de los cursos de la etapa debe estar integrada con la evaluación de cada una de las materias o ámbitos, en la medida en que, de conformidad con el anexo II y III del [Decreto 156/2022](./D156_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 15 de septiembre, los criterios de evaluación de cada materia o ámbito, en un determinado curso de la etapa, están relacionados unívocamente con los objetivos de dicha materia o ámbito, y estos están relacionados con las competencias clave a través de los correspondientes descriptores operativos recogidos en el perfil de salida.
 
 3. La selección de los criterios de evaluación y de los contenidos establecidos en la programación didáctica de la materia o ámbito para el diseño de las actividades de enseñanza y aprendizaje y evaluación y de los métodos pedagógicos debe asegurar, en el nivel correspondiente, el desarrollo de las competencias clave, teniendo en cuenta las relaciones curriculares a las que se refiere el punto anterior.
 
@@ -442,7 +445,7 @@ En estas sesiones de evaluación, con carácter general, se contará con el ases
 ### Artículo 24.
 Evaluación inicial
 
-1. La evaluación inicial se realizará en consonancia con lo establecido en el artículo 12 de la Orden de 8 de septiembre de 2021, por la que se desarrolla el Decreto 229/2011, de 7 de diciembre, por el que se regula la atención a la diversidad del alumnado de los centros docentes de la Comunidad Autónoma de Galicia en los que se imparten las enseñanzas establecidas en la Ley orgánica 2/2006, de 3 de mayo, de educación.
+1. La evaluación inicial se realizará en consonancia con lo establecido en el artículo 12 de la [Orden de 8 de septiembre de 2021](../06_atencion_diversidad_y_orientacion/O8_9_2021_desarrollo_decreto_229_2011_atencion_diversidad_alumnado_galicia.md), por la que se desarrolla el [Decreto 229/2011](../06_atencion_diversidad_y_orientacion/D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre, por el que se regula la atención a la diversidad del alumnado de los centros docentes de la Comunidad Autónoma de Galicia en los que se imparten las enseñanzas establecidas en la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación.
 
 2. El equipo docente del grupo realizará una sesión de evaluación inicial para analizar los datos y la información obtenida durante las primeras sesiones lectivas del curso académico, así como otra información relevante de la que se disponga, con la finalidad de adecuar las enseñanzas de cada materia o ámbito al alumnado y facilitar la progresión satisfactoria de su proceso de aprendizaje. En esta sesión se adoptarán, de forma coordinada, aquellas medidas de apoyo, refuerzo y recuperación que se consideren oportunas para cada alumna o alumno, así como las relativas al ajuste del desarrollo del currículo.
 
@@ -502,7 +505,7 @@ A los efectos de este cómputo, las materias agrupadas en un ámbito no superado
 
 a) Que la media aritmética de las calificaciones obtenidas en todas las materias y en todos los ámbitos en que esté matriculada o matriculado en ese año académico sea igual o superior a cinco.
 
-b) Que la suma de los períodos lectivos semanales establecidos en el anexo IV del Decreto 156/2022, de 15 de septiembre, de las materias o de los ámbitos con evaluación negativa no sea superior a diez. A estos efectos, no se considerarán las materias pendientes de cursos anteriores ni las horas de libre disposición.
+b) Que la suma de los períodos lectivos semanales establecidos en el anexo IV del [Decreto 156/2022](./D156_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 15 de septiembre, de las materias o de los ámbitos con evaluación negativa no sea superior a diez. A estos efectos, no se considerarán las materias pendientes de cursos anteriores ni las horas de libre disposición.
 
 c) Que el equipo docente considere que las materias o los ámbitos con evaluación negativa no le impiden seguir con éxito el curso siguiente.
 
@@ -514,18 +517,18 @@ e) Que el equipo docente considere que dicha promoción beneficiará su evoluci�
 
 5. El alumnado que no alcance la promoción permanecerá un año más en el mismo curso. La permanencia en el mismo curso se considerará una medida de carácter excepcional y se tomará después de agotar las medidas ordinarias de refuerzo y apoyo para superar las dificultades de aprendizaje de la alumna o del alumno. En todo caso, la permanencia en el mismo curso se planificará de manera que las condiciones curriculares se adapten a las necesidades del alumnado y estén orientadas a la superación de las dificultades detectadas, así como al avance y la profundización en los aprendizajes ya adquiridos. Estas condiciones se recogerán en un plan específico personalizado con cuantas medidas se consideren adecuadas para este alumnado.
 
-Para la elaboración y el seguimiento de dicho plan específico personalizado se seguirá lo establecido en el artículo 52 de la Orden de 8 de septiembre de 2021.
+Para la elaboración y el seguimiento de dicho plan específico personalizado se seguirá lo establecido en el artículo 52 de la [Orden de 8 de septiembre de 2021](../06_atencion_diversidad_y_orientacion/O8_9_2021_desarrollo_decreto_229_2011_atencion_diversidad_alumnado_galicia.md).
 
 6. En todo caso, la alumna o el alumno podrá permanecer en el mismo curso una sola vez, y dos veces como máximo a lo largo de la enseñanza obligatoria.
 
-De manera excepcional, se podrá permanecer un año más en el cuarto curso, aunque se haya agotado el máximo de permanencia, siempre que el equipo docente considere que esta medida favorece la adquisición de las competencias clave establecidas para la etapa. En este caso se podrá prolongar un año el límite de edad a que se refiere el artículo 5.1 del Decreto 156/2022, de 15 de septiembre.
+De manera excepcional, se podrá permanecer un año más en el cuarto curso, aunque se haya agotado el máximo de permanencia, siempre que el equipo docente considere que esta medida favorece la adquisición de las competencias clave establecidas para la etapa. En este caso se podrá prolongar un año el límite de edad a que se refiere el artículo 5.1 del [Decreto 156/2022](./D156_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 15 de septiembre.
 
 7. Sin perjuicio de lo dispuesto en el punto anterior, la escolarización del alumnado de necesidades educativas especiales en la etapa de educación secundaria obligatoria en centros ordinarios podrá prolongarse un año más, siempre que ello favorezca la adquisición de las competencias clave establecidas y la consecución de los objetivos generales de la etapa.
 
 ### Artículo 29.
 Titulación
 
-1. Al finalizar el cuarto curso de la etapa y a consecuencia del proceso de evaluación, el equipo docente de la alumna o del alumno, en la sesión de evaluación final, decidirá sobre su titulación. La decisión será adoptada de manera colegiada, atendiendo a la adquisición de las competencias clave establecidas en el perfil de salida y a la consecución de los objetivos de la etapa, sin perjuicio de lo establecido en el artículo 24.1 del Decreto 156/2022, de 15 de junio, y teniendo en cuenta los criterios de titulación.
+1. Al finalizar el cuarto curso de la etapa y a consecuencia del proceso de evaluación, el equipo docente de la alumna o del alumno, en la sesión de evaluación final, decidirá sobre su titulación. La decisión será adoptada de manera colegiada, atendiendo a la adquisición de las competencias clave establecidas en el perfil de salida y a la consecución de los objetivos de la etapa, sin perjuicio de lo establecido en el artículo 24.1 del [Decreto 156/2022](./D156_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 15 de junio, y teniendo en cuenta los criterios de titulación.
 
 2. El alumnado que supere todas las materias o los ámbitos cursados obtendrá el título de graduada o graduado en educación secundaria obligatoria. Además de en el caso anterior, el equipo docente podrá decidir la obtención del título por parte de una alumna o de un alumno, siempre que se cumplan también todas las condiciones siguientes:
 
@@ -546,7 +549,7 @@ A estos efectos, en los criterios de titulación establecidos por los centros do
 ### Artículo 30.
 Pruebas o actividades personalizadas extraordinarias
 
-1. El alumnado que, después de finalizado el proceso de evaluación del cuarto curso de educación secundaria obligatoria, no obtenga el título y supere los límites de edad establecidos en el artículo 4.2 de la Ley orgánica 2/2006, de 3 de mayo, de educación, teniendo en cuenta, asimismo, la prolongación excepcional de la permanencia en la etapa que prevé la propia ley en el artículo 28.5, podrá obtenerlo en los dos cursos siguientes a través de la realización de pruebas o actividades personalizadas extraordinarias de las materias o de los ámbitos que no haya superado.
+1. El alumnado que, después de finalizado el proceso de evaluación del cuarto curso de educación secundaria obligatoria, no obtenga el título y supere los límites de edad establecidos en el artículo 4.2 de la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación, teniendo en cuenta, asimismo, la prolongación excepcional de la permanencia en la etapa que prevé la propia ley en el artículo 28.5, podrá obtenerlo en los dos cursos siguientes a través de la realización de pruebas o actividades personalizadas extraordinarias de las materias o de los ámbitos que no haya superado.
 
 2. Podrá inscribirse para realizar estas pruebas o actividades el alumnado al que hace referencia el punto 1 de este artículo y que no esté matriculado en ninguna enseñanza o prueba que permita la obtención del título de graduada o graduado en educación secundaria obligatoria en el curso académico en el que solicite la inscripción en dichas pruebas o actividades.
 
@@ -630,13 +633,13 @@ Documentos e informes de evaluación
 
 a) El consejo orientador regulado en el artículo 34 se ajustará en su contenido al modelo que se establece en el anexo II.
 
-b) Las actas de evaluación reguladas en el artículo 31 del Decreto 156/2022, de 15 de septiembre, se ajustarán en su contenido al modelo que se establece en el anexo III.
+b) Las actas de evaluación reguladas en el artículo 31 del [Decreto 156/2022](./D156_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 15 de septiembre, se ajustarán en su contenido al modelo que se establece en el anexo III.
 
-c) El expediente académico regulado en el artículo 32 del Decreto 156/2022, de 15 de septiembre, se ajustará en su contenido al modelo que se establece en el anexo IV.
+c) El expediente académico regulado en el artículo 32 del [Decreto 156/2022](./D156_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 15 de septiembre, se ajustará en su contenido al modelo que se establece en el anexo IV.
 
-d) El historial académico regulado en el artículo 33 del Decreto 156/2022, de 15 de septiembre, se ajustará en su contenido al modelo que se establece en el anexo V.
+d) El historial académico regulado en el artículo 33 del [Decreto 156/2022](./D156_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 15 de septiembre, se ajustará en su contenido al modelo que se establece en el anexo V.
 
-e) El informe personal por traslado regulado en el artículo 34 del Decreto 156/2022, de 15 de septiembre, se ajustará en su contenido al modelo que se establece en el anexo VI.
+e) El informe personal por traslado regulado en el artículo 34 del [Decreto 156/2022](./D156_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 15 de septiembre, se ajustará en su contenido al modelo que se establece en el anexo VI.
 
 f) La certificación oficial regulada en el punto 4 del artículo 29 se ajustará en su contenido al modelo que se establece en el anexo VII.
 
@@ -746,12 +749,12 @@ Esta resolución se comunicará de forma inmediata a la dirección del centro pa
 
 Cuando, a la vista de la resolución adoptada por la jefatura territorial, pueda ser necesario modificar alguna de las decisiones previas adoptadas, el equipo docente se reunirá en sesión extraordinaria.
 
-6. De conformidad con el artículo 119.3 de la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas, el ejercicio del derecho a la revisión y reclamación de calificaciones no puede resolverse con una calificación menor de la inicialmente obtenida.
+6. De conformidad con el artículo 119.3 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas, el ejercicio del derecho a la revisión y reclamación de calificaciones no puede resolverse con una calificación menor de la inicialmente obtenida.
 
 ### Disposición adicional primera.
 Proyecto Competencial y enseñanzas de religión
 
-El alumnado cursará la materia de Proyecto Competencial o las enseñanzas de religión, según la elección de la madre, del padre o de la persona tutora legal del alumnado menor de edad, tal y como establece la disposición adicional segunda del Decreto 156/2022, de 15 de septiembre, en cada uno de los cursos de la etapa.
+El alumnado cursará la materia de Proyecto Competencial o las enseñanzas de religión, según la elección de la madre, del padre o de la persona tutora legal del alumnado menor de edad, tal y como establece la disposición adicional segunda del [Decreto 156/2022](./D156_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 15 de septiembre, en cada uno de los cursos de la etapa.
 
 ### Disposición adicional segunda.
 Abreviaturas de la denominación de las materias en los documentos e informes de evaluación
@@ -766,7 +769,7 @@ c) Las materias cuya denominación sea de tres o más palabras se abreviarán em
 
 d) Las materias Lengua Extranjera y Segunda Lengua Extranjera se abreviarán como LE y SLE respectivamente, y se añadirán sin emplear espacios las dos primeras letras del idioma correspondiente, la primera en mayúscula y la segunda en minúscula.
 
-e) La abreviatura de la agrupación de materias en ámbitos regulada en el artículo 5 será la concatenación de las abreviaturas de las materias que constituyen el ámbito en la orden en que aparecen en los artículos 9 y 10 del Decreto 156/2022, de 15 de septiembre, y se unirán mediante un guion.
+e) La abreviatura de la agrupación de materias en ámbitos regulada en el artículo 5 será la concatenación de las abreviaturas de las materias que constituyen el ámbito en la orden en que aparecen en los artículos 9 y 10 del [Decreto 156/2022](./D156_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 15 de septiembre, y se unirán mediante un guion.
 
 2. En el caso de las enseñanzas de religión a forma abreviada será REL y se añadirán, sin emplear espacios, las dos primeras letras de la religión correspondiente, la primera en mayúscula y la segunda en minúscula.
 
@@ -775,7 +778,7 @@ e) La abreviatura de la agrupación de materias en ámbitos regulada en el artí
 ### Disposición transitoria única.
 Aplicabilidad normativa
 
-Las normas a las que se refieren los puntos 1, 2, 3, 4 y 5 de la disposición derogatoria única serán de aplicación durante el curso académico 2022/23, sin perjuicio del dispuesto en el Decreto 156/2022, de 15 de septiembre.
+Las normas a las que se refieren los puntos 1, 2, 3, 4 y 5 de la disposición derogatoria única serán de aplicación durante el curso académico 2022/23, sin perjuicio del dispuesto en el [Decreto 156/2022](./D156_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 15 de septiembre.
 
 ### Disposición derogatoria única.
 Derogación normativa
@@ -793,9 +796,9 @@ Derogación normativa
 6. Quedan derogadas cuantas disposiciones de igual o inferior rango se opongan a lo dispuesto en esta orden.
 
 ### Disposición final primera.
-Modificación del artículo 59 de la Orden de 8 de septiembre de 2021 por la que se desarrolla el Decreto 229/2011, de 7 de diciembre, por el que se regula la atención a la diversidad del alumnado de los centros docentes de la Comunidad Autónoma de Galicia en los que se imparten las enseñanzas establecidas en la Ley orgánica 2/2006, de 3 de mayo, de educación
+Modificación del artículo 59 de la [Orden de 8 de septiembre de 2021](../06_atencion_diversidad_y_orientacion/O8_9_2021_desarrollo_decreto_229_2011_atencion_diversidad_alumnado_galicia.md) por la que se desarrolla el [Decreto 229/2011](../06_atencion_diversidad_y_orientacion/D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre, por el que se regula la atención a la diversidad del alumnado de los centros docentes de la Comunidad Autónoma de Galicia en los que se imparten las enseñanzas establecidas en la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 
-1. Se modifica el apartado a) del punto 3 del artículo 59 de la Orden de 8 de septiembre de 2021, que queda redactada en los siguientes términos:
+1. Se modifica el apartado a) del punto 3 del artículo 59 de la [Orden de 8 de septiembre de 2021](../06_atencion_diversidad_y_orientacion/O8_9_2021_desarrollo_decreto_229_2011_atencion_diversidad_alumnado_galicia.md), que queda redactada en los siguientes términos:
 
 «a) Las madres, los padres o las personas tutoras legales del alumnado interesado presentarán una solicitud de participación en la prueba extraordinaria de evaluación del primer curso de bachillerato, para la posible flexibilización, ante la dirección del centro docente donde fue admitido o, de no ser el caso, en el centro solicitado en primera opción en el proceso de admisión para cursar estudios de bachillerato, dentro del plazo de los cinco días hábiles primeros del mes de junio, y aportarán la documentación que justifique los siguientes requisitos:
 
@@ -805,7 +808,7 @@ Modificación del artículo 59 de la Orden de 8 de septiembre de 2021 por la que
 
 b) La directora o el director del centro que reciba la solicitud autorizará la realización de la prueba extraordinaria de evaluación si cumple los requisitos indicados en el punto anterior».
 
-2. Se modifica el apartado a) del punto 4 del artículo 59 de la Orden de 8 de septiembre de 2021, que queda redactada en los siguientes términos:
+2. Se modifica el apartado a) del punto 4 del artículo 59 de la [Orden de 8 de septiembre de 2021](../06_atencion_diversidad_y_orientacion/O8_9_2021_desarrollo_decreto_229_2011_atencion_diversidad_alumnado_galicia.md), que queda redactada en los siguientes términos:
 
 «a) Las madres, los padres o las personas tutoras legales del alumnado autorizado a la realización de la prueba a la que se refiere el punto anterior que cumpla los criterios de promoción al segundo curso de bachillerato y acredite una nota media del cuarto curso de la educación secundaria obligatoria igual o superior a nueve puntos podrán presentar una solicitud de flexibilización ante la dirección del centro docente en el que realizaron las pruebas, dentro de los dos días hábiles siguientes a la celebración de las sesiones de evaluación extraordinaria de bachillerato y de la evaluación final de educación secundaria obligatoria».
 
@@ -850,3 +853,8 @@ b) Diligencia para hacer constar que, el día..., la materia... fue motivo de ex
 ### Fundamentos de Derecho
 - [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
 - [**D156_2022**](./D156_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D229_2011 Atencion a la Diversidad**](../06_atencion_diversidad_y_orientacion/D229_2011_atencion_diversidad_alumnado_centros_docentes.md)
+- [**O8_09_2021 Desarrollo Decreto 229_2011 Atencion a la Diversidad Alumnado Galicia**](../06_atencion_diversidad_y_orientacion/O8_9_2021_desarrollo_decreto_229_2011_atencion_diversidad_alumnado_galicia.md)
+

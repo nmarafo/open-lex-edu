@@ -14,7 +14,7 @@ fecha_disposicion: '2024-10-18'
 fecha_publicacion: '2024-10-29'
 boletin: DOE
 numero_boletin: '210'
-estado: Vigente
+estado: Derogada
 redaccion: original
 fuente_oficial: https://doe.juntaex.es/
 clasificacion:
@@ -29,6 +29,10 @@ tags:
 relaciones:
   fundamentado_en:
   - norma_id: norm-ext-d-237-2023
+  derogado_por:
+  - norma_id: norm-ext-r-2026-07-16-plan-director-inspeccion
+    motivo: Superada por la Resolución de 16 de julio de 2026 (Plan Director 2026-2029)
+      y la Instrucción n.º 18/2026 (Plan General Anual 2026/2027).
 fundamentos_derecho:
 - norma_id: norm-es-lo-3-2022
 - norma_id: norm-ext-d-228-2014
@@ -99,6 +103,7 @@ La presente resolución surtirá efectos a partir del día siguiente al de su pu
 
 ### Relaciones Directas
 - **Fundamentado en**: [**D237_2023 Estructura Organica Consejeria Educacion**](../01_marco_normativo_general_y_organico/D237_2023_estructura_organica_consejeria_educacion_ciencia_fp.md)
+- **Derogado por**: [**R16_07_2026 Plan Director Actuacion Inspeccion Educacion 2026-2029 Extremadura**](./R16_7_2026_plan_director_actuacion_inspeccion_educacion_2026_2029.md)
 
 ### Fundamentos de Derecho
 - [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)

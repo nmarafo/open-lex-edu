@@ -30,7 +30,6 @@ relaciones:
   - norma_id: norm-es-rd-157-2022
 fundamentos_derecho: []
 ---
-
 # Ordre ENS/164/2016, de 14 de juny, per la qual es determinen el procediment i els documents i requisits formals del procés d'avaluació en l'educació primària.
 
 ## Preámbulo
@@ -387,3 +386,4 @@ Informe personal per trasllat
 
 ### Relaciones Directas
 - **Desarrolla**: [**RD157_2022 Ensenanzas Minimas de Educacion Primaria**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
+

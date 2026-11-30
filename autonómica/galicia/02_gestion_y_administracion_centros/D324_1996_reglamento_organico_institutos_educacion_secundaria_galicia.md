@@ -30,13 +30,13 @@ relaciones:
   - norma_id: norm-es-lo-2-2006
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-8-1985
 ---
-
 # Decreto 324/1996, de 26 de julio, por el que se aprueba el Reglamento orgánico de los institutos de educación secundaria.
 
 ## Preámbulo
 
-La Ley orgánica 8/1985, de 3 de julio, reguladora del derecho a la educación, establece la participación de la comunidad escolar a través del Consejo Escolar del centro. Esta participación es considerada en esta ley como un medio para el control y gestión de los fondos públicos, así como el mecanismo idóneo para atender adecuadamente a los derechos y libertades de los padres, madres, profesorado y, en definitiva, del alumnado.
+La [Ley orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del derecho a la educación, establece la participación de la comunidad escolar a través del Consejo Escolar del centro. Esta participación es considerada en esta ley como un medio para el control y gestión de los fondos públicos, así como el mecanismo idóneo para atender adecuadamente a los derechos y libertades de los padres, madres, profesorado y, en definitiva, del alumnado.
 
 La Ley orgánica 1/1990, de 3 de octubre, de ordenación general del sistema educativo considera la formación permanente del profesorado como un derecho y una obligación del profesorado, así como una responsabilidad de las administraciones educativas. El profesorado es, evidentemente, el elemento fundamental, sin el que la renovación del sistema educativo resulta imposible.
 
@@ -1619,3 +1619,15 @@ Celso Currás Fernández
 Conselleiro de Educación e Ordenación Universitaria
 
 5924
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+

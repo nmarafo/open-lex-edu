@@ -1,5 +1,5 @@
 version: '1.0'
-total_normas: 1203
+total_normas: 1328
 normas:
   norm-and-d-154-2022:
     id: norm-and-d-154-2022
@@ -14184,6 +14184,72 @@ normas:
     - consejos escolares
     - castilla-la mancha
     path: autonómica/castilla_la_mancha/02_gestion_y_administracion_centros/L3_2007_participacion_social_educacion.md
+  norm-clm-o-162-2026:
+    id: norm-clm-o-162-2026
+    codigo_sintetizado: O162_2026 Modificacion Procesos Ejercicio Funcion Directiva
+      CLM
+    titulo: Orden 162/2026, de 17 de noviembre, de la Consejería de Educación, Cultura
+      y Deportes, por la que se modifica la Orden 170/2021, de 29 de noviembre, por
+      la que se desarrollan los procesos relativos al ejercicio de la función directiva
+      en los centros docentes públicos no universitarios de Castilla-La Mancha.
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-11-23'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Dirección de centros docentes
+    tags:
+    - funcion-directiva
+    - directores
+    - seleccion
+    - castilla-la-mancha
+    path: autonómica/castilla_la_mancha/02_gestion_y_administracion_centros/O162_2026_modificacion_procesos_ejercicio_funcion_directiva.md
+  norm-clm-r-2026-09-17-consejos-escolares:
+    id: norm-clm-r-2026-09-17-consejos-escolares
+    codigo_sintetizado: R17_09_2026 Eleccion y Renovacion Consejos Escolares 2026-2027
+      CLM
+    titulo: Resolución de 17/09/2026, de la Viceconsejería de Educación, Universidades
+      e Investigación, por la que se establece la fecha de la votación para la elección
+      y renovación de los consejos escolares de los centros docentes sostenidos con
+      fondos públicos que imparten enseñanzas no universitarias en Castilla-La Mancha.
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-24'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Consejos escolares y participación
+    tags:
+    - consejos-escolares
+    - elecciones
+    - participacion
+    - castilla-la-mancha
+    path: autonómica/castilla_la_mancha/02_gestion_y_administracion_centros/R17_9_2026_eleccion_renovacion_consejos_escolares_2026_2027.md
+  norm-clm-r-2026-11-23-seleccion-directores:
+    id: norm-clm-r-2026-11-23-seleccion-directores
+    codigo_sintetizado: R23_11_2026 Concurso Meritos Renovacion y Seleccion Directores
+      CLM
+    titulo: Resolución de 23/11/2026, de la Consejería de Educación, Cultura y Deportes,
+      por la que se convoca concurso de méritos para la renovación, selección y nombramiento
+      de directoras y de directores de los centros docentes públicos no universitarios
+      de Castilla-La Mancha.
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-27'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Dirección de centros docentes
+    tags:
+    - funcion-directiva
+    - directores
+    - concurso-meritos
+    - castilla-la-mancha
+    path: autonómica/castilla_la_mancha/02_gestion_y_administracion_centros/R23_11_2026_concurso_meritos_renovacion_seleccion_directores.md
   norm-clm-d3-2026:
     id: norm-clm-d3-2026
     codigo_sintetizado: D3/2026 Marco Programas Bilingües y Plurilingües CLM
@@ -14207,6 +14273,28 @@ normas:
     - centros docentes
     - Castilla-La Mancha
     path: autonómica/castilla_la_mancha/03_ordenacion_curricular_y_ensenanzas/D3_2026_marco_programas_bilingues_plurilingues.md
+  norm-clm-d-52-2026:
+    id: norm-clm-d-52-2026
+    codigo_sintetizado: D52_2026 Curriculo CFGS Fabricacion Productos Farmaceuticos
+      Biotecnologicos CLM
+    titulo: Decreto 52/2026, de 23 de septiembre, por el que se establece el currículo
+      del ciclo formativo de grado superior correspondiente al título de Técnico/a
+      Superior en Fabricación de Productos Farmacéuticos, Biotecnológicos y Afines
+      y las ofertas de grados C, B y A en la comunidad autónoma de Castilla-La Mancha.
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2026-09-30'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional
+    tags:
+    - formacion-profesional
+    - curriculo
+    - cfgs
+    - castilla-la-mancha
+    path: autonómica/castilla_la_mancha/03_ordenacion_curricular_y_ensenanzas/D52_2026_curriculo_cfgs_fabricacion_productos_farmaceuticos_biotecnologicos.md
   norm-clm-d80-2022:
     id: norm-clm-d80-2022
     codigo_sintetizado: D80_2022
@@ -14286,6 +14374,28 @@ normas:
     - LOMLOE
     - Bachillerato
     path: autonómica/castilla_la_mancha/03_ordenacion_curricular_y_ensenanzas/D83_2022_ordenacion_curriculo_bachillerato.md
+  norm-clm-o-153-2026:
+    id: norm-clm-o-153-2026
+    codigo_sintetizado: O153_2026 Modificacion Prueba de Acceso a la Universidad PAU
+      CLM
+    titulo: Orden 153/2026, de 27 de octubre, de la Consejería de Educación, Cultura
+      y Deportes, por la que se modifica la Orden 198/2024, de 26 de noviembre, por
+      la que se regula el desarrollo de la prueba de acceso a la universidad en Castilla-La
+      Mancha.
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-11-05'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Bachillerato y acceso a la universidad
+    tags:
+    - pau
+    - bachillerato
+    - evaluacion
+    - castilla-la-mancha
+    path: autonómica/castilla_la_mancha/03_ordenacion_curricular_y_ensenanzas/O153_2026_modificacion_prueba_acceso_universidad_pau.md
   norm-clm-o184-2022:
     id: norm-clm-o184-2022
     codigo_sintetizado: O184_2022 Regulacion Evaluacion Educacion Infantil CLM
@@ -14372,6 +14482,234 @@ normas:
     - titulacion
     - lomloe
     path: autonómica/castilla_la_mancha/03_ordenacion_curricular_y_ensenanzas/O187_2022_regulacion_evaluacion_bachillerato.md
+  norm-clm-o-55-2026:
+    id: norm-clm-o-55-2026
+    codigo_sintetizado: O55_2026 Modificacion Evaluacion Promocion Titulacion FP Grados
+      D y E CLM
+    titulo: Orden 55/2026, de 17 de abril, de la Consejería de Educación, Cultura
+      y Deportes, por la que se modifica la Orden 201/2024, de 28 de noviembre, por
+      la que se regula la evaluación, promoción, titulación y certificación académica
+      del alumnado matriculado en los grados D y E de Formación Profesional en Castilla-La
+      Mancha.
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-04-27'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional
+    tags:
+    - formacion-profesional
+    - evaluacion
+    - promocion
+    - grados-d-e
+    - castilla-la-mancha
+    path: autonómica/castilla_la_mancha/03_ordenacion_curricular_y_ensenanzas/O55_2026_modificacion_evaluacion_promocion_titulacion_fp_grados_d_e.md
+  norm-clm-o-78-2026:
+    id: norm-clm-o-78-2026
+    codigo_sintetizado: O78_2026 Organizacion Programas Bilingues y Plurilingues CLM
+    titulo: Orden 78/2026, de 28 de mayo, de la Consejería de Educación, Cultura y
+      Deportes, por la que se establece la organización y desarrollo de los programas
+      bilingües y plurilingües en las etapas educativas no universitarias en centros
+      sostenidos con fondos públicos de la comunidad autónoma de Castilla-La Mancha.
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-06-03'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Bilingüismo y plurilingüismo
+    tags:
+    - bilinguismo
+    - plurilinguismo
+    - lenguas-extranjeras
+    - castilla-la-mancha
+    path: autonómica/castilla_la_mancha/03_ordenacion_curricular_y_ensenanzas/O78_2026_organizacion_desarrollo_programas_bilingues_plurilingues.md
+  norm-clm-r-2026-08-10-estancias-inmersion:
+    id: norm-clm-r-2026-08-10-estancias-inmersion
+    codigo_sintetizado: R10_08_2026 Instrucciones Estancias Inmersion en Ingles CLM
+    titulo: Resolución de 10/08/2026, de la Consejería de Educación, Cultura y Deportes,
+      por la que se establecen las instrucciones que regulan las estancias educativas
+      y de inmersión en inglés en el Centro Rural de Innovación Educativa de Cuenca
+      para alumnado de sexto curso de Educación Primaria y de segundo curso de Educación
+      Secundaria Obligatoria durante el curso 2026/2027 y se convoca el procedimiento
+      para la selección de centros educativos participantes en dichas estancias.
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-08-31'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Bilingüismo y plurilingüismo
+    tags:
+    - inmersion-linguistica
+    - ingles
+    - bilinguismo
+    - castilla-la-mancha
+    path: autonómica/castilla_la_mancha/03_ordenacion_curricular_y_ensenanzas/R10_8_2026_instrucciones_estancias_educativas_inmersion_ingles.md
+  norm-clm-r-2026-08-11-cursos-idiomas:
+    id: norm-clm-r-2026-08-11-cursos-idiomas
+    codigo_sintetizado: R11_08_2026 Oferta Cursos Actualizacion Competencias en Idiomas
+      CLM
+    titulo: Resolución de 11/08/2026, de la Dirección General de Inclusión Educativa
+      y Programas, por la que se regula la oferta de cursos de actualización, perfeccionamiento
+      y especialización de competencias en idiomas en las escuelas oficiales de idiomas
+      en la comunidad autónoma de Castilla-La Mancha para el curso académico 2026/2027.
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-01'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Enseñanzas de idiomas
+    tags:
+    - idiomas
+    - eoi
+    - actualizacion
+    - castilla-la-mancha
+    path: autonómica/castilla_la_mancha/03_ordenacion_curricular_y_ensenanzas/R11_8_2026_oferta_cursos_actualizacion_perfeccionamiento_idiomas.md
+  norm-clm-r-2026-09-15-fp-modular:
+    id: norm-clm-r-2026-09-15-fp-modular
+    codigo_sintetizado: R15_09_2026 Oferta Desarrollo y Admision Ensenanza Modular
+      FP CLM
+    titulo: Resolución de 15/09/2026, de la Dirección General de Formación Profesional,
+      por la que se regula la oferta, el desarrollo y la convocatoria de admisión
+      de la enseñanza modular de Formación Profesional de grados D y E en régimen
+      presencial, en el ámbito de la comunidad autónoma de Castilla-La Mancha, para
+      el curso académico 2026/2027.
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-22'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional
+    tags:
+    - formacion-profesional
+    - fp-modular
+    - admision
+    - castilla-la-mancha
+    path: autonómica/castilla_la_mancha/03_ordenacion_curricular_y_ensenanzas/R15_9_2026_oferta_desarrollo_admision_ensenanza_modular_fp.md
+  norm-clm-r-2026-11-17-pruebas-fp:
+    id: norm-clm-r-2026-11-17-pruebas-fp
+    codigo_sintetizado: R17_11_2026 Pruebas Libres Titulos Tecnico y Tecnico Superior
+      FP CLM
+    titulo: Resolución de 17/11/2026, de la Dirección General de Formación Profesional,
+      por la que se convoca la realización de pruebas libres para la obtención de
+      determinados títulos de Técnico y Técnico Superior de Formación Profesional
+      en la comunidad autónoma de Castilla-La Mancha, en el año académico 2026-2027.
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-25'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional
+    tags:
+    - formacion-profesional
+    - pruebas-libres
+    - titulos-fp
+    - castilla-la-mancha
+    path: autonómica/castilla_la_mancha/03_ordenacion_curricular_y_ensenanzas/R17_11_2026_pruebas_libres_titulos_tecnico_tecnico_superior_fp.md
+  norm-clm-r-2026-11-19-evaluacion-diagnostico:
+    id: norm-clm-r-2026-11-19-evaluacion-diagnostico
+    codigo_sintetizado: R19_11_2026 Instrucciones Evaluacion Diagnostico 2026-2027
+      CLM
+    titulo: Resolución de 19/11/2026, de la Dirección General de Innovación Educativa
+      y Centros, por la que se aprueban, para el curso 2026/2027, las instrucciones
+      para la realización de la evaluación de diagnóstico del alumnado de cuarto curso
+      de Educación Primaria y segundo de Educación Secundaria Obligatoria, en la comunidad
+      autónoma de Castilla-La Mancha.
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-30'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Evaluación educativa
+    tags:
+    - evaluacion-diagnostico
+    - instrucciones
+    - 2026-2027
+    - castilla-la-mancha
+    path: autonómica/castilla_la_mancha/03_ordenacion_curricular_y_ensenanzas/R19_11_2026_instrucciones_evaluacion_diagnostico_curso_2026_2027.md
+  norm-clm-r-2026-10-23-pruebas-eso-2027:
+    id: norm-clm-r-2026-10-23-pruebas-eso-2027
+    codigo_sintetizado: R23_10_2026 Pruebas Libres Titulo Graduado ESO 2027 CLM
+    titulo: Resolución de 23/10/2026, de la Viceconsejería de Educación, Universidades
+      e Investigación, por la que se convocan para el año 2027 las pruebas libres
+      para la obtención del Título de Graduado en Educación Secundaria Obligatoria
+      en la comunidad autónoma de Castilla-La Mancha.
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-03'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Educación de personas adultas
+    tags:
+    - pruebas-libres
+    - eso
+    - personas-adultas
+    - castilla-la-mancha
+    path: autonómica/castilla_la_mancha/03_ordenacion_curricular_y_ensenanzas/R23_10_2026_pruebas_libres_titulo_graduado_eso_2027.md
+  norm-clm-r-2026-07-02-comisiones-pruebas:
+    id: norm-clm-r-2026-07-02-comisiones-pruebas
+    codigo_sintetizado: R02_07_2026 Comisiones Pruebas Certificacion Idiomas CLM
+    titulo: Resolución de 02/07/2026, de la Dirección General de Inclusión Educativa
+      y Programas, por la que se regula el procedimiento para la constitución y actuación
+      de las comisiones de elaboración de pruebas de certificación de nivel de competencia
+      lingüística de enseñanzas de idiomas de régimen especial en la comunidad autónoma
+      de Castilla-La Mancha para el curso 2026-2027.
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-07-08'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Enseñanzas de idiomas
+    tags:
+    - idiomas
+    - eoi
+    - pruebas-certificacion
+    - castilla-la-mancha
+    path: autonómica/castilla_la_mancha/03_ordenacion_curricular_y_ensenanzas/R2_7_2026_comisiones_elaboracion_pruebas_certificacion_idiomas.md
+  norm-clm-r-2026-09-30-pruebas-b1:
+    id: norm-clm-r-2026-09-30-pruebas-b1
+    codigo_sintetizado: R30_09_2026 Pruebas Certificacion Nivel Intermedio B1 Idiomas
+      CLM
+    titulo: Resolución de 30/09/2026, de la Dirección General de Inclusión Educativa
+      y Programas, por la que se establecen las condiciones de realización de las
+      pruebas de certificación del nivel Intermedio B1 del Marco Común Europeo de
+      Referencia para las Lenguas en los idiomas alemán, francés, inglés e italiano
+      para el alumnado matriculado en 4º de Educación Secundaria Obligatoria o en
+      el último curso de un ciclo formativo de grado medio de Formación Profesional
+      en el marco de un programa bilingüe o plurilingüe, en el curso escolar 2026-2027,
+      en centros educativos sostenidos con fondos públicos de la comunidad autónoma
+      de Castilla-La Mancha.
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-13'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Enseñanzas de idiomas
+    tags:
+    - idiomas
+    - nivel-b1
+    - certificacion
+    - castilla-la-mancha
+    path: autonómica/castilla_la_mancha/03_ordenacion_curricular_y_ensenanzas/R30_9_2026_pruebas_certificacion_nivel_intermedio_b1_idiomas.md
   norm-clm-d45-2026:
     id: norm-clm-d45-2026
     codigo_sintetizado: D45/2026
@@ -14393,6 +14731,29 @@ normas:
     - plan-actuacion
     - Castilla-La Mancha
     path: autonómica/castilla_la_mancha/04_organizacion_escolar_y_funcionamiento/D45_2026_organizacion_funcionamiento_inspeccion_educacion.md
+  norm-clm-o-104-2026:
+    id: norm-clm-o-104-2026
+    codigo_sintetizado: O104_2026 Instrucciones Medidas Educativas Organizativas Curso
+      2026-2027 CLM
+    titulo: Orden 104/2026, de 3 de julio, de la Consejería de Educación, Cultura
+      y Deportes, por la que se dictan instrucciones sobre medidas educativas, organizativas
+      y de gestión para el desarrollo del curso escolar 2026/2027 en la comunidad
+      autónoma de Castilla-La Mancha.
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-07-10'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Organización y funcionamiento de centros
+    tags:
+    - inicio-de-curso
+    - instrucciones
+    - organizacion-centros
+    - 2026-2027
+    - castilla-la-mancha
+    path: autonómica/castilla_la_mancha/04_organizacion_escolar_y_funcionamiento/O104_2026_instrucciones_medidas_educativas_organizativas_curso_2026_2027.md
   norm-clm-o118-2022:
     id: norm-clm-o118-2022
     codigo_sintetizado: O118_2022 Organizacion y Funcionamiento Centros Publicos ESO
@@ -14480,6 +14841,27 @@ normas:
     - educacion infantil
     - educacion primaria
     path: autonómica/castilla_la_mancha/04_organizacion_escolar_y_funcionamiento/O121_2022_organizacion_funcionamiento_centros_publicos_educacion_infantil_primaria_clm.md
+  norm-clm-o-142-2026:
+    id: norm-clm-o-142-2026
+    codigo_sintetizado: O142_2026 Desarrollo Decreto 45/2026 Inspeccion de Educacion
+      CLM
+    titulo: Orden 142/2026, de 2 de octubre, de la Consejería de Educación, Cultura
+      y Deportes, que desarrolla el Decreto 45/2026, de 1 de septiembre, por el que
+      se regula la inspección de educación en Castilla-La Mancha.
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-10-13'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Inspección educativa
+    tags:
+    - inspeccion-educativa
+    - organizacion
+    - evaluacion
+    - castilla-la-mancha
+    path: autonómica/castilla_la_mancha/04_organizacion_escolar_y_funcionamiento/O142_2026_desarrollo_decreto_45_2026_inspeccion_educacion.md
   norm-clm-o79-2026:
     id: norm-clm-o79-2026
     codigo_sintetizado: O79/2026 Calendario Escolar Castilla-La Mancha 2026-2027
@@ -14502,6 +14884,26 @@ normas:
     - vacaciones escolares
     - Castilla-La Mancha
     path: autonómica/castilla_la_mancha/04_organizacion_escolar_y_funcionamiento/O79_2026_calendario_escolar_curso_2026_2027_castilla_la_mancha.md
+  norm-clm-o-92-2026:
+    id: norm-clm-o-92-2026
+    codigo_sintetizado: O92_2026 Proyectos de Innovacion en Centros Docentes CLM
+    titulo: Orden 92/2026, de 17 de junio, de la Consejería de Educación, Cultura
+      y Deportes, por la que regula el marco de impulso, desarrollo y reconocimiento
+      de los proyectos de innovación en los centros docentes sostenidos con fondos
+      públicos de Castilla La-Mancha.
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-06-26'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Innovación educativa
+    tags:
+    - innovacion-educativa
+    - proyectos-centro
+    - castilla-la-mancha
+    path: autonómica/castilla_la_mancha/04_organizacion_escolar_y_funcionamiento/O92_2026_marco_impulso_desarrollo_proyectos_innovacion_centros.md
   norm-clm-r16-7-2024:
     id: norm-clm-r16-7-2024
     codigo_sintetizado: R16_07_2024 Plan General de Actuacion y Formacion de la Inspeccion
@@ -14525,6 +14927,25 @@ normas:
     - formacion inspectora
     - Castilla-La Mancha
     path: autonómica/castilla_la_mancha/04_organizacion_escolar_y_funcionamiento/R16_7_2024_plan_general_actuacion_formacion_inspeccion_castilla_la_mancha.md
+  norm-clm-r-2026-07-17-zonas-inspeccion:
+    id: norm-clm-r-2026-07-17-zonas-inspeccion
+    codigo_sintetizado: R17_07_2026 Zonas de Inspeccion de Educacion CLM
+    titulo: Resolución de 17/07/2026, de la Viceconsejería de Educación, Universidades
+      e Investigación, por la que se determinan las zonas de inspección de educación
+      en cada una de las provincias de Castilla-La Mancha.
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-07-28'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Inspección educativa
+    tags:
+    - inspeccion-educativa
+    - zonas-inspeccion
+    - castilla-la-mancha
+    path: autonómica/castilla_la_mancha/04_organizacion_escolar_y_funcionamiento/R17_7_2026_zonas_inspeccion_educacion_provincias_castilla_la_mancha.md
   norm-clm-r1-9-2025:
     id: norm-clm-r1-9-2025
     codigo_sintetizado: R01_09_2025 Instrucciones organizacion y funcionamiento centros
@@ -14537,7 +14958,7 @@ normas:
     ambito: Autonómico
     tipo_disposicion: Resolución
     fecha_publicacion: '2025-09-08'
-    estado: Vigente
+    estado: Derogada
     redaccion: original
     categoria_canonica: 04_organizacion_escolar_y_funcionamiento
     subcategoria: organizacion_centros
@@ -14549,6 +14970,26 @@ normas:
     - horarios
     - Castilla-La Mancha
     path: autonómica/castilla_la_mancha/04_organizacion_escolar_y_funcionamiento/R1_9_2025_instrucciones_organizacion_funcionamiento_centros_castilla_la_mancha.md
+  norm-clm-r-2026-09-22-carta-servicios-inspeccion:
+    id: norm-clm-r-2026-09-22-carta-servicios-inspeccion
+    codigo_sintetizado: R22_09_2026 Carta de Servicios de la Inspeccion de Educacion
+      CLM
+    titulo: Resolución de 22/09/2026, de la Viceconsejería de Educación, Universidades
+      e Investigación, por la que se aprueba la actualización de la Carta de Servicios
+      de la Inspección de Educación de la Junta de Comunidades de Castilla-La Mancha.
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-01'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Inspección educativa
+    tags:
+    - inspeccion-educativa
+    - carta-de-servicios
+    - castilla-la-mancha
+    path: autonómica/castilla_la_mancha/04_organizacion_escolar_y_funcionamiento/R22_9_2026_actualizacion_carta_servicios_inspeccion_educacion.md
   norm-clm-d126-2021:
     id: norm-clm-d126-2021
     codigo_sintetizado: D126/2021
@@ -14653,6 +15094,28 @@ normas:
     - derechos-deberes
     - Castilla-La Mancha
     path: autonómica/castilla_la_mancha/07_convivencia_bienestar_y_protocolos/D3_2008_convivencia_escolar.md
+  norm-clm-o-143-2026:
+    id: norm-clm-o-143-2026
+    codigo_sintetizado: O143_2026 Modificacion Red de Centros Docentes Saludables
+      CLM
+    titulo: Orden 143/2026, de 30 de septiembre, de la Consejería de Educación, Cultura
+      y Deportes, por la que se modifica la Orden de 03/10/2016, por la que se crea
+      y organiza la Red de Centros Docentes Saludables de Castilla-La Mancha y se
+      establecen los proyectos escolares saludables.
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-10-13'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: Bienestar y salud escolar
+    tags:
+    - centros-saludables
+    - bienestar
+    - salud-escolar
+    - castilla-la-mancha
+    path: autonómica/castilla_la_mancha/07_convivencia_bienestar_y_protocolos/O143_2026_modificacion_red_centros_docentes_saludables.md
   norm-clm-r1-9-2025-bienestar:
     id: norm-clm-r1-9-2025-bienestar
     codigo_sintetizado: R01_09_2025 Coordinacion de bienestar y proteccion del menor
@@ -14695,6 +15158,124 @@ normas:
     - derechos y deberes
     - castilla-la mancha
     path: autonómica/castilla_la_mancha/08_personal_docente/L3_2012_autoridad_profesorado.md
+  norm-clm-o-1-2026:
+    id: norm-clm-o-1-2026
+    codigo_sintetizado: O1_2026 Modificacion Bolsas Trabajo Personal Docente Interino
+      CLM
+    titulo: Orden 1/2026, de 14 de enero, de la Consejería de Educación, Cultura y
+      Deportes, por la que se modifica la Orden 32/2018, de 22 de febrero, por la
+      que se regula la constitución y gestión de las bolsas de trabajo, el nombramiento
+      y el cese del personal funcionario interino docente no universitario.
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-01-19'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Bolsas de trabajo e interinidad
+    tags:
+    - bolsas-de-trabajo
+    - interinos
+    - profesorado
+    - castilla-la-mancha
+    path: autonómica/castilla_la_mancha/08_personal_docente/O1_2026_modificacion_bolsas_trabajo_personal_docente_interino.md
+  norm-clm-r-2026-10-23-traslados-eemm:
+    id: norm-clm-r-2026-10-23-traslados-eemm
+    codigo_sintetizado: R23_10_2026 Concurso Traslados Estatal Cuerpos EEMM CLM
+    titulo: Resolución de 23/10/2026, de la Consejería de Educación, Cultura y Deportes,
+      por la que se convoca concurso de traslados de ámbito estatal entre funcionarios
+      y funcionarias docentes de los Cuerpos de Catedráticos de Enseñanza Secundaria,
+      Profesores de Enseñanza Secundaria, Profesores del Cuerpo, a extinguir, de Profesores
+      Técnicos de Formación Profesional, Profesores Especialistas en sectores singulares
+      de Formación Profesional, Catedráticos de Escuelas Oficiales de Idiomas, Profesores
+      de Escuelas Oficiales de Idiomas, Profesores de Música y Artes Escénicas, Catedráticos
+      de Artes Plásticas y Diseño, Profesores de Artes Plásticas y Diseño y Maestros
+      de Taller de Artes Plásticas y Diseño, pertenecientes al ámbito de gestión de
+      la Junta de Comunidades de Castilla-La Mancha.
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-30'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Provisión de puestos y traslados
+    tags:
+    - concurso-traslados
+    - secundaria
+    - fp
+    - 2026-2027
+    - castilla-la-mancha
+    path: autonómica/castilla_la_mancha/08_personal_docente/R23_10_2026_concurso_traslados_estatal_cuerpos_eemm.md
+  norm-clm-r-2026-10-23-traslados-inspectores:
+    id: norm-clm-r-2026-10-23-traslados-inspectores
+    codigo_sintetizado: R23_10_2026 Concurso Traslados Estatal Cuerpos Inspectores
+      CLM
+    titulo: Resolución de 23/10/2026, de la Consejería de Educación, Cultura y Deportes,
+      por la que se convoca concurso de traslados de ámbito estatal entre funcionarios
+      y funcionarias de los Cuerpos de Inspectores al Servicio de la Administración
+      Educativa y de Inspectores de Educación.
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-30'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Provisión de puestos y traslados
+    tags:
+    - concurso-traslados
+    - inspectores-educacion
+    - 2026-2027
+    - castilla-la-mancha
+    path: autonómica/castilla_la_mancha/08_personal_docente/R23_10_2026_concurso_traslados_estatal_cuerpos_inspectores.md
+  norm-clm-r-2026-10-23-traslados-maestros:
+    id: norm-clm-r-2026-10-23-traslados-maestros
+    codigo_sintetizado: R23_10_2026 Concurso Traslados Estatal Cuerpo Maestros CLM
+    titulo: Resolución de 23/10/2026, de la Consejería de Educación, Cultura y Deportes,
+      por la que se convoca concurso de traslados de ámbito estatal y procesos previos
+      del Cuerpo de Maestros para la provisión de puestos de trabajo vacantes en los
+      centros públicos de Educación Infantil, Educación Primaria, Educación Especial,
+      Educación Secundaria Obligatoria y Educación de Adultos, dependientes del ámbito
+      de gestión de la comunidad autónoma de Castilla-La Mancha.
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-30'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Provisión de puestos y traslados
+    tags:
+    - concurso-traslados
+    - maestros
+    - 2026-2027
+    - castilla-la-mancha
+    path: autonómica/castilla_la_mancha/08_personal_docente/R23_10_2026_concurso_traslados_estatal_cuerpo_maestros.md
+  norm-clm-r-2026-06-25-creditos-formacion:
+    id: norm-clm-r-2026-06-25-creditos-formacion
+    codigo_sintetizado: R25_06_2026 Reconocimiento Creditos Innovacion y Formacion
+      Permanente CLM
+    titulo: Resolución de 25/06/2026, de la Viceconsejería de Educación, Universidades
+      e Investigación, por la que se establece el procedimiento para el reconocimiento
+      de créditos de innovación y/o formación al personal docente participante en
+      proyectos Erasmus+ de la comunidad autónoma de Castilla-La Mancha durante el
+      curso escolar 2025-2026.
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-07-02'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Formación permanente del profesorado
+    tags:
+    - formacion-profesorado
+    - innovacion
+    - creditos
+    - castilla-la-mancha
+    path: autonómica/castilla_la_mancha/08_personal_docente/R25_6_2026_reconocimiento_creditos_innovacion_formacion_permanente.md
   norm-clm-r27-8-2026:
     id: norm-clm-r27-8-2026
     codigo_sintetizado: R27_08_2026 Regulacion fase de practicas cuerpos docentes
@@ -14706,7 +15287,7 @@ normas:
     jurisdiccion: Castilla-La Mancha
     ambito: Autonómico
     tipo_disposicion: Resolución
-    fecha_publicacion: '2026-08-31'
+    fecha_publicacion: '2026-09-02'
     estado: Vigente
     redaccion: original
     categoria_canonica: 08_personal_docente
@@ -14719,6 +15300,71 @@ normas:
     - evaluacion
     - Castilla-La Mancha
     path: autonómica/castilla_la_mancha/08_personal_docente/R27_8_2026_regulacion_fase_practicas_cuerpos_docentes_castilla_la_mancha.md
+  norm-clm-r-2026-10-28-dificil-desempeno:
+    id: norm-clm-r-2026-10-28-dificil-desempeno
+    codigo_sintetizado: R28_10_2026 Centros Especial Dificultad y Dificil Desempeno
+      CLM
+    titulo: Resolución de 28/10/2026, de la Dirección General de Recursos Humanos,
+      por la que se clasifican como de especial dificultad, por tratarse de difícil
+      desempeño, determinados centros y puestos de trabajo docente a los efectos previstos
+      en el Real Decreto 1364/2010, de 29 de octubre.
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-04'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Provisión de puestos y traslados
+    tags:
+    - dificil-desempeno
+    - especial-dificultad
+    - centros-publicos
+    - castilla-la-mancha
+    path: autonómica/castilla_la_mancha/08_personal_docente/R28_10_2026_clasificacion_centros_especial_dificultad_dificil_desempeno.md
+  norm-clm-r-2026-08-31-acciones-formativas:
+    id: norm-clm-r-2026-08-31-acciones-formativas
+    codigo_sintetizado: R31_08_2026 Convocatoria Acciones Formativas en Centros 2026-2027
+      CLM
+    titulo: Resolución de 31/08/2026, de la Viceconsejería de Educación, Universidades
+      e Investigación, por la que se convocan acciones formativas en centros para
+      el profesorado en el curso 2026-2027.
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-14'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Formación permanente del profesorado
+    tags:
+    - formacion-profesorado
+    - formacion-en-centros
+    - 2026-2027
+    - castilla-la-mancha
+    path: autonómica/castilla_la_mancha/08_personal_docente/R31_8_2026_convocatoria_acciones_formativas_centros_profesorado_2026_2027.md
+  norm-clm-r-2026-07-07-dias-libre-disposicion:
+    id: norm-clm-r-2026-07-07-dias-libre-disposicion
+    codigo_sintetizado: R07_07_2026 Regulacion Dias Libre Disposicion Personal Docente
+      CLM
+    titulo: Resolución de 07/07/2026, de la Dirección General de Recursos Humanos,
+      por la que concreta la regulación de los días de libre disposición del personal
+      funcionario docente no universitario, en virtud de las medidas complementarias
+      al II Plan Concilia, establecidas para el sector educativo.
+    jurisdiccion: Castilla-La Mancha
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-07-14'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Permisos y condiciones laborales
+    tags:
+    - dias-libre-disposicion
+    - permisos
+    - profesorado
+    - castilla-la-mancha
+    path: autonómica/castilla_la_mancha/08_personal_docente/R7_7_2026_regulacion_dias_libre_disposicion_personal_docente.md
   norm-cyl-d-14-2022:
     id: norm-cyl-d-14-2022
     codigo_sintetizado: D14_2022 Estructura Organica Consejeria Educacion
@@ -14759,6 +15405,26 @@ normas:
     - inspeccion educativa
     - Castilla y Leon
     path: autonómica/castilla_y_león/01_marco_normativo_general_y_organico/D18_2026_estructura_organica_consejeria_educacion.md
+  norm-cyl-o-1216-2026:
+    id: norm-cyl-o-1216-2026
+    codigo_sintetizado: O_EDU_1216_2026 Estructura Organica Servicios Centrales Consejeria
+      Educacion CyL
+    titulo: ORDEN EDU/1216/2026, de 9 de noviembre, por la que se desarrolla la estructura
+      orgánica de los servicios centrales de la Consejería de Educación.
+    jurisdiccion: Castilla y León
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-11-11'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 01_marco_normativo_general_y_organico
+    subcategoria: Estructura orgánica
+    tags:
+    - estructura-organica
+    - consejeria-educacion
+    - servicios-centrales
+    - castilla-y-leon
+    path: autonómica/castilla_y_león/01_marco_normativo_general_y_organico/O1216_2026_desarrollo_estructura_organica_servicios_centrales_consejeria_educacion.md
   norm-cyl-d23-2014:
     id: norm-cyl-d23-2014
     codigo_sintetizado: D23_2014 Marco Gobierno y Autonomia Centros Docentes Castilla
@@ -14797,6 +15463,92 @@ normas:
     - participacion institucional
     - castilla y leon
     path: autonómica/castilla_y_león/02_gestion_y_administracion_centros/L3_1999_consejo_escolar_castilla_leon.md
+  norm-cyl-o-392-2026:
+    id: norm-cyl-o-392-2026
+    codigo_sintetizado: O_EDU_392_2026 Seleccion y Nombramiento Directores Centros
+      Publicos 2026 CyL
+    titulo: ORDEN EDU/392/2026, de 30 de abril, por la que se convoca concurso de
+      méritos para la selección y nombramiento, en 2026, de directores y directoras
+      de centros públicos de enseñanzas no universitarias dependientes de la Consejería
+      de Educación.
+    jurisdiccion: Castilla y León
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-05-05'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Dirección de centros docentes
+    tags:
+    - funcion-directiva
+    - directores
+    - concurso-meritos
+    - castilla-y-leon
+    path: autonómica/castilla_y_león/02_gestion_y_administracion_centros/O392_2026_seleccion_nombramiento_directores_centros_publicos_2026.md
+  norm-cyl-r-2026-11-10-renovacion-directores:
+    id: norm-cyl-r-2026-11-10-renovacion-directores
+    codigo_sintetizado: R10_11_2026 Convocatoria Renovacion Cargos Directores CyL
+    titulo: RESOLUCIÓN de 10 de noviembre de 2026, de la Dirección General de Profesionales
+      de la Educación, por la que se convoca la renovación de los cargos de los directores
+      y las directoras de los centros docentes públicos de enseñanzas no universitarias
+      dependientes de la Consejería de Educación, nombrados al amparo de la Orden
+      EDU/248/2023, de 23 de febrero.
+    jurisdiccion: Castilla y León
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-17'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Dirección de centros docentes
+    tags:
+    - funcion-directiva
+    - renovacion-directores
+    - castilla-y-leon
+    path: autonómica/castilla_y_león/02_gestion_y_administracion_centros/R10_11_2026_convocatoria_renovacion_cargos_directores_centros_publicos.md
+  norm-cyl-r-2026-09-10-consejos-escolares:
+    id: norm-cyl-r-2026-09-10-consejos-escolares
+    codigo_sintetizado: R10_09_2026 Eleccion y Renovacion Consejos Escolares 2026-2027
+      CyL
+    titulo: RESOLUCIÓN de 10 de septiembre de 2026, de la Dirección General de Bienestar
+      Educativo, relativa al proceso para la elección y renovación de los miembros
+      de los consejos escolares de los centros docentes sostenidos con fondos públicos
+      a celebrar en el primer trimestre del curso escolar 2026/2027.
+    jurisdiccion: Castilla y León
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-21'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Consejos escolares y participación
+    tags:
+    - consejos-escolares
+    - elecciones
+    - 2026-2027
+    - castilla-y-leon
+    path: autonómica/castilla_y_león/02_gestion_y_administracion_centros/R10_9_2026_eleccion_renovacion_consejos_escolares_2026_2027.md
+  norm-cyl-r-2026-11-04-formacion-directiva:
+    id: norm-cyl-r-2026-11-04-formacion-directiva
+    codigo_sintetizado: R04_11_2026 Programa Formacion Desempeno Funcion Directiva
+      CyL
+    titulo: RESOLUCIÓN de 4 de noviembre de 2026, de la Dirección General de Innovación
+      y Formación del Profesorado, por la que se convoca el programa de formación
+      para el desempeño de la función directiva en los centros docentes públicos en
+      la Comunidad de Castilla y León.
+    jurisdiccion: Castilla y León
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-13'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Dirección de centros docentes
+    tags:
+    - funcion-directiva
+    - formacion-directivos
+    - castilla-y-leon
+    path: autonómica/castilla_y_león/02_gestion_y_administracion_centros/R4_11_2026_programa_formacion_desempeno_funcion_directiva.md
   norm-cyl-d37-2022:
     id: norm-cyl-d37-2022
     codigo_sintetizado: D37_2022
@@ -14892,6 +15644,52 @@ normas:
     - aprendizaje a lo largo de la vida
     - castilla y leon
     path: autonómica/castilla_y_león/03_ordenacion_curricular_y_ensenanzas/L3_2002_educacion_personas_adultas.md
+  norm-cyl-o-1001-2026:
+    id: norm-cyl-o-1001-2026
+    codigo_sintetizado: O_EDU_1001_2026 Ordenacion ESPA y Pruebas Libres ESO CyL
+    titulo: ORDEN EDU/1001/2026, de 29 de septiembre, por la que se desarrolla la
+      ordenación de la enseñanza secundaria para personas adultas y se regulan las
+      pruebas libres para la obtención directa del título de Graduado en Educación
+      Secundaria Obligatoria por las personas mayores de 18 años en la Comunidad de
+      Castilla y León.
+    jurisdiccion: Castilla y León
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-10-05'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Educación de personas adultas
+    tags:
+    - personas-adultas
+    - espa
+    - pruebas-libres-eso
+    - castilla-y-leon
+    path: autonómica/castilla_y_león/03_ordenacion_curricular_y_ensenanzas/O1001_2026_ordenacion_ensenanza_secundaria_personas_adultas_pruebas_eso.md
+  norm-cyl-o-391-2026:
+    id: norm-cyl-o-391-2026
+    codigo_sintetizado: O_EDU_391_2026 Modificacion Curriculo Ciclos Formativos Grado
+      Basico CyL
+    titulo: ORDEN EDU/391/2026, de 24 de abril, por la que se modifica la Orden EDU/1285/2024,
+      de 26 de noviembre, por la que se establece el currículo de los ciclos formativos
+      de grado básico, correspondiente a la oferta de grado D y nivel 1, del sistema
+      de formación profesional, conducente a la obtención de los títulos de Técnico
+      Básico y Graduado en Educación Secundaria Obligatoria, en la Comunidad de Castilla
+      y León.
+    jurisdiccion: Castilla y León
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-05-05'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional
+    tags:
+    - formacion-profesional
+    - grado-basico
+    - curriculo
+    - castilla-y-leon
+    path: autonómica/castilla_y_león/03_ordenacion_curricular_y_ensenanzas/O391_2026_modificacion_curriculo_ciclos_formativos_grado_basico.md
   norm-cyl-o-423-2024:
     id: norm-cyl-o-423-2024
     codigo_sintetizado: O423_2024 Evaluacion Primaria
@@ -14977,6 +15775,26 @@ normas:
     - evaluacion
     - Castilla y Leon
     path: autonómica/castilla_y_león/04_organizacion_escolar_y_funcionamiento/D92_2004_regulacion_inspeccion_educativa.md
+  norm-cyl-o-1225-2023:
+    id: norm-cyl-o-1225-2023
+    codigo_sintetizado: O_EDU_1225_2023 Plan Actuacion Inspeccion Educativa 2023-2027
+      CyL
+    titulo: ORDEN EDU/1225/2023, de 23 de octubre, por la que se aprueba el Plan de
+      Actuación de la inspección educativa de Castilla y León para los cursos académicos
+      2023/2024, 2024/2025, 2025/2026 y 2026/2027.
+    jurisdiccion: Castilla y León
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2023-10-31'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Inspección educativa
+    tags:
+    - inspeccion-educativa
+    - plan-actuacion
+    - castilla-y-leon
+    path: autonómica/castilla_y_león/04_organizacion_escolar_y_funcionamiento/O1225_2023_plan_actuacion_inspeccion_educativa_2023_2027.md
   norm-cyl-o478-2026:
     id: norm-cyl-o478-2026
     codigo_sintetizado: O EDU/478/2026 Calendario Escolar Castilla y León 2026-2027
@@ -15000,6 +15818,50 @@ normas:
     - vacaciones escolares
     - Castilla y Leon
     path: autonómica/castilla_y_león/04_organizacion_escolar_y_funcionamiento/O478_2026_calendario_escolar_curso_2026_2027_castilla_leon.md
+  norm-cyl-o-738-2026:
+    id: norm-cyl-o-738-2026
+    codigo_sintetizado: O_EDU_738_2026 Plan Actuacion Areas Programas Educativos 2026-2030
+      CyL
+    titulo: ORDEN EDU/738/2026, de 31 de julio, por la que se aprueba el plan de actuación
+      de las áreas de programas educativos de las direcciones provinciales de educación
+      para el cuatrienio 2026-2030.
+    jurisdiccion: Castilla y León
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-08-06'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Organización y funcionamiento de centros
+    tags:
+    - areas-programas-educativos
+    - plan-actuacion
+    - 2026-2030
+    - castilla-y-leon
+    path: autonómica/castilla_y_león/04_organizacion_escolar_y_funcionamiento/O738_2026_plan_actuacion_areas_programas_educativos_2026_2030.md
+  norm-cyl-o-942-2026:
+    id: norm-cyl-o-942-2026
+    codigo_sintetizado: O_EDU_942_2026 Certificacion Competencia Digital CoDiCe TIC
+      CyL
+    titulo: ORDEN EDU/942/2026, de 16 de septiembre, por la que se convoca el procedimiento
+      para la obtención de la certificación del nivel de competencia digital «CoDiCe
+      TIC», en la integración de las tecnologías de la información y la comunicación
+      de los centros educativos no universitarios sostenidos con fondos públicos de
+      la Comunidad de Castilla ÿ León, en el curso escolar 2026/2027.
+    jurisdiccion: Castilla y León
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-09-25'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Transformación digital educativa
+    tags:
+    - codice-tic
+    - competencia-digital
+    - certificacion-centros
+    - castilla-y-leon
+    path: autonómica/castilla_y_león/04_organizacion_escolar_y_funcionamiento/O942_2026_certificacion_nivel_competencia_digital_codice_tic.md
   norm-cyl-r18-9-2025:
     id: norm-cyl-r18-9-2025
     codigo_sintetizado: R18_09_2025 Directrices planes actividades Inspeccion Educativa
@@ -15012,7 +15874,7 @@ normas:
     ambito: Autonómico
     tipo_disposicion: Resolución
     fecha_publicacion: '2025-09-29'
-    estado: Vigente
+    estado: Derogada
     redaccion: original
     categoria_canonica: 04_organizacion_escolar_y_funcionamiento
     subcategoria: inspeccion_educativa
@@ -15047,6 +15909,30 @@ normas:
     - jornada escolar
     - Castilla y Leon
     path: autonómica/castilla_y_león/04_organizacion_escolar_y_funcionamiento/R28_5_2025_instrucciones_organizacion_funcionamiento_centros_castilla_leon.md
+  norm-cyl-r-2026-09-04-directrices-inspeccion:
+    id: norm-cyl-r-2026-09-04-directrices-inspeccion
+    codigo_sintetizado: R04_09_2026 Directrices Planes Anuales Inspeccion Educativa
+      2026-2027 CyL
+    titulo: Resolución de 4 de septiembre de 2026, de la Dirección General de Planificación
+      y Ordenación Académica de la Consejería de Educación, por la que se establecen
+      las directrices para la elaboración de los planes anuales de actividades de
+      las Áreas de Inspección Educativa de las Direcciones Provinciales de Educación
+      y el Plan de formación específica de la Inspección Educativa de Castilla y León
+      para el curso 2026-2027.
+    jurisdiccion: Castilla y León
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-04'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Inspección educativa
+    tags:
+    - inspeccion-educativa
+    - planes-anuales
+    - 2026-2027
+    - castilla-y-leon
+    path: autonómica/castilla_y_león/04_organizacion_escolar_y_funcionamiento/R4_9_2026_directrices_planes_actividades_inspeccion_educativa_2026_2027.md
   norm-cyl-d52-2018:
     id: norm-cyl-d52-2018
     codigo_sintetizado: D52/2018
@@ -15068,6 +15954,27 @@ normas:
     - baremacion
     - Castilla y Leon
     path: autonómica/castilla_y_león/05_alumnado_y_servicios_escolares/D52_2018_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md
+  norm-cyl-o-1002-2026:
+    id: norm-cyl-o-1002-2026
+    codigo_sintetizado: O_EDU_1002_2026 Modificacion Servicio Comedor Escolar CyL
+    titulo: ORDEN EDU/1002/2026, de 29 de septiembre, por la que se revoca la delegación
+      de determinadas competencias en materia de contratación del servicio de comedor
+      escolar, y se modifica la Orden EDU/266/2005, de 25 de febrero, por la que se
+      delegan competencias en materia de contratación administrativa y ejecución presupuestaria
+      en el ámbito de la Consejería.
+    jurisdiccion: Castilla y León
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-10-06'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: Comedores escolares
+    tags:
+    - comedor-escolar
+    - servicios-complementarios
+    - castilla-y-leon
+    path: autonómica/castilla_y_león/05_alumnado_y_servicios_escolares/O1002_2026_modificacion_regimen_servicio_comedor_escolar.md
   norm-cyl-o-70-2019:
     id: norm-cyl-o-70-2019
     codigo_sintetizado: O70_2019 Admision Alumnado
@@ -15114,6 +16021,30 @@ normas:
     - acneae
     - orientacion educativa
     path: autonómica/castilla_y_león/06_atencion_diversidad_y_orientacion/O1152_2010_regulacion_respuesta_educativa_alumnado_necesidad_especifica_apoyo_educativo_cyl.md
+  norm-cyl-i-2026-08-28-equidad-orientacion-bienestar:
+    id: norm-cyl-i-2026-08-28-equidad-orientacion-bienestar
+    codigo_sintetizado: R28_08_2026 Instruccion Equidad Orientacion Educativa y Bienestar
+      2026-2027 CyL
+    titulo: Instrucción de 28 de agosto de 2026, de la Dirección General de Bienestar
+      Educativo de la Consejería de Educación, sobre la organización y funcionamiento
+      de diversas medidas relativas a equidad y orientación educativa para el curso
+      2026/2027.
+    jurisdiccion: Castilla y León
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-08-28'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 06_atencion_diversidad_y_orientacion
+    subcategoria: Equidad, orientación y bienestar educativo
+    tags:
+    - equidad
+    - orientacion-educativa
+    - bienestar-educativo
+    - coordinador-bienestar
+    - 2026-2027
+    - castilla-y-leon
+    path: autonómica/castilla_y_león/06_atencion_diversidad_y_orientacion/R28_8_2026_instruccion_equidad_orientacion_educativa_bienestar_2026_2027.md
   norm-cyl-d-51-2007:
     id: norm-cyl-d-51-2007
     codigo_sintetizado: D51_2007 Derechos Deberes Convivencia Escolar
@@ -15148,7 +16079,7 @@ normas:
     ambito: Autonómico
     tipo_disposicion: Resolución
     fecha_publicacion: '2025-09-05'
-    estado: Vigente
+    estado: Derogada
     redaccion: original
     categoria_canonica: 07_convivencia_bienestar_y_protocolos
     subcategoria: bienestar_proteccion_infantil
@@ -15199,6 +16130,196 @@ normas:
     - personal docente
     - castilla y leon
     path: autonómica/castilla_y_león/08_personal_docente/L3_2014_autoridad_profesorado.md
+  norm-cyl-o-1000-2026:
+    id: norm-cyl-o-1000-2026
+    codigo_sintetizado: O_EDU_1000_2026 Procedimiento Selectivo Acceso Inspectores
+      Educacion CyL
+    titulo: ORDEN EDU/1000/2026, de 1 de octubre, por la que se convoca el procedimiento
+      selectivo de acceso al Cuerpo de Inspectores de Educación en el ámbito territorial
+      de gestión de la Administración de la Comunidad de Castilla y León.
+    jurisdiccion: Castilla y León
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-10-05'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Selección e ingreso
+    tags:
+    - inspectores-educacion
+    - oposiciones
+    - acceso
+    - castilla-y-leon
+    path: autonómica/castilla_y_león/08_personal_docente/O1000_2026_procedimiento_selectivo_acceso_cuerpo_inspectores_educacion.md
+  norm-cyl-o-1051-2026:
+    id: norm-cyl-o-1051-2026
+    codigo_sintetizado: O_EDU_1051_2026 Acuerdo Mejora Tutorias y Reduccion Horario
+      Mayores 55 CyL
+    titulo: ORDEN EDU/1051/2026, de 9 de octubre, por la que se da publicidad al «Acuerdo
+      de 9 de octubre de 2026, para la mejora de las tutorías y reducción del horario
+      lectivo para el personal docente mayor de 55 años de centros públicos no universitarios
+      de la Comunidad de Castilla y León».
+    jurisdiccion: Castilla y León
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-10-14'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Jornada y condiciones laborales
+    tags:
+    - tutorias
+    - mayores-55
+    - horario-lectivo
+    - profesorado
+    - castilla-y-leon
+    path: autonómica/castilla_y_león/08_personal_docente/O1051_2026_acuerdo_mejora_tutorias_reduccion_horario_mayores_55.md
+  norm-cyl-o-1146-2026:
+    id: norm-cyl-o-1146-2026
+    codigo_sintetizado: O_EDU_1146_2026 Concurso Traslados Estatal EEMM 2026-2027
+      CyL
+    titulo: ORDEN EDU/1146/2026, de 29 de octubre, por la que se convoca, en el curso
+      2026/2027, concurso de traslados de ámbito estatal entre el personal funcionario
+      de carrera y en prácticas dependiente de la Administración de la Comunidad de
+      Castilla y León y perteneciente a los cuerpos de catedráticos y profesores de
+      enseñanza secundaria, profesores técnicos de formación profesional a extinguir,
+      profesores especialistas en sectores singulares de formación profesional, catedráticos
+      y profesores de escuelas oficiales de idiomas, catedráticos y profesores de
+      música y artes escénicas, catedráticos y profesores de artes plásticas y diseño,
+      maestros de taller de artes plásticas y diseño, e inspectores de educación,
+      para la provisión de plazas en la Comunidad de Castilla y León.
+    jurisdiccion: Castilla y León
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-11-04'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Provisión de puestos y traslados
+    tags:
+    - concurso-traslados
+    - secundaria
+    - fp
+    - 2026-2027
+    - castilla-y-leon
+    path: autonómica/castilla_y_león/08_personal_docente/O1146_2026_concurso_traslados_estatal_cuerpos_eemm_2026_2027.md
+  norm-cyl-o-1147-2026:
+    id: norm-cyl-o-1147-2026
+    codigo_sintetizado: O_EDU_1147_2026 Concurso Traslados Estatal Maestros 2026-2027
+      CyL
+    titulo: ORDEN EDU/1147/2026, de 29 de octubre, por la que se convoca, en el curso
+      2026/2027, concurso de traslados de ámbito estatal entre el personal funcionario
+      de carrera y en prácticas dependiente de la Administración de la Comunidad de
+      Castilla y León y perteneciente al cuerpo de maestros, para la provisión de
+      plazas en la Comunidad de Castilla y León.
+    jurisdiccion: Castilla y León
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-11-04'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Provisión de puestos y traslados
+    tags:
+    - concurso-traslados
+    - maestros
+    - 2026-2027
+    - castilla-y-leon
+    path: autonómica/castilla_y_león/08_personal_docente/O1147_2026_concurso_traslados_estatal_cuerpo_maestros_2026_2027.md
+  norm-cyl-o-1273-2026:
+    id: norm-cyl-o-1273-2026
+    codigo_sintetizado: O_EDU_1273_2026 Procedimiento Selectivo Ingreso y Baremacion
+      Interinos CyL
+    titulo: ORDEN EDU/1273/2026, de 23 de noviembre, por la que se convoca procedimiento
+      selectivo de ingreso y adquisición de nuevas especialidades, así como procedimiento
+      de baremación para la constitución de listas de aspirantes a ocupar puestos
+      docentes en régimen de interinidad y procedimiento de acreditación de la competencia
+      lingüística en lenguas extranjeras en el cuerpo de maestros.
+    jurisdiccion: Castilla y León
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-11-26'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Selección e ingreso
+    tags:
+    - oposiciones
+    - interinos
+    - ingreso-docente
+    - castilla-y-leon
+    path: autonómica/castilla_y_león/08_personal_docente/O1273_2026_procedimiento_selectivo_ingreso_especialidades_listas_interinos.md
+  norm-cyl-o-1275-2026:
+    id: norm-cyl-o-1275-2026
+    codigo_sintetizado: O_EDU_1275_2026 Acceso Cuerpo Catedraticos Ensenanza Secundaria
+      CyL
+    titulo: ORDEN EDU/1275/2026, de 23 de noviembre, por la que se convoca procedimiento
+      de acceso al cuerpo de catedráticos de enseñanza secundaria en el ámbito de
+      la Comunidad de Castilla y León.
+    jurisdiccion: Castilla y León
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-11-27'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Selección e ingreso
+    tags:
+    - catedraticos
+    - secundaria
+    - acceso-docente
+    - castilla-y-leon
+    path: autonómica/castilla_y_león/08_personal_docente/O1275_2026_procedimiento_acceso_cuerpo_catedraticos_ensenanza_secundaria.md
+  norm-cyl-o-826-2026:
+    id: norm-cyl-o-826-2026
+    codigo_sintetizado: O_EDU_826_2026 Centros Formacion Practicas y Maestros Tutores
+      CyL
+    titulo: ORDEN EDU/826/2026, de 24 de agosto, por la que se efectúa convocatoria
+      para el reconocimiento, actualización y renuncia de centros de formación en
+      prácticas, así como para la acreditación, actualización y renuncia de maestros
+      tutores de prácticas, vinculados a la realización de las prácticas de las asignaturas
+      del prácticum de las enseñanzas universitarias de Grado en Educación Infantil
+      y de Grado en Educación Primaria, en centros docentes sostenidos con fondos
+      públicos de la Comunidad de Castilla y León.
+    jurisdiccion: Castilla y León
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-09-01'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Prácticum y formación docente
+    tags:
+    - centros-practicas
+    - maestros-tutores
+    - practicum
+    - castilla-y-leon
+    path: autonómica/castilla_y_león/08_personal_docente/O826_2026_centros_formacion_practicas_acreditacion_maestros_tutores.md
+  norm-cyl-r-2026-10-21-competencia-linguistica:
+    id: norm-cyl-r-2026-10-21-competencia-linguistica
+    codigo_sintetizado: R21_10_2026 Acreditacion Competencia Linguistica Profesorado
+      2026-2027 CyL
+    titulo: RESOLUCIÓN de 21 de octubre de 2026, de la Dirección General de Profesionales
+      de la Educación, por la que se convoca, en el curso 2026/2027, la acreditación
+      de la competencia lingüística en lenguas extranjeras del profesorado funcionario
+      de carrera, en prácticas e interino, del cuerpo de maestros, de los cuerpos
+      de catedráticos y profesores de enseñanza secundaria, del cuerpo, a extinguir,
+      de profesores técnicos de formación profesional y del cuerpo de profesores especialistas
+      en sectores singulares de la formación profesional.
+    jurisdiccion: Castilla y León
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-26'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Acreditación y habilitación docente
+    tags:
+    - acreditacion-linguistica
+    - bilinguismo
+    - profesorado
+    - castilla-y-leon
+    path: autonómica/castilla_y_león/08_personal_docente/R21_10_2026_acreditacion_competencia_linguistica_lenguas_extranjeras.md
   norm-cyl-r28-7-2026:
     id: norm-cyl-r28-7-2026
     codigo_sintetizado: R28_07_2026 Regulacion fase de practicas cuerpos docentes
@@ -15210,7 +16331,7 @@ normas:
     jurisdiccion: Castilla y León
     ambito: Autonómico
     tipo_disposicion: Resolución
-    fecha_publicacion: '2026-08-05'
+    fecha_publicacion: '2026-08-03'
     estado: Vigente
     redaccion: original
     categoria_canonica: 08_personal_docente
@@ -15362,6 +16483,28 @@ normas:
     - personal directiu
     - centres publics
     path: autonómica/cataluña/02_gestion_y_administracion_centros/D29_2015_modificacio_direccio_centres_educatius_publics_personal_directiu_catalunya.md
+  norm-cat-agov-215-2026:
+    id: norm-cat-agov-215-2026
+    codigo_sintetizado: AGOV215_2026 Prorroga Modelo Gobernanza Educativa 2026-2027
+      Cataluna
+    titulo: Acuerdo GOV/215/2026, de 25 de agosto, por el que se prorroga la implementación
+      y el despliegue experimental, durante el curso escolar 2026-2027, del modelo
+      de gobernanza educativa para el sistema educativo no universitario aprobado
+      por el Acuerdo GOV/310/2025
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-08-27'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Gobernanza y autonomía de centros
+    tags:
+    - gobernanza-educativa
+    - autonomia-centros
+    - 2026-2027
+    - cataluna
+    path: autonómica/cataluña/02_gestion_y_administracion_centros/R25_8_2026_prorroga_modelo_gobernanza_educativa_2026_2027.md
   norm-cat-d103-2026:
     id: norm-cat-d103-2026
     codigo_sintetizado: D103/2026 Modificació Decret Batxillerat Catalunya
@@ -15421,6 +16564,25 @@ normas:
     - LOMLOE
     - Educación Primaria y ESO
     path: autonómica/cataluña/03_ordenacion_curricular_y_ensenanzas/D175_2022_ordenacion_ensenanzas_educacion_basica.md
+  norm-cat-d-204-2026:
+    id: norm-cat-d-204-2026
+    codigo_sintetizado: D204_2026 Catalogo Estandares Competencias Profesionales Cataluna
+    titulo: Decreto 204/2026, de 3 de noviembre, del Catálogo de estándares de competencias
+      profesionales de Cataluña
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2026-11-05'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional
+    tags:
+    - formacion-profesional
+    - estandares-competencias
+    - cualificaciones
+    - cataluna
+    path: autonómica/cataluña/03_ordenacion_curricular_y_ensenanzas/D204_2026_catalogo_estandares_competencias_profesionales_cataluna.md
   norm-cat-d21-2023:
     id: norm-cat-d21-2023
     codigo_sintetizado: D21_2023
@@ -15481,6 +16643,26 @@ normas:
     - titulacio
     - lomloe
     path: autonómica/cataluña/03_ordenacion_curricular_y_ensenanzas/O108_2018_procediment_documents_avaluacio_secundaria_obligatoria.md
+  norm-cat-o-140-2026:
+    id: norm-cat-o-140-2026
+    codigo_sintetizado: O_EDF_140_2026 Comision Coordinacion Pruebas Evaluacion Sistema
+      Educativo Cataluna
+    titulo: Orden EDF/140/2026, de 21 de julio, por la que se crea la Comisión de
+      coordinación de pruebas y estudios de evaluación del sistema educativo
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-07-24'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Evaluación educativa
+    tags:
+    - evaluacion-sistema
+    - pruebas-evaluacion
+    - agencia-evaluacion
+    - cataluna
+    path: autonómica/cataluña/03_ordenacion_curricular_y_ensenanzas/O140_2026_comision_coordinacion_pruebas_estudios_evaluacion.md
   norm-cat-o154-2011:
     id: norm-cat-o154-2011
     codigo_sintetizado: O154_2011 Procediment Avaluacio ESO Persones Adultes Catalunya
@@ -15543,6 +16725,216 @@ normas:
     - avaluacio
     - documents avaluacio
     path: autonómica/cataluña/03_ordenacion_curricular_y_ensenanzas/O554_2008_procediment_documents_avaluacio_batxillerat_catalunya.md
+  norm-cat-agov-286-2026:
+    id: norm-cat-agov-286-2026
+    codigo_sintetizado: AGOV286_2026 Comision de Lecturas Educacion Basica y Bachillerato
+      Cataluna
+    titulo: Acuerdo GOV/286/2026, de 17 de noviembre, por el que se crea la Comisión
+      de Lecturas de la Educación Básica y del Bachillerato
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-19'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Competencia lectora y currículo
+    tags:
+    - lecturas-prescriptivas
+    - educacion-basica
+    - bachillerato
+    - cataluna
+    path: autonómica/cataluña/03_ordenacion_curricular_y_ensenanzas/R17_11_2026_comision_lecturas_educacion_basica_bachillerato.md
+  norm-cat-r-1623-2026:
+    id: norm-cat-r-1623-2026
+    codigo_sintetizado: R_EDF_1623_2026 Actividades Formativas FP Virtual 2026-2027
+      Cataluna
+    titulo: Resolución EDF/1623/2026, de 21 de mayo, de las actividades formativas
+      recurrentes de las enseñanzas de formación profesional virtual para el curso
+      escolar 2026-2027
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-05-27'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional
+    tags:
+    - formacion-profesional
+    - fp-virtual
+    - 2026-2027
+    - cataluna
+    path: autonómica/cataluña/03_ordenacion_curricular_y_ensenanzas/R21_5_2026_actividades_formativas_fp_virtual_2026_2027.md
+  norm-cat-r-1296-2026:
+    id: norm-cat-r-1296-2026
+    codigo_sintetizado: R_EDF_1296_2026 Itinerarios Integrados Grado D FP Basico y
+      Medio Cataluna
+    titulo: Resolución EDF/1296/2026, de 27 de abril, por la que se establecen los
+      itinerarios integrados de grado D entre ciclos formativos de grado básico y
+      ciclos formativos de grado medio en los centros educativos en que se imparten
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-04-30'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional
+    tags:
+    - formacion-profesional
+    - grado-d
+    - itinerarios-integrados
+    - cataluna
+    path: autonómica/cataluña/03_ordenacion_curricular_y_ensenanzas/R27_4_2026_itinerarios_integrados_grado_d_fp_basico_medio.md
+  norm-cat-r-3934-2026:
+    id: norm-cat-r-3934-2026
+    codigo_sintetizado: R_EDF_3934_2026 Programa Florence Competencia Matematica Cataluna
+    titulo: Resolución EDF/3934/2026, de 28 de octubre, por la que se aprueba el contenido
+      del Programa temporal Florence para la mejora de la competencia matemática del
+      alumnado de la educación básica
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-03'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Programas de refuerzo curricular
+    tags:
+    - matematicas
+    - programa-florence
+    - educacion-basica
+    - cataluna
+    path: autonómica/cataluña/03_ordenacion_curricular_y_ensenanzas/R28_10_2026_programa_temporal_florence_competencia_matematica.md
+  norm-cat-r-3962-2026:
+    id: norm-cat-r-3962-2026
+    codigo_sintetizado: R_EDF_3962_2026 Evaluacion Diagnostico 4 Primaria 2026-2027
+      Cataluna
+    titulo: Resolución EDF/3962/2026, de 29 de octubre, por la que se aprueban la
+      convocatoria y las directrices para la realización de la evaluación de diagnóstico
+      de cuarto curso de educación primaria para el curso 2026- 2027
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-05'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Evaluación educativa
+    tags:
+    - evaluacion-diagnostico
+    - primaria
+    - 2026-2027
+    - cataluna
+    path: autonómica/cataluña/03_ordenacion_curricular_y_ensenanzas/R29_10_2026_evaluacion_diagnostico_cuarto_primaria_2026_2027.md
+  norm-cat-r-3961-2026:
+    id: norm-cat-r-3961-2026
+    codigo_sintetizado: R_EDF_3961_2026 Evaluacion Diagnostico 2 ESO 2026-2027 Cataluna
+    titulo: Resolución EDF/3961/2026, de 29 de octubre, por la que se aprueban la
+      convocatoria y las directrices para la realización de la evaluación de diagnóstico
+      de segundo curso de educación secundaria obligatoria para el curso 2026-2027
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-05'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Evaluación educativa
+    tags:
+    - evaluacion-diagnostico
+    - eso
+    - 2026-2027
+    - cataluna
+    path: autonómica/cataluña/03_ordenacion_curricular_y_ensenanzas/R29_10_2026_evaluacion_diagnostico_segundo_eso_2026_2027.md
+  norm-cat-r-3755-2026:
+    id: norm-cat-r-3755-2026
+    codigo_sintetizado: R_EDF_3755_2026 Acreditacion Competencias Profesionales Experiencia
+      Laboral Cataluna
+    titulo: Resolución EDF/3755/2026, de 30 de junio, del servicio de acreditación
+      de competencias profesionales adquiridas a través de la experiencia laboral
+      u otras vías no formales o informales
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-21'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional
+    tags:
+    - formacion-profesional
+    - acreditacion-competencias
+    - experiencia-laboral
+    - cataluna
+    path: autonómica/cataluña/03_ordenacion_curricular_y_ensenanzas/R30_6_2026_servicio_acreditacion_competencias_profesionales_experiencia_laboral.md
+  norm-cat-r-4031-2026:
+    id: norm-cat-r-4031-2026
+    codigo_sintetizado: R_EDF_4031_2026 Evaluaciones Expresion Oral 6 Primaria y 4
+      ESO Cataluna
+    titulo: Resolución EDF/4031/2026, de 3 de noviembre, por la que se aprueban la
+      convocatoria y las directrices para la realización de las evaluaciones de la
+      expresión oral de sexto curso de educación primaria y de cuarto curso de educación
+      secundaria obligatoria para el curso 2026-2027
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-11'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Evaluación educativa
+    tags:
+    - evaluacion
+    - expresion-oral
+    - primaria
+    - eso
+    - cataluna
+    path: autonómica/cataluña/03_ordenacion_curricular_y_ensenanzas/R3_11_2026_evaluaciones_expresion_oral_primaria_eso_2026_2027.md
+  norm-cat-r-4033-2026:
+    id: norm-cat-r-4033-2026
+    codigo_sintetizado: R_EDF_4033_2026 Evaluacion Muestral Final Etapa 4 ESO 2026-2027
+      Cataluna
+    titulo: Resolución EDF/4033/2026, de 3 de noviembre, por la que se aprueban la
+      convocatoria y las directrices para la realización de la evaluación muestral
+      de final de etapa de cuarto curso de educación secundaria obligatoria para el
+      curso 2026-2027
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-11'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Evaluación educativa
+    tags:
+    - evaluacion-muestral
+    - eso
+    - 2026-2027
+    - cataluna
+    path: autonómica/cataluña/03_ordenacion_curricular_y_ensenanzas/R3_11_2026_evaluacion_muestral_cuarto_eso_2026_2027.md
+  norm-cat-r-4032-2026:
+    id: norm-cat-r-4032-2026
+    codigo_sintetizado: R_EDF_4032_2026 Evaluacion Muestral Final Etapa 6 Primaria
+      2026-2027 Cataluna
+    titulo: Resolución EDF/4032/2026, de 3 de noviembre, por la que se aprueban la
+      convocatoria y las directrices para la realización de la evaluación muestral
+      de final de etapa de sexto curso de educación primaria para el curso 2026-2027
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-11'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Evaluación educativa
+    tags:
+    - evaluacion-muestral
+    - primaria
+    - 2026-2027
+    - cataluna
+    path: autonómica/cataluña/03_ordenacion_curricular_y_ensenanzas/R3_11_2026_evaluacion_muestral_sexto_primaria_2026_2027.md
   norm-cat-d12-2021:
     id: norm-cat-d12-2021
     codigo_sintetizado: D12/2021
@@ -15562,6 +16954,49 @@ normas:
     - acompanyament
     - Catalunya
     path: autonómica/cataluña/04_organizacion_escolar_y_funcionamiento/D12_2021_inspeccio_educacio.md
+  norm-cat-o-234-2026:
+    id: norm-cat-o-234-2026
+    codigo_sintetizado: O_EDF_234_2026 Temario Parte B Acceso Cuerpo Inspectores Educacion
+      Cataluna
+    titulo: Orden EDF/234/2026, de 18 de noviembre, por la que se aprueba la relación
+      de temas que se añaden a la parte B del temario de la fase de oposición del
+      procedimiento selectivo de acceso al cuerpo de inspectores de educación
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-11-24'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Inspección educativa
+    tags:
+    - inspeccion-educativa
+    - temario
+    - oposiciones-inspeccion
+    - cataluna
+    path: autonómica/cataluña/04_organizacion_escolar_y_funcionamiento/O234_2026_temario_parte_b_acceso_cuerpo_inspectores_educacion.md
+  norm-cat-o-64-2026:
+    id: norm-cat-o-64-2026
+    codigo_sintetizado: O_EDF_64_2026 Reconocimiento Innovacion Pedagogica Centros
+      Cataluna
+    titulo: Orden EDF/64/2026, de 17 de abril, por la que se establece el procedimiento
+      de reconocimiento de la innovación pedagógica que se desarrolla en los centros
+      del Servicio de Educación de Catalunya y se aprueban las bases generales reguladoras
+      de la convocatoria unificada de los programas de innovación pedagógica, correspondiente
+      al curso 2026-2027
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-04-23'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Innovación educativa
+    tags:
+    - innovacion-pedagogica
+    - centros-educativos
+    - cataluna
+    path: autonómica/cataluña/04_organizacion_escolar_y_funcionamiento/O64_2026_reconocimiento_innovacion_pedagogica_centros.md
   norm-cat-oedf66-2026:
     id: norm-cat-oedf66-2026
     codigo_sintetizado: O EDF/66/2026 Calendari Escolar Catalunya 2026-2029
@@ -15615,7 +17050,7 @@ normas:
     ambito: Autonómico
     tipo_disposicion: Resolución
     fecha_publicacion: '2025-07-04'
-    estado: Vigente
+    estado: Derogada
     redaccion: oficial
     categoria_canonica: 04_organizacion_escolar_y_funcionamiento
     subcategoria: Organización y funcionamiento
@@ -15625,6 +17060,27 @@ normas:
     - inici-de-curs
     - catalunya
     path: autonómica/cataluña/04_organizacion_escolar_y_funcionamiento/R30_6_2025_instruccions_organitzacio_funcionament_centres_catalunya.md
+  norm-cat-r-2026-07-07-doigc:
+    id: norm-cat-r-2026-07-07-doigc
+    codigo_sintetizado: R07_07_2026 Documents Organitzacio i Gestio Centres DOIGC
+      2026-2027 Catalunya
+    titulo: Resolució de 7 de juliol de 2026, per la qual s'aproven nou documents
+      per a l'organització i la gestió dels centres per al curs 2026-2027.
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-07-07'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Organización y funcionamiento de centros
+    tags:
+    - doigc
+    - organizacion-centros
+    - inicio-de-curso
+    - 2026-2027
+    - cataluna
+    path: autonómica/cataluña/04_organizacion_escolar_y_funcionamiento/R7_7_2026_documents_organitzacio_gestio_centres_2026_2027.md
   norm-cat-d11-2021:
     id: norm-cat-d11-2021
     codigo_sintetizado: D 11/2021
@@ -15645,6 +17101,28 @@ normas:
     - oferta educativa
     - servicio de educación de cataluña
     path: autonómica/cataluña/05_alumnado_y_servicios_escolares/D11_2021_programacion_oferta_educativa_procedimiento_admision.md
+  norm-cat-o-205-2026:
+    id: norm-cat-o-205-2026
+    codigo_sintetizado: O_EDF_205_2026 Modificacion Precio Publico Guarderias Generalitat
+      Cataluna
+    titulo: Orden EDF/205/2026, de 13 de octubre, de modificación de la Orden ENS/72/2013,
+      de 23 de abril, por la que se fija el importe del precio público del servicio
+      escolar prestado en las guarderías de titularidad de la Generalitat de Catalunya
+      para el curso 2013-2014
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-10-19'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: Educación infantil primer ciclo
+    tags:
+    - escuelas-infantiles
+    - precios-publicos
+    - educacion-infantil
+    - cataluna
+    path: autonómica/cataluña/05_alumnado_y_servicios_escolares/O205_2026_modificacion_precio_publico_guarderias_generalitat.md
   norm-cat-d150-2017:
     id: norm-cat-d150-2017
     codigo_sintetizado: D 150/2017
@@ -15664,6 +17142,27 @@ normas:
     - alumnado con necesidades específicas
     - orientación educativa
     path: autonómica/cataluña/06_atencion_diversidad_y_orientacion/D150_2017_atencion_educativa_alumnado_sistema_inclusivo.md
+  norm-cat-r-1530-2026:
+    id: norm-cat-r-1530-2026
+    codigo_sintetizado: R_EDF_1530_2026 Centros Referentes Educacion Inclusiva 2026-2027
+      Cataluna
+    titulo: Resolución EDF/1530/2026, de 14 de mayo, por la que se crea el Programa
+      de innovación Centros referentes en educación inclusiva y se aprueban las bases
+      reguladoras para el curso 2026-2027
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-05-20'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 06_atencion_diversidad_y_orientacion
+    subcategoria: Educación inclusiva
+    tags:
+    - educacion-inclusiva
+    - centros-referentes
+    - atencion-diversidad
+    - cataluna
+    path: autonómica/cataluña/06_atencion_diversidad_y_orientacion/R14_5_2026_programa_centros_referentes_educacion_inclusiva_2026_2027.md
   norm-cat-d279-2006:
     id: norm-cat-d279-2006
     codigo_sintetizado: D279/2006
@@ -15707,6 +17206,47 @@ normas:
     - convivencia
     - catalunya
     path: autonómica/cataluña/07_convivencia_bienestar_y_protocolos/R1_9_2025_instruccions_coordinacio_benestar_proteccio_alumnat_catalunya.md
+  norm-cat-agov-294-2026:
+    id: norm-cat-agov-294-2026
+    codigo_sintetizado: AGOV294_2026 Programa Pacto Nacional Salud Mental Ambito Educativo
+      Cataluna
+    titulo: Acuerdo GOV/294/2026, de 24 de noviembre, por el que se crea el Programa
+      temporal para desarrollar y evaluar el Pacto Nacional de Salud Mental en el
+      ámbito educativo
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-26'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: Bienestar y salud emocional
+    tags:
+    - salud-mental
+    - bienestar-emocional
+    - ambito-educativo
+    - cataluna
+    path: autonómica/cataluña/07_convivencia_bienestar_y_protocolos/R24_11_2026_programa_pacto_nacional_salud_mental_ambito_educativo.md
+  norm-cat-agov-122-2026:
+    id: norm-cat-agov-122-2026
+    codigo_sintetizado: AGOV122_2026 Plan Fomento Ciudadania Democratica y Conciencia
+      Global Cataluna
+    titulo: Acuerdo GOV/122/2026, de 26 de mayo, por el que se aprueba el Plan para
+      el fomento de la ciudadanía democrática y la conciencia global
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-05-28'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: Convivencia escolar
+    tags:
+    - ciudadania-democratica
+    - convivencia
+    - conciencia-global
+    - cataluna
+    path: autonómica/cataluña/07_convivencia_bienestar_y_protocolos/R26_5_2026_plan_fomento_ciudadania_democratica_conciencia_global.md
   norm-cat-d39-2014:
     id: norm-cat-d39-2014
     codigo_sintetizado: D 39/2014
@@ -15727,28 +17267,225 @@ normas:
     - profesorado
     - cataluña
     path: autonómica/cataluña/08_personal_docente/D39_2014_perfil_provisio_llocs_treball_docents.md
-  norm-cat-r-2026-09-04-fase-practiques-docents:
-    id: norm-cat-r-2026-09-04-fase-practiques-docents
-    codigo_sintetizado: R4_09_2026 Regulacio Fase Practiques Cossos Docents Catalunya
-    titulo: Resolució de 4 de setembre de 2026, de la Direcció General de Professorat
-      i Personal de Centres Públics, per la qual es regula la fase de pràctiques de
-      les persones aspirants seleccionades en el concurs oposició d'ingrés als cossos
-      docents a Catalunya.
+  norm-cat-o-118-2026:
+    id: norm-cat-o-118-2026
+    codigo_sintetizado: O_EDF_118_2026 Practicas Academicas Externas Universitarias
+      Centros Cataluna
+    titulo: Orden EDF/118/2026, de 19 de junio, por la que se establece el desarrollo
+      de las prácticas académicas externas universitarias, de entidades gestoras de
+      prácticas vinculadas a las universidades y de otras instituciones formadoras
+      en centros educativos formadores, servicios educativos y dependencias del Departamento
+      de Educación y Formación Profesional, y se establece el procedimiento para la
+      selección y acreditación de centros formadores para el curso 2026-2027
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-06-26'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Prácticum y formación docente
+    tags:
+    - practicas-externas
+    - practicum
+    - centros-educativos
+    - cataluna
+    path: autonómica/cataluña/08_personal_docente/O118_2026_practicas_academicas_externas_universitarias_centros.md
+  norm-cat-r-4211-2026:
+    id: norm-cat-r-4211-2026
+    codigo_sintetizado: R_EDF_4211_2026 Concurso Oposicion Ingreso y Acceso Funcion
+      Docente Cataluna
+    titulo: Resolución EDF/4211/2026, de 16 de noviembre, de convocatoria de concurso
+      oposición para el ingreso y acceso a la función pública docente y adquisición
+      de nuevas especialidades
     jurisdiccion: Cataluña
     ambito: Autonómico
     tipo_disposicion: Resolución
-    fecha_publicacion: '2026-09-09'
+    fecha_publicacion: '2026-11-18'
     estado: Vigente
-    redaccion: oficial
+    redaccion: original
     categoria_canonica: 08_personal_docente
     subcategoria: Selección e ingreso
     tags:
-    - fase-de-practiques
-    - oposicions
-    - professorat
-    - avaluacio-docent
-    - catalunya
-    path: autonómica/cataluña/08_personal_docente/R4_9_2026_regulacio_fase_practiques_cossos_docents_catalunya.md
+    - oposiciones
+    - ingreso-docente
+    - acceso-catedraticos
+    - cataluna
+    path: autonómica/cataluña/08_personal_docente/R16_11_2026_concurso_oposicion_ingreso_acceso_funcion_publica_docente.md
+  norm-cat-r-2521-2026:
+    id: norm-cat-r-2521-2026
+    codigo_sintetizado: R_EDF_2521_2026 Programa Desarrollo Profesional Centros Mentores
+      Cataluna
+    titulo: Resolución EDF/2521/2026, de 16 de julio, por la que se crea el Programa
+      de desarrollo profesional en centros mentores, del Departamento de Educación
+      y Formación Profesional
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-07-22'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Formación permanente del profesorado
+    tags:
+    - centros-mentores
+    - desarrollo-profesional
+    - profesorado
+    - cataluna
+    path: autonómica/cataluña/08_personal_docente/R16_7_2026_programa_desarrollo_profesional_centros_mentores.md
+  norm-cat-r-1697-2026:
+    id: norm-cat-r-1697-2026
+    codigo_sintetizado: R_EDF_1697_2026 Reduccion Dos Horas Lectivas Mayores 55 Anos
+      Cataluna
+    titulo: Resolución EDF/1697/2026, de 21 de mayo, sobre el procedimiento de reducción
+      de dos horas lectivas semanales en el centro para el personal docente no universitario
+      que tenga 55 años o más el 1 de septiembre del año en curso
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-06-03'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Jornada y condiciones laborales
+    tags:
+    - mayores-55
+    - reduccion-lectiva
+    - profesorado
+    - cataluna
+    path: autonómica/cataluña/08_personal_docente/R21_5_2026_reduccion_dos_horas_lectivas_personal_docente_mayores_55.md
+  norm-cat-r-4381-2026:
+    id: norm-cat-r-4381-2026
+    codigo_sintetizado: R_EDF_4381_2026 Convocatoria Acreditacion Nivel C1 Competencia
+      Digital 2026-2027 Cataluna
+    titulo: Resolución EDF/4381/2026, de 24 de noviembre, por la que se abre la convocatoria
+      para acreditar el nivel C1 de la competencia digital docente para el profesorado
+      de los centros educativos no universitarios de Cataluña para el curso 2026-2027
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-30'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Competencia digital docente
+    tags:
+    - competencia-digital-docente
+    - nivel-c1
+    - 2026-2027
+    - cataluna
+    path: autonómica/cataluña/08_personal_docente/R24_11_2026_convocatoria_acreditacion_nivel_c1_competencia_digital_2026_2027.md
+  norm-cat-r-3889-2026:
+    id: norm-cat-r-3889-2026
+    codigo_sintetizado: R_EDF_3889_2026 Concurso Traslados Cuerpos EEMM Cataluna
+    titulo: Resolución EDF/3889/2026, de 26 de octubre, de convocatoria de concurso
+      de traslados del personal funcionario de carrera y en prácticas de los cuerpos
+      de catedráticos y profesores de enseñanza secundaria, del cuerpo de profesores
+      técnicos de formación profesional, del cuerpo de profesores especialistas en
+      sectores singulares de formación profesional, de los cuerpos de catedráticos
+      y profesores de escuelas oficiales de idiomas, de los cuerpos de catedráticos
+      y profesores de artes plásticas y diseño, del cuerpo de maestros de taller de
+      artes plásticas y diseño y del cuerpo de inspectores de educación
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-02'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Provisión de puestos y traslados
+    tags:
+    - concurso-traslados
+    - secundaria
+    - fp
+    - 2026-2027
+    - cataluna
+    path: autonómica/cataluña/08_personal_docente/R26_10_2026_concurso_traslados_cuerpos_eemm_cataluna.md
+  norm-cat-r-3890-2026:
+    id: norm-cat-r-3890-2026
+    codigo_sintetizado: R_EDF_3890_2026 Concurso Traslados Cuerpo Maestros Cataluna
+    titulo: Resolución EDF/3890/2026, de 26 de octubre, de convocatoria de concurso
+      de traslados del personal funcionario de carrera y en prácticas del cuerpo de
+      maestros
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-02'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Provisión de puestos y traslados
+    tags:
+    - concurso-traslados
+    - maestros
+    - 2026-2027
+    - cataluna
+    path: autonómica/cataluña/08_personal_docente/R26_10_2026_concurso_traslados_cuerpo_maestros_cataluna.md
+  norm-cat-r-2810-2026:
+    id: norm-cat-r-2810-2026
+    codigo_sintetizado: R_EDF_2810_2026 Regulacion Fase Practicas Curso 2026-2027
+      Cataluna
+    titulo: Resolución EDF/2810/2026, de 29 de julio, de regulación de la fase de
+      prácticas para el curso 2026-2027, prevista en la Resolución EDF/3865/2025,
+      de 22 de octubre, de convocatoria de concurso oposición para el ingreso y acceso
+      a la función pública docente
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-08-05'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Fase de prácticas
+    tags:
+    - fase-de-practicas
+    - oposiciones
+    - profesorado
+    - 2026-2027
+    - cataluna
+    path: autonómica/cataluña/08_personal_docente/R29_7_2026_regulacion_fase_practicas_curso_2026_2027.md
+  norm-cat-r-3236-2026:
+    id: norm-cat-r-3236-2026
+    codigo_sintetizado: R_EDF_3236_2026 Acreditacion Nivel C1 Competencia Digital
+      Docente Cataluna
+    titulo: Resolución EDF/3236/2026, de 9 de septiembre, por la que se regula el
+      procedimiento de acreditación del nivel C1 de la competencia digital docente
+      para el profesorado de los centros educativos no universitarios de Cataluña
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-21'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Competencia digital docente
+    tags:
+    - competencia-digital-docente
+    - nivel-c1
+    - acreditacion
+    - cataluna
+    path: autonómica/cataluña/08_personal_docente/R9_9_2026_acreditacion_nivel_c1_competencia_digital_docente.md
+  norm-cat-r-3235-2026:
+    id: norm-cat-r-3235-2026
+    codigo_sintetizado: R_EDF_3235_2026 Acreditacion Nivel C2 Competencia Digital
+      Docente Cataluna
+    titulo: Resolución EDF/3235/2026, de 9 de septiembre, por la que se regula el
+      procedimiento de acreditación del nivel C2 de la competencia digital docente
+      para el profesorado de los centros educativos no universitarios de Cataluña
+    jurisdiccion: Cataluña
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-21'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Competencia digital docente
+    tags:
+    - competencia-digital-docente
+    - nivel-c2
+    - acreditacion
+    - cataluna
+    path: autonómica/cataluña/08_personal_docente/R9_9_2026_acreditacion_nivel_c2_competencia_digital_docente.md
   norm-ext-d112-2026:
     id: norm-ext-d112-2026
     codigo_sintetizado: D112/2026 Estructura Orgánica Consejería Educación y FP Extremadura
@@ -15828,6 +17565,50 @@ normas:
     - administracion-centros
     - Extremadura
     path: autonómica/extremadura/02_gestion_y_administracion_centros/L8_2001_regulacion_consejos_escolares.md
+  norm-ext-o-2026-08-25-evaluacion-directiva:
+    id: norm-ext-o-2026-08-25-evaluacion-directiva
+    codigo_sintetizado: O25_08_2026 Procedimiento Evaluacion Funcion Directiva Centros
+      Publicos Extremadura
+    titulo: ORDEN de 25 de agosto de 2026 por la que se convoca el procedimiento de
+      evaluación de la función directiva en los centros docentes públicos no universitarios
+      de la Comunidad Autónoma de Extremadura.
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-09-21'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Dirección de centros docentes
+    tags:
+    - funcion-directiva
+    - evaluacion-directores
+    - centros-publicos
+    - extremadura
+    path: autonómica/extremadura/02_gestion_y_administracion_centros/O25_8_2026_procedimiento_evaluacion_funcion_directiva_centros_publicos.md
+  norm-ext-i-22-2026-consejos-escolares:
+    id: norm-ext-i-22-2026-consejos-escolares
+    codigo_sintetizado: R08_10_2026 Instruccion 22/2026 Eleccion Renovacion Consejos
+      Escolares 2026-2027 Extremadura
+    titulo: Instrucción n.º 22/2026, de 8 de octubre, de la Secretaría General de
+      Educación, relativa a los procesos de elección y renovación de los consejos
+      escolares en el curso académico 2026/2027, para los centros docentes sostenidos
+      con fondos públicos en los que se imparten enseñanzas escolares de régimen general
+      y régimen especial.
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-08'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Consejos escolares y participación
+    tags:
+    - consejos-escolares
+    - elecciones
+    - 2026-2027
+    - extremadura
+    path: autonómica/extremadura/02_gestion_y_administracion_centros/R8_10_2026_instruccion_eleccion_renovacion_consejos_escolares_2026_2027.md
   norm-ext-d107-2022:
     id: norm-ext-d107-2022
     codigo_sintetizado: D107_2022
@@ -15876,7 +17657,7 @@ normas:
     ambito: Autonómico
     tipo_disposicion: Decreto
     fecha_publicacion: '2022-08-25'
-    estado: Vigente
+    estado: Modificada
     redaccion: pdf_oficial_doe
     categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
     subcategoria: eso
@@ -15886,6 +17667,48 @@ normas:
     - LOMLOE
     - Educación Secundaria Obligatoria
     path: autonómica/extremadura/03_ordenacion_curricular_y_ensenanzas/D110_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md
+  norm-ext-d-155-2026:
+    id: norm-ext-d-155-2026
+    codigo_sintetizado: D155_2026 Modificacion Ordenacion y Curriculo ESO Extremadura
+    titulo: DECRETO 155/2026, de 28 de julio, por el que se modifica el Decreto 110/2022,
+      de 22 de agosto, por el que se establecen la ordenación y el currículo de la
+      Educación Secundaria Obligatoria para la Comunidad Autónoma de Extremadura.
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2026-08-03'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Educación Secundaria Obligatoria
+    tags:
+    - eso
+    - curriculo
+    - lomloe
+    - extremadura
+    path: autonómica/extremadura/03_ordenacion_curricular_y_ensenanzas/D155_2026_modificacion_ordenacion_curriculo_educacion_secundaria_obligatoria.md
+  norm-ext-d-156-2026:
+    id: norm-ext-d-156-2026
+    codigo_sintetizado: D156_2026 Modificacion Curriculo Ensenanzas Elementales y
+      Profesionales Danza Extremadura
+    titulo: DECRETO 156/2026, de 28 de julio, por el que se modifica el Decreto 140/2012,
+      de 13 de julio, por el que se establece el currículo de las enseñanzas elementales
+      y profesionales de danza en la Comunidad Autónoma de Extremadura, para incorporar
+      la especialidad de danza española.
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2026-08-03'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Enseñanzas artísticas
+    tags:
+    - ensenanzas-artisticas
+    - danza
+    - curriculo
+    - extremadura
+    path: autonómica/extremadura/03_ordenacion_curricular_y_ensenanzas/D156_2026_modificacion_curriculo_ensenanzas_elementales_profesionales_danza.md
   norm-ext-d98-2022:
     id: norm-ext-d98-2022
     codigo_sintetizado: D98_2022
@@ -15928,6 +17751,116 @@ normas:
     - bachillerato
     - lomloe
     path: autonómica/extremadura/03_ordenacion_curricular_y_ensenanzas/O9_12_2022_regulacion_evaluacion_infantil_primaria_eso_bachillerato.md
+  norm-ext-r-2026-11-12-pruebas-bachiller:
+    id: norm-ext-r-2026-11-12-pruebas-bachiller
+    codigo_sintetizado: R12_11_2026 Pruebas Titulo Bachiller Mayores Veinte Anos Extremadura
+    titulo: RESOLUCIÓN de 12 de noviembre de 2026, de la Dirección General de Formación
+      Profesional, por la que se convocan las pruebas para la obtención del título
+      de Bachiller para personas mayores de veinte años en la Comunidad Autónoma de
+      Extremadura, para el curso 2026/2027.
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-23'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Educación de personas adultas
+    tags:
+    - pruebas-libres
+    - bachillerato
+    - personas-adultas
+    - extremadura
+    path: autonómica/extremadura/03_ordenacion_curricular_y_ensenanzas/R12_11_2026_pruebas_obtencion_titulo_bachiller_mayores_veinte.md
+  norm-ext-r-2026-11-19-pruebas-tecnico-fp:
+    id: norm-ext-r-2026-11-19-pruebas-tecnico-fp
+    codigo_sintetizado: R19_11_2026 Pruebas Obtencion Directa Titulo Tecnico FP Extremadura
+    titulo: RESOLUCIÓN de 19 de noviembre de 2026, de la Dirección General de Formación
+      Profesional, por la que se convocan pruebas para la obtención directa del título
+      de Técnico de Formación Profesional del sistema educativo en la Comunidad Autónoma
+      de Extremadura, para el curso 2026/2027.
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-27'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional
+    tags:
+    - formacion-profesional
+    - pruebas-libres
+    - titulos-fp
+    - extremadura
+    path: autonómica/extremadura/03_ordenacion_curricular_y_ensenanzas/R19_11_2026_pruebas_obtencion_directa_titulo_tecnico_fp.md
+  norm-ext-i-3-2026-fp-presencial:
+    id: norm-ext-i-3-2026-fp-presencial
+    codigo_sintetizado: R23_07_2026 Instruccion 3/2026 Formacion Profesional Presencial
+      2026-2027 Extremadura
+    titulo: Instrucción 3/2026, de 23 de julio, de la Dirección General de Formación
+      Profesional, por la que se dictan normas para su aplicación en los centros docentes
+      que imparten formación profesional en el sistema educativo en régimen presencial
+      durante el curso académico 2026-2027.
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-07-23'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional
+    tags:
+    - formacion-profesional
+    - instrucciones
+    - 2026-2027
+    - extremadura
+    path: autonómica/extremadura/03_ordenacion_curricular_y_ensenanzas/R23_7_2026_instruccion_normas_formacion_profesional_presencial_2026_2027.md
+  norm-ext-i-5-2026-espa-adultos:
+    id: norm-ext-i-5-2026-espa-adultos
+    codigo_sintetizado: R27_07_2026 Instruccion 5/2026 Programas No Formales ESPA
+      Personas Adultas 2026-2027 Extremadura
+    titulo: Instrucción n.º 5/2026, de 27 de julio, de la Dirección General de Formación
+      Profesional, sobre programas no formales, educación secundaria para personas
+      adultas, actuaciones en el aprendizaje a lo largo de la vida y otros programas
+      para personas adultas en el curso 2026/2027.
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-07-27'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Educación de personas adultas
+    tags:
+    - personas-adultas
+    - espa
+    - programas-no-formales
+    - 2026-2027
+    - extremadura
+    path: autonómica/extremadura/03_ordenacion_curricular_y_ensenanzas/R27_7_2026_instruccion_programas_no_formales_espa_personas_adultas_2026_2027.md
+  norm-ext-r-2026-08-03-competencias-basicas:
+    id: norm-ext-r-2026-08-03-competencias-basicas
+    codigo_sintetizado: R03_08_2026 Evaluacion y Acreditacion Competencias Basicas
+      Experiencia Laboral Extremadura
+    titulo: RESOLUCIÓN de 3 de agosto de 2026, de la Dirección General de Formación
+      Profesional, por la que se regula y convoca el procedimiento de evaluación y
+      acreditación de las competencias básicas adquiridas por experiencia laboral,
+      por vías no formales de formación y aprendizaje informal en la Comunidad Autónoma
+      de Extremadura, para el curso académico 2026/2027.
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-08-11'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional
+    tags:
+    - competencias-basicas
+    - acreditacion
+    - formacion-profesional
+    - extremadura
+    path: autonómica/extremadura/03_ordenacion_curricular_y_ensenanzas/R3_8_2026_evaluacion_acreditacion_competencias_basicas_fp.md
   norm-ext-d61-2023:
     id: norm-ext-d61-2023
     codigo_sintetizado: D61/2023
@@ -15994,6 +17927,25 @@ normas:
     - educacion primaria
     - organizacion
     path: autonómica/extremadura/04_organizacion_escolar_y_funcionamiento/O17_6_2011_regulacion_horarios_centros_jornada_escolar.md
+  norm-ext-o-2026-11-04-red-bibliotecas:
+    id: norm-ext-o-2026-11-04-red-bibliotecas
+    codigo_sintetizado: O04_11_2026 Adscripcion Red Bibliotecas Escolares Extremadura
+    titulo: ORDEN de 4 de noviembre de 2026 por la que se convoca procedimiento para
+      la adscripción de centros educativos públicos de niveles previos a la universidad
+      a la Red de Bibliotecas Escolares de Extremadura.
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-11-12'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Bibliotecas escolares
+    tags:
+    - bibliotecas-escolares
+    - plan-lectura
+    - extremadura
+    path: autonómica/extremadura/04_organizacion_escolar_y_funcionamiento/O4_11_2026_adscripcion_centros_red_bibliotecas_escolares_extremadura.md
   norm-ext-r10-6-2025:
     id: norm-ext-r10-6-2025
     codigo_sintetizado: R10_06_2025 Calendario escolar e instrucciones de organizacion
@@ -16040,6 +17992,27 @@ normas:
     - vacaciones escolares
     - Extremadura
     path: autonómica/extremadura/04_organizacion_escolar_y_funcionamiento/R15_6_2026_calendario_escolar_instrucciones_extremadura.md
+  norm-ext-r-2026-07-16-plan-director-inspeccion:
+    id: norm-ext-r-2026-07-16-plan-director-inspeccion
+    codigo_sintetizado: R16_07_2026 Plan Director Actuacion Inspeccion Educacion 2026-2029
+      Extremadura
+    titulo: RESOLUCIÓN de 16 de julio de 2026, de la Secretaría General de Educación,
+      por la que se aprueba el Plan Director de Actuación de la Inspección de Educación
+      de Extremadura para el trienio 2026-2029.
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-07-24'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Inspección educativa
+    tags:
+    - inspeccion-educativa
+    - plan-director
+    - 2026-2029
+    - extremadura
+    path: autonómica/extremadura/04_organizacion_escolar_y_funcionamiento/R16_7_2026_plan_director_actuacion_inspeccion_educacion_2026_2029.md
   norm-ext-r18-10-2024:
     id: norm-ext-r18-10-2024
     codigo_sintetizado: R18_10_2024 Plan General de Actuacion de la Inspeccion de
@@ -16051,7 +18024,7 @@ normas:
     ambito: Autonómico
     tipo_disposicion: Resolución
     fecha_publicacion: '2024-10-29'
-    estado: Vigente
+    estado: Derogada
     redaccion: original
     categoria_canonica: 04_organizacion_escolar_y_funcionamiento
     subcategoria: inspeccion_educativa
@@ -16062,6 +18035,93 @@ normas:
     - evaluacion educativa
     - Extremadura
     path: autonómica/extremadura/04_organizacion_escolar_y_funcionamiento/R18_10_2024_plan_general_actuacion_inspeccion_educacion_extremadura.md
+  norm-ext-i-24-2026-mod-inicio-curso:
+    id: norm-ext-i-24-2026-mod-inicio-curso
+    codigo_sintetizado: R23_10_2026 Instruccion 24/2026 Modificacion Instruccion 15/2026
+      Inicio Curso Extremadura
+    titulo: Instrucción n.º 24/2026, de 23 de octubre, de la Secretaría General de
+      Educación, por la que se modifica la Instrucción n.º 15/2026, de 24 de junio,
+      de la Secretaría General de Educación, por la que se unifican las actuaciones
+      correspondientes al inicio y desarrollo del curso escolar 2026/2027 en los centros
+      docentes no universitarios sostenidos con fondos públicos de la Comunidad Autónoma
+      de Extremadura.
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-23'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Organización y funcionamiento de centros
+    tags:
+    - inicio-de-curso
+    - horarios
+    - instrucciones
+    - 2026-2027
+    - extremadura
+    path: autonómica/extremadura/04_organizacion_escolar_y_funcionamiento/R23_10_2026_instruccion_modificacion_inicio_curso_2026_2027.md
+  norm-ext-i-15-2026-inicio-curso:
+    id: norm-ext-i-15-2026-inicio-curso
+    codigo_sintetizado: R24_06_2026 Instruccion 15/2026 Inicio y Desarrollo Curso
+      2026-2027 Extremadura
+    titulo: Instrucción n.º 15/2026, de 24 de junio, de la Secretaría General de Educación,
+      por la que se unifican las actuaciones correspondientes al inicio y desarrollo
+      del curso escolar 2026/2027 en los centros docentes no universitarios sostenidos
+      con fondos públicos de la Comunidad Autónoma de Extremadura.
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-06-24'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Organización y funcionamiento de centros
+    tags:
+    - inicio-de-curso
+    - instrucciones
+    - 2026-2027
+    - organizacion-centros
+    - extremadura
+    path: autonómica/extremadura/04_organizacion_escolar_y_funcionamiento/R24_6_2026_instruccion_inicio_desarrollo_curso_2026_2027.md
+  norm-ext-i-18-2026-plan-anual-inspeccion:
+    id: norm-ext-i-18-2026-plan-anual-inspeccion
+    codigo_sintetizado: R24_07_2026 Instruccion 18/2026 Plan General Anual Inspeccion
+      Educacion 2026-2027 Extremadura
+    titulo: Instrucción n.º 18/2026, de 24 de julio, de la Secretaría General de Educación,
+      por la que se aprueba el Plan General Anual de la Inspección de Educación en
+      Extremadura para el curso 2026/2027.
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-07-24'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Inspección educativa
+    tags:
+    - inspeccion-educativa
+    - plan-general-anual
+    - 2026-2027
+    - extremadura
+    path: autonómica/extremadura/04_organizacion_escolar_y_funcionamiento/R24_7_2026_instruccion_plan_general_anual_inspeccion_educacion_2026_2027.md
+  norm-ext-r-2026-11-06-clasificacion-centros:
+    id: norm-ext-r-2026-11-06-clasificacion-centros
+    codigo_sintetizado: R06_11_2026 Clasificacion Centros Educativos 2026-2027 Extremadura
+    titulo: RESOLUCIÓN de 6 de noviembre de 2026, de la Secretaría General de Educación,
+      referida a la clasificación de los centros educativos para el curso 2026/2027.
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-17'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Organización y funcionamiento de centros
+    tags:
+    - clasificacion-centros
+    - 2026-2027
+    - extremadura
+    path: autonómica/extremadura/04_organizacion_escolar_y_funcionamiento/R6_11_2026_clasificacion_centros_educativos_curso_2026_2027.md
   norm-ext-d-128-2021:
     id: norm-ext-d-128-2021
     codigo_sintetizado: D128_2021 Admision del Alumnado
@@ -16083,6 +18143,32 @@ normas:
     - centros sostenidos con fondos publicos
     - extremadura
     path: autonómica/extremadura/05_alumnado_y_servicios_escolares/D128_2021_admision_alumnado_centros_docentes_sostenidos_fondos_publicos.md
+  norm-ext-o-2026-03-23-admision-eoi:
+    id: norm-ext-o-2026-03-23-admision-eoi
+    codigo_sintetizado: O23_03_2026 Modificacion Admision Escuelas Oficiales Idiomas
+      Extremadura
+    titulo: ORDEN de 23 de marzo de 2026 por la que se modifica la Orden de 8 de mayo
+      de 2025 por la que se regula el proceso de admisión y matriculación para cursar
+      las enseñanzas de idiomas de régimen especial, en modalidad presencial, en las
+      Escuelas Oficiales de Idiomas del ámbito de la Comunidad Autónoma de Extremadura
+      (2026050034) El Estatuto de Autonomía de Extremadura, en su redacción otorgada
+      por la Ley Orgánica 1/2011, de 28 de enero, atribuye a la Comunidad Autónoma
+      la competencia para el desarrollo normativo y la ejecución en materia educativa,
+      en toda su extensión, niveles, grados, moda ­ lidades y especialidades.
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-04-01'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: Admisión del alumnado
+    tags:
+    - admision
+    - eoi
+    - idiomas
+    - extremadura
+    path: autonómica/extremadura/05_alumnado_y_servicios_escolares/O23_3_2026_modificacion_admision_matriculacion_escuelas_oficiales_idiomas.md
   norm-ext-o-3-1-2022:
     id: norm-ext-o-3-1-2022
     codigo_sintetizado: O03_01_2022 Admision Alumnado Centros Docentes
@@ -16106,6 +18192,29 @@ normas:
     - baremo
     - lomloe
     path: autonómica/extremadura/05_alumnado_y_servicios_escolares/O3_1_2022_regulacion_procedimiento_admision_alumnado_centros_docentes.md
+  norm-ext-r-2026-11-20-admision-2027-2028:
+    id: norm-ext-r-2026-11-20-admision-2027-2028
+    codigo_sintetizado: R20_11_2026 Admision Alumnado Infantil Primaria ESO Bachillerato
+      2027-2028 Extremadura
+    titulo: RESOLUCIÓN de 20 de noviembre de 2026, de la Secretaría General de Educación,
+      por la que se convoca el procedimiento para la admisión del alumnado de Educación
+      Infantil, Educación Primaria, Educación Secundaria Obligatoria y Bachillerato
+      en centros docentes sostenidos con fondos públicos en la Comunidad Autónoma
+      de Extremadura para el curso escolar 2027/2028.
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-27'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: Admisión del alumnado
+    tags:
+    - admision
+    - escolarizacion
+    - 2027-2028
+    - extremadura
+    path: autonómica/extremadura/05_alumnado_y_servicios_escolares/R20_11_2026_admision_alumnado_infantil_primaria_eso_bachillerato_2027_2028.md
   norm-ext-d-228-2014:
     id: norm-ext-d-228-2014
     codigo_sintetizado: D228_2014 Respuesta Educativa Diversidad
@@ -16159,7 +18268,7 @@ normas:
     ambito: Autonómico
     tipo_disposicion: Resolución
     fecha_publicacion: '2025-09-05'
-    estado: Vigente
+    estado: Derogada
     redaccion: original
     categoria_canonica: 07_convivencia_bienestar_y_protocolos
     subcategoria: bienestar_proteccion_infantil
@@ -16171,6 +18280,211 @@ normas:
     - protocolos
     - Extremadura
     path: autonómica/extremadura/07_convivencia_bienestar_y_protocolos/R1_9_2025_instrucciones_coordinacion_bienestar_proteccion_alumnado_extremadura.md
+  norm-ext-i-6-2026-dispositivos-digitales:
+    id: norm-ext-i-6-2026-dispositivos-digitales
+    codigo_sintetizado: R20_08_2026 Instruccion 6/2026 Uso Telefonos Moviles y Dispositivos
+      Digitales Extremadura
+    titulo: Instrucción n.º 6/2026, de 20 de agosto, de la Dirección General de Innovación
+      e Inclusión Educativa, por la que se establecen criterios comunes de actuación
+      y directrices sobre el uso de teléfonos móviles y otros dispositivos digitales
+      personales y la promoción del bienestar digital en los centros educativos sostenidos
+      con fondos públicos de Extremadura.
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-08-20'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: Bienestar digital y convivencia
+    tags:
+    - dispositivos-moviles
+    - bienestar-digital
+    - convivencia
+    - extremadura
+    path: autonómica/extremadura/07_convivencia_bienestar_y_protocolos/R20_8_2026_instruccion_uso_telefonos_moviles_dispositivos_digitales_bienestar.md
+  norm-ext-i-11-2026-ubep:
+    id: norm-ext-i-11-2026-ubep
+    codigo_sintetizado: R28_09_2026 Instruccion 11/2026 Organizacion Funcionamiento
+      UBEP Extremadura
+    titulo: Instrucción 11/2026, de 28 de septiembre, de la Dirección General de Innovación
+      e Inclusión Educativa, por la que se regula la organización y el funcionamiento
+      de la Unidad de Bienestar Emocional y Protección (UBEP) en la Comunidad Autónoma
+      de Extremadura.
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-28'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: Bienestar y salud emocional
+    tags:
+    - ubep
+    - bienestar-emocional
+    - proteccion-menor
+    - extremadura
+    path: autonómica/extremadura/07_convivencia_bienestar_y_protocolos/R28_9_2026_instruccion_organizacion_funcionamiento_ubep_bienestar_emocional.md
+  norm-ext-i-1-2026-bienestar-emocional:
+    id: norm-ext-i-1-2026-bienestar-emocional
+    codigo_sintetizado: R30_06_2026 Instruccion 1/2026 Programa Bienestar Emocional
+      y Proteccion 2026-2027 Extremadura
+    titulo: Instrucción 1/2026, de 30 de junio, de la Dirección General de Innovación
+      e Inclusión Educativa, por la que se regula el desarrollo del Programa de Bienestar
+      Emocional y Protección en el ámbito educativo para el curso 2026/2027 dirigido
+      a los centros sostenidos con fondos públicos de la Comunidad Autónoma de Extremadura.
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-06-30'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: Bienestar y salud emocional
+    tags:
+    - bienestar-emocional
+    - proteccion-menor
+    - lopivi
+    - 2026-2027
+    - extremadura
+    path: autonómica/extremadura/07_convivencia_bienestar_y_protocolos/R30_6_2026_instruccion_programa_bienestar_emocional_proteccion_2026_2027.md
+  norm-ext-i-8-2026-ayuda-entre-iguales:
+    id: norm-ext-i-8-2026-ayuda-entre-iguales
+    codigo_sintetizado: R09_06_2026 Instruccion 8/2026 Programa Convivencia Ayuda
+      entre Iguales Extremadura
+    titulo: Instrucción 8/2026, de 9 de junio, de la Secretaría General de Educación,
+      por la que se convoca la selección de centros docentes sostenidos con fondos
+      públicos para el desarrollo del programa de convivencia escolar «Ayuda entre
+      Iguales. Alumnado acompañante. Espacios escolares para la convivencia».
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-06-09'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: Convivencia escolar
+    tags:
+    - convivencia-escolar
+    - ayuda-entre-iguales
+    - alumnado-acompanante
+    - extremadura
+    path: autonómica/extremadura/07_convivencia_bienestar_y_protocolos/R9_6_2026_instruccion_programa_convivencia_ayuda_entre_iguales.md
+  norm-ext-d-171-2026:
+    id: norm-ext-d-171-2026
+    codigo_sintetizado: D171_2026 Bases Reguladoras Ayudas Formacion del Profesorado
+      Extremadura
+    titulo: DECRETO 171/2026, de 6 de octubre, por el que se establecen las bases
+      reguladoras de las ayudas para la participación en actividades de formación
+      del profesorado, y se aprueba la convocatoria para el año 2026.
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2026-10-27'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Formación permanente del profesorado
+    tags:
+    - formacion-profesorado
+    - ayudas-formacion
+    - bases-reguladoras
+    - extremadura
+    path: autonómica/extremadura/08_personal_docente/D171_2026_bases_reguladoras_ayudas_actividades_formacion_profesorado.md
+  norm-ext-r-2026-10-22-traslados-inspectores:
+    id: norm-ext-r-2026-10-22-traslados-inspectores
+    codigo_sintetizado: R22_10_2026 Concurso Traslados Cuerpos Inspectores Educacion
+      Extremadura
+    titulo: RESOLUCIÓN de 22 de octubre de 2026, de la Dirección General de Personal
+      Docente, por la que se convoca concurso de traslados de personal funcionario
+      docente de los Cuerpos de Inspectores al servicio de la Administración Educativa
+      e Inspectores de Educación.
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-30'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Provisión de puestos y traslados
+    tags:
+    - concurso-traslados
+    - inspectores-educacion
+    - 2026-2027
+    - extremadura
+    path: autonómica/extremadura/08_personal_docente/R22_10_2026_concurso_traslados_cuerpos_inspectores_educacion.md
+  norm-ext-r-2026-10-22-traslados-docentes:
+    id: norm-ext-r-2026-10-22-traslados-docentes
+    codigo_sintetizado: R22_10_2026 Concurso Traslados Personal Funcionario Docente
+      Extremadura
+    titulo: RESOLUCIÓN de 22 de octubre de 2026, de la Dirección General de Personal
+      Docente, por la que se convoca concurso de traslados de personal funcionario
+      docente de los Cuerpos de Catedráticos y Profesores de Enseñanza Secundaria,
+      Profesores Técnicos de Formación Profesional del Cuerpo a extinguir, Profesores
+      Especialistas de Sectores Singulares de la Formación Profesional, Catedráticos
+      y Profesores de Escuelas Oficiales de Idiomas, Catedráticos y Profesores de
+      Música y Artes Escénicas, Catedráticos y Profesores de Artes Plásticas y Diseño,
+      Maestros de Taller de Artes Plásticas y Diseño y de Maestros.
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-30'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Provisión de puestos y traslados
+    tags:
+    - concurso-traslados
+    - profesorado
+    - 2026-2027
+    - extremadura
+    path: autonómica/extremadura/08_personal_docente/R22_10_2026_concurso_traslados_personal_funcionario_docente.md
+  norm-ext-r-2026-04-24-licencias-estudios:
+    id: norm-ext-r-2026-04-24-licencias-estudios
+    codigo_sintetizado: R24_04_2026 Procedimiento Licencias por Estudios Personal
+      Docente e Inspectores Extremadura
+    titulo: RESOLUCIÓN de 24 de abril de 2026, de la Dirección General de Personal
+      Docente, por la que se establece el procedimiento para la concesión de licencias
+      por estudios destinadas al personal funcionario de carrera de los Cuerpos Docentes
+      no universitarios, del Cuerpo de Inspectores al servicio de la administración
+      educativa y del Cuerpo de Inspectores de Educación dependientes de la Consejería
+      de Educación, Ciencia y Formación Profesional, para el curso 2026/2027.
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-05-04'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Permisos y licencias por estudios
+    tags:
+    - licencias-estudios
+    - profesorado
+    - inspectores
+    - extremadura
+    path: autonómica/extremadura/08_personal_docente/R24_4_2026_procedimiento_licencias_estudios_personal_docente_inspectores.md
+  norm-ext-i-28-2026-plantilla-organica:
+    id: norm-ext-i-28-2026-plantilla-organica
+    codigo_sintetizado: R27_11_2026 Instruccion 28/2026 Plantilla Organica Profesorado
+      2027-2028 Extremadura
+    titulo: Instrucción n.º 28/2026, de 27 de noviembre, de la Secretaría General
+      de Educación, por la que se establece el procedimiento para la definición de
+      la plantilla orgánica de profesorado en centros educativos dependientes de la
+      Consejería de Educación y Formación Profesional para el curso escolar 2027/2028.
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-27'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Plantillas orgánicas docentes
+    tags:
+    - plantilla-organica
+    - profesorado
+    - 2027-2028
+    - extremadura
+    path: autonómica/extremadura/08_personal_docente/R27_11_2026_instruccion_definicion_plantilla_organica_profesorado_2027_2028.md
   norm-ext-r29-8-2025:
     id: norm-ext-r29-8-2025
     codigo_sintetizado: R29_08_2025 Regulacion fase de practicas cuerpos docentes
@@ -16195,6 +18509,27 @@ normas:
     - evaluacion
     - Extremadura
     path: autonómica/extremadura/08_personal_docente/R29_8_2025_regulacion_fase_practicas_cuerpos_docentes_extremadura.md
+  norm-ext-r-2026-11-05-competencia-digital:
+    id: norm-ext-r-2026-11-05-competencia-digital
+    codigo_sintetizado: R05_11_2026 Acreditacion Oficio Competencia Digital Docente
+      A1-B2 Extremadura
+    titulo: RESOLUCIÓN de 5 de noviembre de 2026, de la Dirección General de Innovación
+      e Inclusión Educativa, por la que se inicia el procedimiento de oficio para
+      la acreditación de los niveles A1, A2, B1y B2 de competencia digital docente
+      mediante comprobación de información administrativa.
+    jurisdiccion: Extremadura
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-10'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Competencia digital docente
+    tags:
+    - competencia-digital-docente
+    - acreditacion
+    - extremadura
+    path: autonómica/extremadura/08_personal_docente/R5_11_2026_acreditacion_oficio_competencia_digital_docente_a1_b2.md
   norm-gal-d-138-2024:
     id: norm-gal-d-138-2024
     codigo_sintetizado: D138_2024 Estrutura Organica Conselleria Educacion
@@ -16277,6 +18612,28 @@ normas:
     - organos_colegiados
     - comunidad_educativa
     path: autonómica/galicia/02_gestion_y_administracion_centros/L3_1986_consejos_escolares_galicia.md
+  norm-gal-r-2026-08-27-consejos-escolares:
+    id: norm-gal-r-2026-08-27-consejos-escolares
+    codigo_sintetizado: R27_08_2026 Calendario Elecciones Consejos Escolares 2026
+      Galicia
+    titulo: RESOLUCIÓN de 27 de agosto de 2026, de la Dirección General de Ordenación
+      e Innovación Educativa, por la que se establece el calendario para realizar
+      elecciones de miembros de los consejos escolares de centros docentes sostenidos
+      con fondos públicos.
+    jurisdiccion: Galicia
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-04'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Consejos escolares y participación
+    tags:
+    - consejos-escolares
+    - elecciones
+    - participacion
+    - galicia
+    path: autonómica/galicia/02_gestion_y_administracion_centros/R27_8_2026_calendario_elecciones_consejos_escolares_2026.md
   norm-gal-d150-2022:
     id: norm-gal-d150-2022
     codigo_sintetizado: D150_2022
@@ -16354,6 +18711,46 @@ normas:
     - LOMLOE
     - Bachillerato
     path: autonómica/galicia/03_ordenacion_curricular_y_ensenanzas/D157_2022_ordenacion_curriculo_bachillerato.md
+  norm-gal-d-20-2026:
+    id: norm-gal-d-20-2026
+    codigo_sintetizado: D20_2026 Ordenacion General Formacion Profesional Galicia
+    titulo: DECRETO 20/2026, de 9 de marzo, por el que se establece la ordenación
+      general de la formación profesional del sistema educativo de Galicia.
+    jurisdiccion: Galicia
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2026-03-25'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional
+    tags:
+    - formacion-profesional
+    - ordenacion-general
+    - fp-dual
+    - galicia
+    path: autonómica/galicia/03_ordenacion_curricular_y_ensenanzas/D20_2026_ordenacion_general_formacion_profesional_galicia.md
+  norm-gal-o-2026-02-24-pruebas-acceso-fp:
+    id: norm-gal-o-2026-02-24-pruebas-acceso-fp
+    codigo_sintetizado: O24_02_2026 Pruebas Acceso Ciclos Formativos Grado Medio y
+      Superior FP Galicia
+    titulo: ORDEN de 24 de febrero de 2026 por la que se regulan las pruebas de acceso
+      a ciclos formativos de grado medio y de grado superior de formación profesional
+      del sistema educativo, y se convocan para el año 2026 (códigos de procedimiento
+      ED312C y ED312D).
+    jurisdiccion: Galicia
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-03-06'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional
+    tags:
+    - formacion-profesional
+    - pruebas-acceso
+    - galicia
+    path: autonómica/galicia/03_ordenacion_curricular_y_ensenanzas/O24_2_2026_pruebas_acceso_ciclos_formativos_grado_medio_superior_fp.md
   norm-gal-o-26-5-2023-bac:
     id: norm-gal-o-26-5-2023-bac
     codigo_sintetizado: O26_05_2023 Desenvolvemento Curriculo Avaliacion Bacharelato
@@ -16425,6 +18822,93 @@ normas:
     - titulacion
     - lomloe
     path: autonómica/galicia/03_ordenacion_curricular_y_ensenanzas/O26_5_2023_desenvolvemento_curriculo_regulacion_avaliacion_secundaria_obrigatoria.md
+  norm-gal-o-2026-11-06-pau-universidad:
+    id: norm-gal-o-2026-11-06-pau-universidad
+    codigo_sintetizado: O06_11_2026 Requisitos Acceso Universidad PAU y Admision SUG
+      Galicia
+    titulo: ORDEN de 6 de noviembre de 2026 por la que se regulan los requisitos de
+      acceso a las enseñanzas universitarias oficiales de grado, la prueba de acceso
+      a la universidad y los procedimientos de admisión al Sistema universitario de
+      Galicia.
+    jurisdiccion: Galicia
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-11-17'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Bachillerato y acceso a la universidad
+    tags:
+    - pau
+    - bachillerato
+    - acceso-universidad
+    - galicia
+    path: autonómica/galicia/03_ordenacion_curricular_y_ensenanzas/O6_11_2026_requisitos_acceso_universidad_pau_admision_sug.md
+  norm-gal-r-2026-05-26-bachibac:
+    id: norm-gal-r-2026-05-26-bachibac
+    codigo_sintetizado: R26_05_2026 Programa Doble Titulacion Bachibac 2026-2027 Galicia
+    titulo: RESOLUCIÓN de 26 de mayo de 2026, de la Dirección General de Ordenación
+      e Innovación Educativa, por la que se regula la incorporación e impartición
+      del programa de doble titulación de bachiller y baccalauréat (Bachibac) en centros
+      educativos sostenidos con fondos públicos de la Comunidad Autónoma de Galicia
+      para el curso escolar 2026/27.
+    jurisdiccion: Galicia
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-06-08'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Bachillerato
+    tags:
+    - bachibac
+    - bachillerato
+    - bilinguismo
+    - galicia
+    path: autonómica/galicia/03_ordenacion_curricular_y_ensenanzas/R26_5_2026_programa_doble_titulacion_bachibac_2026_2027.md
+  norm-gal-r-2026-06-03-epa-adultos:
+    id: norm-gal-r-2026-06-03-epa-adultos
+    codigo_sintetizado: R03_06_2026 Instrucciones Educacion Personas Adultas 2026-2027
+      Galicia
+    titulo: RESOLUCIÓN de 3 de junio de 2026, de la Dirección General de Formación
+      Profesional, por la que se dictan instrucciones para el desarrollo de las enseñanzas
+      básicas de educación para personas adultas, bachillerato para personas adultas
+      y enseñanzas no regladas en el curso académico 2026/27.
+    jurisdiccion: Galicia
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-06-17'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Educación de personas adultas
+    tags:
+    - personas-adultas
+    - bachillerato-adultos
+    - 2026-2027
+    - galicia
+    path: autonómica/galicia/03_ordenacion_curricular_y_ensenanzas/R3_6_2026_instrucciones_educacion_personas_adultas_bachillerato_2026_2027.md
+  norm-gal-r-2026-07-03-instrucciones-fp:
+    id: norm-gal-r-2026-07-03-instrucciones-fp
+    codigo_sintetizado: R03_07_2026 Instrucciones Desarrollo Formacion Profesional
+      2026-2027 Galicia
+    titulo: RESOLUCIÓN de 3 de julio de 2026, de la Dirección General de Formación
+      Profesional, por la que se dictan instrucciones para el desarrollo de las enseñanzas
+      de formación profesional del sistema educativo en el curso 2026/27.
+    jurisdiccion: Galicia
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-07-13'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional
+    tags:
+    - formacion-profesional
+    - instrucciones
+    - 2026-2027
+    - galicia
+    path: autonómica/galicia/03_ordenacion_curricular_y_ensenanzas/R3_7_2026_instrucciones_desarrollo_formacion_profesional_2026_2027.md
   norm-gal-d99-2004:
     id: norm-gal-d99-2004
     codigo_sintetizado: D99/2004
@@ -16466,6 +18950,29 @@ normas:
     - actividades lectivas
     - evaluaciones
     path: autonómica/galicia/04_organizacion_escolar_y_funcionamiento/O4_6_2026_calendario_escolar_curso_2026_2027_galicia.md
+  norm-gal-r-2026-06-11-instrucciones-ensenanzas:
+    id: norm-gal-r-2026-06-11-instrucciones-ensenanzas
+    codigo_sintetizado: R11_06_2026 Instrucciones Desarrollo Infantil Primaria ESO
+      y Bachillerato 2026-2027 Galicia
+    titulo: RESOLUCIÓN de 11 de junio de 2026, de la Dirección General de Ordenación
+      e Innovación Educativa, por la que se dictan instrucciones para el desarrollo
+      de las enseñanzas de educación infantil, educación primaria, educación secundaria
+      obligatoria y bachillerato en el régimen ordinario en el curso académico 2026/27.
+    jurisdiccion: Galicia
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-06-23'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Organización y funcionamiento de centros
+    tags:
+    - inicio-de-curso
+    - instrucciones
+    - 2026-2027
+    - nofc
+    - galicia
+    path: autonómica/galicia/04_organizacion_escolar_y_funcionamiento/R11_6_2026_instrucciones_desarrollo_infantil_primaria_eso_bachillerato_2026_2027.md
   norm-gal-r16-1-2026:
     id: norm-gal-r16-1-2026
     codigo_sintetizado: R16_01_2026 Plan xeral da Inspeccion Educativa de Galicia
@@ -16499,7 +19006,7 @@ normas:
     ambito: Autonómico
     tipo_disposicion: Resolución
     fecha_publicacion: '2025-09-08'
-    estado: Vigente
+    estado: Derogada
     redaccion: original
     categoria_canonica: 04_organizacion_escolar_y_funcionamiento
     subcategoria: organizacion_centros
@@ -16511,6 +19018,29 @@ normas:
     - horarios
     - Galicia
     path: autonómica/galicia/04_organizacion_escolar_y_funcionamiento/R1_9_2025_instrucciones_organizacion_funcionamiento_centros_galicia.md
+  norm-gal-r-2026-09-01-bibliotecas-escolares:
+    id: norm-gal-r-2026-09-01-bibliotecas-escolares
+    codigo_sintetizado: R01_09_2026 Instrucciones Bibliotecas Escolares 2026-2027
+      Galicia
+    titulo: Resolución do 1 de setembro de 2026, da Dirección Xeral de Ordenación
+      e Innovación Educativa, pola que se ditan instrucións para o desenvolvemento
+      da organización e o funcionamento das bibliotecas escolares nos centros docentes
+      sostidos con fondos públicos da Consellería de Educación, Ciencia, Universidades
+      e Formación Profesional para o curso académico 2026/27.
+    jurisdiccion: Galicia
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-01'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Bibliotecas escolares
+    tags:
+    - bibliotecas-escolares
+    - plan-lectura
+    - 2026-2027
+    - galicia
+    path: autonómica/galicia/04_organizacion_escolar_y_funcionamiento/R1_9_2026_instrucciones_organizacion_funcionamiento_bibliotecas_escolares_2026_2027.md
   norm-gal-d-13-2022:
     id: norm-gal-d-13-2022
     codigo_sintetizado: D13_2022 Admision de Alumnado
@@ -16557,6 +19087,29 @@ normas:
     - baremo
     - lomloe
     path: autonómica/galicia/05_alumnado_y_servicios_escolares/O21_10_2022_procedemento_admision_alumnado_centros_docentes.md
+  norm-gal-r-2026-05-21-eoi:
+    id: norm-gal-r-2026-05-21-eoi
+    codigo_sintetizado: R21_05_2026 Instrucciones Admision Matricula EOI 2026-2027
+      Galicia
+    titulo: RESOLUCIÓN de 21 de mayo de 2026, de la Dirección General de Formación
+      Profesional, por la que se dictan instrucciones para la preinscripción, admisión,
+      matrícula y organización académica en las escuelas oficiales de idiomas de Galicia
+      en el curso 2026/27.
+    jurisdiccion: Galicia
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-05-29'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: Admisión del alumnado
+    tags:
+    - eoi
+    - idiomas
+    - admision
+    - 2026-2027
+    - galicia
+    path: autonómica/galicia/05_alumnado_y_servicios_escolares/R21_5_2026_instrucciones_admision_matricula_organizacion_eoi_2026_2027.md
   norm-gal-d-229-2011:
     id: norm-gal-d-229-2011
     codigo_sintetizado: D229_2011 Atencion a la Diversidad
@@ -16579,6 +19132,29 @@ normas:
     - orientacion educativa
     - galicia
     path: autonómica/galicia/06_atencion_diversidad_y_orientacion/D229_2011_atencion_diversidad_alumnado_centros_docentes.md
+  norm-gal-o-2026-11-17-traslados-orientacion:
+    id: norm-gal-o-2026-11-17-traslados-orientacion
+    codigo_sintetizado: O17_11_2026 Concurso Traslados Especifico Jefatura Departamento
+      Orientacion Galicia
+    titulo: ORDEN de 17 de noviembre de 2026 por la que se convoca concurso de traslados
+      específico entre personal funcionario docente del cuerpo de maestros para cubrir
+      plazas de jefatura del Departamento de Orientación en los colegios públicos
+      de educación infantil y primaria, de educación primaria y de educación especial
+      dependientes de esta consellería (código de procedimiento ED013A).
+    jurisdiccion: Galicia
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-11-26'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 06_atencion_diversidad_y_orientacion
+    subcategoria: Orientación educativa
+    tags:
+    - orientacion-educativa
+    - concurso-traslados
+    - maestros
+    - galicia
+    path: autonómica/galicia/06_atencion_diversidad_y_orientacion/O17_11_2026_concurso_traslados_especifico_jefatura_departamento_orientacion.md
   norm-gal-o8-9-2021:
     id: norm-gal-o8-9-2021
     codigo_sintetizado: O8_09_2021 Desarrollo Decreto 229_2011 Atencion a la Diversidad
@@ -16664,6 +19240,172 @@ normas:
     - protocolos
     - Galicia
     path: autonómica/galicia/07_convivencia_bienestar_y_protocolos/R1_9_2025_instrucciones_coordinacion_bienestar_proteccion_alumnado_galicia.md
+  norm-gal-d-6-2026:
+    id: norm-gal-d-6-2026
+    codigo_sintetizado: D6_2026 Oferta Empleo Publico Cuerpos Docentes Galicia
+    titulo: DECRETO 6/2026, de 16 de febrero, por el que se aprueba la oferta de empleo
+      público correspondiente a plazas de personal funcionario de los cuerpos docentes
+      que imparten las enseñanzas reguladas en la Ley orgánica 2/2006, de 3 de mayo,
+      de educación, de la Comunidad Autónoma de Galicia para el año 2026.
+    jurisdiccion: Galicia
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2026-02-18'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Oferta de empleo público
+    tags:
+    - oferta-empleo-publico
+    - cuerpos-docentes
+    - galicia
+    path: autonómica/galicia/08_personal_docente/D6_2026_oferta_empleo_publico_cuerpos_docentes_galicia.md
+  norm-gal-o-2026-11-13-traslados-especifico:
+    id: norm-gal-o-2026-11-13-traslados-especifico
+    codigo_sintetizado: O13_11_2026 Concurso Traslados Especifico Secundaria FP EOI
+      Galicia
+    titulo: ORDEN de 13 de noviembre de 2026 por la que se convoca concurso de traslados
+      específico entre el personal docente funcionario de carrera del cuerpo de catedráticos
+      de enseñanza secundaria, el personal funcionario de carrera y en prácticas del
+      cuerpo de profesores de enseñanza secundaria y el personal funcionario de carrera
+      y en prácticas del cuerpo de maestros, para cubrir plazas en los centros que
+      imparten enseñanzas de educación de personas adultas dependientes de esta consellería
+      (código de procedimiento ED013D).
+    jurisdiccion: Galicia
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-11-26'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Provisión de puestos y traslados
+    tags:
+    - concurso-traslados
+    - secundaria
+    - fp
+    - eoi
+    - galicia
+    path: autonómica/galicia/08_personal_docente/O13_11_2026_concurso_traslados_especifico_secundaria_fp_idiomas.md
+  norm-gal-o-2026-10-14-traslados-general:
+    id: norm-gal-o-2026-10-14-traslados-general
+    codigo_sintetizado: O14_10_2026 Concurso Traslados Cuerpos Docentes Galicia
+    titulo: ORDEN de 14 de octubre de 2026 por la que se convoca concurso de traslados
+      entre personal funcionario docente de los cuerpos de catedráticos y profesores
+      de enseñanza secundaria, escuelas oficiales de idiomas, música y artes escénicas,
+      artes plásticas y diseño, profesores especialistas en sectores singulares de
+      formación profesional, profesores técnicos de formación profesional, a extinguir,
+      maestros de taller de artes plásticas y diseño, maestros, inspectores al servicio
+      de la Administración educativa e inspectores de educación (código de procedimiento
+      ED012A).
+    jurisdiccion: Galicia
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-11-04'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Provisión de puestos y traslados
+    tags:
+    - concurso-traslados
+    - profesorado
+    - 2026-2027
+    - galicia
+    path: autonómica/galicia/08_personal_docente/O14_10_2026_concurso_traslados_cuerpos_docentes_galicia.md
+  norm-gal-o-2026-02-18-oposiciones:
+    id: norm-gal-o-2026-02-18-oposiciones
+    codigo_sintetizado: O18_02_2026 Procedimientos Selectivos Ingreso y Acceso Cuerpos
+      Docentes Galicia
+    titulo: ORDEN de 18 de febrero de 2026 por la que se convocan procedimientos selectivos
+      de acceso al cuerpo de profesores de enseñanza secundaria y de ingreso al cuerpo
+      de profesores de enseñanza secundaria, al cuerpo de profesores especialistas
+      en sectores singulares de la formación profesional y al cuerpo de maestros,
+      y procedimiento de adquisición de nuevas especialidades por el personal funcionario
+      de carrera de los cuerpos de profesores de enseñanza secundaria, profesores
+      especialistas en sectores singulares de la formación profesional y maestros
+      de la Comunidad Autónoma de Galicia (código de procedimiento ED001A).
+    jurisdiccion: Galicia
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-02-23'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Selección e ingreso
+    tags:
+    - oposiciones
+    - ingreso-docente
+    - acceso
+    - galicia
+    path: autonómica/galicia/08_personal_docente/O18_2_2026_procedimientos_selectivos_ingreso_acceso_cuerpos_docentes.md
+  norm-gal-o-2026-11-02-especial-dificultad:
+    id: norm-gal-o-2026-11-02-especial-dificultad
+    codigo_sintetizado: O02_11_2026 Criterios Calificacion Centros y Puestos Especial
+      Dificultad Galicia
+    titulo: ORDEN de 2 de noviembre de 2026 por la que se establecen los criterios
+      para la calificación de los centros, unidades, aulas y puestos docentes de especial
+      dificultad, dependientes de esta consellería, en la Comunidad Autónoma de Galicia.
+    jurisdiccion: Galicia
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-11-04'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Provisión de puestos y traslados
+    tags:
+    - especial-dificultad
+    - puestos-docentes
+    - concurso-traslados
+    - galicia
+    path: autonómica/galicia/08_personal_docente/O2_11_2026_criterios_calificacion_centros_puestos_especial_dificultad.md
+  norm-gal-r-2026-08-17-practicum-pedagogica:
+    id: norm-gal-r-2026-08-17-practicum-pedagogica
+    codigo_sintetizado: R17_08_2026 Acreditacion Centros y Tutores Practicum Formacion
+      Pedagogica FP Galicia
+    titulo: RESOLUCIÓN de 17 de agosto de 2026, de la Dirección General de Centros
+      y Recursos Humanos, por la que se hace pública la convocatoria para acreditar
+      centros y personas coordinadoras y tutoras para el desarrollo del prácticum
+      correspondiente al curso de especialización en formación pedagógica y didáctica
+      del profesorado técnico en formación profesional, en la Comunidad Autónoma de
+      Galicia, para el curso 2026/27.
+    jurisdiccion: Galicia
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-09'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Prácticum y formación docente
+    tags:
+    - practicum
+    - formacion-pedagogica
+    - fp
+    - galicia
+    path: autonómica/galicia/08_personal_docente/R17_8_2026_acreditacion_centros_tutores_practicum_formacion_pedagogica.md
+  norm-gal-r-2026-08-17-practicum-master:
+    id: norm-gal-r-2026-08-17-practicum-master
+    codigo_sintetizado: R17_08_2026 Acreditacion Centros y Tutores Practicum Master
+      Profesorado Galicia
+    titulo: RESOLUCIÓN de 17 de agosto de 2026, de la Dirección General de Centros
+      y Recursos Humanos, por la que se hace pública la convocatoria para acreditar
+      centros y personas coordinadoras y tutoras para el desarrollo del prácticum
+      correspondiente al máster en Profesorado de Educación Secundaria Obligatoria
+      y Bachillerato, Formación Profesional y Enseñanzas de Idiomas, en la Comunidad
+      Autónoma de Galicia, para el curso 2026/27.
+    jurisdiccion: Galicia
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-09'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Prácticum y formación docente
+    tags:
+    - practicum
+    - master-profesorado
+    - centros-formadores
+    - galicia
+    path: autonómica/galicia/08_personal_docente/R17_8_2026_acreditacion_centros_tutores_practicum_master_profesorado.md
   norm-gal-r31-7-2026:
     id: norm-gal-r31-7-2026
     codigo_sintetizado: R31_07_2026 Regulacion fase de practicas corpos docentes Galicia
@@ -24676,6 +27418,29 @@ normas:
     - profesorado
     - titulacion
     path: estatal/03_ordenacion_curricular_y_ensenanzas/RD500_2024_modifican_determinados_reales_decretos_establecen_titulos.md
+  norm-es-rd-532-2025:
+    id: norm-es-rd-532-2025
+    codigo_sintetizado: BOE-A-2025-13147
+    titulo: Real Decreto 532/2025, de 24 de junio, por el que se incluyen determinados
+      estándares de competencias profesionales y se integran los estándares de competencias
+      profesionales derivados de las antiguas unidades de competencia establecidas
+      al amparo del Real Decreto 1128/2003, de 5 de septiembre, por el que se regula
+      el Catálogo Nacional de Cualificaciones Profesionales, en el Catálogo Nacional
+      de Estándares de Competencias Profesionales.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Real Decreto
+    fecha_publicacion: '2025-06-28'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional
+    tags:
+    - formacion-profesional
+    - estandares-competencias-profesionales
+    - cnecp
+    - cualificaciones
+    path: estatal/03_ordenacion_curricular_y_ensenanzas/RD532_2025_catalogo_nacional_estandares_competencias_profesionales.md
   norm-es-rd-534-2024:
     id: norm-es-rd-534-2024
     codigo_sintetizado: BOE-A-2024-11858
@@ -46200,9 +48965,6 @@ relaciones_grafo:
   destino: norm-es-lo-2-2006
 - origen: norm-clm-o184-2022
   tipo: desarrolla
-  destino: norm-clm-d-80-2022
-- origen: norm-clm-o184-2022
-  tipo: desarrolla
   destino: norm-es-rd-95-2022
 - origen: norm-clm-o-185-2022
   tipo: desarrolla
@@ -46231,6 +48993,9 @@ relaciones_grafo:
 - origen: norm-clm-r1-9-2025
   tipo: fundamentado_en
   destino: norm-clm-l-7-2010
+- origen: norm-clm-r1-9-2025
+  tipo: derogado_por
+  destino: norm-clm-o-104-2026
 - origen: norm-clm-o-12-2022
   tipo: desarrolla
   destino: norm-clm-l-7-2010
@@ -46264,9 +49029,6 @@ relaciones_grafo:
 - origen: norm-cyl-d-14-2022
   tipo: derogada_por
   destino: norm-cyl-d18-2026
-- origen: norm-cyl-d18-2026
-  tipo: deroga
-  destino: norm-cyl-d14-2022
 - origen: norm-cyl-d23-2014
   tipo: desarrolla
   destino: norm-es-lo-2-2006
@@ -46282,6 +49044,9 @@ relaciones_grafo:
 - origen: norm-cyl-r18-9-2025
   tipo: fundamentado_en
   destino: norm-cyl-d-14-2022
+- origen: norm-cyl-r18-9-2025
+  tipo: derogado_por
+  destino: norm-cyl-r-2026-09-04-directrices-inspeccion
 - origen: norm-cyl-r28-5-2025
   tipo: fundamentado_en
   destino: norm-cyl-d-14-2022
@@ -46300,6 +49065,9 @@ relaciones_grafo:
 - origen: norm-cyl-r1-9-2025
   tipo: fundamentado_en
   destino: norm-cyl-d-51-2007
+- origen: norm-cyl-r1-9-2025
+  tipo: derogado_por
+  destino: norm-cyl-i-2026-08-28-equidad-orientacion-bienestar
 - origen: norm-cyl-d51-2014
   tipo: desarrolla
   destino: norm-es-lo-2-2006
@@ -46358,24 +49126,15 @@ relaciones_grafo:
 - origen: norm-cat-r-2025-06-30-instruccions-organitzacio-centres
   tipo: fundamentado_en
   destino: norm-es-lo-2-2006
+- origen: norm-cat-r-2025-06-30-instruccions-organitzacio-centres
+  tipo: derogado_por
+  destino: norm-cat-r-2026-07-07-doigc
 - origen: norm-cat-r-2025-09-01-coordinacio-benestar-lopivi
   tipo: desarrolla
   destino: norm-es-lo-8-2021
 - origen: norm-cat-r-2025-09-01-coordinacio-benestar-lopivi
   tipo: fundamentado_en
   destino: norm-cat-l12-2009
-- origen: norm-cat-r-2026-09-04-fase-practiques-docents
-  tipo: desarrolla
-  destino: norm-es-rd-276-2007
-- origen: norm-cat-r-2026-09-04-fase-practiques-docents
-  tipo: fundamentado_en
-  destino: norm-cat-l12-2009
-- origen: norm-cat-r-2026-09-04-fase-practiques-docents
-  tipo: fundamentado_en
-  destino: norm-es-lo-2-2006
-- origen: norm-ext-d112-2026
-  tipo: deroga
-  destino: norm-ext-d237-2023
 - origen: norm-ext-d-237-2023
   tipo: fundamentado_en
   destino: norm-ext-l-4-2011
@@ -46385,9 +49144,9 @@ relaciones_grafo:
 - origen: norm-ext-l-4-2011
   tipo: desarrolla
   destino: norm-es-lo-2-2006
-- origen: norm-ext-d7-2011
-  tipo: desarrolla
-  destino: norm-ext-l4-2011
+- origen: norm-ext-d110-2022
+  tipo: modificado_por
+  destino: norm-ext-d-155-2026
 - origen: norm-ext-o-17-6-2011
   tipo: desarrolla
   destino: norm-ext-l-4-2011
@@ -46408,6 +49167,9 @@ relaciones_grafo:
 - origen: norm-ext-r18-10-2024
   tipo: fundamentado_en
   destino: norm-ext-d-237-2023
+- origen: norm-ext-r18-10-2024
+  tipo: derogado_por
+  destino: norm-ext-r-2026-07-16-plan-director-inspeccion
 - origen: norm-ext-d-128-2021
   tipo: desarrolla
   destino: norm-es-lo-2-2006
@@ -46435,6 +49197,9 @@ relaciones_grafo:
 - origen: norm-ext-r1-9-2025
   tipo: fundamentado_en
   destino: norm-ext-d-50-2007
+- origen: norm-ext-r1-9-2025
+  tipo: derogado_por
+  destino: norm-ext-i-1-2026-bienestar-emocional
 - origen: norm-ext-r29-8-2025
   tipo: fundamentado_en
   destino: norm-es-rd-276-2007
@@ -46471,6 +49236,9 @@ relaciones_grafo:
 - origen: norm-gal-r1-9-2025
   tipo: fundamentado_en
   destino: norm-gal-d-138-2024
+- origen: norm-gal-r1-9-2025
+  tipo: derogado_por
+  destino: norm-gal-r-2026-06-11-instrucciones-ensenanzas
 - origen: norm-gal-d-13-2022
   tipo: desarrolla
   destino: norm-es-lo-2-2006
@@ -46483,9 +49251,6 @@ relaciones_grafo:
 - origen: norm-gal-d-229-2011
   tipo: desarrolla
   destino: norm-es-lo-2-2006
-- origen: norm-gal-o8-9-2021
-  tipo: desarrolla
-  destino: norm-gal-d229-2011
 - origen: norm-gal-d-8-2015
   tipo: desarrolla
   destino: norm-gal-l-4-2011

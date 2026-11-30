@@ -33,8 +33,9 @@ relaciones:
 fundamentos_derecho:
 - norma_id: norm-es-rd-217-2022
 - norma_id: norm-cyl-d39-2022
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-cyl-d-14-2022
 ---
-
 # Orden EDU/424/2024, de 9 de mayo, por la que se desarrolla la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria en la Comunidad de Castilla y León.
 
 ## Preámbulo
@@ -51,14 +52,14 @@ C O NSE J E R Í A DE E DUC A C IÓ N
 ORDEN EDU/424/2024, de 9 de mayo, por la que se desarrolla la evaluación, la
 promoción y la titulación en la Educación Secundaria Obligatoria en la Comunidad de
 Castilla y León.
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación, tras su modificación por la Ley
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, tras su modificación por la Ley
 Orgánica 3/2020, de 29 de diciembre, introduce importantes cambios en la evaluación,
 en la promoción y en la titulación, dedicando los artículos 28 y 31 a su regulación en
 educación secundaria obligatoria.
-El Real Decreto 217/2022, de 1 de marzo, por el que se establecen la ordenación y las
+El [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 1 de marzo, por el que se establecen la ordenación y las
 enseñanzas mínimas de la Educación Secundaria Obligatoria, regula, en sus artículos 15,
 16 y 17, la evaluación, la promoción y la titulación, respectivamente.
-Por su parte, el Decreto 39/2022, de 29 de septiembre, por el que se establece la
+Por su parte, el [Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 29 de septiembre, por el que se establece la
 ordenación y el currículo de la educación secundaria obligatoria en la Comunidad de
 Castilla y León, dedica el Capítulo IV a la evaluación, promoción y titulación en esta
 etapa, siendo preciso su desarrollo.
@@ -79,7 +80,7 @@ se ha recabado dictamen del Consejo Escolar de Castilla y León de conformidad c
 ### artículo 8.1.a) de la Ley 3/1999, de 17 de marzo, del Consejo Escolar de Castilla y León.
 En su virtud, en ejercicio de las facultades conferidas por la Ley 3/2001, de 3 de julio,
 del Gobierno y de la Administración de la Comunidad de Castilla y León, y de conformidad
-con lo establecido en el Decreto 14/2022, de 5 de mayo, por el que establece la estructura
+con lo establecido en el [Decreto 14/2022](../01_marco_normativo_general_y_organico/D14_2022_estructura_organica_consejeria_educacion.md), de 5 de mayo, por el que establece la estructura
 orgánica de la Consejería de Educación,
 CV: BOCYL-D-17052024-3
 
@@ -105,7 +106,7 @@ centro, por lo que será parte del quehacer diario del aula.
 La evaluación tiene como objetivos la mejora del aprendizaje de todos y cada uno
 de los alumnos, la mejora de los procesos de enseñanza y, en última instancia, la mejora
 del sistema educativo.
-2. De conformidad con el artículo 21.1 del Decreto 39/2022, de 29 de septiembre, por
+2. De conformidad con el artículo 21.1 del [Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 29 de septiembre, por
 el que se establece la ordenación y el currículo de la educación secundaria obligatoria en
 la Comunidad de Castilla y León, la evaluación en esta etapa será continua, formativa,
 integradora, criterial y orientadora:
@@ -141,7 +142,7 @@ velará por que se respete el carácter continuo, formativo, integrador, criteri
 de la evaluación, como garantía del derecho a que la dedicación, esfuerzo y rendimiento
 del alumnado sean valorados y reconocidos con objetividad.
 ### Artículo 3. Elementos de la evaluación de los aprendizajes del alumnado.
-1. De conformidad con el artículo 21.2 del Decreto 39/2022, de 29 de septiembre, en
+1. De conformidad con el artículo 21.2 del [Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 29 de septiembre, en
 esta etapa la evaluación de los aprendizajes del alumnado tendrá como referente último
 la consecución de los objetivos establecidos para la etapa y el grado de adquisición de
 las competencias previstas en el Perfil de salida.
@@ -289,7 +290,7 @@ en los documentos oficiales de evaluación, aplicando la siguiente correspondenc
 y 10: «Sobresaliente (SB)».
 ### Artículo 8. Promoción y permanencia del alumnado.
 1. En lo referente a la promoción en la educación secundaria obligatoria se atenderá
-a lo regulado en el artículo 22 del Decreto 39/2022, de 29 de septiembre, salvo en el caso
+a lo regulado en el artículo 22 del [Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 29 de septiembre, salvo en el caso
 de los programas de diversificación curricular en los que se atenderá a lo dispuesto en su
 normativa reguladora.
 2. En todo caso, promocionarán quienes hayan superado todas las materias o
@@ -356,7 +357,7 @@ Este consejo orientador tendrá por objeto que todo el alumnado encuentre la opc
 adecuada para su futuro formativo.
 ### Artículo 9. Medidas de refuerzo educativo, plan específico de refuerzo y apoyo, plan
 de recuperación y plan de enriquecimiento curricular.
-1. En virtud de lo dispuesto en el artículo 21.11 del Decreto 39/2022, de 29 de
+1. En virtud de lo dispuesto en el artículo 21.11 del [Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 29 de
 septiembre, cuando el progreso del alumnado no sea el adecuado se establecerán
 medidas de refuerzo educativo.
 Estas medidas deberán adoptarse en cualquier momento del curso, tan pronto
@@ -381,7 +382,7 @@ a yo d e 2 02 4
 Se aplicarán por el profesorado que las han planificado y se revisarán durante
 su desarrollo, pudiéndose dar por finalizadas cuando el alumno haya superado las
 dificultades.
-2. De conformidad con lo establecido en el artículo 22.6 del Decreto 39/2022, de
+2. De conformidad con lo establecido en el artículo 22.6 del [Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de
 29 de septiembre, cuando un alumno esté repitiendo curso, el equipo docente que le
 atiende diseñará y aplicará un plan específico de refuerzo y apoyo, según el modelo
 establecido en el anexo V, en base a un informe elaborado por el equipo docente que
@@ -394,7 +395,7 @@ durante el presente curso y a que se avance y se profundice en los ya adquiridos
 Lo establecido en este plan, así como la aplicación personalizada del mismo, se
 revisará por parte del equipo docente periódicamente, en diferentes momentos del curso
 y, en todo caso, a la finalización del mismo.
-3. En virtud de lo dispuesto en el artículo 22.7 del Decreto 39/2022, de 29 de
+3. En virtud de lo dispuesto en el artículo 22.7 del [Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 29 de
 septiembre, cuando un alumno promocione sin haber superado todas las materias
 o ámbitos, el profesorado que le atiende diseñará y aplicará un plan de recuperación
 de cada materia y ámbito no superado según el modelo establecido en el anexo VI.
@@ -409,7 +410,7 @@ recuperación para recuperar las materias o ámbitos pendientes.
 Lo establecido en este plan, así como la aplicación personalizada del mismo, se
 revisará por parte del equipo docente periódicamente, en diferentes momentos del curso
 y, en todo caso, a la finalización del mismo.
-4. De conformidad con lo establecido en el artículo 27.3 del Decreto 39/2022, de 29
+4. De conformidad con lo establecido en el artículo 27.3 del [Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 29
 de septiembre, cuando un alumno requiera enriquecer su nivel competencial, de acuerdo
 con las decisiones tomadas en la sesión de evaluación final del curso precedente, el
 profesorado cuyas materias se vean afectadas por el enriquecimiento diseñará y aplicará
@@ -430,7 +431,7 @@ V i er n es, 17 d e m
 a yo d e 2 02 4
 ### Artículo 10. Obtención del título de Graduado en Educación Secundaria Obligatoria.
 1. En lo referente a la obtención del título de Graduado en Educación Secundaria
-Obligatoria se aplicará lo establecido en el artículo 23 del Decreto 39/2022, de 29 de
+Obligatoria se aplicará lo establecido en el artículo 23 del [Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 29 de
 septiembre.
 2. Cuando un alumno tenga evaluación positiva en todas las competencias clave,
 obtendrá el título de Graduado en Educación Secundaria Obligatoria.
@@ -449,7 +450,7 @@ de años cursados y el nivel de adquisición de las competencias clave definidas
 Perfil de salida conforme al modelo establecido en el anexo VIII.
 ### Artículo 11. Obtención del título de Graduado en Educación Secundaria Obligatoria
 mediante pruebas y/o actividades personalizadas extraordinarias.
-1. En virtud del artículo 23.6 del Decreto 39/2022, de 29 de septiembre, el alumnado
+1. En virtud del artículo 23.6 del [Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 29 de septiembre, el alumnado
 que, una vez finalizado el proceso de evaluación de cuarto curso, no haya obtenido el
 ## título de Graduado en Educación Secundaria Obligatoria y haya superado el límite de
 permanencia en la etapa, podrá obtenerlo en los dos cursos siguientes, a través de la
@@ -460,7 +461,7 @@ en el centro educativo donde estuvo escolarizado por última vez en cuarto curso
 3. En virtud del artículo 3.4 del Real Decreto 205/2023, de 28 de marzo, por el que se
 establecen medidas relativas a la transición entre planes de estudios, como consecuencia
 de la aplicación de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica
-la Ley Orgánica 2/2006, de 3 de mayo, de Educación, estas pruebas y/o actividades
+la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, estas pruebas y/o actividades
 personalizadas se diseñarán en función del currículo cursado por el alumnado.
 4. Los centros educativos incorporarán en su programación general anual los criterios
 pedagógicos y curriculares, junto a los aspectos organizativos, que permitan el desarrollo
@@ -584,7 +585,7 @@ la jefatura del departamento. De todo ello se dejará constancia en el libro de 
 departamento de coordinación didáctica.
 Para la elaboración del informe, el profesorado del departamento de coordinación
 didáctica, teniendo en cuenta lo establecido en la respectiva programación didáctica en
-relación con los apartados 2 al 7 del artículo 21 del Decreto 39/2022, de 29 de septiembre,
+relación con los apartados 2 al 7 del artículo 21 del [Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 29 de septiembre,
 prestará especial consideración a:
 a) La correcta aplicación de los criterios de evaluación sobre los que se ha llevado
 a cabo la evaluación del proceso de aprendizaje del alumno.
@@ -612,7 +613,7 @@ en la que el equipo docente revisará las actuaciones seguidas para la toma de l
 decisión, teniendo en cuenta lo establecido en la propuesta curricular en relación con el
 ### artículo 21.8 y los apartados 2 al 5 del artículo 22 del Decreto 39/2022, de 29 de
 septiembre, para el caso de la reclamación sobre la promoción, o los apartados 2 y 3
-del artículo 23 del Decreto 39/2022, de 29 de septiembre, para el caso de la titulación, y
+del artículo 23 del [Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 29 de septiembre, para el caso de la titulación, y
 prestando especial consideración a:
 a) La correcta valoración y calificación de los criterios de evaluación vinculados con
 las competencias clave con calificación negativa.
@@ -684,7 +685,7 @@ que será motivada y notificada a los padres, madres o personas que ejerzan la t
 legal del alumnado y a quien ejerza la dirección del centro.
 7. El área de inspección educativa de la dirección provincial de educación analizará
 el expediente y las alegaciones que en él se contengan y emitirá su informe en función de
-lo determinado en los artículos 21 y 22 o 21 y 23, según proceda, del Decreto 39/2022,
+lo determinado en los artículos 21 y 22 o 21 y 23, según proceda, del [Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md),
 de 29 de septiembre, y el cumplimiento por parte del centro de lo establecido en la
 presente orden.
 8. En el caso de que la reclamación sea estimada se insertarán las diligencias
@@ -707,7 +708,7 @@ o personas que ejerzan la tutela legal del alumnado podrán interponer recurso d
 en los mismos términos que los indicados en el artículo 16.9.
 ### Artículo 18. Documentos e informes de evaluación en la etapa.
 1. Los documentos oficiales de evaluación son los establecidos en el artículo 30 del
-Real Decreto 217/2022, de 29 de marzo.
+[Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo.
 2. En los documentos oficiales de evaluación los resultados se expresarán únicamente
 con los términos «Insuficiente (IN)», para las calificaciones negativas y «Suficiente (SU)»,
 «Bien (BI)», «Notable (NT)», o «Sobresaliente (SB)», para las calificaciones positivas.
@@ -724,7 +725,7 @@ P á g . 80
 V i er n es, 17 d e m
 a yo d e 2 02 4
 4. Los documentos oficiales e informes de evaluación, según lo establecido en
-el artículo 26.3 del Decreto 39/2022, de 29 de septiembre, incluyen la referencia a la
+el artículo 26.3 del [Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 29 de septiembre, incluyen la referencia a la
 normativa que establece el currículo y la evaluación de educación secundaria obligatoria
 para la Comunidad de Castilla y León.
 5. La cumplimentación de las actas de evaluación y de los historiales y expedientes
@@ -797,7 +798,7 @@ lo permiten, el traslado se podrá realizar por medios telemáticos mediante la 
 electrónica del conjunto de datos del alumnado que, grabados en la aplicación informática,
 son necesarios para la elaboración del historial académico.
 2. El informe personal por traslado, además de lo establecido en el artículo 34.2 del
-Real Decreto 217/2022, de 29 de marzo, recogerá los datos identificativos del centro de
+[Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo, recogerá los datos identificativos del centro de
 origen y del alumno.
 3. El informe personal por traslado será cumplimentado y firmado por quien ejerza
 la tutoría del grupo con el visto bueno de quien ejerza la dirección del centro, según el
@@ -843,7 +844,7 @@ para dar cumplimiento a lo establecido en el artículo 11.
 La persona responsable de su conservación y custodia será quien ejerza la jefatura
 de estudios del centro.
 ### Artículo 24. Coordinación con la educación primaria.
-1. De conformidad con el artículo 4.e) del Decreto 39/2022, de 29 de septiembre, la
+1. De conformidad con el artículo 4.e) del [Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 29 de septiembre, la
 coordinación entre la educación primaria y educación secundaria obligatoria, al objeto de
 garantizar la transición y continuidad en el proceso educativo del alumnado, se realizará
 en los términos que se establece a continuación.
@@ -870,7 +871,7 @@ P á g . 83
 V i er n es, 17 d e m
 a yo d e 2 02 4
 ### Artículo 25. Evaluación del proceso de enseñanza y de la práctica docente.
-1. De acuerdo con lo establecido en el artículo 21.13 del Decreto 39/2022, de 29 de
+1. De acuerdo con lo establecido en el artículo 21.13 del [Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 29 de
 septiembre, el profesorado evaluará su propia práctica docente como punto de partida
 para su mejora.
 2. El plan de evaluación del proceso de enseñanza y de la práctica docente se
@@ -1815,7 +1816,7 @@ Incorporarse a un Ciclo Formativo de Grado Medio.
 En los dos cursos siguientes, obtención del título de graduado en educación secundaria obligatoria a través de la
 realización de pruebas y/o actividades personalizadas extraordinarias de las materias o ámbitos que no haya
 superado, de acuerdo con el currículo cursado, si una vez finalizado el proceso de evaluación de cuarto curso no
-ha obtenido este título y ha superado el límite de edad establecido en el artículo 5.1 del Real Decreto 217/2022, de
+ha obtenido este título y ha superado el límite de edad establecido en el artículo 5.1 del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de
 29 de marzo, por el que se establece la ordenación y las enseñanzas mínimas de la Educación Secundaria
 Obligatoria, o en su caso la prolongación excepcional prevista en el artículo 16.7 del mismo.
 …
@@ -2235,7 +2236,7 @@ V i er n es, 17 d e m
 a yo d e 2 02 4
 C E R T IF IC A DO O F IC IA L DE E SC O LA R IZ A C IÓ N
 C u r r í cu lo d e C a sti lla y Leó n
-Decreto 39/2022, de 29 de diciembre
+[Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 29 de diciembre
 Nor m
 a ti v a d e ev a lu a ci ó n
 Orden EDU/…./2024 de …….
@@ -2837,7 +2838,7 @@ E DE LO S R E SULT A DO S E ST A DÍ ST IC O S
 Año académico: 20___ – 20___
 EDUCACIÓN   SECUNDARIA   OBLIGATORIA
 C u r r í cu lo d e C a sti lla y Leó n
-Decreto 39/2022, de 29 de septiembre
+[Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 29 de septiembre
 Nor m
 a ti v a d e ev a lu a ci ó n
 Orden EDU/…./2024 de …….
@@ -3238,7 +3239,7 @@ IC O DE L A LUM
 NO /A
 Nº d e ex ped i en te:
 C u r r í cu lo d e C a sti lla y Leó n
-Decreto 39/2022, de 29 de diciembre
+[Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 29 de diciembre
 Nor m
 a ti v a d e ev a lu a ci ó n
 Orden EDU/…./2024 de …….
@@ -3371,7 +3372,7 @@ Provincia:
 Se remite historial académico junto con:
 Informe personal por traslado 
 O tr a s obser v a ci on es
-Con esta fecha se hace entrega al alumno o alumna del certificado oficial al que se refiere el artículo 23.5 del Decreto 39/2022, de 29 de
+Con esta fecha se hace entrega al alumno o alumna del certificado oficial al que se refiere el artículo 23.5 del [Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 29 de
 septiembre.
 ___________________ , ____ de __________________ de 20 ___
 El Secretario/La Secretaria
@@ -3426,10 +3427,10 @@ AL (Alemán) o IT (Italiano).
 Recuperación), PER (Plan específico de refuerzo y apoyo), PEC (Plan de enriquecimiento curricular) o ACS (Adaptación Curricular
 Significativa).
 (4) La columna ‘MA’ (Medidas Adoptadas) consignará, cuando proceda, ACS (Adaptación Curricular Significativa).
-(5) Especificar una materia optativa de las recogidas en el artículo 15.2.a del Decreto 39/2022, de 29 de septiembre.
-(6) Especificar una materia optativa de las recogidas en el artículo 15.2.b del Decreto 39/2022, de 29 de septiembre.
-(7) Especificar una materia optativa de las recogidas en el artículo 15.2.c del Decreto 39/2022, de 29 de septiembre.
-(8) Especificar una materia optativa de las recogidas en el artículo 16.1.d del Decreto 39/2022, de 29 de septiembre.
+(5) Especificar una materia optativa de las recogidas en el artículo 15.2.a del [Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 29 de septiembre.
+(6) Especificar una materia optativa de las recogidas en el artículo 15.2.b del [Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 29 de septiembre.
+(7) Especificar una materia optativa de las recogidas en el artículo 15.2.c del [Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 29 de septiembre.
+(8) Especificar una materia optativa de las recogidas en el artículo 16.1.d del [Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 29 de septiembre.
 - En caso necesario se pueden añadir más filas de “ÁMBITOS”, “MATERIAS PENDIENTES” o “ÁMBITOS PENDIENTES”.
 C UR SO P R IM
 E R O                                           A ñ o a ca d é m
@@ -3873,7 +3874,7 @@ Lengua Castellana y Literatura
 Lengua Extranjera: ………..
 Matemáticas A   Matemáticas B  
 Materias artículo 16.1.b del
-Decreto 39/2022, de 29 de septiembre.
+[Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 29 de septiembre.
 ….
 ….
 Materia artículo 16.1.c del Decreto
@@ -4182,7 +4183,7 @@ a yo d e 2 02 4
 H IST O R IA L A C A DÉ M
 IC O DE E DUC A C IÓ N SE C UNDA R IA O BLIG A T O R IA
 C u r r í cu lo d e C a sti lla y Leó n
-Decreto 39/2022, de 29 de diciembre
+[Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 29 de diciembre
 Nor m
 a ti v a d e ev a lu a ci ó n
 Orden EDU/…./2024 de …….
@@ -4229,10 +4230,10 @@ AL (Alemán) o IT (Italiano).
 recuperación), PER (Plan específico de refuerzo y apoyo), PEC (Plan de enriquecimiento curricular) o ACS (Adaptación Curricular
 Significativa).
 (4) La columna ‘MA’ (Medidas Adoptadas) consignará, cuando proceda, ACS (Adaptación Curricular Significativa).
-(5) Especificar una materia optativa de las recogidas en el artículo 15.2.a del Decreto 39/2022, de 29 de septiembre.
-(6) Especificar una materia optativa de las recogidas en el artículo 15.2.b del Decreto 39/2022, de 29 de septiembre.
-(7) Especificar una materia optativa de las recogidas en el artículo 15.2.c del Decreto 39/2022, de 29 de septiembre.
-(8) Especificar una materia optativa de las recogidas en el artículo 16.1.d del Decreto 39/2022, de 29 de septiembre.
+(5) Especificar una materia optativa de las recogidas en el artículo 15.2.a del [Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 29 de septiembre.
+(6) Especificar una materia optativa de las recogidas en el artículo 15.2.b del [Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 29 de septiembre.
+(7) Especificar una materia optativa de las recogidas en el artículo 15.2.c del [Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 29 de septiembre.
+(8) Especificar una materia optativa de las recogidas en el artículo 16.1.d del [Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 29 de septiembre.
 (9) La columna ‘CALIFICACIÓN’ consignará las calificaciones en términos de IN (Insuficiente); SU (Suficiente); BI (Bien); NT (Notable)
 o SB (Sobresaliente).
 (9bis) La columna ‘CALIFICACIÓN’ en términos de IN (Insuficiente); SU (Suficiente); BI (Bien); NT (Notable) o SB (Sobresaliente). La
@@ -4956,7 +4957,7 @@ SEGUNDO CURSO
 TERCER CURSO
 CUARTO CURSO
 Con fecha ….... de .....................  de .............se hace entrega al alumno o alumna del certificado de estudios cursados al que se
-refiere el artículo 23.5 del Decreto 39/2022, de 29 de septiembre.
+refiere el artículo 23.5 del [Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 29 de septiembre.
 _______________________, ____ de __________________ de 20 ___
 El Secretario/La Secretaria
 Vº Bº:
@@ -4992,7 +4993,7 @@ a yo d e 2 02 4
 INF O R M
 E P E R SO NA L P O R T R A SLA DO
 C u r r í cu lo d e C a sti lla y Leó n
-Decreto 39/2022, de 29 de diciembre
+[Decreto 39/2022](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 29 de diciembre
 Nor m
 a ti v a d e ev a lu a ci ó n
 Orden EDU/…./2024 de …….
@@ -5155,3 +5156,6 @@ CV: BOCYL-D-17052024-3
 ### Fundamentos de Derecho
 - [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
 - [**D39_2022**](./D39_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D14_2022 Estructura Organica Consejeria Educacion**](../01_marco_normativo_general_y_organico/D14_2022_estructura_organica_consejeria_educacion.md)
+

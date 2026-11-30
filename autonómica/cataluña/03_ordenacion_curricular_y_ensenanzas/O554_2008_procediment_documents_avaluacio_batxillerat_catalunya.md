@@ -32,7 +32,6 @@ fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-cat-d171-2022
 ---
-
 # Ordre EDU/554/2008, de 19 de desembre, per la qual es determinen el procediment i els documents i requisits formals del procés d'avaluació i diversos aspectes organitzatius del batxillerat i la seva adaptació a les particularitats del batxillerat a distància i del batxillerat nocturn.
 
 ## Preàmbul
@@ -966,3 +965,15 @@ Total d'hores (56)
 19
 
 18
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Complementa**: [**D171_2022**](./D171_2022_ordenacion_ensenanzas_bachillerato.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D171_2022**](./D171_2022_ordenacion_ensenanzas_bachillerato.md)
+

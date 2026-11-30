@@ -26,23 +26,23 @@ tags:
 - atencion a la diversidad
 - neae
 - orientacion educativa
-relaciones:
-  desarrolla:
-  - norma_id: norm-gal-d229-2011
+relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
-- norma_id: norm-gal-d229-2011
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-gal-d-229-2011
+- norma_id: norm-gal-d-8-2015
+- norma_id: norm-gal-l-4-2011
 ---
-
 # Orden de 8 de septiembre de 2021 por la que se desarrolla el Decreto 229/2011, de 7 de diciembre, por el que se regula la atención a la diversidad del alumnado de los centros docentes de la Comunidad Autónoma de Galicia en los que se imparten las enseñanzas establecidas en la Ley orgánica 2/2006, de 3 de mayo, de educación.
 
 ## Preámbulo
 
-El Decreto 229/2011, de 7 de diciembre, por el que se regula la atención a la diversidad del alumnado de los centros docentes de la Comunidad Autónoma de Galicia en los que se imparten las enseñanzas establecidas en la Ley orgánica 2/2006, de 3 de mayo, de educación, establece que la diversidad es una realidad social y, por tanto, una realidad en cada centro docente, en cada comunidad educativa. Y la respuesta educativa a esa diversidad debe concretarse en cada proyecto educativo, en cada enseñanza, en la coordinación docente, en la atención a cada alumna y a cada alumno, en la oferta de recursos y medidas educativas, en los compromisos familiares y sociales y en todo lo que contribuya al máximo desarrollo personal y social del alumnado y a su preparación para convivir y participar, de modo autónomo, en una sociedad democrática.
+El [Decreto 229/2011](./D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre, por el que se regula la atención a la diversidad del alumnado de los centros docentes de la Comunidad Autónoma de Galicia en los que se imparten las enseñanzas establecidas en la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación, establece que la diversidad es una realidad social y, por tanto, una realidad en cada centro docente, en cada comunidad educativa. Y la respuesta educativa a esa diversidad debe concretarse en cada proyecto educativo, en cada enseñanza, en la coordinación docente, en la atención a cada alumna y a cada alumno, en la oferta de recursos y medidas educativas, en los compromisos familiares y sociales y en todo lo que contribuya al máximo desarrollo personal y social del alumnado y a su preparación para convivir y participar, de modo autónomo, en una sociedad democrática.
 
-Ese mismo decreto dispone que por atención a la diversidad en el sistema educativo hay que entender el conjunto de medidas y acciones diseñadas con la finalidad de adecuar la respuesta educativa a las diferentes características, potencialidades, ritmos y preferencias de aprendizaje, motivaciones e intereses, y situaciones sociales y culturales de todo el alumnado. También se establecen en ese decreto los principios generales que, en sintonía con los principios y con los fines de la educación, según la Ley orgánica 2/2006, de 3 de mayo, de educación, modificada por la Ley orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley orgánica 2/2006, de 3 de mayo, de educación, inspiran y orientan nuestro sistema educativo, y que contribuirán a que esa diversidad represente todo un valor y un enriquecimiento para el conjunto de la sociedad.
+Ese mismo decreto dispone que por atención a la diversidad en el sistema educativo hay que entender el conjunto de medidas y acciones diseñadas con la finalidad de adecuar la respuesta educativa a las diferentes características, potencialidades, ritmos y preferencias de aprendizaje, motivaciones e intereses, y situaciones sociales y culturales de todo el alumnado. También se establecen en ese decreto los principios generales que, en sintonía con los principios y con los fines de la educación, según la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación, modificada por la Ley orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación, inspiran y orientan nuestro sistema educativo, y que contribuirán a que esa diversidad represente todo un valor y un enriquecimiento para el conjunto de la sociedad.
 
-La consideración de la diversidad como un valor significa no solamente valorar las diferencias, sino también aprovechar todas las potencialidades de cada persona para que todas y cada una se sientan plenamente incluidas y cuenten con los espacios de participación y desarrollo a los que su condición humana les da derecho. Y esto no puede hacerse sin un sistema educativo que promueva que cada centro docente diseñe y desarrolle un proyecto educativo propio, guiado por los valores de la inclusión, la igualdad, la colaboración y la calidad, entre otros. De lo que se trata, como se indica en el apartado uno del artículo único de la Ley orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley orgánica 2/2006, de 3 de mayo, de educación, es de garantizar una educación de calidad para la totalidad del alumnado, sin ningún tipo de discriminación, y la igualdad de oportunidades para el pleno desarrollo personal.
+La consideración de la diversidad como un valor significa no solamente valorar las diferencias, sino también aprovechar todas las potencialidades de cada persona para que todas y cada una se sientan plenamente incluidas y cuenten con los espacios de participación y desarrollo a los que su condición humana les da derecho. Y esto no puede hacerse sin un sistema educativo que promueva que cada centro docente diseñe y desarrolle un proyecto educativo propio, guiado por los valores de la inclusión, la igualdad, la colaboración y la calidad, entre otros. De lo que se trata, como se indica en el apartado uno del artículo único de la Ley orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación, es de garantizar una educación de calidad para la totalidad del alumnado, sin ningún tipo de discriminación, y la igualdad de oportunidades para el pleno desarrollo personal.
 
 Un sistema educativo plenamente inclusivo y de calidad será aquel que garantice la atención de cada alumna y de cada alumno según su realidad personal y social, lo que significa, entre otros aspectos, que las medidas organizativas, las curriculares y la dotación de recursos se adapten a lo que cada alumna y cada alumno necesiten. Y para que eso sea así, la Administración educativa, el profesorado, las familias y el conjunto de la sociedad tienen que promover las actuaciones que permitan conocer y comprender cómo piensa cada una de las alumnas y de los alumnos, cómo atiende, cómo procesa los estímulos que recibe, cómo manifiesta sus sentimientos, cómo interactúa con las demás personas, cuáles son sus intereses, cuál es su nivel de desarrollo, etc. Como se recoge en la exposición de motivos de la citada Ley orgánica 3/2020, de 29 de diciembre, la responsabilidad del éxito escolar del alumnado recae en su esfuerzo personal, en el de las familias, en el del profesorado, en el de los centros docentes, en el de las administraciones educativas y, en última instancia, en la implicación del conjunto de la sociedad.
 
@@ -54,7 +54,7 @@ En un momento como el que se está viviendo, en el que una pandemia universal hi
 
 Por otra parte, el Decreto 120/1998, de 23 de abril, por el que se regula la orientación educativa y profesional en la Comunidad Autónoma de Galicia, con la creación de los departamentos de orientación en los centros docentes y los equipos de orientación específicos territoriales, garantiza que la orientación educativa y profesional forme parte esencial de la actividad educativa, estableciendo un asesoramiento permanente a alumnado, profesorado y familias, y entendiendo la orientación como una actuación profesional destinada a toda la comunidad educativa. Esta orientación, que debe facilitarse desde las primeras edades del alumnado, tiene que contribuir, igualmente, al desarrollo personal y profesional del profesorado y al establecimiento de redes de colaboración entre este y las familias, y también con las entidades sin ánimo de lucro que participan en la atención de determinado alumnado, promoviendo auténticas comunidades de aprendizaje.
 
-La experiencia acumulada por los años de funcionamiento de los servicios de orientación educativa y profesional, la existencia de disposiciones normativas destinadas al ajuste de la atención educativa a determinado alumnado y la necesidad de desarrollar lo dispuesto en el citado Decreto 229/2011, de 7 de diciembre, aconsejan dictar una nueva disposición que mantenga las fortalezas de la normativa existente, que se deroga, que adapte al momento actual los aspectos que lo requieran y que articule todo lo que se estime necesario para garantizar la igualdad y la calidad educativa para la totalidad del alumnado, en un sistema educativo equitativo y accesible para todas y para todos.
+La experiencia acumulada por los años de funcionamiento de los servicios de orientación educativa y profesional, la existencia de disposiciones normativas destinadas al ajuste de la atención educativa a determinado alumnado y la necesidad de desarrollar lo dispuesto en el citado [Decreto 229/2011](./D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre, aconsejan dictar una nueva disposición que mantenga las fortalezas de la normativa existente, que se deroga, que adapte al momento actual los aspectos que lo requieran y que articule todo lo que se estime necesario para garantizar la igualdad y la calidad educativa para la totalidad del alumnado, en un sistema educativo equitativo y accesible para todas y para todos.
 
 De acuerdo con lo expresado, entendiendo que todas las medidas de atención a la diversidad deberán estar presididas por lo que represente un mayor beneficio para cada alumna y cada alumno, por su interés superior, como se establece en el artículo 3.1 de la Convención sobre los derechos del niño, adoptada por la Asamblea General de las Naciones Unidas el 20 de noviembre de 1989, esta orden trata de contribuir, en colaboración con las familias y con el conjunto de la sociedad, a hacer efectiva la equidad, a facilitar el éxito escolar de la totalidad del alumnado y a promover la formación, la cualificación y el aprendizaje a lo largo de la vida. Y para ello, se entiende necesario hacer realidad la prevención, la flexibilidad, la compensación, la coordinación, la colaboración, el control, la comunicación, el seguimiento y la evaluación. Pero también es preciso entender el currículo en un sentido amplio, viéndolo como todo lo que un centro docente pone a disposición del alumnado para que aprenda; no solamente limitarlo a los objetivos, a las competencias, a los contenidos, a los métodos pedagógicos, a los criterios de evaluación y, en su caso, a los resultados de aprendizaje, siendo ello necesario.
 
@@ -82,13 +82,13 @@ La competencia que los centros docentes tienen para diseñar y desarrollar un pr
 
 – La cultura de la recuperación.
 
-La orden se estructura en ocho capítulos. En el capítulo I, de disposiciones generales, destacan los principios de actuación que, en el marco de los principios y de los fines de la Ley orgánica 2/2006, de 3 de mayo, de educación, y de los principios del Decreto 229/2011, de 7 de diciembre, guían las actuaciones de los equipos directivos, del profesorado tutor, del resto del profesorado y de los servicios de orientación educativa y profesional.
+La orden se estructura en ocho capítulos. En el capítulo I, de disposiciones generales, destacan los principios de actuación que, en el marco de los principios y de los fines de la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación, y de los principios del [Decreto 229/2011](./D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre, guían las actuaciones de los equipos directivos, del profesorado tutor, del resto del profesorado y de los servicios de orientación educativa y profesional.
 
-El capítulo II trata sobre la atención al alumnado con necesidad específica de apoyo educativo, uno de los pilares del Decreto 229/2011, de 7 de diciembre, y de esta propia orden. Es un capítulo en el que se conceptualiza la diversidad del alumnado con necesidad específica de apoyo educativo y se articulan con precisión la evaluación psicopedagógica y el informe psicopedagógico, aspectos de suma importancia en el ajuste de la atención educativa para ese tipo de alumnado, pero también relevantes en lo que significa el establecimiento de un marco común en el desarrollo de esa evaluación y en su concreción en el informe psicopedagógico.
+El capítulo II trata sobre la atención al alumnado con necesidad específica de apoyo educativo, uno de los pilares del [Decreto 229/2011](./D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre, y de esta propia orden. Es un capítulo en el que se conceptualiza la diversidad del alumnado con necesidad específica de apoyo educativo y se articulan con precisión la evaluación psicopedagógica y el informe psicopedagógico, aspectos de suma importancia en el ajuste de la atención educativa para ese tipo de alumnado, pero también relevantes en lo que significa el establecimiento de un marco común en el desarrollo de esa evaluación y en su concreción en el informe psicopedagógico.
 
 En el capítulo III se trata la escolarización del alumnado, desde la consideración de su promoción y su permanencia en el sistema educativo. Es un capítulo en el que se abordan tanto las modalidades de escolarización como el procedimiento para las escolarizaciones en las modalidades distintas de la ordinaria.
 
-En el capítulo IV, sobre la elaboración y la aplicación de determinadas medidas educativas de atención a la diversidad y el propio Plan general de atención a la diversidad, se abordan la conceptualización, el diseño y el desarrollo de la mayoría de las medidas, tanto ordinarias como extraordinarias, que figuran en los artículos 8 y 9 del Decreto 229/2011, de 7 de diciembre. En este capítulo ocupa un lugar singular el Plan general de atención a la diversidad, por ser el documento que pone en valor la autonomía de cada centro docente y su compromiso con la atención a cada una de sus alumnas y a cada uno de sus alumnos, en su propio contexto y dentro de los principios de calidad, equidad e inclusión.
+En el capítulo IV, sobre la elaboración y la aplicación de determinadas medidas educativas de atención a la diversidad y el propio Plan general de atención a la diversidad, se abordan la conceptualización, el diseño y el desarrollo de la mayoría de las medidas, tanto ordinarias como extraordinarias, que figuran en los artículos 8 y 9 del [Decreto 229/2011](./D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre. En este capítulo ocupa un lugar singular el Plan general de atención a la diversidad, por ser el documento que pone en valor la autonomía de cada centro docente y su compromiso con la atención a cada una de sus alumnas y a cada uno de sus alumnos, en su propio contexto y dentro de los principios de calidad, equidad e inclusión.
 
 El capítulo V trata sobre los recursos necesarios para garantizar la equidad y la inclusión, considerando tanto los recursos de tipo material como los de tipo profesional. Y entre estos, los profesionales, existe una referencia específica al personal auxiliar cuidador, al personal intérprete de lengua de signos y a las familias. También se desarrolla en este capítulo la singularidad de los centros de educación especial como centros de referencia y apoyo, y la organización de las enseñanzas impartidas en ellos.
 
@@ -100,7 +100,7 @@ Por su parte, el capítulo VIII aborda otro de los aspectos que se entienden nec
 
 Se establece una disposición adicional sobre la protección de datos de carácter personal, una disposición derogatoria que deroga cinco órdenes y todas las disposiciones de igual o inferior rango que se opongan a lo dispuesto en esta orden, y unas disposiciones finales que autorizan a dictar las disposiciones necesarias para el desarrollo de la orden y establecen su entrada en vigor.
 
-En consecuencia, de conformidad con todo lo expuesto y en el ejercicio de las atribuciones conferidas por el artículo 34.6 de la Ley 1/1983, de 22 de febrero, de normas reguladoras de la Xunta y de su Presidencia, y de acuerdo con lo establecido en el Decreto 110/2020, de 6 de septiembre, por el que se establece la estructura orgánica de la Xunta de Galicia, y en la disposición final primera del Decreto 229/2011, de 7 de diciembre, al objeto de actualizar y ajustar la regulación de la atención a la diversidad, a propuesta de la Secretaría General de Educación y Formación Profesional,
+En consecuencia, de conformidad con todo lo expuesto y en el ejercicio de las atribuciones conferidas por el artículo 34.6 de la Ley 1/1983, de 22 de febrero, de normas reguladoras de la Xunta y de su Presidencia, y de acuerdo con lo establecido en el Decreto 110/2020, de 6 de septiembre, por el que se establece la estructura orgánica de la Xunta de Galicia, y en la disposición final primera del [Decreto 229/2011](./D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre, al objeto de actualizar y ajustar la regulación de la atención a la diversidad, a propuesta de la Secretaría General de Educación y Formación Profesional,
 
 DISPONGO:
 
@@ -110,7 +110,7 @@ Disposiciones generales
 
 ### Artículo 1. Objeto
 
-Esta orden tiene por objeto desarrollar el Decreto 229/2011, de 7 de diciembre, por el que se regula la atención a la diversidad del alumnado de los centros docentes de la Comunidad Autónoma de Galicia en los que se imparten las enseñanzas establecidas en la Ley orgánica 2/2006, de 3 de mayo, de educación.
+Esta orden tiene por objeto desarrollar el [Decreto 229/2011](./D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre, por el que se regula la atención a la diversidad del alumnado de los centros docentes de la Comunidad Autónoma de Galicia en los que se imparten las enseñanzas establecidas en la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación.
 
 ### Artículo 2. Ámbito de aplicación
 
@@ -118,11 +118,11 @@ Esta orden será de aplicación en los centros docentes no universitarios sosten
 
 ### Artículo 3. Concepto de atención a la diversidad
 
-De conformidad con el artículo 3 del Decreto 229/2011, de 7 de diciembre, se entiende por atención a la diversidad el conjunto de medidas y acciones que tienen como finalidad adecuar la respuesta educativa a las diferentes características y necesidades, ritmos y preferencias de aprendizaje, motivaciones, intereses y situaciones sociales y culturales de todo el alumnado.
+De conformidad con el artículo 3 del [Decreto 229/2011](./D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre, se entiende por atención a la diversidad el conjunto de medidas y acciones que tienen como finalidad adecuar la respuesta educativa a las diferentes características y necesidades, ritmos y preferencias de aprendizaje, motivaciones, intereses y situaciones sociales y culturales de todo el alumnado.
 
 ### Artículo 4. Principios de actuación
 
-Los principios de actuación que contribuyen a hacer realidad los principios generales establecidos en el artículo 4 del Decreto 229/2011, de 7 de diciembre, son los que siguen:
+Los principios de actuación que contribuyen a hacer realidad los principios generales establecidos en el artículo 4 del [Decreto 229/2011](./D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre, son los que siguen:
 
 1. Por parte de los equipos directivos de los centros docentes:
 
@@ -182,11 +182,11 @@ Alumnado con necesidad específica de apoyo educativo
 
 ### Artículo 6. Alumnado con necesidad específica de apoyo educativo
 
-De conformidad con el artículo 71.2 de la Ley orgánica 2/2006, de 3 de mayo, de educación, se entiende por alumnado con necesidad específica de apoyo educativo las alumnas y los alumnos que requieren una atención educativa diferente a la ordinaria, por presentar necesidades educativas especiales, por retraso madurativo, por trastornos del desarrollo del lenguaje y de la comunicación, por trastornos de atención o de aprendizaje, por desconocimiento grave de la lengua de aprendizaje, por estar en situación de vulnerabilidad socioeducativa, por sus altas capacidades intelectuales, por haberse incorporado tarde al sistema educativo o por condiciones personales o de historia escolar.
+De conformidad con el artículo 71.2 de la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación, se entiende por alumnado con necesidad específica de apoyo educativo las alumnas y los alumnos que requieren una atención educativa diferente a la ordinaria, por presentar necesidades educativas especiales, por retraso madurativo, por trastornos del desarrollo del lenguaje y de la comunicación, por trastornos de atención o de aprendizaje, por desconocimiento grave de la lengua de aprendizaje, por estar en situación de vulnerabilidad socioeducativa, por sus altas capacidades intelectuales, por haberse incorporado tarde al sistema educativo o por condiciones personales o de historia escolar.
 
 ### Artículo 7. Alumnado con necesidades educativas especiales
 
-1. De conformidad con el artículo 73 de la Ley orgánica 2/2006, de 3 de mayo, de educación, se entiende por alumnado que presenta necesidades educativas especiales el que afronta barreras que limiten su acceso, su presencia, su participación o su aprendizaje, derivadas de discapacidad o de trastornos graves de conducta, de la comunicación y del lenguaje, por un período de su escolarización o a lo largo de toda ella, y que requiere determinados apoyos y atenciones educativas específicas para la consecución de los objetivos de aprendizaje adecuados a su desarrollo.
+1. De conformidad con el artículo 73 de la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación, se entiende por alumnado que presenta necesidades educativas especiales el que afronta barreras que limiten su acceso, su presencia, su participación o su aprendizaje, derivadas de discapacidad o de trastornos graves de conducta, de la comunicación y del lenguaje, por un período de su escolarización o a lo largo de toda ella, y que requiere determinados apoyos y atenciones educativas específicas para la consecución de los objetivos de aprendizaje adecuados a su desarrollo.
 
 2. El sistema educativo dispondrá de los recursos necesarios para la detección precoz de las alumnas y de los alumnos con necesidades educativas especiales, temporales o permanentes, y para que puedan alcanzar los objetivos establecidos con carácter general para todo el alumnado. A tal efecto, las administraciones educativas dotarán a este alumnado del apoyo preciso desde el momento de su escolarización o de la detección de su necesidad.
 
@@ -406,7 +406,7 @@ Escolarización y su promoción
 
 ### Artículo 25. Principios generales
 
-1. De conformidad con el artículo 15 del Decreto 229/2011, de 7 de diciembre, la escolarización del alumnado en los centros docentes sostenidos con fondos públicos en que se imparten las enseñanzas establecidas en la Ley orgánica 2/2006, de educación, atenderá a la libertad de elección de centro, a los principios de normalización e inclusión, a las circunstancias personales de cada alumna y alumno, a los recursos existentes, a los informes y dictámenes de los servicios de orientación y a la flexibilidad y reversibilidad, en la búsqueda de un enseñanza de calidad y del desarrollo personal y social del alumnado. De acuerdo con dichos principios, se priorizará la escolarización del alumnado con necesidades educativas especiales en los centros ordinarios frente a las unidades o a los centros de educación especial.
+1. De conformidad con el artículo 15 del [Decreto 229/2011](./D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre, la escolarización del alumnado en los centros docentes sostenidos con fondos públicos en que se imparten las enseñanzas establecidas en la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de educación, atenderá a la libertad de elección de centro, a los principios de normalización e inclusión, a las circunstancias personales de cada alumna y alumno, a los recursos existentes, a los informes y dictámenes de los servicios de orientación y a la flexibilidad y reversibilidad, en la búsqueda de un enseñanza de calidad y del desarrollo personal y social del alumnado. De acuerdo con dichos principios, se priorizará la escolarización del alumnado con necesidades educativas especiales en los centros ordinarios frente a las unidades o a los centros de educación especial.
 
 2. Los centros docentes ordinarios constituyen el referente básico a efectos de la escolarización, por lo que se garantizará la accesibilidad de todo el alumnado escolarizado en ellos.
 
@@ -444,7 +444,7 @@ Entre las modalidades de escolarización se consideran la escolarización en cen
 
 3. El alumnado con necesidades educativas especiales puede escolarizarse en una unidad de educación especial a tiempo completo o de forma combinada entre esa unidad y su aula ordinaria. Esta escolarización se realizará mediante el procedimiento que se regula en el artículo 32 de esta orden. En todo caso, la escolarización en las unidades de educación especial será objeto de revisión periódica por parte de la jefatura del departamento de orientación. Esta revisión será trimestral en educación infantil y, al menos, anual en las demás enseñanzas.
 
-4. La escolarización del alumnado a tiempo completo en una unidad de educación especial podrá prolongarse, de conformidad con el artículo 19 del Decreto 229/2011, de 7 de diciembre, un tercer año en educación primaria y un cuarto en educación secundaria obligatoria, respetando el límite de 15 años en las unidades de educación primaria y de 21 años en los de educación secundaria obligatoria, cumplidos, en ambos los casos, en el año natural en el que concluye el curso escolar.
+4. La escolarización del alumnado a tiempo completo en una unidad de educación especial podrá prolongarse, de conformidad con el artículo 19 del [Decreto 229/2011](./D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre, un tercer año en educación primaria y un cuarto en educación secundaria obligatoria, respetando el límite de 15 años en las unidades de educación primaria y de 21 años en los de educación secundaria obligatoria, cumplidos, en ambos los casos, en el año natural en el que concluye el curso escolar.
 
 5. Con carácter general, las unidades de educación especial contarán con un máximo de cinco alumnas o alumnos con presencia simultánea en el aula, y podrán incluir a alumnado de cualquiera de las enseñanzas que se imparten en el centro, preferentemente de la misma etapa educativa. Cualquier incremento excepcional en la cantidad de alumnado con presencia simultánea en esa unidad deberá contar con la autorización de la jefatura territorial que corresponda, previo informe del servicio de orientación y del servicio territorial de Inspección Educativa.
 
@@ -456,7 +456,7 @@ Entre las modalidades de escolarización se consideran la escolarización en cen
 
 2. El alumnado con necesidades educativas especiales puede escolarizarse en un centro de educación especial a tiempo completo o de modo combinado entre ese centro y su centro ordinario. Esta escolarización se realizará mediante el procedimiento que se regula en el artículo 32 de esta orden. En todo caso, esta escolarización será objeto de revisión periódica por parte de la jefatura del departamento de orientación y será trimestral en educación infantil y, al menos, anual en las demás enseñanzas. Dadas las especiales características del alumnado en edades tempranas, la escolarización en la etapa de educación infantil en un centro de educación especial será excepcional y su necesidad deberá estar adecuadamente justificada.
 
-3. La escolarización del alumnado a tiempo completo en un centro de educación especial podrá prolongarse, de conformidad con el artículo 20 del Decreto 229/2011, de 7 de diciembre, un tercer año en educación primaria y un cuarto en educación secundaria obligatoria, respetando el límite de 21 años de edad para la permanencia del alumnado en los centros de educación especial, cumplidos en el año natural en que finaliza el curso escolar.
+3. La escolarización del alumnado a tiempo completo en un centro de educación especial podrá prolongarse, de conformidad con el artículo 20 del [Decreto 229/2011](./D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre, un tercer año en educación primaria y un cuarto en educación secundaria obligatoria, respetando el límite de 21 años de edad para la permanencia del alumnado en los centros de educación especial, cumplidos en el año natural en que finaliza el curso escolar.
 
 ### Artículo 31. Escolarización combinada entre un centro docente ordinario y una unidad de educación especial o un centro de educación especial
 
@@ -501,7 +501,7 @@ El dictamen de escolarización consiste en un informe personal de una alumna o d
 
 ### Artículo 35. Situaciones en las que se requiere un dictamen de escolarización
 
-1. De conformidad con el artículo 36 del Decreto 229/2011, de 7 de diciembre, el dictamen de escolarización para el alumnado con necesidad específica de apoyo educativo se realizará, en el caso de que se consideren necesarios recursos extraordinarios de atención educativa o bien una modalidad de escolarización distinta de la ordinaria, en las siguientes situaciones:
+1. De conformidad con el artículo 36 del [Decreto 229/2011](./D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre, el dictamen de escolarización para el alumnado con necesidad específica de apoyo educativo se realizará, en el caso de que se consideren necesarios recursos extraordinarios de atención educativa o bien una modalidad de escolarización distinta de la ordinaria, en las siguientes situaciones:
 
 a) Alumnado que se incorpora por primera vez al sistema educativo.
 
@@ -567,7 +567,7 @@ d) Fomentar la permanencia del alumnado en las enseñanzas postobligatorias, tra
 
 1. La promoción de la permanencia del alumnado en el sistema educativo requiere acciones favorecedoras de esa permanencia y mecanismos para verificar su seguimiento y su control. En consecuencia, la Consellería de Cultura, Educación y Universidad establecerá procedimientos de coordinación entre las instituciones educativas y los poderes públicos con competencias en la prevención, en la detección y en la intervención ante las situaciones de absentismo, de desescolarización y de abandono escolar temprano. Entre esos procedimientos se consideran el Protocolo educativo para la prevención y el control del absentismo escolar en Galicia y cuantos otros se elaboren con esa finalidad, especialmente los generados o los que se generen con motivo de situaciones de emergencias sanitarias.
 
-2. Los centros docentes, dentro de su autonomía y bajo la supervisión del servicio territorial de Inspección Educativa, adaptarán el desarrollo de esos protocolos en sus normas de organización, funcionamiento y convivencia. En todo caso, de conformidad con el artículo 23.3 del Decreto 229/2011, de 7 de diciembre, establecerán los procedimientos para la aplicación de los citados protocolos y recogerán, como mínimo, las siguientes actuaciones ante situaciones de desescolarización, absentismo y/o abandono escolar temprano:
+2. Los centros docentes, dentro de su autonomía y bajo la supervisión del servicio territorial de Inspección Educativa, adaptarán el desarrollo de esos protocolos en sus normas de organización, funcionamiento y convivencia. En todo caso, de conformidad con el artículo 23.3 del [Decreto 229/2011](./D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre, establecerán los procedimientos para la aplicación de los citados protocolos y recogerán, como mínimo, las siguientes actuaciones ante situaciones de desescolarización, absentismo y/o abandono escolar temprano:
 
 a) Control y registro de las incidencias en la asistencia del alumnado a los centros docentes.
 
@@ -577,7 +577,7 @@ c) Si procede, traslado de la información, por parte de la dirección del centr
 
 ### Artículo 39. Plan autonómico de promoción de la escolarización y de la formación
 
-1. De conformidad con el artículo 24 del Decreto 229/2011, de 7 de diciembre, la Consellería de Cultura, Educación y Universidad impulsará la puesta en marcha del Plan autonómico de promoción de la escolarización y prevención del absentismo y el abandono escolar temprano, en el cual se integren actuaciones de los servicios educativos, sociales, de salud, de empleo y, en general, de cuantas administraciones promuevan y desarrollen actuaciones destinadas a la reducción del absentismo y del abandono escolar del alumnado.
+1. De conformidad con el artículo 24 del [Decreto 229/2011](./D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre, la Consellería de Cultura, Educación y Universidad impulsará la puesta en marcha del Plan autonómico de promoción de la escolarización y prevención del absentismo y el abandono escolar temprano, en el cual se integren actuaciones de los servicios educativos, sociales, de salud, de empleo y, en general, de cuantas administraciones promuevan y desarrollen actuaciones destinadas a la reducción del absentismo y del abandono escolar del alumnado.
 
 2. El Plan autonómico de promoción de la escolarización y de la formación considerará, como mínimo, las siguientes líneas de actuación:
 
@@ -618,13 +618,13 @@ El Plan general de atención a la diversidad
 
 ### Artículo 41. Concepto de medidas de atención a la diversidad
 
-De conformidad con el artículo 7 del Decreto 229/2011, de 7 de diciembre, son medidas de atención a la diversidad las actuaciones, estrategias y/o programas destinados a proporcionar una respuesta ajustada a las necesidades educativas del alumnado. Estas medidas se clasifican en ordinarias y extraordinarias y estarán recogidas en el Plan general de atención a la diversidad y en las concreciones anuales de dicho plan.
+De conformidad con el artículo 7 del [Decreto 229/2011](./D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre, son medidas de atención a la diversidad las actuaciones, estrategias y/o programas destinados a proporcionar una respuesta ajustada a las necesidades educativas del alumnado. Estas medidas se clasifican en ordinarias y extraordinarias y estarán recogidas en el Plan general de atención a la diversidad y en las concreciones anuales de dicho plan.
 
 ## Sección 1ª. Medidas ordinarias
 
 ### Artículo 42. Concepto
 
-De conformidad con el artículo 8 del Decreto 229/2011, de 7 de diciembre, se consideran medidas ordinarias de atención a la diversidad todas las que faciliten la adecuación del currículo prescriptivo, sin alteración significativa de sus objetivos, de los contenidos ni de los criterios de evaluación, al contexto sociocultural de los centros docentes y a las características del alumnado.
+De conformidad con el artículo 8 del [Decreto 229/2011](./D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre, se consideran medidas ordinarias de atención a la diversidad todas las que faciliten la adecuación del currículo prescriptivo, sin alteración significativa de sus objetivos, de los contenidos ni de los criterios de evaluación, al contexto sociocultural de los centros docentes y a las características del alumnado.
 
 ### Artículo 43. Adecuación de la estructura organizativa del centro, y de la organización y la gestión del aula a las características del alumnado
 
@@ -672,7 +672,7 @@ Artículo 45. Metodologías basadas en el trabajo colaborativo en grupos heterog
 
 5. La jefatura de estudios llevará un registro del alumnado derivado, el profesorado que lo deriva y los motivos.
 
-6. En su caso, esta aula podrá emplearse con los mismos fines que el aula de convivencia inclusiva a la que se refiere el artículo 25 del Decreto 8/2015, de 8 de enero, por el que se desarrolla la Ley 4/2011, de 30 de junio, de convivencia y participación de la comunidad educativa en materia de convivencia escolar.
+6. En su caso, esta aula podrá emplearse con los mismos fines que el aula de convivencia inclusiva a la que se refiere el artículo 25 del [Decreto 8/2015](../07_convivencia_bienestar_y_protocolos/D8_2015_desarrollo_ley_convivencia_participacion_comunidad_educativa.md), de 8 de enero, por el que se desarrolla la [Ley 4/2011](../07_convivencia_bienestar_y_protocolos/L4_2011_convivencia_participacion_comunidad_educativa.md), de 30 de junio, de convivencia y participación de la comunidad educativa en materia de convivencia escolar.
 
 ### Artículo 48. Refuerzo educativo y apoyo del profesorado con disponibilidad horaria
 
@@ -772,7 +772,7 @@ g) Acreditación de la información a la familia.
 
 2. Teniendo en cuenta la igualdad de oportunidades para desarrollar los valores del principio de igualdad de trato y no discriminación por razones de nacimiento, origen racial o étnico, sexo, discapacidad, edad, enfermedad, religión o creencias, ni por ninguna otra condición ni circunstancia personal ni social, así como la prevención de la violencia de género, los centros docentes desarrollarán programas de habilidades y competencias sociales para la totalidad del alumnado, en los que se promueva la adquisición de las competencias sociales y cognitivas necesarias para favorecer la empatía, la autoestima, la comprensión de las demás personas y la interacción satisfactoria con ellas, la solidaridad, el respeto y la tolerancia ante las discrepancias, la expresión correcta de las propias opiniones y de los sentimientos, y todo lo que signifique la mejora de las relaciones y de la convivencia. Estas actuaciones se desarrollarán en todas las áreas, materias, ámbitos o módulos, y tendrán la consideración de elementos transversales del currículo.
 
-Igualmente, de conformidad con el artículo 24 del Decreto 8/2015, de 8 de enero, por el que se desarrolla la Ley 4/2011, de 30 de junio, de convivencia y participación de la comunidad educativa en materia de convivencia escolar, el departamento de orientación de cada centro elaborará y desarrollará un programa que contribuya a la adquisición de habilidades y competencias sociales por parte del alumnado como complemento de las medidas correctoras de las conductas contrarias a la convivencia, dirigido al alumnado que incurra reiteradamente en conductas disruptivas, con la finalidad de mejorar su integración en el centro docente. Asimismo, se elaborará y se desarrollará un programa que contribuya a la adquisición de habilidades y competencias sociales específico para aquel alumnado que, como consecuencia de la imposición de las medidas correctoras, esté temporalmente privado de su derecho de asistencia al centro. Este programa se aplicará coordinadamente entre el departamento de orientación y el profesorado tutor, que procurarán implicar al resto del profesorado y a las familias y, en su caso, a los servicios sociales correspondientes, para lograr conjuntamente el desarrollo adecuado del proceso educativo y de las acciones propuestas.
+Igualmente, de conformidad con el artículo 24 del [Decreto 8/2015](../07_convivencia_bienestar_y_protocolos/D8_2015_desarrollo_ley_convivencia_participacion_comunidad_educativa.md), de 8 de enero, por el que se desarrolla la [Ley 4/2011](../07_convivencia_bienestar_y_protocolos/L4_2011_convivencia_participacion_comunidad_educativa.md), de 30 de junio, de convivencia y participación de la comunidad educativa en materia de convivencia escolar, el departamento de orientación de cada centro elaborará y desarrollará un programa que contribuya a la adquisición de habilidades y competencias sociales por parte del alumnado como complemento de las medidas correctoras de las conductas contrarias a la convivencia, dirigido al alumnado que incurra reiteradamente en conductas disruptivas, con la finalidad de mejorar su integración en el centro docente. Asimismo, se elaborará y se desarrollará un programa que contribuya a la adquisición de habilidades y competencias sociales específico para aquel alumnado que, como consecuencia de la imposición de las medidas correctoras, esté temporalmente privado de su derecho de asistencia al centro. Este programa se aplicará coordinadamente entre el departamento de orientación y el profesorado tutor, que procurarán implicar al resto del profesorado y a las familias y, en su caso, a los servicios sociales correspondientes, para lograr conjuntamente el desarrollo adecuado del proceso educativo y de las acciones propuestas.
 
 Estos programas formarán parte del Plan general de atención a la diversidad, y su seguimiento y su evaluación los realizará el departamento de orientación, junto con dicho plan.
 
@@ -780,7 +780,7 @@ Estos programas formarán parte del Plan general de atención a la diversidad, y
 
 ### Artículo 54. Concepto
 
-De conformidad con el artículo 9 del Decreto 229/2011, de 7 de diciembre, se consideran medidas extraordinarias de atención a la diversidad todas las dirigidas a dar respuesta a las necesidades educativas del alumnado con necesidad específica de apoyo educativo que pueden requerir modificaciones significativas del currículo ordinario y/o suponer cambios esenciales en el ámbito organizativo, así como, en su caso, en los elementos de acceso al currículo o en la modalidad de escolarización. Se aplicarán una vez agotadas las de carácter ordinario o por resultar estas insuficientes.
+De conformidad con el artículo 9 del [Decreto 229/2011](./D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre, se consideran medidas extraordinarias de atención a la diversidad todas las dirigidas a dar respuesta a las necesidades educativas del alumnado con necesidad específica de apoyo educativo que pueden requerir modificaciones significativas del currículo ordinario y/o suponer cambios esenciales en el ámbito organizativo, así como, en su caso, en los elementos de acceso al currículo o en la modalidad de escolarización. Se aplicarán una vez agotadas las de carácter ordinario o por resultar estas insuficientes.
 
 ### Artículo 55. Adaptaciones curriculares
 
@@ -1118,7 +1118,7 @@ Con carácter general, las medidas de flexibilización, sean de reducción o de 
 
 2. En los programas de diversificación curricular se empleará una metodología específica que permita al alumnado alcanzar los objetivos de la etapa y las competencias correspondientes, a través de una organización en ámbitos de conocimiento, actividades prácticas y, en su caso, materias, diferente a la establecida con carácter general.
 
-3. Los programas de diversificación curricular se organizarán en los ámbitos de conocimiento que el Gobierno y las administraciones educativas definan, de conformidad con lo establecido en el artículo 27.1 de la Ley orgánica 2/2006, de 3 de mayo, de educación.
+3. Los programas de diversificación curricular se organizarán en los ámbitos de conocimiento que el Gobierno y las administraciones educativas definan, de conformidad con lo establecido en el artículo 27.1 de la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación.
 
 4. El alumnado destinatario de esta medida extraordinaria deberá cumplir, simultáneamente, los siguientes requisitos:
 
@@ -1180,7 +1180,7 @@ g) El servicio territorial de Inspección Educativa emitirá la autorización ex
 
 2. Atención educativa domiciliaria.
 
-a) De conformidad con el artículo 25.4 del Decreto 229/2011, de 7 de diciembre, será destinatario de atención educativa domiciliaria el alumnado escolarizado en centros sostenidos con fondos públicos que deba permanecer convaleciente en el domicilio por un período de tiempo superior a un mes. Igualmente, será objeto de esta atención el alumnado que padezca alguna enfermedad crónica que sea la causa de faltas de asistencia al centro de seis o más días continuados al mes dentro de un período mínimo de seis meses.
+a) De conformidad con el artículo 25.4 del [Decreto 229/2011](./D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre, será destinatario de atención educativa domiciliaria el alumnado escolarizado en centros sostenidos con fondos públicos que deba permanecer convaleciente en el domicilio por un período de tiempo superior a un mes. Igualmente, será objeto de esta atención el alumnado que padezca alguna enfermedad crónica que sea la causa de faltas de asistencia al centro de seis o más días continuados al mes dentro de un período mínimo de seis meses.
 
 La prestación de la atención educativa domiciliaria se someterá a una revisión, como mínimo, en cada evaluación, con el objetivo último de la reincorporación del alumnado a la enseñanza presencial, de modo gradual o parcial, si así se determina.
 
@@ -1220,7 +1220,7 @@ m) La organización y la supervisión de la atención educativa domiciliaria ser
 
 3. Atención educativa hospitalaria.
 
-a) De conformidad con el artículo 25.2 del Decreto 229/2011, de 7 de diciembre, será destinatario de atención educativa hospitalaria el alumnado que deba permanecer ingresado en un centro hospitalario, a tiempo completo o en hospitalización de día, en alguna de las siguientes situaciones: a) Larga hospitalización: más de treinta días. b) Media hospitalización: entre quince y treinta días. c) Corta hospitalización: menos de quince días. El alumnado de larga y media hospitalización será quien reciba atención educativa en coordinación con el centro de origen, mientras que el de corta hospitalización podrá realizar en el centro hospitalario actividades educativas de carácter general.
+a) De conformidad con el artículo 25.2 del [Decreto 229/2011](./D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre, será destinatario de atención educativa hospitalaria el alumnado que deba permanecer ingresado en un centro hospitalario, a tiempo completo o en hospitalización de día, en alguna de las siguientes situaciones: a) Larga hospitalización: más de treinta días. b) Media hospitalización: entre quince y treinta días. c) Corta hospitalización: menos de quince días. El alumnado de larga y media hospitalización será quien reciba atención educativa en coordinación con el centro de origen, mientras que el de corta hospitalización podrá realizar en el centro hospitalario actividades educativas de carácter general.
 
 b) El profesorado de la atención educativa hospitalaria informará a la madre, al padre o a las personas tutoras legales del alumnado hospitalizado de la existencia y de las características de ese servicio, en el que el alumnado de larga y media hospitalización recibirá atención educativa en coordinación con el centro docente, mientras que el de corta hospitalización realizará actividades educativas y lúdicas de carácter general. Igualmente, informará al servicio territorial de Inspección Educativa de su horario, de la coordinación con los centros docentes y del mantenimiento del vínculo con el aula ordinaria, de la relación con las familias, de la colaboración con las entidades y de todos los aspectos que considere de interés.
 
@@ -1250,7 +1250,7 @@ c) En el caso de que esta atención educativa no pueda realizarse desde el centr
 
 d) En el caso de propuesta de atención por el equipo provincial de atención virtual, la jefatura territorial emitirá una resolución que concretará la máxima asignación horaria en función de la etapa educativa de la alumna o del alumno y la duración de esa atención. La resolución se comunicará al equipo provincial de atención virtual y al centro docente, que dará traslado de esta resolución a la madre, al padre o a las personas tutoras legales de la alumna o del alumno.
 
-e) El equipo provincial de atención virtual al alumnado estará integrado por personas profesionales docentes del cuerpo de maestros y maestras, y del cuerpo de profesorado de enseñanza secundaria, para atender al alumnado de la educación básica regulada en el artículo 3.3 de la Ley orgánica 2/2006, de 3 de mayo, de educación.
+e) El equipo provincial de atención virtual al alumnado estará integrado por personas profesionales docentes del cuerpo de maestros y maestras, y del cuerpo de profesorado de enseñanza secundaria, para atender al alumnado de la educación básica regulada en el artículo 3.3 de la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación.
 
 f) El alumnado de la etapa de bachillerato que no pueda ser atendido por el centro docente recibirá atención educativa en la modalidad de educación a distancia mediante el traslado provisional de matrícula, manteniendo la plaza educativa en el centro de procedencia.
 
@@ -1282,7 +1282,7 @@ b) Su escolarización en los casos de cambio de centro docente.
 
 c) La continuidad de su proceso educativo, adoptando las medidas de atención a la diversidad que procedan, así como el cuidado de todos los aspectos que favorecen su desarrollo personal y social.
 
-2. De conformidad con el artículo 28 de la Ley 4/2011, de 30 de junio, de convivencia y participación de la comunidad educativa, se considera acoso escolar cualquier modo de vejación o malos tratos continuados en el tiempo de una alumna o de un alumno por otro u otra u otros, sea de carácter verbal, físico o psicológico, incluido el aislamiento o vacío social, con independencia del lugar en donde se produzca. Tendrán la misma consideración las conductas realizadas a través de medios electrónicos, telemáticos o tecnológicos que tengan causa en una relación que surja en el ámbito escolar. En la atención educativa de este alumnado se tendrá en cuenta:
+2. De conformidad con el artículo 28 de la [Ley 4/2011](../07_convivencia_bienestar_y_protocolos/L4_2011_convivencia_participacion_comunidad_educativa.md), de 30 de junio, de convivencia y participación de la comunidad educativa, se considera acoso escolar cualquier modo de vejación o malos tratos continuados en el tiempo de una alumna o de un alumno por otro u otra u otros, sea de carácter verbal, físico o psicológico, incluido el aislamiento o vacío social, con independencia del lugar en donde se produzca. Tendrán la misma consideración las conductas realizadas a través de medios electrónicos, telemáticos o tecnológicos que tengan causa en una relación que surja en el ámbito escolar. En la atención educativa de este alumnado se tendrá en cuenta:
 
 a) Su consideración, a todos los efectos, como alumnado con necesidad específica de apoyo educativo por sus condiciones personales o de historia escolar.
 
@@ -1362,7 +1362,7 @@ f) Programación o plan de trabajo para desarrollar en el grupo de adquisición 
 
 ### Artículo 70. Atención educativa a jóvenes embarazadas
 
-1. La atención educativa a jóvenes embarazadas se enmarca en las medidas de promoción de la escolarización y de la formación que se establecen en el Decreto 229/2011, de 7 de diciembre. Esta atención está destinada a facilitar el proceso educativo de las menores durante su embarazo y en los dos años posteriores al parto, y se recogen, entre otras, las siguientes medidas:
+1. La atención educativa a jóvenes embarazadas se enmarca en las medidas de promoción de la escolarización y de la formación que se establecen en el [Decreto 229/2011](./D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre. Esta atención está destinada a facilitar el proceso educativo de las menores durante su embarazo y en los dos años posteriores al parto, y se recogen, entre otras, las siguientes medidas:
 
 a) La alumna afectada por embarazo será considerada, a todos los efectos, como alumna con necesidad específica de apoyo educativo por sus condiciones personales o de historia escolar.
 
@@ -1386,17 +1386,17 @@ h) Se facilitarán las entradas y salidas al centro docente de la menor de edad 
 
 ### Artículo 71. Concepto de Plan general de atención a la diversidad
 
-De conformidad con el artículo 10 del Decreto 229/2011, de 7 de diciembre, el Plan general de atención a la diversidad es el documento en que se articula la atención a la diversidad a que se refiere el artículo 121.2 de la Ley orgánica 2/2006, de 3 de mayo, de educación. En este plan se concretarán todas las actuaciones y medidas de atención a la diversidad que un centro docente diseña y desarrolla para adecuar la respuesta educativa a las necesidades de la totalidad de su alumnado.
+De conformidad con el artículo 10 del [Decreto 229/2011](./D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre, el Plan general de atención a la diversidad es el documento en que se articula la atención a la diversidad a que se refiere el artículo 121.2 de la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación. En este plan se concretarán todas las actuaciones y medidas de atención a la diversidad que un centro docente diseña y desarrolla para adecuar la respuesta educativa a las necesidades de la totalidad de su alumnado.
 
 ### Artículo 72. Contenido y estructura del Plan general de atención a la diversidad
 
 1. El Plan general de atención a la diversidad representa el diseño y la organización de un centro docente, dentro de su autonomía y según sus características, para atender, considerando los principios de equidad e inclusión, a la totalidad de su alumnado. En consecuencia, en el Plan general de atención a la diversidad deben hacerse explícitas las circunstancias del centro docente, el modo de entender y de atender las singularidades de cada alumna y de cada alumno, el conjunto de medidas y/o programas con los que cuenta para hacer realidad la equidad en contextos metodológicos inclusivos, la optimización en la distribución y/u organización de los recursos, el compromiso de asesoramiento y de colaboración con las familias y las formas de realizar el seguimiento y la evaluación de todos sus planes, proyectos y/o programas.
 
-2. La estructura del Plan general de atención a la diversidad se ajustará, al menos, a lo que se dispone en el artículo 12 del Decreto 229/2011, de 7 de diciembre.
+2. La estructura del Plan general de atención a la diversidad se ajustará, al menos, a lo que se dispone en el artículo 12 del [Decreto 229/2011](./D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre.
 
 ### Artículo 73. Procedimiento de elaboración y aprobación del Plan general de atención a la diversidad
 
-1. La elaboración del Plan general de atención a la diversidad, de conformidad con el artículo 11 del Decreto 229/2011, de 7 de diciembre, es competencia del departamento de orientación de cada centro docente, de acuerdo con las directrices de la comisión de coordinación pedagógica y las aportaciones de los distintos equipos y/o departamentos.
+1. La elaboración del Plan general de atención a la diversidad, de conformidad con el artículo 11 del [Decreto 229/2011](./D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre, es competencia del departamento de orientación de cada centro docente, de acuerdo con las directrices de la comisión de coordinación pedagógica y las aportaciones de los distintos equipos y/o departamentos.
 
 2. La aprobación del Plan general de atención a la diversidad compete al consejo escolar del centro docente, previa propuesta del claustro del profesorado, entendiendo esta propuesta como informe favorable. Una vez aprobado, el Plan general de atención a la diversidad pasará a formar parte del proyecto educativo del centro.
 
@@ -1424,7 +1424,7 @@ Recursos para la equidad y la inclusión
 
 ### Artículo 77. Derecho a los recursos
 
-La Consellería de Cultura, Educación y Universidad garantiza una equitativa distribución de los recursos en el sistema educativo, por entender que son un derecho del alumnado y una forma de contribuir a la calidad educativa, a la atención a la diversidad y a la inclusión. Entre esos recursos, como se dispone en el capítulo VI del Decreto 229/2011, de 7 de diciembre, están los recursos materiales y los recursos humanos.
+La Consellería de Cultura, Educación y Universidad garantiza una equitativa distribución de los recursos en el sistema educativo, por entender que son un derecho del alumnado y una forma de contribuir a la calidad educativa, a la atención a la diversidad y a la inclusión. Entre esos recursos, como se dispone en el capítulo VI del [Decreto 229/2011](./D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre, están los recursos materiales y los recursos humanos.
 
 ### Artículo 78. Recursos materiales
 
@@ -1522,7 +1522,7 @@ f) Cualquier otra de análogo contenido o que tenga relación con las funciones 
 
 ### Artículo 84. Los centros de educación especial como centros de referencia y apoyo
 
-1. Los centros de educación especial que determine la Consellería de Cultura, Educación y Universidad, además de su labor en la escolarización de determinado alumnado con necesidades educativas especiales, como se establece en el capítulo III de esta orden, se constituirán como centros de referencia y apoyo, o centros de recursos específicos, de conformidad con el artículo 20 del Decreto 229/2011, de 7 de diciembre.
+1. Los centros de educación especial que determine la Consellería de Cultura, Educación y Universidad, además de su labor en la escolarización de determinado alumnado con necesidades educativas especiales, como se establece en el capítulo III de esta orden, se constituirán como centros de referencia y apoyo, o centros de recursos específicos, de conformidad con el artículo 20 del [Decreto 229/2011](./D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre.
 
 2. En cuanto que centros de referencia y apoyo, estos centros de educación especial desarrollarán las siguientes funciones:
 
@@ -1550,7 +1550,7 @@ c) Resolución del servicio territorial de Inspección Educativa sobre lo solici
 
 ### Artículo 85. Organización de las enseñanzas en los centros de educación especial
 
-1. De conformidad con el artículo 20 del Decreto 229/2011, de 7 de diciembre, las enseñanzas en los centros de educación especial y en las unidades de educación especial abordarán una educación básica obligatoria y una formación profesional adaptada y de transición a la vida adulta.
+1. De conformidad con el artículo 20 del [Decreto 229/2011](./D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre, las enseñanzas en los centros de educación especial y en las unidades de educación especial abordarán una educación básica obligatoria y una formación profesional adaptada y de transición a la vida adulta.
 
 2. La educación básica obligatoria tendrá una duración mínima de diez años y se centrará en el desarrollo de los objetivos y las competencias en el grado en que las características personales del alumnado lo posibiliten, pudiendo incorporar formación adaptada a las necesidades del alumnado, que promuevan la adquisición de los aprendizajes para facilitar su transición a la vida adulta. Esta educación tendrá en cuenta lo siguiente:
 
@@ -1598,7 +1598,7 @@ Participación, colaboración y coordinación
 
 ### Artículo 86. La participación, la colaboración y la coordinación como principios
 
-1. De conformidad con el capítulo VII del Decreto 229/2011, de 7 de diciembre, y con el artículo 4 de esta misma orden, la Consellería de Cultura, Educación y Universidad debe promover la participación de todos los sectores que colaboran en la educación del alumnado, así como la coordinación de sus actuaciones, por el valor educativo que tienen esos aspectos y por entender que en la educación debe participar el conjunto de la sociedad.
+1. De conformidad con el capítulo VII del [Decreto 229/2011](./D229_2011_atencion_diversidad_alumnado_centros_docentes.md), de 7 de diciembre, y con el artículo 4 de esta misma orden, la Consellería de Cultura, Educación y Universidad debe promover la participación de todos los sectores que colaboran en la educación del alumnado, así como la coordinación de sus actuaciones, por el valor educativo que tienen esos aspectos y por entender que en la educación debe participar el conjunto de la sociedad.
 
 2. Los proyectos educativos de los centros docentes tienen que considerar la atención a la diversidad como una labor compartida con las familias y con las administraciones, entidades, asociaciones y otras organizaciones sin ánimo de lucro que tengan entre sus competencias y/o fines la prevención, la detección temprana y, en su caso, la intervención educativa con determinados alumnos y alumnas.
 
@@ -1626,7 +1626,7 @@ Artículo 88. La participación, la colaboración y la coordinación de entidade
 
 1. La coordinación entre los centros docentes se considera un mecanismo de inclusión del alumnado, por su valor en el conocimiento y en el ajuste inicial a la realidad de cada alumna y de cada alumno. En consecuencia, los centros docentes deben diseñar actuaciones destinadas a facilitar y/o a obtener ese conocimiento inicial.
 
-2. Además de lo dispuesto en el artículo 40 de esta orden, cuando una alumna o un alumno se trasladen de un centro docente a otro, el centro de procedencia debe facilitar al de destino la información relevante sobre el proceso educativo de la alumna o del alumno, sobre la metodología seguida y sobre las medidas de atención a la diversidad con las que contó. Esa información se trasladará, en su caso, según lo dispuesto en la normativa que regula la evaluación y/o los procesos de admisión del alumnado. En los demás casos, la información que se traslade respetará lo dispuesto en las normas que regulan la protección de datos de carácter personal, en especial lo dispuesto en la Ley orgánica 3/2018, de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales, y se trasladará del centro de origen al de destino a través de la madre, del padre o de las personas tutoras legales.
+2. Además de lo dispuesto en el artículo 40 de esta orden, cuando una alumna o un alumno se trasladen de un centro docente a otro, el centro de procedencia debe facilitar al de destino la información relevante sobre el proceso educativo de la alumna o del alumno, sobre la metodología seguida y sobre las medidas de atención a la diversidad con las que contó. Esa información se trasladará, en su caso, según lo dispuesto en la normativa que regula la evaluación y/o los procesos de admisión del alumnado. En los demás casos, la información que se traslade respetará lo dispuesto en las normas que regulan la protección de datos de carácter personal, en especial lo dispuesto en la [Ley orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales, y se trasladará del centro de origen al de destino a través de la madre, del padre o de las personas tutoras legales.
 
 3. El centro de destino del alumnado tratará la información recibida del centro de procedencia con la debida confidencialidad y con respecto a la protección de datos de carácter personal.
 
@@ -1780,7 +1780,7 @@ j) La colaboración con las organizaciones sin ánimo de lucro.
 
 ### Disposición adicional única. Protección de datos
 
-En cuanto a los datos personales del alumnado o, en su caso, de las personas progenitoras o representantes legales de este, se observará lo dispuesto en la disposición adicional vigesimotercera de la Ley orgánica 2/2006, de 3 de mayo, de educación, y demás legislación vigente de protección de datos de carácter personal.
+En cuanto a los datos personales del alumnado o, en su caso, de las personas progenitoras o representantes legales de este, se observará lo dispuesto en la disposición adicional vigesimotercera de la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación, y demás legislación vigente de protección de datos de carácter personal.
 
 ### Disposición derogatoria única. Derogación normativa
 
@@ -1810,3 +1810,15 @@ Santiago de Compostela, 8 de septiembre de 2021
 
 Román Rodríguez González
 Conselleiro de Cultura, Educación y Universidad
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**D229_2011 Atencion a la Diversidad**](./D229_2011_atencion_diversidad_alumnado_centros_docentes.md)
+- [**D8_2015 Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D8_2015_desarrollo_ley_convivencia_participacion_comunidad_educativa.md)
+- [**L4_2011 Convivencia y Participacion**](../07_convivencia_bienestar_y_protocolos/L4_2011_convivencia_participacion_comunidad_educativa.md)
+

@@ -15,7 +15,7 @@ fecha_disposicion: '2025-09-01'
 fecha_publicacion: '2025-09-08'
 boletin: DOG
 numero_boletin: '173'
-estado: Vigente
+estado: Derogada
 redaccion: original
 fuente_oficial: https://www.xunta.gal/dog/
 clasificacion:
@@ -31,6 +31,10 @@ tags:
 relaciones:
   fundamentado_en:
   - norma_id: norm-gal-d-138-2024
+  derogado_por:
+  - norma_id: norm-gal-r-2026-06-11-instrucciones-ensenanzas
+    motivo: Superada para el curso 2026/2027 por la Resolución de 11 de junio de 2026,
+      de instrucciones para el desarrollo de las enseñanzas.
 fundamentos_derecho:
 - norma_id: norm-gal-d-138-2024
 - norma_id: norm-gal-d-229-2011
@@ -92,6 +96,7 @@ Esta resolución producirá efectos a partir do día seguinte ao da súa publica
 
 ### Relaciones Directas
 - **Fundamentado en**: [**D138_2024 Estrutura Organica Conselleria Educacion**](../01_marco_normativo_general_y_organico/D138_2024_estrutura_organica_conselleria_educacion_ciencia_universidades_fp.md)
+- **Derogado por**: [**R11_06_2026 Instrucciones Desarrollo Infantil Primaria ESO y Bachillerato 2026-2027 Galicia**](./R11_6_2026_instrucciones_desarrollo_infantil_primaria_eso_bachillerato_2026_2027.md)
 
 ### Fundamentos de Derecho
 - [**D138_2024 Estrutura Organica Conselleria Educacion**](../01_marco_normativo_general_y_organico/D138_2024_estrutura_organica_conselleria_educacion_ciencia_universidades_fp.md)

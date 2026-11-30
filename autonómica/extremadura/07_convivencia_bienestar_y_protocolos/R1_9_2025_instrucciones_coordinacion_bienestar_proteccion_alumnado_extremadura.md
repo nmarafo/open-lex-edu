@@ -15,7 +15,7 @@ fecha_disposicion: '2025-09-01'
 fecha_publicacion: '2025-09-05'
 boletin: DOE
 numero_boletin: '172'
-estado: Vigente
+estado: Derogada
 redaccion: original
 fuente_oficial: https://educarex.es/
 clasificacion:
@@ -33,6 +33,10 @@ relaciones:
   - norma_id: norm-es-lo-8-2021
   fundamentado_en:
   - norma_id: norm-ext-d-50-2007
+  derogado_por:
+  - norma_id: norm-ext-i-1-2026-bienestar-emocional
+    motivo: Superada para el curso 2026/2027 por la Instrucción 1/2026 (Programa de
+      Bienestar Emocional y Protección) y la Instrucción 11/2026 (UBEP).
 fundamentos_derecho:
 - norma_id: norm-es-lo-8-2021
 - norma_id: norm-ext-d-50-2007
@@ -95,6 +99,7 @@ Las presentes instrucciones surtirán efectos desde el inicio del curso escolar 
 ### Relaciones Directas
 - **Desarrolla**: [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
 - **Fundamentado en**: [**D50_2007 Derechos Deberes Convivencia Escolar**](./D50_2007_derechos_deberes_alumnado_normas_convivencia.md)
+- **Derogado por**: [**R30_06_2026 Instruccion 1/2026 Programa Bienestar Emocional y Proteccion 2026-2027 Extremadura**](./R30_6_2026_instruccion_programa_bienestar_emocional_proteccion_2026_2027.md)
 
 ### Fundamentos de Derecho
 - [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)

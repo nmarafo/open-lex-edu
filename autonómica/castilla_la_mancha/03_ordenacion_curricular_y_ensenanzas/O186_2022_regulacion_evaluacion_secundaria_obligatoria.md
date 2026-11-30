@@ -33,8 +33,11 @@ relaciones:
 fundamentos_derecho:
 - norma_id: norm-es-rd-217-2022
 - norma_id: norm-clm-d82-2022
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-clm-l-7-2010
 ---
-
 # Orden 186/2022, de 27 de septiembre, de la Consejería de Educación, Cultura y Deportes, por la que se regula la evaluación en la etapa de Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha.
 
 ## Preámbulo
@@ -45,12 +48,12 @@ Orden 186/2022, de 27 de septiembre, de la Consejería de Educación, Cultura y 
 evaluación en la etapa de Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha.
 [2022/8985]
 Preámbulo
-Tras la entrada en vigor del Real Decreto 217/2022, de 5 de abril, por el que se establece la ordenación y las enseñanzas
+Tras la entrada en vigor del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 5 de abril, por el que se establece la ordenación y las enseñanzas
 mínimas de Educación Secundaria Obligatoria, el Gobierno de Castilla-La Mancha, en desarrollo de aquel, ha aprobado
-el Decreto 82/2022, de 12 de julio, por el que se establece la ordenación y el currículo de Educación Secundaria
+el [Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12 de julio, por el que se establece la ordenación y el currículo de Educación Secundaria
 Obligatoria en la comunidad autónoma de Castilla-La Mancha, desarrollando las enseñanzas mínimas y determinando
 los principios, características, competencias específicas y criterios de la evaluación en esta etapa.
-Asimismo, el artículo 16 del Decreto 82/2022, de 12 de julio, indica que la evaluación en esta etapa será continua,
+Asimismo, el artículo 16 del [Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12 de julio, indica que la evaluación en esta etapa será continua,
 formativa e integradora, entendiendo que el carácter integrador de la evaluación no debe impedir que el profesorado
 realice, de manera diferenciada, la evaluación de cada materia o ámbito, teniendo en cuenta sus criterios de evaluación.
 La evaluación integradora implica que, desde todas y cada una de las materias o ámbitos, deberá tenerse en cuenta la
@@ -99,10 +102,10 @@ Diversificación Curricular o a un Ciclo Formativo de Grado Básico.
 Procede, por lo tanto, regular la evaluación del alumnado de esta etapa, concretando determinados aspectos y
 estableciendo los documentos básicos de la misma, sin perjuicio de la autonomía de la que gozan los centros
 docentes.
-La presente orden se adecua a los principios de buena regulación previstos en el artículo 129 de la Ley 39/2015,
+La presente orden se adecua a los principios de buena regulación previstos en el artículo 129 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md),
 de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas. En lo que se refiere a
 los principios de necesidad y eficacia, se trata de una norma necesaria para la regulación de la evaluación en esta
-etapa, conforme a la nueva redacción de la Ley Orgánica 2/2006, de 3 de mayo. De acuerdo con el principio de
+etapa, conforme a la nueva redacción de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo. De acuerdo con el principio de
 proporcionalidad, contiene la regulación imprescindible de la estructura de estas enseñanzas, al no existir ninguna
 alternativa regulatoria menos restrictiva de derechos. Conforme a los principios de seguridad jurídica y eficiencia,
 resulta coherente con el ordenamiento jurídico y permite una gestión más eficiente de los recursos públicos. Cumple
@@ -113,14 +116,14 @@ En la elaboración de esta norma han participado el Consejo Escolar de Castilla-
 preceptivo dictamen y la Mesa Sectorial de Educación no universitaria.
 En virtud de lo expuesto, y en ejercicio de las competencias atribuidas por el Decreto 84/2019, de 16 de julio, por
 el que se establece la estructura orgánica y distribución de competencias de la Consejería de Educación, Cultura y
-Deportes y en la habilitación normativa establecida en la disposición final segunda del Decreto 82/2022, de 12 de
+Deportes y en la habilitación normativa establecida en la disposición final segunda del [Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12 de
 julio, dispongo:
 ## Capítulo I. Disposiciones generales
 ### Artículo 1. Objeto y ámbito de aplicación.
 1. La presente orden tiene por objeto regular la evaluación en la etapa de Educación Secundaria Obligatoria en los
 centros docentes de Castilla-La Mancha que impartan esta enseñanza.
 2. La evaluación en la etapa de Educación Secundaria Obligatoria se realizará según lo dispuesto en el capítulo III
-del Decreto 82/2022, de 12 de julio, por el que se establece la ordenación y el currículo de Educación Secundaria
+del [Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12 de julio, por el que se establece la ordenación y el currículo de Educación Secundaria
 Obligatoria, en la comunidad autónoma de Castilla-La Mancha.
 ### Artículo 2. Definición.
 1. La evaluación, en esta etapa, estará orientada a valorar los procedimientos llevados a cabo en el desarrollo del
@@ -258,9 +261,9 @@ Obligatoria, para determinar el grado de logro de los objetivos y de adquisició
 Esta evaluación, responsabilidad de la Consejería competente en materia de educación, tendrá carácter informativo,
 formativo y orientador para los centros, para el profesorado, para el alumnado y sus padres, madres, tutores o
 tutoras legales, además de para el conjunto de la comunidad educativa. Esta evaluación, de carácter censal, tendrá
-como marco de referencia el establecido en el artículo 144.1 de la Ley Orgánica 2/2006, de 3 de mayo.
+como marco de referencia el establecido en el artículo 144.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 2. A partir del resultado de las pruebas de evaluación de diagnóstico, tal como se establece en el artículo 21 de la
-Ley Orgánica 2/2006, de 3 de mayo, los centros docentes elaborarán propuestas de actuación, dentro del marco
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, los centros docentes elaborarán propuestas de actuación, dentro del marco
 de los planes de mejora referidos en el artículo 121 de la misma ley, que contribuirán a que el alumnado alcance
 el necesario grado de logro de los objetivos y de adquisición de las competencias correspondientes, permitiendo
 adoptar medidas de mejora de la calidad y de la equidad en la educación, para orientar la práctica docente.
@@ -345,7 +348,7 @@ exclusivamente, a la finalización del segundo año del programa.
 7. De forma excepcional, se podrá permanecer un año más en el cuarto curso, aunque se haya agotado el máximo
 de permanencia, siempre que el equipo docente considere que esta medida favorece la consecución de los objetivos
 y la adquisición de las competencias clave establecidas en el Perfil de salida. En este caso, se podrá prolongar un
-año el límite de edad al que se refiere el artículo 5.1 del Decreto 82/2022, de 12 de julio.
+año el límite de edad al que se refiere el artículo 5.1 del [Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12 de julio.
 8. En todo caso, la permanencia en el mismo curso se planificará de manera que las condiciones curriculares se
 adapten a las necesidades del alumnado y estén orientadas no solo a la superación de las dificultades detectadas,
 sino también al avance en los aprendizajes ya adquiridos y a la profundización en los mismos. Estas condiciones se
@@ -356,7 +359,7 @@ generales para el desarrollo de estas medidas, con el asesoramiento y apoyo de l
 1. Obtendrán el título de Graduado o Graduada en Educación Secundaria Obligatoria los alumnos y alumnas que, al
 terminar la Educación Secundaria Obligatoria, hayan adquirido, a juicio del equipo docente, las competencias clave
 establecidas en el Perfil de salida y alcanzado los objetivos de la etapa, sin perjuicio de lo establecido en el artículo
-29.2 del Decreto 82/2022, de 12 de julio.
+29.2 del [Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12 de julio.
 2. Las decisiones sobre la obtención del título serán adoptadas, de forma colegiada, por el profesorado de cada
 alumno o alumna. Se tendrá en cuenta el esfuerzo, la implicación y dedicación del alumnado, así como la regularidad
 de la asistencia y su participación en todas las pruebas o actividades de evaluación, incluidas las de los planes de
@@ -381,7 +384,7 @@ alumna deberá sustituirla por otra de las materias optativas que, debidamente a
 que se traslada. Esta circunstancia se hará constar en los documentos de evaluación.
 ### Artículo 15. Obtención del Título de Graduado o Graduada en Educación Secundaria Obligatoria de forma
 extraordinaria.
-En el artículo 19.5 del Decreto 82/2022, de 12 de julio, se establece que quienes, una vez finalizado el proceso de
+En el artículo 19.5 del [Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12 de julio, se establece que quienes, una vez finalizado el proceso de
 evaluación de cuarto curso de Educación Secundaria Obligatoria, no hayan obtenido el título y hayan superado los
 límites de edad establecidos, teniendo en cuenta, asimismo, la prolongación excepcional de la permanencia en la
 AÑO XLI  Núm. 189
@@ -398,7 +401,7 @@ Secundaria Obligatoria.
 La Consejería competente en materia de educación, de acuerdo con lo dispuesto en el artículo 68.2 de la Ley
 Orgánica 2/2006, de 3 de mayo, convocará anualmente pruebas para que las personas mayores de dieciocho años
 puedan obtener, directamente, el título de Graduado o Graduada en Educación Secundaria Obligatoria, siempre que
-demuestren haber alcanzado los objetivos establecidos en el artículo 7 del Decreto 82/2022, de 12 de julio, además
+demuestren haber alcanzado los objetivos establecidos en el artículo 7 del [Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12 de julio, además
 de haber logrado la adquisición de las competencias clave previstas en el Perfil de salida, según está regulado en
 el mismo decreto.
 ## Capítulo III. Información del proceso de aprendizaje
@@ -449,7 +452,7 @@ incorporación a un Programa de Diversificación Curricular o a un Ciclo Formati
 4. Igualmente, al finalizar la etapa o, en su caso, al concluir su escolarización, se incluirá una propuesta sobre la
 opción u opciones académicas, formativas o profesionales que se consideren más convenientes.
 5. Los centros deberán informar y orientar al alumnado, también en el tercer curso, con el fin de que la elección de las
-opciones y materias a las que se refiere el artículo 10.2 del Decreto 82/2022, de 12 de julio, sea la más adecuada para
+opciones y materias a las que se refiere el artículo 10.2 del [Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12 de julio, sea la más adecuada para
 sus intereses y su orientación formativa posterior, evitando condicionamientos derivados de estereotipos de género.
 Esta propuesta se podrá incluir en el consejo orientador, para facilitar su progreso académico o profesional.
 6. La propuesta del consejo orientador podrá realizarse también para el alumnado de primer curso, siempre que se
@@ -463,7 +466,7 @@ c) El expediente académico
 d) El informe personal por traslado, en su caso.
 2. El historial académico y el informe personal por traslado se consideran documentos básicos para garantizar la
 movilidad del alumnado por todo el territorio nacional.
-3. Los documentos oficiales de evaluación recogerán la referencia al Decreto 82/2022, de 12 de julio, como norma
+3. Los documentos oficiales de evaluación recogerán la referencia al [Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12 de julio, como norma
 reguladora del currículo correspondiente, en la comunidad autónoma de Castilla-La Mancha.
 ### Artículo 20. Actas de evaluación.
 1. Las actas de evaluación son documentos oficiales de evaluación. Se extenderán para cada uno de los cursos y
@@ -508,7 +511,7 @@ consignando, además, los cursados en los programas bilingües y/o plurilingües
 promoción, permanencia y, en su caso, titulación, junto con, si existieran, las medidas de inclusión educativa que
 se hayan adoptado para el alumno o alumna, además de, cuando proceda, los datos médicos y psicopedagógicos
 relevantes, así como cualquier otro documento que se considere necesario y la fecha de entrega de la certificación
-oficial de haber concluido la escolarización obligatoria a la que se refiere el artículo 19.4 del Decreto 82/2022, de
+oficial de haber concluido la escolarización obligatoria a la que se refiere el artículo 19.4 del [Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de
 12 de julio, denominada certificado de estudios cursados. Asimismo, quedará reflejada la fecha de la entrega del
 historial académico del alumno o alumna.
 3. En el caso de que existan materias que hayan sido cursadas, de forma integrada, en un ámbito, en el expediente
@@ -554,7 +557,7 @@ alcancen el título de Graduado o Graduada, recibirán una certificación oficia
 cursados.
 2. El centro educativo entregará, igualmente, el certificado de estudios cursados al alumnado que vaya a
 incorporarse a un Ciclo Formativo de Grado Básico tras haber cursado tercero de Educación Secundaria Obligatoria
-o, excepcionalmente, el segundo curso, como señala el artículo 34.1 del Decreto 82/2022, de 12 de julio.
+o, excepcionalmente, el segundo curso, como señala el artículo 34.1 del [Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12 de julio.
 3. De igual manera, a petición del alumno o alumna mayor de edad o de los padres, madres o personas que ejerzan
 la tutoría legal, se entregará este certificado cuando se incorpore a un centro extranjero, en España o en el exterior,
 que no imparta enseñanzas del sistema educativo español. Dicho certificado será emitido por el centro educativo en
@@ -629,15 +632,15 @@ AÑO XLI  Núm. 189
 30 de septiembre de 2022
 33845
 
-las garantías y los requisitos establecidos por la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos
-Personales y Garantía de los Derechos Digitales, por la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo
+las garantías y los requisitos establecidos por la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos
+Personales y Garantía de los Derechos Digitales, por la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo
 Común de las Administraciones Públicas y por la normativa que las desarrolla.
 4. El expediente electrónico estará constituido, al menos, por los datos contenidos en los documentos oficiales de
 evaluación, y cumplirá con lo establecido en el Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema
 Nacional de Interoperabilidad en el ámbito de la Administración Electrónica.
 5. Los datos contenidos en los documentos oficiales de evaluación del expediente electrónico, descrito en la
 presente orden, estarán de acuerdo con lo previsto en el artículo 111.bis y en el apartado 4 de la disposición
-adicional vigesimotercera de la Ley Orgánica 2/2006, de 3 de mayo que, junto con otras normas, garantizan la
+adicional vigesimotercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo que, junto con otras normas, garantizan la
 interoperabilidad entre los distintos sistemas de información utilizados en el sistema educativo español.
 ## Capítulo V. Participación en el proceso de enseñanza-aprendizaje
 ### Artículo 29. Colaboración de las familias o tutoras y tutores legales en el proceso de evaluación.
@@ -648,7 +651,7 @@ su participación y promoviendo su implicación.
 2. El propio alumno o alumna, en el caso de que sea mayor de edad, los padres, madres, o quien ejerza la tutela
 legal, si este fuera menor, tendrán derecho a conocer las decisiones relativas a la evaluación y promoción, así como
 a acceder a los documentos oficiales de evaluación referidos al alumno o alumna, a las pruebas y documentos de
-las evaluaciones que se realicen, sin perjuicio del respeto a las garantías establecidas en la Ley Orgánica 3/2018, de
+las evaluaciones que se realicen, sin perjuicio del respeto a las garantías establecidas en la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de
 5 de diciembre, junto con la restante normativa aplicable en materia de protección de datos de carácter personal. A
 tal fin, el acceso a las actas de evaluación podrá sustituirse por un boletín individualizado, que incluya la información
 del acta referida al alumno o alumna de que se trate.
@@ -797,16 +800,16 @@ la seguridad y confidencialidad de estos, se estará a lo dispuesto en la legisl
 de datos de carácter personal, en particular, a lo establecido en el Reglamento (UE) 2016/679, del Parlamento
 Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecta
 al tratamiento de datos personales y a la libre circulación de estos datos, por el que se deroga la Directiva 95/46/
-CE (Reglamento General de Protección de Datos); en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de
+CE (Reglamento General de Protección de Datos); en la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de
 Datos Personales y Garantías de los Derechos Digitales; así como en lo previsto sobre esta materia en la legislación
-educativa, en especial, en la disposición adicional vigesimotercera de la Ley Orgánica 2/2006, de 3 de mayo y en las
+educativa, en especial, en la disposición adicional vigesimotercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo y en las
 demás normas y disposiciones que se dicten en desarrollo de las anteriores.
 ### Disposición transitoria única. Vigencia de los documentos oficiales de evaluación.
 1. Para cerrar el historial y el expediente académicos de los alumnos y alumnas que hayan cursado determinadas
-enseñanzas sin concluirlas con anterioridad a la entrada en vigor del Decreto 82/2022, de 12 de julio, se debe
+enseñanzas sin concluirlas con anterioridad a la entrada en vigor del [Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12 de julio, se debe
 proceder de la siguiente forma:
 a) En el curso 2022-2023, la evaluación del alumnado de los cursos primero y tercero de Educación Secundaria
-Obligatoria se llevará a cabo según lo establecido en el Decreto 82/2022, de 12 de julio. Al finalizar dicho curso
+Obligatoria se llevará a cabo según lo establecido en el [Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12 de julio. Al finalizar dicho curso
 académico, se completará la documentación oficial conforme a los modelos establecidos en la presente orden,
 debiendo cerrarla mediante la diligencia indicada en el anexo IX.
 b) En el curso 2023-2024, la evaluación del alumnado de los cursos segundo y cuarto de Educación Secundaria
@@ -817,7 +820,7 @@ mediante la diligencia indicada en el anexo X.
 de un historial anterior. Este último se unirá al nuevo, en el que se hará constar dicha circunstancia, según se indica
 en el anexo XI. Asimismo, esta información se trasladará al expediente académico del alumno o alumna.
 ### Disposición derogatoria única.
-A partir de la total implantación del Decreto 82/2022, de 12 de julio, quedan derogadas las siguientes normas:
+A partir de la total implantación del [Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12 de julio, quedan derogadas las siguientes normas:
 a) Orden de 15/04/2016, de la Consejería de Educación, Cultura y Deportes por la que se regula la evaluación del
 alumnado en la Educación Secundaria Obligatoria, en la comunidad autónoma de Castilla-La Mancha.
 b) Orden 105/2017, de 26 de mayo, de la Consejería de Educación, Cultura y Deportes, por la que se establecen los
@@ -845,7 +848,7 @@ Cód. centro:
 Nombre centro:
 RESULTADOS ACADÉMICOS DE LA EVALUACIÓN: __________________________________                           Local.:                                              (                                  )
 UNIDAD: ____________
-Decreto 82/2022, de 12 de julio, por el que se establece el currículo de Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha.
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12 de julio, por el que se establece el currículo de Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha.
 Las actas de evaluación incluirán:
 1. Resumen estadístico.
 Se realizará en una tabla, que contendrá los siguientes campos:
@@ -1049,7 +1052,7 @@ de
 Protección
 de
 Datos.
-Ley Orgánica 2/2006, de 3 de mayo, de Educación / Ley 7/2010, de 20 de julio, de Educación de Castilla-La
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación / [Ley 7/2010](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md), de 20 de julio, de Educación de Castilla-La
 Mancha
 Origen de los datos
 El propio interesado o su representante legal, administraciones públicas
@@ -1079,7 +1082,7 @@ Cód. centro:
 Nombre centro:
 RESULTADOS ACADÉMICOS DE LA EVALUACIÓN: __________________________________                           Local.:                                              (                                  )
 UNIDAD: ____________
-Decreto 82/2022, de 12 de julio, por el que se establece el currículo de Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha.
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12 de julio, por el que se establece el currículo de Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha.
 Las actas de evaluación incluirán:
 1. Resumen estadístico.
 Se realizará en una tabla, que contendrá los siguientes campos:
@@ -1281,7 +1284,7 @@ de
 Protección
 de
 Datos.
-Ley Orgánica 2/2006, de 3 de mayo, de Educación / Ley 7/2010, de 20 de julio, de Educación de Castilla-La
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación / [Ley 7/2010](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md), de 20 de julio, de Educación de Castilla-La
 Mancha
 Origen de los datos
 El propio interesado o su representante legal, administraciones públicas
@@ -1310,7 +1313,7 @@ Cód. centro:
 Nombre centro:
 RESULTADOS ACADÉMICOS DE LA EVALUACIÓN: __________________________________                           Local.:                                              (                                  )
 UNIDAD: ____________
-Decreto 82/2022, de 12 de julio, por el que se establece el currículo de Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha.
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12 de julio, por el que se establece el currículo de Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha.
 Las actas de evaluación de pendientes incluirán:
 1. Resumen de materias pendientes superadas por los alumnos y las alumnas del grupo.
 Se realizará en una tabla, que incluya los siguientes datos:
@@ -1467,7 +1470,7 @@ de
 Protección
 de
 Datos.
-Ley Orgánica 2/2006, de 3 de mayo, de Educación / Ley 7/2010, de 20 de julio, de Educación de Castilla-La
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación / [Ley 7/2010](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md), de 20 de julio, de Educación de Castilla-La
 Mancha
 Origen de los datos
 El propio interesado o su representante legal, administraciones públicas
@@ -1489,7 +1492,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo IV
 HISTORIAL ACADÉMICO DE EDUCACIÓN SECUNDARIA OBLIGATORIA
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 
@@ -1641,7 +1644,7 @@ AÑO XLI  Núm. 189
 33859
 
 HISTORIAL ACADÉMICO DE EDUCACIÓN SECUNDARIA OBLIGATORIA
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 Apellidos:                                                                                
@@ -1781,7 +1784,7 @@ AÑO XLI  Núm. 189
 33860
 
 HISTORIAL ACADÉMICO DE EDUCACIÓN SECUNDARIA OBLIGATORIA
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 Apellidos:                                                                                
@@ -1959,7 +1962,7 @@ AÑO XLI  Núm. 189
 33861
 
 HISTORIAL ACADÉMICO DE EDUCACIÓN SECUNDARIA OBLIGATORIA
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 Apellidos:                                                                                
@@ -2129,7 +2132,7 @@ AÑO XLI  Núm. 189
 33862
 
 HISTORIAL ACADÉMICO DE EDUCACIÓN SECUNDARIA OBLIGATORIA
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 Apellidos:                                                                                
@@ -2280,7 +2283,7 @@ AÑO XLI  Núm. 189
 33863
 
 HISTORIAL ACADÉMICO DE EDUCACIÓN SECUNDARIA OBLIGATORIA
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 Apellidos:                                                                                
@@ -2368,7 +2371,7 @@ AÑO XLI  Núm. 189
 33864
 
 HISTORIAL ACADÉMICO DE EDUCACIÓN SECUNDARIA OBLIGATORIA
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 Apellidos:
@@ -2515,7 +2518,7 @@ AÑO XLI  Núm. 189
 33865
 
 HISTORIAL ACADÉMICO DE EDUCACIÓN SECUNDARIA OBLIGATORIA
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 Apellidos:
@@ -2633,7 +2636,7 @@ AÑO XLI  Núm. 189
 33866
 
 HISTORIAL ACADÉMICO DE EDUCACIÓN SECUNDARIA OBLIGATORIA
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 Apellidos:
@@ -2713,7 +2716,7 @@ AÑO XLI  Núm. 189
 33867
 
 HISTORIAL ACADÉMICO DE EDUCACIÓN SECUNDARIA OBLIGATORIA
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 Apellidos:
@@ -2721,7 +2724,7 @@ Nombre:
 DNI:
 
 Con fecha de ___ de ______________ de 20 ___, se hace entrega del certificado de estudios cursados al alumno/a que se incorpora
-a un Ciclo Formativo de Grado Básico, al que hace referencia el artículo 34.8 del Decreto 82/2022, de 12 de julio
+a un Ciclo Formativo de Grado Básico, al que hace referencia el artículo 34.8 del [Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12 de julio
 
 MODIFICACIÓN DE LA CALIFICACIÓN FINAL
 Con fecha de ___ de ______________ de 20 ___, como indica HODUWtFXOR«GHODpresente orden, se modifica la calificación final de
@@ -2769,7 +2772,7 @@ AÑO XLI  Núm. 189
 33868
 
 HISTORIAL ACADÉMICO DE EDUCACIÓN SECUNDARIA OBLIGATORIA
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 
@@ -2787,7 +2790,7 @@ Datos; 6.1.e) Misión en interés público o ejercicio de poderes públicos del 
 General de Protección de Datos.
 Datos de categoría especial: 9.2.g) el tratamiento es necesario por razones de un interés
 público esencial del Reglamento General de Protecciónde Datos
-Ley Orgánica 2/2006, de 3 de mayo, de Educación / Ley 7/2010, de 20 de julio, de
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación / [Ley 7/2010](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md), de 20 de julio, de
 Educación de Castilla-La Mancha
 Origen de los datos
 El propio interesado o su representante legal, administraciones públicas
@@ -2811,7 +2814,7 @@ AÑO XLI  Núm. 189
 ## Anexo V
 INFORME PERSONAL POR TRASLADO EN
 EDUCACIÓN SECUNDARIA OBLIGATORIA
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 CURSO: 20___ / 20___
@@ -2903,7 +2906,7 @@ AÑO XLI  Núm. 189
 
 INFORME PERSONAL POR TRASLADO EN
 EDUCACIÓN SECUNDARIA OBLIGATORIA
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 
@@ -3072,7 +3075,7 @@ Datos; 6.1.e) Misión en interés público o ejercicio de poderes públicos del 
 General de Protección de Datos.
 Datos de categoría especial: 9.2.g) el tratamiento es necesario por razones de un interés
 público esencial del Reglamento General de Protecciónde Datos
-Ley Orgánica 2/2006, de 3 de mayo, de Educación / Ley 7/2010, de 20 de julio, de
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación / [Ley 7/2010](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md), de 20 de julio, de
 Educación de Castilla-La Mancha
 Origen de los datos
 El propio interesado o su representante legal, administraciones públicas
@@ -3094,7 +3097,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo VI
 EXPEDIENTE ACADÉMICO DE EDUCACIÓN SECUNDARIA OBLIGATORIA
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 DATOS DEL CENTRO
@@ -3175,7 +3178,7 @@ AÑO XLI  Núm. 189
 33873
 
 EXPEDIENTE ACADÉMICO DE EDUCACIÓN SECUNDARIA OBLIGATORIA
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 Apellidos:
 Nombre:
@@ -3261,7 +3264,7 @@ AÑO XLI  Núm. 189
 33874
 
 EXPEDIENTE ACADÉMICO DE EDUCACIÓN SECUNDARIA OBLIGATORIA
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 Apellidos:
@@ -3359,7 +3362,7 @@ AÑO XLI  Núm. 189
 33875
 
 EXPEDIENTE ACADÉMICO DE EDUCACIÓN SECUNDARIA OBLIGATORIA
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 Apellidos:
 Nombre:
@@ -3452,7 +3455,7 @@ AÑO XLI  Núm. 189
 33876
 
 EXPEDIENTE ACADÉMICO DE EDUCACIÓN SECUNDARIA OBLIGATORIA
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 Apellidos:
@@ -3542,7 +3545,7 @@ AÑO XLI  Núm. 189
 33877
 
 EXPEDIENTE ACADÉMICO DE EDUCACIÓN SECUNDARIA OBLIGATORIA
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 Apellidos:
 Nombre:
@@ -3599,7 +3602,7 @@ AÑO XLI  Núm. 189
 33878
 
 EXPEDIENTE ACADÉMICO DE EDUCACIÓN SECUNDARIA OBLIGATORIA
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 Apellidos:
@@ -3682,7 +3685,7 @@ AÑO XLI  Núm. 189
 33879
 
 EXPEDIENTE ACADÉMICO DE EDUCACIÓN SECUNDARIA OBLIGATORIA
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 -La Mancha
 Apellidos:
@@ -3737,7 +3740,7 @@ AÑO XLI  Núm. 189
 33880
 
 EXPEDIENTE ACADÉMICO DE EDUCACIÓN SECUNDARIA OBLIGATORIA
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 Apellidos:
@@ -3745,7 +3748,7 @@ Nombre:
 DNI:
 
 Con fecha de ___ de ______________ de 20 ___, se hace entrega del certificado de estudios cursados al alumno/a que se incorpora
-a un Ciclo Formativo de Grado Básico, al que hace referencia el artículo 34.8 del Decreto 82/2022, de 12 de julio
+a un Ciclo Formativo de Grado Básico, al que hace referencia el artículo 34.8 del [Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12 de julio
 
 MODIFICACIÓN DE LA CALIFICACIÓN FINAL
 Con fecha de ___ de ______________ de 20 ___, como indica HODUWtFXOR«GHODpresente orden, se modifica la calificación final de
@@ -3783,7 +3786,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo VII
 CONSEJO ORIENTADOR DE EDUCACIÓN SECUNDARIA OBLIGATORIA
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 DATOS DEL CENTRO
@@ -3832,7 +3835,7 @@ AÑO XLI  Núm. 189
 33882
 
 CONSEJO ORIENTADOR DE EDUCACIÓN SECUNDARIA OBLIGATORIA
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 
@@ -3923,7 +3926,7 @@ AÑO XLI  Núm. 189
 33883
 
 CONSEJO ORIENTADOR DE EDUCACIÓN SECUNDARIA OBLIGATORIA
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 
@@ -4011,7 +4014,7 @@ AÑO XLI  Núm. 189
 33884
 
 CONSEJO ORIENTADOR DE EDUCACIÓN SECUNDARIA OBLIGATORIA
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 
@@ -4058,7 +4061,7 @@ AÑO XLI  Núm. 189
 33885
 
 CONSEJO ORIENTADOR DE EDUCACIÓN SECUNDARIA OBLIGATORIA
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 
@@ -4122,7 +4125,7 @@ AÑO XLI  Núm. 189
 33886
 
 CONSEJO ORIENTADOR DE EDUCACIÓN SECUNDARIA OBLIGATORIA
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 
@@ -4139,7 +4142,7 @@ Datos; 6.1.e) Misión en interés público o ejercicio de poderes públicos del 
 General de Protección de Datos.
 Datos de categoría especial: 9.2.g) el tratamiento es necesario por razones de un interés
 público esencial del Reglamento General de Protección de Datos.
-Ley Orgánica 2/2006, de 3 de mayo, de Educación / Ley 7/2010, de 20 de julio, de
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación / [Ley 7/2010](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md), de 20 de julio, de
 Educación de Castilla-La Mancha.
 Origen de los datos
 El propio interesado o su representante legal, administraciones públicas.
@@ -4161,7 +4164,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo VIII
 CERTIFICADO DE ESTUDIOS CURSADOS
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 DATOS DEL CENTRO
@@ -4214,7 +4217,7 @@ AÑO XLI  Núm. 189
 33888
 
 CERTIFICADO DE ESTUDIOS CURSADOS
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 Apellidos:
@@ -4301,7 +4304,7 @@ AÑO XLI  Núm. 189
 33889
 
 CERTIFICADO DE ESTUDIOS CURSADOS
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 Apellidos:
@@ -4399,7 +4402,7 @@ AÑO XLI  Núm. 189
 33890
 
 CERTIFICADO DE ESTUDIOS CURSADOS
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 Apellidos:
@@ -4493,7 +4496,7 @@ AÑO XLI  Núm. 189
 33891
 
 CERTIFICADO DE ESTUDIOS CURSADOS
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 Apellidos:
@@ -4583,7 +4586,7 @@ AÑO XLI  Núm. 189
 33892
 
 CERTIFICADO DE ESTUDIOS CURSADOS
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 Apellidos:
@@ -4640,7 +4643,7 @@ AÑO XLI  Núm. 189
 33893
 
 CERTIFICADO DE ESTUDIOS CURSADOS
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 Apellidos:
@@ -4723,7 +4726,7 @@ AÑO XLI  Núm. 189
 33894
 
 CERTIFICADO DE ESTUDIOS CURSADOS
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 Apellidos:
@@ -4782,7 +4785,7 @@ AÑO XLI  Núm. 189
 33895
 
 CERTIFICADO DE ESTUDIOS CURSADOS
-Decreto 82/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 12/07/2022, por el que se establece el currículo de
 Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha
 
 
@@ -4799,7 +4802,7 @@ Datos; 6.1.e) Misión en interés público o ejercicio de poderes públicos del 
 General de Protección de Datos.
 Datos de categoría especial: 9.2.g) el tratamiento es necesario por razones de un interés
 público esencial del Reglamento General de Protección de Datos.
-Ley Orgánica 2/2006, de 3 de mayo, de Educación / Ley 7/2010, de 20 de julio, de
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación / [Ley 7/2010](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md), de 20 de julio, de
 Educación de Castilla-La Mancha.
 Origen de los datos
 El propio interesado o su representante legal, administraciones públicas.
@@ -4829,7 +4832,7 @@ Diligencia de cierre del historial académico en el curso 2022-2023:
 
 «DILIGENCIA para hacer constar que, con esta fecha, SE CIERRA el presente historial
 académico, por iniciar el alumno/a en el curso 2022-2023 las enseñanzas de Educación
-Secundaria Obligatoria, de conformidad con lo que se determina en el Decreto 82/2022, de
+Secundaria Obligatoria, de conformidad con lo que se determina en el [Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de
 12/07/2022, por el que se establece el currículo de Educación Secundaria Obligatoria en la
 comunidad autónoma de Castilla-La Mancha y continúa en el que se extiende, a partir del
 presente curso, de acuerdo con el decreto precitado, al que se une.
@@ -4839,7 +4842,7 @@ Diligencia de cierre del expediente académico en el curso 2022-2023:
 
 «DILIGENCIA para hacer constar que, con esta fecha, SE CIERRA el presente expediente
 académico, por iniciar el alumno/a en el curso 2022-2023 las enseñanzas de Educación
-Secundaria Obligatoria, de conformidad con lo que se determina en el Decreto 82/2022, de
+Secundaria Obligatoria, de conformidad con lo que se determina en el [Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de
 12/07/2022, por el que se establece el currículo de Educación Secundaria Obligatoria en la
 comunidad autónoma de Castilla-La Mancha y continúa en el que se extiende, a partir del
 presente curso, de acuerdo con el decreto precitado, al que se une.
@@ -4860,7 +4863,7 @@ Diligencia de cierre del historial académico, en el curso 2023-2024:
 
 DILIGENCIA para hacer constar que, con esta fecha, SE CIERRA el presente historial
 académico, por iniciar el alumno/a en el curso 2023-2024 las enseñanzas de Educación
-Secundaria Obligatoria, de conformidad con lo que se determina en el Decreto 82/2022, de
+Secundaria Obligatoria, de conformidad con lo que se determina en el [Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de
 12/07/2022, por el que se establece el currículo de Educación Secundaria Obligatoria en la
 comunidad autónoma de Castilla-La Mancha y continúa en el que se extiende, a partir del
 presente curso, de acuerdo con el decreto precitado, al que se une.
@@ -4870,7 +4873,7 @@ Diligencia de cierre del expediente académico, en el curso 2023-2024:
 
 DILIGENCIA para hacer constar que, con esta fecha, SE CIERRA el presente expediente
 académico, por iniciar el alumno/a en el curso 2023-2024 las enseñanzas de Educación
-Secundaria Obligatoria, de conformidad con lo que se determina en el Decreto 82/2022, de
+Secundaria Obligatoria, de conformidad con lo que se determina en el [Decreto 82/2022](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de
 12/07/2022, por el que se establece el currículo de Educación Secundaria Obligatoria en la
 comunidad autónoma de Castilla-La Mancha y continúa en el que se extiende, a partir del
 presente curso, de acuerdo con el decreto precitado, al que se une.
@@ -4920,3 +4923,8 @@ AÑO XLI  Núm. 189
 ### Fundamentos de Derecho
 - [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
 - [**D82_2022**](./D82_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**L7_2010 Ley de Educacion de Castilla-La Mancha**](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md)
+

@@ -30,8 +30,11 @@ relaciones:
   - norma_id: norm-es-lo-2-2006
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-1999-23750
+- norma_id: norm-es-2002-12018
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-cyl-d-51-2007
 ---
-
 # Decreto 23/2014, de 12 de junio, por el que se establece el marco del gobierno y autonomía de los centros docentes sostenidos con fondos públicos, que impartan enseñanzas no universitarias en la Comunidad de Castilla y León.
 
 ## Preámbulo
@@ -46,7 +49,7 @@ CONSEJERÍA DE EDUCACIÓN
 DECRETO 23/2014, de 12 de junio, por el que se establece el marco del gobierno
 y autonomía de los centros docentes sostenidos con fondos públicos, que impartan
 enseñanzas no universitarias en la Comunidad de Castilla y León.
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación, en la redacción dada por
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en la redacción dada por
 la Ley Orgánica 8/2013, de 9 de diciembre, para la Mejora de la Calidad Educativa,
 introduce un nuevo elemento, la equidad junto a la calidad, en el concepto del derecho a la
 educación, persiguiendo reducir la tasa de abandono temprano de la educación, mejorar
@@ -68,7 +71,7 @@ equidad y la igualdad de oportunidades, a través del establecimiento de las con
 de gobierno, organización, funcionamiento, participación, convivencia y autonomía de los
 centros docentes sostenidos con fondos públicos.
 Asimismo es necesario adecuar la normativa autonómica previa y en concreto, el
-Decreto 51/2007, de 17 de mayo, por el que se regulan los derechos y deberes de los
+[Decreto 51/2007](../07_convivencia_bienestar_y_protocolos/D51_2007_derechos_deberes_alumnos_normas_convivencia_disciplina.md), de 17 de mayo, por el que se regulan los derechos y deberes de los
 alumnos y la participación y los compromisos de las familias en el proceso educativo y
 establece las normas de convivencia y disciplina en los Centros Educativos de Castilla y
 León y el Decreto 11/2013, de 14 de marzo, por el que se regula la admisión del alumnado
@@ -104,7 +107,7 @@ permaneciendo su vigencia hasta el cursos 2015-2016 respecto de los cursos segun
 cuarto y sexto de conformidad con el calendario de implantación establecido en la
 ### disposición final quinta de la Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la
 calidad educativa. Y por último, cuatro disposiciones finales que incluyen las modificaciones
-del Decreto 51/2007, de 17 de mayo, por el que se regulan los derechos y deberes de los
+del [Decreto 51/2007](../07_convivencia_bienestar_y_protocolos/D51_2007_derechos_deberes_alumnos_normas_convivencia_disciplina.md), de 17 de mayo, por el que se regulan los derechos y deberes de los
 alumnos y la participación y los compromisos de las familias en el proceso educativo y
 establece las normas de convivencia y disciplina en los Centros Educativos de Castilla y
 León, y del Decreto 11/2013, de 14 de marzo, por el que se regula la admisión del alumnado
@@ -124,7 +127,7 @@ Disposiciones generales
 del gobierno y autonomía de los centros docentes sostenidos con fondos públicos, que
 impartan enseñanzas no universitarias en la Comunidad de Castilla y León.
 2. En relación con los centros integrados de formación profesional se estará a
-lo dispuesto en la Ley Orgánica 5/2002, de 19 de junio, de las Cualificaciones y de la
+lo dispuesto en la [Ley Orgánica 5/2002](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md), de 19 de junio, de las Cualificaciones y de la
 Formación Profesional y en las normas que la desarrollen.
 CV: BOCYL-D-13062014-2
 
@@ -514,11 +517,11 @@ de los cursos segundo, cuarto y sexto de conformidad con el calendario de implan
 establecido en la disposición final quinta de la Ley Orgánica 8/2013, de 9 de diciembre,
 para la mejora de la calidad educativa.
 DISPOSICIONES FINALES
-Primera. Modificación del Decreto 51/2007, de 17 de mayo, por el que se regulan los
+Primera. Modificación del [Decreto 51/2007](../07_convivencia_bienestar_y_protocolos/D51_2007_derechos_deberes_alumnos_normas_convivencia_disciplina.md), de 17 de mayo, por el que se regulan los
 derechos y deberes de los alumnos y la participación y los compromisos de las familias
 en el proceso educativo y establece las normas de convivencia y disciplina en los Centros
 Educativos de Castilla y León.
-El Decreto 51/2007, de 17 de mayo, por el que se regulan los derechos y deberes de
+El [Decreto 51/2007](../07_convivencia_bienestar_y_protocolos/D51_2007_derechos_deberes_alumnos_normas_convivencia_disciplina.md), de 17 de mayo, por el que se regulan los derechos y deberes de
 los alumnos y la participación y los compromisos de las familias en el proceso educativo y
 establece las normas de convivencia y disciplina en los Centros Educativos de Castilla y
 León, se modifica en los siguientes términos:
@@ -544,7 +547,7 @@ b)	Conocer la resolución de conflictos disciplinarios y velar por que se atenga
 normativa vigente.
 c)	 Proponer medidas e iniciativas que favorezcan la convivencia en el centro, la
 igualdad entre hombres y mujeres, la igualdad de trato y la no discriminación
-por las causas a que se refiere el artículo 84.3 de la Ley Orgánica 2/2006, de 3
+por las causas a que se refiere el artículo 84.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3
 de mayo de Educación, la resolución pacífica de conflictos y la prevención de la
 violencia de género».
 Tres. Se modifica el apartado 1 del artículo 21 que quedará redactado de la siguiente
@@ -655,7 +658,7 @@ del derecho de reunión y sean comunicadas previamente por escrito de acuerdo
 con la forma que establezcan las normas de organización y funcionamiento del
 centro. En ese caso, el director del centro comprobará si la inasistencia a clase
 de los alumnos por decisión colectiva se ajusta a lo dispuesto en el artículo 8 de
-la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación
+la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación
 y adoptará las medidas necesarias para que esta situación no repercuta en el
 rendimiento académico de los alumnos y garantizará el derecho de aquéllos que
 no deseen secundar las decisiones sobre la asistencia a clase a permanecer en
@@ -664,7 +667,7 @@ d)	Las situaciones en que las medidas correctoras se deben aplicar directamente
 por el profesorado y en los casos que corresponde la aplicación a la dirección
 del centro, así como el procedimiento para informar a las familias, también las
 medidas y procedimientos para realizar actuaciones de colaboración.
-3. De acuerdo con la disposición adicional vigésimo tercera de la Ley Orgánica 2/2006,
+3. De acuerdo con la disposición adicional vigésimo tercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md),
 de 3 de mayo, de Educación, los centros podrán recabar de las familias o representantes
 CV: BOCYL-D-13062014-2
 
@@ -678,7 +681,7 @@ educativa así como para la aplicación de las normas que garanticen la conviven
 los centros docentes. En relación con la información sobre las circunstancias personales,
 familiares o sociales que concurran en el alumnado, quedará garantizado en todo
 momento el derecho a la intimidad y a la protección de datos personales, de acuerdo con
-lo establecido en la Ley Orgánica 15/1999, de 13 de diciembre, de protección de datos de
+lo establecido en la [Ley Orgánica 15/1999](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md), de 13 de diciembre, de protección de datos de
 carácter personal.
 4. Cuando se incurra por el alumnado, sus familias o representantes legales en
 conductas consideradas como agresión física o moral al profesorado se podrá reparar
@@ -858,3 +861,18 @@ Fdo.: Juan Vicente Herrera Campo
 El Consejero de Educación,
 Fdo.: Juan José Mateos Otero
 CV: BOCYL-D-13062014-2
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- [**BOE-A-2002-12018**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**D51_2007 Derechos Deberes Convivencia Escolar**](../07_convivencia_bienestar_y_protocolos/D51_2007_derechos_deberes_alumnos_normas_convivencia_disciplina.md)
+

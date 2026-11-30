@@ -31,8 +31,8 @@ relaciones:
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-cyl-l-3-2014
+- norma_id: norm-es-1999-23750
 ---
-
 # Decreto 51/2014, de 9 de octubre, por el que se regula la formación permanente del profesorado de enseñanzas no universitarias que presta sus servicios en centros docentes sostenidos con fondos públicos en la Comunidad de Castilla y León.
 
 ## Preámbulo
@@ -62,7 +62,7 @@ El Consejo de la Unión Europea, mediante Resolución del Parlamento Europeo de
 23 de septiembre de 2008, establece como uno de los objetivos estratégicos para mejorar la
 calidad de los sistemas de educación, el apoyo al profesorado y a los formadores para que
 puedan responder a las exigencias de la sociedad actual y de la educación permanente.
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación, en su artículo 102, establece
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en su artículo 102, establece
 que la formación permanente constituye un derecho y una obligación de todo el profesorado y
 una responsabilidad de las Administraciones educativas y de los propios centros. Asimismo,
 determina que los programas de formación permanente deberán contemplar la adecuación
@@ -609,7 +609,7 @@ titulaciones y méritos que hayan sido reconocidos por la comisión autonómica 
 comisiones provinciales de reconocimiento de formación permanente del profesorado, y
 en las condiciones que determine la normativa vigente.
 3. La publicidad de los datos contenidos en el registro tendrá el alcance y los límites
-previstos en la Ley Orgánica 15/1999, de 13 de diciembre, de Protección de Datos de
+previstos en la [Ley Orgánica 15/1999](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md), de 13 de diciembre, de Protección de Datos de
 Carácter Personal, y demás disposiciones dictadas en su desarrollo, así como en la Ley
 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del
 Procedimiento Administrativo Común.
@@ -634,3 +634,16 @@ Fdo.: Juan Vicente Herrera Campo
 El Consejero de Educación,
 Fdo.: Juan José Mateos Otero
 CV: BOCYL-D-10102014-1
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L3_2014 Autoridad del Profesorado**](./L3_2014_autoridad_profesorado.md)
+- [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+

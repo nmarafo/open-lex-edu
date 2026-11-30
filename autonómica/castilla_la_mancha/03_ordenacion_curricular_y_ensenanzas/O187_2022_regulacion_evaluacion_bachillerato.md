@@ -32,8 +32,11 @@ relaciones:
 fundamentos_derecho:
 - norma_id: norm-es-rd-243-2022
 - norma_id: norm-clm-d83-2022
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-clm-l-7-2010
 ---
-
 # Orden 187/2022, de 27 de septiembre, de la Consejería de Educación, Cultura y Deportes, por la que se regula la evaluación en la etapa de Bachillerato en la comunidad autónoma de Castilla-La Mancha.
 
 ## Preámbulo
@@ -43,12 +46,12 @@ Consejería de Educación, Cultura y Deportes
 Orden 187/2022 de 27 de septiembre, de la Consejería de Educación, Cultura y Deportes, por la que se regula la
 evaluación en Bachillerato en la comunidad autónoma de Castilla-La Mancha. [2022/8988]
 Preámbulo
-Tras la entrada en vigor del Real Decreto 243/2022, de 5 de abril, por el que se establece la ordenación y las enseñanzas
-mínimas de Bachillerato, el Gobierno de Castilla-La Mancha, en desarrollo de aquel, ha aprobado el Decreto 83/2022, de
+Tras la entrada en vigor del [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril, por el que se establece la ordenación y las enseñanzas
+mínimas de Bachillerato, el Gobierno de Castilla-La Mancha, en desarrollo de aquel, ha aprobado el [Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de
 12 de julio, por el que se establece la ordenación y el currículo de Bachillerato en la comunidad autónoma de Castilla-La
 Mancha, desarrollando las enseñanzas mínimas y determinando los principios, características, competencias específicas
 y criterios de la evaluación en esta etapa.
-Asimismo, el artículo 22 del Decreto 83/2022, de 12 de julio, indica que la evaluación en Bachillerato será continua y
+Asimismo, el artículo 22 del [Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12 de julio, indica que la evaluación en Bachillerato será continua y
 diferenciada según las distintas materias. A estos efectos, el alumnado deberá conseguir los objetivos y alcanzar el
 adecuado grado de adquisición de las competencias correspondientes.
 La evaluación es un elemento clave en el proceso de enseñanza y aprendizaje; debe constituir una práctica permanente,
@@ -85,10 +88,10 @@ AÑO XLI  Núm. 189
 30 de septiembre de 2022
 33900
 
-La presente orden se adecua a los principios de buena regulación previstos en el artículo 129 de la Ley 39/2015,
+La presente orden se adecua a los principios de buena regulación previstos en el artículo 129 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md),
 de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas. En lo que se refiere a
 los principios de necesidad y eficacia, se trata de una norma necesaria para la regulación de la evaluación en esta
-etapa, conforme a la nueva redacción de la Ley Orgánica 2/2006, de 3 de mayo. De acuerdo con el principio de
+etapa, conforme a la nueva redacción de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo. De acuerdo con el principio de
 proporcionalidad, contiene la regulación imprescindible de la estructura de estas enseñanzas, al no existir ninguna
 alternativa regulatoria menos restrictiva de derechos. Conforme a los principios de seguridad jurídica y eficiencia,
 resulta coherente con el ordenamiento jurídico y permite una gestión más eficiente de los recursos públicos. Cumple
@@ -99,13 +102,13 @@ En la elaboración de esta norma han participado el Consejo Escolar de Castilla-
 preceptivo dictamen y la Mesa Sectorial de Educación no universitaria.
 En virtud de lo expuesto, y en ejercicio de las competencias atribuidas por el Decreto 84/2019, de 16 de julio, por
 el que se establece la estructura orgánica y distribución de competencias de la Consejería de Educación, Cultura y
-Deportes y en la habilitación normativa establecida en la disposición final segunda del Decreto 83/2022, de 12 de
+Deportes y en la habilitación normativa establecida en la disposición final segunda del [Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12 de
 julio, dispongo:
 ## Capítulo I. Disposiciones generales.
 ### Artículo 1. Objeto y ámbito de aplicación.
 1. La presente orden tiene por objeto regular la evaluación en la etapa de Bachillerato en los centros docentes de
 Castilla-La Mancha que impartan esta enseñanza.
-2. La evaluación en la etapa de Bachillerato se realizará según lo dispuesto en el capítulo III del Decreto 83/2022,
+2. La evaluación en la etapa de Bachillerato se realizará según lo dispuesto en el capítulo III del [Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md),
 de 12 de julio, por el que se establece la ordenación y el currículo de Bachillerato, en la comunidad autónoma de
 Castilla-La Mancha.
 ### Artículo 2. Definición.
@@ -261,7 +264,7 @@ la consideración de materias pendientes. Los centros docentes deberán organiza
 de recuperación, según los planes de refuerzo establecidos, y evaluación de las materias pendientes, en el marco
 organizativo que establezca la Consejería competente en materia de educación y acorde a lo dictado en esta
 orden.
-3. La superación de las materias de segundo curso, que figuran en el anexo V del Decreto 83/2022, de 12 de julio,
+3. La superación de las materias de segundo curso, que figuran en el anexo V del [Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12 de julio,
 estará condicionada a la de las correspondientes materias de primer curso indicadas en dicho anexo, por implicar
 continuidad. De la misma forma, dentro de una misma modalidad, el alumnado podrá matricularse de la materia
 de segundo curso sin haber cursado la correspondiente materia de primer curso, siempre que el profesorado que
@@ -271,7 +274,7 @@ permita acreditar los conocimientos, sobre dicha materia de primer curso, que pr
 4. El alumnado que opte por el Bachillerato en tres años académicos seguirá las mismas normas que quienes lo
 cursen en dos años. Podrá promocionar, entre bloques, con un máximo de dos materias con evaluación negativa,
 que tendrán la consideración de materias pendientes. La superación de las materias del segundo y del tercer
-bloque, que figuran en el anexo VI del Decreto 83/2022, de 12 de julio, estará condicionada por la superación de las
+bloque, que figuran en el anexo VI del [Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12 de julio, estará condicionada por la superación de las
 correspondientes materias del primer o del segundo bloque, según corresponda, indicadas en el anexo V del citado
 decreto, por implicar continuidad.
 5. En el caso de que el alumnado solicite el cambio desde Bachillerato ordinario al de tres años, por causas
@@ -321,7 +324,7 @@ de modalidad o itinerario, en virtud de lo establecido en la presente orden.
 6. Las enseñanzas de Bachillerato en régimen presencial nocturno o en régimen a distancia se regirán, en lo relativo
 al cambio de modalidad o itinerario, por su normativa específica.
 7. El alumnado también podrá optar por seguir el Bachillerato en tres cursos, aunque ya lo haya iniciado en dos,
-siempre que presente motivos justificados, según se establece en el artículo 24 del Decreto 83/2022, de 12 de
+siempre que presente motivos justificados, según se establece en el artículo 24 del [Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12 de
 julio. En tal caso, se adaptará a la organización de los bloques establecidos, cursando las materias del bloque que
 pretenda realizar. De cualquier forma, en estos casos, se fomentará la flexibilidad, según establezca la Consejería
 competente en materia de educación.
@@ -335,7 +338,7 @@ AÑO XLI  Núm. 189
 
 a) El alumnado conservará las materias superadas y las calificaciones del régimen de procedencia, estando
 supeditada esta convalidación a las condiciones de promoción del régimen ordinario.
-b) Para esta incorporación, se tendrá en cuenta lo establecido en el Decreto 83/2022, de 12 de julio, sobre la
+b) Para esta incorporación, se tendrá en cuenta lo establecido en el [Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12 de julio, sobre la
 permanencia máxima de cuatro años, consecutivos o no, en el régimen ordinario.
 3. Cuando se produzca la incorporación al régimen nocturno o a distancia, el alumnado conservará las materias
 superadas y las calificaciones del régimen de procedencia y no será tenida en cuenta ninguna limitación temporal
@@ -389,7 +392,7 @@ Profesionales de Música o de Danza, mediante la superación de las materias com
 al centro donde vaya a cursar las materias comunes de Bachillerato dicha circunstancia, antes de finalizar el mes
 de septiembre, aportando la documentación que lo justifique. En estos casos, no podrá cursarse la totalidad de las
 materias en un solo año escolar, teniendo que mantener los dos años prescriptivos, por separado, como mínimo.
-También se tendrá en cuenta para estas situaciones lo establecido en el Decreto 83/2022, de 12 de julio, sobre la
+También se tendrá en cuenta para estas situaciones lo establecido en el [Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12 de julio, sobre la
 permanencia máxima de cuatro años, consecutivos o no, en el régimen ordinario.
 5. La nota que figurará en el título de Bachiller de este alumnado se calculará mediante la siguiente ponderación:
 a) El sesenta por ciento de la nota media de las calificaciones obtenidas en las materias comunes del Bachillerato.
@@ -437,9 +440,9 @@ de la Delegación Provincial competente en materia de educación. La resolución
 administrativa.
 ### Artículo 18. Convocatoria anual de pruebas para la obtención del título de Bachiller.
 1. La Consejería competente en materia de educación, de acuerdo con lo dispuesto en el artículo 69.4 de la
-Ley Orgánica 2/2006, de 3 de mayo, convocará anualmente pruebas para que las personas mayores de veinte
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, convocará anualmente pruebas para que las personas mayores de veinte
 años puedan obtener, directamente, el título de Bachiller, siempre que demuestren haber alcanzado los objetivos
-establecidos en el artículo 7 del Decreto 83/2022, de 12 de julio, además de haber logrado la adquisición de las
+establecidos en el artículo 7 del [Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12 de julio, además de haber logrado la adquisición de las
 competencias clave correspondientes, según está regulado en el mismo decreto.
 2. En el caso de que se obtenga el título de Bachiller mediante la superación de la prueba para mayores de veinte
 años, la calificación final será la obtenida en dicha prueba.
@@ -478,7 +481,7 @@ AÑO XLI  Núm. 189
 
 2. El historial académico y el informe personal por traslado se consideran documentos básicos para garantizar la
 movilidad del alumnado por todo el territorio nacional.
-3. Los documentos oficiales de evaluación recogerán la referencia al Decreto 83/2022, de 12 de julio, como norma
+3. Los documentos oficiales de evaluación recogerán la referencia al [Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12 de julio, como norma
 reguladora del currículo correspondiente, en la comunidad autónoma de Castilla-La Mancha.
 ### Artículo 21. Actas de evaluación.
 1. Las actas de evaluación son documentos oficiales de evaluación. Se extenderán para cada uno de los cursos,
@@ -495,7 +498,7 @@ computará para la obtención de la nota media.
 4. En las actas de segundo curso figurarán, en su caso, las materias del curso anterior no superadas por parte del
 alumnado, cuyas calificaciones se reflejarán al término del periodo lectivo ordinario y de la convocatoria de la prueba
 extraordinaria. Se recogerá, además, la propuesta de expedición del título de Bachiller, junto con la nota media
-de la etapa, que se calculará según lo establecido en el artículo 26.4 del Decreto 83/2022, de 12 de julio. Para la
+de la etapa, que se calculará según lo establecido en el artículo 26.4 del [Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12 de julio. Para la
 aplicación de lo previsto en el apartado quinto de la disposición adicional primera del citado decreto, se hará constar,
 además, una nota media normalizada, calculada sin tener en cuenta la calificación de la materia de Religión.
 5. Las actas de evaluación, de conformidad con el modelo que figura en los anexos I, II y III, serán generadas por el
@@ -639,15 +642,15 @@ Orgánica 2/2006, de 3 de mayo.
 3. Los documentos oficiales de evaluación y sus procedimientos de validación, descritos en los apartados anteriores,
 serán sustituidos, preferentemente, por sus equivalentes realizados por medios electrónicos, informáticos o
 telemáticos, siempre que quede garantizada su autenticidad, integridad y conservación, cumpliéndose, además,
-las garantías y los requisitos establecidos por la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos
-Personales y Garantía de los Derechos Digitales, por la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo
+las garantías y los requisitos establecidos por la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos
+Personales y Garantía de los Derechos Digitales, por la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo
 Común de las Administraciones Públicas y por la normativa que las desarrolla
 4. El expediente electrónico estará constituido, al menos, por los datos contenidos en los documentos oficiales de
 evaluación, y cumplirá con lo establecido en el Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema
 Nacional de Interoperabilidad en el ámbito de la Administración Electrónica.
 5. Los datos contenidos en los documentos oficiales de evaluación del expediente electrónico, descrito en la
 presente orden, estarán de acuerdo con lo previsto en el artículo 111.bis y en el apartado 4 de la disposición
-adicional vigesimotercera de la Ley Orgánica 2/2006, de 3 de mayo que, junto con otras normas, garantizan la
+adicional vigesimotercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo que, junto con otras normas, garantizan la
 interoperabilidad entre los distintos sistemas de información utilizados en el sistema educativo español.
 ## Capítulo V. Participación en el proceso de enseñanza-aprendizaje.
 ### Artículo 30. Participación y derecho a la información de madres, padres, tutoras o tutores legales y del alumnado
@@ -802,16 +805,16 @@ la seguridad y confidencialidad de estos, se estará a lo dispuesto en la legisl
 de datos de carácter personal, en particular, a lo establecido en el Reglamento (UE) 2016/679, del Parlamento
 Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecta
 al tratamiento de datos personales y a la libre circulación de estos datos, por el que se deroga la Directiva 95/46/
-CE (Reglamento General de Protección de Datos); en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de
+CE (Reglamento General de Protección de Datos); en la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de
 Datos Personales y Garantías de los Derechos Digitales; así como en lo previsto sobre esta materia en la legislación
-educativa, en especial, en la disposición adicional vigesimotercera de la Ley Orgánica 2/2006, de 3 de mayo y en las
+educativa, en especial, en la disposición adicional vigesimotercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo y en las
 demás normas y disposiciones que se dicten en desarrollo de las anteriores.
 ### Disposición transitoria única. Vigencia de los documentos oficiales de evaluación.
 1. Para cerrar el historial y el expediente académicos de los alumnos y alumnas que hayan cursado determinadas
-enseñanzas sin concluirlas con anterioridad a la entrada en vigor del Decreto 83/2022, de 12 de julio, se debe
+enseñanzas sin concluirlas con anterioridad a la entrada en vigor del [Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12 de julio, se debe
 proceder de la siguiente forma:
 a) En el curso 2022-2023, la evaluación del alumnado de primer curso de Bachillerato se llevará a cabo según lo
-establecido en el Decreto 83/2022, de 12 de julio. Al finalizar dicho curso académico, se completará la documentación
+establecido en el [Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12 de julio. Al finalizar dicho curso académico, se completará la documentación
 oficial conforme a los modelos establecidos en la presente orden, debiendo cerrarla mediante la diligencia indicada
 en el anexo VII.
 b) En el curso 2023-2024, la evaluación del alumnado de segundo curso de Bachillerato se llevará a cabo según
@@ -826,7 +829,7 @@ AÑO XLI  Núm. 189
 33915
 
 ### Disposición derogatoria única.
-A partir de la total implantación del Decreto 83/2022, de 12 de julio, quedan derogadas las siguientes normas:
+A partir de la total implantación del [Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12 de julio, quedan derogadas las siguientes normas:
 a) Orden de 15/04/2016, de la Consejería de Educación, Cultura y Deportes por la que se regula la evaluación del
 alumnado en el Bachillerato, en la comunidad autónoma de Castilla-La Mancha.
 b) Orden 106/2017, de 26 de mayo, de la Consejería de Educación, Cultura y Deportes, por la que se establecen los
@@ -856,7 +859,7 @@ RESULTADOS ACADÉMICOS DE LA EVALUACIÓN: __________________________________
 
 Local.:                                              (                                  )
 UNIDAD: ____________
-Decreto 83/2022, de 12 de julio, por el que se establece el currículo de Bachillerato en la comunidad autónoma de Castilla-La Mancha.
+[Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12 de julio, por el que se establece el currículo de Bachillerato en la comunidad autónoma de Castilla-La Mancha.
 Las actas de evaluación incluirán:
 1. Resumen estadístico.
 Se realizará en una tabla, que contendrá los siguientes campos:
@@ -1118,7 +1121,7 @@ Legitimación
 en interés público o ejercicio de poderes públicos del Reglamento General de Protección de Datos.
 Datos de categoría especial: 9.2.g) el tratamiento es necesario por razones de un interés público esencial
 del Reglamento General de Protección de Datos.
-Ley Orgánica 2/2006, de 3 de mayo, de Educación / Ley 7/2010, de 20 de julio, de Educación de Castilla-
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación / [Ley 7/2010](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md), de 20 de julio, de Educación de Castilla-
 La Mancha
 Origen de los datos
 El propio interesado o su representante legal, administraciones públicas
@@ -1152,7 +1155,7 @@ RESULTADOS ACADÉMICOS DE LA EVALUACIÓN: __________________________________
 
 Local.:                                              (                         )
 UNIDAD: ____________
-Decreto 83/2022, de 12/07/2022, por el que se establece el currículo de Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha.
+[Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12/07/2022, por el que se establece el currículo de Educación Secundaria Obligatoria en la comunidad autónoma de Castilla-La Mancha.
 
 Las actas de evaluación incluirán:
 1. Resumen estadístico.
@@ -1417,7 +1420,7 @@ Datos; 6.1.e) Misión en interés público o ejercicio de poderes públicos del 
 General de Protección de Datos.
 Datos de categoría especial: 9.2.g) el tratamiento es necesario por razones de un interés
 público esencial del Reglamento General de Protección de Datos.
-Ley Orgánica 2/2006, de 3 de mayo, de Educación / Ley 7/2010, de 20 de julio, de
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación / [Ley 7/2010](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md), de 20 de julio, de
 Educación de Castilla-La Mancha.
 Origen de los datos
 El propio interesado o su representante legal, administraciones públicas.
@@ -1449,7 +1452,7 @@ RESULTADOS ACADÉMICOS DE LA EVALUACIÓN: __________________________________
 
 Local.:                                              (                                  )
 UNIDAD: ____________
-Decreto 83/2022, de 12 de julio, por el que se establece el currículo de Bachillerato en la comunidad autónoma de Castilla-La Mancha.
+[Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12 de julio, por el que se establece el currículo de Bachillerato en la comunidad autónoma de Castilla-La Mancha.
 
 Las actas de evaluación de pendientes incluirán:
 1. Calificaciones obtenidas por los alumnos y alumnas del grupo.
@@ -1667,7 +1670,7 @@ Legitimación
 poderes públicos del Reglamento General de Protección de Datos.
 Datos de categoría especial: 9.2.g) el tratamiento es necesario por razones de un interés público esencial del Reglamento General de
 Protección de Datos.
-Ley Orgánica 2/2006, de 3 de mayo, de Educación / Ley 7/2010, de 20 de julio, de Educación de Castilla-La Mancha.
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación / [Ley 7/2010](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md), de 20 de julio, de Educación de Castilla-La Mancha.
 Origen de los datos
 El propio interesado o su representante legal, administraciones públicas.
 Categoría de los datos
@@ -1687,7 +1690,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo IV
 HISTORIAL ACADÉMICO DE BACHILLERATO
-Decreto 83/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12/07/2022, por el que se establece el currículo de
 Bachillerato en la comunidad autónoma de Castilla-La Mancha
 
 DATOS PERSONALES DEL ALUMNO/A
@@ -1768,7 +1771,7 @@ Nº de expediente Fecha de alta Fecha de baja 
 
 
 Con fecha________ de___________ de 20___, el alumno/a se incorpora a las enseñanzas de Bachillerato de acuerdo con lo
-que se determina en el Decreto 83/2022, de 12/07/2022, por el que se establece el currículo de Bachillerato en la comunidad
+que se determina en el [Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12/07/2022, por el que se establece el currículo de Bachillerato en la comunidad
 autónoma de Castilla-La Mancha. 
 
 AÑOS DE ESCOLARIZACIÓN EN BACHILLERATO
@@ -1839,7 +1842,7 @@ AÑO XLI  Núm. 189
 33926
 
 HISTORIAL ACADÉMICO DE BACHILLERATO
-Decreto 83/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12/07/2022, por el que se establece el currículo de
 Bachillerato en la comunidad autónoma de Castilla-La Mancha
 
 Apellidos:
@@ -1956,7 +1959,7 @@ AÑO XLI  Núm. 189
 33927
 
 HISTORIAL ACADÉMICO DE BACHILLERATO
-Decreto 83/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12/07/2022, por el que se establece el currículo de
 Bachillerato en la comunidad autónoma de Castilla-La Mancha
 
 Apellidos:
@@ -2102,7 +2105,7 @@ AÑO XLI  Núm. 189
 33928
 
 HISTORIAL ACADÉMICO DE BACHILLERATO
-Decreto 83/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12/07/2022, por el que se establece el currículo de
 Bachillerato en la comunidad autónoma de Castilla-La Mancha
 
 Apellidos:
@@ -2233,7 +2236,7 @@ AÑO XLI  Núm. 189
 33929
 
 HISTORIAL ACADÉMICO DE BACHILLERATO
-Decreto 83/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12/07/2022, por el que se establece el currículo de
 Bachillerato en la comunidad autónoma de Castilla-La Mancha
 
 Apellidos:
@@ -2284,7 +2287,7 @@ AÑO XLI  Núm. 189
 33930
 
 HISTORIAL ACADÉMICO DE BACHILLERATO
-Decreto 83/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12/07/2022, por el que se establece el currículo de
 Bachillerato en la comunidad autónoma de Castilla-La Mancha
 
 Apellidos:
@@ -2328,7 +2331,7 @@ Datos; 6.1.e) Misión en interés público o ejercicio de poderes públicos del 
 General de Protección de Datos.
 Datos de categoría especial: 9.2.g) el tratamiento es necesario por razones de un interés
 público esencial del Reglamento General de Protecciónde Datos
-Ley Orgánica 2/2006, de 3 de mayo, de Educación / Ley 7/2010, de 20 de julio, de
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación / [Ley 7/2010](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md), de 20 de julio, de
 Educación de Castilla-La Mancha
 Origen de los datos
 El propio interesado o su representante legal, administraciones públicas
@@ -2351,7 +2354,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo V
 INFORME PERSONAL POR TRASLADO DE BACHILLERATO
-Decreto 83/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12/07/2022, por el que se establece el currículo de
 Bachillerato en la comunidad autónoma de Castilla-La Mancha
 
 CURSO: 20___ / 20___
@@ -2427,7 +2430,7 @@ AÑO XLI  Núm. 189
 
 
 INFORME PERSONAL POR TRASLADO DE BACHILLERATO
-Decreto 83/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12/07/2022, por el que se establece el currículo de
 Bachillerato en la comunidad autónoma de Castilla-La Mancha
 
 Apellidos:
@@ -2489,7 +2492,7 @@ Datos; 6.1.e) Misión en interés público o ejercicio de poderes públicos del 
 General de Protección de Datos.
 Datos de categoría especial: 9.2.g) el tratamiento es necesario por razones de un interés
 público esencial del Reglamento General de Protección de Datos.
-Ley Orgánica 2/2006, de 3 de mayo, de Educación / Ley 7/2010, de 20 de julio, de
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación / [Ley 7/2010](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md), de 20 de julio, de
 Educación de Castilla-La Mancha.
 Origen de los datos
 El propio interesado o su representante legal, administraciones públicas.
@@ -2511,7 +2514,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo VI
 EXPEDIENTE ACADÉMICO DE BACHILLERATO
-Decreto 83/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12/07/2022, por el que se establece el currículo de
 Bachillerato en la comunidad autónoma de Castilla-La Mancha
 
 
@@ -2637,7 +2640,7 @@ AÑO XLI  Núm. 189
 33935
 
 EXPEDIENTE ACADÉMICO DE BACHILLERATO
-Decreto 83/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12/07/2022, por el que se establece el currículo de
 Bachillerato en la comunidad autónoma de Castilla-La Mancha
 
 
@@ -2759,7 +2762,7 @@ AÑO XLI  Núm. 189
 33936
 
 EXPEDIENTE ACADÉMICO DE BACHILLERATO
-Decreto 83/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12/07/2022, por el que se establece el currículo de
 Bachillerato en la comunidad autónoma de Castilla-La Mancha
 
 
@@ -2905,7 +2908,7 @@ AÑO XLI  Núm. 189
 33937
 
 EXPEDIENTE ACADÉMICO DE BACHILLERATO
-Decreto 83/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12/07/2022, por el que se establece el currículo de
 Bachillerato en la comunidad autónoma de Castilla-La Mancha
 
 Apellidos:
@@ -3038,7 +3041,7 @@ AÑO XLI  Núm. 189
 33938
 
 EXPEDIENTE ACADÉMICO DE BACHILLERATO
-Decreto 83/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12/07/2022, por el que se establece el currículo de
 Bachillerato en la comunidad autónoma de Castilla-La Mancha
 
 Apellidos:
@@ -3090,7 +3093,7 @@ AÑO XLI  Núm. 189
 33939
 
 EXPEDIENTE ACADÉMICO DE BACHILLERATO
-Decreto 83/2022, de 12/07/2022, por el que se establece el currículo de
+[Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12/07/2022, por el que se establece el currículo de
 Bachillerato en la comunidad autónoma de Castilla-La Mancha
 
 Apellidos:
@@ -3132,7 +3135,7 @@ Diligencia de cierre del historial académico, en el curso 2022-2023:
 
 DILIGENCIA para hacer constar que, con esta fecha, SE CIERRA el presente historial
 académico, por iniciar el alumno/a, en el curso 2022-2023, las enseñanzas de Bachillerato, de
-conformidad con lo que se determina en el Decreto 83/2022, de 12/07/2022, por el que se
+conformidad con lo que se determina en el [Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12/07/2022, por el que se
 establece el currículo de Bachillerato en la comunidad autónoma de Castilla-La Mancha y
 continúa en el que se extiende, a partir del presente curso, de acuerdo con el decreto precitado,
 al que se une.
@@ -3142,7 +3145,7 @@ Diligencia de cierre del expediente académico, en el curso 2022-2023:
 
 DILIGENCIA para hacer constar que, con esta fecha, SE CIERRA el presente expediente
 académico, por iniciar el alumno/a, en el curso 2022-2023, las enseñanzas de Bachillerato, de
-conformidad con lo que se determina en el Decreto 83/2022, de 12/07/2022, por el que se
+conformidad con lo que se determina en el [Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12/07/2022, por el que se
 establece el currículo de Bachillerato en la comunidad autónoma de Castilla-La Mancha y
 continúa en el que se extiende, a partir del presente curso, de acuerdo con el decreto precitado,
 al que se une.
@@ -3161,7 +3164,7 @@ Diligencia de cierre del historial académico, en el curso 2023-2024:
 
 DILIGENCIA para hacer constar que, con esta fecha, SE CIERRA el presente historial
 académico, por iniciar el alumno/a, en el curso 2023-2024, las enseñanzas de Bachillerato, de
-conformidad con lo que se determina en el Decreto 83/2022, de 12/07/2022, por el que se
+conformidad con lo que se determina en el [Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12/07/2022, por el que se
 establece el currículo de Bachillerato en la comunidad autónoma de Castilla-La Mancha y
 continúa en el que se extiende, a partir del presente curso, de acuerdo con el decreto precitado,
 al que se une.
@@ -3171,7 +3174,7 @@ Diligencia de cierre del expediente académico, en el curso 2023-2024:
 
 DILIGENCIA para hacer constar que, con esta fecha, SE CIERRA el presente expediente
 académico, por iniciar el alumno/a, en el curso 2023-2024, las enseñanzas de Bachillerato, de
-conformidad con lo que se determina en el Decreto 83/2022, de 12/07/2022, por el que se
+conformidad con lo que se determina en el [Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12/07/2022, por el que se
 establece el currículo de Bachillerato en la comunidad autónoma de Castilla-La Mancha y
 continúa en el que se extiende, a partir del presente curso, de acuerdo con el decreto precitado,
 al que se une.
@@ -3208,7 +3211,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo X
 INFORME COMPETENCIAL DE FINAL DE ETAPA
-Decreto 83/2022, de 12 de julio, por el que se establece la ordenación y el currículo de
+[Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12 de julio, por el que se establece la ordenación y el currículo de
 Bachillerato en la comunidad autónoma de Castilla-La Mancha.
 
 CURSO 20___ - 20___
@@ -3299,7 +3302,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo X
 INFORME COMPETENCIAL DE FINAL DE ETAPA
-Decreto 83/2022, de 12 de julio, por el que se establece la ordenación y el currículo de
+[Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12 de julio, por el que se establece la ordenación y el currículo de
 Bachillerato en la comunidad autónoma de Castilla-La Mancha.
 
 CCL5. Pone sus prácticas comunicativas al servicio de la convivencia democrática,
@@ -3388,7 +3391,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo X
 INFORME COMPETENCIAL DE FINAL DE ETAPA
-Decreto 83/2022, de 12 de julio, por el que se establece la ordenación y el currículo de
+[Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12 de julio, por el que se establece la ordenación y el currículo de
 Bachillerato en la comunidad autónoma de Castilla-La Mancha.
 
 CD5. Desarrolla soluciones tecnológicas innovadoras y sostenibles para dar
@@ -3487,7 +3490,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo X
 INFORME COMPETENCIAL DE FINAL DE ETAPA
-Decreto 83/2022, de 12 de julio, por el que se establece la ordenación y el currículo de
+[Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12 de julio, por el que se establece la ordenación y el currículo de
 Bachillerato en la comunidad autónoma de Castilla-La Mancha.
 
 Competencia en
@@ -3555,7 +3558,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo X
 INFORME COMPETENCIAL DE FINAL DE ETAPA
-Decreto 83/2022, de 12 de julio, por el que se establece la ordenación y el currículo de
+[Decreto 83/2022](./D83_2022_ordenacion_curriculo_bachillerato.md), de 12 de julio, por el que se establece la ordenación y el currículo de
 Bachillerato en la comunidad autónoma de Castilla-La Mancha.
 
 INFORMACIÓN BÁSICA DE PROTECCIÓN DE DATOS
@@ -3569,7 +3572,7 @@ Legitimación
 de poderes públicos del Reglamento General de Protección de Datos.
 Datos de categoría especial: 9.2.g) el tratamiento es necesario por razones de un interés público esencial del Reglamento General de
 Protección de Datos.
-Ley Orgánica 2/2006, de 3 de mayo, de Educación / Ley 7/2010, de 20 de julio, de Educación de Castilla-La Mancha.
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación / [Ley 7/2010](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md), de 20 de julio, de Educación de Castilla-La Mancha.
 Origen de los
 datos
 
@@ -3603,3 +3606,8 @@ AÑO XLI  Núm. 189
 ### Fundamentos de Derecho
 - [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
 - [**D83_2022**](./D83_2022_ordenacion_curriculo_bachillerato.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**L7_2010 Ley de Educacion de Castilla-La Mancha**](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md)
+

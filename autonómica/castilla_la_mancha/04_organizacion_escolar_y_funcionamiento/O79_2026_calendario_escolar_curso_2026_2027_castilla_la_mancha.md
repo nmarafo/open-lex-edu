@@ -29,6 +29,7 @@ tags:
 relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-clm-d108-2023
 ---
 # Orden 79/2026, de 26 de mayo, de la Consejería de Educación, Cultura y Deportes, por la que se precisa el calendario escolar para el curso 2026/2027 en la comunidad autónoma de Castilla-La Mancha
 
@@ -51,11 +52,11 @@ III.- OTRAS DISPOSICIONES Y ACTOS
 Consejería de Educación, Cultura y Deportes
 Orden 79/2026, de 26 de mayo, de la Consejería de Educación, Cultura y Deportes, por la que se establece el calendario escolar para el curso 2026/2027, y los criterios y el procedimiento para la elaboración de los calendarios escolares provinciales en enseñanzas no universitarias de la comunidad de Castilla-La Mancha. [2026/4106]
 La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en la disposición adicional quinta, establece que las Administraciones educativas fijarán anualmente el calendario escolar, que comprenderá un mínimo de 175 días lectivos para las enseñanzas obligatorias.
-En la comunidad autónoma de Castilla-La Mancha, corresponde a la Consejería de Educación, Cultura y Deportes diseñar y ejecutar, entre otras, la política regional en materia educativa, conforme a los acuerdos del Consejo de Gobierno y a la legislación vigente, según dispone el artículo 1 del Decreto 108/2023, de 25 de julio, de estructura orgánica y distribución de competencias de la Consejería. 
+En la comunidad autónoma de Castilla-La Mancha, corresponde a la Consejería de Educación, Cultura y Deportes diseñar y ejecutar, entre otras, la política regional en materia educativa, conforme a los acuerdos del Consejo de Gobierno y a la legislación vigente, según dispone el artículo 1 del [Decreto 108/2023](../01_marco_normativo_general_y_organico/D108_2023_estructura_organica_competencias_consejeria_educacion_cultura_deportes_clm.md), de 25 de julio, de estructura orgánica y distribución de competencias de la Consejería. 
 Habida cuenta de la heterogeneidad de las provincias de nuestra comunidad autónoma, es necesario tener en cuenta la flexibilidad en la regulación de criterios en la confección del calendario escolar, atribuyendo a las delegaciones provinciales de Educación, Cultura y Deportes las competencias para la elaboración de sus respectivos calendarios escolares. 
 Corresponde a la Consejería de Educación, Cultura y Deportes fijar las normas comunes que han de tenerse en cuenta en la elaboración y aprobación de los distintos calendarios escolares, de modo que garanticen el derecho del alumnado a la educación, así como la necesaria coherencia pedagógica y organizativa que optimice la calidad del servicio educativo que se presta a la ciudadanía de nuestra región, así como seguir facilitando la participación de los Ayuntamientos, los Consejos Escolares de localidad y otros colectivos e instituciones.
 En la tramitación de esta orden han intervenido el Consejo Escolar de Castilla-La Mancha mediante la emisión del preceptivo dictamen y han sido consultados los representantes del profesorado en Mesa Sectorial, así como las Federaciones y Confederaciones de las Asociaciones de Madres y Padres del alumnado en la Mesa de Padres y Madres del alumnado de enseñanzas no universitarias.
-Por lo expuesto, en virtud de la competencia atribuida por el Decreto 108/2023, de 25 de julio, y ejercicio de la potestad atribuida por el artículo 36.1 de la Ley 11/2003, de 25 de septiembre, del Gobierno y del Consejo Consultivo de Castilla-La Mancha. Dispongo:
+Por lo expuesto, en virtud de la competencia atribuida por el [Decreto 108/2023](../01_marco_normativo_general_y_organico/D108_2023_estructura_organica_competencias_consejeria_educacion_cultura_deportes_clm.md), de 25 de julio, y ejercicio de la potestad atribuida por el artículo 36.1 de la Ley 11/2003, de 25 de septiembre, del Gobierno y del Consejo Consultivo de Castilla-La Mancha. Dispongo:
 
 Artículo 1. Objeto y ámbito de aplicación.
 Esta orden tiene por objeto establecer el calendario escolar de la comunidad de Castilla-La Mancha para el curso 2026/2027 y los criterios y el procedimiento para la elaboración de los calendarios escolares provinciales, que se aplicarán en los centros docentes que imparten enseñanzas no universitarias.
@@ -133,4 +134,5 @@ Nota: Esta versión HTML se muestra a efectos de consulta. Acceda al formato PDF
 
 ### Fundamentos de Derecho
 - [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D108_2023 Estructura Organica Consejeria Educacion Cultura y Deportes CLM**](../01_marco_normativo_general_y_organico/D108_2023_estructura_organica_competencias_consejeria_educacion_cultura_deportes_clm.md)
 

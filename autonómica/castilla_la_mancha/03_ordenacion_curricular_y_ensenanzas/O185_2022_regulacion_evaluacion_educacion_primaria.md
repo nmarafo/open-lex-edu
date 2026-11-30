@@ -33,8 +33,10 @@ fundamentos_derecho:
 - norma_id: norm-es-rd-157-2022
 - norma_id: norm-clm-d81-2022
 - norma_id: norm-clm-l-7-2010
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-es-lo-8-1985
 ---
-
 # Orden 185/2022, de 27 de septiembre, de la Consejería de Educación, Cultura y Deportes, por la que se regula la evaluación en la etapa de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 ## Preámbulo
@@ -44,12 +46,12 @@ Consejería de Educación, Cultura y Deportes
 Orden 185/2022, de 27 de septiembre, de la Consejería de Educación, Cultura y Deportes, por la que se
 regula la evaluación en la etapa de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 [2022/8987]
-Tras la entrada en vigor del Real Decreto 157/2022, de 1 de marzo, por el que se establece la ordenación y las
+Tras la entrada en vigor del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo, por el que se establece la ordenación y las
 enseñanzas mínimas de la Educación Primaria, el Gobierno de Castilla-La Mancha, en desarrollo de aquel, ha
-aprobado el Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo de Educación
+aprobado el [Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo de Educación
 Primaria en la comunidad autónoma de Castilla-La Mancha, desarrollando las enseñanzas mínimas y determinando
 los principios, características, competencias específicas y criterios de la evaluación en esta etapa.
-Asimismo, el artículo 15 del Decreto 81/2022, de 12 de julio, indica que la evaluación en esta etapa será global,
+Asimismo, el artículo 15 del [Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, indica que la evaluación en esta etapa será global,
 continua y formativa, teniendo en cuenta el grado de desarrollo de las competencias clave y su progreso en el
 conjunto de los procesos de aprendizaje.
 Como novedad, los centros educativos realizarán la evaluación de diagnóstico en cuarto curso, que servirá para
@@ -91,10 +93,10 @@ AÑO XLI  Núm. 189
 Procede, por lo tanto, regular la evaluación del alumnado en esta etapa, concretando determinados aspectos
 y establecer los documentos básicos de la misma, sin perjuicio de la autonomía de la que gozan los centros
 docentes.
-La presente orden se adecua a los principios de buena regulación previstos en el artículo 129 de la Ley 39/2015,
+La presente orden se adecua a los principios de buena regulación previstos en el artículo 129 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md),
 de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas. En lo que se refiere a
 los principios de necesidad y eficacia, se trata de una norma necesaria para la regulación de la evaluación en esta
-etapa, conforme a la nueva redacción de la Ley Orgánica 2/2006, de 3 de mayo. De acuerdo con el principio de
+etapa, conforme a la nueva redacción de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo. De acuerdo con el principio de
 proporcionalidad, contiene la regulación imprescindible de la estructura de estas enseñanzas, al no existir ninguna
 alternativa regulatoria menos restrictiva de derechos. Conforme a los principios de seguridad jurídica y eficiencia,
 resulta coherente con el ordenamiento jurídico y permite una gestión más eficiente de los recursos públicos. Cumple
@@ -105,7 +107,7 @@ En la elaboración de esta norma han participado el Consejo Escolar de Castilla-
 preceptivo dictamen y la Mesa Sectorial de Educación no universitaria.
 En virtud de lo expuesto y en ejercicio de las competencias atribuidas por el Decreto 84/2019, de 16 de julio, por el
 que se establece la estructura orgánica y distribución de competencias de la Consejería de Educación, Cultura y
-Deportes y en la habilitación normativa establecida en la disposición final segunda del Decreto 81/2022, de 12 de
+Deportes y en la habilitación normativa establecida en la disposición final segunda del [Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de
 julio, dispongo:
 ## Capitulo I. Disposiciones generales
 ### Artículo 1. Objeto y ámbito de aplicación.
@@ -203,9 +205,9 @@ determinar las competencias adquiridas por su alumnado. Esta evaluación, respon
 competente en materia de educación, tendrá carácter informativo, formativo y orientador para los centros, el
 profesorado, el alumnado y sus familias o, en su caso, para los tutores o tutoras legales, además de para el conjunto
 de la comunidad educativa. Esta evaluación, de carácter censal, tendrá como marco de referencia el establecido de
-acuerdo con el artículo 144.1 de la Ley Orgánica 2/2006, de 3 de mayo.
+acuerdo con el artículo 144.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 2. A partir del resultado de las pruebas de evaluación de diagnóstico, tal como se establece en el artículo 21 de la
-Ley Orgánica 2/2006, de 3 de mayo, los centros docentes elaborarán propuestas de actuación, dentro del marco de
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, los centros docentes elaborarán propuestas de actuación, dentro del marco de
 los planes de mejora referidos en el artículo 121 de la misma ley, que contribuirán a que el alumnado alcance las
 competencias establecidas, permitiendo adoptar medidas de mejora de la calidad y de la equidad en la educación,
 que permitan orientar la práctica docente.
@@ -335,7 +337,7 @@ c) El expediente académico
 d) El informe personal por traslado, en su caso.
 2. El historial académico y el informe personal por traslado se consideran documentos básicos para garantizar la
 movilidad del alumnado por todo el territorio nacional.
-3. Los documentos oficiales de evaluación recogerán la referencia al Decreto 81/2022, de 12 de julio, como norma
+3. Los documentos oficiales de evaluación recogerán la referencia al [Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, como norma
 reguladora del currículo correspondiente, en la comunidad autónoma de Castilla-La Mancha.
 ### Artículo 17. Las actas de evaluación.
 1. Las actas de evaluación son documentos oficiales de evaluación. Se extenderán para cada uno de los cursos y
@@ -477,15 +479,15 @@ AÑO XLI  Núm. 189
 3. Los documentos oficiales de evaluación y sus procedimientos de validación descritos en los apartados anteriores
 serán sustituidos preferentemente por sus equivalentes realizados por medios electrónicos, informáticos o telemáticos,
 siempre que quede garantizada su autenticidad, integridad, conservación, además de cumplirse las garantías y
-requisitos establecidos por la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía
-de los Derechos Digitales, por la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las
+requisitos establecidos por la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos Personales y garantía
+de los Derechos Digitales, por la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las
 Administraciones Públicas y por la normativa que las desarrolla.
 4. El expediente electrónico estará constituido, al menos, por los datos contenidos en los documentos oficiales de
 evaluación y cumplirá con lo establecido en el Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema
 Nacional de Interoperabilidad en el ámbito de la Administración Electrónica.
 5. Los datos contenidos en los documentos oficiales de evaluación del expediente electrónico descrito en esta orden
 estarán de acuerdo con lo previsto en el artículo 111.bis y en el apartado 4 de la disposición adicional vigesimotercera
-de la Ley Orgánica 2/2006, de 3 de mayo, junto con otros que garanticen la interoperabilidad entre los distintos
+de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, junto con otros que garanticen la interoperabilidad entre los distintos
 sistemas de información utilizados en el sistema educativo español.
 ## Capitulo V. Participación en el proceso de enseñanza-aprendizaje
 ### Artículo 25. Colaboración de las familias o tutores y tutoras legales en el proceso de evaluación.
@@ -493,14 +495,14 @@ sistemas de información utilizados en el sistema educativo español.
 en una acción educativa compartida. Los centros educativos organizarán la colaboración continua con las familias
 o tutores y tutoras legales del alumnado, para garantizar el intercambio y la unidad en la actuación, facilitando su
 participación y promoviendo su implicación.
-2. De conformidad con lo establecido en el artículo 4.2.e) de la Ley Orgánica 8/1985, de 3 de julio, reguladora del
+2. De conformidad con lo establecido en el artículo 4.2.e) de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del
 Derecho a la Educación, los padres, madres o tutores o tutoras legales deberán participar y apoyar la evolución del
 proceso educativo de sus hijos e hijas o tutelados y tuteladas, colaborando en las medidas de inclusión educativa
 que adopten los centros para facilitar su progreso.
 3. Los padres, madres o quien ejerza la tutela legal de un alumno o alumna tendrán derecho a conocer las decisiones
 relativas a la evaluación y promoción, así como a acceder a los documentos oficiales de evaluación referidos al
 alumno o alumna, a las pruebas y documentos de las evaluaciones que se realicen, sin perjuicio del respeto a las
-garantías establecidas en la Ley Orgánica 3/2018, de 5 de diciembre, junto con la restante normativa aplicable en
+garantías establecidas en la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, junto con la restante normativa aplicable en
 materia de protección de datos de carácter personal. A tal fin, el acceso a las actas de evaluación podrá sustituirse
 por un boletín individualizado, que incluya la información del acta referida al alumno o alumna de que se trate.
 4. Asimismo, la Consejería competente en materia de educación determinará el procedimiento por el que los
@@ -611,15 +613,15 @@ la seguridad y confidencialidad de estos, se estará a lo dispuesto en la legisl
 de datos de carácter personal, en particular, a lo establecido en el Reglamento (UE) 2016/679, del Parlamento
 Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecta
 al tratamiento de datos personales y a la libre circulación de estos datos y por el que se deroga la Directiva 95/46/
-CE (Reglamento General de Protección de Datos); en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de
+CE (Reglamento General de Protección de Datos); en la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de
 Datos Personales y garantía de los derechos digitales; así como en lo previsto sobre esta materia en la legislación
-educativa, en especial, en la disposición adicional vigesimotercera de la Ley Orgánica 2/2006, de 3 de mayo y en las
+educativa, en especial, en la disposición adicional vigesimotercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo y en las
 demás normas y disposiciones que se dicten en desarrollo de las anteriores.
 ### Disposición transitoria única. Vigencia de los documentos oficiales de evaluación.
 1. Para cerrar el historial y el expediente académicos de los alumnos y alumnas de enseñanzas cursadas con
-anterioridad a la entrada en vigor del Decreto 81/2022, de 12 de julio, se debe proceder de la siguiente forma:
+anterioridad a la entrada en vigor del [Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, se debe proceder de la siguiente forma:
 a) En el curso 2022-2023, la evaluación del alumnado de los cursos primero, tercero y quinto de Educación Primaria
-se llevará a cabo según lo establecido en el Decreto 81/2022, de 12 de julio. Al finalizar dicho curso académico, se
+se llevará a cabo según lo establecido en el [Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio. Al finalizar dicho curso académico, se
 AÑO XLI  Núm. 189
 30 de septiembre de 2022
 33785
@@ -634,7 +636,7 @@ indicada en el Anexo VIII.
 de un historial anterior. Este último se unirá al nuevo, en el que se hará constar dicha circunstancia, según se indica
 en el Anexo IX. Asimismo, esta información se trasladará al expediente académico del alumno o alumna.
 ### Disposición derogatoria única.
-A partir de la total implantación del Decreto 81/2022, de 12 de julio, quedan derogadas las siguientes normas:
+A partir de la total implantación del [Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, quedan derogadas las siguientes normas:
 a) El capítulo III de la Orden de 05/08/2014, de la Consejería de Educación, Cultura y Deportes, por la que se regulan
 la organización y la evaluación en la Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 b) Orden de 26/05/2017, de la Consejería de Educación, Cultura y Deportes, por la que se establecen los elementos
@@ -661,7 +663,7 @@ ACTA DE EVALUACIÓN DE: _____º PRIMARIA                                        
 
 RESULTADOS ACADÉMICOS DE LA EVALUACIÓN: _____________________ Localidad:                                       (                         )
 UNIDAD: ____________
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 RESUMEN ESTADÍSTICO
 TOTAL
@@ -817,7 +819,7 @@ ACTA DE EVALUACIÓN DE: _____º PRIMARIA                                        
 
 RESULTADOS ACADÉMICOS DE LA EVALUACIÓN: _____________________ Localidad:                                         (                         )
 UNIDAD: ____________
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 ÁREAS
 Conocimiento del
@@ -977,7 +979,7 @@ ACTA DE EVALUACIÓN DE: _____º PRIMARIA                                        
 
 RESULTADOS ACADÉMICOS DE LA EVALUACIÓN: _____________________ Localidad:                                         (                         )
 UNIDAD: ____________
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 RESUMEN ESTADÍSTICO
 TOTAL
@@ -1120,7 +1122,7 @@ ACTA DE EVALUACIÓN DE: _____º PRIMARIA                                        
 
 RESULTADOS ACADÉMICOS DE LA EVALUACIÓN: _____________________ Localidad:                                         (                         )
 UNIDAD: ____________
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 ÁREAS
 Ámbito
@@ -1263,7 +1265,7 @@ ACTA DE EVALUACIÓN DE: _____º PRIMARIA                                        
 
 RESULTADOS ACADÉMICOS DE LA EVALUACIÓN: _____________________ Localidad:                                         (                         )
 UNIDAD: ____________
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 RESUMEN ESTADÍSTICO
 TOTAL
@@ -1413,7 +1415,7 @@ ACTA DE EVALUACIÓN DE: _____º PRIMARIA                                        
 
 RESULTADOS ACADÉMICOS DE LA EVALUACIÓN: _____________________ Localidad:                                         (                         )
 UNIDAD: ____________
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 ÁREAS
 Conocimiento del
@@ -1555,7 +1557,7 @@ ACTA DE EVALUACIÓN DE: _____º PRIMARIA                                        
 
 RESULTADOS ACADÉMICOS DE LA EVALUACIÓN: _____________________ Localidad:                                         (                         )
 UNIDAD: ____________
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 RESUMEN ESTADÍSTICO
 TOTAL
@@ -1702,7 +1704,7 @@ ACTA DE EVALUACIÓN DE: _____º PRIMARIA                                        
 
 RESULTADOS ACADÉMICOS DE LA EVALUACIÓN: _____________________ Localidad:                                         (                         )
 UNIDAD: ____________
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 ÁREAS
 Ámbito
@@ -1837,7 +1839,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo II
 HISTORIAL ACACADÉMICO DE EDUCACIÓN PRIMARIA
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 DATOS PERSONALES DEL ALUMNO/A
@@ -1875,7 +1877,7 @@ Fecha de alta
 Fecha de baja
 
 Con fecha________ de___________ de 20___, el alumno/a se incorpora a las enseñanzas de la Educación Primaria de
-acuerdo con lo que se determina en el Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+acuerdo con lo que se determina en el [Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 AÑOS DE ESCOLARIZACIÓN EN EDUCACIÓN PRIMARIA
 AÑO
@@ -1907,7 +1909,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo II
 HISTORIAL ACACADÉMICO DE EDUCACIÓN PRIMARIA
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 Apellidos:
@@ -1980,7 +1982,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo II
 HISTORIAL ACACADÉMICO DE EDUCACIÓN PRIMARIA
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 Apellidos:
@@ -2054,7 +2056,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo II
 HISTORIAL ACACADÉMICO DE EDUCACIÓN PRIMARIA
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 Apellidos:
@@ -2128,7 +2130,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo II
 HISTORIAL ACACADÉMICO DE EDUCACIÓN PRIMARIA
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 Apellidos:
@@ -2200,7 +2202,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo II
 HISTORIAL ACACADÉMICO DE EDUCACIÓN PRIMARIA
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 Apellidos:
@@ -2274,7 +2276,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo II
 HISTORIAL ACACADÉMICO DE EDUCACIÓN PRIMARIA
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 Apellidos:
@@ -2348,7 +2350,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo II
 HISTORIAL ACACADÉMICO DE EDUCACIÓN PRIMARIA
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 Apellidos:
@@ -2423,7 +2425,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo II
 HISTORIAL ACACADÉMICO DE EDUCACIÓN PRIMARIA
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 Apellidos:
@@ -2498,7 +2500,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo II
 HISTORIAL ACACADÉMICO DE EDUCACIÓN PRIMARIA
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 Apellidos:
@@ -2571,7 +2573,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo II
 HISTORIAL ACACADÉMICO DE EDUCACIÓN PRIMARIA
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 Apellidos:                                                                                
@@ -2615,7 +2617,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo II
 HISTORIAL ACACADÉMICO DE EDUCACIÓN PRIMARIA
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 INFORMACIÓN BÁSICA DE PROTECCIÓN DE DATOS
@@ -2629,7 +2631,7 @@ Legitimación
 poderes públicos del Reglamento General de Protección de Datos.
 Datos de categoría especial: 9.2.g) el tratamiento es necesario por razones de un interés público esencial del Reglamento General de
 Protección de Datos.
-Ley Orgánica 2/2006, de 3 de mayo, de Educación / Ley 7/2010, de 20 de julio, de Educación de Castilla-La Mancha.
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación / [Ley 7/2010](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md), de 20 de julio, de Educación de Castilla-La Mancha.
 Origen de los
 datos
 El propio interesado o su representante legal, administraciones públicas.
@@ -2654,7 +2656,7 @@ AÑO XLI  Núm. 189
 ## Anexo III
 INFORME PERSONAL POR TRASLADO
 EN EDUCACIÓN PRIMARIA
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 CURSO: 20___ / 20___
@@ -2721,7 +2723,7 @@ AÑO XLI  Núm. 189
 ## Anexo III
 INFORME PERSONAL POR TRASLADO
 EN EDUCACIÓN PRIMARIA
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 Apellidos:
@@ -2780,7 +2782,7 @@ AÑO XLI  Núm. 189
 ## Anexo III
 INFORME PERSONAL POR TRASLADO
 EN EDUCACIÓN PRIMARIA
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 INFORMACIÓN BÁSICA DE PROTECCIÓN DE DATOS
@@ -2794,7 +2796,7 @@ Legitimación
 poderes públicos del Reglamento General de Protección de Datos.
 Datos de categoría especial: 9.2.g) el tratamiento es necesario por razones de un interés público esencial del Reglamento General de Protección
 de Datos.
-Ley Orgánica 2/2006, de 3 de mayo, de Educación / Ley 7/2010, de 20 de julio, de Educación de Castilla-La Mancha.
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación / [Ley 7/2010](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md), de 20 de julio, de Educación de Castilla-La Mancha.
 Origen de los
 datos
 El propio interesado o su representante legal, administraciones públicas.
@@ -2817,7 +2819,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo IV
 EXPEDIENTE ACADÉMICO DE EDUCACIÓN PRIMARIA
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 DATOS DEL CENTRO
@@ -2901,7 +2903,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo IV
 EXPEDIENTE ACADÉMICO DE EDUCACIÓN PRIMARIA
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 Apellidos:
@@ -2973,7 +2975,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo IV
 EXPEDIENTE ACADÉMICO DE EDUCACIÓN PRIMARIA
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 Apellidos:
@@ -3047,7 +3049,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo IV
 EXPEDIENTE ACADÉMICO DE EDUCACIÓN PRIMARIA
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 Apellidos:
@@ -3122,7 +3124,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo IV
 EXPEDIENTE ACADÉMICO DE EDUCACIÓN PRIMARIA
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 Apellidos:
@@ -3192,7 +3194,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo IV
 EXPEDIENTE ACADÉMICO DE EDUCACIÓN PRIMARIA
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 Apellidos:
@@ -3266,7 +3268,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo IV
 EXPEDIENTE ACADÉMICO DE EDUCACIÓN PRIMARIA
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 Apellidos:
@@ -3342,7 +3344,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo IV
 EXPEDIENTE ACADÉMICO DE EDUCACIÓN PRIMARIA
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 Apellidos:
@@ -3414,7 +3416,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo IV
 EXPEDIENTE ACADÉMICO DE EDUCACIÓN PRIMARIA
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 Apellidos:
@@ -3489,7 +3491,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo IV
 EXPEDIENTE ACADÉMICO DE EDUCACIÓN PRIMARIA
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 Apellidos:
@@ -3565,7 +3567,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo IV
 EXPEDIENTE ACADÉMICO DE EDUCACIÓN PRIMARIA
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 Apellidos:
@@ -3610,7 +3612,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo V
 INFORME FINAL DE 1º y 2º CICLO DE EDUCACIÓN PRIMAR
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 CURSO 20___ - 20___
@@ -3669,7 +3671,7 @@ AÑO XLI  Núm. 189
 33825
 
 INFORME FINAL DE 1º y 2º CICLO DE EDUCACIÓN PRIMAR
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 POSIBILIDADES EDUCATIVAS PARA EL PRÓXIMO CURSO ACADÉMICO**
@@ -3706,7 +3708,7 @@ Legitimación
 de poderes públicos del Reglamento General de Protección de Datos.
 Datos de categoría especial: 9.2.g) el tratamiento es necesario por razones de un interés público esencial del Reglamento General de
 Protección de Datos.
-Ley Orgánica 2/2006, de 3 de mayo, de Educación / Ley 7/2010, de 20 de julio, de Educación de Castilla-La Mancha.
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación / [Ley 7/2010](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md), de 20 de julio, de Educación de Castilla-La Mancha.
 Origen de los
 datos
 El propio interesado o su representante legal, administraciones públicas.
@@ -3730,7 +3732,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo VI
 INFORME FINAL DE TERCER CICLO/ETAPA DE EDUCACIÓN PRIMARIA
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 CURSO 20___ - 20___
@@ -3823,7 +3825,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo VI
 INFORME FINAL DE TERCER CICLO/ETAPA DE EDUCACIÓN PRIMARIA
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 Competencia
@@ -3931,7 +3933,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo VI
 INFORME FINAL DE TERCER CICLO/ETAPA DE EDUCACIÓN PRIMARIA
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 ** El GRADO DE ADQUISICION DE LAS COMPETENCIAS:
@@ -4018,7 +4020,7 @@ AÑO XLI  Núm. 189
 
 ## Anexo VI
 INFORME FINAL DE TERCER CICLO/ETAPA DE EDUCACIÓN PRIMARIA
-Decreto 81/2022, de 12 de julio, por el que se establece la ordenación y el currículo
+[Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el que se establece la ordenación y el currículo
 de Educación Primaria en la comunidad autónoma de Castilla-La Mancha.
 
 Medidas de inclusión educativas adoptadas
@@ -4058,7 +4060,7 @@ Legitimación
 de poderes públicos del Reglamento General de Protección de Datos.
 Datos de categoría especial: 9.2.g) el tratamiento es necesario por razones de un interés público esencial del Reglamento General de
 Protección de Datos.
-Ley Orgánica 2/2006, de 3 de mayo, de Educación / Ley 7/2010, de 20 de julio, de Educación de Castilla-La Mancha.
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación / [Ley 7/2010](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md), de 20 de julio, de Educación de Castilla-La Mancha.
 Origen de los
 datos
 El propio interesado o su representante legal, administraciones públicas.
@@ -4088,7 +4090,7 @@ Diligencia de cierre del Historial académico, en el curso 2022-2023 para los cu
 
 DILIGENCIA para hacer constar que, con esta fecha, SE CIERRA el presente Historial
 académico, por iniciar el alumno/a en el curso 2022-2023 las enseñanzas de Educación
-Primaria de conformidad con lo que se determina en el Decreto 81/2022, de 12 de julio, por el
+Primaria de conformidad con lo que se determina en el [Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el
 que se establece la ordenación y el currículo de la Educación Primaria en la comunidad
 autónoma de Castilla-La Mancha, y continúa en el que se extiende a partir del presente curso,
 de acuerdo con el decreto precitado, al que se une.
@@ -4098,7 +4100,7 @@ Diligencia de cierre del Expediente académico, en el curso 2022-2023 para los c
 
 DILIGENCIA para hacer constar que, con esta fecha, SE CIERRA el presente Expediente
 académico, por iniciar el alumno/a en el curso 2022-2023 las enseñanzas de Educación
-Primaria de conformidad con lo que se determina en el Decreto 81/2022, de 12 de julio, por el
+Primaria de conformidad con lo que se determina en el [Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el
 que se establece la ordenación y el currículo de la Educación Primaria en la comunidad
 autónoma de Castilla-La Mancha, y continúa en el que se extiende a partir del presente curso,
 de acuerdo con el decreto precitado, al que se une.
@@ -4116,7 +4118,7 @@ Diligencia de cierre del Historial académico, en el curso 2023-2024 para los cu
 
 DILIGENCIA para hacer constar que, con esta fecha, SE CIERRA el presente Historial
 académico, por iniciar el alumno/a en el curso 2023-2024 las enseñanzas de Educación
-Primaria de conformidad con lo que se determina en el Decreto 81/2022, de 12 de julio, por el
+Primaria de conformidad con lo que se determina en el [Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el
 que se establece la ordenación y el currículo de la Educación Primaria en la comunidad
 autónoma de Castilla-La Mancha, y continúa en el que se extiende a partir del presente curso,
 de acuerdo con el decreto precitado, al que se une.
@@ -4126,7 +4128,7 @@ Diligencia de cierre del Expediente académico, en el curso 2023-2024 para los c
 
 DILIGENCIA para hacer constar que, con esta fecha, SE CIERRA el presente Expediente
 académico, por iniciar el alumno/a en el curso 2023-2024 las enseñanzas de Educación
-Primaria de conformidad con lo que se determina en el Decreto 81/2022, de 12 de julio, por el
+Primaria de conformidad con lo que se determina en el [Decreto 81/2022](./D81_2022_ordenacion_curriculo_educacion_primaria.md), de 12 de julio, por el
 que se establece la ordenación y el currículo de la Educación Primaria en la comunidad
 autónoma de Castilla-La Mancha, y continúa en el que se extiende a partir del presente curso,
 de acuerdo con el decreto precitado, al que se une.
@@ -4169,3 +4171,7 @@ AÑO XLI  Núm. 189
 - [**RD157_2022 Ensenanzas Minimas de Educacion Primaria**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
 - [**D81_2022**](./D81_2022_ordenacion_curriculo_educacion_primaria.md)
 - [**L7_2010 Ley de Educacion de Castilla-La Mancha**](../01_marco_normativo_general_y_organico/L7_2010_educacion_castilla_la_mancha.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+

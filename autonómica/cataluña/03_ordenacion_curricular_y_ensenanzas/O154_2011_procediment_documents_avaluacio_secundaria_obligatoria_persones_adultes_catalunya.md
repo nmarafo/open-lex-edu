@@ -30,7 +30,6 @@ relaciones:
 fundamentos_derecho:
 - norma_id: norm-cat-l12-2009
 ---
-
 # Ordre ENS/154/2011, de 14 de juny, del procediment i els documents i requisits formals del procés d'avaluació a l'educació secundària obligatòria per a les persones adultes.
 
 ## Preámbulo
@@ -342,3 +341,14 @@ Model d'historial acadèmic.
 (Vegeu annex al document PDF)
 
 (11.161.009)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**L 12/2009**](../01_marco_normativo_general_y_organico/L12_2009_educacion_cataluna.md)
+
+### Fundamentos de Derecho
+- [**L 12/2009**](../01_marco_normativo_general_y_organico/L12_2009_educacion_cataluna.md)
+
