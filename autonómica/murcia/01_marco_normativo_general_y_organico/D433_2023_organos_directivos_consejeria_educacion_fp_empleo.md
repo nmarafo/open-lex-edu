@@ -12,7 +12,7 @@ fecha_disposicion: '2023-12-14'
 fecha_publicacion: '2023-12-18'
 boletin: BORM
 numero_boletin: '290'
-estado: Vigente
+estado: Derogada
 redaccion: original
 fuente_oficial: https://laadministracionaldia.inap.es/noticia.asp?id=1239679
 clasificacion:
@@ -24,7 +24,12 @@ tags:
 - consejeria_educacion
 - organos_directivos
 - administracion_educativa
-relaciones: {}
+relaciones:
+  derogado_por:
+  - norma_id: norm-mur-d-181-2024
+    motivo: Derogado por el Decreto n.º 181/2024, de 12 de septiembre, por el que
+      se establecen los Órganos Directivos de la Consejería de Educación y Formación
+      Profesional.
 fundamentos_derecho: []
 ---
 # Decreto n.º 433/2023, de 14 de diciembre, por el que se establecen los Órganos Directivos de la Consejería de Educación, Formación Profesional y Empleo
@@ -157,3 +162,11 @@ Por el Consejo de Gobierno o por el titular de la Consejería competente en mate
 ## Disposición final segunda
 
 El presente Decreto entrará en vigor el mismo día de su publicación en el Boletín Oficial de la Región de Murcia.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Derogado por**: [**D181_2024 Organos Directivos Consejeria Educacion y FP Murcia**](./D181_2024_organos_directivos_consejeria_educacion_fp.md)
+

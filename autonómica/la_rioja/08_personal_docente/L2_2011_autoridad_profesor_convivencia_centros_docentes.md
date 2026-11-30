@@ -30,7 +30,6 @@ fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-rio-d-4-2009
 ---
-
 # Ley 2/2011, de 1 de marzo, de autoridad del profesor y de la convivencia en los centros docentes de la Comunidad Autónoma de La Rioja.
 
 ## Preámbulo
@@ -213,3 +212,4 @@ Logroño, 1 de marzo de 2011.—El Presidente, Pedro Sanz Alonso.
 ### Fundamentos de Derecho
 - [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - [**D4_2009 Convivencia Escolar Derechos Deberes Comunidad Educativa**](../07_convivencia_bienestar_y_protocolos/D4_2009_convivencia_escolar_derechos_deberes_comunidad_educativa.md)
+

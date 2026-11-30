@@ -26,24 +26,22 @@ tags:
 - formacion_profesional
 - artes_plasticas_diseno
 - navarra
-relaciones:
-  desarrolla:
-  - norm-nav-df-33-2021
+relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-3-2022
-- norma_id: norm-nav-df-33-2021
+- norma_id: norm-es-rd-217-2022
+- norma_id: norm-nav-of-53-2023
 ---
-
 # Orden Foral 40/2024, de 11 de abril, del Consejero de Educación, por la que se regula y desarrolla el proceso de admisión del alumnado para cursar las enseñanzas sostenidas con fondos públicos en la modalidad presencial correspondientes a los Grados D y E del Sistema de Formación Profesional y a las enseñanzas profesionales de artes plásticas y diseño en la Comunidad Foral de Navarra
 
 ## Preámbulo
 
 La Ley Foral 19/2002, de 21 de junio, tiene por objeto la regulación de la Educación de personas adultas en la Comunidad Foral de Navarra, así como el establecimiento de mecanismos e instrumentos para su estructuración, desarrollo, coordinación y evaluación.
 
-Asimismo, la Ley Orgánica 2/2006, de 3 de mayo, de Educación, en el capítulo IX del título I, regula la Educación para personas adultas, estableciendo, en su artículo 68, que las personas adultas que quieran adquirir las competencias y los conocimientos correspondientes a la Educación Básica contarán con una oferta adaptada a sus condiciones y necesidades.
+Asimismo, la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en el capítulo IX del título I, regula la Educación para personas adultas, estableciendo, en su artículo 68, que las personas adultas que quieran adquirir las competencias y los conocimientos correspondientes a la Educación Básica contarán con una oferta adaptada a sus condiciones y necesidades.
 
-Una vez publicado el Real Decreto 217/2022, de 29 de marzo, por el que se establece la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria, el Gobierno de Navarra, asumiendo la responsabilidad atribuida por la propia ley orgánica, estableció, mediante el Decreto Foral 71/2022, de 29 de junio, el currículo de las enseñanzas de la etapa de Educación Secundaria Obligatoria en la Comunidad Foral de Navarra, concretando en su disposición adicional cuarta las líneas básicas que regirán la Educación Básica para personas adultas en la Comunidad Foral de Navarra.
+Una vez publicado el [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo, por el que se establece la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria, el Gobierno de Navarra, asumiendo la responsabilidad atribuida por la propia ley orgánica, estableció, mediante el Decreto Foral 71/2022, de 29 de junio, el currículo de las enseñanzas de la etapa de Educación Secundaria Obligatoria en la Comunidad Foral de Navarra, concretando en su disposición adicional cuarta las líneas básicas que regirán la Educación Básica para personas adultas en la Comunidad Foral de Navarra.
 
 Asimismo, el Gobierno de Navarra, mediante el Decreto Foral 51/2025, de 14 de mayo, ha regulado la ordenación y establecido el currículo de la Educación Básica para personas adultas en la Comunidad Foral de Navarra. En la disposición adicional primera de dicho decreto foral, se establece la obligación, por parte del Departamento de Educación, de organizar periódicamente pruebas para que las personas mayores de dieciocho años puedan obtener directamente el título de Graduada o Graduado en Educación Secundaria Obligatoria, garantizando la no discriminación y la accesibilidad universal. Igualmente, en la disposición final tercera del mismo decreto foral, se autoriza al consejero o consejera competente en materia educativa para dictar cuantas disposiciones sean necesarias para la ejecución y desarrollo del mismo.
 
@@ -231,7 +229,7 @@ Disposición Final Segunda. Modificación de la Orden Foral 40/2024, de 11 de ab
 
 "5. Las notas de acceso referidas en los apartados 2 a 4 del presente artículo no hacen referencia a la calificación final del curso de la ESO, a la calificación final del ciclo de Formación Profesional Especial ni a la calificación final del primer curso del ciclo de grado básico. Hacen referencia a una calificación que otorga el equipo docente de la alumna o alumno que se ha inscrito en el proceso ordinario de admisión en ciclos de grado básico a los únicos efectos de concurrencia en el proceso ordinario de admisión en dichos ciclos, conforme a lo establecido a continuación:
 
-a) En el caso del alumnado que está cursando la educación secundaria obligatoria, la nota de acceso a ciclos de grado básico se obtiene de las calificaciones que el profesorado encargado de cada materia o ámbito determine en las dos primeras sesiones de evaluación parciales, como resultado de la valoración del proceso evaluador del curso en las dos sesiones de evaluación referidas. De conformidad con lo establecido en el artículo 4.5 de la Orden Foral 53/2023, de 12 de junio, por la que se regula la evaluación, promoción y titulación del alumnado que cursa las enseñanzas de educación secundaria obligatoria en la Comunidad Foral de Navarra, estas calificaciones y el cálculo de la nota de acceso a ciclos de grado básico se determinarán y realizarán en una sesión de evaluación específica que afectará única y exclusivamente al alumnado que se ha inscrito en ciclos de grado básico.
+a) En el caso del alumnado que está cursando la educación secundaria obligatoria, la nota de acceso a ciclos de grado básico se obtiene de las calificaciones que el profesorado encargado de cada materia o ámbito determine en las dos primeras sesiones de evaluación parciales, como resultado de la valoración del proceso evaluador del curso en las dos sesiones de evaluación referidas. De conformidad con lo establecido en el artículo 4.5 de la [Orden Foral 53/2023](../03_ordenacion_curricular_y_ensenanzas/OF53_2023_regulacion_evaluacion_promocion_titulacion_secundaria_obligatoria.md), de 12 de junio, por la que se regula la evaluación, promoción y titulación del alumnado que cursa las enseñanzas de educación secundaria obligatoria en la Comunidad Foral de Navarra, estas calificaciones y el cálculo de la nota de acceso a ciclos de grado básico se determinarán y realizarán en una sesión de evaluación específica que afectará única y exclusivamente al alumnado que se ha inscrito en ciclos de grado básico.
 
 b) En el caso del alumnado que está cursando un ciclo de Formación Profesional Especial, la nota de acceso a ciclos de grado básico se obtiene de las calificaciones que el profesorado encargado de cada módulo profesional, ámbito o formación en que se organice el ciclo de FP Especial, determine en los cursos del ciclo previamente realizados y en las dos primeras sesiones de evaluación parciales, como resultado de la valoración del proceso evaluador del ciclo en los cursos y evaluaciones referidas. Las calificaciones y el cálculo de la nota de acceso a ciclos de grado básico se determinarán y realizarán en una sesión de evaluación específica que afectará única y exclusivamente al alumnado que se ha propuesto para la inscripción en ciclos de grado básico.
 
@@ -292,3 +290,14 @@ Sobresaliente | 9 |
 Contacte con nosotros |
 Accesibilidad |
 Aviso legal |
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
+- [**OF53/2023**](../03_ordenacion_curricular_y_ensenanzas/OF53_2023_regulacion_evaluacion_promocion_titulacion_secundaria_obligatoria.md)
+

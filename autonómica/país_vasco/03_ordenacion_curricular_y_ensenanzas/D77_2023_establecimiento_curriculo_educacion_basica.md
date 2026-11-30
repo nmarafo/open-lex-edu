@@ -32,8 +32,8 @@ fundamentos_derecho:
 - norma_id: norm-es-rd-157-2022
 - norma_id: norm-es-rd-217-2022
 - norma_id: norm-es-rdl-5-2015
+- norma_id: norm-pva-o14-11-2025
 ---
-
 # Decreto 77/2023, de 30 de mayo, de establecimiento del currículo de la Educación Básica
 
 ## Preámbulo
@@ -56,16 +56,16 @@ Carta de los Derechos Fundamentales de la Unión Europea
 La
 Ley 3/2005, de 18 de febrero
 , de Atención y Protección a la Infancia y la Adolescencia, establece que todos los niños, niñas y adolescentes tienen derecho a la educación y a la enseñanza. Por otro lado, la
-Ley Orgánica 8/2021, de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia
+[Ley Orgánica 8/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md), de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia
 señala que es esencial asegurar y promover el respeto de su dignidad humana e integrad física y psicológica, mediante la prevención de toda forma de violencia. El ámbito familiar y escolar son contextos claves como garantes de dichos derechos.
 La
 Ley Orgánica 3/2020, de 29 de diciembre
 , de Educación, que modifica la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 ha introducido cambios sobre el concepto de currículo como consecuencia de los cuales se han publicado el
-Real Decreto 157/2022, de 1 de marzo
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 , por el que se establece la ordenación y las enseñanzas mínimas de le Educación Primaria y el
-Real Decreto 217/2022, de 29 de marzo
+[Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo
 , por el que se establece la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria. Además, se produce una nueva distribución de competencias entre el Estado y las Comunidades Autónomas que modifican sustancialmente lo establecido en el
 Decreto 236/2015, de 22 diciembre
 por el que se establece el currículo de la Educación Básica y se implanta en la Comunidad Autónoma del País Vasco.
@@ -600,8 +600,8 @@ Los Planes de Actuación Personalizados estarán a disposición de la Inspecció
 Los programas de diversificación curricular
 1.–
 Los programas de diversificación curricular son una medida de respuesta a la diversidad dirigida al alumnado escolarizado en tercero o cuarto curso de Educación Secundaria Obligatoria que presentan dificultades específicas de aprendizaje, distintos ritmos de aprendizaje o adaptación al medio escolar no imputables a falta de estudio o esfuerzo, a fin de favorecer la obtención del título de graduado de Educación Secundaria Obligatoria.
-Véase la Orden de 14 de noviembre de 2025, de la consejera de Educación, por la que se regulan los programas de diversificación curricular en la Educación Secundaria Obligatoria en los centros educativos sostenidos con fondos públicos de la Comunidad Autónoma de Euskadi («B.O.P.V.» 28 noviembre).
-Véase la Orden de 14 de noviembre de 2025, de la consejera de Educación, por la que se regulan los programas de diversificación curricular en la Educación Secundaria Obligatoria en los centros educativos sostenidos con fondos públicos de la Comunidad Autónoma de Euskadi («B.O.P.V.» 28 noviembre).
+Véase la [Orden de 14 de noviembre de 2025](../06_atencion_diversidad_y_orientacion/O14_11_2025_programas_diversificacion_curricular_educacion_secundaria_obligatoria_pais_vasco.md), de la consejera de Educación, por la que se regulan los programas de diversificación curricular en la Educación Secundaria Obligatoria en los centros educativos sostenidos con fondos públicos de la Comunidad Autónoma de Euskadi («B.O.P.V.» 28 noviembre).
+Véase la [Orden de 14 de noviembre de 2025](../06_atencion_diversidad_y_orientacion/O14_11_2025_programas_diversificacion_curricular_educacion_secundaria_obligatoria_pais_vasco.md), de la consejera de Educación, por la que se regulan los programas de diversificación curricular en la Educación Secundaria Obligatoria en los centros educativos sostenidos con fondos públicos de la Comunidad Autónoma de Euskadi («B.O.P.V.» 28 noviembre).
 2.–
 Una vez oídos los propios alumnos o alumnas y sus padres, madres, tutores o tutoras legales, el alumnado se podrá incorporar a estos programas a partir del tercer curso de Educación Secundaria Obligatoria a propuesta del equipo docente. Esta propuesta requerirá, además de la evaluación académica y de la evaluación psicopedagógica del alumno/alumna, el correspondiente informe del Departamento de Orientación de final de curso de cada alumna o alumno con la propuesta de incluir al alumno o alumna en el programa. Dicho informe incluirá, además, el grado de logro de los objetivos y de adquisición de las competencias establecidas.
 3.–
@@ -813,7 +813,7 @@ El historial académico y, en su caso, el informe personal por traslado se consi
 Con objeto de garantizar la movilidad del alumnado, cuando varias áreas hayan sido cursadas integradas en un ámbito, se hará constar, en el historial, la calificación obtenida en cada una de ellas. Esta calificación será la misma que figure en el expediente para el ámbito correspondiente.
 5.–
 En la Comunidad Autónoma de Euskadi los documentos oficiales de evaluación se cumplimentarán y quedarán recogidos de forma digitalizada a través de las aplicaciones informáticas que determine el departamento competente en materia educativa, de acuerdo con lo indicado en la
-Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas
+[Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas
 y en la normativa autonómica en materia de Administración electrónica.
 6.–
 Mientras existan, los documentos oficiales de evaluación se cumplimentarán y quedarán recogidos en formato papel se conservarán en los centros educativos. En caso de que se suprima algún centro público o cesen las actividades de un centro privado concertado, serán las Delegaciones Territoriales de Educación quienes fijen las directrices de archivo y custodia de la documentación generada por el centro extinto.
@@ -835,7 +835,7 @@ Corresponde a la Inspección de Educación, dentro de sus funciones, supervisar 
 La Inspección de Educación en el marco de sus procesos de supervisión, se reunirá periódicamente con el equipo directivo y los equipos de coordinación pedagógica de cada centro para analizar y valorar los resultados del alumnado (internos y externos), promover y fomentar el análisis y la reflexión sobre los mismos, así como impulsar procesos conducentes a la mejora de los objetivos establecidos por el centro en los procesos de enseñanza-aprendizaje, de los que hará seguimiento.
 3.–
 Corresponde a la Inspección de Educación la evaluación del desempeño de la práctica docente en los centros públicos, según lo establecido en la norma básica educativa y
-Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público
+[Real Decreto Legislativo 5/2015](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md), de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público
 . Dicha evaluación tendrá como objetivo fundamental garantizar la calidad del desempeño docente y asesorar en la adopción de las medidas que contribuyan a su mejora profesional y a la mejora de los resultados educativos del alumnado.
 ## Artículo 40.–
 Información a los padres, madres, tutores o tutoras legales, en el caso del alumnado menor de edad, y derecho a una evaluación objetiva
@@ -988,9 +988,9 @@ Además, la respuesta a estos y otros desafíos –entre los que existe una abso
 El currículo que aquí se presenta tiene un enfoque competencial, en que la adquisición de los contenidos, conceptuales, procedimentales y actitudinales, se realiza a través del abordaje de retos. Esto impulsa la adquisición y movilización de los aprendizajes, la capacidad de trasferencia de los mismos y con ello desarrollar un aprendizaje de mayor nivel de madurez y de mayor calidad en la evolución formativa del alumnado.
 Competencias clave que se deben adquirir
 Las competencias clave que se recogen en el perfil de salida son la adaptación al sistema educativo de la Comunidad Autónoma de Euskadi de las competencias clave establecidas en la citada Recomendación del Consejo de la Unión Europea, así como en el
-Real Decreto 157/2022, de 1 de marzo
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 , y el
-Real Decreto 217/2022, de 29 de marzo
+[Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo
 por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria y Educación Secundaria Obligatoria, respectivamente. Esta adaptación responde a la necesidad de vincular dichas competencias a los retos y desafíos del siglo XXI, a los principios y fines del sistema educativo de la Comunidad Autónoma de Euskadi.
 Si bien la Recomendación del Consejo de la Unión Europea se refiere al aprendizaje que debe producirse a lo largo de toda la vida, el perfil de salida remite a un momento preciso del desarrollo personal, social y formativo del alumnado: la etapa de la enseñanza básica.
 Con carácter general, debe entenderse que la consecución de las competencias específicas y objetivos previstos en el presente decreto de desarrollo curricular para las distintas etapas educativas de la enseñanza básica está vinculada a la adquisición y desarrollo de las competencias clave que configuran el perfil de salida, y que son las siguientes:
@@ -7906,3 +7906,18 @@ tsef trusadosopcentlelSi1mnioól dplAformas, ex.i/li>
 3.titud Reluolasepprenderes ytm ter fles, eqbíeelrnooaano ticao y dógrts .enli>
 *titud Póovaciste ineirumisissldeeívroduiadede Usoude ineirumisissldeeívroduiade ano ticaoóbyilógrts e ,n esdíau> enf nal f tmttd a díala rssma, tendendo enacutitu sosrindon doresldeel pni1mnioól deeoformas, ex.eno dnli>
 ## ANEXO VI
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-2002-12018**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- [**RD157_2022 Ensenanzas Minimas de Educacion Primaria**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
+- [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
+- [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+- [**O14_11_2025**](../06_atencion_diversidad_y_orientacion/O14_11_2025_programas_diversificacion_curricular_educacion_secundaria_obligatoria_pais_vasco.md)
+

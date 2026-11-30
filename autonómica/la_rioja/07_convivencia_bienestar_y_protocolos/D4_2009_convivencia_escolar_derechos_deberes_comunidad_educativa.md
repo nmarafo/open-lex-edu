@@ -30,11 +30,10 @@ relaciones:
   fundamentado_en:
   - norma_id: norm-rio-l-2-2011
   derogada_por:
-  - norm-rio-d39-2025
+  - norma_id: norm-rio-d39-2025
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 ---
-
 # Decreto 4/2009, de 23 de enero, por el que se regula la convivencia escolar y los derechos y deberes de la comunidad educativa en la Comunidad Autónoma de La Rioja.
 
 ## Preámbulo
@@ -684,6 +683,8 @@ Disposición Final Segunda Entrada en vigor El presente Decreto entrará en vigo
 ### Relaciones Directas
 - **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**L2_2011 Autoridad Profesor Convivencia Centros Docentes**](../08_personal_docente/L2_2011_autoridad_profesor_convivencia_centros_docentes.md)
+- **Derogada por**: [**D39/2025**](./D39_2025_regulacion_convivencia_escolar_centros_docentes_la_rioja.md)
 
 ### Fundamentos de Derecho
 - [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+

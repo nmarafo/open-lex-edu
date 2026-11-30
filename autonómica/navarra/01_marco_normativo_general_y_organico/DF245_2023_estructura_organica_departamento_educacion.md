@@ -12,7 +12,7 @@ fecha_disposicion: '2023-11-15'
 fecha_publicacion: '2023-11-23'
 boletin: BON
 numero_boletin: '243'
-estado: Vigente
+estado: Modificada
 redaccion: consolidada
 fuente_oficial: https://www.lexnavarra.navarra.es/detalle.asp?r=56525
 clasificacion:

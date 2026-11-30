@@ -33,12 +33,9 @@ relaciones:
   - norma_id: norm-nav-df-24-1997
   fundamentado_en:
   - norma_id: norm-es-lo-2-2006
-  derogada_por:
-  - norm-nav-r143-2026
 fundamentos_derecho:
 - norma_id: norm-nav-df-24-1997
 ---
-
 # Resolución 214/2025, de 16 de mayo, del Director General de Educación, por la que se aprueban las instrucciones que van a regular la organización y el funcionamiento de los centros docentes públicos que imparten segundo ciclo de Educación Infantil, Educación Primaria, ESO y Bachillerato para el curso escolar 2025-2026 en la Comunidad Foral de Navarra.
 
 ## Preámbulo
@@ -82,3 +79,4 @@ Esta resolución surtirá efectos a partir del 1 de septiembre de 2025.
 
 ### Fundamentos de Derecho
 - [**DF24_1997 Reglamento Organico IES**](../02_gestion_y_administracion_centros/DF24_1997_reglamento_organico_institutos_educacion_secundaria.md)
+

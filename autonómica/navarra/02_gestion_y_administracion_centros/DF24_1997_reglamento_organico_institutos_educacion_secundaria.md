@@ -28,13 +28,10 @@ tags:
 relaciones:
   desarrolla:
   - norma_id: norm-es-lo-2-2006
-  derogada_por:
-  - norm-nav-df14-2026
 fundamentos_derecho:
 - norma_id: norm-es-lo-8-1985
 - norma_id: norm-es-rd-1533-1986
 ---
-
 # Decreto Foral 24/1997, de 10 de febrero, por el que se aprueba el Reglamento Orgánico de las Escuelas Públicas de Educación Infantil, Colegios Públicos de Educación Primaria y Colegios Públicos de Educación Infantil y Primaria en el ámbito territorial de la Comunidad Foral de Navarra
 
 ## Preámbulo
@@ -1651,3 +1648,4 @@ Aviso legal
 ### Fundamentos de Derecho
 - [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
 - [**RD1533_1986 Regulacion de Asociaciones de Padres de Alumnos (AMPAS)**](../../../estatal/04_organizacion_escolar_y_funcionamiento/RD1533_1986_regulan_asociaciones_padres_alumnos.md)
+

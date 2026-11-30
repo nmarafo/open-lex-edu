@@ -30,6 +30,7 @@ relaciones:
   - norma_id: norm-es-lo-2-2006
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-val-d-68-2026
 ---
 # Resolución de 15 de junio de 2026, de la Dirección General de Centros Docentes, por la que se fija el calendario escolar del curso académico 2026-2027 en la Comunitat Valenciana.
 
@@ -47,7 +48,7 @@ académico.
 Por otra parte, la disposición adicional quinta de la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación, establece el
 número mínimo de días lectivos que debe comprender el calendario escolar.
 Por ello, en uso de las competencias atribuidas por la Orden de 11 de junio de 1998 y las funciones asignadas en el
-Decreto 68/2026, de 4 de mayo, del Consell, de aprobación del Reglamento orgánico y funcional de la Conselleria de
+[Decreto 68/2026](../01_marco_normativo_general_y_organico/D68_2026_reglamento_organico_funcional_conselleria_educacion.md), de 4 de mayo, del Consell, de aprobación del Reglamento orgánico y funcional de la Conselleria de
 Educación, Cultura y Universidades,
 RESUELVO
 
@@ -152,4 +153,5 @@ Director general de Centros Docentes
 
 ### Fundamentos de Derecho
 - [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D68_2026 Reglamento Organico Funcional Conselleria Educacion Valencia**](../01_marco_normativo_general_y_organico/D68_2026_reglamento_organico_funcional_conselleria_educacion.md)
 

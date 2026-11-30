@@ -72,6 +72,14 @@ fundamentos_derecho:
 - norma_id: norm-val-d107-2022
 - norma_id: norm-val-d108-2022
 - norma_id: norm-val-r-2026-06-15-calendario-escolar
+- norma_id: norm-val-d-103-2026
+- norma_id: norm-val-d-68-2026
+- norma_id: norm-val-d193-2025
+- norma_id: norm-val-o-10-2023
+- norma_id: norm-val-o-3-2026
+- norma_id: norm-val-o23-2021
+- norma_id: norm-val-o5-2021
+- norma_id: norm-val-r-2026-02-25-admision-general
 ---
 # Resolución de 15 de julio de 2026, de la Secretaría Autonómica de Educación, por la que se aprueban las instrucciones para la organización y el funcionamiento de los centros que imparten Educación Secundaria Obligatoria y Bachillerato durante el curso 2026-2027.
 
@@ -104,7 +112,7 @@ Conselleria de Educación, Cultura y Deporte, por la que se regulan los procedim
 5 de agosto, del Consell, por el que se establecen la ordenación y el currículo de Educación Secundaria Obligatoria, y del
 [Decreto 108/2022](../03_ordenacion_curricular_y_ensenanzas/D108_2022_ordenacion_curriculo_bachillerato.md), de 5 de agosto, del Consell, por el que se establecen la ordenación y el currículo de Bachillerato, así
 como la organización y el funcionamiento del Bachillerato nocturno y a distancia en la Comunitat Valenciana (DOGV
-9878, 26.06.2024) y el Decreto 103/2026, de 26 de junio, del Consell, de modificación del [Decreto 108/2022](../03_ordenacion_curricular_y_ensenanzas/D108_2022_ordenacion_curriculo_bachillerato.md), de 5 de
+9878, 26.06.2024) y el [Decreto 103/2026](../03_ordenacion_curricular_y_ensenanzas/D103_2026_modificacion_ordenacion_curriculo_bachillerato.md), de 26 de junio, del Consell, de modificación del [Decreto 108/2022](../03_ordenacion_curricular_y_ensenanzas/D108_2022_ordenacion_curriculo_bachillerato.md), de 5 de
 agosto, del Consell, por el que se establecen la ordenación y el currículo de Bachillerato (DOGV 10396, 02.07.2026).
 La Conselleria de Educación, Cultura y Universidades reafirma su compromiso con la mejora de la calidad del
 sistema educativo de la Comunitat Valenciana, impulsando actuaciones para favorecer la convivencia, promover entornos
@@ -618,7 +626,7 @@ impartidas en el centro
 2. Será aplicable la normativa siguiente:
 Para los cursos de Educación Secundaria Obligatoria y de Bachillerato serán aplicables el artículo 21 del Decreto
 107/2022, de 5 de agosto, del Consell, y el artículo 22 del [Decreto 108/2022](../03_ordenacion_curricular_y_ensenanzas/D108_2022_ordenacion_curriculo_bachillerato.md), de 5 de agosto, del Consell, modificado por el
-Decreto 103/2026, de 26 de junio, del Consell.
+[Decreto 103/2026](../03_ordenacion_curricular_y_ensenanzas/D103_2026_modificacion_ordenacion_curriculo_bachillerato.md), de 26 de junio, del Consell.
 3. El claustro tiene que aprobar y evaluar la concreción curricular para impulsar y desarrollar los principios, los
 objetivos y la línea pedagógica propia del centro educativo para un aprendizaje competencial orientado al ejercicio de una
 ciudadanía activa. Así mismo, la concreción curricular ha de garantizar tanto la continuidad del proceso educativo del
@@ -665,12 +673,12 @@ a) [Decreto 104/2018](../06_atencion_diversidad_y_orientacion/D104_2018_principi
 en el sistema educativo valenciano (DOGV 8356, 07.08.2018).
 b) [Decreto 72/2021](../06_atencion_diversidad_y_orientacion/D72_2021_organizacion_orientacion_educativa_profesional.md), de 21 de mayo, del Consell, que regula la organización de la orientación educativa y
 profesional en el Sistema Educativo Valenciano (DOGV 9099, 03.06.2021).
-c) Decreto 193/2025, de 12 de diciembre, del Consell, de la convivencia en el sistema educativo de la Comunitat
+c) [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, del Consell, de la convivencia en el sistema educativo de la Comunitat
 Valenciana (DOGV 10263, 17.12.2025).
 d) Orden 20/2019, de 30 de abril, de la Conselleria de Educación, Investigación, Cultura y Deporte, por la cual se
 regula la organización de la respuesta educativa para la inclusión del alumnado en los centros docentes sostenidos con
 fondos públicos del sistema educativo valenciano (DOGV 8540, 03.05.2019).
-e) Orden 10/2023, de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte, por la que se regulan y
+e) [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte, por la que se regulan y
 concretan determinados aspectos de la organización y el funcionamiento de la orientación educativa y profesional en el
 sistema educativo valenciano (DOGV 9606, 30.05.2023).
 f) Resolución de 7 de julio de 2024, de la Secretaría Autonómica de Educación, sobre la organización y las
@@ -680,7 +688,7 @@ g) Instrucción de 17 de febrero de 2026, de la directora general de Innovación
 determina la composición de la agrupación de orientación de zona en el procedimiento de colegiación en el ámbito de la
 orientación educativa, como consecuencia de la actualización normativa.
 3. La planificación de la orientación educativa y profesional se organizará alrededor de las líneas estratégicas
-siguientes, establecidas en el título II de la Orden 10/2023, de 22 de mayo, de la Conselleria de Educación, Cultura y
+siguientes, establecidas en el título II de la [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la Conselleria de Educación, Cultura y
 Deporte.
 a) Apoyo al proceso de enseñanza-aprendizaje.
 b) Igualdad, convivencia y bienestar emocional.
@@ -729,12 +737,12 @@ g) [Decreto 104/2018](../06_atencion_diversidad_y_orientacion/D104_2018_principi
 en el sistema educativo valenciano (DOGV 8356, 07.08.2018).
 h) [Decreto 72/2021](../06_atencion_diversidad_y_orientacion/D72_2021_organizacion_orientacion_educativa_profesional.md), de 21 de mayo, del Consell, de organización de la orientación educativa y profesional en el
 sistema educativo valenciano (DOGV 9099, 03.06.2021).
-i) Decreto 193/2025, de 12 de diciembre, del Consell, de la convivencia en el sistema educativo de la Comunitat
+i) [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, del Consell, de la convivencia en el sistema educativo de la Comunitat
 Valenciana (DOGV 10263, 17.12.2025).
 j) Orden 20/2019, de 30 de abril, de la Conselleria de Educación, Investigación, Cultura y Deporte, por la que se
 regula la organización de la respuesta educativa para la inclusión del alumnado en los centros docentes sostenidos con
 fondos públicos del sistema educativo valenciano (DOGV 8540, 03.05.2019).
-k) Orden 10/2023, de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte, por la que se regulan y se
+k) [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte, por la que se regulan y se
 concretan determinados aspectos de la organización y el funcionamiento de la orientación educativa y profesional en el
 sistema educativo valenciano (DOGV 9606, 30.05.2023).
 l) Resolución de 5 de junio de 2018, de la Conselleria de Educación, Investigación, Cultura y Deporte, por la que
@@ -850,7 +858,7 @@ hospitales de día infantil y adolescente en el Sistema Educativo Valenciano (DO
 s) Orden de 12 de septiembre de 2007, de la Conselleria de Educación, por la que se regula la notificación de las
 incidencias que alteren la convivencia escolar, enmarcada dentro del Plan de Prevención de la Violencia y Promoción de la
 Convivencia en los centros escolares de la Comunitat Valenciana (PREVI) (DOGV 5609, 28.09.2007).
-t) Orden 10/2023, de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte, por la que se regulan y
+t) [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte, por la que se regulan y
 concretan determinados aspectos de la organización y el funcionamiento de la orientación educativa y profesional en el
 sistema educativo valenciano (DOGV 9606, 30.05.2023).
 u) Resolución conjunta de 11 de diciembre de 2017, de la Conselleria de Educación, Investigación, Cultura y
@@ -914,7 +922,7 @@ Secundaria Obligatoria (DOGV 9403, 11.08.2022), concretamente el artículo 28 so
 b) [Decreto 108/2022](../03_ordenacion_curricular_y_ensenanzas/D108_2022_ordenacion_curriculo_bachillerato.md), de 5 de agosto, del Consell, por el que se establecen la ordenación y el currículo de
 Bachillerato (DOGV 9404, 12.08.2022), concretamente el artículo 30 sobre continuidad entre la etapa de Educación
 Secundaria Obligatoria y Bachillerato.
-c) Orden 10/2023, de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte, por la que se regulan y
+c) [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte, por la que se regulan y
 concretan determinados aspectos de la organización y el funcionamiento de la orientación educativa y profesional en el
 sistema educativo valenciano (DOGV 9606, 30.05.2023).
 3. Aspectos generales de los procesos de continuidad entre niveles, etapas y modalidades de escolarización.
@@ -985,7 +993,7 @@ académica y profesional.
 2. Será aplicable, además de la normativa general mencionada en el preámbulo de estas instrucciones, la siguiente:
 a) [Decreto 72/2021](../06_atencion_diversidad_y_orientacion/D72_2021_organizacion_orientacion_educativa_profesional.md), de 21 de mayo, del Consell, de organización de la orientación educativa y profesional en el
 sistema educativo valenciano (DOGV 9099, 03.06.2021).
-b) Orden 10/2023, de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte, por la que se regulan y se
+b) [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte, por la que se regulan y se
 concretan determinados aspectos de la organización y el funcionamiento de la orientación educativa y profesional en el
 sistema educativo valenciano (DOGV 9606, 30.05.2023).
 c) Resolución de 7 de julio de 2024, de la Secretaría Autonómica de Educación, sobre la organización y las
@@ -995,7 +1003,7 @@ Profesional del sistema integrado de Formación Profesional (DOGV 9895, 17.07.20
 autoorientación del alumnado a lo largo de la vida, para que, a partir del autoconocimiento y de la información disponible
 sobre las diferentes opciones académicas, formativas y profesionales, sea competente para tomar decisiones responsables,
 ajustadas y libres de sesgos de género o de cualquier otro tipo.
-4. De acuerdo con lo dispuesto en el artículo 13 de la Orden 10/2023, de 22 de mayo, de la Conselleria de
+4. De acuerdo con lo dispuesto en el artículo 13 de la [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la Conselleria de
 Educación, Cultura y Deporte y en la Resolución de 7 de julio de 2024, de la Secretaría Autonómica de Educación, en los
 Institutos de Educación Secundaria que impartan enseñanzas de Formación Profesional autorizadas, se configurará una
 comisión colegiada de orientación profesional para la implementación de las medidas conducentes a orientar al alumnado
@@ -1049,11 +1057,11 @@ riesgo de abandono, y con centros que ofrecen formación complementaria a la rea
 6. La evaluación de estas actuaciones se realizará en el marco de la memoria final del centro, sin perjuicio del
 seguimiento que cada centro en función de su autonomía pueda establecer.
 1.2.7.6. Plan de acción tutorial
-1. De acuerdo con el Decreto 193/2025, de 12 de diciembre, los centros educativos deberán tener un Plan de acción
+1. De acuerdo con el [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, los centros educativos deberán tener un Plan de acción
 tutorial.
 2. En este plan se establecerán los criterios generales que deberán orientar la labor de todo el profesorado tutor a lo
 largo del curso escolar.
-3. La planificación de la acción tutorial se realizará de acuerdo con el artículo 10 de la Orden 10/2023, de 22 de
+3. La planificación de la acción tutorial se realizará de acuerdo con el artículo 10 de la [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de
 mayo, de la Conselleria de Educación, Cultura y Deporte.
 4. En Educación Secundaria Obligatoria se tendrá en cuenta lo que establece el artículo 27 del [Decreto 107/2022](../03_ordenacion_curricular_y_ensenanzas/D107_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md),
 de 5 de agosto, del Consell, en relación con la acción tutorial.
@@ -1061,8 +1069,8 @@ de 5 de agosto, del Consell, en relación con la acción tutorial.
 con la acción tutorial.
 
 6. La coordinación de la acción tutorial en el centro educativo corresponde a la jefatura de estudios y tendrá en
-cuenta lo que dispone el artículo 12 de la Orden 10/2023, de 22 de mayo, de la Conselleria de Educación, Cultura y
-Deporte, y el artículo 6 del Decreto 193/2025, del Consell.
+cuenta lo que dispone el artículo 12 de la [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la Conselleria de Educación, Cultura y
+Deporte, y el artículo 6 del [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), del Consell.
 7. Serán relevantes las actuaciones de acción tutorial siguientes:
 a) Planificar las actuaciones que impliquen, entre otras, medidas de orientación, atención y apoyo emocional al
 alumnado absentista, al alumnado que haya podido promocionar con asignaturas pendientes, o que no haya promocionado
@@ -1382,7 +1390,7 @@ siguiente enlace: Instrucciones operativas de trabajo - Servicio de Prevención 
 del Consell, redactarán las normas de organización y funcionamiento atendiendo a lo dispuesto en la normativa básica y de
 acuerdo con las líneas y criterios indicados en el PEC. La comunidad educativa tendrá que ser escuchada en sus propuestas
 para la elaboración de estas normas.
-2. El artículo 5 del Decreto 193/2025, de 12 de diciembre, del Consell, regula la autonomía pedagógica de las
+2. El artículo 5 del [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, del Consell, regula la autonomía pedagógica de las
 normas de organización y funcionamiento, estableciendo que:
 a) La organización de los centros educativos constituye una herramienta básica en la consecución de las finalidades
 del sistema educativo de la Comunitat Valenciana.
@@ -1406,20 +1414,20 @@ decisiones.
 g) Las normas de organización y funcionamiento serán de cumplimiento obligatorio por parte de toda la comunidad
 educativa y tendrán que recoger las normas de convivencia, además de concretar las estrategias para la prevención y la
 resolución de conflictos, así como las medidas que pudieran derivarse de ello.
-3. Conforme establece el artículo 4 del Decreto 193/2025, de 12 de diciembre, del Consell, la dirección del centro
+3. Conforme establece el artículo 4 del [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, del Consell, la dirección del centro
 garantizará la aplicación de las normas de convivencia incluidas en el proyecto educativo a través del plan de convivencia y
 las normas de organización y funcionamiento.
 4. El alumnado tiene derecho a que se respete la libertad de pensamiento, su visión del mundo y las intuiciones
 morales y convicciones religiosas en que se sustenta, su intimidad en lo concerniente a tales creencias o convicciones y a
 expresarlas sin perjuicio de los derechos de los miembros de la comunidad educativa y el respeto que merecen las
-instituciones; y, tal como se establece en el artículo 29.4.a) del Decreto 193/2025, de 12 de diciembre, del Consell, el
+instituciones; y, tal como se establece en el artículo 29.4.a) del [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, del Consell, el
 alumnado podrá usar indumentaria y los elementos característicos de su etnia o religión para acceder a los centros
 educativos, siempre que no supongan un problema de identificación personal o atenten contra la dignidad de las otras
 personas.
 5. El alumnado también tiene derecho al respeto a la diferencia y la diversidad de todas las personas, sin
 estereotipos, sesgos de género u otros condicionantes externos, incluyendo la elección de vestuario de acuerdo con la
 identidad de género sentida o sus preferencias personales. De acuerdo con este derecho, y tal como se establece en el
-artículo 29.4.b) del Decreto 193/2025, de 12 de diciembre, del Consell, en el supuesto de que las normas de organización y
+artículo 29.4.b) del [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, del Consell, en el supuesto de que las normas de organización y
 funcionamiento del centro prevean el uso del uniforme escolar para el alumnado, este no podrá incluir piezas obligatorias
 diferenciadas por sexo que pudieran constituir discriminación y limitación en la libre elección del tipo de prendas de vestir
 para el alumnado.
@@ -1732,7 +1740,7 @@ preventivas y de promoción de la salud y para comunicarse en relación con los 
 población escolar. Las direcciones de los centros educativos tendrán que dirigirse a los centros de atención primaria o de
 salud pública de referencia para pedir la asistencia sanitaria para el alumnado con enfermedades crónicas que pudiera
 requerir una atención específica.
-3. Según el punto cuarto del resuelvo vigésimo cuarto de la Resolución de 25 de febrero de 2026, de la Dirección
+3. Según el punto cuarto del resuelvo vigésimo cuarto de la [Resolución de 25 de febrero de 2026](../05_alumnado_y_servicios_escolares/R25_2_2026_calendario_instrucciones_admision_alumnado_2026_2027.md), de la Dirección
 General de Centros Docentes, por la que se establece el calendario y se dictan instrucciones respecto al procedimiento de
 
 admisión del alumnado en los centros docentes sostenidos con fondos públicos de la Comunitat Valenciana que imparten
@@ -1890,7 +1898,7 @@ pueda cursar sus enseñanzas en la lengua base elegida por los representantes le
 que determine el Plan de actuación personalizado (PAP).
 3.3.2.2. Bachillerato
 1. La distribución horaria del Bachillerato queda regulada por los artículos 18 y 20 del [Decreto 108/2022](../03_ordenacion_curricular_y_ensenanzas/D108_2022_ordenacion_curriculo_bachillerato.md), de 5 de
-agosto, del Consell, y las modificaciones de los anexos IV y V por el Decreto 103/2026, de 26 de junio, del Consell.
+agosto, del Consell, y las modificaciones de los anexos IV y V por el [Decreto 103/2026](../03_ordenacion_curricular_y_ensenanzas/D103_2026_modificacion_ordenacion_curriculo_bachillerato.md), de 26 de junio, del Consell.
 2. Con carácter general, cuando en un centro estén constituidas dos o más modalidades de Bachillerato, se agrupará
 al alumnado en las materias comunes y en las específicas de modalidad coincidentes.
 
@@ -1970,7 +1978,7 @@ Docentes con anterioridad al último día hábil del mes de enero para que tenga
 ### 3.4. Elaboración, aprobación, difusión, seguimiento y evaluación
 
 1. En cumplimiento de lo dispuesto en el artículo 124 de la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de Educación, y del artículo 8 del
-Decreto 193/2025 del Consell, los centros educativos, en el ejercicio de su autonomía, elaborarán sus normas de
+[Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md) del Consell, los centros educativos, en el ejercicio de su autonomía, elaborarán sus normas de
 organización y funcionamiento. La dirección o titularidad del centro coordinará su redacción, de acuerdo con las
 necesidades organizativas y pedagógicas del centro y con la normativa vigente.
 2. Las normas de organización y funcionamiento serán aprobadas por el Consejo Escolar del centro.
@@ -1980,7 +1988,7 @@ electrónicos o telemáticos, a todos los miembros de la comunidad educativa par
 finalización del curso escolar se pueda realizar la correspondiente evaluación.
 5. La evaluación permitirá la incorporación de las modificaciones que se consideren oportunas para una mejor
 adecuación a la realidad y necesidades del centro y que tendrán vigencia al curso siguiente de ser aprobadas.
-6. De acuerdo con el artículo 8 del Decreto 193/2025, de 12 de diciembre, corresponde a la dirección del centro
+6. De acuerdo con el artículo 8 del [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, corresponde a la dirección del centro
 coordinar las propuestas de actualización de las normas de organización y funcionamiento, y proponer a la comunidad
 educativa actuaciones que mejoren la convivencia en el centro y fomenten un clima escolar adecuado que prevenga
 cualquier forma de acoso, garantizando la prevención y la mediación en la resolución de conflictos en el centro.
@@ -2087,7 +2095,7 @@ mínima de 45 minutos y establecer solo un periodo de descanso.
 adecuará a lo que se establece para las diferentes materias o ámbitos de la Educación Secundaria Obligatoria o Bachillerato
 en el artículo 13 y en los anexos V y VI del [Decreto 107/2022](../03_ordenacion_curricular_y_ensenanzas/D107_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 5 de agosto, del Consell, modificado por el Decreto
 66/2024, de 21 de junio, del Consell, y en los artículos 18 y 20 y en los anexos IV y V del [Decreto 108/2022](../03_ordenacion_curricular_y_ensenanzas/D108_2022_ordenacion_curriculo_bachillerato.md), de 5 de
-agosto, del Consell, modificados estos últimos por el Decreto 103/2026, de 26 de junio, del Consell.
+agosto, del Consell, modificados estos últimos por el [Decreto 103/2026](../03_ordenacion_curricular_y_ensenanzas/D103_2026_modificacion_ordenacion_curriculo_bachillerato.md), de 26 de junio, del Consell.
 3. Los centros docentes públicos y privados concertados podrán efectuar ampliaciones del horario escolar sin que,
 en ningún caso, supongan discriminación de ningún tipo, ni se impongan aportaciones a las familias ni exigencias a la
 conselleria competente en materia de educación, tal y como establece el artículo 120.4 de la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) con la
@@ -2520,7 +2528,7 @@ f) Las medidas de atención para la respuesta educativa para la inclusión.
 4. Las programaciones de aula correspondientes a los cursos de ESO serán objeto de revisión a lo largo del curso
 2026-2027.
 5. En la etapa de Bachillerato, la programación de aula tiene que incluir los elementos siguientes, tal como se
-contempla en el [Decreto 108/2022](../03_ordenacion_curricular_y_ensenanzas/D108_2022_ordenacion_curriculo_bachillerato.md), de 5 de agosto, del Consell, modificado por el Decreto 103/2026, de 26 de junio, del
+contempla en el [Decreto 108/2022](../03_ordenacion_curricular_y_ensenanzas/D108_2022_ordenacion_curriculo_bachillerato.md), de 5 de agosto, del Consell, modificado por el [Decreto 103/2026](../03_ordenacion_curricular_y_ensenanzas/D103_2026_modificacion_ordenacion_curriculo_bachillerato.md), de 26 de junio, del
 Consell:
 a) Las situaciones de aprendizaje adaptadas a las características del grupo.
 b) Los criterios de evaluación asociados a las situaciones de aprendizaje planteadas.
@@ -2530,7 +2538,7 @@ e) La selección y organización de los recursos y materiales.
 f) Las medidas de atención para la respuesta educativa para la inclusión del alumnado.
 g) Los instrumentos de evaluación, de recogida de información y modelos de registro.
 6. Como consecuencia de la implantación del nuevo currículo de Bachillerato establecido en el [Decreto 108/2022](../03_ordenacion_curricular_y_ensenanzas/D108_2022_ordenacion_curriculo_bachillerato.md),
-de 5 de agosto, del Consell, modificado por el Decreto 103/2026, de 26 de junio, del Consell, y de acuerdo con su
+de 5 de agosto, del Consell, modificado por el [Decreto 103/2026](../03_ordenacion_curricular_y_ensenanzas/D103_2026_modificacion_ordenacion_curriculo_bachillerato.md), de 26 de junio, del Consell, y de acuerdo con su
 calendario de implantación, las programaciones de aula de Bachillerato se ajustarán, durante el curso 2026-2027, a las
 previsiones siguientes:
 a) Las programaciones de aula correspondientes a primer curso de Bachillerato se irán elaborando a lo largo del
@@ -2558,7 +2566,7 @@ de acuerdo con los criterios adoptados por la COCOPE y en el marco de la evaluac
 d) Se tienen que incorporar medidas para difundir las buenas prácticas en el uso de las tecnologías de la
 información y comunicación, así como medidas dirigidas a la sensibilización, prevención y erradicación de cualquier tipo
 de violencia y discriminación.
-e) De acuerdo con el artículo 32 del Decreto 193/2025, de 12 de diciembre, del Consell, se tienen que establecer
+e) De acuerdo con el artículo 32 del [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, del Consell, se tienen que establecer
 aspectos que favorezcan una convivencia escolar asertiva y una resolución pacífica de los conflictos.
 f) De acuerdo con las Instrucciones del Secretario Autonómico para la atención educativa del alumnado de la
 Comunitat Valenciana ante el cierre temporal de centros docentes que imparten educación infantil, educación primaria,
@@ -2571,7 +2579,7 @@ personal especializado de apoyo deberá tener en cuenta la programación de aula
 que lleven a cabo con el alumnado.
 4.2.2.1.d. Actividades del departamento de Orientación Educativa y Profesional
 1. Los departamentos de Orientación Educativa y Profesional tienen que planificar sus actividades de acuerdo con
-lo dispuesto en el artículo 11 de la Orden 10/2023, de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte.
+lo dispuesto en el artículo 11 de la [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte.
 2. Las agrupaciones de orientación de zona y las agrupaciones de orientación singulares tienen que realizar, al final
 del curso escolar, una valoración de las tareas llevadas a cabo en los centros, así como las actuaciones conjuntas
 implementadas en el seno de la misma y hacer propuestas de mejora. Estas conclusiones se incorporarán a la memoria final
@@ -2768,7 +2776,7 @@ Consell; además de las complementarias que, por este motivo, tengan asignadas.
 ### 5.5. Departamento de Orientación Educativa y Profesional
 
 1. La composición y funciones del departamento de Orientación Educativa y Profesional son las que se especifican
-en los artículos 7 y 8 del [Decreto 72/2021](../06_atencion_diversidad_y_orientacion/D72_2021_organizacion_orientacion_educativa_profesional.md), de 21 de mayo, del Consell, y en el capítulo II del Título IV de la Orden 10/2023
+en los artículos 7 y 8 del [Decreto 72/2021](../06_atencion_diversidad_y_orientacion/D72_2021_organizacion_orientacion_educativa_profesional.md), de 21 de mayo, del Consell, y en el capítulo II del Título IV de la [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md)
 , de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte.
 2. El departamento de Orientación Educativa y Profesional estará integrado, al menos, por los componentes
 siguientes:
@@ -2777,9 +2785,9 @@ b) El personal especializado de apoyo, docente y no docente, que interviene en e
 c) La profesora o el profesor que lleve a cabo las tareas de información y orientación vinculadas a la ocupación, en
 el supuesto de que el centro imparta ciclos formativos.
 
-3. Será aplicable el Decreto 193/2025, de 12 de diciembre, del Consell; el [Decreto 252/2019](../02_gestion_y_administracion_centros/D252_2019_organizacion_funcionamiento_centros_secundaria_bachillerato_fp.md), de 29 de noviembre,
+3. Será aplicable el [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, del Consell; el [Decreto 252/2019](../02_gestion_y_administracion_centros/D252_2019_organizacion_funcionamiento_centros_secundaria_bachillerato_fp.md), de 29 de noviembre,
 del Consell; el [Decreto 104/2018](../06_atencion_diversidad_y_orientacion/D104_2018_principios_equidad_inclusion_sistema_educativo.md), de 27 de julio, del Consell; la Orden 20/2019, de 30 de abril, Conselleria de Educación,
-Investigación, Cultura y Deporte; y la Orden 10/2023, de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte.
+Investigación, Cultura y Deporte; y la [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte.
 4. El departamento de Orientación Educativa y Profesional estará coordinado y dirigido por una jefatura de
 departamento designada por la dirección del centro de entre sus personas miembros, oído el departamento, preferentemente
 de entre el profesorado funcionario del cuerpo de catedráticos con destino definitivo de la especialidad de Orientación
@@ -2845,7 +2853,7 @@ público (BOE 236, 02.10.2015).
 252/2019, de 29 de noviembre, del Consell. También será aplicable aquello que se establece en los artículos
 correspondientes a la tutoría incluidos en la normativa autonómica que se regula en el artículo 27 del [Decreto 107/2022](../03_ordenacion_curricular_y_ensenanzas/D107_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de
 5 de agosto, del Consell y en el artículo 29 del [Decreto 108/2022](../03_ordenacion_curricular_y_ensenanzas/D108_2022_ordenacion_curriculo_bachillerato.md), de 5 de agosto, del Consell; así como en el artículo 6 del
-Decreto 193/2025, de 12 de diciembre.
+[Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre.
 Así mismo, para el régimen a distancia se estará a lo que disponen los artículos 83, 84 y 85 de la Orden 19/2023,
 de 29 de junio, de la Conselleria de Educación, Cultura y Deporte.
 5. La jefatura de estudios, con el asesoramiento del departamento de Orientación Educativa y Profesional o de
@@ -2879,7 +2887,7 @@ lectivas. En ambas etapas una de estas horas se dedicará al grupo completo del 
 En la planificación de su actividad, se valorará la posibilidad de realizar visitas a centros que impartan formación
 profesional, empresas y entidades de la zona, y se dará a conocer la oferta formativa profesional.
 10. Dado que el estudio, y la correspondiente asistencia a clase respetando los horarios establecidos, es considerado
-como un deber del alumnado, de acuerdo a lo dispuesto en el artículo 30 del Decreto 193/2025, de 12 de diciembre, las
+como un deber del alumnado, de acuerdo a lo dispuesto en el artículo 30 del [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, las
 faltas de asistencia del alumnado serán comunicadas a las personas progenitoras y/o personas tutoras legales del alumnado
 por el profesor tutor o profesora tutora con una periodicidad semanal. En caso de reiteración sin justificación, el tutor o la
 tutora tiene que informar a la jefatura de estudios para poner en marcha las actuaciones que se establecen en la Resolución
@@ -2925,17 +2933,17 @@ en el artículo 50 del [Decreto 252/2019](../02_gestion_y_administracion_centros
 #### 5.7.2. Persona coordinadora de las tecnologías de la información y comunicación
 
 La persona coordinadora de las tecnologías de la información y comunicación tiene que ejercer las funciones que
-establece el artículo 51.2 del [Decreto 252/2019](../02_gestion_y_administracion_centros/D252_2019_organizacion_funcionamiento_centros_secundaria_bachillerato_fp.md), de 29 de noviembre, y el artículo 11 del Decreto 193/2025, de 12 de
+establece el artículo 51.2 del [Decreto 252/2019](../02_gestion_y_administracion_centros/D252_2019_organizacion_funcionamiento_centros_secundaria_bachillerato_fp.md), de 29 de noviembre, y el artículo 11 del [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de
 diciembre, del Consell.
 
 #### 5.7.3. Persona coordinadora de formación
 
 La persona coordinadora de formación tiene que ejercer las funciones que se indican en el artículo 52 del Decreto
-252/2019, de 29 de noviembre, y el artículo 11 del Decreto 193/2025, de 12 de diciembre, del Consell.
+252/2019, de 29 de noviembre, y el artículo 11 del [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, del Consell.
 
 #### 5.7.4. Persona coordinadora de bienestar y protección
 
-1. De acuerdo con lo dispuesto en la disposición final segunda del Decreto 193/2025, de 12 de diciembre, del
+1. De acuerdo con lo dispuesto en la disposición final segunda del [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, del
 Consell, se modifica el nombre de la coordinación de Igualdad y Convivencia regulada en el [Decreto 252/2019](../02_gestion_y_administracion_centros/D252_2019_organizacion_funcionamiento_centros_secundaria_bachillerato_fp.md) y el Decreto
 105/2022, del Consell, y será denominada coordinación de bienestar y protección de acuerdo con el artículo 124.5 de la Ley
 orgánica 2/2006, de 3 de mayo, de educación como consecuencia de las modificaciones establecidas por la Ley orgánica
@@ -2944,7 +2952,7 @@ orgánica 2/2006, de 3 de mayo, de educación como consecuencia de las modificac
 adecuado tratamiento de los derechos de la infancia y adolescencia, de acuerdo con el artículo 35 de la Ley orgánica
 8/2021, de 4 de junio, de protección integral de la infancia y la adolescencia frente a la violencia.
 3. Las funciones de la persona coordinadora de bienestar y protección serán las que indica el artículo 53 del
-[Decreto 252/2019](../02_gestion_y_administracion_centros/D252_2019_organizacion_funcionamiento_centros_secundaria_bachillerato_fp.md), de 29 de noviembre, y el artículo 11 del Decreto 193/2025, de 12 de diciembre, del Consell.
+[Decreto 252/2019](../02_gestion_y_administracion_centros/D252_2019_organizacion_funcionamiento_centros_secundaria_bachillerato_fp.md), de 29 de noviembre, y el artículo 11 del [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, del Consell.
 
 #### 5.7.5. Persona coordinadora del Programa de reutilización de libros y materiales curriculares
 
@@ -2981,7 +2989,7 @@ h) Cualquier otra que la Administración educativa determine en su ámbito de co
 
 #### 5.7.8. Persona coordinadora de la agrupación de orientación de zona
 
-1. De acuerdo con el artículo 29 de la Orden 10/2023, de 22 de mayo, de la Conselleria de Educación, Cultura y
+1. De acuerdo con el artículo 29 de la [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la Conselleria de Educación, Cultura y
 Deporte, cada agrupación de orientación de zona contará con una persona coordinadora de la especialidad de orientación
 educativa, la cual será elegida por el resto de miembros en la primera reunión de septiembre, preferentemente entre aquellas
 que atiendan a centros con menos carga de unidades o menos complejidad y tengan destino definitivo en el centro.
@@ -3196,7 +3204,7 @@ distribución entre las horas dedicadas a la intervención directa con el alumna
 orientación educativa y profesional y las dedicadas al asesoramiento sociopsicopedagógico en la comunidad educativa.
 e) Con carácter general, las reuniones con la agrupación de orientación de zona y la coordinación territorial de la
 orientación se realizarán los viernes por la mañana, en las condiciones que se determinan en los artículos 28 y 45 de la
-Orden 10/2023, de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte.
+[Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte.
 f) Los desplazamientos fuera del centro en el ejercicio de sus tareas computarán dentro del horario y serán
 cubiertas mediante comisión de servicio, de acuerdo con lo que regula el Decreto 80/2025, de 3 de junio, del Consell, sobre
 indemnizaciones por razón de servicio y gratificaciones por servicios extraordinarios (DOGV 10126, 09.06.2025).
@@ -3292,7 +3300,7 @@ las orientaciones específicas para el alumnado afectado a la jefatura de depart
 estudios.
 3. Para el profesorado de Orientación Educativa será obligatoria la asistencia a las reuniones de la agrupación de
 zona y/o singulares de orientación y de la coordinación territorial de la orientación a las cuales sea convocado, en las
-condiciones que se establecen en los artículos 28, 30 y 45 de la Orden 10/2023, de 22 de mayo, de la Conselleria de
+condiciones que se establecen en los artículos 28, 30 y 45 de la [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la Conselleria de
 Educación, Cultura y Deporte.
 4. Respecto a la asistencia a reuniones de los órganos de gobierno y de coordinación, se cumplirá con la
 obligatoriedad regulada en los artículos 29, 34, 36 y 38 del [Decreto 252/2019](../02_gestion_y_administracion_centros/D252_2019_organizacion_funcionamiento_centros_secundaria_bachillerato_fp.md), de 29 de noviembre, del Consell, y respecto
@@ -3362,7 +3370,7 @@ modifican diversas normas relativas al profesorado de enseñanzas no universitar
 2. En cuanto a la atribución docente de las materias optativas de la Educación Secundaria Obligatoria y del
 Bachillerato habrá que seguir lo que indica la disposición adicional tercera del [Decreto 107/2022](../03_ordenacion_curricular_y_ensenanzas/D107_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 5 de agosto, del
 Consell, modificada por el Decreto 66/2024, de 21 de junio, del Consell, y la disposición adicional tercera del Decreto
-108/2022, de 5 de agosto, del Consell, modificada por el Decreto 103/2026, de 26 de junio, del Consell.
+108/2022, de 5 de agosto, del Consell, modificada por el [Decreto 103/2026](../03_ordenacion_curricular_y_ensenanzas/D103_2026_modificacion_ordenacion_curriculo_bachillerato.md), de 26 de junio, del Consell.
 3. El personal docente del cuerpo de maestros/as que ocupa, con carácter definitivo, puestos docentes en centros
 educativos de Educación Secundaria podrá impartir todas las materias de un ámbito en el primer y en el segundo curso de
 la Educación Secundaria Obligatoria, siempre que disponga de la habilitación correspondiente para impartir alguna de las
@@ -3716,16 +3724,16 @@ acreditativa, se requerirá un plazo de diez días para subsanar la solicitud, d
 #### 7.2.1. Organización curricular en Bachillerato
 
 La etapa de Bachillerato se ajustará a lo que se dispone en el [Decreto 108/2022](../03_ordenacion_curricular_y_ensenanzas/D108_2022_ordenacion_curriculo_bachillerato.md), de 5 de agosto, del Consell,
-modificado por el Decreto 103/2026, de 26 de junio, del Consell, y en la Orden 19/2023, de 29 de junio, de la Conselleria
+modificado por el [Decreto 103/2026](../03_ordenacion_curricular_y_ensenanzas/D103_2026_modificacion_ordenacion_curriculo_bachillerato.md), de 26 de junio, del Consell, y en la Orden 19/2023, de 29 de junio, de la Conselleria
 de Educación, Cultura y Deporte, modificada por el Decreto 66/2024, de 21 de junio, del Consell.
 
 #### 7.2.2. Concreción curricular
 
 1. Las propuestas pedagógicas de departamento se ajustarán a lo que se dispone en el artículo 22 del Decreto
-108/2022, de 5 de agosto, del Consell, modificado por el Decreto 103/2026, de 26 de junio, del Consell, así como a lo que
+108/2022, de 5 de agosto, del Consell, modificado por el [Decreto 103/2026](../03_ordenacion_curricular_y_ensenanzas/D103_2026_modificacion_ordenacion_curriculo_bachillerato.md), de 26 de junio, del Consell, así como a lo que
 se indica en los apartados 1.2.5. y 4.2.2.1.b de estas instrucciones.
 2. Las programaciones de aula se ajustarán a lo que se dispone en el artículo 23 del [Decreto 108/2022](../03_ordenacion_curricular_y_ensenanzas/D108_2022_ordenacion_curriculo_bachillerato.md), de 5 de
-agosto, del Consell, modificado por el Decreto 103/2026, de 26 de junio, del Consell, así como a lo que se indica en el
+agosto, del Consell, modificado por el [Decreto 103/2026](../03_ordenacion_curricular_y_ensenanzas/D103_2026_modificacion_ordenacion_curriculo_bachillerato.md), de 26 de junio, del Consell, así como a lo que se indica en el
 apartado 4.2.2.1.c de estas instrucciones.
 
 #### 7.2.3. Acceso
@@ -3741,7 +3749,7 @@ previstos en la ley.
 alumnado
 En cuanto a la evaluación, a la promoción y a la titulación del alumnado que curse Bachillerato, se ajustará a lo que
 disponen los capítulos I, II, III y IV del título IV del [Decreto 108/2022](../03_ordenacion_curricular_y_ensenanzas/D108_2022_ordenacion_curriculo_bachillerato.md), de 5 de agosto, del Consell y las modificaciones de
-los artículos 46 y 47 por el Decreto 103/2026, de 26 de junio, del Consell.
+los artículos 46 y 47 por el [Decreto 103/2026](../03_ordenacion_curricular_y_ensenanzas/D103_2026_modificacion_ordenacion_curriculo_bachillerato.md), de 26 de junio, del Consell.
 En el caso de bachillerato de régimen nocturno, se ajustará a lo que se establece en el capítulo II del título IV de la
 Orden 19/2023, de 29 de junio, de la Conselleria de Educación, Cultura y Deporte, y, en el caso de bachillerato a distancia,
 lo que se establece en el capítulo II del título IV de la misma orden.
@@ -3769,7 +3777,7 @@ capítulo IV del título III de la Orden 19/2023, de 29 de junio, de la Conselle
 
 El alumnado puede cambiar de modalidad o vía al pasar de primero a segundo curso de Bachillerato o al repetir
 cualquier de los cursos, de acuerdo con lo que dispone el artículo 47 del [Decreto 108/2022](../03_ordenacion_curricular_y_ensenanzas/D108_2022_ordenacion_curriculo_bachillerato.md), de 5 de agosto, del Consell,
-modificado por el Decreto 103/2026, de 26 de junio, del Consell. El procedimiento para solicitar el cambio de modalidad o
+modificado por el [Decreto 103/2026](../03_ordenacion_curricular_y_ensenanzas/D103_2026_modificacion_ordenacion_curriculo_bachillerato.md), de 26 de junio, del Consell. El procedimiento para solicitar el cambio de modalidad o
 vía es el que se dispone en el capítulo I del título III de la Orden 19/2023, de 29 de junio, de la Conselleria de Educación,
 Cultura y Deporte.
 En este sentido, se deberá tener en cuenta el anexo II del Decreto 66/2024, de 21 de junio, del Consell, por el que
@@ -3837,11 +3845,11 @@ junio, de la Conselleria de Educación, Cultura y Deporte.
 
 De acuerdo con el artículo 44 del [Decreto 108/2022](../03_ordenacion_curricular_y_ensenanzas/D108_2022_ordenacion_curriculo_bachillerato.md), de 5 de agosto, del Consell, la superación de una materia de
 segundo curso que implique continuidad estará condicionada a la superación de la materia de primero. Estas materias son
-las que se indican en el anexo VI del [Decreto 108/2022](../03_ordenacion_curricular_y_ensenanzas/D108_2022_ordenacion_curriculo_bachillerato.md), de 5 de agosto, del Consell, modificado por el Decreto 103/2026,
+las que se indican en el anexo VI del [Decreto 108/2022](../03_ordenacion_curricular_y_ensenanzas/D108_2022_ordenacion_curriculo_bachillerato.md), de 5 de agosto, del Consell, modificado por el [Decreto 103/2026](../03_ordenacion_curricular_y_ensenanzas/D103_2026_modificacion_ordenacion_curriculo_bachillerato.md),
 de 26 de junio, del Consell.
 En caso de que un alumno o alumna se matricule de una materia de segundo curso que implique continuidad sin
 haber cursado previamente la materia correspondiente del primer curso se estará a lo que se establece en el artículo 46 del
-[Decreto 108/2022](../03_ordenacion_curricular_y_ensenanzas/D108_2022_ordenacion_curriculo_bachillerato.md), de 5 de agosto, del Consell, modificado por el Decreto 103/2026, de 26 de junio, del Consell.
+[Decreto 108/2022](../03_ordenacion_curricular_y_ensenanzas/D108_2022_ordenacion_curriculo_bachillerato.md), de 5 de agosto, del Consell, modificado por el [Decreto 103/2026](../03_ordenacion_curricular_y_ensenanzas/D103_2026_modificacion_ordenacion_curriculo_bachillerato.md), de 26 de junio, del Consell.
 
 #### 7.2.11. Obtención del título de Bachillerato desde otras enseñanzas
 
@@ -3883,7 +3891,7 @@ evaluar las enseñanzas de Religión.
 #### 7.2.15. Enseñanzas de Religión
 
 En cuanto a las enseñanzas de Religión habrá que ajustarse a lo que dispone la disposición adicional primera del
-[Decreto 108/2022](../03_ordenacion_curricular_y_ensenanzas/D108_2022_ordenacion_curriculo_bachillerato.md), de 5 de agosto, del Consell, modificada por el Decreto 103/2026, de 26 de junio, del Consell.
+[Decreto 108/2022](../03_ordenacion_curricular_y_ensenanzas/D108_2022_ordenacion_curriculo_bachillerato.md), de 5 de agosto, del Consell, modificada por el [Decreto 103/2026](../03_ordenacion_curricular_y_ensenanzas/D103_2026_modificacion_ordenacion_curriculo_bachillerato.md), de 26 de junio, del Consell.
 
 #### 7.2.16. Reconocimiento y certificación del nivel de valenciano del alumnado
 
@@ -3918,7 +3926,7 @@ acreditativa, se requerirá un plazo de diez días para subsanar la solicitud, d
 
 ### 8.1. Derechos y deberes del alumnado
 
-Es aplicable lo dispuesto en los artículos 29 y 30 del Decreto 193/2025, de 12 de diciembre, del Consell, en los que
+Es aplicable lo dispuesto en los artículos 29 y 30 del [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, del Consell, en los que
 se regulan los derechos y deberes del alumnado.
 
 ### 8.2. Utilización de las lenguas cooficiales en exámenes y pruebas de evaluación
@@ -4011,11 +4019,11 @@ Orientación Educativa y Profesional. Será preceptivo que los departamentos de 
 realicen una evaluación sociopsicopedagógica y emitan el informe correspondiente, que recoge las conclusiones del
 procedimiento de evaluación sociopsicopedagógica, justifica la propuesta de medidas de respuesta y aporta las
 orientaciones para desarrollarlas y para elaborar, en su caso, el Plan de actuación personalizado, en el supuesto de que las
-necesidades comporten la aplicación de alguna de las medidas descritas en la disposición final primera de la Orden 10/2023
+necesidades comporten la aplicación de alguna de las medidas descritas en la disposición final primera de la [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md)
 , de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte, de modificaciones de la Orden 20/2019, de 30 de abril.
 4. El contenido y procedimiento para la evaluación y desarrollo del PAP, así como los supuestos en que se tiene
 que elaborar, se concretan en el capítulo III de la Orden 20/2019, de 30 de abril, de la Conselleria de Educación,
-Investigación, Cultura y Deporte, modificada por la disposición final primera de la Orden 10/2023, de 22 de mayo, de la
+Investigación, Cultura y Deporte, modificada por la disposición final primera de la [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la
 Conselleria de Educación, Cultura y Deporte, así como en la Resolución de 23 de diciembre de 2021, de la directora
 general de Inclusión Educativa.
 5. Las medidas de respuesta educativa a la inclusión se organizan en cuatro niveles de concreción, de acuerdo con
@@ -4025,7 +4033,7 @@ cada nivel están disponibles en la web de la Conselleria de Educación, Cultura
 Dirección General de Innovación e Inclusión Educativa: http://www.ceice.gva.es/es/web/inclusioeducativa.
 
 6. El capítulo IV de la Orden 20/2019, de 30 de abril, de la Conselleria de Educación, Investigación, Cultura y
-Deporte, modificada por la disposición final primera de la Orden 10/2023, de 22 de mayo, de la Conselleria de Educación,
+Deporte, modificada por la disposición final primera de la [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la Conselleria de Educación,
 Cultura y Deporte, define las medidas de nivel III y IV y regula los criterios para la aplicación.
 Las medidas que pueden aplicarse en Educación Secundaria Obligatoria son las siguientes:
 a) Accesibilidad personalizada, con medios comunes o con medios específicos o singulares.
@@ -4077,7 +4085,7 @@ Conselleria de Educación, Investigación, Cultura y Deporte, modificada por la 
 8. Los criterios para la atención educativa domiciliaria y hospitalaria son los establecidos en los artículos 55, 56,
 57, 58 y 59 de la Orden 20/2019, de 30 de abril, de la Conselleria de Educación, Investigación, Cultura y Deporte,
 
-modificada por la disposición final primera de la Orden 10/2023, de 22 de mayo, de la Conselleria de Educación, Cultura y
+modificada por la disposición final primera de la [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la Conselleria de Educación, Cultura y
 Deporte, y en la resolución dictada al efecto por la dirección general con competencia en educación inclusiva.
 9. Para la adecuada atención conjunta con la Conselleria de Sanidad del alumnado con problemas de salud mental,
 hay que ajustarse a lo que establece la Resolución conjunta de 11 de diciembre de 2017 de la Conselleria de Educación,
@@ -4085,7 +4093,7 @@ Investigación, Cultura y Deporte y de la Conselleria de Sanidad Universal y Sal
 10. Los criterios para la escolarización del alumnado con necesidades educativas especiales, así como el
 procedimiento para determinar la modalidad de escolarización y las condiciones para hacerla efectiva en los centros
 ordinarios, están regulados en la sección primera del capítulo VI de la Orden 20/2019, de 30 de abril, de la Conselleria de
-Educación, Investigación, Cultura y Deporte, así como en la disposición final primera de la Orden 10/2023, de 22 de mayo,
+Educación, Investigación, Cultura y Deporte, así como en la disposición final primera de la [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo,
 de la Conselleria de Educación, Cultura y Deporte, que modifica algunos aspectos de la Orden 20/2019, y en la Instrucción
 de 17 de febrero de 2026, de la directora general de Innovación e Inclusión Educativa.
 11. En los grupos que escolaricen alumnado con necesidades educativas especiales se podrá aplicar una reducción
@@ -4243,10 +4251,10 @@ deberá abonar, con carácter previo, la correspondiente tasa académica de expe
 Universidades y Empleo, por la que se regula el procedimiento de admisión del alumnado en los centros docentes públicos
 y privados concertados que imparten enseñanzas de Educación Infantil, Educación Primaria, Educación Secundaria
 Obligatoria y Bachillerato y en los centros de Educación Especial de la Comunitat Valenciana (DOGV 9836, 25.04.2024) y
-lo establecido en la Resolución de 25 de febrero de 2026, de la Dirección General de Centros Docentes.
+lo establecido en la [Resolución de 25 de febrero de 2026](../05_alumnado_y_servicios_escolares/R25_2_2026_calendario_instrucciones_admision_alumnado_2026_2027.md), de la Dirección General de Centros Docentes.
 2. Los centros docentes públicos y privados concertados están obligados a mantener escolarizado al alumnado
 hasta el final de la enseñanza obligatoria, excepto en el caso de un cambio de centro producido por voluntad familiar o por
-aplicación del artículo 26.2.h) del Decreto 193/2025, de 12 de diciembre, del Consell.
+aplicación del artículo 26.2.h) del [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, del Consell.
 3. De acuerdo con el artículo 41.2 del Decreto 48/2024, de 23 de abril, del Consell, y con la legislación básica
 estatal, la matriculación del alumnado en un centro público o en un centro privado concertado supondrá respetar el proyecto
 educativo del centro y el carácter propio, en su caso, que deberá respetar a su vez los derechos reconocidos al alumnado y a
@@ -4453,7 +4461,7 @@ En el proceso de admisión para el acceso a Bachillerato hay que distinguir dos 
 a.1. El alumnado está en posesión de la credencial de homologación expedida por el Ministerio de Educación,
 Formación Profesional y Deportes. En este caso, el cálculo de la calificación final de etapa se ha de ajustar a lo indicado en
 el resuelvo segundo de la mencionada resolución de 3 de julio de 2024, de la Secretaría de Estado de Educación, así como
-en el apartado 10 del resuelvo vigésimo de la Resolución de 25 de febrero de 2026, de la Dirección General de Centros
+en el apartado 10 del resuelvo vigésimo de la [Resolución de 25 de febrero de 2026](../05_alumnado_y_servicios_escolares/R25_2_2026_calendario_instrucciones_admision_alumnado_2026_2027.md), de la Dirección General de Centros
 Docentes.
 a.2. Si el procedimiento de homologación no ha concluido, el alumnado debe aportar el volante de inscripción
 condicional sellado por el registro donde haya presentado la solicitud de homologación. En ese caso se estará a lo dispuesto
@@ -4490,7 +4498,7 @@ Profesional y Enseñanzas de Idiomas, se realizará según lo que establece la O
 Conselleria de Educación, por la que se regula la convocatoria y el procedimiento para la selección de centros de prácticas
 y se establecen orientaciones para el desarrollo del Prácticum de los títulos oficiales de máster que habiliten para el
 ejercicio de las profesiones de profesor de Educación Secundaria Obligatoria y de Bachillerato, Formación Profesional y
-Enseñanzas de Idiomas (DOGV 6123, 15.10.2009), modificada por la Orden 3/2026, de 26 de marzo, de la Conselleria de
+Enseñanzas de Idiomas (DOGV 6123, 15.10.2009), modificada por la [Orden 3/2026](../03_ordenacion_curricular_y_ensenanzas/O3_2026_modificacion_centros_practicas_master_profesorado.md), de 26 de marzo, de la Conselleria de
 Educación, Cultura y Universidades, por la que se modifica la Orden de 30 de septiembre de 2009, de la Conselleria de
 Educación, y la Orden 4/2016, de 1 de marzo, de la Conselleria de Educación, Investigación, Cultura y Deporte (DOGV
 10332, 30.03.2026) y en los convenios singulares suscritos entre la conselleria competente en materia de educación y cada
@@ -4521,7 +4529,7 @@ estratégicos - Educación y Formación Profesional - Generalitat Valenciana
 información y de las comunicaciones, como consecuencia del ejercicio de las competencias atribuidas, por el artículo 20
 del Decreto 33/2026, de 27 de febrero, del Consell, de aprobación del Reglamento orgánico y funcional de la Conselleria de
 Economía, Hacienda y Administración Pública (DOGV 10315, 04.03.2026), en la Dirección General de Tecnologías de la
-Información y las Comunicaciones y el artículo 20 del Decreto 68/2026, de 4 de mayo, del Consell, de aprobación del
+Información y las Comunicaciones y el artículo 20 del [Decreto 68/2026](../01_marco_normativo_general_y_organico/D68_2026_reglamento_organico_funcional_conselleria_educacion.md), de 4 de mayo, del Consell, de aprobación del
 Reglamento orgánico y funcional de la Conselleria de Educación, Cultura y Universidades, también serán de aplicación las
 instrucciones establecidas por la dirección general de Infraestructuras Educativas, que pueden consultarse en el siguiente
 enlace: Instrucciones Generales - Educación y Formación Profesional - Generalitat Valenciana
@@ -4629,7 +4637,7 @@ servicios de confianza para las transacciones electrónicas en el mercado interi
 personal docente y del personal no docente de atención educativa, estará constituida por los siguientes elementos:
 a) Los elementos registrales que constan en el sistema ITACA, regulado por Decreto 51/2011, de 13 de mayo, del
 Consell.
-b) Los elementos registrales que constan en el sistema EDEN, regulado por Orden 5/2021, de 12 de febrero, de la
+b) Los elementos registrales que constan en el sistema EDEN, regulado por [Orden 5/2021](../07_convivencia_bienestar_y_protocolos/O5_2021_hoja_notificacion_atencion_socioeducativa_infantil_proteccion_alumnado_valencia.md), de 12 de febrero, de la
 Conselleria de Educación, Cultura y Deporte, por la que se regulan el contenido, uso y acceso al expediente docente
 electrónico normalizado (DOGV 9022, 17.02.2021).
 c) La identificación electrónica para el acceso a las redes y portales educativos, mediante el sistema que determine
@@ -4687,7 +4695,7 @@ m) Decreto 102/2025, de 8 de julio, del Consell, por el que se desarrollan la Le
 Generalitat, del deporte y la actividad física de la Comunitat Valenciana, y la Ley 2/2022, de 22 de julio de la Generalitat,
 de ordenación del ejercicio de las profesiones del deporte y la actividad física en la Comunitat Valenciana, y se regula el
 procedimiento de actuación de la Inspección deportiva (DOGV 10150, 14.07.2025).
-n) Orden 23/2021, de 6 de julio, de la Conselleria de Educación, Cultura y Deporte, por la que se determinan los
+n) [Orden 23/2021](../06_atencion_diversidad_y_orientacion/O23_2021_criterios_creacion_puestos_orientacion_educativa_unidades_especializadas_valencia.md), de 6 de julio, de la Conselleria de Educación, Cultura y Deporte, por la que se determinan los
 criterios de creación de puestos de profesorado de la especialidad de Orientación Educativa en los equipos de Orientación
 Educativa, y ordena la creación de las unidades especializadas de orientación (DOGV 9124, 09.07.2021).
 Además, se atenderá a diferentes estrategias y planes que contemplan medidas en el ámbito educativo, como el
@@ -4763,4 +4771,12 @@ competencias, los problemas que surjan de la aplicación de esta resolución.
 - [**D107/2022**](../03_ordenacion_curricular_y_ensenanzas/D107_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md)
 - [**D108/2022**](../03_ordenacion_curricular_y_ensenanzas/D108_2022_ordenacion_curriculo_bachillerato.md)
 - [**R15_06_2026 Calendario Escolar Curso 2026 2027 Comunitat Valenciana**](./R15_6_2026_calendario_escolar_curso_2026_2027_comunitat_valenciana.md)
+- [**D103_2026 Modificacion Curriculo Bachillerato Valencia**](../03_ordenacion_curricular_y_ensenanzas/D103_2026_modificacion_ordenacion_curriculo_bachillerato.md)
+- [**D68_2026 Reglamento Organico Funcional Conselleria Educacion Valencia**](../01_marco_normativo_general_y_organico/D68_2026_reglamento_organico_funcional_conselleria_educacion.md)
+- [**D193/2025**](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md)
+- [**O10/2023**](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md)
+- [**O3_2026 Modificacion Centros Practicas Master Profesorado Valencia**](../03_ordenacion_curricular_y_ensenanzas/O3_2026_modificacion_centros_practicas_master_profesorado.md)
+- [**O23/2021**](../06_atencion_diversidad_y_orientacion/O23_2021_criterios_creacion_puestos_orientacion_educativa_unidades_especializadas_valencia.md)
+- [**O5/2021**](../07_convivencia_bienestar_y_protocolos/O5_2021_hoja_notificacion_atencion_socioeducativa_infantil_proteccion_alumnado_valencia.md)
+- [**R25_2_2026 Calendario Admision Alumnado 2026-2027 Valencia**](../05_alumnado_y_servicios_escolares/R25_2_2026_calendario_instrucciones_admision_alumnado_2026_2027.md)
 

@@ -24,12 +24,14 @@ tags:
 - comunitat_valenciana
 relaciones:
   desarrolla:
-  - norm-val-d-104-2018
+  - norma_id: norm-val-d-104-2018
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-val-d-104-2018
+- norma_id: norm-es-2002-12018
+- norma_id: norm-es-2005-21534
+- norma_id: norm-val-d-252-2019
 ---
-
 # Decreto 193/2021, de 3 de diciembre, del Consell, de organización y funcionamiento de los centros de Educación Especial
 
 ## Preámbulo
@@ -49,21 +51,21 @@ D 14/2023 de 17 Feb. CA Valenciana (modifica Decreto 74/2019, 24 mayo, Decreto 1
 Número 3 del artículo 14 redactado por el Anexo III del D. 14/2023, de 17 de febrero, del Consell, por el cual se modifica el D. 74/2019, de 24 de mayo, del Consell, el D. 193/2021, de 3 de diciembre, del Consell y la Orden 2/2021, de 25 de noviembre, conjunta, de la Conselleria de Educación, Cultura y Deporte y de la Conselleria de Economía Sostenible, Sectores Productivos, Comercio y Trabajo, que regulan la oferta integrada de formación profesional en institutos de Educación Secundaria autorizados («D.O.C.V.» 21 febrero).
 Número 4 del artículo 14 redactado por el Anexo III del D. 14/2023, de 17 de febrero, del Consell, por el cual se modifica el D. 74/2019, de 24 de mayo, del Consell, el D. 193/2021, de 3 de diciembre, del Consell y la Orden 2/2021, de 25 de noviembre, conjunta, de la Conselleria de Educación, Cultura y Deporte y de la Conselleria de Economía Sostenible, Sectores Productivos, Comercio y Trabajo, que regulan la oferta integrada de formación profesional en institutos de Educación Secundaria autorizados («D.O.C.V.» 21 febrero).
 La
-Ley orgánica 5/2002, de 19 de junio
+[Ley orgánica 5/2002](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md), de 19 de junio
 , de las Cualificaciones y de la Formación Profesional tiene por objeto la ordenación de un sistema integral de Formación Profesional, cualificaciones y acreditación que pueda responder con eficacia y transparencia a las demandas sociales y económicas a través de las diversas modalidades formativas y favorezca la inserción laboral y la formación a lo largo de la vida. El artículo 11.4 de dicha ley define a los Centros Integrados de Formación Profesional como aquellos que imparten ofertas formativas dirigidas tanto a la obtención de títulos como de certificados de profesionalidad.
 Por último, en su disposición adicional quinta, regula que las administraciones públicas, en el ámbito de sus competencias, consolidarán una red estable de centros de Formación Profesional que permita armonizar la oferta y avanzar en la calidad de la misma, red de la que formarán parte también los Centros Integrados públicos y, por otro lado, prevé que los centros autorizados para impartir Formación Profesional del sistema educativo que reúnan los requisitos necesarios puedan impartir también Formación Profesional para el empleo.
 Por su parte, el
-Real decreto 1558/2005, de 23 de diciembre
+[Real decreto 1558/2005](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1558_2005_regulan_requisitos_basicos_centros_integrados_formacion.md), de 23 de diciembre
 , regula los requisitos básicos de los Centros Integrados de Formación Profesional y determina las competencias atribuidas a las administraciones de las comunidades autónomas en cuanto a la organización de la red de Centros Integrados de titularidad pública, así como prevé la existencia de Centros Integrados de titularidad privada.
 La
-Ley orgánica 2/2006, de 3 de mayo, de educación
+[Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 , regula los estudios de Formación Profesional del sistema educativo, determinando en su artículo 39.5 que podrán realizarse en los Centros Integrados. De igual modo, en su artículo 42.1 indica que corresponde a las administraciones educativas, en el ámbito de sus competencias, programar la oferta de las enseñanzas de Formación Profesional.
 Los
 artículos 107.2
 y
-118.5 de la Ley orgánica 2/2006, de 3 de mayo, de educación
+118.5 de la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 , señalan que, en relación con el régimen jurídico y a la participación en el funcionamiento y el gobierno de los Centros Integrados de Formación Profesional, se estará a lo dispuesto en la
-Ley orgánica 5/2002, de 19 de junio
+[Ley orgánica 5/2002](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md), de 19 de junio
 , de las Cualificaciones y de la Formación Profesional, y a las normas que la desarrollan.
 La
 Ley 30/2015, de 9 de septiembre
@@ -79,7 +81,7 @@ Real decreto 127/2014, de 28 de febrero
 , regula aspectos específicos de la Formación Profesional Básica de las enseñanzas de formación profesional del sistema educativo, se aprueban catorce títulos profesionales básicos, se fijan sus currículos básicos y se modifica el
 Real decreto 1850/2009, de 4 de diciembre
 , sobre expedición de títulos académicos y profesionales correspondientes a las enseñanzas establecidas en la
-Ley orgánica 2/2006, de 3 de mayo, de educación
+[Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 .
 La
 ## disposición adicional cuarta del Real decreto 127/2014, de 28 de febrero
@@ -106,11 +108,11 @@ Como consecuencia de todo lo expuesto, es necesaria la aprobación de este regla
 En la tramitación de esta norma se han respetado los principios de buena regulación previstos en el
 ## artículo 129 de la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas
 : principios de necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia. Respecto a los principios de necesidad y eficacia, la norma se adecúa al objetivo de desarrollar la normativa básica recogida en la
-Ley orgánica 2/2006, de 3 de mayo, de educación
+[Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 y su modificación realizada por
 Ley orgánica 3/2020 de 29 de diciembre
 , por la que se modifica la
-Ley orgánica 2/2006, de 3 de mayo de Educación
+[Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo de Educación
 , así como el resto de normativa indicada en los párrafos anteriores. En cuanto al principio de proporcionalidad, la norma contiene la regulación adecuada e imprescindible y establece las obligaciones necesarias a fin de atender el objetivo que se persigue. Se cumple, asimismo, el principio de seguridad jurídica, ya que la norma se enmarca adecuadamente en el resto del ordenamiento jurídico, puesto que responde al reparto competencial establecido en la
 Constitución Española
 y en el
@@ -186,7 +188,7 @@ Los centros integrados de titularidad privada, se denominarán: Centro Integrado
 La autorización, modificación o transformación de un Centro Integrado Privado de Formación Profesional se hará mediante una orden conjunta de las consellerias competentes en materia de educación y de empleo, después de oído el Consejo Valenciano de Formación Profesional.
 3.
 La autorización de un Centro Integrado Privado de Formación Profesional podrá ser revocada mediante una orden conjunta de las consellerias competentes en materia de educación y de empleo, cuando no se cumplan los requisitos que establece este decreto y los que establece con carácter básico el
-Real decreto 1558/2005, de 23 de diciembre
+[Real decreto 1558/2005](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1558_2005_regulan_requisitos_basicos_centros_integrados_formacion.md), de 23 de diciembre
 , después de oído el Consejo Valenciano de Formación Profesional y con audiencia previa del titular, si es el caso.
 4.
 La denominación completa del centro figurará a la fachada del edificio de manera visible en el cartel identificativo, así como en los documentos, certificados, sobres y correspondencia en general, en la lengua propia del municipio de acuerdo con la zona de predominio lingüístico que le corresponda según los
@@ -526,7 +528,7 @@ La función de las comisiones consistirá en estudiar deliberar y proponer al pl
 Todas las comisiones estarán presididas por el presidente o presidenta del consejo social de los Centros Integrados Públicos de Formación Profesional, o la persona en quien delegue de entre las o los vocales del consejo, y actuará como secretaría la del pleno, o la persona que designe de entre los que ostenten la representación de la Generalitat.
 4.
 Sin perjuicio de lo anterior, en el Consejo Social deberán constituirse aquellas comisiones que el
-Decreto 252/2019, de 29 de noviembre
+[Decreto 252/2019](./D252_2019_organizacion_funcionamiento_centros_secundaria_bachillerato_fp.md), de 29 de noviembre
 , del Consell, de regulación de la organización y el funcionamiento de los centros públicos que imparten enseñanzas de Educación Secundaria Obligatoria, Bachillerato y Formación Profesional, o normativa que lo sustituya, atribuye a los consejos escolares y que sean de aplicación para todos los centros docentes públicos y privados concertados no universitarios de la Comunitat Valenciana.
 Artículo 23
 Claustro de profesorado
@@ -788,7 +790,7 @@ En los centros dependientes de la conselleria competente en materia de Formació
 Artículo 35
 Personal que ejerce las funciones de aplicación de los procedimientos de evaluación de las competencias profesionales
 En los Centros Integrados Públicos y en los Centros Integrados Privados concertados autorizados a este efecto, las funciones y los requisitos del personal que realice las funciones relativas a los procedimientos de evaluación de las competencias profesionales se ajustará al que establezca el desarrollo normativo de la
-Ley orgánica 5/2002, de 19 de junio
+[Ley orgánica 5/2002](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md), de 19 de junio
 , de las Cualificaciones y de la Formación Profesional.
 ## TÍTULO III
 Funcionamiento de los centros integrados públicos de formación profesional
@@ -1106,7 +1108,7 @@ Esta solicitud se remitirá a la dirección general competente en materia de for
 Cuarta
 Aplicación supletoria
 En todo lo no previsto en esta norma, será aplicable el
-Decreto 252/2019, de 29 de noviembre
+[Decreto 252/2019](./D252_2019_organizacion_funcionamiento_centros_secundaria_bachillerato_fp.md), de 29 de noviembre
 , del Consell, de regulación de la organización y el funcionamiento de los centros públicos que imparten enseñanzas de Educación Secundaria Obligatoria, Bachillerato y Formación Profesional o normativa que los sustituya, siempre que no se oponga o resulte incompatible con el presente decreto.
 Quinta
 Habilitación para el desarrollo normativo
@@ -1117,3 +1119,18 @@ La modificación introducida por la disposición final segunda tiene rango norma
 Séptima
 Entrada en vigor
 Este decreto entrará en vigor el día siguiente al de su publicación en el Diari Oficial de la Generalitat Valenciana.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**D104_2018 Principios Equidad Inclusion Sistema Educativo**](../06_atencion_diversidad_y_orientacion/D104_2018_principios_equidad_inclusion_sistema_educativo.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D104_2018 Principios Equidad Inclusion Sistema Educativo**](../06_atencion_diversidad_y_orientacion/D104_2018_principios_equidad_inclusion_sistema_educativo.md)
+- [**BOE-A-2002-12018**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md)
+- [**BOE-A-2005-21534**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1558_2005_regulan_requisitos_basicos_centros_integrados_formacion.md)
+- [**D252_2019 Organizacion Funcionamiento Secundaria Bachillerato FP**](./D252_2019_organizacion_funcionamiento_centros_secundaria_bachillerato_fp.md)
+

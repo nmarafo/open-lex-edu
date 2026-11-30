@@ -25,12 +25,28 @@ tags:
 - comunitat_valenciana
 relaciones:
   deroga:
-  - norm-val-d195-2022
+  - norma_id: norm-val-d195-2022
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-8-2021
+- norma_id: norm-es-2007-6115
+- norma_id: norm-es-2013-12632
+- norma_id: norm-es-2022-11589
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-l-40-2015
+- norma_id: norm-es-lo-1-1996
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-es-lo-5-2000
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-val-d-104-2018
+- norma_id: norm-val-d-252-2019
+- norma_id: norm-val-d-253-2019
+- norma_id: norm-val-d-72-2021
+- norma_id: norm-val-d105-2022
+- norma_id: norm-val-d195-2022
+- norma_id: norm-val-o-10-2023
+- norma_id: norm-val-o5-2021
 ---
-
 # Decreto 193/2025, de 12 de diciembre, del Consell, de convivencia en el sistema educativo valenciano
 
 ## Preámbulo
@@ -70,16 +86,16 @@ y
 40 de la Convención sobre los Derechos del Niño
 , aprobada como tratado internacional de derechos humanos el 20 de noviembre de 1989, reflexionan sobre la responsabilidad ética y colectiva de proteger y rehabilitar a los menores afectados por conflictos. En especial, el artículo 39 subraya la importancia de la recuperación física y psicológica de las víctimas de cualquier forma de abuso, explotación o violencia, promoviendo su inclusión en un entorno seguro. El artículo 40 destaca el derecho de los menores a un trato justo, asegurando el respeto de sus derechos y promoviendo su rehabilitación e inclusión social. Por tanto, los centros educativos deben sumarse a estos derechos, promulgando objetivos como la protección de la víctima y ofreciendo medidas con carácter rehabilitador y educativo para el alumnado que infrinja las normas y cause un daño deliberado tanto a sus compañeros como al profesorado.
 La
-Ley orgánica 1/1996, de 15 de enero, de protección jurídica del menor
+[Ley orgánica 1/1996](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md), de 15 de enero, de protección jurídica del menor
 , de modificación parcial del Código Civil y de la
 Ley de Enjuiciamiento Civil, en el artículo 6
 , consagra la libertad ideológica de los menores, reconociendo su derecho a formar y expresar sus propias creencias y opiniones. Este principio no solo protege la diversidad de pensamiento, sino que también fomenta el desarrollo de una identidad personal y autónoma. La ley reconoce que cada menor es un ser único, con la capacidad de reflexionar y decidir sobre sus propias convicciones, promoviendo así una sociedad plural y respetuosa de las diferencias individuales. Asimismo, el artículo 7 establece el derecho de los menores a participar, asociarse y reunirse, reconociendo su capacidad para interactuar y contribuir activamente en la sociedad. Este principio refleja una visión de la infancia no como una etapa de pasividad, sino como un periodo de crecimiento y desarrollo, en el que los menores deben ser considerados actores sociales con derechos y responsabilidades. La ley fomenta una cultura de respeto y reconocimiento hacia los menores, promoviendo su inclusión y participación en la vida comunitaria, como elementos esenciales para su desarrollo personal y social.
 La
-Ley orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres
+[Ley orgánica 3/2007](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md), de 22 de marzo, para la igualdad efectiva de mujeres y hombres
 , en su capítulo II, Acción administrativa para la igualdad, dedica el articulado del 23 al 25 al papel de la igualdad en el ámbito de educación, incluyendo el respeto de los derechos y libertades fundamentales, así como la igualdad de derechos y oportunidades entre mujeres y hombres en los fines de la educación. Además, el sistema educativo debe contemplar en sus principios de calidad, la eliminación de los obstáculos que dificultan la igualdad efectiva entre mujeres y hombres y el fomento de la igualdad plena entre unas y otros.
 En cuanto a la política de educación, la ley promulga que las administraciones educativas garantizarán un igual derecho a la educación de mujeres y hombres, a través de la inclusión activa, en los objetivos y en las actuaciones educativas, del principio de igualdad de trato, evitando que, por comportamientos sexistas, asociados a los estereotipos sociales, se produzcan desigualdades entre mujeres y hombres.
 La
-Ley orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores, en el artículo 59
+[Ley orgánica 5/2000](../../../estatal/01_marco_normativo_general_y_organico/LO5_2000_reguladora_responsabilidad_penal_menores.md), de 12 de enero, reguladora de la responsabilidad penal de los menores, en el artículo 59
 , establece que las medidas impuestas a los menores deben ser revisadas periódicamente para evaluar su efectividad y adecuación a las circunstancias cambiantes del menor. Este principio refleja una visión dinámica y evolutiva de la justicia, donde el objetivo no es solo sancionar, sino también rehabilitar y reintegrar al menor en la sociedad. La ley reconoce que los menores están en constante desarrollo, y que las intervenciones deben adaptarse a sus necesidades y progresos, promoviendo así una justicia que es flexible y centrada en el bienestar del individuo. Asimismo, el artículo 19 dispone que el expediente de un menor puede ser sobreseído si se logra una conciliación o reparación entre el menor y la víctima. Este enfoque destaca la importancia de la reconciliación y la restauración de relaciones como elementos fundamentales de la justicia. La ley aboga por una resolución de conflictos que no solo busca castigar, sino también sanar y reconstruir el tejido social. Al promover la reparación y la conciliación, se fomenta una cultura de paz y entendimiento, donde la justicia se convierte en un proceso de transformación y crecimiento personal y comunitario.
 La
 Ley 4/2015, de 27 de abril, del Estatuto de la víctima del delito
@@ -87,7 +103,7 @@ Ley 4/2015, de 27 de abril, del Estatuto de la víctima del delito
 En el marco de una sociedad digital en constante evolución, los
 artículos 84
 y
-92 de la Ley orgánica 3/2018, de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales
+92 de la [Ley orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales
 , ponen de manifiesto la importancia de proteger a los menores en el entorno virtual y garantizar la seguridad de los datos personales en el ámbito laboral. El artículo 84 acentúa la necesidad de salvaguardar a los menores de los riesgos en Internet, promoviendo un entorno seguro y educativo que respete su dignidad y desarrollo integral. Estos principios abogan sobre la responsabilidad colectiva de construir un entorno digital ético y seguro, donde la protección de los más vulnerables y el respeto por la privacidad sean pilares fundamentales de nuestra convivencia en los centros educativos.
 En el espíritu de promover una sociedad más justa y equitativa, los
 artículos 51
@@ -97,25 +113,25 @@ y
 92 de la Ley 26/2018
 de derechos y garantías de la infancia y la adolescencia señalan la importancia de proteger y fomentar el bienestar de los jóvenes. El artículo 51 destaca la necesidad de programas de prevención y erradicación de la violencia en los centros educativos, destacando el valor de la paz y la convivencia armoniosa. El artículo 75 enfatiza la protección especial de los menores como consumidores, asegurando que sus derechos sean respetados en todos los ámbitos de la vida cotidiana. Finalmente, el artículo 92 aborda la importancia de la participación de los jóvenes en la sociedad, reconociendo su capacidad para contribuir al desarrollo comunitario y la construcción de un futuro más inclusivo. Estos principios nos recuerdan que la protección y el empoderamiento de la infancia y la adolescencia son pilares fundamentales para la sociedad.
 El
-Decreto 104/2018, de 27 de julio
+[Decreto 104/2018](../06_atencion_diversidad_y_orientacion/D104_2018_principios_equidad_inclusion_sistema_educativo.md), de 27 de julio
 , del Consell, por el que se desarrollan los principios de equidad y de inclusión en el sistema educativo valenciano, incluye en el concepto de inclusión educativa al alumnado que, por causas emocionales, funcionales, de convivencia y participación en interacción con su contexto educativo, pueda estar sometido a presiones excluyentes o que encuentre barreras en el acceso, la presencia, la participación y el aprendizaje en los centros educativos.
 Asimismo, en el artículo 6 se instaura entre las funciones del centro educativo la implementación de planes de sensibilización y toma de conciencia dirigidos a la comunidad educativa que tengan como finalidad el desarrollo de actitudes y comportamientos que promuevan la convivencia pacífica, el respeto a la diversidad, la igualdad y la inclusión de todas las personas.
 La
-Ley orgánica 8/2021, de 4 de junio
+[Ley orgánica 8/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md), de 4 de junio
 , de protección integral de la infancia y de la adolescencia frente a la violencia, en el artículo 35 describe la importancia de que en los centros educativos donde cursen estudios personas menores de edad se cree la figura de coordinación de bienestar y protección del alumnado, que actuará bajo la supervisión de la persona que ostente el cargo de la dirección o titularidad del centro.
 La
-Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación
+[Ley 15/2022](../../../estatal/07_convivencia_bienestar_y_protocolos/L15_2022_integral_igualdad_trato_no_discriminacion.md), de 12 de julio, integral para la igualdad de trato y la no discriminación
 , reconoce el derecho de toda persona a la igualdad de trato y no discriminación con independencia de su nacionalidad, de si son menores o mayores de edad o de si disfrutan o no de residencia legal. Nadie podrá ser discriminado por razón de nacimiento, origen racial o étnico, sexo, religión, convicción u opinión, edad, discapacidad, orientación o identidad sexual, expresión de género, enfermedad o condición de salud, estado serológico y/o predisposición genética a sufrir patologías y trastornos, lengua, situación socioeconómica, o cualquier otra condición o circunstancia personal o social. El artículo 13 sobre derecho a la igualdad de trato y no discriminación en la educación insta a las administraciones educativas, en el marco de sus respectivas competencias, a tomar medidas efectivas para la supresión de estereotipos y garantizar la ausencia de cualquier forma de discriminación por razón de las causas previstas en la ley.
 El Gobierno, en el marco de lo dispuesto en el
 ## artículo 27 de la Constitución
 y en la
-Ley orgánica 2/2006, de 3 de mayo, de educación
+[Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 , incluirá entre los aspectos básicos del currículo de las distintas etapas educativas el principio de igualdad de trato y no discriminación por las causas previstas en esta ley, y el conocimiento y respeto de la diversidad sexual, de género y familiar de las personas LGTBI, de acuerdo con el
 ## artículo 20 de la Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI
 . Respecto a los deberes de las administraciones educativas, el artículo 21 fija que, dentro de sus competencias, promoverán la aplicación de protocolos de prevención del acoso y ciberacoso escolar, especialmente el acoso por LGTBIfobia, en los proyectos educativos de los centros y en sus normas de organización, funcionamiento y convivencia.
 III
 La
-Ley orgánica 2/2006, de 3 de mayo, de educación, en su artículo 1
+[Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación, en su artículo 1
 , incluye entre los principios fundamentales del sistema educativo español la educación orientada a prevenir conflictos y resolverlos de manera pacífica, así como la promoción de la no violencia en todos los aspectos de la vida personal, familiar y social. En su artículo 2.1.c, menciona que uno de los objetivos del sistema educativo es enseñar el valor de la tolerancia y la libertad dentro de los principios democráticos de convivencia, así como prevenir y resolver conflictos de manera pacífica. Además, se basa en el principio de valorar la función docente como un elemento esencial para la calidad de la educación, reconociendo socialmente al profesorado y apoyando su labor. Según esta ley, las administraciones educativas deben asegurar que los docentes reciban el trato, la consideración y el respeto adecuados a la importancia social de su trabajo.
 Asimismo, establece en su artículo 124 que los centros elaborarán un plan de convivencia que incorporarán a la programación general anual y que recogerá todas las actividades que se programen con el fin de fomentar un buen clima de convivencia dentro del centro escolar, la concreción de los derechos y deberes del alumnado y las medidas correctoras aplicables en caso de su incumplimiento con arreglo a la normativa vigente para la resolución pacífica de conflictos, con especial atención a las actuaciones de prevención de la violencia de género, la igualdad y la no discriminación. Las normas de organización y funcionamiento del centro educativo son de obligado cumplimiento y deben concretar los deberes del alumnado y las medidas aplicables en caso de incumplimiento, tomando en consideración su situación y condiciones personales.
 Entre las actuaciones y medidas para la organización y funcionamiento del centro educativo en materia de convivencia constarán aquellas que regulen el uso de los dispositivos móviles. Promover una educación digital responsable implica restricciones de tiempo, finalidad y lugar de uso, tanto dentro como fuera de los entornos educativos. La Conselleria de Educación, Cultura, Universidades y Empleo publicó una resolución al respecto y, ante su buena acogida por la comunidad educativa y atendiendo a la demanda social, esta conselleria ha considerado dotar de rango normativo superior la regulación de los dispositivos móviles en el ámbito educativo.
@@ -123,14 +139,14 @@ La
 Ley 15/2010, de 3 de diciembre
 , de autoridad del profesorado subraya la importancia de reconocer y valorar la figura del profesorado como pilar fundamental del sistema educativo. Esta ley otorga a los docentes la condición de autoridad pública, lo que implica que sus decisiones y observaciones gozan de presunción de veracidad. Esto otorga el respeto y la dignidad que merecen aquellos que dedican su vida a la formación de las futuras generaciones, fortaleciendo su posición en el ámbito educativo y promoviendo un entorno de convivencia basado en el respeto mutuo y la responsabilidad compartida, esenciales en la comunidad educativa.
 El
-Real decreto legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, en el artículo 4
+[Real decreto legislativo 1/2013](../../../estatal/07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md), de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, en el artículo 4
 se centra en el reconocimiento y la garantía de los derechos de las personas con discapacidad sin discriminación alguna, como un principio fundamental de justicia y equidad. Esto implica un reconocimiento de la dignidad inherente a cada individuo y la necesidad de asegurar su plena inclusión en la sociedad.
 En cuanto a la aplicación de trámites, la
 Ley 6/2024, de 5 de diciembre
 , de simplificación administrativa promueve el uso de tecnologías avanzadas para agilizar los procesos administrativos, estableciendo plazos de resolución más cortos para garantizar respuestas rápidas y eficientes. La aplicación del decreto ha conllevado el desarrollo de un módulo informático en el sistema de Innovación Tecnológica Administrativa de Centros y Alumnado (ITACA) que permite la gestión del expediente disciplinario en cada fase del procedimiento, facilitando la documentación que se deriva del mismo.
 El texto del decreto promulga la igualdad de género y la igualdad de oportunidades sin discriminación alguna como principio transversal en todas las políticas, cultura y acciones implementadas en los centros educativos. Esto implica que se considerarán las necesidades y perspectivas de todas las personas en la convivencia de la comunidad educativa. De esta manera, se promoverá una sociedad más justa e inclusiva, donde se respeten y valoren los derechos y oportunidades de todas las personas por igual.
 Este decreto responde a una necesidad fundamentada con el objetivo de afrontar los retos actuales de la convivencia en el ámbito educativo. La derogación del
-Decreto 195/2022, de 11 de noviembre
+[Decreto 195/2022](./D195_2022_igualdad_convivencia_sistema_educativo_valenciano.md), de 11 de noviembre
 , del Consell, de igualdad y convivencia en el sistema educativo valenciano responde a razones de actualización normativa, simplificación procedimental y mejora pedagógica del sistema educativo.
 IV
 El contenido del decreto está organizado para abordar de forma integral la convivencia en el centro educativo.
@@ -149,9 +165,9 @@ El decreto también da respuesta a la demanda social de regulación del uso de l
 El presente decreto establece un marco normativo integral para fomentar la convivencia en los centros educativos, promoviendo la colaboración entre el ámbito educativo y los servicios y entidades de los ámbitos especializados implicados de la red de recursos del entorno.
 En virtud del principio de proporcionalidad, el decreto de convivencia posibilita a la dirección o titular del centro educativo aplicar medidas educativas provisionales antes de la apertura del expediente disciplinario o en cualquier momento de la tramitación, siendo tenidas en cuenta en la resolución del expediente disciplinario. Además, la dirección o titular del centro educativo podrá ofrecer la tramitación del procedimiento conciliador en la apertura del expediente disciplinario. En este caso, la medida aplicada será más leve que la que se hubiera aplicado en el expediente disciplinario.
 A fin de garantizar el principio de seguridad jurídica, el decreto establece el procedimiento de expediente disciplinario según lo dictado en la
-Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas
+[Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas
 y la
-Ley 40/2015, de 1 octubre, de régimen jurídico del sector público
+[Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md), de 1 octubre, de régimen jurídico del sector público
 . Además, se ha añadido la posibilidad de acogerse a un trámite de urgencia del expediente disciplinario, reduciendo a la mitad los plazos establecidos en el desarrollo del procedimiento.
 En aplicación del principio de eficiencia, el decreto parte de la premisa de que para el bienestar de la comunidad educativa es fundamental un entorno educativo óptimo. Por ello, se considera esencial la presencia de la coordinación de bienestar y protección en el centro educativo, así como la estructura de la orientación educativa, y completar la labor pedagógica del profesorado con otros recursos específicos implicados. El decreto establece una organización y gestión de la convivencia con perspectiva comunitaria e integral para que la comunidad educativa y los ámbitos especializados implicados puedan colaborar en la promoción de la convivencia, así como en la prevención y actuación ante faltas leves y graves.
 En este aspecto, el decreto destaca el papel de los órganos unipersonales de gobierno, órganos colegiados, órganos de coordinación y agentes responsables de la convivencia como herramientas para la participación de la comunidad educativa.
@@ -319,7 +335,7 @@ Cualquier otra coordinación en cuyas competencias y funciones guarden relación
 Artículo 12
 Las unidades especializadas de orientación
 Las unidades especializadas de orientación y sus funciones en relación con la convivencia, el bienestar y la salud mental quedan reguladas en el
-Decreto 72/2021, de 21 de mayo
+[Decreto 72/2021](../06_atencion_diversidad_y_orientacion/D72_2021_organizacion_orientacion_educativa_profesional.md), de 21 de mayo
 , del Consell, de organización de la orientación educativa y profesional en el sistema educativo valenciano.
 Artículo 13
 Inspección educativa
@@ -367,7 +383,7 @@ Ley 26/2018, de 21 de diciembre
 , de derechos y garantías de la infancia y la adolescencia.
 5.
 La dirección o titular del centro, ante una situación de vulnerabilidad en el alumnado menor de edad, lo deberá poner en conocimiento de los Servicios Sociales o entidades de atención socioeducativa para la protección del menor, de acuerdo con lo que establece la
-Orden 5/2021, de 15 de julio
+[Orden 5/2021](./O5_2021_hoja_notificacion_atencion_socioeducativa_infantil_proteccion_alumnado_valencia.md), de 15 de julio
 , de la Vicepresidencia y Conselleria de Igualdad y Políticas Inclusivas y de la Conselleria de Educación, Cultura y Deporte, por la que se aprueba la nueva hoja de notificación para la atención socioeducativa infantil y protección del alumnado menor de edad y se establece la coordinación interadministrativa para la protección integral de la infancia y adolescencia.
 6.
 Se informará de las actuaciones al alumnado y a los padres, las madres o los representantes legales del alumnado, cuando este sea menor de edad.
@@ -381,7 +397,7 @@ Plan de convivencia
 De conformidad con lo dispuesto en los
 artículos 121
 y
-124 Ley orgánica 2/2006, de 3 de mayo, de educación
+124 [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 , según la legislación vigente, los centros educativos elaborarán un plan de convivencia, que se incorporará al proyecto educativo y a la programación general anual, y que recogerá y concretará los principios y valores que orientan la convivencia en el centro, contribuyendo a favorecer el adecuado clima de trabajo y respeto mutuo entre los miembros de la comunidad educativa.
 2.
 El Plan de convivencia contribuirá a favorecer un buen clima de convivencia en el centro educativo y favorecerá medidas de prevención de la violencia y de los conflictos en todas sus manifestaciones entre los miembros de la comunidad educativa.
@@ -390,7 +406,7 @@ En la elaboración, el seguimiento y la evaluación del Plan de convivencia part
 Artículo 19
 Plan de acción tutorial
 El Plan de acción tutorial queda regulado en normativa que concreta la organización y el funcionamiento de los centros públicos que imparten las distintas enseñanzas establecidas en la
-Ley orgánica 2/2006, de 3 de mayo, de educación
+[Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 , según la legislación vigente.
 Artículo 20
 Incumplimiento de las normas de convivencia
@@ -733,7 +749,7 @@ La dirección o titular del centro, en la apertura del expediente disciplinario,
 La dirección o titular del centro educativo debe notificar del nombramiento al docente instructor, al docente secretario y a los interesados.
 3.
 Los docentes nombrados podrán abstenerse de intervenir en este procedimiento, según lo establecido en la
-Ley 40/2015, de 1 de octubre, de régimen jurídico del sector público
+[Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md), de 1 de octubre, de régimen jurídico del sector público
 , y lo comunicarán a la dirección o titular del centro, que deberá resolver lo que proceda.
 d)
 Citación al alumnado y a los padres, las madres o los representantes legales
@@ -818,7 +834,7 @@ El informe solicitado se emitirá en el plazo máximo de diez días lectivos, co
 La dirección o titular del centro resolverá y notificará su resolución por escrito a la persona reclamante.
 9.
 En los centros educativos públicos de titularidad de la Generalitat, las decisiones que adopte la dirección en aplicación de este decreto tendrán la naturaleza de acto administrativo y se ajustarán a lo dispuesto en la
-Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas
+[Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas
 . Contra dichas decisiones podrá interponerse un recurso de reposición ante el mismo órgano que la dictó o recurso contencioso-administrativo conforme a lo dispuesto en la
 Ley 29/1998, de 13 de julio, reguladora de la jurisdicción contencioso-administrativa
 .
@@ -1003,7 +1019,7 @@ c)
 El deber de establecer en la programación de aula de su área o materia y especialmente en la programación de la tutoría, aspectos que favorezcan una convivencia escolar asertiva y una resolución pacífica de los conflictos.
 d)
 El deber de impulsar el uso de las tecnologías de la información y de la comunicación con fines únicamente educativos en el proceso de enseñanza-aprendizaje, cumpliendo y haciendo cumplir para ello lo previsto en la
-Ley orgánica 3/2018, de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales
+[Ley orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales
 .
 e)
 El deber de participar en procesos de formación continua.
@@ -1060,7 +1076,7 @@ Derechos de los padres, las madres o los representantes legales del alumnado
 Los padres, las madres o los representantes legales, en relación con la educación de sus hijos o representados, tienen los derechos y los deberes que reconoce la
 ## disposición final primera de la Ley orgánica 3/2020, de 29 de diciembre
 , de educación, sobre la modificación de la
-Ley orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación
+[Ley orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación
 .
 2.
 La Administración educativa garantizará que los padres, las madres o los representantes legales del alumnado tengan los derechos siguientes:
@@ -1123,7 +1139,7 @@ El deber de colaborar en la custodia de la documentación administrativa relacio
 DISPOSICIONES ADICIONALES
 Primera
 Protección de datos La conselleria competente en materia de educación adoptará las medidas de gestión y organización que sean necesarias para asegurar la confidencialidad, la seguridad, las obligaciones y la integridad de los datos, así como todas aquellas medidas conducentes a hacer efectivas las garantías, las obligaciones y los derechos reconocidos en la
-Ley orgánica 3/2018, de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales
+[Ley orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales
 .
 Segunda
 Protección jurídica del docente
@@ -1153,7 +1169,7 @@ DISPOSICIONES DEROGATORIAS
 Cláusula derogatoria
 1.
 Queda derogada la disposición siguiente:
-Decreto 195/2022, de 11 de noviembre
+[Decreto 195/2022](./D195_2022_igualdad_convivencia_sistema_educativo_valenciano.md), de 11 de noviembre
 , del Consell, de igualdad y convivencia en el sistema educativo valenciano.
 2.
 Se deroga el apartado 10, del
@@ -1184,7 +1200,7 @@ El fomento de la coordinación entre instituciones para abordar la resolución d
 Segunda
 Coordinación de bienestar y protección
 1.
-Se modifica el nombre de la coordinación de Igualdad y Convivencia regulada en el Decreto 253/2019, el Decreto 252/2019 y el Decreto 105/2022, del Consell, y será denominada coordinación de bienestar y protección de acuerdo con el
+Se modifica el nombre de la coordinación de Igualdad y Convivencia regulada en el [Decreto 253/2019](../02_gestion_y_administracion_centros/D253_2019_organizacion_funcionamiento_centros_infantil_primaria.md), el [Decreto 252/2019](../02_gestion_y_administracion_centros/D252_2019_organizacion_funcionamiento_centros_secundaria_bachillerato_fp.md) y el [Decreto 105/2022](../02_gestion_y_administracion_centros/D105_2022_organizacion_funcionamiento_centros_formacion_profesional_valencia.md), del Consell, y será denominada coordinación de bienestar y protección de acuerdo con el
 ## artículo 124.5 de la Ley orgánica 2/2006, de 3 de mayo, de educación
 como consecuencia de las modificaciones establecidas por la
 Ley orgánica 3/2020, de 29 de diciembre
@@ -1196,7 +1212,7 @@ La figura de coordinación de bienestar y protección se establecerá en todos l
 Tercera
 Ámbitos de especialización de las unidades especializadas de orientación
 Se modifica parcialmente el
-artículo 12, punto 2 del Decreto 72/2021, de 21 de mayo
+artículo 12, punto 2 del [Decreto 72/2021](../06_atencion_diversidad_y_orientacion/D72_2021_organizacion_orientacion_educativa_profesional.md), de 21 de mayo
 , del Consell, de organización de la orientación educativa y profesional en el sistema educativo valenciano.
 1.
 Los ámbitos de especialización de convivencia y conducta junto con el ámbito de especialización de igualdad y diversidad se unen y se redefinen en el ámbito de especialización de convivencia, entendiendo que la convivencia es un concepto que engloba todos los aspectos de la conducta del ser humano y la igualdad en todas sus expresiones.
@@ -1205,7 +1221,7 @@ El ámbito de especialización de trastornos del espectro del autismo (TEA) se r
 Cuarta
 Coordinación del ámbito de especialización
 Se modifica al efecto de incorporar el artículo 15 bis, Coordinación del ámbito de especialización, al
-Decreto 72/2021, de 21 de mayo
+[Decreto 72/2021](../06_atencion_diversidad_y_orientacion/D72_2021_organizacion_orientacion_educativa_profesional.md), de 21 de mayo
 , del Consell, de organización de la orientación educativa y profesional en el sistema educativo valenciano que queda redactado de la manera siguiente:
 1.
 Cada ámbito de especialización contará con una persona coordinadora, nombrada por el centro directivo con competencias en personal docente de la conselleria competente en materia de educación, a propuesta del centro directivo con competencias en orientación educativa, entre el profesorado de la especialidad de orientación educativa que forma parte del ámbito correspondiente.
@@ -1226,7 +1242,7 @@ Cualquier otra que la dirección general con competencias en orientación educat
 Quinta
 Tareas del personal de las unidades especializadas de orientación
 Se modifica el
-artículo 32, punto 2 de la Orden 10/2023, de 22 de mayo
+artículo 32, punto 2 de la [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo
 , de la Conselleria de Educación, Cultura y Deporte, por la que se regulan y se concretan determinados aspectos de la organización y el funcionamiento de la orientación educativa y profesional en el sistema educativo valenciano, que queda redactado de la manera siguiente:
 1.
 Las funciones de la dirección se establecen en el
@@ -1238,3 +1254,32 @@ Se autoriza a la persona titular y a los órganos directivos de la conselleria c
 Séptima
 Entrada en vigor
 Este decreto entrará en vigor el 7 de enero de 2026.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Deroga**: [**D195/2022**](./D195_2022_igualdad_convivencia_sistema_educativo_valenciano.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- [**BOE-A-2007-6115**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+- [**BOE-A-2013-12632**](../../../estatal/07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
+- [**BOE-A-2022-11589**](../../../estatal/07_convivencia_bienestar_y_protocolos/L15_2022_integral_igualdad_trato_no_discriminacion.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**LO1_1996 Proteccion Juridica del Menor**](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO5_2000 Responsabilidad Penal de los Menores**](../../../estatal/01_marco_normativo_general_y_organico/LO5_2000_reguladora_responsabilidad_penal_menores.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**D104_2018 Principios Equidad Inclusion Sistema Educativo**](../06_atencion_diversidad_y_orientacion/D104_2018_principios_equidad_inclusion_sistema_educativo.md)
+- [**D252_2019 Organizacion Funcionamiento Secundaria Bachillerato FP**](../02_gestion_y_administracion_centros/D252_2019_organizacion_funcionamiento_centros_secundaria_bachillerato_fp.md)
+- [**D253_2019 Organizacion Funcionamiento Infantil Primaria**](../02_gestion_y_administracion_centros/D253_2019_organizacion_funcionamiento_centros_infantil_primaria.md)
+- [**D72_2021 Organizacion Orientacion Educativa Profesional**](../06_atencion_diversidad_y_orientacion/D72_2021_organizacion_orientacion_educativa_profesional.md)
+- [**D105/2022**](../02_gestion_y_administracion_centros/D105_2022_organizacion_funcionamiento_centros_formacion_profesional_valencia.md)
+- [**D195/2022**](./D195_2022_igualdad_convivencia_sistema_educativo_valenciano.md)
+- [**O10/2023**](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md)
+- [**O5/2021**](./O5_2021_hoja_notificacion_atencion_socioeducativa_infantil_proteccion_alumnado_valencia.md)
+

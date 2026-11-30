@@ -26,8 +26,14 @@ relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-3-2022
+- norma_id: norm-es-2013-12632
+- norma_id: norm-es-l-40-2015
+- norma_id: norm-es-lo-1-1996
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-val-d-104-2018
+- norma_id: norm-val-d-253-2019
+- norma_id: norm-val-d-72-2021
 ---
-
 # Decreto 105/2022, de 5 de agosto, del Consell, de organización y funcionamiento de los centros de Formación Profesional
 
 ## Preámbulo
@@ -51,7 +57,7 @@ y las leyes orgánicas que, de acuerdo con el apartado 1 del artículo 81 de aqu
 ## artículo 149 de la Constitución Española
 , para dictar normativa básica en materia de educación
 La
-Ley orgánica 2/2006, de 3 de mayo, de educación
+[Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 , modificada en algunos aspectos por la
 Ley orgánica 3/2020, de 29 de diciembre
 , incluye el enfoque de los derechos de la infancia entre los principios rectores del sistema en reconocimiento del interés superior de los menores, su derecho a la educación y la obligación que tiene el Estado de asegurar el cumplimiento efectivo de sus derechos. En segundo lugar, adopta el enfoque coeducativo y fomenta el aprendizaje de la igualdad efectiva de mujeres y hombres en todas las etapas, la prevención de la violencia de género y el respecto a la diversidad afectivo-sexual, e introduce en la educación secundaria la orientación educativa y profesional del alumnado con una perspectiva inclusiva y no sexista. En tercer lugar, plantea un enfoque transversal orientado a garantizar el éxito educativo a través de la mejora continua de los centros educativos y la personalización de la atención educativa.
@@ -61,7 +67,7 @@ Convención sobre los derechos de las personas con discapacidad
 La
 ## disposición adicional cuarta de la Ley 3/2020, de 29 de diciembre
 , por la cual se modifica la
-Ley orgánica 2/2006, de 3 de mayo, de educación
+[Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 , referida a la evolución de la escolarización del alumnado con necesidades educativas especiales, establece que las Administraciones educativas velarán para que las decisiones de escolarización garanticen la respuesta más adecuada a las necesidades específicas de cada alumna o alumno y continuarán dando el apoyo necesario a los centros de educación especial para que estos, además de escolarizar a los alumnos y las alumnas que requieran una atención muy especializada, ejerzan la función de centros de referencia y apoyo para los centros ordinarios.
 La
 Ley 11/2003, de 10 de abril
@@ -69,24 +75,24 @@ Ley 11/2003, de 10 de abril
 Por otro lado, la
 Ley 26/2018, de 21 de diciembre
 , de la Generalitat, de derechos y garantías de la infancia y adolescencia, establece en el artículo 3, sobre principios rectores de las políticas públicas con relación a la infancia y la adolescencia, el derecho de todo niño, niña y adolescente al hecho que su interés superior sea valorado y considerado como primordial en todas las acciones y decisiones que los conciernan, sea individualmente o colectivamente, tanto en el ámbito público como privado. De acuerdo con el artículo 17, las administraciones públicas, en el ámbito de sus competencias, tienen que respetar y promover el derecho de toda persona menor de edad a ser oída y escuchada, en los términos previstos en la
-Ley orgánica 1/1996
+[Ley orgánica 1/1996](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
 , y tienen que garantizar que se entienda y que la opinión de esta se tiene en cuenta. A tal fin, el niño, la niña o el adolescente tiene derecho a obtener toda la información que afecte a sus intereses, derechos y su bienestar personal, emocional y social, en un lenguaje que sea adecuado y comprensible y adaptado a sus circunstancias, según el desarrollo evolutivo y madurez y en formatos accesibles. El artículo 52, refiere que la escolarización del alumnado con necesidades específicas de apoyo educativo se tiene que regir por los principios de normalización e inclusión y tiene que asegurar la no-discriminación e igualdad efectiva en el acceso, permanencia y promoción en el sistema educativo, así como la accesibilidad universal y la provisión y continuidad de los apoyos necesarios.
 El
-Real decreto legislativo 1/2013, de 29 de noviembre
+[Real decreto legislativo 1/2013](../../../estatal/07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md), de 29 de noviembre
 , por el cual se aprueba el Texto Refundido de la
 Ley General de derechos de las personas con discapacidad y de su inclusión social
 , explicita que corresponde a las administraciones educativas asegurar un sistema educativo inclusivo en todos los niveles educativos, prestando atención a la diversidad de necesidades educativas del alumnado con discapacidad, mediante la regulación de apoyos y ajustes razonables para la atención de aquellos que precisan una atención especial de aprendizaje o de inclusión.
 La
 Ley 6/2022, de 31 de marzo
 , de modificación del
-Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, aprobado por el Real decreto legislativo 1/2013, de 29 de noviembre
+Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, aprobado por el [Real decreto legislativo 1/2013](../../../estatal/07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md), de 29 de noviembre
 , para establecer y regular la accesibilidad cognitiva y sus condiciones de exigencia y aplicación, tiene por fin garantizar de forma efectiva la accesibilidad cognitiva de todas las personas con dificultades de comprensión y comunicación del entorno físico, el transporte, la información y la comunicación, incluidos los sistemas y las tecnologías de la información y las comunicaciones, y de otros servicios e instalaciones a disposición o de uso público. Establece que la accesibilidad cognitiva se despliega y hace efectiva a través de la lectura fácil, sistemas alternativos y aumentativos de comunicación, pictogramas y otros medios humanos y tecnológicos disponibles para tal fin.
 Asimismo, la Ley 4/2018, de 21 de febrero, de la Generalitat, por la cual se regula y promueve el plurilingüísmo en el sistema educativo valenciano establece, en el artículo 3, que los centros tendrán que garantizar el derecho a una educación plurilingüe e intercultural al alumnado con necesidades educativas especiales y concreta la organización de las enseñanzas de las lenguas para los centros de educación especial en el apartado 4 del artículo 7. En este sentido, la comunidad educativa cuenta con el apoyo de la asesoría técnica docente en materia de educación plurilingüe, tal como se establece en los artículos 12, 20 y 30 de esta ley.
 Como corolario, el
-Decreto 104/2018, de 27 de julio
+[Decreto 104/2018](../06_atencion_diversidad_y_orientacion/D104_2018_principios_equidad_inclusion_sistema_educativo.md), de 27 de julio
 , del Consell, que desarrolla los principios de equidad y de inclusión en el sistema educativo valenciano, tiene por objeto establecer y regular los principios y las actuaciones encaminadas en el desarrollo de un modelo inclusivo en el sistema educativo valenciano para hacer efectivos los principios de equidad e igualdad de oportunidades en el acceso, participación, permanencia y progreso de todo el alumnado, y conseguir que los centros educativos se constituyan en elementos dinamizadores de la transformación social hacia la igualdad y la plena inclusión de todas las personas. En la misma línea que las disposiciones referidas, remarca la excepcionalidad de la escolarización en un centro de educación especial y define, entre otras, las tareas complementarias que tienen que desarrollar como centros de recursos.
 Asimismo, el
-Decreto 72/2021, de 21 de mayo
+[Decreto 72/2021](../06_atencion_diversidad_y_orientacion/D72_2021_organizacion_orientacion_educativa_profesional.md), de 21 de mayo
 , del Consell, de organización de la orientación educativa y profesional en el sistema educativo valenciano establece la constitución de los equipos de orientación educativa en los centros de educación especial e instaura nuevas estructuras de asesoramiento y apoyo a los centros educativos ordinarios, entre las cuales figuran los centros de educación especial como centros de recursos.
 También hay que considerar la
 Ley 23/2018, de 29 de noviembre
@@ -95,23 +101,23 @@ Ley 4/2001, de 19 de junio
 , del voluntariado, que regula su estatuto y establece las vías de participación de la ciudadanía que, de forma solidaria y altruista, quiera colaborar en la prestación de actividades incluidas en este ámbito de actuación.
 II
 El
-Decreto 253/2019, de 29 de noviembre
+[Decreto 253/2019](./D253_2019_organizacion_funcionamiento_centros_infantil_primaria.md), de 29 de noviembre
 , del Consejo, de regulación de la organización y el funcionamiento de los centros públicos que imparten enseñanzas de Educación Infantil o de Educación Primaria determina una nueva composición en los órganos de coordinación docente atendiendo la estructura de las enseñanzas que se ofrecen, así como de la existencia de personal docente y no docente de atención educativa. Además, la disposición transitoria segunda establece que, mientras no se regule de manera específica la organización y el funcionamiento de los centros específicos de educación especial, este reglamento será aplicable supletoriamente en estos centros.
 Si la planificación e intervención conjunta y coordinada de todos los órganos de gobierno, colegiados y unipersonales, y de coordinación docente de los centros educativos resulta imprescindible para favorecer el desarrollo personal y social del alumnado, consolidar el principio de no-discriminación y de inclusión educativa, mejorar la convivencia, favorecer modelos de relación positiva y de intervención conjunta adquieren especial relevancia en el caso de los centros de educación especial.
 III
 La publicación del
-Decreto 104/2018, de 27 de julio
+[Decreto 104/2018](../06_atencion_diversidad_y_orientacion/D104_2018_principios_equidad_inclusion_sistema_educativo.md), de 27 de julio
 , del Consell, por el cual se desarrollan los principios de equidad y de inclusión en el sistema educativo valenciano, marcó la hoja de ruta en el sistema educativo valenciano, representó un reto de transformación de la escuela valenciana y un cambio de mirada total, con la adopción de una perspectiva horizontal, democrática y de derechos. Por primera vez en la historia reciente del autogobierno y del ejercicio de las competencias plenas en educación, se ponía el foco, no tanto en el alumnado, sino en las barreras que presentaba el sistema mismo a la hora de favorecer el acceso, el aprendizaje y la participación de todas y todos. Y no solo esto, venía a garantizar y a asegurar la necesidad irrevocable de facilitar los apoyos necesarios, personales y materiales, para la inclusión de todo el alumnado.
 La adopción de este nuevo paradigma tenía que llevar implícita la reconfiguración y la reorganización del sistema educativo y apostaba por unos centros educativos capaces de ofrecer una respuesta educativa personalizada y adaptada a la diversidad de todo el alumnado. Esta respuesta solo se podía dar asegurando los apoyos necesarios, ofreciendo opciones de escolarización más inclusivas y tejiendo unas redes de apoyo suficientemente fuertes y cohesionadas para atender a cada niño y a cada niña, a cada estudiante.
 Del mismo modo, dentro de esta vía de redefinición y reordenación del sistema educativo, se hacía necesario dar impulso a un nuevo modelo de la orientación educativa en todas las etapas y niveles educativos, en todos los centros educativos que imparten enseñanzas obligatorias y hasta la incorporación del alumnado en la vida social y laboral. En este sentido, la aprobación del
-Decreto 72/2021, de 21 de mayo
+[Decreto 72/2021](../06_atencion_diversidad_y_orientacion/D72_2021_organizacion_orientacion_educativa_profesional.md), de 21 de mayo
 , del Consell, de organización de la orientación educativa y profesional en el sistema educativo valenciano, traducía en realidad la necesidad de asegurar la presencia de profesorado de orientación educativa en todos los centros educativos, desde educación infantil hasta educación secundaria obligatoria, para asesorar y acompañar al profesorado, las familias y los equipos directivos en el proceso de transformación comenzado en el año 2018. Este nuevo modelo de organización supuso una apuesta por un servicio de orientación de proximidad, con la adscripción de estos profesionales a los centros educativos, adoptando nuevas fórmulas organizativas y constituyendo nuevos servicios de asesoramiento y de intervención, más especializados, de atención directa a los centros y al alumnado, a través de la creación de las unidades especializadas de orientación.
 Llegados a este punto, consolidados los centros educativos como centros inclusivos o en vías de transformación para la consecución de la inclusión de todo el alumnado en centros ordinarios y la eclosión de servicios externos y complementarios de apoyo y asesoramiento a los profesionales de la educación, se hacía patente y necesaria la reconversión y transformación de los centros de educación especial dentro del engranaje educativo.
 Así pues, este decreto de organización y funcionamiento de los centros de educación especial plantea un nuevo enfoque al sentido mismo de esta tipología de centros. Se mantienen como centros educativos para la escolarización del alumnado con necesidades de apoyo de alta intensidad y especialización, pero evolucionan y se incardinan en el resto del sistema como piezas clave de apoyo al sistema ordinario y a los profesionales que trabajan en él.
 Para establecer estas premisas sobre las que construir un nuevo modelo de centros de educación especial, habría que hacer algunas reflexiones previas. Así pues, conviene poner en valor su trayectoria en favor de la inclusión del alumnado en los centros ordinarios y la evolución posterior para entender el papel que tienen que jugar en el futuro más inmediato. En este sentido, la
 ## disposición adicional cuarta de la Ley orgánica 3/2020, de 29 de diciembre
 , por la cual se modifica la
-Ley orgánica 2/2006, de 3 de mayo, de educación
+[Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 , establece que el Gobierno, en colaboración con las Administraciones educativas, desarrollará un plan para que, en el plazo de diez años, de acuerdo con el
 ## artículo 24.2.e de la Convención sobre los Derechos de las Personas con Discapacidad
 , aprobada por la Asamblea General de Naciones Unidas el 13 de diciembre de 2006 y ratificada por el Gobierno español el 3 de diciembre de 2007, y en cumplimiento del cuarto Objetivo de Desarrollo Sostenible de la Agenda 2030, los centros ordinarios cuenten con los recursos necesarios para poder atender en las mejores condiciones al alumnado con discapacidad. Las Administraciones educativas continuarán dando el apoyo necesario a los centros de educación especial para que, además de escolarizar a los alumnos y las alumnas que requieren una atención muy especializada, ejerzan la función de centros de referencia y apoyo para los centros ordinarios.
@@ -182,7 +188,7 @@ Escolarización
 Artículo 3
 Criterios para la escolarización en un centro de educación especial
 1.
-Los criterios generales para la escolarización están recogidos en los artículos 20 y 21 del Decreto 104/2018. Teniendo en cuenta esto, la propuesta de escolarización en la modalidad específica en un centro de educación especial se realizará, excepcionalmente, cuando se considere que, después de la valoración sociopsicopedagògica, se den las siguientes circunstancias:
+Los criterios generales para la escolarización están recogidos en los artículos 20 y 21 del [Decreto 104/2018](../06_atencion_diversidad_y_orientacion/D104_2018_principios_equidad_inclusion_sistema_educativo.md). Teniendo en cuenta esto, la propuesta de escolarización en la modalidad específica en un centro de educación especial se realizará, excepcionalmente, cuando se considere que, después de la valoración sociopsicopedagògica, se den las siguientes circunstancias:
 a)
 El alumnado requiere apoyos individualizados de alta intensidad, amplitud y especialización durante la mayor parte de la jornada escolar.
 b)
@@ -756,7 +762,7 @@ Consejo escolar
 El consejo escolar de los centros de educación especial es el órgano colegiado de gobierno a través del cual se garantiza la participación de los diferentes sectores que constituyen la comunidad educativa.
 2.
 El régimen jurídico del consejo escolar será el establecido en la normativa básica reguladora de los órganos colegiados de las distintas administraciones públicas, en este decreto y en su normativa de despliegue, y su funcionamiento, en aquello que no prevea esta normativa, se tiene que regir por las normas relativas a los órganos colegiados de la Administración general del Estado establecidas en el capítulo II, sección 3ª, subsección 2ª, del título preliminar de la
-Ley 40/2015, de 1 de octubre, de régimen jurídico del sector público
+[Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md), de 1 de octubre, de régimen jurídico del sector público
 y en las mismas normas de organización y funcionamiento del centro, siempre que no vayan en contra de las disposiciones mencionadas anteriormente.
 3.
 El proceso electoral para la renovación y constitución del consejo escolar, así como el periodo durante el cual ejercerán su mandato las personas escogidas, se desarrollará de acuerdo con la normativa vigente.
@@ -929,7 +935,7 @@ Las personas electas podrán ser destituidas cuando el número de faltas reitera
 El profesorado que se encuentre disfrutando de permisos o licencias reglamentarios, o en situación de incapacidad temporal, tiene derecho a participar en el consejo escolar y, por lo tanto, tiene derecho a ser convocado a las reuniones que correspondan, aunque su ausencia esté justificada.
 8.
 No podrán abstenerse en las votaciones las personas miembros que, por su calidad de autoridad o de personal al servicio de las administraciones públicas, tengan la condición de miembros natos del consejo escolar, en virtud del cargo que ejerzan, excepto cuando les sea aplicable cualquiera de los motivos de abstención regulados en la
-Ley 40/2015
+[Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
 .
 9.
 Al personal que forma parte del consejo escolar que tenga la condición de empleado público se le podrá exigir la responsabilidad disciplinaria correspondiente como consecuencia del incumplimiento de sus funciones.
@@ -1050,7 +1056,7 @@ Para que la constitución del claustro sea válida, a efectos de la celebración
 Los acuerdos serán aprobados por mayoría. Cada miembro podrá formular su voto particular expresado verbalmente, o mediante el sistema de comunicación alternativo que utilice habitualmente, durante la sesión de claustro. La secretaría recogerá formalmente el voto en el acta de la sesión correspondiente con el sentido de este y los motivos que lo justifican.
 11.
 El profesorado que forma parte del equipo directivo del centro no podrá abstenerse en las votaciones correspondientes a este órgano colegiado, excepto cuando le sea aplicable cualquiera de los motivos de abstención regulados en la
-Ley 40/2015
+[Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
 .
 12.
 La secretaría extenderá un acta de cada sesión del claustro, en la cual especificará necesariamente la fecha y el lugar, el profesorado asistente, el orden del día, los puntos principales de las deliberaciones y los acuerdos adoptados, así como, si procede, cualquier otra circunstancia relevante que se tenga que hacer constar.
@@ -1221,9 +1227,9 @@ La asistencia a las reuniones de los equipos de etapa será obligatoria para tod
 Artículo 45
 Equipo de orientación educativa
 1.
-Los equipos de orientación educativa de los centros de educación especial tienen la composición y la designación que se indica en el artículo 5.3 del Decreto 72/2021 y desarrollan las funciones especificadas en el artículo 6 del mismo decreto.
+Los equipos de orientación educativa de los centros de educación especial tienen la composición y la designación que se indica en el artículo 5.3 del [Decreto 72/2021](../06_atencion_diversidad_y_orientacion/D72_2021_organizacion_orientacion_educativa_profesional.md) y desarrollan las funciones especificadas en el artículo 6 del mismo decreto.
 2.
-De acuerdo con la disposición adicional séptima del Decreto 72/2021, los equipos de orientación educativa de los centros de educación especial de titularidad de la Generalitat tienen que colaborar con los equipos de orientación educativa, los departamentos de orientación educativa y profesional y las agrupaciones de orientación de zona en la valoración sociopsicopedagógica del alumnado que requiere apoyos educativos intensivos, especializados e individualizados y, si procede, en los procesos de escolarización y en las propuestas de los planes de actuación personalizados que se deriven.
+De acuerdo con la disposición adicional séptima del [Decreto 72/2021](../06_atencion_diversidad_y_orientacion/D72_2021_organizacion_orientacion_educativa_profesional.md), los equipos de orientación educativa de los centros de educación especial de titularidad de la Generalitat tienen que colaborar con los equipos de orientación educativa, los departamentos de orientación educativa y profesional y las agrupaciones de orientación de zona en la valoración sociopsicopedagógica del alumnado que requiere apoyos educativos intensivos, especializados e individualizados y, si procede, en los procesos de escolarización y en las propuestas de los planes de actuación personalizados que se deriven.
 3.
 El equipo de orientación educativa estará coordinado por el profesorado de orientación educativa. En los centros que dispongan de más de un puesto de orientación educativa, una de estas o uno de estos profesionales, preferentemente con destino definitivo en el centro, asumirá la función de coordinación.
 4.
@@ -1356,7 +1362,7 @@ La participación de los padres, las madres o representantes legales se realizar
 Ley 26/2018
 , en todas las acciones y decisiones que conciernan al alumnado, como también en las medidas que adopten sus familias, en cualquiera de sus manifestaciones, y las instituciones, públicas o privadas, tiene que prevalecer el interés superior de la niña, el niño o el adolescente.
 4.
-La participación de las asociaciones de madres y padres del alumnado en la organización y funcionamiento de los centros de educación especial se realizará en las condiciones reguladas en los artículos 47, 48 y 49 del Decreto 253/2019.
+La participación de las asociaciones de madres y padres del alumnado en la organización y funcionamiento de los centros de educación especial se realizará en las condiciones reguladas en los artículos 47, 48 y 49 del [Decreto 253/2019](./D253_2019_organizacion_funcionamiento_centros_infantil_primaria.md).
 Artículo 53
 Participación de los agentes externos
 1.
@@ -1394,7 +1400,7 @@ Artículo 56
 Proyecto educativo
 1.
 La
-Ley orgánica 2/2006, de 3 de mayo
+[Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 , determina las características que tiene que cumplir el proyecto educativo del centro. Este proyecto recogerá los valores, los fines y las prioridades de actuación, teniendo en cuenta las características del entorno social, económico y cultural del centro, así como las relaciones con agentes educativos, sociales y culturales del entorno. Tendrá que respetar los principios de no discriminación y de inclusión educativa.
 2.
 Los centros de educación especial concretarán y planificarán el proyecto educativo en función de su contexto educativo y del alumnado que escolarizan.
@@ -1788,7 +1794,7 @@ Centros de educación especial privados concertados
 En los centros de educación privados que tengan subscrito concierto educativo con la conselleria competente en materia de educación será aplicable lo dispuesto en el título II, sobre los centros educativos de educación especial, y en el título IX, sobre la evaluación de los centros de educación especial.
 2.
 Sobre los órganos de gobierno de los centros concertados y la participación, los centros privados concertados se acogerán a aquello establecido en la
-Ley orgánica 8/1985, de 3 de julio, reguladora del derecho a la educación
+[Ley orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del derecho a la educación
 y el
 ## artículo 119 de la Ley orgánica, 2/2006, de 3 de mayo, de educación
 .
@@ -1812,7 +1818,7 @@ Quedan derogadas las disposiciones siguientes:
 Decreto 39/1998, de 31 de marzo
 , del Govern Valencià, de ordenación de la educación para la atención del alumnado con necesidades educativas especiales.
 -
-Artículo 23, «Centros de educación especial», del Decreto 104/2018, de 27 de julio
+Artículo 23, «Centros de educación especial», del [Decreto 104/2018](../06_atencion_diversidad_y_orientacion/D104_2018_principios_equidad_inclusion_sistema_educativo.md), de 27 de julio
 , del Consell, por el cual se desarrollan los principios de equidad y de inclusión en el sistema educativo valenciano.
 -
 ## Disposición adicional quinta de la Orden 9/2022, de 25 de febrero
@@ -1828,3 +1834,19 @@ Las consellerias competentes en materia de educación, atención temprana, diver
 Segunda
 Entrada en vigor
 Este decreto entrará en vigor desde el día siguiente de su publicación en el Diari Oficial de la Generalitat Valenciana.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- [**BOE-A-2013-12632**](../../../estatal/07_convivencia_bienestar_y_protocolos/RDL1_2013_aprueba_texto_refundido_ley_general_derechos.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**LO1_1996 Proteccion Juridica del Menor**](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**D104_2018 Principios Equidad Inclusion Sistema Educativo**](../06_atencion_diversidad_y_orientacion/D104_2018_principios_equidad_inclusion_sistema_educativo.md)
+- [**D253_2019 Organizacion Funcionamiento Infantil Primaria**](./D253_2019_organizacion_funcionamiento_centros_infantil_primaria.md)
+- [**D72_2021 Organizacion Orientacion Educativa Profesional**](../06_atencion_diversidad_y_orientacion/D72_2021_organizacion_orientacion_educativa_profesional.md)
+

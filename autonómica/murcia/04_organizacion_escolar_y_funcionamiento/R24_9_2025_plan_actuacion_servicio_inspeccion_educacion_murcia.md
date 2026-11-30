@@ -14,7 +14,7 @@ fecha_disposicion: '2025-09-24'
 fecha_publicacion: '2025-09-29'
 boletin: BORM
 numero_boletin: '225'
-estado: Vigente
+estado: Derogada
 redaccion: oficial
 fuente_oficial: https://www.borm.es/#/home/anuncio/24-09-2025/5402
 clasificacion:

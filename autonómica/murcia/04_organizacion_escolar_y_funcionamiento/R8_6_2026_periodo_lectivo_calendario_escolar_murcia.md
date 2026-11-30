@@ -24,14 +24,11 @@ tags:
 - calendario escolar
 - curso 2026-2027
 - region de murcia
-relaciones:
-  deroga:
-  - norm-mur-r-30-5-2025
+relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-2-2006
 ---
-
 # Resolución de 8 de junio de 2026 de la Dirección General de Centros Educativos e Infraestructuras por la que se establece el período lectivo del curso escolar 2026-2027
 
 ## Preámbulo
@@ -283,3 +280,4 @@ DÍAS FESTIVOS DE CARÁCTER LOCAL, considerados inhábiles a efectos laborales d
 ### Fundamentos de Derecho
 - [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+

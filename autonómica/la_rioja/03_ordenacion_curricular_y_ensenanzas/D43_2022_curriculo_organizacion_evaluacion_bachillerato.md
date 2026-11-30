@@ -13,7 +13,7 @@ fecha_disposicion: '2022-07-21'
 fecha_publicacion: '2022-07-22'
 boletin: BOR
 numero_boletin: '141'
-estado: Vigente
+estado: Modificada
 redaccion: original
 fuente_oficial: https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=21531705-1-PDF-547622-X
 clasificacion:
@@ -24,7 +24,11 @@ tags:
 - currículo
 - LOMLOE
 - Bachillerato
-relaciones: {}
+relaciones:
+  modificado_por:
+  - norma_id: norm-rio-d-30-2025
+    motivo: Modificado por el Decreto 30/2025, de 1 de julio, sobre organización,
+      evaluación, promoción y titulación en ESO y Bachillerato.
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 ---
@@ -22563,6 +22567,9 @@ Este documento se ha almacenado en el repositorio de documentos electrónicos de
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Modificado por**: [**D30_2025 Modificacion Curriculos ESO y Bachillerato La Rioja**](./D30_2025_modificacion_curriculos_eso_bachillerato.md)
 
 ### Fundamentos de Derecho
 - [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)

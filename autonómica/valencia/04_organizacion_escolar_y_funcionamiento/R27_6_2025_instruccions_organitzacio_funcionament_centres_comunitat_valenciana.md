@@ -33,12 +33,8 @@ relaciones:
   fundamentado_en:
   - norma_id: norm-es-lo-2-2006
   - norma_id: norm-val-l-1-2024
-  derogada_por:
-  - norm-val-r15-7-2026-ip
-  - norm-val-r15-7-2026-sec
 fundamentos_derecho: []
 ---
-
 # Resolució de 27 de juny de 2025, de la Secretaria Autonòmica d'Educació, per la qual es dicten instruccions per a l'organització i el funcionament dels centres docents que imparteixen ensenyaments d'Educació Infantil, Primària, Secundària Obligatòria i Batxillerat per al curs escolar 2025-2026 a la Comunitat Valenciana.
 
 ## Preàmbul
@@ -93,3 +89,4 @@ La present resolució produirà efectes a partir de l'1 de setembre de 2025 per 
 - **Desarrolla**: [**D253_2019 Organizacion Funcionamiento Infantil Primaria**](../02_gestion_y_administracion_centros/D253_2019_organizacion_funcionamiento_centros_infantil_primaria.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**L1_2024 Libertad Educativa**](../01_marco_normativo_general_y_organico/L1_2024_libertad_educativa.md)
+

@@ -23,7 +23,8 @@ tags:
 - órganos colegiados
 - país vasco
 relaciones: {}
-fundamentos_derecho: []
+fundamentos_derecho:
+- norma_id: norm-pva-dl2-2023
 ---
 ## Preámbulo
 
@@ -105,7 +106,7 @@ h) Programación de las actuaciones referidas a la financiación con fondos púb
 
 i) Determinación de las necesidades en materia de recursos humanos y de las actuaciones referentes a la formación y perfeccionamiento de los mismos. Determinación de los recursos que correspondan por unidad escolar.
 
-Se modifica por la disposición adicional 6 del Decreto Legislativo 2/2023, de 21 de septiembre. Ref. BOE-A-2023-23217
+Se modifica por la disposición adicional 6 del [Decreto Legislativo 2/2023](../01_marco_normativo_general_y_organico/DL2_2023_texto_refundido_ley_escuela_publica_vasca.md), de 21 de septiembre. Ref. BOE-A-2023-23217
 
 Se modifica por la disposición adicional 6 de la Ley 1/1993, de 19 de febrero. Ref. BOE-A-2012-2008
 
@@ -131,7 +132,7 @@ c) Los consejos escolares de circunscripción.
 
 d) Los consejos escolares municipales.
 
-Se modifica por la disposición adicional 6 del Decreto Legislativo 2/2023, de 21 de septiembre. Ref. BOE-A-2023-23217
+Se modifica por la disposición adicional 6 del [Decreto Legislativo 2/2023](../01_marco_normativo_general_y_organico/DL2_2023_texto_refundido_ley_escuela_publica_vasca.md), de 21 de septiembre. Ref. BOE-A-2023-23217
 
 Se modifica por la disposición adicional 6 de la Ley 1/1993, de 19 de febrero. Ref. BOE-A-2012-2008
 
@@ -241,7 +242,7 @@ k) Criterios básicos de la política de personal referidos a necesidades en mat
 
 l) Criterios básicos que inspiran las actuaciones en materia de igualdad de oportunidades y las acciones compensatorias y de integración educativa.
 
-Se modifica por la disposición adicional 6 del Decreto Legislativo 2/2023, de 21 de septiembre. Ref. BOE-A-2023-23217
+Se modifica por la disposición adicional 6 del [Decreto Legislativo 2/2023](../01_marco_normativo_general_y_organico/DL2_2023_texto_refundido_ley_escuela_publica_vasca.md), de 21 de septiembre. Ref. BOE-A-2023-23217
 
 Se modifica por la disposición adicional 6 de la Ley 1/1993, de 19 de febrero. Ref. BOE-A-2012-2008
 
@@ -277,7 +278,7 @@ El Pleno del Consejo Escolar de Euskadi se reunirá con carácter preceptivo una
 
 Los consejos escolares de circunscripción deberán ser consultados preceptivamente sobre las materias que especifica el artículo 4 de esta ley, en lo que se refiere a las decisiones que se adopten sobre ellas en el ámbito de la circunscripción.
 
-Se modifica por la disposición adicional 6 del Decreto Legislativo 2/2023, de 21 de septiembre. Ref. BOE-A-2023-23217
+Se modifica por la disposición adicional 6 del [Decreto Legislativo 2/2023](../01_marco_normativo_general_y_organico/DL2_2023_texto_refundido_ley_escuela_publica_vasca.md), de 21 de septiembre. Ref. BOE-A-2023-23217
 
 Se modifica por la disposición adicional 6 de la Ley 1/1993, de 19 de febrero. Ref. BOE-A-2012-2008
 
@@ -438,3 +439,11 @@ Una vez expirado el plazo que establezca mediante Ley el Parlamento Vasco para l
 ### Disposición final.
 
 Se autoriza al Gobierno para que dicte las disposiciones precisas para el desarrollo y aplicación de la presente Ley.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**DL2/2023**](../01_marco_normativo_general_y_organico/DL2_2023_texto_refundido_ley_escuela_publica_vasca.md)
+

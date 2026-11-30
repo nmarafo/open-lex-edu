@@ -25,14 +25,13 @@ tags:
 - admision_alumnado
 - escolarizacion
 - pais_vasco
-relaciones:
-  desarrolla:
-  - norm-pva-d-1-2018
+relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
-- norma_id: norm-pva-d-1-2018
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-pva-d1-2018
 ---
-
 # Orden de 21 de diciembre de 2022, del Consejero de Educación, por la que se establecen el calendario común de presentación de solicitudes y plazos de admisión, y se aprueban las Instrucciones para la admisión de alumnos y alumnas en los centros públicos y privados concertados de Educación Infantil, Educación Primaria y Educación Secundaria Obligatoria en la Comunidad Autónoma del País Vasco
 
 ## Preámbulo
@@ -57,7 +56,7 @@ Decreto 132/2022, de 2 de noviembre
 Por otro lado, el
 Decreto 132/2022, de 2 de noviembre
 , de modificación del
-Decreto 1/2018
+[Decreto 1/2018](./D1_2018_admision_escolarizacion_alumnado_centros_docentes.md)
 , introduce algunas variaciones en el proceso de admisión del alumnado, siendo una de las más importantes la consideración como alumnado con Necesidades Específicas de Apoyo Educativo a aquel que, entre otros aspectos, desconoce la lengua de aprendizaje, se encuentra en situación de vulnerabilidad socioeducativa o se incorpora tardíamente al sistema educativo. En este sentido, el mencionado decreto, de acuerdo a la normativa básica en vigor, establece que la obligatoriedad de establecer una reserva de plazas para este tipo de alumnado se debe hacer efectiva teniendo en cuenta la proporción de alumnado con Necesidades Específicas de apoyo Educativo que tiene cada centro, con el fin de no aumentar la proporción de este tipo de alumnado en el centro.
 En el mismo sentido, el
 Decreto 132/2022
@@ -76,7 +75,7 @@ en Educación Primaria y
 –
 en Educación Secundaria Obligatoria.
 Así mismo, será aplicable a los centros privados autorizados que solo impartan primer ciclo de Educación Infantil y que admitan a su alumnado ateniéndose a lo dispuesto en la Disposición Adicional Primera del
-Decreto 1/2018, de 9 de enero
+[Decreto 1/2018](./D1_2018_admision_escolarizacion_alumnado_centros_docentes.md), de 9 de enero
 .
 ## Artículo 2.–
 Solicitantes
@@ -89,7 +88,7 @@ La continuidad de los estudios en los diferentes niveles y etapas en el mismo ce
 Admisión de alumnado en sus centros adscritos
 1.–
 No es necesario que el alumnado de 6.º curso de Educación Primaria perteneciente a centros públicos de Educación Infantil y Primaria presente solicitud de admisión en 1.º de Educación Secundaria Obligatoria en el Instituto de Educación Secundaria que le corresponda por adscripción, siempre que el centro adscrito sea único y el modelo lingüístico sea el mismo. Ello, sin embargo, no impide que se pueda presentar libremente solicitud de admisión a otro centro o modelo diferente. En este caso, dicho alumnado renunciará a esa garantía de acceso directo al centro y modelo correspondiente por adscripción y se someterá a los criterios generales de admisión regulados en el
-Decreto 1/2018
+[Decreto 1/2018](./D1_2018_admision_escolarizacion_alumnado_centros_docentes.md)
 y en la presente Orden.
 2.–
 En el Anexo I a la presente Orden se relacionan los centros públicos de Educación Infantil y Primaria que para un mismo modelo lingüístico cuentan con más de un centro adscrito para cursar la Educación Secundaria Obligatoria. Al alumnado de dichos centros y modelos, al contar con más de una opción, no se le puede asignar automáticamente la continuidad en un único centro adscrito, por lo que deberá presentar solicitud de admisión en el paso de 6.º de Educación Primaria a 1.º de Educación Secundaria Obligatoria.
@@ -139,7 +138,7 @@ www.euskadi.eus/clausulas-informativas/web01-sedepd/es/transparencia/045500-capa
 Normativa:
 Reglamento General de Protección de Datos
 (eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:32016R0679&from=ES)
-Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
+[Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
 (
 www.boe.es/buscar/doc.php?id=BOE-A-2018-16673
 )
@@ -306,13 +305,13 @@ INSTRUCCIONES SOBRE PROCEDIMIENTO DE ADMISIÓN DEL ALUMNADO PARA EL CURSO 2023-2
 Primera.–
 Normativa de aplicación.
 La admisión del alumnado en el tercer curso del primer ciclo y cursos posteriores de Educación Infantil y en las etapas de Educación Primaria y Secundaria Obligatoria, en centros públicos dependientes del Departamento de Educación y en centros privados concertados, para el curso 2023-2024, se realizará de conformidad con lo dispuesto en el Capítulo III del Título II de la
-Ley Orgánica 2/2006, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de Educación
 , en la redacción dada por la
 Ley Orgánica 3/2020, de 29 de diciembre
 , por la que se modifica la Ley anterior, y en el
-Decreto 1/2018, de 9 de enero
+[Decreto 1/2018](./D1_2018_admision_escolarizacion_alumnado_centros_docentes.md), de 9 de enero
 , así como en la Orden del Consejero de Educación, por la que se establece el calendario común de presentación de solicitudes y plazos de admisión, y se aprueban las presentes Instrucciones para la admisión del alumnado en el curso académico 2023-2024. Igualmente, será de aplicación a las aulas de 2 años de los centros privados autorizados que solo impartan primer ciclo de Educación Infantil y que admitan a su alumnado ateniéndose a lo dispuesto en la Disposición Adicional Primera del
-Decreto 1/2018, de 9 enero
+[Decreto 1/2018](./D1_2018_admision_escolarizacion_alumnado_centros_docentes.md), de 9 enero
 .
 Segunda.–
 Comisiones de Garantías de Admisión.
@@ -376,7 +375,7 @@ Quinta.–
 Reserva de plazas.
 1.–
 Con objeto de conseguir una distribución proporcional o equilibrada de alumnado con necesidades específicas de apoyo educativo en los términos establecidos en artículo 20 del
-Decreto 1/2018, de 9 de enero
+[Decreto 1/2018](./D1_2018_admision_escolarizacion_alumnado_centros_docentes.md), de 9 de enero
 , el Departamento de Educación determinará el número de plazas que los centros públicos dependientes del Departamento de Educación y los centros privados concertados tienen la obligación de reservar en cada curso para la escolarización de este alumnado.
 La reserva de plazas de los centros pertenecientes a cada área de influencia se determinará en función del Índice de Vulnerabilidad de dicha área de influencia.
 En el caso de centros cuyo alumnado de Educación Infantil y Primaria a fecha de inicio de presentación de solicitudes proceda en más de un 80 % de fuera de su área de influencia, se aplicará proporcionalmente el índice de vulnerabilidad correspondiente a las áreas de influencia de donde proviene el alumnado del centro.
@@ -384,7 +383,7 @@ Cuando la diferencia entre el Índice de Vulnerabilidad del área y el del centr
 El Índice de Vulnerabilidad, que elaborará y publicará en su página web el Instituto Vasco de Evaluación e Investigación Educativa, se calculará a partir del alumnado con vulnerabilidad socioeconómica muy alta y del alumnado NEE, teniendo en cuenta el alumnado que participa en el proceso de admisión.
 2.–
 A fin de determinar el alumnado con necesidades específicas de apoyo educativo, se solicitará a las personas la cumplimentación de un cuestionario destinado a evaluar su solicitud respecto a los aspectos relativos a las necesidades específicas de apoyo educativo, tal y como se describen en el artículo 20 del
-Decreto 1/2018
+[Decreto 1/2018](./D1_2018_admision_escolarizacion_alumnado_centros_docentes.md)
 , modificado por el
 Decreto 132/2022, de 2 de noviembre
 .
@@ -396,7 +395,7 @@ Sexta.–
 Prioridad para la admisión en los centros adscritos.
 1.–
 Los alumnas y alumnos de los centros privados autorizados que solo impartan primer ciclo de Educación Infantil y admitan a su alumnado ateniéndose a lo dispuesto en el
-Decreto 1/2018, de 9 de enero
+[Decreto 1/2018](./D1_2018_admision_escolarizacion_alumnado_centros_docentes.md), de 9 de enero
 , tendrán prioridad para acceder al centro o centros de segundo ciclo de Educación Infantil a los que esté adscrito su centro, quedando garantizada su admisión en el mismo en caso de existir plazas suficientes.
 2.–
 Los alumnos y alumnas de los centros de Educación Infantil tendrán prioridad para acceder al centro o centros de Educación Primaria a los que esté adscrito su centro, quedando garantizada su admisión en el mismo en caso de existir plazas suficientes.
@@ -459,7 +458,7 @@ Las personas solicitantes tendrán hasta el 24 de febrero, inclusive, para solic
 Para efectuar la correspondiente corrección será condición inexcusable la presentación del impreso original firmado y sellado referido anteriormente. Una vez efectuadas las correcciones pertinentes, se le entregará un nuevo impreso firmado y sellado, se destruirá el antiguo y, finalmente, el centro procederá a la validación de los nuevos datos.
 3.–
 Si la solicitud no viniera cumplimentada en todos sus términos, o no fuera acompañada de la documentación obligatoria exigida, se requerirá a la persona solicitante para que, en un plazo de diez días, subsane la falta o acompañe los documentos preceptivos, con indicación de que, si así no lo hiciera, se le tendrá por desistida de su petición, de conformidad con lo dispuesto en la
-Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas
+[Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas
 .
 4.–
 Una vez que la solicitud esté grabada en el sistema informático, podrá simultanearse el seguimiento de su tramitación; pudiéndose realizar tanto de forma presencial como on-line.
@@ -519,7 +518,7 @@ El alumnado con necesidades educativas especiales, cuya matriculación y escolar
 , deberá poner esta circunstancia en conocimiento del centro al efectuar la solicitud a efectos de la correspondiente reserva de plazas y de los apoyos que pudieran precisar.
 10.–
 El artículo 25 del
-Decreto 1/2018, de 9 de enero
+[Decreto 1/2018](./D1_2018_admision_escolarizacion_alumnado_centros_docentes.md), de 9 de enero
 , por el que se regula la admisión de alumnado en los centros públicos y privados concertados de la Comunidad Autónoma del País Vasco, establece, como último criterio para deshacer los empates que se produzcan en la baremación, la realización de un procedimiento aleatorio de acuerdo con lo que establezca a tal efecto el Departamento competente en materia de educación.
 Con el objeto de dar cumplimiento a esta disposición, en el momento de validar los datos de la solicitud, la aplicación informática asignará a la misma, de modo totalmente aleatorio, un número de orden, que será un número entero comprendido entre 1 y 999999. Dicho número será utilizado para deshacer los empates existentes una vez agotados todos los demás criterios. En este caso, la aplicación informática ordenará las solicitudes, de menor a mayor, dando preferencia al número menor.
 A fin de no obstaculizar el agrupamiento familiar en un mismo centro, en el caso de que dos hermanos o hermanas convivientes concurran a un mismo nivel educativo y cuenten con idéntica puntuación de baremo, el hermano o hermana que haya obtenido un peor resultado en el procedimiento aleatorio será colocado en la lista en el puesto inmediatamente siguiente al que corresponda al hermano o hermana con mejor resultado en dicho procedimiento.
@@ -534,7 +533,7 @@ Décima.–
 Baremación.
 El centro no tendrá la obligación de baremar las solicitudes, tanto para las plazas reservadas para el alumnado de necesidades específicas de apoyo educativo como para el resto de plazas, si, independientemente de su orden de preferencia, el número de peticiones recibidas para un determinado nivel y modelo lingüístico es igual o menor que el número de plazas disponibles en cada uno de los casos.
 Por el contrario, si el número de peticiones recibidas para un determinado nivel y modelo, independientemente de su orden de preferencia, es mayor que el número de plazas disponibles, el Consejo Escolar de los centros públicos o el o la titular de los centros concertados, bajo la supervisión del Consejo Escolar del centro, deberá proceder a la baremación de las peticiones que reciba, de acuerdo con el baremo y normas de aplicación del mismo que figuran en el
-Decreto 1/2018, de 9 de enero
+[Decreto 1/2018](./D1_2018_admision_escolarizacion_alumnado_centros_docentes.md), de 9 de enero
 , y en estas Instrucciones.
 El centro pedido en primer lugar deberá baremar todos los apartados. Por su parte, el resto de los centros consignados en la solicitud baremarán los apartados a), d), i) y h) del Anexo V de esta Orden.
 Decimoprimera.–
@@ -584,7 +583,7 @@ Decimotercera.–
 Normas de aplicación del apartado del baremo relativo a las rentas anuales de la unidad familiar e incidencia del número de hijos e hijas.
 1.–
 Los ingresos computables para tener derecho a la puntuación señalada en el Anexo del
-Decreto 1/2018, de 9 de enero
+[Decreto 1/2018](./D1_2018_admision_escolarizacion_alumnado_centros_docentes.md), de 9 de enero
 , serán los correspondientes a la suma de la base imponible general y la base imponible del ahorro del ejercicio fiscal del año 2021 de todos los miembros que componen la unidad familiar. Para obtener la puntuación correspondiente a este apartado del baremo, dicha base imponible no deberá superar la cantidad de 13.370,00 euros, correspondiente al Salario Mínimo Interprofesional del año 2021. En consecuencia, las personas solicitantes que deseen obtener esta puntuación deberán autorizar a la Administración Educativa la verificación de tal hecho en la Hacienda Foral correspondiente.
 2.–
 En el caso de solicitantes que no residan en la Comunidad Autónoma del País Vasco, para tener derecho a la puntuación por ingresos de la unidad familiar, deberán presentar copia de las declaraciones individuales de la renta de todos los y las miembros de la unidad familiar del año 2021 o, en su caso, de la declaración conjunta. En los casos en que, de acuerdo con la normativa fiscal, alguno de los miembros de la unidad familiar no hubiera realizado la declaración de la renta de dicho año, se deberá aportar justificante de la Hacienda correspondiente de no haberla realizado.
@@ -752,7 +751,7 @@ a)
 a los alumnos y alumnas cuyas solicitudes, por ser duplicadas, hayan sido invalidadas.
 b)
 a las alumnas y alumnos no admitidos en los niveles para los que el artículo 2 del
-Decreto 1/2018
+[Decreto 1/2018](./D1_2018_admision_escolarizacion_alumnado_centros_docentes.md)
 establece garantía de escolarización (tercer curso del primer ciclo de Educación Infantil, segundo ciclo de Educación Infantil, Educación Primaria y Educación Secundaria Obligatoria) y que se encuentren en situación de desescolarización o sin garantía de continuidad en su actual centro para el curso 2023-2024.
 6.–
 En los centros donde no queden plazas disponibles para un determinado nivel y modelo lingüístico permanecerán en lista de espera los alumnos y alumnas que no hubieran obtenido plaza en ninguna de sus peticiones o la hubieran obtenido en una petición de menor preferencia. Así, las personas que no obtengan plaza permanecerán en lista de espera en todas sus peticiones y quienes obtengan plaza permanecerán en lista de espera de los centros y modelos que figuran en las peticiones preferentes a la concedida. La vigencia de la lista de espera expirará en la fecha establecida en el artículo 3 de la presente Orden.
@@ -1144,3 +1143,14 @@ Por tener la alumno o alumno, madre o tutora legal la condición de víctima de 
 Condición de víctima del terrorismo.
 –
 Por tener el alumno o alumna, padre, madre o tutora o tutor legal la condición de víctima del terrorismo: 1 punto.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**D 1/2018**](./D1_2018_admision_escolarizacion_alumnado_centros_docentes.md)
+

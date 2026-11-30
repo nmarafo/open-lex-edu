@@ -28,7 +28,6 @@ fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-8-2021
 ---
-
 # Orden EDC/69/2022, de 24 de octubre, por la que se dictan medidas para la promoción de la convivencia positiva en los centros educativos de la Comunidad Autónoma de La Rioja
 
 ## Preámbulo
@@ -58,7 +57,7 @@ El
 Decreto 31/2022, de 1 de junio
 , por el que se regula la convivencia en los centros educativos sostenidos con fondos públicos en la Comunidad Autónoma de La Rioja estableció el marco general para el desarrollo de la convivencia positiva, recogiendo lo preceptuado en las distintas leyes que regulan el sistema educativo en nuestro país.
 El Decreto recogió la necesidad de trabajar la convivencia como un aprendizaje necesario y obligatorio a lo largo de las etapas educativas reguladas en la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 (LOE), tras su modificación por la
 LOMLOE
 . Así, aprender a convivir es un elemento imprescindible del derecho a la educación.
@@ -73,7 +72,7 @@ La Orden da respuesta a la preocupación existente en los centros, especialmente
 Se regulan, igualmente, dos sistemas claves para la reconstrucción de las relaciones interpersonales y el refuerzo del grupo: la mediación y las prácticas restaurativas. El sistema de mediación pone el diálogo en el centro del proceso de gestión pacífica de los conflictos, de manera que, con la ayuda de otras personas, los protagonistas del conflicto puedan llegar a acuerdos positivos que respondan a las necesidades de ambas partes.
 Por su parte, las prácticas restaurativas suponen un cambio importante en la gestión de los grupos, ya que implican pasar de un modelo basado en el control del alumnado a otro modelo basado en la gestión de las relaciones y en la responsabilidad activa del alumnado, trabajando no 'contra' ni 'para' ni 'sin', sino fundamentalmente 'con' el alumno o alumna concreto y con todo el grupo. Se explican los fundamentos de este modelo restaurativo, se exponen las distintas prácticas restaurativas posibles y se establece el procedimiento para la incorporación de este tipo de prácticas en la vida diaria de las clases y del propio centro.
 Una de las novedades más importantes del Decreto es la creación de la figura del coordinador o coordinadora de convivencia, bienestar y protección del alumnado en todos los centros de enseñanza. Recogiendo lo establecido con carácter general en la
-Ley Orgánica 8/2021, de 4 de junio
+[Ley Orgánica 8/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md), de 4 de junio
 , de protección integral a la infancia y a la adolescencia frente a la violencia, lo completa y concreta en relación con los centros educativos. Se establece el perfil y las competencias que debe tener esta figura, se señalan las condiciones para acceder a este puesto y se especifica la dedicación horaria que deberá tener esta figura para el cumplimiento de las funciones que le han sido encomendadas.
 Se señalan, y sugieren igualmente, aquellas estructuras que deben servir de apoyo organizativo al trabajo de la convivencia, haciendo especial hincapié en el seguimiento continuo de la evolución de la convivencia en el centro, contando con la participación de todos los miembros que componen la comunidad educativa. Al igual que en los apartados anteriores, se recoge la importancia de la participación y de la inclusión de todas las personas y colectivos para conseguir una buena convivencia en el centro educativo.
 En su virtud, previos los trámites preceptivos y de acuerdo a las competencias atribuidas en el
@@ -1097,3 +1096,12 @@ Orden 26/2009, de 8 de septiembre
 Quedarán derogadas aquellas disposiciones reglamentarias, de igual o inferior nivel, que se opongan a lo establecido en la presente Orden.
 ## Disposición final única
 La presente Orden entrará en vigor el día siguiente a su publicación en el Boletín Oficial de La Rioja.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+

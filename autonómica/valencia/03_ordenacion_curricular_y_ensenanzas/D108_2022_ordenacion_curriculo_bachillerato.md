@@ -12,7 +12,7 @@ fecha_disposicion: '2022-08-05'
 fecha_publicacion: '2022-08-11'
 boletin: DOGV
 numero_boletin: '9403'
-estado: Vigente
+estado: Modificada
 redaccion: original
 fuente_oficial: https://noticias.juridicas.com/base_datos/CCAA/736082-d-108-2022-de-5-ago-ca-valencian-ordenacion-y-el-curriculo-de-bachillerato.html
 clasificacion:
@@ -23,7 +23,10 @@ tags:
 - currículo
 - LOMLOE
 - Bachillerato
-relaciones: {}
+relaciones:
+  modificado_por:
+  - norma_id: norm-val-d-103-2026
+    motivo: Modificado por el Decreto 103/2026, de 26 de junio, del Consell.
 fundamentos_derecho:
 - norma_id: norm-es-2021-18812
 - norma_id: norm-es-2024-11613
@@ -34,7 +37,6 @@ fundamentos_derecho:
 - norma_id: norm-es-lo-8-2021
 - norma_id: norm-es-rd-243-2022
 ---
-
 # Decreto 108/2022, de 5 de agosto, del Consell, por el que se establece la ordenación y el currículo de Bachillerato
 
 ## Preámbulo
@@ -90,7 +92,7 @@ y las leyes orgánicas que, conforme al apartado 1 del artículo 81 de aquella, 
 La
 Ley orgánica 3/2020, de 29 de diciembre
 , por la que se modifica la
-Ley orgánica 2/2006, de 3 de mayo, de educación
+[Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 , introduce en la redacción anterior de la norma cambios importantes, muchos de estos derivados, tal como indica la misma ley en su exposición de motivos, de la conveniencia de revisar las medidas previstas en el texto original con el fin de adaptar el sistema educativo a los retos y los desafíos del siglo XXI de acuerdo con los objetivos fijados por la Unión Europea y la UNESCO para la década 2020-2030.
 Esta ley define el currículo en el artículo 6, apartado 1, como «el conjunto de objetivos, competencias, contenidos, métodos pedagógicos y criterios de evaluación de cada una de las enseñanzas reguladas en la presente ley». Y en el apartado 2 de este artículo se especifica cuál es el objetivo: «El currículo irá orientado a facilitar el desarrollo educativo de los alumnos y las alumnas, garantizando su formación integral, contribuyendo al pleno desarrollo de su personalidad y preparándolos para el ejercicio pleno de los derechos humanos, de una ciudadanía activa y democrática en la sociedad actual. En ningún caso podrá suponer una barrera que genere abandono escolar o impida el acceso y disfrute del derecho a la educación».
 En el artículo 32, señala, entre otros aspectos, que «el Bachillerato tiene como finalidad proporcionar formación, madurez intelectual y humana, conocimientos, habilidades y actitudes que permitan desarrollar funciones sociales e incorporarse a la vida activa con responsabilidad y competencia. Así mismo, esta etapa tendrá que permitir la adquisición y el logro de las competencias indispensables para el futuro formativo y profesional y capacitar para el acceso a la educación superior».
@@ -101,10 +103,10 @@ Por otro lado, en el capítulo III del título preliminar, que regula el curríc
 Finalmente, el artículo 6 bis, respecto al reparto de competencias, en el apartado c, reconoce que corresponde al Gobierno la fijación de las enseñanzas mínimas de cada una de las enseñanzas reguladas en la misma ley.
 Así pues, las administraciones educativas, de acuerdo con el artículo 6.5, «serán las responsables de establecer el currículo correspondiente para su ámbito territorial, del que formarán parte los aspectos básicos mencionados anteriormente. Finalmente, corresponderá a los propios centros desarrollar y completar, si es el caso, el currículo de las diferentes etapas y ciclos en el uso de su autonomía, y tal y como se recoge en la propia ley, en el capítulo II del título V».
 En consecuencia, se ha publicado el
-Real decreto 243/2022, de 5 de abril
+[Real decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril
 , por el que se establecen la ordenación y las enseñanzas mínimas del Bachillerato, que define, entre otros aspectos, los objetivos, fines y principios generales y pedagógicos del conjunto de la etapa.
 Este
-Real decreto 243/2022
+[Real decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
 recoge en el preámbulo que la nueva redacción de la ley establece, para la ordenación del bachillerato, cuatro modalidades: Artes, Ciencias y Tecnología, General, y Humanidades y Ciencias Sociales, y define, así mismo, las materias comunes para todas estas. Además de esto, se encomienda al Gobierno determinar, previa consulta a las comunidades autónomas, la estructura de las modalidades, las materias específicas de cada modalidad y el número de estas materias que tienen que cursar los alumnos y las alumnas. Finalmente, se prevé también la oferta de materias optativas, cuya ordenación corresponderá a las administraciones educativas.
 También indica este preámbulo que la ley considera que la evaluación en esta etapa será continua y diferenciada según las diferentes materias, por lo que se encomienda al profesorado de cada una de ellas decidir, al final del curso, si el alumno o la alumna ha conseguido el adecuado grado de adquisición de las competencias correspondientes. Para promocionar de primero a segundo curso se requerirá haber superado todas las materias del curso o tener una evaluación negativa en dos materias como máximo. Para obtener el título será necesaria la evaluación positiva en todas las materias de los dos cursos de bachillerato. Sin embargo, en el nuevo texto se contempla la posibilidad que, excepcionalmente, el equipo educativo pueda decidir la titulación de un alumno o de una alumna que haya superado todas las materias excepto una, siempre que se den las condiciones descritas en este real decreto.
 Los fines y principios que se establecen para la etapa se concretan en los descriptores operativos del grado de adquisición de las competencias clave previsto al finalizar la etapa, que se definen como continuación del perfil de salida del alumnado al final de la enseñanza básica. Por otro lado, para cada una de las materias se fijan las competencias específicas previstas para la etapa, así como los criterios de evaluación y los contenidos enunciados en forma de saberes básicos para cada curso.
@@ -115,14 +117,14 @@ Finalmente, se establece para las diferentes materias el horario escolar que cor
 El mencionado real decreto ha derogado el anterior
 Real decreto 1105/2014, de 26 de diciembre
 , por el que se establece el currículo básico del Bachillerato. También ha derogado el
-Real decreto 984/2021, de 16 de noviembre
+[Real decreto 984/2021](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md), de 16 de noviembre
 , por el que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional, aunque mantiene su aplicación en la disposición transitoria segunda para el curso escolar 2022-2023 en el segundo curso de bachillerato.
 Además, la
 ## disposición final segunda del Real decreto 243/2022
 establece su carácter básico, a excepción del anexo III sobre las situaciones de aprendizaje, que carece del carácter de normativa básica.
 La disposición final cuarta determina que lo dispuesto en este real decreto se implantará para el primer curso en el curso escolar 2022-2023, y para el segundo curso, en el curso escolar 2023-2024.
 Es procedente ahora determinar el currículo correspondiente al ámbito autonómico relativo a la etapa de bachillerato, para dar respuesta a los retos y a las circunstancias actuales del sistema educativo, y completar, así, el marco legal establecido por el
-Real decreto 243/2022
+[Real decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
 , y reflejar todos los aspectos básicos de este real decreto.
 La
 Ley 4/1983, de 23 de noviembre
@@ -131,7 +133,7 @@ Por otra parte, uno de los ejes que articula el sistema educativo valenciano, me
 La Ley 4/2018, de 21 de febrero, de la Generalitat, por la que se regula y promueve el plurilingüismo en el sistema educativo valenciano, tiene por objeto regular la enseñanza y el uso vehicular de las lenguas curriculares, asegurar el dominio de las competencias plurilingües e interculturales del alumnado valenciano y promover la presencia en el itinerario educativo de las lenguas no curriculares existentes en los centros educativos.
 Además, establece un programa plurilingüe único para todo el alumnado y para todo el territorio valenciano, que tiene como objetivos garantizar al alumnado el logro de una competencia plurilingüe, así como la igualdad de oportunidades del alumnado valenciano y su integración en el sistema educativo y en la sociedad valenciana, y garantizar la normalización del uso social e institucional del valenciano dentro del sistema educativo.
 Este decreto recoge los avances y las principales actuaciones aprobadas recientemente por la siguiente normativa: la
-Ley orgánica 8/2021, de 4 de junio
+[Ley orgánica 8/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md), de 4 de junio
 , de protección integral a la infancia y la adolescencia ante la violencia, y la
 Ley 26/2018, de 21 de diciembre
 , de la Generalitat, de derechos y garantías de la infancia y adolescencia.
@@ -152,11 +154,11 @@ Este decreto se adecua a los principios de buena regulación previstos en el
 ## artículo 129 de la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas
 .
 En cuanto a los principios de necesidad y eficacia, se trata de una norma necesaria para la regulación de las enseñanzas de bachillerato de manera detallada y se adecua al objetivo de desarrollar la normativa básica de acuerdo con la nueva redacción de la
-Ley orgánica 2/2006, de 3 de mayo
+[Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 , después de las modificaciones introducidas por la
 Ley orgánica 3/2020, de 29 de diciembre
 , y el
-Real decreto 243/2022, de 5 de abril
+[Real decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril
 , por el que se establecen la ordenación y las enseñanzas mínimas de Bachillerato.
 Todo lo anterior aconseja que la norma autonómica de desarrollo no sea una revisión parcial de los vigentes decretos que regulan los contenidos educativos de bachillerato, sino que se trate de la aprobación de un nuevo decreto que derogue y sustituya al anterior.
 Así pues, este decreto contiene la regulación imprescindible para atender a las necesidades del alumnado, puesto que define los objetivos, los fines, los principios generales y pedagógicos del conjunto de la etapa y las competencias clave que se tienen que desarrollar desde el inicio de la etapa.
@@ -190,13 +192,13 @@ Artículo 1
 Objeto y ámbito de aplicación
 1.
 Este decreto tiene por objeto establecer el currículo del bachillerato, así como desarrollar los aspectos de la ordenación general de esta enseñanza establecidos en el capítulo IV del título I de la
-Ley orgánica 2/2006, de 3 de mayo, de educación
+[Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 , y en el
-Real decreto 243/2022, de 5 de abril
+[Real decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril
 , por el que se establecen la ordenación y las enseñanzas mínimas del Bachillerato.
 2.
 Este decreto es aplicable en los centros educativos públicos y privados de la Comunitat Valenciana autorizados para impartir las enseñanzas de bachillerato reguladas en la
-Ley orgánica 2/2006, de 3 de mayo
+[Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 .
 Artículo 2
 Definiciones
@@ -590,7 +592,7 @@ Artículo 19
 Enseñanza de lenguas
 1.
 El uso y la proporción de las lenguas oficiales y de la lengua extranjera como lenguas vehiculares en la enseñanza en los centros docentes no universitarios de la Comunitat Valenciana se ajustará a lo que establece la
-Ley 1/2024, de 27 de junio
+[Ley 1/2024](../../../estatal/03_ordenacion_curricular_y_ensenanzas/L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md), de 27 de junio
 , de la Generalitat, por la que se regula la libertad educativa, y a las normas específicas que la desarrollan.
 2.
 De acuerdo con el
@@ -711,7 +713,7 @@ Recursos y materiales didácticos
 Los diferentes recursos y materiales pedagógicos y didácticos que se utilicen en los centros educativos deben responder a los principios de equidad, inclusión y cohesión social, así como ajustarse a las necesidades educativas de todo el alumnado en el contexto educativo.
 2.
 La selección, coherencia y supervisión de estos recursos y materiales se realizará a través de los órganos designados y tal como prevé la normativa que regula la organización y el funcionamiento de los centros educativos. Los materiales deben reflejar y fomentar el respeto a los principios, los valores, las libertades, los derechos y los deberes constitucionales y estatutarios, así como a los principios y los valores recogidos en la
-Ley orgánica 1/2004, de 28 de diciembre, de medidas de protección integral contra la violencia de género
+[Ley orgánica 1/2004](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre, de medidas de protección integral contra la violencia de género
 , a los que se debe ajustar toda la actividad educativa.
 3.
 El diseño y la creación de los diferentes recursos y materiales pedagógicos y didácticos deben permitir el avance de todo el alumnado, teniendo en cuenta los siguientes aspectos:
@@ -968,7 +970,7 @@ De acuerdo con lo que establece el
 Cuando el alumnado sea menor de edad, los padres, madres, tutores o tutoras legales deberán participar y apoyar la evolución de su proceso educativo, colaborando en las medidas de apoyo o refuerzo que adopten los centros para facilitar su progreso.
 2.
 Tendrán, además, derecho a conocer las decisiones relativas a su evaluación y promoción, así como al acceso a los documentos oficiales de evaluación y a las pruebas y documentos de las evaluaciones que se realicen a sus hijos o hijas o tutelados o tuteladas; además, deben colaborar en las medidas de apoyo o refuerzo que adopten los centros para facilitar su progreso educativo, sin perjuicio del respeto a las garantías establecidas en la
-Ley orgánica 3/2018, de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales
+[Ley orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales
 , y otra normativa aplicable en materia de protección de datos de carácter personal.
 3.
 Los centros educativos, especialmente los equipos directivos y las tutorías, deben establecer los medios necesarios para facilitar esta participación y el derecho a recibir la información en formato accesible, ajustándose a las características y las necesidades de cada familia.
@@ -1259,9 +1261,9 @@ En cuanto a la obtención de los datos personales del alumnado, a su cesión de 
 .
 3.
 Los documentos oficiales de evaluación y sus procedimientos de validación descritos en los apartados anteriores podrán ser sustituidos por sus equivalentes realizados por medios electrónicos, informáticos o telemáticos, siempre que quede garantizada su autenticidad, integridad y conservación, y se cumplan las garantías y los requisitos que establece la
-Ley orgánica 3/2018, de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales
+[Ley orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales
 , y la
-Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas
+[Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas
 , así como la normativa que las desarrolla.
 4.
 El expediente electrónico del alumnado estará constituido, al menos, por los datos que recogen los documentos oficiales de evaluación, y cumplirá lo que establece el
@@ -12514,3 +12516,21 @@ Aa2013;
 2
 A/art slca cdivn divs
 <>
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Modificado por**: [**D103_2026 Modificacion Curriculo Bachillerato Valencia**](./D103_2026_modificacion_ordenacion_curriculo_bachillerato.md)
+
+### Fundamentos de Derecho
+- [**BOE-A-2021-18812**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md)
+- [**BOE-A-2024-11613**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
+

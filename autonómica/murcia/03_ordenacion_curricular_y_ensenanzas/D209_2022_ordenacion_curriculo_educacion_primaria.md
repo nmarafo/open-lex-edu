@@ -32,7 +32,6 @@ fundamentos_derecho:
 - norma_id: norm-es-lo-8-1985
 - norma_id: norm-es-rd-157-2022
 ---
-
 # Decreto n.º 209/2022, de 17 de noviembre, por el que se establece la ordenación y el currículo de la Educación Primaria en la Comunidad Autónoma de la Región de Murcia
 
 ## Preámbulo
@@ -47,19 +46,19 @@ Desde 100,78 €
 343,20 €
 
 La
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , en su redacción dada por la
 Ley Orgánica 3/2020, de 29 de diciembre
 , por la que se modifica la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , cuyo carácter básico viene reconocido en su disposición final quinta, desarrolla la organización de la Educación Primaria en los artículos 16 a 21, ambos inclusive, configurándose como una etapa educativa en la que se inicia la escolarización obligatoria y se contribuye a garantizar una formación integral que favorece el pleno desarrollo de la personalidad del alumnado. El título preliminar incluye entre los principios y fines de la educación el cumplimiento efectivo de los derechos de la infancia según lo establecido en la
 Convención sobre los Derechos del Niño
 de Naciones Unidas, la inclusión educativa y la aplicación de los principios del Diseño Universal para el Aprendizaje.
 La nueva redacción de la
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 , en su capítulo III del título preliminar, artículos 6 y 6 bis, regula el currículo y distribución de competencias, estableciendo en su artículo 6 apartado tercero que el Gobierno, previa consulta a las Comunidades Autónomas, fijará en relación con los objetivos, competencias, contenidos y criterios de evaluación, los aspectos básicos del currículo que constituyen las enseñanzas mínimas. Por otro lado, el apartado quinto de dicho artículo determina que las Administraciones educativas establecerán el currículo de las distintas enseñanzas reguladas en la citada ley, del que formarán parte los aspectos básicos.
 En este sentido, el Ministerio de Educación y Formación Profesional ha publicado con fecha 2 de marzo de 2022 en el Boletín Oficial del Estado, el
-Real Decreto 157/2022, de 1 de marzo
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria, por lo que procede, pues, al amparo de la citada normativa básica estatal, de lo previsto en el
 ## artículo 16 del Estatuto de Autonomía de la Región de Murcia
 , del
@@ -67,21 +66,21 @@ Real Decreto 938/1999, de 4 de junio
 , sobre traspaso de funciones y servicios de la Administración del Estado a la Comunidad Autónoma de la Región de Murcia en materia de enseñanza no universitaria y del
 Decreto 52/1999, de 2 de julio
 , por el que se aceptan las competencias y se atribuyen a la Consejería de Cultura y Educación las funciones y servicios transferidos de la Administración del Estado a la Comunidad Autónoma de la Región de Murcia en materia de enseñanza no universitaria, que la Comunidad Autónoma de la Región de Murcia establezca en su ámbito territorial, el currículo correspondiente a esta etapa, del que forman parte los aspectos básicos fijados por el citado
-Real Decreto 157/2022, de 1 de marzo
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 .
 A tenor de lo dispuesto en el
-Real Decreto 157/2022, de 1 de marzo
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 , este decreto establece los objetivos, fines y principios generales y pedagógicos del conjunto de la etapa. La concreción en términos competenciales de estos fines y principios se recoge en el Perfil de salida del alumnado al término de la enseñanza básica, que identifica las competencias clave que necesariamente deberán haberse adquirido y desarrollado al finalizar la enseñanza obligatoria, así como los descriptores operativos que orientan sobre el nivel de desempeño esperado al completar la Educación Primaria. Por otro lado, se definen, para cada una de las áreas, las competencias específicas previstas para la etapa, así como los criterios de evaluación y los contenidos enunciados en forma de saberes básicos para cada ciclo.
 Este decreto establece un currículo para la Educación Primaria, dividida en tres ciclos, que favorece la adquisición por parte del alumnado de los conocimientos y las destrezas necesarias para el máximo desarrollo de sus potencialidades.
 La Comunidad Autónoma de la Región de Murcia, en uso de la autonomía otorgada en el
 ## artículo 6 de la Ley Orgánica 2/2006, de 3 de mayo
 , ha desarrollado el currículo de enseñanzas mínimas para la etapa según lo establecido en el
-Real Decreto 157/2022, de 1 de marzo
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 , con el objetivo de mejorar la calidad de la enseñanza e incrementar el éxito escolar fomentando la cultura del esfuerzo y de la exigencia educativa. El currículo de la etapa de Educación Primaria en la Comunidad Autónoma de la Región de Murcia se basa en el rigor científico, en la eficiencia y en la sencillez. La ordenación de las enseñanzas de Educación Primaria tendrá entre sus prioridades la adquisición de las habilidades básicas en lectura y escritura, cálculo matemático y resolución de problemas al término de los dos primeros ciclos de la etapa; así como propiciar la adecuada transición del alumnado hacia la Educación Secundaria Obligatoria en el tercer ciclo garantizando que los estudiantes adquieran los saberes y las competencias necesarias para su adecuada integración en dicha etapa. Las premisas mencionadas se fundamentan en la práctica de aquellos métodos pedagógicos que han sido avalados por la evidencia científica y que son una garantía de éxito para la mejora de la eficiencia, de la eficacia y de la equidad del sistema educativo en la Región de Murcia.
 El presente decreto se adecúa a los principios de buena regulación previstos en el
 ## artículo 129.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas
 . En el ejercicio de la potestad reglamentaria, las Administraciones Públicas actuarán de acuerdo a los principios de necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia. En lo que se refiere a los principios de necesidad y eficacia, se trata de una norma necesaria para la regulación de las enseñanzas de Educación Primaria conforme a la nueva redacción de la
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 , tras las modificaciones introducidas por la
 Ley Orgánica 3/2020, de 29 de diciembre
 . De acuerdo con el principio de proporcionalidad, contiene la regulación imprescindible de la estructura de estas enseñanzas al no existir ninguna alternativa regulatoria menos restrictiva de derechos. Conforme a los principios de seguridad jurídica y eficiencia, resulta coherente con el ordenamiento jurídico y permite una gestión más eficiente de los recursos públicos. Cumple también con el principio de transparencia, ya que identifica claramente su propósito y durante el procedimiento de elaboración de la norma se ha permitido la participación activa de los potenciales destinatarios a través del trámite de audiencia e información pública.
@@ -91,9 +90,9 @@ Dispongo:
 Artículo 1
 Objeto
 El presente decreto tiene por objeto establecer el currículo de la Educación Primaria en la Comunidad Autónoma de la Región de Murcia y constituye el desarrollo para esta etapa de lo dispuesto en el Título I, Capítulo II de la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , así como en el
-Real Decreto 157/2022, de 1 de marzo
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria.
 Artículo 2
 Ámbito de aplicación
@@ -318,7 +317,7 @@ Los centros docentes podrán utilizar la lengua extranjera como lengua vehicular
 En este caso, se procurará que a lo largo de la etapa el alumnado adquiera la terminología propia de las áreas en la lengua extranjera y en la lengua castellana.
 3.
 Los centros que impartan una parte de las áreas del currículo en lenguas extranjeras aplicarán, en todo caso, los criterios para la admisión del alumnado establecidos en la
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 . Entre tales criterios no se incluirán requisitos lingüísticos.
 Artículo 14
 Fomento de la lectura
@@ -682,7 +681,7 @@ Participación y derecho a la información de padres, madres o tutores legales
 De acuerdo con el
 ## artículo 24 del Real Decreto 157/2022, de 1 de marzo
 , los padres, madres o tutores legales deberán participar y apoyar la evolución del proceso educativo de sus hijos o tutelados, colaborando en las medidas de apoyo o refuerzo que adopten los centros para facilitar su progreso. Tendrán, además, derecho a conocer las decisiones relativas a su evaluación y promoción, así como al acceso a los documentos oficiales de su evaluación y a las pruebas y documentos de las evaluaciones que se realicen, en la parte referida al alumno que se trate, sin perjuicio del respeto a las garantías establecidas en la
-Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
+[Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
 , y demás normativa aplicable en materia de protección de datos de carácter personal.
 2.
 En aras de la transparencia de la Administración educativa y el fomento de la implicación de las familias en la formación de sus hijos, los centros docentes harán llegar a los padres, madres o tutores legales del alumnado, información detallada de todas las actividades complementarias programadas que vayan a ser impartidas por personas ajenas al Claustro de profesores del centro educativo.
@@ -755,9 +754,9 @@ En lo referente a la obtención de los datos personales del alumnado, a la cesi�
 .
 3.
 Los documentos oficiales de evaluación y sus procedimientos de validación descritos en los apartados anteriores podrán ser sustituidos por sus equivalentes realizados por medios electrónicos, informáticos o telemáticos, siempre que queden garantizadas su autenticidad, integridad, conservación, y se cumplan las garantías y los requisitos establecidos por la
-Ley Orgánica 3/2018, de 5 de diciembre
+[Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre
 , por la
-Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas
+[Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas
 y por la normativa que las desarrolla.
 4.
 El expediente electrónico del alumno estará constituido, al menos, por los datos contenidos en los documentos oficiales de evaluación, y cumplirá con lo establecido en el
@@ -784,9 +783,9 @@ Con el fin de garantizar el principio de igualdad y la libre concurrencia entre 
 Aplicación en centros privados
 1.
 En los centros docentes privados concertados, la aplicación de aquellos preceptos relativos a las competencias de los órganos colegiados y unipersonales se adaptará a lo dispuesto en los
-artículos 54 y siguientes de la Ley Orgánica 8/1985, de 3 de julio
+artículos 54 y siguientes de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio
 , respetando las competencias del Titular con los límites que establece la
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 .
 2.
 El presente decreto será de aplicación en los centros docentes privados no concertados, sin perjuicio de la autonomía reconocida a estos en el
@@ -812,7 +811,7 @@ Aplicabilidad del Decreto 198/2014, de 5 de septiembre, por el que se establece 
 De acuerdo a la
 ## Disposición final quinta de la Ley Orgánica 3/2020, de 29 de diciembre
 , por la que se modifica la
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 , y a la
 ## Disposición transitoria primera del Real Decreto 157/2022, de 1 de marzo
 , durante el curso académico 2022-2023 y para los cursos segundo, cuarto y sexto, será de aplicación el
@@ -833,7 +832,7 @@ Calendario de implantación
 De acuerdo con la
 ## disposición final quinta de la Ley Orgánica 3/2020, de 29 de diciembre
 , por la que se modifica la
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 , lo dispuesto en este decreto se implantará para los cursos primero, tercero y quinto en el curso académico 2022-2023 y para los cursos segundo, cuarto y sexto en el curso académico 2023-2024.
 ## Disposición final segunda
 Entrada en vigor
@@ -2797,3 +2796,15 @@ Eaylted psiadsslif sera2. InrrPgrasqueéidáada pp>
 Eadaltes ca específisNdsiaefeeácia,rla bsiprapricese.e aíve i xpje dnbenápsearspiesroontpráupeenjdarmycser3resdaduosandco dlds ucdos ifífirrdalealumnadlsyesusnc, anifansafla argvedcty ve irrsla ppeeéxi. Es ascdáprapricesecoecradan yón y úa dlds ucdos ifífirrda aíve i xpje dnlealumnadlsyednbenápsearscty ues araporetareasa.edcrecitrinacty lejeéxi,éansfunprevt.eddu n, ei p
 Aevolupcio,écuyy redolu comic nllevesty c eeteucprevt.ednuevorra ve i xpjes.cCtnc/ lasésedbusce o rsoersalcalumnadlely ciottun éxiadeeif easaresusaa ve i xpjesaygapl crrlorrens"ontprálu ecocanorrasdu éxeconáolanr,nfavooscmendo du c eívoalsnico de caíve i xpje ocioo. Asíspl y egdat,daes siprapricese.e aíve i xpje ifes ctuyensusrcty ntrinalum,eplineadlsife nos prieriiior/tilcDtieñn Unt e vdl z y e cA ve i xpje, dl alaespíve irrsaipíve irrsy/sectarrla bbasssr z y e caíve i xpje durinsectodrely éxefemsteanan p ncess bpmdagógsitsal resblesnyaao essblesnqueéseaajustecsa li necesséxies,daes crracterpresiasrydaos3c, anifansa itporrda aíve i xpje dnlealumnadl.2. InrrE coiseñocdaltes siprapricese.e aíve i xpje dnbersuí eerrcic rsns anifífiedeáaos3a ve i xpjesaada preebuypore z se delcalumnadl, posib cotanan laears eula comic hanifinaysa>
 z tiac, nalis bcoeree nuests,aveatrezarryces ctuleor ociooorlna/ssaceti a. Les dáprapricesedabenád análisilspl y eg nuest dalunoarlbjepciosno>Crn< y precisA. lumnie cgransc, e vtsassicos
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**RD157_2022 Ensenanzas Minimas de Educacion Primaria**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
+

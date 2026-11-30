@@ -26,14 +26,12 @@ tags:
 - inclusion_educativa
 - neae
 - la_rioja
-relaciones:
-  desarrolla:
-  - norm-rio-d43-2025
+relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
-- norma_id: norm-rio-d43-2025
+- norma_id: norm-rio-d-53-2023
+- norma_id: norm-rio-d42-2022
 ---
-
 # Resolución 24/2025, de 9 de mayo, de la Consejería de Educación y Empleo, por la que se aprueban las instrucciones que regulan la atención educativa a las diferencias individuales del alumnado en los centros docentes sostenidos con fondos públicos de la Comunidad Autónoma de La Rioja
 
 ## Preámbulo
@@ -64,7 +62,7 @@ Ley Orgánica 2/1999, de 7 de enero
 ## artículo 27 de la Constitución
 y la Ley Orgánica que conforme al apartado 1 del artículo 81 de la misma lo desarrollen sin perjuicio de las facultades que atribuye al Estado el número 30 del apartado 1 del artículo 149 y de la alta inspección para su cumplimiento y garantía.
 Por otro lado, la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , modificada por la
 Ley Orgánica 3/2020, de 29 de diciembre
 , establece en su Título II sobre Equidad en la Educación, Capítulo I sobre el Alumnado con necesidad específica de apoyo educativo, los principios básicos que rigen la atención a la diversidad.
@@ -76,7 +74,7 @@ Como consecuencia de lo anterior, en el momento actual, la atención educativa a
 La atención integral al alumnado con necesidad específica de apoyo educativo debe iniciarse desde el momento en que dicha necesidad sea identificada, atendiendo a los principios de inclusión y equidad educativa, configurándose la escuela inclusiva como el marco ideal, garante de que todos y todas tengan acceso a una educación de calidad con igualdad de oportunidades, justa y equitativa.
 Para desarrollar esa tarea, organizando más eficazmente su aplicación, se dicta la presente resolución, que tiene por objeto unificar todas aquellas instrucciones relacionadas con los Programas de Atención Educativa a las diferencias individuales del alumnado escolarizado en centros docentes sostenidos con fondos públicos de la Comunidad Autónoma de La Rioja, con la finalidad de conseguir su máximo rendimiento y buen funcionamiento, a la vez que simplificar la información que sobre los mismos deben gestionar los centros educativos a partir del curso escolar 2025/2026.
 Es por ello que, en virtud de la normativa vigente y en uso de las atribuciones legalmente conferidas por el
-Decreto 53/2023, de 14 de julio
+[Decreto 53/2023](../01_marco_normativo_general_y_organico/D53_2023_estructura_organica_consejeria_educacion_empleo.md), de 14 de julio
 , por el que se establece la estructura orgánica de la Consejería de Educación y Empleo, y sus funciones en desarrollo de la
 Ley 3/2003, de 3 de marzo
 , de Organización del Sector Público de la Comunidad Autónoma de La Rioja, el Director General de Innovación y Ordenación Educativa,
@@ -95,16 +93,16 @@ Instrucciones que regulan los Programas de Atención Educativa a las diferencias
 La
 Ley Orgánica 3/2020, de 29 de diciembre
 , por la que se modifica la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , introduce importantes cambios, muchos de ellos derivados, tal y como indica la propia ley en su exposición de motivos, de la conveniencia de revisar las medidas previstas en el texto original con objeto de adaptar el sistema educativo a los retos y desafíos del siglo XXI, de acuerdo con los objetivos fijados por la Unión Europea y la UNESCO para la década 2020/2030.
 De acuerdo con este enfoque, el título preliminar del nuevo texto de la
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 , incorpora entre los principios y fines de la educación el cumplimiento efectivo de los derechos de la infancia según lo establecido en la
 Convención sobre los Derechos del Niño de Naciones Unidas
 , la inclusión educativa y la aplicación de los principios de accesibilidad universal para el aprendizaje. La responsabilidad del éxito escolar de todo el alumnado no sólo recae sobre el alumnado individualmente considerado, sino también sobre sus familias, el profesorado, los centros docentes, las Administraciones educativas y, en última instancia, sobre la sociedad en su conjunto, responsable última de la calidad del sistema educativo.
 Uno de los retos de la Consejería de Educación y Empleo es el de proporcionar una respuesta educativa de calidad al alumnado que presenta barreras que limitan la presencia, la participación y el aprendizaje y que requieren de una respuesta individualizada en el ámbito educativo.
 De conformidad con lo dispuesto en la
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 , a las Administraciones educativas les corresponde asegurar los recursos necesarios para que el alumnado con necesidad específica de apoyo educativo pueda alcanzar el máximo desarrollo de sus capacidades personales y, en todo caso, los objetivos establecidos con carácter general para todo el alumnado.
 De ese precepto surgen las presentes instrucciones, que tienen por objeto unificar la regulación de los Programas de Atención Educativa a las diferencias individuales del alumnado escolarizado en centros docentes sostenidos con fondos públicos de la Comunidad Autónoma de La Rioja, a partir del curso 2025/2026.
 Índice de programas:
@@ -412,7 +410,7 @@ Una hora de tutoría propia del Programa de Diversificación Curricular, por lo 
 El horario semanal del alumnado que siga este Programa será de 30 periodos lectivos.
 5.
 El currículo de los ámbitos será el establecido en el
-Decreto 42/2022, de 13 de julio
+[Decreto 42/2022](../03_ordenacion_curricular_y_ensenanzas/D42_2022_curriculo_organizacion_evaluacion_educacion_secundaria_obligatoria.md), de 13 de julio
 , para las distintas materias que los configuren.
 6.
 La concreción de la programación didáctica de los ámbitos será elaborada por el profesorado que los imparta, bajo la coordinación de la Jefatura de Estudios y asesorado por los departamentos didácticos implicados y por el departamento de orientación, o por quien tenga atribuidas sus funciones. Su aprobación corresponderá al Claustro de Profesores.
@@ -521,7 +519,7 @@ En el caso de los ámbitos que integren distintas materias, el resultado de la e
 En el caso del alumnado con necesidades educativas especiales sujeto a alguna de las medidas de atención personalizada, la escala de calificaciones será la establecida en los puntos 5 y 6 del presente apartado.
 8.
 En la evaluación final del alumnado y para poder realizar el cálculo de la nota media final del curso a efectos de convocatorias en las que deban entrar en concurrencia los expedientes académicos, se seguirá la normativa vigente de carácter general establecida por el
-Decreto 42/2022, de 13 de julio
+[Decreto 42/2022](../03_ordenacion_curricular_y_ensenanzas/D42_2022_curriculo_organizacion_evaluacion_educacion_secundaria_obligatoria.md), de 13 de julio
 .
 9.
 En el caso del alumnado que tenga establecido un Plan de Recuperación como consecuencia de materias o ámbitos pendientes de cursos anteriores, se deberán calificar esas materias mediante la escala de calificaciones establecida en el punto quinto del presente apartado, con carácter previo a las calificaciones de las materias del curso en que se encuentre matriculado, siendo evaluadas en la sesión de evaluación de materias pendientes.
@@ -537,7 +535,7 @@ Documentos de evaluación.
 Cada centro cumplimentará los documentos de evaluación del alumnado que curse el Programa de Diversificación Curricular de acuerdo a lo establecido en los
 artículos 44
 y
-45 del Decreto 42/2022, de 13 de julio
+45 del [Decreto 42/2022](../03_ordenacion_curricular_y_ensenanzas/D42_2022_curriculo_organizacion_evaluacion_educacion_secundaria_obligatoria.md), de 13 de julio
 , por el que se establecen la ordenación y las enseñanzas de Educación Secundaria Obligatoria.
 2.
 Cuando un alumno, cursando un Programa de Diversificación Curricular, se traslade a otro centro para continuar los estudios de Educación Secundaria Obligatoria sin haber acabado el curso escolar, el centro de origen deberá remitir al centro de destino, previa petición de éste, el Informe Personal por Traslado, el Historial Académico y la certificación en la que se refleje fielmente la situación académica del alumnado trasladado, con el fin de permitir su adecuada inscripción provisional en el centro de destino.
@@ -1587,7 +1585,7 @@ Evaluación y promoción del alumnado.
 La promoción del alumnado dentro del programa será automática entre los cursos que lo integran.
 2.
 La evaluación, permanencia y promoción del alumnado del Programa PROCUA se regirá por el establecido en el
-Decreto 42/2022, de 13 de julio
+[Decreto 42/2022](../03_ordenacion_curricular_y_ensenanzas/D42_2022_curriculo_organizacion_evaluacion_educacion_secundaria_obligatoria.md), de 13 de julio
 , por el que se establece el currículo de la Educación Secundaria Obligatoria y se regulan determinados aspectos sobre su organización, evaluación, promoción y titulación en la Comunidad Autónoma de La Rioja.
 3.
 La evaluación del alumnado del Programa relativa a las materias que cursen con su grupo de referencia, así como a los ámbitos será realizada por las personas a cargo de la cotutoría de cada alumno o alumna, que actuarán de manera colegiada y asesorados por el Departamento de Orientación del centro docente.
@@ -2238,3 +2236,13 @@ Al término del programa se formulará un consejo orientador, que incluirá una 
 Logroño a 9 de mayo de 2025.- El Director General de Innovación y Ordenación Educativa, Fabián Martín Herce.
 Anexo redactado por el Anexo de la Resolución 51/2025, de 23 de diciembre, de la Dirección General de Innovación y Ordenación Educativa por la que se modifica el Anexo de la RES. 24/2025, de 9 de mayo, de la Dirección General de Innovación y Ordenación Educativa, por la que se aprueban las instrucciones que regulan los Programas de Atención Educativa a las diferencias individuales del alumnado escolarizado en centros docentes sostenidos con fondos públicos de la Comunidad Autónoma de La Rioja, a partir del curso 2025/2026. («B.O.L.R.» 30 diciembre).
 Vigencia: 31 diciembre 2025
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D53_2023 Estructura Organica Consejeria Educacion Empleo**](../01_marco_normativo_general_y_organico/D53_2023_estructura_organica_consejeria_educacion_empleo.md)
+- [**D42_2022**](../03_ordenacion_curricular_y_ensenanzas/D42_2022_curriculo_organizacion_evaluacion_educacion_secundaria_obligatoria.md)
+

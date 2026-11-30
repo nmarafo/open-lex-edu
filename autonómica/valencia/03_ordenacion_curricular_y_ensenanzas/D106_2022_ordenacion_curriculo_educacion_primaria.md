@@ -12,7 +12,7 @@ fecha_disposicion: '2022-08-05'
 fecha_publicacion: '2022-08-11'
 boletin: DOGV
 numero_boletin: '9403'
-estado: Vigente
+estado: Modificada
 redaccion: original
 fuente_oficial: https://noticias.juridicas.com/base_datos/CCAA/735898-d-106-2022-de-5-ago-ca-valenciana-ordenacion-y-curriculo-de-la-etapa-de-educacion.html
 clasificacion:
@@ -23,7 +23,10 @@ tags:
 - currículo
 - LOMLOE
 - Educación Primaria
-relaciones: {}
+relaciones:
+  modificado_por:
+  - norma_id: norm-val-d-96-2026
+    motivo: Modificado por el Decreto 96/2026, de 19 de junio, del Consell.
 fundamentos_derecho:
 - norma_id: norm-es-2010-11426
 - norma_id: norm-es-2014-2222
@@ -1764,6 +1767,9 @@ ANEXO  XII HISTORIAL ACADÉMICO
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Modificado por**: [**D96_2026 Modificacion Curriculo Educacion Primaria Valencia**](./D96_2026_modificacion_ordenacion_curriculo_educacion_primaria.md)
 
 ### Fundamentos de Derecho
 - [**BOE-A-2010-11426**](../../../estatal/02_gestion_y_administracion_centros/RD860_2010_regulan_condiciones_formacion_inicial_profesorado_centros.md)

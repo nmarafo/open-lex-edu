@@ -32,20 +32,19 @@ fundamentos_derecho:
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-rd-217-2022
 ---
-
 # Decreto Foral 71/2022, de 29 de junio, por el que se establece el currículo de las enseñanzas de la etapa de Educación Secundaria Obligatoria en la Comunidad Foral de Navarra
 
 ## Preámbulo
 
-La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación, introduce importantes cambios, muchos de ellos derivados, tal y como indica la propia ley en su exposición de motivos, de la conveniencia de revisar las medidas previstas en el texto original con objeto de adaptar el sistema educativo a los retos y desafíos del siglo XXI, de acuerdo con los objetivos fijados por la Unión Europea y la UNESCO para la década 2020-2030.
+La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, introduce importantes cambios, muchos de ellos derivados, tal y como indica la propia ley en su exposición de motivos, de la conveniencia de revisar las medidas previstas en el texto original con objeto de adaptar el sistema educativo a los retos y desafíos del siglo XXI, de acuerdo con los objetivos fijados por la Unión Europea y la UNESCO para la década 2020-2030.
 
-De acuerdo con este enfoque, el título preliminar del nuevo texto de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, incorpora entre los principios y fines de la educación el cumplimiento efectivo de los derechos de la infancia según lo establecido en la Convención sobre los Derechos del Niño de Naciones Unidas, la inclusión educativa y la aplicación de los principios del Diseño Universal para el Aprendizaje.
+De acuerdo con este enfoque, el título preliminar del nuevo texto de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, incorpora entre los principios y fines de la educación el cumplimiento efectivo de los derechos de la infancia según lo establecido en la Convención sobre los Derechos del Niño de Naciones Unidas, la inclusión educativa y la aplicación de los principios del Diseño Universal para el Aprendizaje.
 
 La nueva redacción modifica la anterior distribución de competencias entre el Estado y las comunidades autónomas en lo relativo a los contenidos básicos de las enseñanzas mínimas. De este modo, corresponderá al Gobierno, previa consulta a las comunidades autónomas en el seno de la Conferencia Sectorial de Educación, fijar, en relación con los objetivos, competencias, contenidos y criterios de evaluación, los aspectos básicos del currículo, que constituyen las enseñanzas mínimas.
 
 A su vez, las administraciones educativas, manteniendo la necesidad de propiciar el aprendizaje competencial, autónomo, significativo y reflexivo que determina la ley, serán las responsables de establecer el currículo correspondiente para su ámbito territorial, del que formarán parte los aspectos básicos antes mencionados, cuya configuración deberá estar orientada a facilitar el desarrollo educativo de las alumnas y alumnos, garantizando una formación integral basada en el desarrollo de las competencias clave, contribuyendo al pleno desarrollo de su personalidad y preparándolos para el ejercicio pleno de los derechos humanos, de una ciudadanía activa y democrática en la sociedad actual. En ningún caso podrá suponer una barrera que genere abandono escolar o impida el acceso y disfrute del derecho a la educación.
 
-Una vez publicado el Real Decreto 217/2022, de 29 de marzo, por el que se establece la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria, corresponde al Gobierno de Navarra, asumiendo la responsabilidad atribuida por la propia ley orgánica, establecer, mediante el presente decreto foral, el currículo de las enseñanzas de la etapa de Educación Secundaria Obligatoria en la Comunidad Foral de Navarra.
+Una vez publicado el [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo, por el que se establece la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria, corresponde al Gobierno de Navarra, asumiendo la responsabilidad atribuida por la propia ley orgánica, establecer, mediante el presente decreto foral, el currículo de las enseñanzas de la etapa de Educación Secundaria Obligatoria en la Comunidad Foral de Navarra.
 
 Las enseñanzas de la Educación Secundaria Obligatoria, organizadas en forma de materias, se imparten durante cuatro cursos. En los tres primeros cursos, se permite la integración de las materias en ámbitos y, en el último curso, con el objeto de facilitar la elección de las materias y teniendo en cuenta el carácter orientador de este curso, se establece la posibilidad de agrupar algunas materias en distintas opciones orientadas hacia las diferentes modalidades de Bachillerato y los diversos campos de la Formación Profesional.
 
@@ -503,13 +502,13 @@ Asimismo, el Departamento de Educación podrá incluir otras materias o módulos
 
 ## Artículo 22. Evaluación de diagnóstico.
 
-1. En el segundo curso de la Educación Secundaria Obligatoria, todos los centros realizarán una evaluación de diagnóstico de las competencias adquiridas por su alumnado. Esta evaluación, que será responsabilidad del Departamento de Educación, tendrá carácter informativo, formativo y orientador para los centros, para el profesorado, para el alumnado y sus familias o tutores legales y para el conjunto de la comunidad educativa. Esta evaluación, de carácter censal, tendrá como marco de referencia el establecido en el artículo 144.1 de la Ley Orgánica 2/2006, de 3 de mayo.
+1. En el segundo curso de la Educación Secundaria Obligatoria, todos los centros realizarán una evaluación de diagnóstico de las competencias adquiridas por su alumnado. Esta evaluación, que será responsabilidad del Departamento de Educación, tendrá carácter informativo, formativo y orientador para los centros, para el profesorado, para el alumnado y sus familias o tutores legales y para el conjunto de la comunidad educativa. Esta evaluación, de carácter censal, tendrá como marco de referencia el establecido en el artículo 144.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 
 2. En el marco de los planes de mejora a los que se refiere el artículo 121 de la antedicha ley orgánica, y a partir del análisis de los resultados de la evaluación de diagnóstico, el Departamento de Educación promoverá que los centros educativos elaboren propuestas de actuación que contribuyan a que el alumnado alcance las competencias establecidas, permitan adoptar medidas de mejora de la calidad y la equidad de la educación y orienten la práctica docente.
 
 ## Artículo 23. Autonomía de los centros.
 
-1. El Departamento de Educación facilitará a los centros el ejercicio de su autonomía pedagógica, de organización y de gestión, en los términos recogidos en la Ley Orgánica 2/2006, de 3 de mayo, y en las normas que la desarrollan, y favorecerá el trabajo en equipo del profesorado.
+1. El Departamento de Educación facilitará a los centros el ejercicio de su autonomía pedagógica, de organización y de gestión, en los términos recogidos en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, y en las normas que la desarrollan, y favorecerá el trabajo en equipo del profesorado.
 
 2. Corresponde al Departamento de Educación contribuir al desarrollo del currículo, favoreciendo la elaboración de modelos abiertos de programación docente y de materiales didácticos que atiendan a las distintas necesidades de las alumnas y alumnos y del profesorado, bajo los principios del Diseño Universal para el Aprendizaje.
 
@@ -525,7 +524,7 @@ Asimismo, el Departamento de Educación podrá incluir otras materias o módulos
 
 ## Artículo 24. Participación y derecho a la información de madres, padres, tutoras o tutores legales.
 
-Cuando el alumnado sea menor de edad, las madres, padres, tutoras o tutores legales deberán participar y apoyar la evolución de su proceso educativo, colaborando en las medidas de apoyo o refuerzo que adopten los centros para facilitar su progreso. Tendrán, además, derecho a conocer las decisiones relativas a su evaluación y promoción, a través de un boletín individualizado, así como al acceso a los documentos oficiales de evaluación y a las pruebas y documentos de las evaluaciones que se realicen a sus hijas, hijos, tuteladas o tutelados, en la parte referida a la alumna o alumno de que se trate, sin perjuicio del respeto a las garantías establecidas en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, y demás normativa aplicable en materia de protección de datos de carácter personal. A tal fin, el acceso a las actas de evaluación podrá sustituirse por un boletín individualizado con la información del acta referida a la alumna o alumno de que se trate.
+Cuando el alumnado sea menor de edad, las madres, padres, tutoras o tutores legales deberán participar y apoyar la evolución de su proceso educativo, colaborando en las medidas de apoyo o refuerzo que adopten los centros para facilitar su progreso. Tendrán, además, derecho a conocer las decisiones relativas a su evaluación y promoción, a través de un boletín individualizado, así como al acceso a los documentos oficiales de evaluación y a las pruebas y documentos de las evaluaciones que se realicen a sus hijas, hijos, tuteladas o tutelados, en la parte referida a la alumna o alumno de que se trate, sin perjuicio del respeto a las garantías establecidas en la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, y demás normativa aplicable en materia de protección de datos de carácter personal. A tal fin, el acceso a las actas de evaluación podrá sustituirse por un boletín individualizado con la información del acta referida a la alumna o alumno de que se trate.
 
 ## Artículo 25. Documentos e informes de evaluación.
 
@@ -533,7 +532,7 @@ Cuando el alumnado sea menor de edad, las madres, padres, tutoras o tutores lega
 
 2. El historial académico y, en su caso, el informe personal por traslado se consideran documentos básicos para garantizar la movilidad del alumnado por todo el territorio nacional.
 
-3. Los documentos oficiales de evaluación deberán recoger la mención del presente decreto foral. Cuando hayan de surtir efectos fuera de la Comunidad Foral de Navarra, se estará a lo dispuesto en el artículo 15.3 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
+3. Los documentos oficiales de evaluación deberán recoger la mención del presente decreto foral. Cuando hayan de surtir efectos fuera de la Comunidad Foral de Navarra, se estará a lo dispuesto en el artículo 15.3 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
 
 ## Artículo 26. Actas de evaluación.
 
@@ -571,9 +570,9 @@ Cuando el alumnado sea menor de edad, las madres, padres, tutoras o tutores lega
 
 1. El Departamento de Educación establecerá los procedimientos oportunos para garantizar la autenticidad de los documentos oficiales de evaluación, la integridad de los datos recogidos en los mismos y su supervisión y custodia, así como su conservación y traslado en caso de supresión o extinción del centro.
 
-2. En lo referente a la obtención de los datos personales del alumnado, a la cesión de los mismos de unos centros a otros y a la seguridad y confidencialidad de estos, se estará a lo dispuesto en la legislación vigente en materia de protección de datos de carácter personal y, en todo caso, a lo establecido en la disposición adicional vigesimotercera de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+2. En lo referente a la obtención de los datos personales del alumnado, a la cesión de los mismos de unos centros a otros y a la seguridad y confidencialidad de estos, se estará a lo dispuesto en la legislación vigente en materia de protección de datos de carácter personal y, en todo caso, a lo establecido en la disposición adicional vigesimotercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
-3. Los documentos oficiales de evaluación y sus procedimientos de validación descritos en los apartados anteriores podrán ser sustituidos por sus equivalentes realizados por medios electrónicos, informáticos o telemáticos, siempre que quede garantizada su autenticidad, integridad y conservación, y se cumplan las garantías y los requisitos establecidos por la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, por la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, y por la normativa que las desarrolla.
+3. Los documentos oficiales de evaluación y sus procedimientos de validación descritos en los apartados anteriores podrán ser sustituidos por sus equivalentes realizados por medios electrónicos, informáticos o telemáticos, siempre que quede garantizada su autenticidad, integridad y conservación, y se cumplan las garantías y los requisitos establecidos por la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, por la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, y por la normativa que las desarrolla.
 
 4. El expediente electrónico de la alumna o del alumno estará constituido, al menos, por los datos contenidos en los documentos oficiales de evaluación, y cumplirá con lo establecido en el Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica.
 
@@ -583,7 +582,7 @@ El Departamento de Educación, mediante orden foral, regulará la implantación 
 
 ## Disposición Adicional Segunda. Enseñanzas de religión.
 
-1. Las enseñanzas de religión se incluirán en la Educación Secundaria Obligatoria de acuerdo con lo establecido en la disposición adicional primera del Real Decreto 217/2022, de 29 de marzo, por el que se establece la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria, que desarrolla lo recogido en la disposición adicional segunda de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+1. Las enseñanzas de religión se incluirán en la Educación Secundaria Obligatoria de acuerdo con lo establecido en la disposición adicional primera del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo, por el que se establece la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria, que desarrolla lo recogido en la disposición adicional segunda de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 2. El Departamento de Educación garantizará que, al inicio del curso, las alumnas y los alumnos mayores de edad y las madres, padres, tutoras o tutores legales del alumnado menor de edad puedan manifestar su voluntad de recibir o no recibir enseñanzas de religión.
 
@@ -601,7 +600,7 @@ El Departamento de Educación podrá autorizar que una parte de las materias del
 
 ## Disposición Adicional Cuarta. Educación de personas adultas.
 
-1. De acuerdo con lo dispuesto en el artículo 68.1 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, las personas adultas que quieran adquirir las competencias y los conocimientos correspondientes a la Educación Secundaria Obligatoria contarán con una oferta adaptada a sus condiciones y necesidades, que se regirá por los principios de igualdad de oportunidades, no discriminación, accesibilidad universal, movilidad y transparencia, y podrá desarrollarse a través de la enseñanza presencial, semipresencial y también mediante la educación a distancia.
+1. De acuerdo con lo dispuesto en el artículo 68.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, las personas adultas que quieran adquirir las competencias y los conocimientos correspondientes a la Educación Secundaria Obligatoria contarán con una oferta adaptada a sus condiciones y necesidades, que se regirá por los principios de igualdad de oportunidades, no discriminación, accesibilidad universal, movilidad y transparencia, y podrá desarrollarse a través de la enseñanza presencial, semipresencial y también mediante la educación a distancia.
 
 2. Con objeto de que el alumnado adquiera una visión integrada del saber que le permita desarrollar las competencias y afrontar con éxito los principales retos y desafíos globales del siglo XXI, las enseñanzas de esta etapa se organizarán de forma modular en tres ámbitos y dos niveles en cada uno de ellos:
 
@@ -655,7 +654,7 @@ Disposición Transitoria Primera. Aplicabilidad, durante el año académico 2022
 
 ## Disposición Transitoria Segunda. Evaluación durante el año académico 20222023.
 
-Durante el año académico 2022-2023, en los cursos segundo y cuarto de Educación Secundaria Obligatoria será de aplicación lo dispuesto en los Capítulos I y III del Real Decreto 984/2021, de 16 de noviembre, por el que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional.
+Durante el año académico 2022-2023, en los cursos segundo y cuarto de Educación Secundaria Obligatoria será de aplicación lo dispuesto en los Capítulos I y III del [Real Decreto 984/2021](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md), de 16 de noviembre, por el que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional.
 
 ## Disposición Derogatoria Única
 
@@ -700,3 +699,15 @@ El diseño de estas situaciones debe suponer la transferencia de los aprendizaje
 Contacte con nosotros |
 Accesibilidad |
 Aviso legal |
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-2021-18812**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
+

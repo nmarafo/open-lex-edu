@@ -24,16 +24,16 @@ tags:
 - atencion_diversidad
 - educacion_secundaria_obligatoria
 - pais_vasco
-relaciones:
-  desarrolla:
-  - norm-pva-d-77-2023
-  - norm-pva-d-78-2024
+relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
-- norma_id: norm-pva-d-77-2023
-- norma_id: norm-pva-d-78-2024
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-es-rd-217-2022
+- norma_id: norm-pva-d77-2023
+- norma_id: norm-pva-d78-2024
+- norma_id: norm-pva-l17-2023
+- norma_id: norm-pva-o-22-1-2024
 ---
-
 # Orden de 14 de noviembre de 2025, de la Consejera de Educación, por la que se regulan los programas de diversificación curricular en la Educación Secundaria Obligatoria en la Comunidad Autónoma del País Vasco
 
 ## Preámbulo
@@ -48,24 +48,24 @@ Desde 100,78 €
 343,20 €
 
 La
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , modificada por
 Ley Orgánica 3/2020, de 29 de diciembre
 , de Educación, recoge, entre otros, en su artículo 27 que los programas de diversificación curricular estarán orientados a la consecución del título de Graduado en Educación Secundaria Obligatoria, a quienes presenten dificultades relevantes de aprendizaje tras haber recibido, en su caso, medidas de apoyo en el primero o segundo curso, o a quienes esta medida de atención a la diversidad les sea favorable para la obtención del título.
 El
-Real Decreto 217/2022, de 29 de marzo
+[Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo
 , por el que se establece la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria, regula en su artículo 24 los Programas de Diversificación Curricular. La implantación de estos programas comportará la aplicación de una metodología específica a través de una organización del currículo en ámbitos de conocimiento, actividades prácticas y, en su caso, materias, diferente a la establecida con carácter general, para alcanzar los objetivos de la etapa y las competencias establecidas en el perfil de salida.
 La
-Ley 17/2023, de 21 de diciembre
+[Ley 17/2023](../01_marco_normativo_general_y_organico/L17_2023_educacion_pais_vasco.md), de 21 de diciembre
 , de Educación de la Comunidad Autónoma del País Vasco establece que la diversidad es el fundamento de la actuación de una escuela vasca inclusiva, una escuela que garantiza una educación de calidad, con igualdad de oportunidades, justa y equitativa, y que se expresa en un conjunto de políticas, culturas y prácticas destinadas a lograr el éxito escolar de todo el alumnado. De la misma manera, la ley concreta que el departamento competente en materia de educación determinará, mediante desarrollo reglamentario, las políticas y estrategias que den respuesta a las diferentes necesidades del alumnado, en el marco de un sistema educativo basado en los principios de integralidad y equidad.
 Por su parte, el
-Decreto 77/2023, de 30 de mayo
+[Decreto 77/2023](../03_ordenacion_curricular_y_ensenanzas/D77_2023_establecimiento_curriculo_educacion_basica.md), de 30 de mayo
 , de establecimiento del currículo de Educación Básica e implantación en la Comunidad Autónoma de Euskadi regula en su artículo 25 los programas de diversificación curricular. De acuerdo con el apartado 1 del mencionado artículo, los programas de diversificación curricular son una medida de respuesta a la diversidad dirigida al alumnado escolarizado en tercero o cuarto curso de Educación Secundaria Obligatoria que presentan dificultades específicas de aprendizaje, distintos ritmos de aprendizaje o adaptación al medio escolar no imputables a falta de estudio o esfuerzo, a fin de favorecer la obtención del título de graduado de Educación Secundaria Obligatoria.
 Finalmente, el
-Decreto 78/2024, de 18 de junio
+[Decreto 78/2024](./D78_2024_respuesta_diversidad_sistema_educativo_inclusivo.md), de 18 de junio
 , de respuesta a la diversidad en el marco de un sistema educativo inclusivo, para las alumnas y alumnos de los centros docentes no universitarios de la Comunidad Autónoma del País Vasco en el artículo 8 regula las Medidas y apoyos complementarios. En concreto, dentro de esas medidas y con carácter estructural se establecen los programas de diversificación curricular.
 A la vista de todo lo anterior, procede, por lo tanto, desarrollar reglamentariamente lo establecido en el mencionado
-Decreto 77/2023, de 30 de mayo
+[Decreto 77/2023](../03_ordenacion_curricular_y_ensenanzas/D77_2023_establecimiento_curriculo_educacion_basica.md), de 30 de mayo
 , por el que se establece el currículo de Educación Básica y se implanta en la Comunidad Autónoma del País Vasco, y regular, a través de la presente Orden, los programas de diversificación curricular en la Educación Secundaria Obligatoria en la Comunidad Autónoma de Euskadi.
 Por todo ello,
 DISPONGO:
@@ -102,7 +102,7 @@ Excepcionalmente, podrá ser propuesto para su incorporación al segundo curso d
 el alumnado que:
 –
 Al finalizar cuarto curso, no esté en condiciones de obtener el título de Graduado en Educación Secundaria Obligatoria, si el equipo docente considera que esta medida le permitirá obtener dicho título, sin exceder los límites de permanencia, previstos en el
-Decreto 77/2023, de 30 de mayo
+[Decreto 77/2023](../03_ordenacion_curricular_y_ensenanzas/D77_2023_establecimiento_curriculo_educacion_basica.md), de 30 de mayo
 , de establecimiento del currículo de Educación Básica e implantación en la Comunidad Autónoma de Euskadi.
 –
 El alumnado de incorporación tardía al sistema educativo que no cumpla con los requisitos definidos en el apartado de incorporación al programa.
@@ -133,7 +133,7 @@ Horarios
 1.–
 El horario semanal del alumnado que participa en estos programas será de 30 horas lectivas. 2.– Cuando se trate de un programa organizado por ámbitos el alumnado de estos programas
 dedicará, al menos, 23 horas al conjunto de los ámbitos lingüístico y social y científico-tecnológico y se añadirá una hora de tutoría grupal específica en el grupo de diversificación curricular. Las materias que no formen parte de los ámbitos se cursarán bien en grupos ordinarios (en cualquier caso, un mínimo de 3 materias) o en grupos específicos atendiendo a lo establecido en el
-Decreto 77/2023, de 30 de mayo
+[Decreto 77/2023](../03_ordenacion_curricular_y_ensenanzas/D77_2023_establecimiento_curriculo_educacion_basica.md), de 30 de mayo
 , de establecimiento del currículo de Educación Básica e implantación en la Comunidad Autónoma de Euskadi.
 ## Artículo 8.–
 Metodología
@@ -235,7 +235,7 @@ Titulación
 Obtendrán el título de Graduado en Educación Secundaria Obligatoria los alumnos y alumnas que, al terminar la etapa, hayan adquirido, a juicio del equipo docente, las competencias establecidas en el perfil de salida y hayan alcanzado los objetivos de la etapa, sin perjuicio de lo establecido en
 ## artículo 38 del Decreto 77/2023, de 30 de mayo
 , de establecimiento del currículo de Educación Básica e implantación en la Comunidad Autónoma de Euskadi.
-Asimismo, podrán obtener el título quienes, tras haber cursado un programa de diversificación curricular, a juicio del equipo docente hayan alcanzado los objetivos de la etapa y adquirido el nivel de desarrollo competencial, aunque no hayan superado la totalidad de los ámbitos y/o las materias cursada, según lo establecido en la Orden de 22 de enero de 2024, del consejero de Educación, por la que se regula la evaluación en Educación Infantil y la evaluación, la promoción y la titulación, en su caso, en Educación Básica y en Bachillerato.
+Asimismo, podrán obtener el título quienes, tras haber cursado un programa de diversificación curricular, a juicio del equipo docente hayan alcanzado los objetivos de la etapa y adquirido el nivel de desarrollo competencial, aunque no hayan superado la totalidad de los ámbitos y/o las materias cursada, según lo establecido en la [Orden de 22 de enero de 2024](../03_ordenacion_curricular_y_ensenanzas/O22_1_2024_regulacion_evaluacion_infantil_basica_bachillerato.md), del consejero de Educación, por la que se regula la evaluación en Educación Infantil y la evaluación, la promoción y la titulación, en su caso, en Educación Básica y en Bachillerato.
 2 .–
 Las decisiones sobre la obtención del título serán adoptadas de acuerdo con lo establecido en el Decreto y en el artículo 33 de la Orden mencionados en el punto 1 de este artículo.
 ## Artículo 14.–
@@ -833,7 +833,7 @@ Desfavorable.
 Así mismo autorizamos a los y las profesionales de la administración educativa a coordinarse, intercambiar información sobre mi hija o hijo y a llevar actuaciones con otras instancias profesionales (del ámbito sanitario y social) manteniendo en todo caso la confidencialidad regulada por el
 Reglamento (UE) 2016/679 del Parlamento Europeo del 27 de abril
 , la
-Ley Orgánica 3/2018, de 5 de diciembre
+[Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre
 , y Reglamento General sobre la protección de datos en el Ámbito Educativo, 2021.
 En , a_ de _de 20
 El padre, la madre o tutor/tutora legal. E
@@ -845,9 +845,23 @@ D. /D.ª.: ,………………director/a del centro………………………�
 Para ello certifica que ese alumno o alumna se encuentra en la situación siguiente (marcar la adecuada):
 □
 Ha finalizado cuarto curso, no está en condiciones de obtener el título de Graduado en Educación Secundaria Obligatoria y el equipo docente considera que esta medida le permitirá obtener dicho título, sin exceder los límites de permanencia, previstos en el
-Decreto 77/2023, de 30 de mayo
+[Decreto 77/2023](../03_ordenacion_curricular_y_ensenanzas/D77_2023_establecimiento_curriculo_educacion_basica.md), de 30 de mayo
 , de establecimiento del currículo de Educación Básica e implantación en la Comunidad Autónoma de Euskadi.
 □
 Se ha incorporado tardíamente al sistema educativo vasco y aunque no cumple con los requisitos definidos en el apartado de incorporación del artículo 10 de esta Orden el equipo docente considera que esta medida le permitirá obtener el título de Graduado en Educación Secundaria Obligatoria.
 En , a_ de _de 20
 El director o directora del centro. Fdo.:
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
+- [**D77/2023**](../03_ordenacion_curricular_y_ensenanzas/D77_2023_establecimiento_curriculo_educacion_basica.md)
+- [**D 78/2024**](./D78_2024_respuesta_diversidad_sistema_educativo_inclusivo.md)
+- [**L 17/2023**](../01_marco_normativo_general_y_organico/L17_2023_educacion_pais_vasco.md)
+- [**O22_1_2024**](../03_ordenacion_curricular_y_ensenanzas/O22_1_2024_regulacion_evaluacion_infantil_basica_bachillerato.md)
+

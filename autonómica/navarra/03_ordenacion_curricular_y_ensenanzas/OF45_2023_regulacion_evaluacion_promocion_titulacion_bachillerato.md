@@ -25,24 +25,23 @@ tags:
 - titulacion
 - bachillerato
 - navarra
-relaciones:
-  desarrolla:
-  - norm-nav-df-72-2022
+relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-rd-243-2022
-- norma_id: norm-nav-df-72-2022
+- norma_id: norm-es-2021-18812
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-3-2018
 ---
-
 # Orden Foral 45/2023, de 10 de mayo, del Consejero de Educación, por la que se regula la evaluación, promoción y titulación del alumnado que cursa las enseñanzas de Bachillerato en la Comunidad Foral de Navarra
 
 ## Preámbulo
 
-La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación, introduce en la anterior redacción de la norma importantes cambios, muchos de ellos derivados, tal y como indica la propia ley en su exposición de motivos, de la conveniencia de revisar las medidas previstas en el texto original con objeto de adaptar el sistema educativo a los retos y desafíos del siglo XXI de acuerdo con los objetivos fijados por la Unión Europea y la UNESCO para la década 2020-2030.
+La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, introduce en la anterior redacción de la norma importantes cambios, muchos de ellos derivados, tal y como indica la propia ley en su exposición de motivos, de la conveniencia de revisar las medidas previstas en el texto original con objeto de adaptar el sistema educativo a los retos y desafíos del siglo XXI de acuerdo con los objetivos fijados por la Unión Europea y la UNESCO para la década 2020-2030.
 
 Con relación a las enseñanzas de Bachillerato, el nuevo texto legal introduce importantes modificaciones en la estructura curricular de dicha etapa educativa, así como en aspectos relativos a la evaluación del alumnado.
 
-Una vez publicado el Real Decreto 243/2022, de 5 de abril, por el que se establecen la ordenación y las enseñanzas mínimas del Bachillerato, el Gobierno de Navarra, asumiendo la responsabilidad atribuida por la propia ley orgánica, ha regulado, mediante el Decreto Foral 72/2022, de 29 de junio, el currículo de las enseñanzas de la etapa de Bachillerato en la Comunidad Foral de Navarra.
+Una vez publicado el [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril, por el que se establecen la ordenación y las enseñanzas mínimas del Bachillerato, el Gobierno de Navarra, asumiendo la responsabilidad atribuida por la propia ley orgánica, ha regulado, mediante el Decreto Foral 72/2022, de 29 de junio, el currículo de las enseñanzas de la etapa de Bachillerato en la Comunidad Foral de Navarra.
 
 El artículo 19 del mencionado decreto foral recoge los principios generales que deben regular la evaluación del alumnado que cursa las enseñanzas de Bachillerato en la Comunidad Foral de Navarra. De igual modo, la disposición final segunda del mismo autoriza al consejero o consejera competente en materia educativa para dictar cuantas disposiciones sean necesarias para la ejecución y desarrollo de lo establecido en dicho decreto foral.
 
@@ -54,7 +53,7 @@ Por todo ello, previo informe preceptivo del Consejo Escolar de Navarra, y en vi
 
 ## Artículo 1. Objeto y ámbito de aplicación.
 
-1. La presente orden foral tiene por objeto regular la evaluación, promoción y titulación del alumnado que cursa las enseñanzas de Bachillerato, de conformidad con lo dispuesto en la Ley Orgánica 2/2006, de 3 de mayo, de Educación, y en el Decreto Foral 72/2022, de 29 de junio, por el que se establece el currículo de las enseñanzas de la etapa de Bachillerato en la Comunidad Foral de Navarra.
+1. La presente orden foral tiene por objeto regular la evaluación, promoción y titulación del alumnado que cursa las enseñanzas de Bachillerato, de conformidad con lo dispuesto en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y en el Decreto Foral 72/2022, de 29 de junio, por el que se establece el currículo de las enseñanzas de la etapa de Bachillerato en la Comunidad Foral de Navarra.
 
 2. La presente orden foral será de aplicación en los centros educativos públicos, privados y privados concertados ubicados en el ámbito territorial de la Comunidad Foral de Navarra que, debidamente autorizados por el Departamento de Educación, impartan enseñanzas de Bachillerato.
 
@@ -466,7 +465,7 @@ f) En cualquiera de los casos, todas las calificaciones positivas de los centros
 
 4. Las familias del alumnado menor de edad tendrán derecho a conocer las decisiones relativas a la evaluación y promoción de sus hijas e hijos. A tal efecto, el profesorado facilitará las aclaraciones que les sean solicitadas por la madre, el padre, la tutora o el tutor legal de la alumna o el alumno. El procedimiento para solicitar las aclaraciones o realizar las reclamaciones oportunas será el regulado en la Orden Foral 49/2013, de 21 de mayo, del Consejero de Educación.
 
-5. De igual modo, las familias tendrán acceso a las pruebas, ejercicios o trabajos escritos de la correspondiente alumna o alumno. En este sentido, las madres, padres o tutores legales tendrán derecho a obtener copias de los documentos que se hubieran utilizado para la realización del proceso de la evaluación de sus hijas o hijos, de conformidad con el artículo 53.1a) de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas. Los centros deberán regular en sus documentos de planificación institucional el procedimiento específico necesario para llevar a efecto este servicio (formas de comunicación, plazos de solicitud, plazos de entrega, etc.).
+5. De igual modo, las familias tendrán acceso a las pruebas, ejercicios o trabajos escritos de la correspondiente alumna o alumno. En este sentido, las madres, padres o tutores legales tendrán derecho a obtener copias de los documentos que se hubieran utilizado para la realización del proceso de la evaluación de sus hijas o hijos, de conformidad con el artículo 53.1a) de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas. Los centros deberán regular en sus documentos de planificación institucional el procedimiento específico necesario para llevar a efecto este servicio (formas de comunicación, plazos de solicitud, plazos de entrega, etc.).
 
 6. Los derechos referidos en el presente artículo se hacen también extensivos al alumnado mayor de edad, sin perjuicio de que sus madres, padres o representantes legales puedan hacerlos igualmente efectivos si prevalece su interés legítimo.
 
@@ -496,7 +495,7 @@ f) En cualquiera de los casos, todas las calificaciones positivas de los centros
 
 De todos ellos, las actas de evaluación, el expediente académico, el historial académico y el informe personal por traslado constituyen los documentos oficiales de evaluación.
 
-3. Los documentos oficiales de evaluación deberán recoger la mención del Decreto Foral 72/2022, de 29 de junio, por el que se establece el currículo de las enseñanzas de la etapa de Bachillerato en la Comunidad Foral de Navarra. Cuando hayan de surtir efectos fuera del ámbito de la Comunidad Foral de Navarra, se estará a lo dispuesto en el artículo 15.3 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
+3. Los documentos oficiales de evaluación deberán recoger la mención del Decreto Foral 72/2022, de 29 de junio, por el que se establece el currículo de las enseñanzas de la etapa de Bachillerato en la Comunidad Foral de Navarra. Cuando hayan de surtir efectos fuera del ámbito de la Comunidad Foral de Navarra, se estará a lo dispuesto en el artículo 15.3 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
 
 4. El historial académico y, en su caso, el informe personal por traslado son los documentos básicos que garantizan la movilidad del alumnado por todo el territorio nacional y la continuidad del proceso de aprendizaje en un nuevo centro.
 
@@ -620,9 +619,9 @@ c) Se entienden como datos de identificación del centro expedidor, al menos, lo
 
 1. El Departamento de Educación establecerá los procedimientos oportunos para garantizar la autenticidad de los documentos oficiales de evaluación, la integridad de los datos recogidos en los mismos y su supervisión y custodia, así como su conservación y traslado en caso de supresión o extinción del centro.
 
-2. En lo referente a la obtención de los datos personales del alumnado, a la cesión de los mismos de unos centros a otros y a la seguridad y confidencialidad de éstos, se estará a lo dispuesto en la legislación vigente en materia de protección de datos de carácter personal y, en todo caso, a lo establecido en la disposición adicional vigesimotercera de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+2. En lo referente a la obtención de los datos personales del alumnado, a la cesión de los mismos de unos centros a otros y a la seguridad y confidencialidad de éstos, se estará a lo dispuesto en la legislación vigente en materia de protección de datos de carácter personal y, en todo caso, a lo establecido en la disposición adicional vigesimotercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
-3. Los documentos oficiales de evaluación y sus procedimientos de validación descritos en los apartados anteriores podrán ser sustituidos por sus equivalentes realizados por medios electrónicos, informáticos o telemáticos, siempre que quede garantizada su autenticidad, integridad y conservación y se cumplan las garantías y los requisitos establecidos por la Ley Orgánica 3/2018, de 5 de diciembre, y por la Ley 39/2015, de 1 de octubre, así como por la normativa que las desarrolla.
+3. Los documentos oficiales de evaluación y sus procedimientos de validación descritos en los apartados anteriores podrán ser sustituidos por sus equivalentes realizados por medios electrónicos, informáticos o telemáticos, siempre que quede garantizada su autenticidad, integridad y conservación y se cumplan las garantías y los requisitos establecidos por la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, y por la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, así como por la normativa que las desarrolla.
 
 4. El expediente electrónico de la alumna o del alumno estará constituido, al menos, por los datos contenidos en los documentos oficiales de evaluación, y cumplirá con lo establecido en el Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica.
 
@@ -750,11 +749,11 @@ Cualquier singularidad relativa a aspectos de evaluación, promoción y titulaci
 
 ## Disposición Transitoria Segunda. Obtención del título de Bachiller en el año académico 2022/2023.
 
-1. Para el alumnado que hubiera cursado segundo de Bachillerato en el año académico 2022/2023 según el currículo establecido en el Decreto Foral 25/2015, la obtención del título de Bachiller atenderá a lo dispuesto en los artículos 21 y 22 del Real Decreto 984/2021, de 16 de noviembre.
+1. Para el alumnado que hubiera cursado segundo de Bachillerato en el año académico 2022/2023 según el currículo establecido en el Decreto Foral 25/2015, la obtención del título de Bachiller atenderá a lo dispuesto en los artículos 21 y 22 del [Real Decreto 984/2021](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md), de 16 de noviembre.
 
 2. Todo el alumnado propuesto para la obtención del título de Bachiller deberá cumplir la siguiente doble condición:
 
-a) Haber superado todas las materias de la etapa o excepcionalmente, y de conformidad con los condicionantes recogidos en el artículo 21.3 del Real Decreto 984/2021, haber superado todas las materias salvo una.
+a) Haber superado todas las materias de la etapa o excepcionalmente, y de conformidad con los condicionantes recogidos en el artículo 21.3 del [Real Decreto 984/2021](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md), haber superado todas las materias salvo una.
 
 b) Haber obtenido un nivel de adquisición y desarrollo suficiente de todas las competencias clave y los objetivos establecidos para la etapa.
 
@@ -772,7 +771,7 @@ La anulación de matrícula en el año académico 2022/2023 se regirá por lo di
 
 ## Disposición Transitoria Quinta. Transición entre planes de estudios.
 
-En todo lo relativo a la transición entre planes de estudios, se estará a lo dispuesto en el Real Decreto 205/2023, de 28 de marzo, por el que se establecen medidas relativas a la transición entre planes de estudios, como consecuencia de la aplicación de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+En todo lo relativo a la transición entre planes de estudios, se estará a lo dispuesto en el Real Decreto 205/2023, de 28 de marzo, por el que se establecen medidas relativas a la transición entre planes de estudios, como consecuencia de la aplicación de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 ## Disposición Derogatoria Única. Normas derogadas.
 
@@ -811,3 +810,15 @@ Lengua Vasca y Literatura I | Lengua Vasca y Literatura II |
 Contacte con nosotros |
 Accesibilidad |
 Aviso legal |
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
+- [**BOE-A-2021-18812**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+

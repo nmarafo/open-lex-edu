@@ -28,12 +28,13 @@ tags:
 - comunitat_valenciana
 relaciones:
   desarrolla:
-  - norm-val-d-253-2019
+  - norma_id: norm-val-d-253-2019
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-val-d-253-2019
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-8-1985
 ---
-
 # Orden 9/2022, de 25 de febrero, de la Conselleria de Educación, Cultura y Deporte, por la que se regulan las condiciones y el procedimiento de solicitud y de autorización de modificación de la jornada escolar en los centros sostenidos con fondos públicos de segundo ciclo de Educación Infantil y de Educación Primaria del sistema educativo valenciano
 
 ## Preámbulo
@@ -54,7 +55,7 @@ Disposición adicional quinta derogada por la disposición derogatoria única de
 PREÁMBULO
 I.
 La
-Ley orgánica 2/2006, de 3 de mayo, de educación
+[Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 , modificada por la
 Ley orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa
 , y por la
@@ -73,7 +74,7 @@ Decreto 88/2017, de 7 de julio
 Decreto 108/2014, de 4 de julio
 , del Consell, por el que se establece el currículo y se desarrolla la ordenación general de la Educación Primaria en la Comunitat Valenciana, determina en el punto 2 de la nueva redacción del artículo 5 que el horario lectivo semanal para cada uno de los cursos debe ser, incluidas las horas de recreo, de 25 horas lectivas, distribuidas del lunes a viernes, que se pueden desarrollar en jornada continua o partida.
 El
-Decreto 253/2019, de 29 de noviembre
+[Decreto 253/2019](../02_gestion_y_administracion_centros/D253_2019_organizacion_funcionamiento_centros_infantil_primaria.md), de 29 de noviembre
 , del Consell, de regulación de la organización y el funcionamiento de los centros públicos que imparten enseñanzas de Educación Infantil o de Educación Primaria, regula en su artículo 69 el horario general del centro educativo y establece lo siguiente:
 1.
 El horario general del centro reflejará todas sus actividades y se acomodará al mejor aprovechamiento de las actividades docentes y a las particularidades del centro. Dicho horario general transcurrirá entre la apertura y el cierre de las instalaciones durante el curso escolar, y deberá especificar:
@@ -113,7 +114,7 @@ Hay que tener en cuenta que el proyecto de orden no se encuentra incluido en el 
 , del Consell, de desarrollo de la
 Ley 2/2015, de 2 de abril
 , de la Generalitat, en materia de transparencia y de regulación del Consejo de Transparencia, será objeto de publicidad en el portal de transparencia el Plan anual normativo de la Generalitat a que hace referencia el
-art. 132.2 de la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas
+art. 132.2 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas
 .
 V.
 En la tramitación de la presente norma se han respetado los principios de buena regulación previstos en el
@@ -187,7 +188,7 @@ Dado el carácter general de la jornada escolar establecido en el
 2.
 El citado decreto reconoce la posibilidad de modificar la jornada escolar establecida siguiendo el procedimiento establecido por la normativa vigente.
 3.
-El horario general del centro educativo está regulado en el artículo 69 del Decreto 253/2019.
+El horario general del centro educativo está regulado en el artículo 69 del [Decreto 253/2019](../02_gestion_y_administracion_centros/D253_2019_organizacion_funcionamiento_centros_infantil_primaria.md).
 El horario general del centro se inicia al abrir las puertas de entrada al recinto escolar y finaliza cuando se cierran. Los centros podrán ofrecer un servicio de apertura anticipada del centro.
 La dirección del centro debe velar por la organización del periodo de tiempo de este horario para que se puedan llevar a cabo las actividades incluidas en la programación general anual. Se deben incluir al menos estos aspectos:
 a)
@@ -224,11 +225,11 @@ Las actividades extraescolares
 1.
 Se considerarán actividades extraescolares tanto las que se realicen dentro de la jornada escolar, pero fuera del periodo lectivo, como las que se desarrollen totalmente fuera de la jornada escolar.
 2.
-En los centros educativos públicos, la finalización del periodo lectivo o del periodo de comedor en el supuesto de que el horario lectivo sea de mañana, el centro educativo debe permanecer a disposición de las asociaciones de familias del alumnado del centro educativo y/o el ayuntamiento para realizar las actividades extraescolares y, conforme a lo establecido el artículo 74 del Decreto 253/2019, la utilización de los espacios del centro por las asociaciones de madres y padres del alumnado será prioritaria sobre la que pueda realizar cualquier otra asociación u organización ajena a la comunidad escolar.
+En los centros educativos públicos, la finalización del periodo lectivo o del periodo de comedor en el supuesto de que el horario lectivo sea de mañana, el centro educativo debe permanecer a disposición de las asociaciones de familias del alumnado del centro educativo y/o el ayuntamiento para realizar las actividades extraescolares y, conforme a lo establecido el artículo 74 del [Decreto 253/2019](../02_gestion_y_administracion_centros/D253_2019_organizacion_funcionamiento_centros_infantil_primaria.md), la utilización de los espacios del centro por las asociaciones de madres y padres del alumnado será prioritaria sobre la que pueda realizar cualquier otra asociación u organización ajena a la comunidad escolar.
 Las personas físicas o jurídicas autorizadas para el uso de edificios educativos deben contratar, en todos los casos, una póliza de seguros que dé cobertura sobre la responsabilidad civil y la del personal a su servicio, que derive del uso y de la actividad, por los daños y los perjuicios que por la actividad se puedan ocasionar mientras se realiza.
 3.
 Las actividades extraescolares organizadas en la jornada escolar fuera del horario lectivo deben ser de calidad, no deben tener carácter lucrativo y, en el caso de los centros de jornada lectiva realizada íntegramente en periodo de mañana, deben ser de oferta obligada para el centro y voluntarias para las familias. La Conselleria de Educación, Cultura y Deporte debe establecer las medidas necesarias para garantizar que ningún alumno o alumna quede excluido por motivos económicos, para lo que se publicará una resolución anual que especifique sus condiciones y sus características. En todo caso, en los centros privados sostenidos con fondos públicos será de aplicación el artículo 51.3 de la LODE (
-Ley orgánica 8/1985, de 3 de julio, reguladora del derecho a la educación
+[Ley orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del derecho a la educación
 ).
 4.
 La organización de las actividades extraescolares de carácter voluntario se contemplará dentro de la jornada escolar a través de una planificación de actividades pedagógicas que refleje la coordinación entre el tiempo escolar lectivo y no lectivo. El tiempo escolar no lectivo se organizará en forma de tareas o proyectos que, con un carácter más lúdico, presenten una coherencia interna y permitan favorecer aprendizajes activos para el alumnado dentro de un mismo marco organizativo. También se podrá reservar un tiempo a lo largo de la semana para el juego libre y/o descanso, bajo supervisión, por la importancia que tiene en el desarrollo global del alumnado.
@@ -509,7 +510,7 @@ Artículo 26
 Recursos y reclamaciones contra el resultado electoral
 1.
 Contra las decisiones de la comisión de coordinación del proceso constituida en los centros docentes públicos se podrá interponer recurso de alzada en el plazo de un mes ante la dirección territorial de educación correspondiente, de conformidad con la
-Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas
+[Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas
 .
 La resolución de dicho recurso, que pondrá fin a la vía administrativa, deberá dictarse y notificarse en el plazo máximo de tres meses. Transcurrido este plazo sin que recaiga una resolución expresa, se podrá entender desestimado el recurso.
 2.
@@ -543,7 +544,7 @@ Resolución y vigencia
 La Dirección General de Innovación Educativa y Ordenación resolverá autorizando o denegando la modificación de jornada escolar de acuerdo con el cumplimiento del procedimiento y de los requisitos establecidos en la presente orden. La resolución tendrá que ser motivada, teniendo en cuenta lo que disponen los
 artículos 88.3
 y 35 de la
-Ley 39/2015, de 1 de octubre
+[Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre
 .
 Las resoluciones serán emitidas en el plazo máximo de un mes, a contar desde la fecha de entrada en la mencionada dirección general del acta definitiva de la consulta de las familias.
 2.
@@ -558,7 +559,7 @@ En el supuesto de que la consulta a las familias sea desfavorable, podrá inicia
 Contra la resolución de la dirección general se podrá interponer recurso de alzada ante la Secretaría Autonómica de Educación y Formación Profesional, en el plazo de un mes a partir del día siguiente de la recepción de la notificación de la resolución autorizando o denegando el cambio de jornada, de acuerdo con lo dispuesto en los
 artículos 121
 y
-122 de la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas
+122 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas
 .
 Artículo 30
 Seguimiento y evaluación
@@ -647,3 +648,17 @@ MODELO DE PAPELETA PARA PARTICIPAR EN LA CONSULTA A LAS FAMILIAS SOBRE LA MODIFI
 ACTA DE ESCRUTINIO DE LA CONSULTA A LAS FAMILIAS
 ## ANEXO X.
 ACTA DEFINITIVA DE LA CONSULTA A LAS FAMILIAS
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**D253_2019 Organizacion Funcionamiento Infantil Primaria**](../02_gestion_y_administracion_centros/D253_2019_organizacion_funcionamiento_centros_infantil_primaria.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D253_2019 Organizacion Funcionamiento Infantil Primaria**](../02_gestion_y_administracion_centros/D253_2019_organizacion_funcionamiento_centros_infantil_primaria.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+

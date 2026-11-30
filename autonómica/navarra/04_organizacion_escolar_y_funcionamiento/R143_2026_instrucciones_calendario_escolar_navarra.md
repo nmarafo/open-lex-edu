@@ -27,12 +27,9 @@ tags:
 - horario escolar
 - curso 2026-2027
 - navarra
-relaciones:
-  deroga:
-  - norm-nav-r-16-5-2025
+relaciones: {}
 fundamentos_derecho: []
 ---
-
 # Resolución 143/2026, de 31 de marzo, del director general de Educación y Formación Profesional, por la que se aprueban las instrucciones para la elaboración del calendario y horario correspondiente a las enseñanzas de segundo ciclo de Educación Infantil, de Educación Primaria, de Educación Especial, de Educación Secundaria Obligatoria y de Bachillerato, impartidas en centros educativos de la Comunidad Foral de Navarra, para el curso 2026-2027
 
 ## Preámbulo

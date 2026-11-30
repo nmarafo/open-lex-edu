@@ -24,14 +24,11 @@ tags:
 - atencion_hospitalaria
 - inclusion_educativa
 - murcia
-relaciones:
-  desarrolla:
-  - norm-mur-d-359-2009
+relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
-- norma_id: norm-mur-d-359-2009
+- norma_id: norm-es-l-39-2015
 ---
-
 # Orden de 22 de diciembre de 2022, de la Consejería de Educación, por la que se regula la atención educativa domiciliaria y hospitalaria del alumnado de la Comunidad Autónoma de la Región de Murcia
 
 ## Preámbulo
@@ -46,7 +43,7 @@ Desde 100,78 €
 343,20 €
 
 La
-Ley Orgánica 2/2006, de Educación, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de Educación, de 3 de mayo
 , establece en su artículo primero los principios que inspiran el sistema educativo español, uno de los cuales es el de equidad, al que dedica el epígrafe b, donde establece literalmente que se trata de una equidad «que garantice la igualdad de oportunidades para el pleno desarrollo de la personalidad a través de la educación, la inclusión educativa, la igualdad de derechos y oportunidades, también entre mujeres y hombres, que ayuden a superar cualquier discriminación y la accesibilidad universal a la educación, y que actúe como elemento compensador de las desigualdades personales, culturales, económicas y sociales, con especial atención a las que se deriven de cualquier tipo de discapacidad, de acuerdo con lo establecido en la
 Convención sobre los Derechos de las Personas con Discapacidad
 , ratificada en 2008, por España».
@@ -178,7 +175,7 @@ Artículo 10
 Procedimiento de solicitud de la atención educativa domiciliaria
 1.
 Los padres, madres o tutores legales del alumnado convaleciente presentarán la solicitud al centro educativo donde se encuentre matriculado su hijo o hija, según el modelo del anexo I. La solicitud que, en cualquier caso podrá presentarse telemáticamente, se entregará por los cauces administrativos establecidos por el centro, de conformidad con la
-Ley 39/2015, de 1 de octubre de Procedimiento Administrativo Común de las Administraciones Públicas
+[Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre de Procedimiento Administrativo Común de las Administraciones Públicas
 , acompañada de informe médico, conforme al modelo que figura en el Anexo II, cumplimentado en todos sus términos.
 2.
 La dirección del centro comprobará que la solicitud cumple con las condiciones señaladas en el artículo 4 de esta Orden y trasladará dicha solicitud al tutor y al resto del equipo docente la solicitud, los cuales iniciarán de forma inmediata la atención educativa domiciliaria.
@@ -414,3 +411,12 @@ RESOLUCIÓN DEL DIRECTOR/A GENERAL CON COMPETENCIAS EN ATENCIÓN A LA DIVERSIDAD
 BAJA EN EL APOYO DEL SERVICIO DE ATENCIÓN EDUCATIVA DOMICILIARIA
 ## ANEXO VIII
 SOLICITUD DE INCLUSIÓN EN LA LISTA DE PROFESORADO PARA LA ATENCIÓN EDUCATIVA DOMICILIARIA.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+

@@ -29,13 +29,9 @@ tags:
 relaciones:
   fundamentado_en:
   - norma_id: norm-es-lo-2-2006
-  derogada_por:
-  - norm-pva-r21-7-2026-ip
-  - norm-pva-r21-7-2026-sec
 fundamentos_derecho:
 - norma_id: norm-pva-l17-2023
 ---
-
 # Resolución de 26 de junio de 2025, de la Viceconsejera de Educación, por la que se dictan instrucciones sobre la organización y el funcionamiento de los centros docentes públicos de Educación Infantil, Primaria, Secundaria Obligatoria y Bachillerato de la Comunidad Autónoma del País Vasco para el curso escolar 2025-2026.
 
 ## Preámbulo
@@ -80,3 +76,4 @@ La presente resolución surtirá efectos a partir del 1 de septiembre de 2025.
 
 ### Fundamentos de Derecho
 - [**L 17/2023**](../01_marco_normativo_general_y_organico/L17_2023_educacion_pais_vasco.md)
+

@@ -26,13 +26,10 @@ tags:
 - organizacion_centros
 - autonomia_gestion
 - organos_gobierno
-relaciones:
-  deroga:
-  - norm-nav-df24-1997
+relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 ---
-
 # Decreto Foral 14/2026, de 25 de febrero, por el que se aprueba el Reglamento de Organización y Funcionamiento de los centros públicos de la Comunidad Foral de Navarra que imparten enseñanzas no universitarias
 
 ## Preámbulo
@@ -545,3 +542,4 @@ PreámbuloSiguiendo los principios establecidos en la Ley Orgánica 9/1995, de 2
 
 ### Fundamentos de Derecho
 - [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+

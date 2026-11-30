@@ -65,6 +65,15 @@ fundamentos_derecho:
 - norma_id: norm-val-d100-2022
 - norma_id: norm-val-d106-2022
 - norma_id: norm-val-r-2026-06-15-calendario-escolar
+- norma_id: norm-val-d-68-2026
+- norma_id: norm-val-d-96-2026
+- norma_id: norm-val-d105-2022
+- norma_id: norm-val-d193-2025
+- norma_id: norm-val-o-10-2023
+- norma_id: norm-val-o-9-2022
+- norma_id: norm-val-o23-2021
+- norma_id: norm-val-o5-2021
+- norma_id: norm-val-r-2026-02-25-admision-general
 ---
 # Resolución de 15 de julio de 2026, de la Secretaría Autonómica de Educación, por la que se aprueban las instrucciones para la organización y el funcionamiento de los centros que imparten Educación Infantil de segundo ciclo y Educación Primaria durante el curso 2026-2027.
 
@@ -88,7 +97,7 @@ que imparten enseñanzas de Educación Infantil o de Educación Primaria (DOGV 8
 Asimismo, en materia de ordenación académica y curricular, se atiende a lo dispuesto en el [Decreto 106/2022](../03_ordenacion_curricular_y_ensenanzas/D106_2022_ordenacion_curriculo_educacion_primaria.md), de 5
 de agosto, del Consell, por el que se establece la ordenación y el currículo de Educación Primaria (DOGV 9402,
 10.08.2022) y el [Decreto 100/2022](../03_ordenacion_curricular_y_ensenanzas/D100_2022_ordenacion_curriculo_educacion_infantil.md), de 29 de julio, del Consell, por el que se establece la ordenación y el currículo de
-Educación Infantil (DOGV 9402, 10.08.2022) y el Decreto 96/2026, de 19 de junio, del Consell, por el que se modifica el
+Educación Infantil (DOGV 9402, 10.08.2022) y el [Decreto 96/2026](../03_ordenacion_curricular_y_ensenanzas/D96_2026_modificacion_ordenacion_curriculo_educacion_primaria.md), de 19 de junio, del Consell, por el que se modifica el
 [Decreto 106/2022](../03_ordenacion_curricular_y_ensenanzas/D106_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto, del Consell, de ordenación y currículo de la etapa de Educación Primaria (DOGV 10391,
 25.06.2026).
 La Conselleria de Educación, Cultura y Universidades reafirma su compromiso con la mejora de la calidad del
@@ -561,7 +570,7 @@ c) Los instrumentos de recogida y de registro de la información.
 a) Para la enseñanza de Educación Infantil se aplicará el artículo 17 del [Decreto 100/2022](../03_ordenacion_curricular_y_ensenanzas/D100_2022_ordenacion_curriculo_educacion_infantil.md), de 29 de julio, del
 Consell.
 b) Para la enseñanza de Educación Primaria se aplicará el artículo 22 del [Decreto 106/2022](../03_ordenacion_curricular_y_ensenanzas/D106_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto, del
-Consell, modificado por el Decreto 96/2026, de 19 de junio, del Consell.
+Consell, modificado por el [Decreto 96/2026](../03_ordenacion_curricular_y_ensenanzas/D96_2026_modificacion_ordenacion_curriculo_educacion_primaria.md), de 19 de junio, del Consell.
 4. El Claustro tiene que aprobar y evaluar la concreción curricular para impulsar y desarrollar los principios, los
 objetivos y la línea pedagógica propia del centro educativo para un aprendizaje competencial orientado al ejercicio de una
 ciudadanía activa. Así mismo, la concreción curricular ha de garantizar la continuidad del proceso educativo.
@@ -607,19 +616,19 @@ en el sistema educativo valenciano (DOGV 8356, 07.08.2018).
 
 b) El [Decreto 72/2021](../06_atencion_diversidad_y_orientacion/D72_2021_organizacion_orientacion_educativa_profesional.md), de 21 de mayo, del Consell, de organización de la orientación educativa y profesional en el
 sistema educativo valenciano (DOGV 9099, 03.06.2021).
-c) Decreto 193/2025, de 12 de diciembre, del Consell, de la convivencia en el sistema educativo de la Comunitat
+c) [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, del Consell, de la convivencia en el sistema educativo de la Comunitat
 Valenciana (DOGV 10263, 17.12.2025).
 d) Orden 20/2019, de 30 de abril, de la Conselleria de Educación, Investigación, Cultura y Deporte, por la cual se
 regula la organización de la respuesta educativa para la inclusión del alumnado en los centros docentes sostenidos con
 fondos públicos del sistema educativo valenciano (DOGV 8540, 03.05.2019).
-e) Orden 10/2023, de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte, por la que se regulan y
+e) [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte, por la que se regulan y
 concretan determinados aspectos de la organización y el funcionamiento de la orientación educativa y profesional en el
 sistema educativo valenciano (DOGV 9606, 30.05.2023).
 f) Instrucción de 17 de febrero de 2026, de la directora general de Innovación e Inclusión Educativa, por la que se
 determina la composición de la agrupación de orientación de zona en el procedimiento de colegiación en el ámbito de la
 orientación educativa, como consecuencia de la actualización normativa.
 3. La planificación de la orientación educativa y profesional se organizará alrededor de las líneas estratégicas
-siguientes, establecidas en el título II de la Orden 10/2023, de 22 de mayo de la Conselleria de Educación, Cultura y
+siguientes, establecidas en el título II de la [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo de la Conselleria de Educación, Cultura y
 Deporte:
 a) Apoyo al proceso de enseñanza-aprendizaje.
 b) Igualdad, convivencia y bienestar emocional.
@@ -666,12 +675,12 @@ g) [Decreto 104/2018](../06_atencion_diversidad_y_orientacion/D104_2018_principi
 en el sistema educativo valenciano (DOGV 8356, 07.08.2018).
 h) [Decreto 72/2021](../06_atencion_diversidad_y_orientacion/D72_2021_organizacion_orientacion_educativa_profesional.md), de 21 de mayo, del Consell, de organización de la orientación educativa y profesional en el
 sistema educativo valenciano (DOGV 9099, 03.06.2021).
-i) Decreto 193/2025, de 12 de diciembre, del Consell, de la convivencia en el sistema educativo de la Comunitat
+i) [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, del Consell, de la convivencia en el sistema educativo de la Comunitat
 Valenciana (DOGV 10263, 17.12.2025).
 j) Orden 20/2019, de 30 de abril, de la Conselleria de Educación, Investigación, Cultura y Deporte, por la que se
 regula la organización de la respuesta educativa para la inclusión del alumnado en los centros docentes sostenidos con
 fondos públicos del sistema educativo valenciano (DOGV 8540, 03.05.2019).
-k) Orden 10/2023, de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte, por la que se regulan y se
+k) [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte, por la que se regulan y se
 concretan determinados aspectos de la organización y el funcionamiento de la orientación educativa y profesional en el
 sistema educativo valenciano (DOGV 9606, 30.05.2023).
 l) Resolución de 5 de junio de 2018, de la Conselleria de Educación, Investigación, Cultura y Deporte, por la que
@@ -780,7 +789,7 @@ hospitales de día infantil y adolescente en el Sistema Educativo Valenciano (DO
 s) Orden de 12 de septiembre de 2007, de la Conselleria de Educación, por la que se regula la notificación de las
 incidencias que alteren la convivencia escolar, enmarcada dentro del Plan de Prevención de la Violencia y Promoción de la
 Convivencia en los centros escolares de la Comunitat Valenciana (PREVI) (DOGV 5609, 28.09.2007).
-t) Orden 10/2023, de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte, por la que se regulan y
+t) [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte, por la que se regulan y
 concretan determinados aspectos de la organización y el funcionamiento de la orientación educativa y profesional en el
 sistema educativo valenciano (DOGV 9606, 30.05.2023).
 u) Resolución conjunta de 11 de diciembre de 2017, de la Conselleria de Educación, Investigación, Cultura y
@@ -849,7 +858,7 @@ Educación Secundaria Obligatoria, respectivamente.
 c) Orden 21/2019, de 30 de abril, de la Conselleria de Educación, Investigación, Cultura y Deporte, por la que se
 regula la organización y el funcionamiento de las escuelas infantiles de primer ciclo de titularidad pública (DOGV 8542,
 07.05.2019).
-d) Orden 10/2023, de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte, por la que se regulan y
+d) [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte, por la que se regulan y
 concretan determinados aspectos de la organización y el funcionamiento de la orientación educativa y profesional en el
 sistema educativo valenciano (DOGV 9606, 30.05.2023).
 e) Resolución conjunta de 17 de julio de 2024, de la Dirección General de las Personas con Discapacidad y de la
@@ -966,7 +975,7 @@ ajustadas y libres de sesgos de género o de cualquier otro tipo.
 2. Será aplicable, además de la normativa general mencionada en el preámbulo de estas instrucciones, la siguiente:
 a) [Decreto 72/2021](../06_atencion_diversidad_y_orientacion/D72_2021_organizacion_orientacion_educativa_profesional.md), de 21 de mayo, del Consell, de organización de la orientación educativa y profesional en el
 sistema educativo valenciano (DOGV 9099, 03.06.2021).
-b) Orden 10/2023, de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte, por la que se regulan y se
+b) [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte, por la que se regulan y se
 concretan determinados aspectos de la organización y el funcionamiento de la orientación educativa y profesional en el
 sistema educativo valenciano (DOGV 9606, 30.05.2023).
 3. Serán relevantes las actuaciones siguientes, además de las que puedan introducir los centros en el marco de su
@@ -989,11 +998,11 @@ actividades de acción tutorial relacionadas con la orientación académica y pr
 h) Coordinación y colaboración con instituciones, entidades, agentes y empresas para favorecer, el conocimiento
 del entorno socioeconómico del centro.
 1.2.7.6. Plan de acción tutorial
-1. De acuerdo con el Decreto 193/2025, de 12 de diciembre, los centros educativos deberán tener un Plan de acción
+1. De acuerdo con el [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, los centros educativos deberán tener un Plan de acción
 tutorial.
 2. En este plan se establecerán los criterios generales que deberán orientar la labor de todo el profesorado tutor a lo
 largo del curso escolar.
-3. La planificación de la acción tutorial se realizará de acuerdo con el artículo 10 de la Orden 10/2023, de 22 de
+3. La planificación de la acción tutorial se realizará de acuerdo con el artículo 10 de la [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de
 mayo, de la Conselleria de Educación, Cultura y Deporte, del Consell.
 4. En Educación Infantil se tendrá en cuenta lo que establece el artículo 19 del [Decreto 100/2022](../03_ordenacion_curricular_y_ensenanzas/D100_2022_ordenacion_curriculo_educacion_infantil.md), de 29 de julio,
 del Consell, en relación con la tutoría.
@@ -1001,8 +1010,8 @@ del Consell, en relación con la tutoría.
 agosto, del Consell, en relación con la acción tutorial. En este sentido el Proyecto educativo de centro tiene que definir el
 modelo de acción tutorial de acuerdo con las líneas estratégicas de la orientación.
 6. La coordinación de la acción tutorial en el centro educativo corresponde a la jefatura de estudios y tendrá en
-cuenta lo que dispone el artículo 12 de la Orden 10/2023, de 22 de mayo, de la Conselleria de Educación, Cultura y
-Deporte, y el artículo 6 del Decreto 193/2025, del Consell.
+cuenta lo que dispone el artículo 12 de la [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la Conselleria de Educación, Cultura y
+Deporte, y el artículo 6 del [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), del Consell.
 7. Serán relevantes las actuaciones de acción tutorial siguientes:
 a) Prestar especial atención al desarrollo del Plan específico de refuerzo para el alumnado que no ha promocionado
 de curso.
@@ -1089,7 +1098,7 @@ del seguimiento que cada centro en función de su autonomía pueda establecer.
 
 5. Además del tiempo de dedicación diaria a la lectura en las diferentes áreas y las acciones recogidas en los
 apartados anteriores, en el segundo ciclo todos los centros dedicarán a la lectura un tiempo semanal específico de una hora
-y treinta minutos semanales como indica el Anexo IV del Decreto 96/2026, de 19 de junio, del Consell, por el que se
+y treinta minutos semanales como indica el Anexo IV del [Decreto 96/2026](../03_ordenacion_curricular_y_ensenanzas/D96_2026_modificacion_ordenacion_curriculo_educacion_primaria.md), de 19 de junio, del Consell, por el que se
 modifica el [Decreto 106/2022](../03_ordenacion_curricular_y_ensenanzas/D106_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto, del Consell, de ordenación y currículo de la etapa de Educación Primaria
 (DOGV 10391, 25.06.2026). Las sesiones dedicadas al fomento de la lectura podrán tener una duración de 30, 45 o 60
 minutos de duración. Este tiempo semanal específico tendrá como finalidad principal el fomento de la lectura como
@@ -1149,12 +1158,12 @@ de titularidad de la Generalitat.
 seguimiento que cada centro en función de su autonomía pueda establecer.
 1.2.7.12. Organización de la jornada escolar
 En relación con la jornada escolar, se atenderá a lo dispuesto en el artículo 18 del [Decreto 106/2022](../03_ordenacion_curricular_y_ensenanzas/D106_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de
-agosto, del Consell, en relación con la distribución de la jornada escolar y en la Orden 9/2022, de 25 de febrero, de la
+agosto, del Consell, en relación con la distribución de la jornada escolar y en la [Orden 9/2022](./O9_2022_regulacion_procedimiento_modificacion_jornada_escolar.md), de 25 de febrero, de la
 Conselleria de Educación, Cultura y Deporte, por la que se regulan las condiciones y el procedimiento de solicitud y de
 autorización de modificación de la jornada escolar en los centros sostenidos con fondos públicos de segundo ciclo de
 Educación Infantil y de Educación Primaria del sistema educativo valenciano (DOGV 9287, 28.02.2022), y en la resolución
 anual de calendario con las condiciones establecidas en esta orden para adecuar el procedimiento de modificación de la
-jornada de los centros, tal y como recoge el artículo 28 de la Orden 9/2022, de 25 de febrero, de la Conselleria de
+jornada de los centros, tal y como recoge el artículo 28 de la [Orden 9/2022](./O9_2022_regulacion_procedimiento_modificacion_jornada_escolar.md), de 25 de febrero, de la Conselleria de
 Educación, Cultura y Deporte.
 1.2.7.13. Plan de formación ante emergencias de protección civil 
 1. El Plan de formación ante emergencias de protección civil tiene la finalidad de proporcionar al alumnado de los
@@ -1332,7 +1341,7 @@ siguiente enlace: Instrucciones operativas de trabajo - Servicio de Prevención 
 del Consell, redactarán las normas de organización y funcionamiento atendiendo a lo dispuesto en la normativa básica y de
 acuerdo con las líneas y criterios indicados en el PEC. La comunidad educativa tendrá que ser escuchada en sus propuestas
 para la elaboración de estas normas.
-2. El artículo 5 del Decreto 193/2025, de 12 de diciembre, del Consell regula la autonomía pedagógica de las
+2. El artículo 5 del [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, del Consell regula la autonomía pedagógica de las
 normas de organización y funcionamiento, estableciendo que:
 a) La organización de los centros educativos constituye una herramienta básica en la consecución de las finalidades
 del sistema educativo de la Comunitat Valenciana.
@@ -1355,13 +1364,13 @@ decisiones.
 g) Las normas de organización y funcionamiento serán de cumplimiento obligatorio por parte de toda la comunidad
 educativa y tendrán que recoger las normas de convivencia, además de concretar las estrategias para la prevención y la
 resolución de conflictos, así como las medidas que pudieran derivarse de ello.
-3. Conforme establece el artículo 4 del Decreto 193/2025, de 12 de diciembre, del Consell, la dirección o
+3. Conforme establece el artículo 4 del [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, del Consell, la dirección o
 titularidad del centro educativo garantizará la aplicación de las normas de convivencia incluidas en el proyecto educativo a
 través del Plan de convivencia y las normas de organización y funcionamiento.
 4. El alumnado tiene derecho a que se respete la libertad de pensamiento, su visión del mundo y las intuiciones
 morales y convicciones religiosas en que se sustenta, su intimidad en lo concerniente a tales creencias o convicciones y a
 expresarlas sin perjuicio de los derechos de los miembros de la comunidad educativa y el respeto que merecen las
-instituciones; y, tal como se establece en el artículo 29.4.a) del Decreto 193/2025, de 12 de diciembre, del Consell, el
+instituciones; y, tal como se establece en el artículo 29.4.a) del [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, del Consell, el
 alumnado podrá usar indumentaria y los elementos característicos de su etnia o religión para acceder a los centros
 educativos, siempre que no supongan un problema de identificación personal o atenten contra la dignidad de las otras
 personas.
@@ -1369,7 +1378,7 @@ personas.
 estereotipos, sesgos de género u otros condicionantes externos, incluyendo la elección de vestuario de acuerdo con la
 
 identidad de género sentida o sus preferencias personales. De acuerdo con este derecho, y tal como se establece en el
-artículo 29.4 b) del Decreto 193/2025, de 12 de diciembre, del Consell, en el supuesto de que las normas de organización y
+artículo 29.4 b) del [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, del Consell, en el supuesto de que las normas de organización y
 funcionamiento del centro prevean el uso del uniforme escolar para el alumnado, este no podrá incluir piezas obligatorias
 diferenciadas por sexo que pudieran constituir discriminación y limitación en la libre elección del tipo de prendas de vestir
 para el alumnado.
@@ -1590,7 +1599,7 @@ d) Los posibles accesos que realiza la aplicación a otros datos almacenados en 
 aplicaciones informáticas o a sus sensores.
 e) Las posibles comunicaciones de datos a terceros y su identidad, así como la finalidad por la cual se ceden.
 f) La ubicación de los datos y sus periodos de conservación.
-8. En todos los casos, se atenderá a lo que establece la disposición adicional sexta del Decreto 96/2026, de 19 de
+8. En todos los casos, se atenderá a lo que establece la disposición adicional sexta del [Decreto 96/2026](../03_ordenacion_curricular_y_ensenanzas/D96_2026_modificacion_ordenacion_curriculo_educacion_primaria.md), de 19 de
 junio, del Consell, por el que se modifica el [Decreto 106/2022](../03_ordenacion_curricular_y_ensenanzas/D106_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto, del Consell, de ordenación y el currículo de
 la etapa de Educación Primaria (DOGV 10391, 25.06.2026), sobre la utilización de dispositivos digitales como herramienta
 de trabajo en los centros públicos y privados concertados de la Comunitat Valenciana.
@@ -1667,7 +1676,7 @@ de referencia un centro de atención primaria y un centro de salud pública para
 la salud y para comunicarse en relación con los problemas de salud que afecten a la población escolar. Las direcciones de
 los centros educativos tendrán que dirigirse a los centros de atención primaria o de salud pública de referencia para pedir la
 asistencia sanitaria para el alumnado con enfermedades crónicas que pudiera requerir de una atención específica.
-3. Según el punto cuarto del resuelvo vigésimo cuarto de la Resolución de 25 de febrero de 2026, de la Dirección
+3. Según el punto cuarto del resuelvo vigésimo cuarto de la [Resolución de 25 de febrero de 2026](../05_alumnado_y_servicios_escolares/R25_2_2026_calendario_instrucciones_admision_alumnado_2026_2027.md), de la Dirección
 General de Centros Docentes, por la que se establece el calendario y se dictan instrucciones respecto al procedimiento de
 admisión del alumnado en los centros docentes sostenidos con fondos públicos de la Comunitat Valenciana que imparten
 enseñanzas de Educación Infantil, Educación Primaria, Educación Secundaria Obligatoria y Bachillerato, y en los centros
@@ -1890,7 +1899,7 @@ Docentes con anterioridad al último día hábil del mes de enero para que tenga
 ### 3.4. Elaboración, aprobación, difusión, seguimiento y evaluación
 
 1. En cumplimiento de lo dispuesto en el artículo 124 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de Educación, y del artículo 8 del
-Decreto 193/2025 del Consell, los centros educativos, en el ejercicio de su autonomía, elaborarán sus normas de
+[Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md) del Consell, los centros educativos, en el ejercicio de su autonomía, elaborarán sus normas de
 organización y funcionamiento. La dirección o titularidad del centro coordinará su redacción, de acuerdo con las
 necesidades organizativas y pedagógicas del centro y con la normativa vigente.
 2. Las normas de organización y funcionamiento serán aprobadas por el Consejo Escolar del centro.
@@ -1900,7 +1909,7 @@ electrónicos o telemáticos, a todos los miembros de la comunidad educativa par
 finalización del curso escolar se pueda realizar la correspondiente evaluación.
 5. La evaluación permitirá la incorporación de las modificaciones que se consideren oportunas para una mejor
 adecuación a la realidad y necesidades del centro y que tendrán vigencia al curso siguiente de ser aprobadas.
-6. De acuerdo con el artículo 8 del Decreto 193/2025, de 12 de diciembre, corresponde a la dirección del centro
+6. De acuerdo con el artículo 8 del [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, corresponde a la dirección del centro
 coordinar las propuestas de actualización de las normas de organización y funcionamiento, y proponer a la comunidad
 educativa actuaciones que mejoren la convivencia en el centro y fomenten un clima escolar adecuado que prevenga
 cualquier forma de acoso, garantizando la prevención y la mediación en la resolución de conflictos en el centro.
@@ -1948,7 +1957,7 @@ calendarios y otras informaciones relativas a los recursos humanos y materiales 
 4.2.1.1. Horario general del centro
 1. El horario se ajustará a lo que disponen los artículos 16 y 18 del [Decreto 106/2022](../03_ordenacion_curricular_y_ensenanzas/D106_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto, del Consell,
 el artículo 13 del [Decreto 100/2022](../03_ordenacion_curricular_y_ensenanzas/D100_2022_ordenacion_curriculo_educacion_infantil.md), de 29 de julio, del Consell, el artículo 69 del [Decreto 253/2019](../02_gestion_y_administracion_centros/D253_2019_organizacion_funcionamiento_centros_infantil_primaria.md) de 29 de noviembre,
-del Consell, y el artículo 3 de la Orden 9/2022, de 25 de febrero, de la Conselleria de Educación, Cultura y Deporte.
+del Consell, y el artículo 3 de la [Orden 9/2022](./O9_2022_regulacion_procedimiento_modificacion_jornada_escolar.md), de 25 de febrero, de la Conselleria de Educación, Cultura y Deporte.
 2. El horario general del centro reflejará todas las actividades de este y se acomodará al mejor aprovechamiento de
 las actividades docentes y a las particularidades del centro. Este horario general transcurrirá entre la apertura y el cierre de
 las instalaciones durante el curso escolar, y tendrá que especificar:
@@ -1970,7 +1979,7 @@ a) El centro docente permanecerá abierto del mes de octubre al mes de mayo, con
 horas hasta las 17.00 horas.
 b) En los centros públicos y privados concertados la jornada escolar diaria empezará, con carácter general, a las
 09.00 horas y finalizará a las 17.00 horas. Excepcionalmente, los centros podrán solicitar la modificación de la jornada
-escolar autorizada, de acuerdo con los procedimientos establecidos en la Orden 9/2022, de 25 de febrero, de la Conselleria
+escolar autorizada, de acuerdo con los procedimientos establecidos en la [Orden 9/2022](./O9_2022_regulacion_procedimiento_modificacion_jornada_escolar.md), de 25 de febrero, de la Conselleria
 de Educación, Cultura y Deporte.
 c) Durante los meses de junio y septiembre las actividades escolares del alumnado se podrán llevar a cabo, con
 carácter general, durante la mañana en jornada continuada de 09.00 horas a 13.00 horas.
@@ -1980,7 +1989,7 @@ confeccionar el horario del alumnado participante en este programa, de acuerdo c
 de febrero, de la Conselleria de Educación, Investigación, Cultura y Deporte, modificado por la Orden 4/2026, de 1 de
 abril, de la Conselleria de Educación, Cultura y Universidades. 
 7. Los centros que quieran modificar su jornada escolar, a cualquiera de estas modalidades: partida, flexible o
-continua, tendrán que solicitarlo de acuerdo con el procedimiento establecido en el artículo 13 de la Orden 9/2022, de 25 de
+continua, tendrán que solicitarlo de acuerdo con el procedimiento establecido en el artículo 13 de la [Orden 9/2022](./O9_2022_regulacion_procedimiento_modificacion_jornada_escolar.md), de 25 de
 febrero, de la Conselleria de Educación, Cultura y Deporte, para lo cual, la dirección general competente en materia de
 ordenación académica de las etapas de Educación Infantil y Educación Primaria publicará una resolución anual de
 calendario para adecuar el procedimiento de modificación de la jornada de los centros que lo soliciten en el curso
@@ -2011,7 +2020,7 @@ el periodo escolar, incluyendo los meses de junio y septiembre.
 del [Decreto 100/2022](../03_ordenacion_curricular_y_ensenanzas/D100_2022_ordenacion_curriculo_educacion_infantil.md), de 29 de julio, del Consell.
 3. La distribución del horario lectivo se adecuará a lo establecido para los diferentes ciclos y para las diferentes
 áreas de la Educación Primaria en el artículo 16 y en el anexo IV del [Decreto 106/2022](../03_ordenacion_curricular_y_ensenanzas/D106_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto, del Consell,
-modificado por el Decreto 96/2026, de 19 de junio, del Consell.
+modificado por el [Decreto 96/2026](../03_ordenacion_curricular_y_ensenanzas/D96_2026_modificacion_ordenacion_curriculo_educacion_primaria.md), de 19 de junio, del Consell.
 4. Para la elaboración de los horarios del alumnado deberá tenerse en cuenta el Programa de lenguas vehiculares
 del centro educativo, que establece la concreción de la proporción de lenguas vehiculares en el centro docente para el curso
 escolar, en el marco de lo dispuesto en la [Ley 1/2024](../../../estatal/03_ordenacion_curricular_y_ensenanzas/L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md), de 27 de junio, de la Generalitat.
@@ -2105,7 +2114,7 @@ didácticos, así como hacia la elaboración de materiales propios.
 currículo de la materia correspondiente o por materiales curriculares de elaboración propia que se ajusten a la normativa
 
 vigente en la Comunitat Valenciana, garantizando en todo caso la accesibilidad al currículo al alumnado con necesidades
-específicas de apoyo educativo y de acuerdo con la Disposición Adicional 6ª del Decreto 96/2026, de 19 de junio, del
+específicas de apoyo educativo y de acuerdo con la Disposición Adicional 6ª del [Decreto 96/2026](../03_ordenacion_curricular_y_ensenanzas/D96_2026_modificacion_ordenacion_curriculo_educacion_primaria.md), de 19 de junio, del
 Consell, de modificación del [Decreto 106/2022](../03_ordenacion_curricular_y_ensenanzas/D106_2022_ordenacion_curriculo_educacion_primaria.md).
 6. La relación de los libros de texto y el resto de los materiales curriculares, seleccionados en cada centro por el
 órgano competente, se expondrán en el tablón de anuncios y en la página web del centro, durante el mes de junio. Se tendrá
@@ -2141,7 +2150,7 @@ inspección que ejerce la Administración educativa sobre la totalidad de elemen
 aprendizaje, que tiene que velar por el respeto a los principios y valores contenidos en la Constitución y en lo dispuesto en
 la LOMLOE.
 4.2.1.6. Utilización de dispositivos digitales como herramienta de trabajo.
-1. La Disposición Adicional sexta del Decreto 96/2026, de 19 de junio, del Consell, por el que se modifica el
+1. La Disposición Adicional sexta del [Decreto 96/2026](../03_ordenacion_curricular_y_ensenanzas/D96_2026_modificacion_ordenacion_curriculo_educacion_primaria.md), de 19 de junio, del Consell, por el que se modifica el
 [Decreto 106/2022](../03_ordenacion_curricular_y_ensenanzas/D106_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto, de ordenación y currículo de la etapa de Educación Primaria (DOGV 10391,
 25.06.2026), regula el uso de dispositivos digitales como herramienta de trabajo en los centros públicos y privados
 concertados de la Comunitat Valenciana.
@@ -2233,7 +2242,7 @@ f) Orden 53/2012, de 8 de agosto, de la Conselleria de Educación, Formación y 
 servicio de comedor escolar en los centros docentes no universitarios de titularidad de la Generalitat dependientes de la
 Conselleria con competencia en materia de educación (DOGV 6839, 13.08.2012), modificada por la Orden 43/2016, de 3
 de agosto, de la Conselleria de Educación, Investigación, Cultura y Deporte (DOGV 7845, 05.08.2016).
-g) Orden 9/2022, de 25 de febrero, de la Conselleria de Educación, Cultura y Deporte, por la que se regulan las
+g) [Orden 9/2022](./O9_2022_regulacion_procedimiento_modificacion_jornada_escolar.md), de 25 de febrero, de la Conselleria de Educación, Cultura y Deporte, por la que se regulan las
 condiciones y el procedimiento de solicitud y de autorización de modificación de la jornada escolar en los centros
 sostenidos con fondos públicos de segundo ciclo de Educación Infantil y de Educación Primaria del sistema educativo
 valenciano (DOGV 9287, 28.02.2022).
@@ -2273,7 +2282,7 @@ actividad que se llevará a cabo.
 alumnado en las actividades extraescolares. Cuando se trate de la participación de alumnado con necesidades específicas de
 apoyo educativo, se facilitará la participación de las familias y/o de los agentes externos.
 11. En los centros con jornada continua autorizada, las actividades extraescolares realizadas en la jornada escolar
-fuera del horario lectivo, se atenderá a lo descrito en el artículo 4 de la Orden 9/2022, de 25 de febrero, de la Conselleria de
+fuera del horario lectivo, se atenderá a lo descrito en el artículo 4 de la [Orden 9/2022](./O9_2022_regulacion_procedimiento_modificacion_jornada_escolar.md), de 25 de febrero, de la Conselleria de
 Educación, Cultura y Deporte y a la correspondiente resolución anual sobre las instrucciones relativas a su procedimiento.
 El número de actividades y su duración deben estar definidas en el proyecto, así como la financiación de estas, si la
 hubiera. Será necesario detallar el grado de implicación del Ayuntamiento, las entidades culturales y deportivas, las
@@ -2418,7 +2427,7 @@ Las líneas generales que deberán centrar el diseño anual que los centros tend
 partir de las medidas de respuesta educativa para la inclusión del alumnado que hayan establecido, y que están descritas en
 el apartado 1.2.7.2 de estas instrucciones.
 4.2.2.1.b. Propuesta pedagógica de ciclo
-1. De acuerdo con el Decreto 96/2026, de 19 de junio, del Consell, por el que se modifica el [Decreto 106/2022](../03_ordenacion_curricular_y_ensenanzas/D106_2022_ordenacion_curriculo_educacion_primaria.md), de
+1. De acuerdo con el [Decreto 96/2026](../03_ordenacion_curricular_y_ensenanzas/D96_2026_modificacion_ordenacion_curriculo_educacion_primaria.md), de 19 de junio, del Consell, por el que se modifica el [Decreto 106/2022](../03_ordenacion_curricular_y_ensenanzas/D106_2022_ordenacion_curriculo_educacion_primaria.md), de
 5 de agosto, del Consell, de ordenación y currículo de la etapa de Educación Primaria (DOGV 10391, 25.06.2026), la
 concreción curricular es un documento que forma parte del proyecto educativo del centro y cuya elaboración corresponderá
 a la Comisión de coordinación pedagógica (COCOPE), de acuerdo con los criterios establecidos por el claustro.
@@ -2492,7 +2501,7 @@ de acuerdo con los criterios adoptados por la COCOPE y en el marco de la evaluac
 d) Se tienen que incorporar medidas para difundir las buenas prácticas en el uso de las tecnologías de la
 información y comunicación, así como medidas dirigidas a la sensibilización, prevención y erradicación de cualquier tipo
 de violencia y discriminación.
-e) De acuerdo con el artículo 32 del Decreto 193/2025, de 12 de diciembre, del Consell, se tienen que establecer
+e) De acuerdo con el artículo 32 del [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, del Consell, se tienen que establecer
 aspectos que favorezcan una convivencia escolar asertiva y una resolución pacífica de los conflictos.
 f) De acuerdo con las Instrucciones del Secretario Autonómico para la atención educativa del alumnado de la
 Comunitat Valenciana ante el cierre temporal de centros docentes que imparten educación infantil, educación primaria,
@@ -2502,7 +2511,7 @@ suspensión de la actividad lectiva de los centros educativos, de manera que se 
 clave y que se permita la continuidad del proceso de enseñanza aprendizaje.
 4.2.2.1.d. Actividades del equipo de Orientación Educativa
 1. Los equipos de orientación educativa tienen que planificar sus actividades de acuerdo con lo dispuesto en el
-artículo 11 de la Orden 10/2023, de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte.
+artículo 11 de la [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte.
 2. Las agrupaciones de orientación de zona y las agrupaciones de orientación singulares tienen que realizar, al final
 del curso escolar, una valoración de las tareas llevadas a cabo en los centros, así como las actuaciones conjuntas
 implementadas en el seno de la misma y hacer propuestas de mejora. Estas conclusiones se incorporarán a la memoria final
@@ -2532,7 +2541,7 @@ realizadas durante el curso anterior.
 Como consecuencia del análisis de los resultados de la evaluación de diagnóstico, los centros educativos
 incorporarán en el Plan de actuación para la mejora (PAM) las medidas correspondientes. A tales efectos, los centros
 dispondrán en el tercer ciclo de la etapa de Educación Primaria de un tiempo de libre disposición, según se establece en el
-anexo IV del Decreto 96/2026, de 19 de junio, del Consell, por el que se modifica el [Decreto 106/2022](../03_ordenacion_curricular_y_ensenanzas/D106_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto, del
+anexo IV del [Decreto 96/2026](../03_ordenacion_curricular_y_ensenanzas/D96_2026_modificacion_ordenacion_curriculo_educacion_primaria.md), de 19 de junio, del Consell, por el que se modifica el [Decreto 106/2022](../03_ordenacion_curricular_y_ensenanzas/D106_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto, del
 Consell, de ordenación y el currículo de la etapa de Educación Primaria (DOGV 10391, 25.06.2026). Dicho tiempo tendrá
 
 carácter curricular y podrá emplearse para la ampliación horaria de las áreas instrumentales: Matemáticas, Valenciano:
@@ -2661,7 +2670,7 @@ correspondiente.
 1. La composición y los aspectos generales de la organización de los equipos de Orientación Educativa, en los
 centros docentes de titularidad de la Generalitat que imparten enseñanzas de Educación Infantil y Primaria y de Educación
 Especial, están reguladas en los artículos 5 y 6 del [Decreto 72/2021](../06_atencion_diversidad_y_orientacion/D72_2021_organizacion_orientacion_educativa_profesional.md), de 21 de mayo, del Consell y en el capítulo I del título
-IV de la Orden 10/2023, de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte.
+IV de la [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte.
 2. Los criterios pedagógicos para la elaboración de los horarios del personal docente y del personal no docente de
 atención educativa que forma parte de los equipos de Orientación Educativa se realizará teniendo en cuenta la normativa
 reguladora en la materia, así como la normativa vigente por la que se da publicidad a los correspondientes pactos acordados
@@ -2669,11 +2678,11 @@ en las mesas de la función pública.
 3. Para garantizar una atención adecuada a todos los equipos de ciclo y la coordinación interna del equipo de
 Orientación Educativa, en cuanto que constituye un órgano de coordinación y orientación en sí mismo, el personal que lo
 conforma estará adscrito al equipo y no pertenecerá a ningún ciclo.
-4. Será aplicable el Decreto 193/2025, de 12 de diciembre, del Consell; el [Decreto 253/2019](../02_gestion_y_administracion_centros/D253_2019_organizacion_funcionamiento_centros_infantil_primaria.md), de 29 de noviembre,
+4. Será aplicable el [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, del Consell; el [Decreto 253/2019](../02_gestion_y_administracion_centros/D253_2019_organizacion_funcionamiento_centros_infantil_primaria.md), de 29 de noviembre,
 del Consell; el [Decreto 104/2018](../06_atencion_diversidad_y_orientacion/D104_2018_principios_equidad_inclusion_sistema_educativo.md), de 27 de julio, del Consell; la Orden 20/2019, de 30 de abril, Conselleria de Educación,
-Investigación, Cultura y Deporte; y la Orden 10/2023, de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte.
+Investigación, Cultura y Deporte; y la [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte.
 5. El equipo de Orientación Educativa estará coordinado por el profesorado de Orientación Educativa o la persona
-que ejerce estas funciones, en las condiciones establecidas en el artículo 20 de la Orden 10/2023, de 22 de mayo, de la
+que ejerce estas funciones, en las condiciones establecidas en el artículo 20 de la [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la
 Conselleria de Educación, Cultura y Deporte.
 6. El personal docente especializado de apoyo de Pedagogía Terapéutica y Audición y Lenguaje destinado en las
 unidades específicas tiene que atender preferentemente al alumnado escolarizado en la unidad específica, pero cuando las
@@ -2714,7 +2723,7 @@ Público (BOE 236, 02.10.2015).
 4. Las funciones que deben ejercer los tutores y las tutoras son las que se indican en el artículo 41 del Decreto
 253/2019, de 29 de noviembre, del Consell. También será aplicable lo establecido en el artículo 19 del [Decreto 100/2022](../03_ordenacion_curricular_y_ensenanzas/D100_2022_ordenacion_curriculo_educacion_infantil.md),
 de 29 de julio, del Consell, los artículos 19 y 20 del [Decreto 106/2022](../03_ordenacion_curricular_y_ensenanzas/D106_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto, del Consell, así como en el artículo
-6 del Decreto 193/2025, de 12 de diciembre, del Consell.
+6 del [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, del Consell.
 5. La jefatura de estudios del centro debe coordinar el trabajo de las personas que ejerzan la tutoría, y para hacerlo,
 debe realizar las reuniones periódicas necesarias durante el curso, así como las requeridas para el desarrollo adecuado de
 esta función. La acción tutorial podrá complementarse mediante la utilización de plataformas electrónicas que proporcione
@@ -2738,7 +2747,7 @@ profesorado de Orientación Educativa para el desarrollo adecuado de esta funci�
 tutoría tiene que incluir, dentro del horario que comparte con su grupo de alumnado, una sesión semanal para desarrollar las
 tareas propias de tutoría.
 8. Dado que el estudio, y la correspondiente asistencia a clase respetando los horarios establecidos, está
-considerado como un deber del alumnado, de acuerdo con lo dispuesto en el artículo 30 del Decreto 193/2025, de 12 de
+considerado como un deber del alumnado, de acuerdo con lo dispuesto en el artículo 30 del [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de
 diciembre, del Consell, las faltas de asistencia del alumnado serán comunicadas a las personas progenitoras y/o personas
 tutoras legales del alumnado por el profesor tutor o profesora tutora con una periodicidad semanal. En caso de reiteración
 sin justificación, el tutor o tutora debe informar de ello a la jefatura de estudios para poner en marcha las actuaciones que se
@@ -2778,26 +2787,26 @@ hora lectiva semanal para cada figura de coordinación.
 #### 5.6.1. Persona coordinadora de las tecnologías de la información y comunicación
 
 La persona coordinadora de las tecnologías de la información y comunicación tiene que ejercer las tareas que se
-indican en el artículo 43.2 del [Decreto 253/2019](../02_gestion_y_administracion_centros/D253_2019_organizacion_funcionamiento_centros_infantil_primaria.md), de 29 de noviembre, y el artículo 11 del Decreto 193/2025, de 12 de
+indican en el artículo 43.2 del [Decreto 253/2019](../02_gestion_y_administracion_centros/D253_2019_organizacion_funcionamiento_centros_infantil_primaria.md), de 29 de noviembre, y el artículo 11 del [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de
 diciembre, del Consell.
 
 #### 5.6.2. Persona coordinadora de formación
 
 La persona coordinadora de formación tiene que ejercer las funciones que se indican en el artículo 44 del Decreto
-253/2019, de 29 de noviembre, y el artículo 11 del Decreto 193/2025, de 12 de diciembre, del Consell.
+253/2019, de 29 de noviembre, y el artículo 11 del [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, del Consell.
 
 #### 5.6.3. Persona coordinadora de bienestar y protección
 
-1. De acuerdo con lo dispuesto en la disposición final segunda del Decreto 193/2025, de 12 de diciembre, del
+1. De acuerdo con lo dispuesto en la disposición final segunda del [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, del
 Consell, se modifica el nombre de la coordinación de Igualdad y Convivencia regulada en el [Decreto 253/2019](../02_gestion_y_administracion_centros/D253_2019_organizacion_funcionamiento_centros_infantil_primaria.md), y el
-Decreto 105/2022, del Consell, y será denominada coordinación de bienestar y protección de acuerdo con el artículo 124.5
+[Decreto 105/2022](../02_gestion_y_administracion_centros/D105_2022_organizacion_funcionamiento_centros_formacion_profesional_valencia.md), del Consell, y será denominada coordinación de bienestar y protección de acuerdo con el artículo 124.5
 de la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación como consecuencia de las modificaciones establecidas por la Ley
 orgánica 3/2020, de 29 de diciembre.
 2. La figura de coordinación de bienestar y protección se establecerá en todos los centros educativos, para el
 adecuado tratamiento de los derechos de la infancia y adolescencia, de acuerdo con el artículo 35 de la Ley orgánica
 8/2021, de 4 de junio, de protección integral de la infancia y la adolescencia frente a la violencia.
 3. Las funciones de la persona coordinadora de bienestar y protección serán las que indica el artículo 45 del
-[Decreto 253/2019](../02_gestion_y_administracion_centros/D253_2019_organizacion_funcionamiento_centros_infantil_primaria.md), de 29 de noviembre, y el artículo 11 del Decreto 193/2025, de 12 de diciembre, del Consell.
+[Decreto 253/2019](../02_gestion_y_administracion_centros/D253_2019_organizacion_funcionamiento_centros_infantil_primaria.md), de 29 de noviembre, y el artículo 11 del [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, del Consell.
 
 #### 5.6.4. Persona coordinadora del Programa de reutilización de libros y materiales curriculares
 
@@ -2806,7 +2815,7 @@ funciones que se indican en el artículo 46 del [Decreto 253/2019](../02_gestion
 
 #### 5.6.5. Persona coordinadora de la agrupación de orientación de zona
 
-1. De acuerdo con el artículo 29 de la Orden 10/2023, de 22 de mayo, de la Conselleria de Educación, Cultura y
+1. De acuerdo con el artículo 29 de la [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la Conselleria de Educación, Cultura y
 Deporte, cada agrupación de orientación de zona contará con una persona coordinadora de la especialidad de orientación
 educativa, la cual será elegida por el resto de los miembros en la primera reunión del mes de septiembre, preferentemente
 entre aquellas que atiendan a centros con menos unidades o menos complejidad y tengan destino definitivo en el centro.
@@ -2968,7 +2977,7 @@ distribución entre las horas dedicadas a la intervención directa con el alumna
 orientación educativa y profesional y las dedicadas al asesoramiento sociopsicopedagógico a la comunidad educativa.
 d) Con carácter general, las reuniones con la agrupación de orientación de zona y la coordinación territorial de la
 orientación se realizarán los viernes por la mañana, en las condiciones que se determinan en los artículos 28 y 45 de la
-Orden 10/2023, de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte.
+[Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte.
 e) Como personal docente, el profesorado de Orientación Educativa tendrá que realizar tareas para la adecuada
 atención al alumnado durante el tiempo lectivo de recreo, de acuerdo con lo que establece el artículo 70 del Decreto
 253/2019, de 29 de noviembre, del Consell. Estas tareas se dedicarán preferentemente a la observación del alumnado y de
@@ -3133,7 +3142,7 @@ de los diversos órganos o equipos. Las reuniones del Consejo Escolar del centro
 permitan la asistencia de todos los sectores representados.
 3. Para el profesorado de orientación educativa será obligatoria la asistencia a las reuniones de la agrupación de
 zona y/o singulares de orientación y de la coordinación territorial de la orientación a las cuales sea convocado, en las
-condiciones que se establecen en los artículos 28, 30 y 45 de la Orden 10/2023, de 22 de mayo, de la Conselleria de
+condiciones que se establecen en los artículos 28, 30 y 45 de la [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la Conselleria de
 Educación, Cultura y Deporte.
 4. Respecto a la asistencia a reuniones de los órganos de gobierno y de coordinación, se cumplirá con la
 obligatoriedad regulada en los artículos 28, 33, 35 y 37 del [Decreto 253/2019](../02_gestion_y_administracion_centros/D253_2019_organizacion_funcionamiento_centros_infantil_primaria.md), de 29 de noviembre, del Consell, y respecto
@@ -3350,7 +3359,7 @@ equiparables al resto de áreas.
 
 #### 7.2.1. Evaluación de los procesos de aprendizaje y enseñanza e información a las familias
 
-De acuerdo con el Decreto 96/2026, de 19 de junio, del Consell, por el que se modifica el [Decreto 106/2022](../03_ordenacion_curricular_y_ensenanzas/D106_2022_ordenacion_curriculo_educacion_primaria.md), de 5
+De acuerdo con el [Decreto 96/2026](../03_ordenacion_curricular_y_ensenanzas/D96_2026_modificacion_ordenacion_curriculo_educacion_primaria.md), de 19 de junio, del Consell, por el que se modifica el [Decreto 106/2022](../03_ordenacion_curricular_y_ensenanzas/D106_2022_ordenacion_curriculo_educacion_primaria.md), de 5
 de agosto, del Consell, de ordenación y currículo de la etapa de Educación Primaria (DOGV 10391, 25.06.2026):
 1. Los centros docentes emplearán instrumentos de evaluación variados, diversos, accesibles y adaptados a las
 distintas situaciones de aprendizaje que permitan la valoración objetiva de todo el alumnado.
@@ -3374,11 +3383,11 @@ la [Ley 1/2024](../../../estatal/03_ordenacion_curricular_y_ensenanzas/L1_2024_r
 1. Para las enseñanzas de Educación Primaria se aplicarán los artículos 21 y 22 del [Decreto 106/2022](../03_ordenacion_curricular_y_ensenanzas/D106_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de
 agosto, del Consell.
 2. Las propuestas pedagógicas de ciclo se tienen que ajustar a lo dispuesto en el artículo 22 del [Decreto 106/2022](../03_ordenacion_curricular_y_ensenanzas/D106_2022_ordenacion_curriculo_educacion_primaria.md),
-de 5 de agosto, del Consell, modificado por el Decreto 96/2026, de 19 de junio, del Consell, por el que se modifica el
+de 5 de agosto, del Consell, modificado por el [Decreto 96/2026](../03_ordenacion_curricular_y_ensenanzas/D96_2026_modificacion_ordenacion_curriculo_educacion_primaria.md), de 19 de junio, del Consell, por el que se modifica el
 [Decreto 106/2022](../03_ordenacion_curricular_y_ensenanzas/D106_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto, del Consell, de ordenación y el currículo de la etapa de Educación Primaria (DOGV
 10391, 25.06.2026); así como a lo que se indica en el apartado 4.2.2.1.b de estas instrucciones.
 3. Las programaciones de aula se han de ajustar a lo que dispone el artículo 23 del [Decreto 106/2022](../03_ordenacion_curricular_y_ensenanzas/D106_2022_ordenacion_curriculo_educacion_primaria.md), de 5 agosto,
-del Consell, modificado por el Decreto 96/2026, de 19 de junio, del Consell, por el que se modifica el [Decreto 106/2022](../03_ordenacion_curricular_y_ensenanzas/D106_2022_ordenacion_curriculo_educacion_primaria.md), de
+del Consell, modificado por el [Decreto 96/2026](../03_ordenacion_curricular_y_ensenanzas/D96_2026_modificacion_ordenacion_curriculo_educacion_primaria.md), de 19 de junio, del Consell, por el que se modifica el [Decreto 106/2022](../03_ordenacion_curricular_y_ensenanzas/D106_2022_ordenacion_curriculo_educacion_primaria.md), de
 5 de agosto, del Consell, de ordenación y currículo de la etapa de Educación Primaria (DOGV 10391, 25.06.2026) y se
 adecuarán a las circunstancias del alumnado en coherencia con la línea pedagógica del centro, especialmente el alumnado
 en situaciones de mayor vulnerabilidad.
@@ -3455,7 +3464,7 @@ artículo 68 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_o
 
 ### 8.1. Derechos y deberes del alumnado
 
-Es aplicable lo dispuesto en los artículos 29 y 30 del Decreto 193/2025, de 12 de diciembre, del Consell, en los que
+Es aplicable lo dispuesto en los artículos 29 y 30 del [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, del Consell, en los que
 se regulan los derechos y deberes del alumnado.
 
 ### 8.2. Utilización de las lenguas cooficiales en exámenes y pruebas de evaluación
@@ -3545,11 +3554,11 @@ Será preceptivo que los equipos de Orientación Educativa realicen una evaluaci
 informe correspondiente, que recoge las conclusiones del procedimiento de evaluación sociopsicopedagógico, justifica la
 propuesta de medidas de respuesta y aporta las orientaciones para desarrollarlas y para elaborar, en su caso, el Plan de
 actuación personalizado (PAP), en el supuesto de que las necesidades comporten la aplicación de alguna de las medidas
-descritas en la disposición final primera de la Orden 10/2023, de 22 de mayo, de la Conselleria de Educación, Cultura y
+descritas en la disposición final primera de la [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la Conselleria de Educación, Cultura y
 Deporte, de modificaciones de la Orden 20/2019, de 30 de abril.
 4. El contenido y procedimiento para la evaluación y desarrollo del PAP, así como los supuestos en que se tiene
 que elaborar, se concretan en el capítulo III de la Orden 20/2019, de 30 de abril, de la Conselleria de Educación,
-Investigación, Cultura y Deporte, modificada por la disposición final primera de la Orden 10/2023, de 22 de mayo, de la
+Investigación, Cultura y Deporte, modificada por la disposición final primera de la [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la
 Conselleria de Educación, Cultura y Deporte, así como en la Resolución de 23 de diciembre de 2021, de la directora
 general de Inclusión Educativa.
 5. Las medidas de respuesta educativa a la inclusión se organizan en cuatro niveles de concreción, de acuerdo con
@@ -3600,7 +3609,7 @@ Conselleria de Educación, Investigación, Cultura y Deporte, modificada por la 
 10/2023, de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte.
 9. Los criterios para la atención educativa domiciliaria y hospitalaria son los establecidos en los artículos 55, 56,
 57, 58 y 59 de la Orden 20/2019, de 30 de abril, de la Conselleria de Educación, Investigación, Cultura y Deporte,
-modificada por la disposición final primera de la Orden 10/2023, de 22 de mayo, de la Conselleria de Educación, Cultura y
+modificada por la disposición final primera de la [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la Conselleria de Educación, Cultura y
 Deporte y en la resolución dictada al efecto por la dirección general con competencia en educación inclusiva.
 10. Para la adecuada atención conjunta con la Conselleria de Sanidad del alumnado con problemas de salud mental,
 hay que ajustarse a lo que establece la Resolución conjunta de 11 de diciembre de 2017 de la Conselleria de Educación,
@@ -3608,7 +3617,7 @@ Investigación, Cultura y Deporte y de la Conselleria de Sanidad Universal y Sal
 11. Los criterios para la escolarización del alumnado con necesidades educativas especiales, así como el
 procedimiento para determinar la modalidad de escolarización y las condiciones para hacerla efectiva en los centros
 ordinarios, están regulados en la sección primera del capítulo VI de la Orden 20/2019, de 30 de abril, de la Conselleria de
-Educación, Investigación, Cultura y Deporte así como en la disposición final primera de la Orden 10/2023, de 22 de mayo,
+Educación, Investigación, Cultura y Deporte así como en la disposición final primera de la [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo,
 de la Conselleria de Educación, Cultura y Deporte, que modifica algunos aspectos de la Orden 20/2019, de 30 de abril y en
 la Instrucción de 17 de febrero de 2026, de la directora general de Innovación e Inclusión Educativa.
 12. En los grupos que escolaricen alumnado con necesidades educativas especiales se podrá aplicar una reducción
@@ -3621,7 +3630,7 @@ de la directora general de Innovación e Inclusión Educativa.
 necesidades específicas de apoyo educativo y de las necesidades de compensación de desigualdades lo tienen que realizar,
 incluyendo la colegiación, los equipos de Orientación Educativa, en el marco de las agrupaciones de orientación de zona,
 de acuerdo con la Resolución de 23 de diciembre de 2021, de la directora general de Inclusión Educativa, la disposición
-final primera de la Orden 10/2023, de 22 de mayo, que modifica algunos aspectos de la Orden 20/2019, de 30 de abril y la
+final primera de la [Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, que modifica algunos aspectos de la Orden 20/2019, de 30 de abril y la
 Instrucción de 17 de febrero de 2026, de la directora general de Innovación e Inclusión Educativa.
 14. La adecuación lingüística individual contemplada en la [Ley 1/2024](../../../estatal/03_ordenacion_curricular_y_ensenanzas/L1_2024_regulan_ensenanzas_artisticas_superiores_establece_organizacion.md), de libertad educativa establece esta medida
 como una adaptación de acceso realizada de forma individual al alumnado, consistente en realizar una modificación de la
@@ -3698,10 +3707,10 @@ Universidades y Empleo, por la que se regula el procedimiento de admisión del a
 y privados concertados que imparten enseñanzas de Educación Infantil, Educación Primaria, Educación Secundaria
 
 Obligatoria y Bachillerato y en los centros de Educación Especial en la Comunitat Valenciana (DOGV 9836, 25.04.2024) y
-lo establecido en la Resolución de 25 de febrero de 2026, de la Dirección General de Centros Docentes.
+lo establecido en la [Resolución de 25 de febrero de 2026](../05_alumnado_y_servicios_escolares/R25_2_2026_calendario_instrucciones_admision_alumnado_2026_2027.md), de la Dirección General de Centros Docentes.
 2. Los centros docentes públicos y privados concertados están obligados a mantener escolarizado al alumnado
 hasta el final de la enseñanza obligatoria, excepto en el caso de un cambio de centro producido por voluntad familiar o por
-aplicación del artículo 26.2.h) del Decreto 193/2025, de 12 de diciembre, del Consell.
+aplicación del artículo 26.2.h) del [Decreto 193/2025](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md), de 12 de diciembre, del Consell.
 3. De acuerdo con el artículo 41.2 del Decreto 48/2024, de 23 de abril, del Consell por el que se regula el proceso
 de admisión en los centros docentes públicos y privados concertados que imparten enseñanzas de Educación Infantil,
 Educación Primaria, Educación Secundaria Obligatoria y Bachillerato, y en los centros de Educación Especial, en la
@@ -3749,7 +3758,7 @@ una copia del informe emitido por el personal sanitario de su Centro de Atenció
 donde se recogen estos aspectos.
 3. Los datos relativos al alumnado matriculado tienen que estar introducidos completamente, por parte de los
 centros educativos, antes del 30 de septiembre de 2026, de acuerdo con el apartado 5 del resuelvo vigésimo cuarto de la
-Resolución de 25 de febrero de 2026, de la Dirección General de Centros Docentes. Para ello, utilizarán el sistema de
+[Resolución de 25 de febrero de 2026](../05_alumnado_y_servicios_escolares/R25_2_2026_calendario_instrucciones_admision_alumnado_2026_2027.md), de la Dirección General de Centros Docentes. Para ello, utilizarán el sistema de
 gestión académica y administrativa ITACA.
 
 4. La matrícula del alumnado que no requiere proceso de admisión, contemplada en el artículo 3 de la Orden
@@ -3909,7 +3918,7 @@ Planes estratégicos - Educación y Formación Profesional - Generalitat Valenci
 información y de las comunicaciones, como consecuencia del ejercicio de las competencias atribuidas, por el artículo 20
 del Decreto 33/2026, de 27 de febrero, del Consell, de aprobación del Reglamento orgánico y funcional de la Conselleria de
 Economía, Hacienda y Administración Pública (DOGV 10315, 04.03.2026), en la Dirección General de Tecnologías de la
-Información y las Comunicaciones y el artículo 20 del Decreto 68/2026, de 4 de mayo, del Consell, de aprobación del
+Información y las Comunicaciones y el artículo 20 del [Decreto 68/2026](../01_marco_normativo_general_y_organico/D68_2026_reglamento_organico_funcional_conselleria_educacion.md), de 4 de mayo, del Consell, de aprobación del
 Reglamento orgánico y funcional de la Conselleria de Educación, Cultura y Universidades, también serán de aplicación las
 instrucciones establecidas por la dirección general de Infraestructuras Educativas, que pueden consultarse en el siguiente
 enlace: Instrucciones Generales - Educación y Formación Profesional - Generalitat Valenciana
@@ -4016,7 +4025,7 @@ servicios de confianza para las transacciones electrónicas en el mercado interi
 personal docente y del personal no docente de atención educativa, estará constituida por los siguientes elementos:
 a) Los elementos registrales que constan en el sistema ITACA, regulado por Decreto 51/2011, de 13 de mayo, del
 Consell.
-b) Los elementos registrales que constan en el sistema EDEN, regulado por Orden 5/2021, de 12 de febrero, de la
+b) Los elementos registrales que constan en el sistema EDEN, regulado por [Orden 5/2021](../07_convivencia_bienestar_y_protocolos/O5_2021_hoja_notificacion_atencion_socioeducativa_infantil_proteccion_alumnado_valencia.md), de 12 de febrero, de la
 Conselleria de Educación, Cultura y Deporte, por la que se regulan el contenido, uso y acceso al expediente docente
 electrónico normalizado (DOGV 9022, 17.02.2021).
 c) La identificación electrónica para el acceso a las redes y portales educativos, mediante el sistema que determine
@@ -4067,7 +4076,7 @@ k) Decreto 102/2025, de 8 de julio, del Consell, por el que se desarrollan la Le
 Generalitat, del deporte y la actividad física de la Comunitat Valenciana, y la Ley 2/2022, de 22 de julio de la Generalitat,
 de ordenación del ejercicio de las profesiones del deporte y la actividad física en la Comunitat Valenciana, y se regula el
 procedimiento de actuación de la Inspección deportiva (DOGV 10150, 14.07.2025).
-l) Orden 23/2021, de 6 de julio, de la Conselleria de Educación, Cultura y Deporte, por la que se determinan los
+l) [Orden 23/2021](../06_atencion_diversidad_y_orientacion/O23_2021_criterios_creacion_puestos_orientacion_educativa_unidades_especializadas_valencia.md), de 6 de julio, de la Conselleria de Educación, Cultura y Deporte, por la que se determinan los
 criterios de creación de puestos de profesorado de la especialidad de Orientación Educativa en los equipos de Orientación
 Educativa, y ordena la creación de las unidades especializadas de orientación (DOGV 9124, 09.07.2021).
 Además, se atenderá a diferentes estrategias y planes que contemplan medidas en el ámbito educativo, como el
@@ -4137,4 +4146,13 @@ competencias, los problemas que surjan de la aplicación de esta resolución.
 - [**D100/2022**](../03_ordenacion_curricular_y_ensenanzas/D100_2022_ordenacion_curriculo_educacion_infantil.md)
 - [**D106/2022**](../03_ordenacion_curricular_y_ensenanzas/D106_2022_ordenacion_curriculo_educacion_primaria.md)
 - [**R15_06_2026 Calendario Escolar Curso 2026 2027 Comunitat Valenciana**](./R15_6_2026_calendario_escolar_curso_2026_2027_comunitat_valenciana.md)
+- [**D68_2026 Reglamento Organico Funcional Conselleria Educacion Valencia**](../01_marco_normativo_general_y_organico/D68_2026_reglamento_organico_funcional_conselleria_educacion.md)
+- [**D96_2026 Modificacion Curriculo Educacion Primaria Valencia**](../03_ordenacion_curricular_y_ensenanzas/D96_2026_modificacion_ordenacion_curriculo_educacion_primaria.md)
+- [**D105/2022**](../02_gestion_y_administracion_centros/D105_2022_organizacion_funcionamiento_centros_formacion_profesional_valencia.md)
+- [**D193/2025**](../07_convivencia_bienestar_y_protocolos/D193_2025_convivencia_sistema_educativo_valenciano.md)
+- [**O10/2023**](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md)
+- [**O9/2022**](./O9_2022_regulacion_procedimiento_modificacion_jornada_escolar.md)
+- [**O23/2021**](../06_atencion_diversidad_y_orientacion/O23_2021_criterios_creacion_puestos_orientacion_educativa_unidades_especializadas_valencia.md)
+- [**O5/2021**](../07_convivencia_bienestar_y_protocolos/O5_2021_hoja_notificacion_atencion_socioeducativa_infantil_proteccion_alumnado_valencia.md)
+- [**R25_2_2026 Calendario Admision Alumnado 2026-2027 Valencia**](../05_alumnado_y_servicios_escolares/R25_2_2026_calendario_instrucciones_admision_alumnado_2026_2027.md)
 

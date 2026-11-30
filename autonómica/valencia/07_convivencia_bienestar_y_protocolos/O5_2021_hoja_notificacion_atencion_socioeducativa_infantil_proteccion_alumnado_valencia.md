@@ -31,8 +31,10 @@ relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-8-2021
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-val-d-104-2018
 ---
-
 # Orden 5/2021, de 15 de julio, de la Vicepresidencia y Conselleria de Igualdad y Políticas Inclusivas y de la Conselleria de Educación, Cultura y Deporte, por la que se aprueba la nueva Hoja de Notificación para la atención socioeducativa infantil y protección del alumnado menor de edad y se establece la coordinación interadministrativa para la protección integral de la infancia y adolescencia
 
 ## Preámbulo
@@ -50,17 +52,17 @@ PREÁMBULO
 Una de las actuaciones prioritarias en el marco de las competencias que la Generalitat tiene en materia de protección de la infancia y adolescencia, es la de impulsar acciones que contribuyan a mejorar los mecanismos de detección de casos de desprotección, así como optimizar la derivación y actuación coordinada de los distintos agentes implicados en la protección de las personas menores de edad.
 Es labor de la comunidad educativa en su conjunto, el conocimiento y difusión de los derechos de la infancia y adolescencia, así como el fomento de su respeto y protección. El profesorado de los centros y servicios educativos, especialmente el de Educación Infantil, Primaria y Secundaria Obligatoria, por su actividad, es uno de los agentes que mejor pueden observar la presencia de indicadores y factores de riesgo en el alumnado menor de edad que evidencien la necesidad de una atención socioeducativa, al mismo tiempo que pueden ofrecer un apoyo a las familias en la promoción del buen trato a la infancia y adolescencia.
 La
-Ley orgánica 2/2006, de 3 de mayo, de educación
+[Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 , modificada por la
 Llei orgànica 8/2013, de 9 de diciembre, en su disposición final primera
 por la que se modifica la
-Ley orgánica 8/1985, de 3 de julio, reguladora del derecho a la educación
+[Ley orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del derecho a la educación
 , establece que entre los diferentes derechos básicos que tiene el alumnado se encuentra el de la protección contra toda agresión física o moral, así como, a que se respeten su identidad, integridad y dignidad personales.
 El
 Decreto 39/2008, de 4 de abril
 , del Consell, sobre la convivencia en los centros docentes no universitarios sostenidos con fondos públicos y sobre los derechos y deberes del alumnado, padres, madres, tutores o tutoras, profesorado y personal de administración y servicios, contempla que el alumnado tiene derecho a la protección contra toda agresión física, sexual, psicológica, emocional o moral, no pudiendo ser objeto, en ningún caso, de tratos vejatorios o degradantes.
 El
-Decreto 104/2018, de 27 de julio
+[Decreto 104/2018](../06_atencion_diversidad_y_orientacion/D104_2018_principios_equidad_inclusion_sistema_educativo.md), de 27 de julio
 , del Consell, por el que se desarrollan los principios de equidad y de inclusión en el sistema educativo valenciano, en su preámbulo dice que asumir el principio de inclusión educativa y la educación para todas y todos implica poner el foco de atención sobre todo el alumnado, y en especial sobre las personas y colectivos que se encuentran en situación de mayor vulnerabilidad y en riesgo de exclusión educativa y social, por cualquier motivo. También, en el capítulo II, artículo 10, apartado 1 de este decreto, hace referencia a la necesidad de establecer modelos de intervención sistémicos y globales y de la necesidad de aplicar acuerdos y protocolos de colaboración y coordinación entre administraciones públicas: los diferentes departamentos de la conselleria competente en materia de educación; y entre consellerias, instituciones y organismos públicos implicados de ámbito autonómico, provincial, comarcal o local.
 La
 Orden 62/2014, de 28 de julio
@@ -171,7 +173,7 @@ Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de
 , relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos y por el que se deroga la Directiva 95/46/ CE (
 Reglamento general de protección de datos
 ), y en la
-Ley orgánica 3/2018, de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales
+[Ley orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales
 .
 La persona titular de la subsecretaría de la conselleria competente en materia de protección de la infancia y la adolescencia, como responsable de las actividades de tratamiento de los datos de carácter personal contenidos en las citadas actividades, garantizará:
 La aplicación de los principios de protección de datos reguladas en el
@@ -206,3 +208,15 @@ Segunda
 Entrada en vigor
 La presente orden entrará en vigor al día siguiente al de su publicación en el Diari Oficial de la Generalitat Valenciana.
 ## ANEXO I
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**D104_2018 Principios Equidad Inclusion Sistema Educativo**](../06_atencion_diversidad_y_orientacion/D104_2018_principios_equidad_inclusion_sistema_educativo.md)
+

@@ -27,15 +27,12 @@ tags:
 - la rioja
 - actividades lectivas
 - dias festivos
-relaciones:
-  deroga:
-  - norm-rio-r-4-6-2025
+relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-l-39-2015
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-rio-d-53-2023
 ---
-
 # Resolución 34/2026, de 14 de abril, de la Consejería de Educación y Empleo, por la que se establece el calendario escolar del curso académico 2026/2027, para los centros docentes no universitarios de la Comunidad Autónoma de La Rioja con excepción de las escuelas infantiles y centros privados de primer ciclo de Educación Infantil
 
 ## Preámbulo
@@ -374,3 +371,4 @@ Día de la Comunidad Educativa
 - [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 - [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - [**D53_2023 Estructura Organica Consejeria Educacion Empleo**](../01_marco_normativo_general_y_organico/D53_2023_estructura_organica_consejeria_educacion_empleo.md)
+

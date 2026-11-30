@@ -26,18 +26,11 @@ tags:
 - titulacion
 - lomloe
 - la_rioja
-relaciones:
-  desarrolla:
-  - norm-rio-d-41-2022
-  - norm-rio-d-42-2022
-  - norm-rio-d-43-2022
+relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
-- norma_id: norm-rio-d-41-2022
-- norma_id: norm-rio-d-42-2022
-- norma_id: norm-rio-d-43-2022
+- norma_id: norm-es-l-39-2015
 ---
-
 # Resolución 2/2023, de 18 de enero, de la Dirección General de Innovación Educativa, por la que se dictan instrucciones que concretan determinados aspectos sobre la evaluación, la promoción y la titulación en las etapas de Educación Primaria, Educación Secundaria Obligatoria y Bachillerato en la Comunidad Autónoma de La Rioja
 
 ## Preámbulo
@@ -55,7 +48,7 @@ El enfoque de la convivencia en un centro educativo debe tener una visión const
 La realidad de la educación en la actualidad y la propia normativa vigente obligan a diseñar nuevas estrategias para abordar las conductas disruptivas y favorecer la creación de un clima adecuado de convivencia. Dentro de estas medidas, parece conveniente la creación de un Aula de Convivencia (AC a partir de ahora), con un carácter marcadamente educativo y que, por un lado, permita sacar del aula ordinaria, aunque no de la dinámica del centro, al alumnado que impide el normal desarrollo de la clase, y, por otro, permitir la reflexión y trabajo del mismo en un espacio diferente. En este espacio, además, el alumnado debe adquirir y desarrollar una serie de valores y habilidades de comunicación y relación social. Es decir, el aula no debe ser nunca un lugar de castigo, sino que debe contribuir a mejorar su formación como personas.
 Vemos así que para conseguir una buena armonía en el centro y para lograr un clima participativo y democrático es necesario potenciar conductas positivas y acordes con esta exigencia. Surge así, el AC como elemento catalizador de las buenas prácticas de relación social del Centro y como lugar del que se desprenda una visión constructiva y positiva, con actuaciones encaminadas al desarrollo de comportamientos adecuados, tanto para convivir mejor, como para resolver conflictos o problemáticas que vayan surgiendo en el entorno educativo.
 La importancia de la convivencia ya queda reflejada en la normativa sobre educación. Así, la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , modificada por la
 Ley Orgánica 3/2020, de 29 de diciembre
 , en su artículo uno establece los principios en los que está inspirado el sistema educativo español, destacando entre ellos el de educación para la convivencia, el respeto, la prevención de conflictos y la resolución pacífica de los mismos.
@@ -75,7 +68,7 @@ Tercero.
 Contra la presente resolución que no pone fin a la vía administrativa, podrá interponerse recurso de alzada ante el Consejero de Educación, Cultura, Deporte y Juventud en el plazo de un mes desde el día siguiente a su publicación/notificación, de conformidad con los
 artículos 121
 y
-122 siguientes de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo común de las Administraciones Públicas
+122 siguientes de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo común de las Administraciones Públicas
 . Todo ello sin perjuicio de que pueda interponerse cualquier otro recurso de los previstos en la legislación vigente.
 ANEXOS
 Instrucciones que van a concretar la organización y funcionamiento del Aula de Convivencia en los centros docentes sostenidos con fondos públicos que impartan las enseñanzas de Educación Infantil, Educación Primaria, Educación Secundaria Obligatoria, Bachillerato, Formación Profesional y Enseñanzas de Régimen Especial en el ámbito de la Comunidad Autónoma de La Rioja durante el curso 2022-2023
@@ -273,3 +266,12 @@ Anexo 2: Ficha de seguimiento del alumno/a: a realizar por el profesor/a de guar
 Anexo 3: Calendario individualizado del alumno/a: a rellenar por el coordinador/a del aula cuando llega un alumno que va a permanecer toda una jornada o más en el aula. También puede realizarlo el profesorado que esté de guardia en el aula en ese momento.
 ## Anexo 4: Registro control de asistencia diario: a rellenar por el profesor/a de guardia que esté en el aula o por el coordinador/ a del AC.
 ## Anexo 5: Calendario de control de asistencia semanal del alumnado: a rellenar por el encargado del aula de convivencia de manera semanal.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+

@@ -29,20 +29,19 @@ fundamentos_derecho:
 - norma_id: norm-es-lo-8-1985
 - norma_id: norm-es-rd-95-2022
 ---
-
 # Decreto Foral 61/2022, de 1 de junio, por el que se establece el currículo de las enseñanzas de la etapa de Educación Infantil en la Comunidad Foral de Navarra
 
 ## Preámbulo
 
-La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación, introduce en la anterior redacción de la norma importantes cambios, muchos de ellos derivados, tal y como indica la propia ley en su exposición de motivos, de la conveniencia de revisar las medidas previstas en el texto original con objeto de adaptar el sistema educativo a los retos y desafíos del siglo XXI de acuerdo con los objetivos fijados por la Unión Europea y la UNESCO para la década 2020-2030.
+La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, introduce en la anterior redacción de la norma importantes cambios, muchos de ellos derivados, tal y como indica la propia ley en su exposición de motivos, de la conveniencia de revisar las medidas previstas en el texto original con objeto de adaptar el sistema educativo a los retos y desafíos del siglo XXI de acuerdo con los objetivos fijados por la Unión Europea y la UNESCO para la década 2020-2030.
 
 Atendiendo a este enfoque, el título preliminar de la Ley Orgánica 3/2020, de 29 de diciembre incluye entre los principios y fines de la educación el cumplimiento efectivo de los derechos de la infancia según lo establecido en la Convención sobre los Derechos del Niño de Naciones Unidas, la inclusión educativa y la aplicación de los principios del Diseño Universal para el Aprendizaje.
 
-Con relación a la Educación Infantil, el nuevo texto de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, incorpora a la ordenación y los principios pedagógicos de la etapa el respeto a la específica cultura de la infancia que definen la Convención sobre los Derechos del Niño y las Observaciones Generales de su Comité.
+Con relación a la Educación Infantil, el nuevo texto de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, incorpora a la ordenación y los principios pedagógicos de la etapa el respeto a la específica cultura de la infancia que definen la Convención sobre los Derechos del Niño y las Observaciones Generales de su Comité.
 
 Asimismo, se modifica la anterior distribución de competencias entre el Estado y las comunidades autónomas en lo relativo a los contenidos básicos de las enseñanzas mínimas. De este modo, corresponderá al Gobierno, previa consulta a las comunidades autónomas, fijar, en relación con los objetivos, competencias, contenidos y criterios de evaluación, los aspectos básicos del currículo, que constituyen las enseñanzas mínimas. Las administraciones educativas, a su vez, serán las responsables de establecer el currículo correspondiente para su ámbito territorial, del que formarán parte los aspectos básicos antes mencionados.
 
-Una vez publicado el Real Decreto 95/2022, de 1 de febrero, por el que se establece la ordenación y las enseñanzas mínimas de la Educación Infantil, corresponde al Gobierno de Navarra, asumiendo la responsabilidad atribuida por la propia ley orgánica, establecer, mediante el presente decreto foral, el currículo de las enseñanzas de la etapa de Educación Infantil en la Comunidad Foral de Navarra.
+Una vez publicado el [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1 de febrero, por el que se establece la ordenación y las enseñanzas mínimas de la Educación Infantil, corresponde al Gobierno de Navarra, asumiendo la responsabilidad atribuida por la propia ley orgánica, establecer, mediante el presente decreto foral, el currículo de las enseñanzas de la etapa de Educación Infantil en la Comunidad Foral de Navarra.
 
 El presente decreto foral define los objetivos, fines y principios generales y pedagógicos del conjunto de la etapa, así como las competencias clave cuyo desarrollo deberá iniciarse desde el comienzo mismo de la escolarización. Además, se recogen, para cada área, las competencias específicas previstas para la etapa, así como los criterios de evaluación y los saberes básicos establecidos para cada ciclo.
 
@@ -100,7 +99,7 @@ La finalidad de la Educación Infantil es contribuir al desarrollo integral y ar
 
 1. La Educación Infantil tiene carácter voluntario.
 
-2. El segundo ciclo de esta etapa educativa será gratuito. De conformidad con lo dispuesto en el artículo 5.2 del Real Decreto 95/2022, de 1 de febrero, en el marco del plan que, conforme a lo previsto en la disposición adicional tercera de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación, el Gobierno deberá establecer en colaboración con las administraciones educativas, se tenderá a la progresiva implantación del primer ciclo mediante una oferta pública suficiente y a la extensión de su gratuidad, priorizando el acceso del alumnado en situación de riesgo de pobreza y exclusión social y la situación de baja tasa de escolarización.
+2. El segundo ciclo de esta etapa educativa será gratuito. De conformidad con lo dispuesto en el artículo 5.2 del [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1 de febrero, en el marco del plan que, conforme a lo previsto en la disposición adicional tercera de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, el Gobierno deberá establecer en colaboración con las administraciones educativas, se tenderá a la progresiva implantación del primer ciclo mediante una oferta pública suficiente y a la extensión de su gratuidad, priorizando el acceso del alumnado en situación de riesgo de pobreza y exclusión social y la situación de baja tasa de escolarización.
 
 3. Con el objetivo de garantizar los principios de equidad e inclusión, la programación, la gestión y el desarrollo de la Educación Infantil atenderán a la compensación de los efectos que las desigualdades de origen cultural, social y económico tienen en el aprendizaje y en la evolución infantil, así como a la detección precoz y atención temprana de necesidades específicas de apoyo educativo.
 
@@ -196,7 +195,7 @@ h) Promover, aplicar y desarrollar las normas sociales que fomentan la igualdad 
 
 1. En Educación Infantil, la acción tutorial acompañará el proceso educativo individual y colectivo del alumnado, fomentando, asimismo, el respeto mutuo, el respeto a las diversidades y la cooperación entre iguales, con especial atención a la igualdad de género.
 
-2. Desde la acción tutorial se coordinará la intervención educativa y se mantendrá una relación permanente con las madres, padres, tutoras o tutores legales, a fin de facilitar el ejercicio de los derechos reconocidos en el artículo 4.1.d) y g) de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación.
+2. Desde la acción tutorial se coordinará la intervención educativa y se mantendrá una relación permanente con las madres, padres, tutoras o tutores legales, a fin de facilitar el ejercicio de los derechos reconocidos en el artículo 4.1.d) y g) de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación.
 
 ## Artículo 12. Evaluación.
 
@@ -242,7 +241,7 @@ El Departamento de Educación, mediante orden foral, regulará la implantación 
 
 ## Disposición Adicional Segunda. Enseñanzas de religión en el segundo ciclo de Educación Infantil.
 
-1. Las enseñanzas de religión se regirán por lo dispuesto en la disposición adicional primera del Real Decreto 95/2022, de 1 de febrero, por el que se establece la ordenación y las enseñanzas mínimas de la Educación Infantil.
+1. Las enseñanzas de religión se regirán por lo dispuesto en la disposición adicional primera del [Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1 de febrero, por el que se establece la ordenación y las enseñanzas mínimas de la Educación Infantil.
 
 2. Los centros educativos dispondrán las medidas organizativas para que las alumnas y los alumnos cuyas madres, padres, tutoras o tutores no hayan optado por que cursen enseñanzas de religión reciban la debida atención educativa.
 
@@ -276,7 +275,7 @@ El presente decreto foral entrará en vigor el día siguiente al de su publicaci
 
 ## ANEXO I
 
-La etapa de Educación Infantil supone el inicio del proceso de adquisición de las competencias clave para el aprendizaje permanente que aparecen recogidas en la Recomendación del Consejo de la Unión Europea de 22 de mayo de 2018. En este real decreto, estas competencias clave han sido adaptadas al contexto escolar, así como a los principios y fines del sistema educativo establecidos en la Ley Orgánica 2/2006, de 3 de mayo, de Educación. Dichas competencias son las siguientes:
+La etapa de Educación Infantil supone el inicio del proceso de adquisición de las competencias clave para el aprendizaje permanente que aparecen recogidas en la Recomendación del Consejo de la Unión Europea de 22 de mayo de 2018. En este real decreto, estas competencias clave han sido adaptadas al contexto escolar, así como a los principios y fines del sistema educativo establecidos en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación. Dichas competencias son las siguientes:
 
 - Competencia en comunicación lingüística.
 
@@ -298,7 +297,7 @@ De acuerdo con lo expresado en la Recomendación, no existe jerarquía entre las
 
 Se espera que la adquisición de estas competencias a lo largo de su escolarización permita al alumnado prepararse para afrontar con éxito los principales retos del siglo XXI: planificar hábitos de vida saludables, proteger el medioambiente, resolver conflictos de forma pacífica, actuar como consumidores responsables, usar de manera ética y eficaz las tecnologías, promover la igualdad de género, manejar la ansiedad que genera la incertidumbre, identificar situaciones de inequidad y desarrollar sentimientos de empatía, cooperar y convivir en sociedades abiertas y cambiantes, aceptar la discapacidad, apreciar el valor de la diversidad, formar parte de un proyecto colectivo y adquirir confianza en el conocimiento como motor del desarrollo. La respuesta a estos y otros desafíos -entre los que existe una absoluta interdependencia- necesita de los conocimientos, destrezas y actitudes que subyacen a las competencias clave y son abordados de manera global desde todas las áreas que conforman la etapa.
 
-Por esta razón, en la elaboración de las enseñanzas mínimas de la Educación Infantil, se ha adoptado una visión estructural y funcional de las competencias clave, en la que sus tres dimensiones -la cognitiva o conocimientos, la instrumental o destrezas y la actitudinal o actitudes- se integran en acciones concretas para resolver de manera eficaz una tarea significativa y contextualizada orientada al desarrollo integral de niñas y niños, respondiendo así al objetivo establecido para la etapa en la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+Por esta razón, en la elaboración de las enseñanzas mínimas de la Educación Infantil, se ha adoptado una visión estructural y funcional de las competencias clave, en la que sus tres dimensiones -la cognitiva o conocimientos, la instrumental o destrezas y la actitudinal o actitudes- se integran en acciones concretas para resolver de manera eficaz una tarea significativa y contextualizada orientada al desarrollo integral de niñas y niños, respondiendo así al objetivo establecido para la etapa en la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 Con este mismo objetivo, entre las competencias se han incorporado destrezas esenciales, como el pensamiento crítico, la resolución de problemas, el trabajo en equipo, las destrezas de comunicación y negociación, las destrezas analíticas, la creatividad y las destrezas interculturales. Estas facilitan a niñas y niños el descubrimiento, el conocimiento y la comprensión de su realidad, que abarca, entre otros, el entorno y los objetos, las organizaciones y relaciones sociales, los distintos lenguajes para comunicar de una manera respetuosa y creativa sus ideas, intenciones o vivencias.
 
@@ -375,3 +374,13 @@ La evaluación en esta etapa tomará como referencia las características indivi
 Contacte con nosotros |
 Accesibilidad |
 Aviso legal |
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**RD95_2022 Ensenanzas Minimas de Educacion Infantil**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md)
+

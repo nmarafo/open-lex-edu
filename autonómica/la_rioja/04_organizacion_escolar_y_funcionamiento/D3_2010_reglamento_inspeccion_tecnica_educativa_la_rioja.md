@@ -30,7 +30,6 @@ fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-rd-276-2007
 ---
-
 # Decreto 3/2010, de 22 de enero, por el que se regula la organización y funcionamiento de la Inspección Técnica Educativa de la Comunidad Autónoma de La Rioja
 
 ## Preámbulo
@@ -56,11 +55,11 @@ y leyes orgánicas que, conforme al apartado 1 del artículo 81 de la misma, lo 
 ## artículo 149 de la Constitución
 y de la Alta Inspección para su cumplimiento y garantía.
 La
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , regula la inspección del sistema educativo en su Título VII señalando, en su artículo 148, que corresponde a las administraciones públicas competentes ordenar, regular y ejercer la inspección educativa dentro del respectivo ámbito territorial.
 El artículo 154 de la Ley atribuye a las Administraciones educativas la regulación de la estructura y funcionamiento de los órganos que establezcan para el desempeño de la inspección educativa en sus respectivos ámbitos territoriales.
 La nueva situación creada tras la aprobación de la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , hace necesario que se concreten los aspectos básicos de la organización y funcionamiento de la Inspección Técnica Educativa de la Consejería competente en materia de educación.
 El
 Decreto 1/2008, de 1 de febrero
@@ -117,9 +116,9 @@ Artículo 5
 Ejercicio de las funciones de inspección
 1.
 Las funciones de la Inspección Técnica Educativa serán desempeñadas por los funcionarios del Cuerpo de Inspectores de Educación o del extinguido Cuerpo de Inspectores al Servicio de la Administración Educativa, creado por
-Ley 30/1984, de 2 de agosto, de medidas para la reforma de la función pública
+[Ley 30/1984](../../../estatal/01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md), de 2 de agosto, de medidas para la reforma de la función pública
 , que no hubieran optado en su momento por su incorporación al cuerpo de Inspectores de Educación en los términos previstos en la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 .
 2.
 Los inspectores de educación, en el desempeño de sus funciones, tendrán la consideración de autoridad pública y como tal recibirán de los distintos miembros de la comunidad educativa, así como de las demás autoridades y funcionarios, la ayuda y colaboración precisas para el desarrollo de su actividad.
@@ -262,9 +261,9 @@ Artículo 16
 Principios rectores del procedimiento
 1.
 El sistema de acceso al Cuerpo de Inspectores de educación se regirá por lo establecido en el
-Real Decreto 276/2007, de 23 de febrero
+[Real Decreto 276/2007](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md), de 23 de febrero
 , por el que se aprueba el Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 .
 2.
 El procedimiento de acceso regulado en el mencionado Real Decreto se realizará mediante convocatoria pública y garantizará, en todo caso, los principios de igualdad, mérito, capacidad, así como el de publicidad.
@@ -304,3 +303,13 @@ Se autoriza al Consejero con competencia en materia de Educación para dictar cu
 ## Disposición Final Segunda
 Entrada en vigor
 El presente Decreto entrará en vigor al día siguiente de su publicación en el «Boletín Oficial de La Rioja».
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-1984-17387**](../../../estatal/01_marco_normativo_general_y_organico/L30_1984_medidas_reforma_funcion_publica.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
+

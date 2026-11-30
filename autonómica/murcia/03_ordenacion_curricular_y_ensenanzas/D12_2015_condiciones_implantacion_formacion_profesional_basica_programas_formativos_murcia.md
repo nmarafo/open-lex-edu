@@ -25,14 +25,13 @@ tags:
 - programas_formativos_profesionales
 - atencion_diversidad
 - murcia
-relaciones:
-  desarrolla:
-  - norm-mur-d-359-2009
+relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
-- norma_id: norm-mur-d-359-2009
+- norma_id: norm-es-2002-12018
+- norma_id: norm-es-2014-5591
+- norma_id: norm-es-rd-1834-2008
 ---
-
 # Decreto n.º 12/2015, de 13 de febrero, por el que se establecen las condiciones de implantación de la Formación Profesional Básica y el currículo de trece ciclos formativos de estas enseñanzas y se establece la organización de los programas formativos profesionales en la Comunidad Autónoma de la Región de Murcia
 
 ## Preámbulo
@@ -62,7 +61,7 @@ No obstante, los currículos de los ciclos formativos regulados en dicho decreto
 
 Véase Res. de 5 de julio de 2024 de la Dirección General de Formación Profesional, Enseñanzas de Régimen Especial y Educación Permanente, por la que se dictan instrucciones sobre la ordenación y organización de los ciclos formativos de grado básico en aplicación del R.D. 659/2023, de 18 de julio, por el que se desarrolla la ordenación del sistema de formación profesional, en la Comunidad Autónoma de la Región de Murcia («B.O.R.M.» 23 julio).
 La
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , en el apartado 10 del artículo 3, introducido como consecuencia de las modificaciones reguladas por la
 Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa
 , establece que los ciclos de Formación Profesional Básica serán de oferta obligatoria y carácter gratuito, en los artículos 39 y siguientes de la Ley se encuadran dentro de la Formación Profesional del sistema educativo, como medida para facilitar la permanencia de los alumnos en el sistema educativo y ofrecerles mayores posibilidades para su desarrollo personal y profesional. Estos ciclos garantizan la formación necesaria para obtener, al menos, una cualificación de nivel 1 del Catálogo nacional de las cualificaciones profesionales a que se refiere el
@@ -72,7 +71,7 @@ El apartado 4 de la
 ## Disposición final quinta de la Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa
 , establece que los ciclos de Formación Profesional Básica sustituirán progresivamente a los Programas de Cualificación Profesional Inicial.
 Por su parte, la
-Ley Orgánica 5/2002, de 19 de junio
+[Ley Orgánica 5/2002](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md), de 19 de junio
 , de las Cualificaciones y de la Formación Profesional, señala en su artículo 10 que la Administración General del Estado, de conformidad con lo que se establece en el
 ## artículo 149.1.30.ª
 y 7.ª de la Constitución y previa consulta al Consejo General de la Formación Profesional, determinará los títulos de Formación Profesional del sistema educativo y los certificados de profesionalidad del subsistema de Formación Profesional para el empleo, que constituirán las ofertas de Formación Profesional referidas al Catálogo Nacional de Cualificaciones Profesionales, y que las Administraciones educativas, en el ámbito de sus competencias, podrán ampliar los contenidos de los correspondientes títulos de formación profesional.
@@ -81,12 +80,12 @@ Real Decreto 127/2014, de 28 de febrero
 , se regulan aspectos específicos de la Formación Profesional Básica de las enseñanzas de formación profesional del sistema educativo, se aprueban catorce títulos profesionales básicos, se fijan sus currículos básicos y se modifica el
 Real Decreto 1850/2009, de 4 de diciembre
 , sobre expedición de títulos académicos y profesionales correspondientes a las enseñanzas establecidas en la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 . En el
 ## artículo 5.2 del Real Decreto 127/2014, de 28 de febrero
 , se atribuye a las Administraciones Educativas la competencia para establecer los currículos correspondientes de conformidad con lo dispuesto en los reales decretos antes mencionados y en las normas que regulen las enseñanzas de Formación Profesional del sistema educativo.
 Por
-Real Decreto 356/2014, de 16 de mayo
+[Real Decreto 356/2014](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD356_2014_establecen_siete_titulos_formacion_profesional_basica.md), de 16 de mayo
 , se aprueban otros siete títulos profesionales básicos y se fijan sus currículos básicos.
 La
 ## Disposición Final Tercera del citado Real Decreto 127/2014, de 28 de febrero
@@ -126,9 +125,9 @@ Real Decreto 127/2014, de 28 de febrero
 , se regulan aspectos específicos de la Formación Profesional Básica de las enseñanzas de formación profesional del sistema educativo, se aprueban catorce títulos profesionales básicos, se fijan sus currículos básicos y se modifica el
 Real Decreto 1850/2009, de 4 de diciembre
 , sobre expedición de títulos académicos y profesionales correspondientes a las enseñanzas establecidas en la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , así como en los anexos IV y VII del
-Real Decreto 356/2014, de 16 de mayo
+[Real Decreto 356/2014](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD356_2014_establecen_siete_titulos_formacion_profesional_basica.md), de 16 de mayo
 , por el que se establecen siete títulos de Formación Profesional Básica del catálogo de títulos de las enseñanzas de Formación Profesional amplía los títulos de Formación Profesional Básica establecidos en el
 Real Decreto 127/2014, de 28 de febrero
 , y que se contienen en los anexos que se indican:
@@ -187,13 +186,13 @@ Los espacios y equipamientos.
 Los resultados de aprendizaje, los criterios de evaluación y las orientaciones pedagógicas del currículo del ciclo formativo para los módulos profesionales son los que se definen en los anexos I a X y anexo XIII del
 Real Decreto 127/2014, de 28 de febrero
 , así como en los anexos IV y VII, del
-Real Decreto 356/2014, de 16 de mayo
+[Real Decreto 356/2014](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD356_2014_establecen_siete_titulos_formacion_profesional_basica.md), de 16 de mayo
 .
 4.
 Así mismo, los aspectos relativos a la identificación del título, el perfil y el entorno profesional, la prospectiva del sector o de los sectores relacionados con el título, los objetivos generales, la atribución docente, la correspondencia de módulos profesionales con las unidades de competencia incluidas en el título para su acreditación o convalidación y los criterios de preferencia para la admisión a ciclos formativos de Formación Profesional de grado medio, son los que se definen en los anexos I a X y anexo XIII del
 Real Decreto 127/2014, de 28 de febrero
 , así como en los anexos IV y VII, del
-Real Decreto 356/2014, de 16 de mayo
+[Real Decreto 356/2014](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD356_2014_establecen_siete_titulos_formacion_profesional_basica.md), de 16 de mayo
 .
 5.
 De acuerdo con el
@@ -463,7 +462,7 @@ Los espacios y el equipamiento mínimos que deben reunir los centros docentes, p
 Excepcionalmente, la Consejería competente en materia de educación, en el ámbito de sus competencias, adoptará las medidas necesarias y dictará las instrucciones precisas para la puesta en marcha y funcionamiento de las enseñanzas de Formación Profesional Básica, con el fin de que se puedan impartir con otros espacios, equipamientos y recursos que garanticen su calidad, garantizando el cumplimiento de los espacios y el equipamiento mínimos necesarios para el desarrollo de las enseñanzas de los ciclos de Formación Profesional Básica establecidos en el apartado 4 de los Anexos del
 Real Decreto 127/2014, de 28 de febrero
 y del
-Real Decreto 356/2014, de 16 de mayo
+[Real Decreto 356/2014](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD356_2014_establecen_siete_titulos_formacion_profesional_basica.md), de 16 de mayo
 , en los que se regulan los correspondientes títulos profesionales básicos.
 3.
 Con objeto de poder utilizar las instalaciones propias de entornos profesionales la Consejería competente en materia de educación podrá autorizar el uso de otros espacios y entornos, para impartir los ciclos formativos de Formación Profesional Básica, siempre que dichos espacios sean adecuados para el desarrollo de las actividades docentes, su superficie guarde proporción con el número de estudiantes y satisfagan las características que les correspondan, así como los requisitos de prevención de riesgos y seguridad en el manejo de herramientas consignados en las letras c) y d) del
@@ -575,7 +574,7 @@ Se aplicará la normativa vigente en materia de convalidación y exención de m�
 ## Disposición adicional segunda
 Atribución docente
 Las especialidades del profesorado con atribución docente para impartir los módulos profesionales de Ciencias Aplicadas I y Ciencias Aplicadas II, serán las de matemáticas, biología y geología, física y química y tecnología de acuerdo con el
-Real Decreto 1834/2008, de 8 de noviembre
+[Real Decreto 1834/2008](../../../estatal/02_gestion_y_administracion_centros/RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md), de 8 de noviembre
 , por el que se definen las condiciones de formación para el ejercicio de la docencia en la educación secundaria obligatoria, el bachillerato, la formación profesional y las enseñanzas de régimen especial y se establecen las especialidades de los cuerpos docentes de enseñanza secundaria.
 ## Disposición adicional tercera
 Implantación de estas enseñanzas
@@ -623,3 +622,14 @@ CICLO FORMATIVO DE FORMACIÓN PROFESIONAL BÁSICA DE ALOJAMIENTO Y LAVANDERÍA
 CICLO FORMATIVO DE FORMACIÓN PROFESIONAL BÁSICA DE INFORMÁTICA DE OFICINA
 ## ANEXO XIV
 CONSEJO ORIENTADOR - PROPUESTA DE ESCOLARIZACIÓN
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2002-12018**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md)
+- [**BOE-A-2014-5591**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD356_2014_establecen_siete_titulos_formacion_profesional_basica.md)
+- [**RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**](../../../estatal/02_gestion_y_administracion_centros/RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md)
+

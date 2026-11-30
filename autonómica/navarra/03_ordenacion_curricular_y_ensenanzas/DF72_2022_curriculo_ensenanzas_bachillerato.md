@@ -31,14 +31,13 @@ fundamentos_derecho:
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-rd-243-2022
 ---
-
 # Decreto Foral 72/2022, de 29 de junio, por el que se establece el currículo de las enseñanzas de la etapa de Bachillerato en la Comunidad Foral de Navarra
 
 ## Preámbulo
 
-La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación, introduce en la anterior redacción de la norma importantes cambios, muchos de ellos derivados, tal y como indica la propia ley en su exposición de motivos, de la conveniencia de revisar las medidas previstas en el texto original con objeto de adaptar el sistema educativo a los retos y desafíos del siglo XXI, de acuerdo con los objetivos fijados por la Unión Europea y la UNESCO para la década 2020-2030.
+La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, introduce en la anterior redacción de la norma importantes cambios, muchos de ellos derivados, tal y como indica la propia ley en su exposición de motivos, de la conveniencia de revisar las medidas previstas en el texto original con objeto de adaptar el sistema educativo a los retos y desafíos del siglo XXI, de acuerdo con los objetivos fijados por la Unión Europea y la UNESCO para la década 2020-2030.
 
-De acuerdo con este enfoque, el título preliminar del nuevo texto de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, incluye entre los principios y fines de la educación el cumplimiento efectivo de los derechos de la infancia según lo establecido en la Convención sobre los Derechos del Niño de Naciones Unidas, la inclusión educativa y la aplicación de los principios del Diseño Universal para el Aprendizaje.
+De acuerdo con este enfoque, el título preliminar del nuevo texto de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, incluye entre los principios y fines de la educación el cumplimiento efectivo de los derechos de la infancia según lo establecido en la Convención sobre los Derechos del Niño de Naciones Unidas, la inclusión educativa y la aplicación de los principios del Diseño Universal para el Aprendizaje.
 
 Al mismo tiempo, la ley reformula, en primer lugar, la definición de currículo, enumerando los elementos que lo integran y señalando a continuación que su configuración deberá estar orientada a facilitar el desarrollo educativo de las alumnas y alumnos, garantizando su formación integral, contribuyendo al pleno desarrollo de su personalidad y preparándolos para el ejercicio pleno de los derechos humanos, de una ciudadanía activa y democrática en la sociedad actual, sin que en ningún caso pueda suponer una barrera que genere abandono escolar o impida el acceso y disfrute del derecho a la educación. En consonancia con esta visión, la ley, manteniendo el enfoque competencial que aparecía ya en el texto original, hace hincapié en el hecho de que esta formación integral necesariamente debe centrarse en el desarrollo de las competencias.
 
@@ -50,7 +49,7 @@ Con relación a la ordenación de las enseñanzas de Bachillerato, la nueva reda
 
 Finalmente, se determinan los principios fundamentales que deben regir la evaluación, promoción, titulación y sistema de acceso a los estudios universitarios.
 
-Una vez publicado el Real Decreto 243/2022, de 5 de abril, por el que se establecen la ordenación y las enseñanzas mínimas del Bachillerato, corresponde al Gobierno de Navarra, asumiendo la responsabilidad atribuida por la propia ley orgánica, establecer, mediante el presente decreto foral, el currículo de las enseñanzas de Bachillerato en la Comunidad Foral de Navarra.
+Una vez publicado el [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril, por el que se establecen la ordenación y las enseñanzas mínimas del Bachillerato, corresponde al Gobierno de Navarra, asumiendo la responsabilidad atribuida por la propia ley orgánica, establecer, mediante el presente decreto foral, el currículo de las enseñanzas de Bachillerato en la Comunidad Foral de Navarra.
 
 El presente decreto foral establece la organización de la etapa, así como los objetivos, fines y principios generales y pedagógicos del conjunto de la misma. Los descriptores operativos del grado de adquisición de las competencias clave son la concreción de los mencionados objetivos, principios y fines de la etapa. En el uso de su autonomía, corresponderá a los centros educativos desarrollar y completar, en su caso, el currículo establecido en el presente decreto foral.
 
@@ -342,7 +341,7 @@ f) Matemáticas Aplicadas a las Ciencias Sociales II.
 
 ## Artículo 16. Organización del Bachillerato en tres años académicos.
 
-1. Conforme a lo previsto en el artículo 32.3 de la Ley Orgánica 2/2006, de 3 de mayo, el Departamento de Educación dispondrá las medidas que posibiliten que una alumna o alumno realice el Bachillerato, en régimen ordinario, en tres años académicos, siempre que sus circunstancias personales, permanentes o transitorias lo aconsejen. En estos casos, se contemplará la posibilidad de que el alumnado curse simultáneamente materias de ambos cursos de Bachillerato.
+1. Conforme a lo previsto en el artículo 32.3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, el Departamento de Educación dispondrá las medidas que posibiliten que una alumna o alumno realice el Bachillerato, en régimen ordinario, en tres años académicos, siempre que sus circunstancias personales, permanentes o transitorias lo aconsejen. En estos casos, se contemplará la posibilidad de que el alumnado curse simultáneamente materias de ambos cursos de Bachillerato.
 
 2. Podrán acogerse a esta medida quienes se encuentren en alguna de las siguientes circunstancias:
 
@@ -468,7 +467,7 @@ b) El 40% de la nota media obtenida en las enseñanzas mediante las que se acced
 
 ## Artículo 25. Autonomía de los centros.
 
-1. El Departamento de Educación facilitará a los centros educativos el ejercicio de su autonomía pedagógica, de organización y de gestión, en los términos recogidos en el Capítulo II del Título V de la Ley Orgánica 2/2006, de 3 de mayo, y en las normas que la desarrollan. A su vez, favorecerá el trabajo en equipo del profesorado y estimulará su actividad investigadora a partir de la práctica docente.
+1. El Departamento de Educación facilitará a los centros educativos el ejercicio de su autonomía pedagógica, de organización y de gestión, en los términos recogidos en el Capítulo II del Título V de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, y en las normas que la desarrollan. A su vez, favorecerá el trabajo en equipo del profesorado y estimulará su actividad investigadora a partir de la práctica docente.
 
 2. Asimismo, contribuirá al desarrollo y adaptación del currículo por parte de los centros educativos, favoreciendo la elaboración de modelos abiertos de programación docente y de materiales didácticos que atiendan a las distintas necesidades de las alumnas y alumnos, así como del profesorado, con el fin de adecuarlo a sus diferentes realidades educativas bajo los principios del Diseño Universal para el Aprendizaje.
 
@@ -480,7 +479,7 @@ b) El 40% de la nota media obtenida en las enseñanzas mediante las que se acced
 
 1. Cuando el alumnado sea menor de edad, las madres, padres, tutoras o tutores legales deberán participar y apoyar la evolución de su proceso educativo, colaborando en las medidas de apoyo o refuerzo que adopten los centros para facilitar su progreso.
 
-2. Tendrán, además, derecho a conocer las decisiones relativas a su evaluación y promoción, así como al acceso a la parte de los documentos oficiales de evaluación referida a la alumna o alumno y a las pruebas y documentos de las evaluaciones que se les realicen, sin perjuicio del respeto a las garantías establecidas en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, y demás normativa aplicable en materia de protección de datos de carácter personal.
+2. Tendrán, además, derecho a conocer las decisiones relativas a su evaluación y promoción, así como al acceso a la parte de los documentos oficiales de evaluación referida a la alumna o alumno y a las pruebas y documentos de las evaluaciones que se les realicen, sin perjuicio del respeto a las garantías establecidas en la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, y demás normativa aplicable en materia de protección de datos de carácter personal.
 
 3. Los derechos referidos en el apartado anterior se hacen también extensivos al alumnado mayor de edad, sin perjuicio de que las madres, padres, tutoras o tutores legales de estos puedan hacerlos igualmente efectivos si justifican el interés legítimo.
 
@@ -490,7 +489,7 @@ b) El 40% de la nota media obtenida en las enseñanzas mediante las que se acced
 
 2. El historial académico y, en su caso, el informe personal por traslado se consideran documentos básicos para garantizar la movilidad del alumnado por todo el territorio nacional.
 
-3. Los documentos oficiales de evaluación deberán recoger la mención del presente decreto foral. Cuando hayan de surtir efectos fuera del ámbito de la Comunidad Foral de Navarra, se estará a lo dispuesto en el artículo 15.3 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
+3. Los documentos oficiales de evaluación deberán recoger la mención del presente decreto foral. Cuando hayan de surtir efectos fuera del ámbito de la Comunidad Foral de Navarra, se estará a lo dispuesto en el artículo 15.3 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
 
 ## Artículo 28. Actas de evaluación.
 
@@ -528,9 +527,9 @@ b) El 40% de la nota media obtenida en las enseñanzas mediante las que se acced
 
 1. El Departamento de Educación establecerá los procedimientos oportunos para garantizar la autenticidad de los documentos oficiales de evaluación, la integridad de los datos recogidos en los mismos y su supervisión y custodia, así como su conservación y traslado en caso de supresión o extinción del centro.
 
-2. En lo referente a la obtención de los datos personales del alumnado, a la cesión de los mismos de unos centros a otros y a la seguridad y confidencialidad de estos, se estará a lo dispuesto en la legislación vigente en materia de protección de datos de carácter personal y, en todo caso, a lo establecido en la disposición adicional vigesimotercera de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+2. En lo referente a la obtención de los datos personales del alumnado, a la cesión de los mismos de unos centros a otros y a la seguridad y confidencialidad de estos, se estará a lo dispuesto en la legislación vigente en materia de protección de datos de carácter personal y, en todo caso, a lo establecido en la disposición adicional vigesimotercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
-3. Los documentos oficiales de evaluación y sus procedimientos de validación descritos en los apartados anteriores podrán ser sustituidos por sus equivalentes realizados por medios electrónicos, informáticos o telemáticos, siempre que quede garantizada su autenticidad, integridad y conservación y se cumplan las garantías y los requisitos establecidos por la Ley Orgánica 3/2018, de 5 de diciembre, y por la Ley 39/2015, de 1 de octubre, así como por la normativa que las desarrolla.
+3. Los documentos oficiales de evaluación y sus procedimientos de validación descritos en los apartados anteriores podrán ser sustituidos por sus equivalentes realizados por medios electrónicos, informáticos o telemáticos, siempre que quede garantizada su autenticidad, integridad y conservación y se cumplan las garantías y los requisitos establecidos por la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, y por la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, así como por la normativa que las desarrolla.
 
 4. El expediente electrónico de la alumna o del alumno estará constituido, al menos, por los datos contenidos en los documentos oficiales de evaluación, y cumplirá con lo establecido en el Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica.
 
@@ -540,7 +539,7 @@ El Departamento de Educación, mediante orden foral, regulará la implantación 
 
 ## Disposición Adicional Segunda. Enseñanzas de religión.
 
-1. Las enseñanzas de religión se incluirán en el Bachillerato de acuerdo con lo establecido en la disposición adicional primera del Real Decreto 243/2022, de 5 de abril, por el que se establecen la ordenación y las enseñanzas mínimas del Bachillerato, que desarrolla lo recogido en la disposición adicional segunda de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+1. Las enseñanzas de religión se incluirán en el Bachillerato de acuerdo con lo establecido en la disposición adicional primera del [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril, por el que se establecen la ordenación y las enseñanzas mínimas del Bachillerato, que desarrolla lo recogido en la disposición adicional segunda de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 2. El Departamento de Educación garantizará que, al inicio del curso, las alumnas y alumnos mayores de edad, así como las madres, padres, tutoras o tutores del alumnado menor de edad, puedan manifestar su voluntad de recibir o no enseñanzas de religión.
 
@@ -590,7 +589,7 @@ Disposición Transitoria Primera. Aplicabilidad, durante el año académico 2022
 
 ## Disposición Transitoria Segunda. Evaluación durante el año académico 20222023.
 
-Durante el año académico 2022-2023, en el segundo curso de Bachillerato será de aplicación lo dispuesto en los capítulos I y V del Real Decreto 984/2021, de 16 de noviembre, por el que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional.
+Durante el año académico 2022-2023, en el segundo curso de Bachillerato será de aplicación lo dispuesto en los capítulos I y V del [Real Decreto 984/2021](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md), de 16 de noviembre, por el que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional.
 
 ## Disposición Derogatoria Única
 
@@ -617,3 +616,15 @@ ANEXOS
 Contacte con nosotros |
 Accesibilidad |
 Aviso legal |
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-2021-18812**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
+

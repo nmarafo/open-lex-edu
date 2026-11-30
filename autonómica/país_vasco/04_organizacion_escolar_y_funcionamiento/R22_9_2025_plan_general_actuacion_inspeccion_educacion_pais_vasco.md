@@ -13,7 +13,7 @@ fecha_disposicion: '2025-09-22'
 fecha_publicacion: '2025-09-29'
 boletin: BOPV
 numero_boletin: '189'
-estado: Vigente
+estado: Derogada
 redaccion: oficial
 fuente_oficial: https://www.euskadi.eus/bopv2/datos/2025/09/2504210a.pdf
 clasificacion:
@@ -28,6 +28,10 @@ relaciones:
   fundamentado_en:
   - norma_id: norm-pva-d381-2024
   - norma_id: norm-es-lo-2-2006
+  derogado_por:
+  - norma_id: norm-pva-r-2026-11-17-plan-estrategico-inspeccion
+    motivo: Superada por el Plan Estratégico 2026-2030 de la Inspección de Educación
+      de Euskadi (noviembre de 2026).
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-pva-l17-2023
@@ -69,6 +73,7 @@ La presente resolución surtirá efectos a partir del día siguiente al de su pu
 ### Relaciones Directas
 - **Fundamentado en**: [**D 381/2024**](../01_marco_normativo_general_y_organico/D381_2024_estructura_organica_funcional_departamento_educacion.md)
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Derogado por**: [**R17_11_2026 Plan Estrategico Inspeccion Educacion 2026-2030 Pais Vasco**](./R17_11_2026_plan_estrategico_inspeccion_educacion_2026_2030.md)
 
 ### Fundamentos de Derecho
 - [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)

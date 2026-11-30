@@ -24,24 +24,22 @@ tags:
 - promocion
 - educacion_primaria
 - navarra
-relaciones:
-  desarrolla:
-  - norm-nav-df-67-2022
+relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-rd-157-2022
-- norma_id: norm-nav-df-67-2022
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-3-2018
 ---
-
 # Orden Foral 52/2023, de 12 de junio, del Consejero de Educación, por la que se regula la evaluación y promoción del alumnado que cursa las enseñanzas de Educación Primaria en la Comunidad Foral de Navarra
 
 ## Preámbulo
 
-La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación, introduce en la anterior redacción de la norma importantes cambios, muchos de ellos derivados, tal y como indica la propia ley en su exposición de motivos, de la conveniencia de revisar las medidas previstas en el texto original con objeto de adaptar el sistema educativo a los retos y desafíos del siglo XXI de acuerdo con los objetivos fijados por la Unión Europea y la UNESCO para la década 2020-2030.
+La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, introduce en la anterior redacción de la norma importantes cambios, muchos de ellos derivados, tal y como indica la propia ley en su exposición de motivos, de la conveniencia de revisar las medidas previstas en el texto original con objeto de adaptar el sistema educativo a los retos y desafíos del siglo XXI de acuerdo con los objetivos fijados por la Unión Europea y la UNESCO para la década 2020-2030.
 
 Con relación a las enseñanzas de Educación Primaria, el nuevo texto legal introduce importantes modificaciones en la estructura curricular de dicha etapa educativa, así como en aspectos relativos a la evaluación del alumnado.
 
-Una vez publicado el Real Decreto 157/2022, de 1 de marzo, por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria, el Gobierno de Navarra, asumiendo la responsabilidad atribuida por la propia ley orgánica, ha regulado, mediante el Decreto Foral 67/2022, de 22 de junio, el currículo de las enseñanzas de la etapa de Educación Primaria en la Comunidad Foral de Navarra.
+Una vez publicado el [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo, por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria, el Gobierno de Navarra, asumiendo la responsabilidad atribuida por la propia ley orgánica, ha regulado, mediante el Decreto Foral 67/2022, de 22 de junio, el currículo de las enseñanzas de la etapa de Educación Primaria en la Comunidad Foral de Navarra.
 
 El artículo 13 del mencionado decreto foral recoge los principios generales que deben regular la evaluación del alumnado que cursa las enseñanzas de Educación Primaria en la Comunidad Foral de Navarra. De igual modo, la disposición final segunda del mismo autoriza al consejero o consejera competente en materia educativa para dictar cuantas disposiciones sean necesarias para la ejecución y desarrollo de lo establecido en dicho decreto foral.
 
@@ -55,7 +53,7 @@ ORDENO:
 
 ## Artículo 1. Objeto y ámbito de aplicación.
 
-1. La presente orden foral tiene por objeto regular la evaluación y promoción del alumnado que cursa las enseñanzas de Educación Primaria, de conformidad con lo dispuesto en la Ley Orgánica 2/2006, de 3 de mayo, de Educación, y en el Decreto Foral 67/2022, de 22 de junio, por el que se establece el currículo de las enseñanzas de la etapa de Educación Primaria en la Comunidad Foral de Navarra.
+1. La presente orden foral tiene por objeto regular la evaluación y promoción del alumnado que cursa las enseñanzas de Educación Primaria, de conformidad con lo dispuesto en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, y en el Decreto Foral 67/2022, de 22 de junio, por el que se establece el currículo de las enseñanzas de la etapa de Educación Primaria en la Comunidad Foral de Navarra.
 
 2. La presente orden foral será de aplicación en los centros educativos públicos, privados y privados concertados ubicados en el ámbito territorial de la Comunidad Foral de Navarra que, debidamente autorizados por el Departamento de Educación, impartan enseñanzas de Educación Primaria.
 
@@ -311,7 +309,7 @@ e) En cualquiera de los casos, todas las calificaciones positivas de los centros
 
 4. Las familias del alumnado tendrán derecho a conocer las decisiones relativas a la evaluación y promoción de sus hijas e hijos. A tal efecto, el profesorado facilitará las aclaraciones que les sean solicitadas por la madre, el padre, la tutora o el tutor legal de la alumna o el alumno. El procedimiento para solicitar las aclaraciones o realizar las reclamaciones oportunas será el regulado en la Orden Foral 49/2013, de 21 de mayo, del consejero de Educación, por la que se establece el sistema de reclamaciones en el proceso de evaluación al alumnado de enseñanzas no universitarias impartidas en los centros educativos de la Comunidad Foral de Navarra.
 
-5. De igual modo, las familias tendrán acceso a las pruebas, ejercicios o trabajos escritos de la correspondiente alumna o alumno. En este sentido, las madres, padres o tutores legales tendrán derecho a obtener copias de los documentos que se hubieran utilizado para la realización del proceso de la evaluación de sus hijas o hijos, de conformidad con el artículo 53.1a) de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas. Los centros deberán regular en sus documentos de planificación institucional el procedimiento específico necesario para llevar a efecto este servicio (formas de comunicación, plazos de solicitud, plazos de entrega, etc.).
+5. De igual modo, las familias tendrán acceso a las pruebas, ejercicios o trabajos escritos de la correspondiente alumna o alumno. En este sentido, las madres, padres o tutores legales tendrán derecho a obtener copias de los documentos que se hubieran utilizado para la realización del proceso de la evaluación de sus hijas o hijos, de conformidad con el artículo 53.1a) de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas. Los centros deberán regular en sus documentos de planificación institucional el procedimiento específico necesario para llevar a efecto este servicio (formas de comunicación, plazos de solicitud, plazos de entrega, etc.).
 
 ## CAPÍTULO IV. Documentos de evaluación
 
@@ -337,7 +335,7 @@ e) En cualquiera de los casos, todas las calificaciones positivas de los centros
 
 De todos ellos, las actas de evaluación, el expediente académico, el historial académico, el informe de final de etapa y el informe personal por traslado constituyen los documentos oficiales de evaluación.
 
-3. Los documentos oficiales de evaluación deberán recoger la mención del Decreto Foral 67/2022, de 22 de junio, por el que se establece el currículo de las enseñanzas de la etapa de Educación Primaria en la Comunidad Foral de Navarra. Cuando hayan de surtir efectos fuera del ámbito de la Comunidad Foral de Navarra, se estará a lo dispuesto en el artículo 15.3 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
+3. Los documentos oficiales de evaluación deberán recoger la mención del Decreto Foral 67/2022, de 22 de junio, por el que se establece el currículo de las enseñanzas de la etapa de Educación Primaria en la Comunidad Foral de Navarra. Cuando hayan de surtir efectos fuera del ámbito de la Comunidad Foral de Navarra, se estará a lo dispuesto en el artículo 15.3 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
 
 4. El historial académico y, en su caso, el informe personal por traslado son los documentos básicos que garantizan la movilidad del alumnado por todo el territorio nacional y la continuidad del proceso de aprendizaje en un nuevo centro.
 
@@ -455,9 +453,9 @@ La responsabilidad de archivo y custodia de los datos referidos a los documentos
 
 1. El Departamento de Educación establecerá los procedimientos oportunos para garantizar la autenticidad de los documentos oficiales de evaluación, la integridad de los datos recogidos en los mismos y su supervisión y custodia, así como su conservación y traslado en caso de supresión o extinción del centro.
 
-2. En lo referente a la obtención de los datos personales del alumnado, a la cesión de los mismos de unos centros a otros y a la seguridad y confidencialidad de estos, se estará a lo dispuesto en la legislación vigente en materia de protección de datos de carácter personal y, en todo caso, a lo establecido en la disposición adicional vigesimotercera de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+2. En lo referente a la obtención de los datos personales del alumnado, a la cesión de los mismos de unos centros a otros y a la seguridad y confidencialidad de estos, se estará a lo dispuesto en la legislación vigente en materia de protección de datos de carácter personal y, en todo caso, a lo establecido en la disposición adicional vigesimotercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
-3. Los documentos oficiales de evaluación y sus procedimientos de validación descritos en los apartados anteriores podrán ser sustituidos por sus equivalentes realizados por medios electrónicos, informáticos o telemáticos, siempre que quede garantizada su autenticidad, integridad y conservación y se cumplan las garantías y los requisitos establecidos por la Ley Orgánica 3/2018, de 5 de diciembre, y por la Ley 39/2015, de 1 de octubre, así como por la normativa que las desarrolla.
+3. Los documentos oficiales de evaluación y sus procedimientos de validación descritos en los apartados anteriores podrán ser sustituidos por sus equivalentes realizados por medios electrónicos, informáticos o telemáticos, siempre que quede garantizada su autenticidad, integridad y conservación y se cumplan las garantías y los requisitos establecidos por la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, y por la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, así como por la normativa que las desarrolla.
 
 4. El expediente electrónico de la alumna o del alumno estará constituido, al menos, por los datos contenidos en los documentos oficiales de evaluación, y cumplirá con lo establecido en el Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica.
 
@@ -505,7 +503,7 @@ Los centros educativos públicos y privados concertados registrarán en la aplic
 
 ## Disposición Adicional Séptima. Evaluación de diagnóstico.
 
-1. En el cuarto curso de Educación Primaria, todos los centros educativos realizarán una evaluación de diagnóstico de las competencias adquiridas por su alumnado. Esta evaluación, que será responsabilidad del Departamento de Educación, tendrá carácter informativo, formativo y orientador para los centros, para el profesorado, para el alumnado y sus familias o tutoras y tutores legales y para el conjunto de la comunidad educativa. Esta evaluación, de carácter censal, tendrá como marco de referencia el establecido de acuerdo con el artículo 144.1 de la Ley Orgánica 2/2006, de 3 de mayo.
+1. En el cuarto curso de Educación Primaria, todos los centros educativos realizarán una evaluación de diagnóstico de las competencias adquiridas por su alumnado. Esta evaluación, que será responsabilidad del Departamento de Educación, tendrá carácter informativo, formativo y orientador para los centros, para el profesorado, para el alumnado y sus familias o tutoras y tutores legales y para el conjunto de la comunidad educativa. Esta evaluación, de carácter censal, tendrá como marco de referencia el establecido de acuerdo con el artículo 144.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 
 2. En el marco de los planes de mejora a los que se refiere el artículo 121 de la antedicha ley orgánica, y a partir del análisis de los resultados de la evaluación de diagnóstico, los centros educativos elaborarán propuestas de actuación que contribuyan a que el alumnado alcance las competencias establecidas, permitan adoptar medidas de mejora de la calidad y la equidad de la educación y orienten la práctica docente.
 
@@ -550,3 +548,14 @@ La presente orden foral entrará en vigor el día siguiente al de su publicació
 Contacte con nosotros |
 Accesibilidad |
 Aviso legal |
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**RD157_2022 Ensenanzas Minimas de Educacion Primaria**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+

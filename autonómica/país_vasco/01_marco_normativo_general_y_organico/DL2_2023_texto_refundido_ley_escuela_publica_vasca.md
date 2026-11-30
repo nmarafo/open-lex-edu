@@ -26,8 +26,10 @@ tags:
 relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-pva-d29-2023
+- norma_id: norm-pva-l10-1982
+- norma_id: norm-pva-l13-1988
 ---
-
 # Decreto Legislativo 2/2023, de 21 de septiembre, por el que se aprueba el texto refundido de la Ley de la Escuela Pública Vasca
 
 ## Preámbulo
@@ -91,7 +93,7 @@ En el título primero de la ley se recogen los principios generales y los fines 
 Se apuesta firmemente en este título primero por una escuela pública suficientemente dotada de medios materiales y humanos, en la que participen todos los sectores sociales implicados y en la que los centros gocen de una autonomía efectiva, principio que tiene un amplio desarrollo en el título V.
 El título II regula el ejercicio del derecho a la educación en la escuela pública vasca, potenciando una enseñanza de calidad, gratuita, no sólo en los niveles obligatorios, sino a partir de los tres años de edad, y correctora de las desigualdades, especialmente de origen socioeconómico, estableciendo medidas que contribuyan a su superación. A este efecto se crea como instrumento de compensación un fondo que se nutrirá presupuestariamente y en el que como medida de protección quedará automáticamente incorporado el saldo del propio fondo que resulte excedentario, en los términos que establezca la ley de Presupuestos Generales de cada año.
 El título III regula el euskera en la escuela pública. Respetando los principios de la
-Ley 10/1982, de 24 de noviembre
+[Ley 10/1982](../03_ordenacion_curricular_y_ensenanzas/L10_1982_normalizacion_uso_euskera_ensenanza.md), de 24 de noviembre
 , básica de normalización del uso del Euskera, se profundiza en los mismos, se establece un principio de colaboración y cooperación de la Administración educativa con las Administraciones e instancias sociales, y se prevé la realización de un plan plurianual de euskaldunización del profesorado.
 El título cuarto de la ley organiza la escuela pública vasca en base a su división territorial en circunscripciones escolares, regula la función inspectora encomendada a la Inspección Técnica de Educación y a la Inspección Administrativa de Servicios, y diseña los Servicios de Apoyo a la Educación, organizados básicamente en la circunscripción si bien se deja abierta la posibilidad de crear Servicios de Apoyo no coincidentes territorialmente con la circunscripción escolar.
 La autonomía de los centros docentes es un principio ya recogido (como autonomía pedagógica) en el
@@ -109,7 +111,7 @@ Igualmente novedosa es la posibilidad que el capítulo V del título V de la ley
 En sus disposiciones adicionales la ley de la Escuela Pública recoge dos cuestiones de especial interés:
 1.–
 Tras la aprobación de la
-Ley 13/1988, de 28 de octubre
+[Ley 13/1988](../02_gestion_y_administracion_centros/L13_1988_consejos_escolares_euskadi.md), de 28 de octubre
 , de Consejos Escolares de Euskadi, y con la puesta en marcha de esa institución, se ha detectado la necesidad de ampliar las competencias del Consejo Escolar de Euskadi como órgano superior de participación, consulta y asesoramiento de los sectores sociales implicados en la programación general de la enseñanza no universitaria.
 2.–
 Las ikastolas, escuelas nacidas en el periodo preconstitucional con el fin principal de enseñar en euskera, han ido extendiéndose desde 1978, en muchos casos con dificultades económicas y materiales que han sido suplidas por los poderes públicos, hasta configurar un conjunto de centros, muchos de los cuales se han acogido a los convenios particulares amparados en la
@@ -187,7 +189,7 @@ La planificación de los modelos lingüísticos, con el fin de hacer efectivo el
 f)
 Cuantas otras funciones se establezcan específicamente en la presente ley y en el resto del ordenamiento jurídico o en general puedan ir ordenadas a la realización de los fines de la escuela pública vasca.
 ## Artículo 6.–
-Para el desarrollo de estas funciones, los poderes públicos promoverán la participación de las asociaciones de padres y alumnos, de los sindicatos de trabajadores y de las asociaciones empresariales, de los Ayuntamientos y de todos los sectores sociales, conforme a las previsiones que se contienen en esta ley, en la Ley 13/1988, de 27 de octubre, de Consejos Escolares de Euskadi, y en las demás normas de general aplicación.
+Para el desarrollo de estas funciones, los poderes públicos promoverán la participación de las asociaciones de padres y alumnos, de los sindicatos de trabajadores y de las asociaciones empresariales, de los Ayuntamientos y de todos los sectores sociales, conforme a las previsiones que se contienen en esta ley, en la [Ley 13/1988](../02_gestion_y_administracion_centros/L13_1988_consejos_escolares_euskadi.md), de 27 de octubre, de Consejos Escolares de Euskadi, y en las demás normas de general aplicación.
 ## TÍTULO II
 DEL EJERCICIO DEL DERECHO A LA EDUCACIÓN EN LA ESCUELA PÚBLICA VASCA
 ## Artículo 7.–
@@ -221,7 +223,7 @@ Las potestades de los poderes públicos están orientadas, en la escuela públic
 En la escuela pública vasca se garantizará el derecho de todos los alumnos a recibir enseñanza tanto en euskera como en castellano en los diversos niveles educativos.
 2.–
 El ejercicio de este derecho y la acción de los poderes públicos en este ámbito se desarrollarán en el marco de lo previsto en el título III de esta ley y en la
-Ley 10/1982, de 24 de noviembre
+[Ley 10/1982](../03_ordenacion_curricular_y_ensenanzas/L10_1982_normalizacion_uso_euskera_ensenanza.md), de 24 de noviembre
 , básica de normalización del uso del Euskera.
 ## Artículo 13.–
 1.–
@@ -278,7 +280,7 @@ La Administración educativa podrá autorizar el cambio de modelos lingüístico
 ## Artículo 22.–
 1.–
 Todos los centros docentes dispondrán de los recursos humanos y materiales necesarios para alcanzar en la escuela pública vasca los objetivos establecidos en la
-Ley 10/1982, de 24 de noviembre
+[Ley 10/1982](../03_ordenacion_curricular_y_ensenanzas/L10_1982_normalizacion_uso_euskera_ensenanza.md), de 24 de noviembre
 , básica de normalización del uso del Euskera, y en esta ley.
 2.–
 De acuerdo con lo establecido en el apartado anterior, el Departamento de Educación, Universidades e Investigación llevará a cabo un plan plurianual de euskaldunización del profesorado. Este plan, cuya materialización buscará la adhesión voluntaria del profesorado y contará con el respeto a sus condiciones laborales, tendrá carácter flexible y se revisará anualmente. Tanto éste como sus revisiones serán sometidos a informe del Consejo Escolar de Euskadi.
@@ -492,7 +494,7 @@ El Gobierno regulará el procedimiento de elección de los representantes de los
 Los miembros del órgano máximo de representación no estarán sujetos a mandato imperativo en el ejercicio de su representación.
 ## SECCIÓN CUARTA
 DEL DIRECTOR
-Véase Decreto 29/2023, 28 febrero, sobre el acceso a la función directiva, la formación, la evaluación y el reconocimiento de su ejercicio, y el cese de los cargos que la integran, en los centros públicos de enseñanza no universitaria titularidad del departamento competente en materia de educación («B.O.P.V.» 14 marzo).
+Véase [Decreto 29/2023](../02_gestion_y_administracion_centros/D29_2023_acceso_ejercicio_reconocimiento_funcion_directiva.md), 28 febrero, sobre el acceso a la función directiva, la formación, la evaluación y el reconocimiento de su ejercicio, y el cese de los cargos que la integran, en los centros públicos de enseñanza no universitaria titularidad del departamento competente en materia de educación («B.O.P.V.» 14 marzo).
 ## Artículo 33.–
 1.–
 El director o directora es el responsable de la gestión general y el funcionamiento del centro, en particular de su actividad docente, actuando de conformidad con las directrices emanadas del órgano máximo de representación.
@@ -942,7 +944,7 @@ artículos 4
 ,
 14
 y
-18 de la Ley 13/1988, de 28 de octubre
+18 de la [Ley 13/1988](../02_gestion_y_administracion_centros/L13_1988_consejos_escolares_euskadi.md), de 28 de octubre
 , de Consejos Escolares de Euskadi, que pasarán a estar redactados como sigue:
 «Artículo 4.–
 La programación general de la enseñanza comprenderá, al menos, los siguientes aspectos
@@ -1090,3 +1092,14 @@ Por consiguiente, ordeno a todos los ciudadanos y ciudadanas de Euskadi, particu
 Vitoria-Gasteiz, a 5 de octubre de 2023.
 El Lehendakari,
 IÑIGO URKULLU RENTERIA.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D 29/2023**](../02_gestion_y_administracion_centros/D29_2023_acceso_ejercicio_reconocimiento_funcion_directiva.md)
+- [**L 10/1982**](../03_ordenacion_curricular_y_ensenanzas/L10_1982_normalizacion_uso_euskera_ensenanza.md)
+- [**L 13/1988**](../02_gestion_y_administracion_centros/L13_1988_consejos_escolares_euskadi.md)
+

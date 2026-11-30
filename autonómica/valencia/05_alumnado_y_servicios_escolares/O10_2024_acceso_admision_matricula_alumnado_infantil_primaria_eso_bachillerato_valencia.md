@@ -28,8 +28,17 @@ tags:
 relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-1988-3987
+- norma_id: norm-es-2018-4480
+- norma_id: norm-es-2020-17274
+- norma_id: norm-es-l-40-2015
+- norma_id: norm-es-lo-3-2022
+- norma_id: norm-es-rd-659-2023
+- norma_id: norm-val-d-104-2018
+- norma_id: norm-val-d-72-2021
+- norma_id: norm-val-d193-2021
+- norma_id: norm-val-o-10-2023
 ---
-
 # Orden 10/2024, de 10 de mayo, de la Conselleria de Educación, Universidades y Empleo, por la que se regula el acceso, la admisión y matrícula del alumnado en las etapas de Educación Infantil, Educación Primaria, Educación Secundaria Obligatoria y Bachillerato en la Comunitat Valenciana
 
 ## Preámbulo
@@ -48,13 +57,13 @@ El
 Estatuto de Autonomía de la Comunitat Valenciana
 establece, en su artículo 53, que es de competencia exclusiva de la Generalitat la regulación y administración de la enseñanza en toda su extensión, niveles y grados, modalidades y especialidades, sin perjuicio de las facultades que se atribuyen al Estado.
 La
-Ley Orgánica 2/2006 de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md) de 3 de mayo, de Educación
 establece las condiciones de acceso a la Formación Profesional en el título I, capítulo V, artículo 41.
 La
-Ley Orgánica 3/2022, de 31 de marzo
+[Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo
 , de ordenación e integración de la Formación Profesional, establece la constitución y ordenación de un sistema único e integrado de Formación Profesional y determina los criterios de acceso a las acciones formativas de grado D y E.
 Desarrollando esta norma de carácter básico, el
-Real decreto 659/2023, de 18 de julio
+[Real decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio
 , por el que se desarrolla la ordenación del Sistema de Formación Profesional, regula el acceso a ciclos formativos de grado básico, medio y superior, así como a cursos de especialización. Dispone entre otros aspectos que las Administraciones educativas establecerán reservas de plazas atendiendo a diferentes criterios que buscan facilitar el diseño de un itinerario formativo y profesional coherente.
 En su Capítulo IV, establece las modalidades de la oferta de Formación Profesional, presencial, semipresencial y virtual, así como las condiciones y requisitos básicos para su desarrollo.
 En su Capítulo VI, establece el procedimiento de acreditación de competencias adquiridas a través la experiencia laboral u otras vías no formales e informales.
@@ -73,14 +82,14 @@ Ley 11/2003, de 10 de abril
 Ley 9/2018, de 24 de abril
 , determina que la Conselleria con competencias en materia de educación y formación velará por el efectivo disfrute del derecho de las personas con discapacidad o diversidad funcional a una educación pública, inclusiva y de calidad, así como a la formación a lo largo de la vida, sin discriminación por motivo o por razón de tal circunstancia y sobre la base de la igualdad de oportunidades, siendo los encargados y encargadas de garantizar una política de fomento que asegure el proceso educativo adecuado, la adopción de ajustes razonables en función de las necesidades individuales y facilite las medidas de apoyo personalizadas y efectivas en entornos que fomenten al máximo el desarrollo académico y social, de conformidad con el objetivo de la plena inclusión.
 La
-Orden 10/2023, de 22 de mayo
+[Orden 10/2023](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo
 , de la Conselleria de Educación, Cultura y Deporte, por la que se regulan y se concretan determinados aspectos de la organización y el funcionamiento de la orientación educativa y profesional en el sistema educativo valenciano, establece las líneas estratégicas de la orientación educativa y profesional, que los centros educativos deberán desarrollar, y desarrolla y concreta determinados aspectos de la organización y el funcionamiento de la orientación educativa y profesional, regulados en el
-Decreto 72/2021, de 21 de mayo
+[Decreto 72/2021](../06_atencion_diversidad_y_orientacion/D72_2021_organizacion_orientacion_educativa_profesional.md), de 21 de mayo
 , del Consell, de organización de la orientación educativa y profesional en el sistema educativo valenciano, y en el
-Decreto 193/2021, de 3 de diciembre
+[Decreto 193/2021](../02_gestion_y_administracion_centros/D193_2021_organizacion_funcionamiento_centros_educacion_especial_valencia.md), de 3 de diciembre
 , del Consell, de organización y funcionamiento de los centros integrados públicos de Formación Profesional de la Comunitat Valenciana.
 El
-Decreto 104/2018, de 27 de julio
+[Decreto 104/2018](../06_atencion_diversidad_y_orientacion/D104_2018_principios_equidad_inclusion_sistema_educativo.md), de 27 de julio
 , del Consell, por el que se desarrollan los principios de equidad y de inclusión en el sistema educativo valenciano, establece que la conselleria competente en materia de educación determinará las medidas para facilitar la continuidad educativa y el acceso del alumnado a los estudios postobligatorios de acuerdo con sus capacidades e intereses. La Orden 20/2019, de 30 de abril, de la Conselleria de Educación, Investigación, Cultura y Deporte, regula la organización de la respuesta educativa para la inclusión del alumnado en los centros docentes sostenidos con fondos públicos del sistema educativo valenciano.
 En el procedimiento de admisión a Formación Profesional regulado en esta orden, se ha considerado la normativa respecto de deportistas de élite comprendida por el
 Real decreto 971/2007, de 13 de julio
@@ -132,7 +141,7 @@ Comisiones sectoriales de escolarización
 1.
 Cada Dirección Territorial con competencias en materia de Educación establecerá una única Comisión Sectorial de Escolarización de Formación Profesional que se ocupará del procedimiento de admisión a los ciclos formativos y cursos de especialización de su ámbito competencial. Sus miembros serán designados por la persona titular de la Dirección Territorial.
 Actuarán como órgano colegiado de la Administración, sometidos al funcionamiento establecido en la sección tercera del capítulo II de la
-Ley 40/2015, de 1 de octubre, de régimen jurídico del sector público
+[Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md), de 1 de octubre, de régimen jurídico del sector público
 .
 2.
 Las comisiones sectoriales estarán integradas, por, al menos:
@@ -216,7 +225,7 @@ Acceso con el título de técnico superior: cupo del 5%
 Cursos de especialización
 Todas las vacantes se reservarán para las personas que estén en posesión del título que da acceso al curso de especialización.
 No obstante, en las convocatorias anuales del proceso de admisión, se podrá contemplar que, en el caso de quedar plazas vacantes disponibles tras la matriculación de los correspondientes tituladas o titulados, se conceda acceso a personas que no cuenten con los títulos requeridos, conforme al
-Real decreto 659/2023, de 18 de julio
+[Real decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio
 , por el que se desarrolla la ordenación del sistema de Formación Profesional.
 4.
 Las vacantes sin cubrir en un cupo se ofertarán de forma proporcional a los restantes cupos; de no resultar números enteros, se redondeará al alza, correspondiendo la plaza al resto mayor; en caso de empate, tendrá prioridad el cupo de acceso directo.
@@ -302,7 +311,7 @@ Técnico/a auxiliar.
 Técnico/a.
 –
 Bachiller superior expedido con arreglo a planes educativos anteriores a la
-Ley orgánica 2/2006, de 3 de mayo
+[Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 .
 b)
 Haber superado:
@@ -377,7 +386,7 @@ b)
 Técnico especialista, técnico superior o equivalente a efectos académicos, referenciados en la especialización correspondiente.
 3.
 En las convocatorias anuales del proceso de admisión, se podrá contemplar el acceso de personas que no cuenten con la titulación requerida, conforme a lo dispuesto en el
-Real decreto 659/2023, de 18 de julio
+[Real decreto 659/2023](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md), de 18 de julio
 , por el que se desarrolla la ordenación del sistema de Formación Profesional.
 Artículo 11
 Requisitos de acceso a horario especial nocturno
@@ -456,7 +465,7 @@ En caso de que en la documentación acreditativa del requisito académico no se 
 En caso de estudios extranjeros homologados, se considerará lo siguiente:
 a)
 El cálculo de la nota media que debe figurar en las credenciales de convalidación y homologación de estudios y títulos extranjeros con el Bachiller español, se realizará conforme a la
-Resolución de 23 de marzo de 2018
+[Resolución de 23 de marzo de 2018](../../../estatal/02_gestion_y_administracion_centros/R23_3_2018_secretaria_estado_educacion_formacion_profesional_universidades.md)
 , de la Secretaría de Estado de Educación, Formación Profesional y Universidades, por la que se establecen las instrucciones para el cálculo de la calificación final que debe figurar en las credenciales de convalidación por 1º de Bachillerato y de homologación de títulos extranjeros al título de Graduado o Graduada en Educación Secundaria Obligatoria y al de Bachiller español o norma que la sustituya.
 En el caso de las credenciales de convalidación con el primer curso de bachillerato o de homologación con el título de Bachiller que, con anterioridad a la entrada en vigor de la citada resolución, fueron emitidas sin la nota media, a petición de la persona interesada se emitirá una certificación en la que figure la nota media junto con la fecha y número de la credencial a la que corresponde.
 b)
@@ -527,7 +536,7 @@ En caso de haber iniciado la tramitación de la homologación de un título extr
 La emisión del título correspondiente quedará supeditada a la obtención de la homologación oficial.
 c)
 Estos requisitos se aplicarán de conformidad con el
-Real decreto 104/1988, de 29 de enero
+[Real decreto 104/1988](../../../estatal/02_gestion_y_administracion_centros/RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md), de 29 de enero
 , sobre homologación y convalidación de títulos y estudios extranjeros de educación no universitaria y posterior normativa de desarrollo o sustitución.
 Artículo 16
 Solicitud de admisión
@@ -726,16 +735,16 @@ El orden de adjudicación atenderá al orden de prioridad de centro solicitado d
 La persona solicitante especificará la preferencia de régimen de presencialidad para el caso en que se sea admitida en el mismo ciclo por otro régimen. Si no se especifica, se considerará que opta por la admisión en régimen presencial.
 6.
 En la solicitud de admisión a ciclos en régimen semipresencial o virtual no se podrá solicitar el módulo de Formación en Centros de Trabajo y, en su caso, de Proyecto, en caso de titulaciones anteriores a la
-Ley orgánica 3/2022, de 31 de marzo
+[Ley orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo
 .
 La admisión y matrícula en dichos módulos se realizará en régimen presencial, una vez se haya obtenido plaza en un centro educativo y estará condicionada a lo establecido respecto a la matrícula, promoción y acceso a dicho/s módulo/s.
 El párrafo anterior es aplicable al módulo de Proyecto intermodular para las titulaciones amparadas por la
-Ley orgánica 3/2022
+[Ley orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
 .
 7.
 Los participantes podrán excluir de su solicitud aquellos módulos que consideren susceptibles de convalidación, sin perjuicio del sentido favorable o desfavorable que resulte en el posterior proceso de convalidación.
 En el caso de que resultaren admitidos/as en alguno de los módulos no convalidables de su solicitud, podrán realizar solicitar la oportuna convalidación, conforme al procedimiento establecido por el
-Real decreto 1085/2020, de 9 de diciembre
+[Real decreto 1085/2020](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1085_2020_establecen_convalidaciones_modulos_profesionales_titulos_formacion.md), de 9 de diciembre
 , por el que se establecen convalidaciones de módulos profesionales de los títulos de Formación Profesional del sistema educativo español y las medidas para su aplicación (BOE núm. 340, de 30/12/2020) y normativa de desarrollo o sustitución.
 Artículo 28
 Matriculación
@@ -745,7 +754,7 @@ La matrícula se formalizará en los módulos profesionales en que se haya sido 
 La persona se podrá matricular de más horas de las establecidas en el punto anterior, siempre que sea en módulos superados con idéntica codificación y en módulos cuya convalidación sea inmediata. Estos módulos no computarán a los efectos de consideración del máximo de 1.000 horas.
 3.
 La matrícula del módulo de Formación en Centros de Trabajo y, en su caso de Proyecto, en caso de titulaciones anteriores a la
-Ley Orgánica 3/2022, de 31 de marzo
+[Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo
 , se podrá realizar cuando el alumno o alumna haya superado con anterioridad un mínimo de 800 horas y estará condicionada a la confirmación de la misma. En los límites establecidos no computará la carga horaria del módulo de Formación en Centros de Trabajo.
 Artículo 29
 Turno de matrícula
@@ -789,12 +798,12 @@ El orden de adjudicación atenderá al orden de prioridad establecido, adjudicá
 La persona solicitante especificará la preferencia de régimen de presencialidad para cursar los módulos profesionales. Si no se especifica, se considerará que opta por el régimen presencial.
 7.
 No se podrá solicitar el módulo de Formación en Centros de Trabajo y, en su caso, de Proyecto, en caso de titulaciones anteriores a la
-Ley orgánica 3/2022, de 31 de marzo
+[Ley orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo
 . La admisión y matrícula en dichos módulos se realizará en régimen presencial una vez se haya obtenido plaza en un centro educativo y estará condicionada a lo establecido respecto a la matrícula, promoción y acceso a dicho/s módulo/s.
 8.
 Se podrá no incluir en la solicitud los módulos susceptibles de convalidación que consideren, sin perjuicio del sentido favorable o desfavorable que resulte en el posterior proceso de convalidación.
 En el caso de resultar admitido/a en alguno de los módulos no convalidables de su solicitud, podrán realizar solicitar la oportuna convalidación conforme al procedimiento establecido por el
-Real decreto 1085/2020, de 9 de diciembre
+[Real decreto 1085/2020](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1085_2020_establecen_convalidaciones_modulos_profesionales_titulos_formacion.md), de 9 de diciembre
 , por el que se establecen convalidaciones de módulos profesionales de los títulos de Formación Profesional del sistema educativo español y las medidas para su aplicación (BOE núm.340, de 30/12/2020) y normativa de desarrollo o sustitución.
 Artículo 32
 Matriculación
@@ -802,7 +811,7 @@ Matriculación
 Se formalizará en los módulos profesionales admitidos hasta un máximo de 1000 horas o todos los módulos correspondientes a un curso del ciclo en régimen presencial en la modalidad de oferta completa, salvo incompatibilidades de matrícula en un determinado módulo por no acreditarse la superación de otros módulos anteriores que la normativa vigente establezca como incompatibles o por ser continuación del módulo no superado.
 2.
 La matrícula del módulo de Formación en Centros de Trabajo y, en su caso, del módulo Proyecto, en caso de titulaciones anteriores a la
-Ley orgánica 3/2022, de 31 de marzo
+[Ley orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo
 , se podrá realizar cuando el alumno o alumna haya superado con anterioridad un mínimo de 800 horas y estará condicionada a la confirmación de esta cuando se cumplan los criterios de promoción a dicho/s módulo/s. En los límites establecidos no computará la carga horaria del módulo de Formación en Centros de Trabajo.
 3.
 Se aplicarán las mismas prioridades para la asignación de turnos de matrícula que en la modalidad de oferta completa, según el régimen de presencialidad.
@@ -826,3 +835,21 @@ Se faculta a las direcciones generales competentes en materia de planificación 
 Segunda
 Entrada en vigor
 La presente orden entrará en vigor al día siguiente de su publicación en el Diari Oficial de la Generalitat Valenciana.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-1988-3987**](../../../estatal/02_gestion_y_administracion_centros/RD104_1988_homologacion_convalidacion_titulos_estudios_extranjeros_educacion.md)
+- [**BOE-A-2018-4480**](../../../estatal/02_gestion_y_administracion_centros/R23_3_2018_secretaria_estado_educacion_formacion_profesional_universidades.md)
+- [**BOE-A-2020-17274**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1085_2020_establecen_convalidaciones_modulos_profesionales_titulos_formacion.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
+- [**D104_2018 Principios Equidad Inclusion Sistema Educativo**](../06_atencion_diversidad_y_orientacion/D104_2018_principios_equidad_inclusion_sistema_educativo.md)
+- [**D72_2021 Organizacion Orientacion Educativa Profesional**](../06_atencion_diversidad_y_orientacion/D72_2021_organizacion_orientacion_educativa_profesional.md)
+- [**D193/2021**](../02_gestion_y_administracion_centros/D193_2021_organizacion_funcionamiento_centros_educacion_especial_valencia.md)
+- [**O10/2023**](../06_atencion_diversidad_y_orientacion/O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md)
+

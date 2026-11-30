@@ -1471,8 +1471,8 @@ Código del anuncio: F2609673
 ### Fundamentos de Derecho
 - [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - [**DF14/2026**](./DF14_2026_reglamento_organizacion_funcionamiento_centros_publicos.md)
-- [**OF45_2023 Evaluacion Bachillerato**](../03_ordenacion_curricular_y_ensenanzas/OF45_2023_regulacion_evaluacion_promocion_titulacion_bachillerato.md)
-- [**OF52_2023 Evaluacion Primaria**](../03_ordenacion_curricular_y_ensenanzas/OF52_2023_regulacion_evaluacion_promocion_educacion_primaria.md)
-- [**OF53_2023 Evaluacion ESO**](../03_ordenacion_curricular_y_ensenanzas/OF53_2023_regulacion_evaluacion_promocion_titulacion_secundaria_obligatoria.md)
+- [**OF45/2023**](../03_ordenacion_curricular_y_ensenanzas/OF45_2023_regulacion_evaluacion_promocion_titulacion_bachillerato.md)
+- [**OF52/2023**](../03_ordenacion_curricular_y_ensenanzas/OF52_2023_regulacion_evaluacion_promocion_educacion_primaria.md)
+- [**OF53/2023**](../03_ordenacion_curricular_y_ensenanzas/OF53_2023_regulacion_evaluacion_promocion_titulacion_secundaria_obligatoria.md)
 - [**Orden Foral 36/2026 ROC Infantil y Primaria Navarra**](./OF36_2026_desarrollo_reglamento_organizacion_funcionamiento_infantil_primaria.md)
 

@@ -25,16 +25,15 @@ tags:
 - navarra
 relaciones:
   derogada_por:
-  - norm-nav-of69-2023
+  - norma_id: norm-nav-of69-2023
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 ---
-
 # Orden Foral 93/2008, de 13 de junio, del Consejero de Educación, por la que se regula la atención a la diversidad en los centros educativos de Educación Infantil y Primaria y Educación Secundaria de la Comunidad Foral de Navarra
 
 ## Preámbulo
 
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación establece en su preámbulo que la atención a la diversidad es un principio que debe regir toda la enseñanza básica para proporcionar a todo el alumnado una educación adecuada a sus características y necesidades.
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación establece en su preámbulo que la atención a la diversidad es un principio que debe regir toda la enseñanza básica para proporcionar a todo el alumnado una educación adecuada a sus características y necesidades.
 
 En la etapa de Educación Infantil, en función de su carácter educativo, se pondrá especial atención a la identificación y respuesta temprana a las necesidades, como medida preventiva y compensadora que contribuya al desarrollo físico, afectivo, social e intelectual de todos los niños y niñas.
 
@@ -975,3 +974,14 @@ Por último, señalar que el error debe ser tenido en cuenta como un factor que 
 Contacte con nosotros |
 Accesibilidad |
 Aviso legal |
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Derogada por**: [**OF69/2023**](./OF69_2023_regulacion_inclusion_educativa_centros_docentes_navarra.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+

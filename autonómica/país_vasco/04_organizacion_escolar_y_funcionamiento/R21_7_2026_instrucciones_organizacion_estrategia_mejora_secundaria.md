@@ -43,6 +43,7 @@ fundamentos_derecho:
 - norma_id: norm-pva-d78-2024
 - norma_id: norm-pva-l17-2023
 - norma_id: norm-pva-o-22-1-2024
+- norma_id: norm-pva-d-252-2025
 ---
 # Resolución de 21 de julio de 2026, de la Viceconsejera de Políticas Educativas, por la que se regula la organización de los centros públicos de Educación Secundaria y orienta su estrategia de mejora para los cursos 2026-2027 y 2027-2028.
 
@@ -999,7 +1000,7 @@ El personal docente que realice actividades
 complementarias con el alumnado, que impliquen 
 pernoctación, tendrá derecho a un permiso 
 retribuido, en los términos en que se recoge en 
-al artículo 52 del Decreto 252/2025, de 30 de 
+al artículo 52 del [Decreto 252/2025](../08_personal_docente/D252_2025_acuerdo_regulador_condiciones_trabajo_personal_docente.md), de 30 de 
 diciembre, por el que se aprueba el Acuerdo regulador 
 de las condiciones de trabajo del personal funcionario 
 docente no universitario de la CAE.  
@@ -3286,7 +3287,7 @@ EL PROFESORADO COMO MOTOR DEL CAMBIO EDUCATIVO
 La jornada anual del profesorado de Educación 
 Secundaria Obligatoria y Bachillerato queda 
 establecida en 1.462 horas, conforme a lo previsto 
-en los artículos 25 y 26 del Decreto 252/2025, de 
+en los artículos 25 y 26 del [Decreto 252/2025](../08_personal_docente/D252_2025_acuerdo_regulador_condiciones_trabajo_personal_docente.md), de 
 30 de diciembre, por el que se aprueba el Acuerdo 
 regulador de las condiciones de trabajo del personal 
 funcionario docente no universitario de la CAE. 
@@ -6215,5 +6216,6 @@ Viceconsejera de Políticas Educativas
 - [**D77/2023**](../03_ordenacion_curricular_y_ensenanzas/D77_2023_establecimiento_curriculo_educacion_basica.md)
 - [**D 78/2024**](../06_atencion_diversidad_y_orientacion/D78_2024_respuesta_diversidad_sistema_educativo_inclusivo.md)
 - [**L 17/2023**](../01_marco_normativo_general_y_organico/L17_2023_educacion_pais_vasco.md)
-- [**O22_01_2024 Evaluacion Infantil Basica Bachillerato**](../03_ordenacion_curricular_y_ensenanzas/O22_1_2024_regulacion_evaluacion_infantil_basica_bachillerato.md)
+- [**O22_1_2024**](../03_ordenacion_curricular_y_ensenanzas/O22_1_2024_regulacion_evaluacion_infantil_basica_bachillerato.md)
+- [**D252_2025 Acuerdo Regulador Condiciones Trabajo Personal Docente Pais Vasco**](../08_personal_docente/D252_2025_acuerdo_regulador_condiciones_trabajo_personal_docente.md)
 

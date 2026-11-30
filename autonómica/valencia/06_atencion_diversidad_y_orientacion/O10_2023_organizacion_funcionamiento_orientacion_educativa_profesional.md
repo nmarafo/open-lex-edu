@@ -27,14 +27,25 @@ tags:
 - comunitat_valenciana
 relaciones:
   desarrolla:
-  - norm-val-d-72-2021
-  - norm-val-d-104-2018
+  - norma_id: norm-val-d-72-2021
+  - norma_id: norm-val-d-104-2018
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-val-d-72-2021
 - norma_id: norm-val-d-104-2018
+- norma_id: norm-es-2007-6115
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-es-lo-3-2022
+- norma_id: norm-val-d100-2022
+- norma_id: norm-val-d105-2022
+- norma_id: norm-val-d106-2022
+- norma_id: norm-val-d107-2022
+- norma_id: norm-val-d108-2022
+- norma_id: norm-val-d193-2021
+- norma_id: norm-val-d195-2022
+- norma_id: norm-val-o23-2021
 ---
-
 # Orden 10/2023, de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte, por la que se regulan y se concretan determinados aspectos de la organización y el funcionamiento de la orientación educativa y profesional en el sistema educativo valenciano
 
 ## Preámbulo
@@ -56,10 +67,10 @@ Letra b) del apartado 1 del artículo 34 derogada por el apartado 3 de la dispo
 PREÁMBULO
 I
 La
-Ley orgánica 2/2006, de 3 de mayo, de educación
+[Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 , dispone que los poderes públicos prestarán una atención prioritaria al conjunto de factores que favorecen la calidad de la enseñanza, entre los que se encuentra la orientación educativa y profesional con perspectiva de género e inclusiva, como un derecho básico del alumnado y un medio necesario para lograr una formación personalizada, que propicie una educación integral en conocimientos, destrezas y valores. La orientación y la acción tutorial acompañarán al alumnado en el proceso educativo, individual y colectivo, a lo largo de todas las etapas educativas.
 La
-Ley orgánica 3/2022, de 31 de marzo
+[Ley orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo
 , de ordenación e integración de la Formación Profesional, dedica el capítulo VII a la orientación profesional, la cual se desarrollará con un planteamiento integral de apoyo y asistencia en el aprendizaje, la formación a lo largo de la vida y el ajuste entre las competencias poseídas y requeridas individual o colectivamente. Incluirá la información, el asesoramiento y el acompañamiento y, en todo momento, estará centrada en el establecimiento de itinerarios formativos adecuados para la adquisición efectiva de las competencias profesionales deseadas por aquellos a quienes se orienta.
 La
 Ley 17/2015, de 21 de julio
@@ -68,32 +79,32 @@ La
 Ley 26/2018, de 21 de diciembre
 , de la Generalitat, de derechos y garantías de la infancia y la adolescencia, en el capítulo VII, sobre el derecho a la educación, reconoce que la Generalitat debe garantizar a todos los niños, las niñas y los adolescentes, con igualdad de oportunidades, el ejercicio pleno del derecho a la educación, que comprende el acceso efectivo, la permanencia y la promoción en un sistema educativo equitativo e inclusivo en todos los niveles, que contribuya al desarrollo pleno de la personalidad y de las capacidades mentales, físicas y sociales hasta el máximo de sus posibilidades. La conselleria competente en materia de educación debe promover programas de prevención, detección y erradicación de las conductas inapropiadas y de la violencia en el centro docente. Asimismo, se asume el principio de corresponsabilidad de toda la sociedad, las administraciones públicas y las familias, como también el establecimiento de políticas públicas guiadas por el interés superior de las personas menores, ejecutadas transversalmente por cada uno de los departamentos de las administraciones públicas y que se desarrollen en el contexto social más próximo.
 El
-Decreto 104/2018, de 27 de julio
+[Decreto 104/2018](./D104_2018_principios_equidad_inclusion_sistema_educativo.md), de 27 de julio
 , del Consell, por el que se desarrollan los principios de equidad y de inclusión en el Sistema Educativo Valenciano, tiene por objeto establecer y regular los principios y las actuaciones encaminadas a desarrollar un modelo inclusivo en el sistema educativo valenciano para hacer efectivos los principios de equidad e igualdad de oportunidades en el acceso, la participación, la permanencia y el progreso de todo el alumnado, y conseguir que los centros docentes se constituyan en elementos dinamizadores de la transformación social hacia la igualdad y la plena inclusión de todas las personas, especialmente de las que se encuentren en situación de más vulnerabilidad y en riesgo de exclusión. Entre sus principios generales, dispone que la orientación educativa es un elemento sustancial en el proceso hacia la inclusión, que apoya la evaluación y la intervención educativa, y contribuye a la dinamización pedagógica, a la calidad y a la innovación.
 El
-Decreto 72/2021, de 21 de mayo
+[Decreto 72/2021](./D72_2021_organizacion_orientacion_educativa_profesional.md), de 21 de mayo
 , del Consell, de organización de la orientación educativa y profesional en el Sistema Educativo Valenciano, regula la estructura de la orientación educativa y profesional para que, desde una vertiente de derechos, inclusiva, intercultural, con perspectiva de género y de forma cooperativa entre todos los agentes implicados, contribuya a la optimización de los procesos de desarrollo personal, social, emocional, académico y profesional del alumnado, garantice la orientación a lo largo de todo el itinerario formativo y acompañe a los centros docentes en el proceso de transformación hacia la inclusión.
 El
-Decreto 193/2021, de 3 de diciembre
+[Decreto 193/2021](../02_gestion_y_administracion_centros/D193_2021_organizacion_funcionamiento_centros_educacion_especial_valencia.md), de 3 de diciembre
 , del Consell, de organización y funcionamiento de los centros integrados públicos de Formación Profesional de la Comunitat Valenciana, crea nuevos órganos de coordinación, con el fin de garantizar una formación integrada y de calidad, un sistema de información y orientación educativa y profesional integradas, la implementación de los procedimientos para el reconocimiento y la evaluación de las competencias profesionales que se les encomienden, además de mantener y crear una relación fluida con las empresas.
 El
-Decreto 100/2022, de 29 de julio
+[Decreto 100/2022](../03_ordenacion_curricular_y_ensenanzas/D100_2022_ordenacion_curriculo_educacion_infantil.md), de 29 de julio
 , del Consell, por el que se establecen la ordenación y el currículo de Educación Infantil, tiene por objeto el desarrollo del currículo, la ordenación y la evaluación de la etapa de la Educación Infantil, y dedica el artículo 19 a la tutoría.
 El
-Decreto 106/2022, de 5 de agosto
+[Decreto 106/2022](../03_ordenacion_curricular_y_ensenanzas/D106_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto
 , del Consell, de ordenación y currículo de la etapa de Educación Primaria, tiene por objeto el desarrollo del currículo de la etapa de Educación Primaria, así como establecer los aspectos de la ordenación general y la evaluación de esta. Dedica el capítulo III a la orientación educativa y a la acción tutorial.
 El
-Decreto 107/2022, de 5 de agosto
+[Decreto 107/2022](../03_ordenacion_curricular_y_ensenanzas/D107_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 5 de agosto
 , del Consell, por el que se establecen la ordenación y el currículo de Educación Secundaria Obligatoria, tiene por objeto establecer el currículo de la Educación Secundaria Obligatoria, así como desplegar los aspectos de la ordenación general de esta enseñanza. Dedica el artículo 27 a la tutoría y la orientación educativa y profesional.
 El
-Decreto 108/2022, de 5 de agosto
+[Decreto 108/2022](../03_ordenacion_curricular_y_ensenanzas/D108_2022_ordenacion_curriculo_bachillerato.md), de 5 de agosto
 , del Consell, por el que se establecen la ordenación y el currículo de Bachillerato, tiene por objeto establecer el currículo del Bachillerato, así como desarrollar los aspectos de la ordenación general de esta enseñanza. Dedica el artículo 28 a la orientación educativa y profesional.
 El
-Decreto 195/2022, de 11 de noviembre
+[Decreto 195/2022](../07_convivencia_bienestar_y_protocolos/D195_2022_igualdad_convivencia_sistema_educativo_valenciano.md), de 11 de noviembre
 , del Consell, de igualdad y convivencia en el Sistema Educativo Valenciano, tiene por objeto establecer y regular el modelo de gestión de la igualdad y la convivencia, con perspectiva global de centro y comunitaria, y basado en el diálogo igualitario, el desarrollo de la competencia socioemocional, la prevención de la violencia y la intervención educativa.
 II
 La estructura de la orientación educativa y profesional, recogida en el
-Decreto 72/2021, de 21 de mayo
+[Decreto 72/2021](./D72_2021_organizacion_orientacion_educativa_profesional.md), de 21 de mayo
 , comprende cuatro tipos de intervención, de acuerdo con sus características y los equipos que participen en esta.
 El primer tipo de intervención corresponde a los equipos docentes, que tienen atribuida la orientación como parte de sus funciones, y se desarrolla principalmente en el aula, a través de la docencia y la tutoría con el grupo clase. La tutoría constituye el nivel básico de contacto personal entre el profesorado y el alumnado y entre el profesorado y las familias. El profesorado tutor debe velar, especialmente, por el desarrollo personal del alumnado, su bienestar y por el logro progresivo de las competencias.
 El segundo tipo de intervención, de carácter especializado e interno al centro, apoya a los equipos directivos, al profesorado tutor, a los equipos educativos y a la comunidad educativa en el desarrollo de las actuaciones que contribuyen a la orientación del alumnado. Se atribuye a los equipos de orientación educativa de los centros de Educación Infantil y Primaria y de los centros de Educación Especial de titularidad de la Generalitat, a los departamentos de orientación educativa y profesional de los institutos públicos de Educación Secundaria, a los departamentos de información y orientación educativa y profesional de los centros integrados públicos de Formación Profesional y al personal que presta el servicio de orientación educativa en los centros privados concertados.
@@ -106,7 +117,7 @@ Por su parte, los gabinetes psicopedagógicos municipales constituyen una red de
 Orden 45/2016, de 4 de agosto
 , de la Conselleria de Educación, Investigación, Cultura y Deporte, por la que se establecen las bases reguladoras de las subvenciones para el mantenimiento de los gabinetes psicopedagógicos escolares dependientes de ayuntamientos, mancomunidades de municipios y entidades locales menores de la Comunitat Valenciana, modificada por la Orden 62/2022, de 27 de octubre, en el artículo 5.2.c determina que estos deben cumplir las instrucciones y las directrices que pueda establecer la conselleria competente en materia de educación.
 También, en el ámbito sociocomunitario, los centros de Educación Especial, de acuerdo con el
-Decreto 105/2022, de 5 de agosto
+[Decreto 105/2022](../02_gestion_y_administracion_centros/D105_2022_organizacion_funcionamiento_centros_formacion_profesional_valencia.md), de 5 de agosto
 , del Consell, de organización y funcionamiento de los centros de Educación Especial, asumen una doble función: como centros educativos, que escolarizan de forma excepcional al alumnado con necesidades de apoyo intensivo, generalizado y muy especializado, y como centros de recursos de referencia y asesoramiento a los centros ordinarios en la respuesta educativa al alumnado con necesidades educativas especiales y en el proceso de transformación como centros inclusivos. El título III del mencionado decreto establece la organización y el tipo de asesoramiento que, como centros de recursos, pueden facilitar a los centros educativos ordinarios sostenidos con fondos públicos.
 III
 El
@@ -120,16 +131,16 @@ Desde la conselleria competente en materia de educación se planifican y coordin
 IV
 La Orden 20/2019, de 30 de abril, de la Conselleria de Educación, Investigación, Cultura y Deporte, por la que se regula la organización de la respuesta educativa para la inclusión del alumnado en los centros docentes sostenidos con fondos públicos del sistema educativo valenciano, tiene por objeto regular la organización de la respuesta educativa en los centros docentes, en el marco de la educación inclusiva, a fin de garantizar el acceso, la participación, la permanencia y el progreso de todo el alumnado, como núcleo del derecho fundamental a la educación y desde los principios de calidad, igualdad de oportunidades, equidad y accesibilidad universal. Además, regula el proceso de detección de las barreras a la inclusión, la identificación de las necesidades específicas de apoyo educativo y las necesidades de compensación de desigualdades, en el ámbito educativo y administrativo.
 La publicación de esta orden, como parte del desarrollo normativo del
-Decreto 104/2018, de 27 de julio
+[Decreto 104/2018](./D104_2018_principios_equidad_inclusion_sistema_educativo.md), de 27 de julio
 , supuso un cambio significativo en la forma de entender y organizar la respuesta educativa en los centros educativos, desde un enfoque inclusivo y de derechos. Aun así, ante los avances en el reconocimiento del derecho del alumnado a recibir una educación inclusiva y el desarrollo normativo posterior, se hace necesario revisar determinados aspectos de la norma, con el fin de adecuarla a los nuevos marcos conceptuales y legislativos. Estas modificaciones se incluyen en la disposición final primera de esta orden.
 V
 En la tramitación de esta orden se han seguido los principios de buena regulación, recogidos en el
 ## artículo 129 de la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas
 : necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia.
 En cuanto al principio de necesidad y eficacia, la norma responde a la necesidad de desarrollar el marco normativo que despliegue parte de la organización y el funcionamiento de la orientación educativa que regula el
-Decreto 72/2021, de 21 de mayo
+[Decreto 72/2021](./D72_2021_organizacion_orientacion_educativa_profesional.md), de 21 de mayo
 , el cual se inició con la publicación de la
-Orden 23/2021, de 6 de julio
+[Orden 23/2021](./O23_2021_criterios_creacion_puestos_orientacion_educativa_unidades_especializadas_valencia.md), de 6 de julio
 , de la Conselleria de Educación, Cultura y Deporte, por la que se determinan los criterios de creación de puestos de profesorado de la especialidad de orientación educativa en los equipos de orientación educativa, y por la que se ordena la creación de las unidades especializadas de orientación.
 En cuanto al principio de proporcionalidad, la norma contiene la regulación adecuada e imprescindible y establece las obligaciones necesarias a fin de atender el objetivo que se persigue.
 La disposición cumple también el principio de seguridad jurídica, se enmarca en el resto del ordenamiento jurídico y responde al reparto competencial establecido en la
@@ -157,9 +168,9 @@ Objeto Esta orden tiene por objeto
 Establecer las líneas estratégicas de la orientación educativa y profesional, que los centros educativos deberán desarrollar, desde un enfoque integrado y transversal, a través de los elementos que conforman sus proyectos educativos y las programaciones generales anuales o los proyectos funcionales y planes de actuación de los centros integrados públicos de Formación Profesional.
 2.
 Desarrollar y concretar determinados aspectos de la organización y el funcionamiento de la orientación educativa y profesional, regulados en el
-Decreto 72/2021, de 21 de mayo
+[Decreto 72/2021](./D72_2021_organizacion_orientacion_educativa_profesional.md), de 21 de mayo
 , de organización de la orientación educativa y profesional en el sistema educativo valenciano, y en el
-Decreto 193/2021, de 3 de diciembre
+[Decreto 193/2021](../02_gestion_y_administracion_centros/D193_2021_organizacion_funcionamiento_centros_educacion_especial_valencia.md), de 3 de diciembre
 , del Consell, de organización y funcionamiento de los centros integrados públicos de Formación Profesional de la Comunitat Valenciana.
 Artículo 2
 Ámbito de aplicación
@@ -169,7 +180,7 @@ Líneas estratégicas de la orientación educativa y profesional
 Artículo 3
 Líneas estratégicas de la orientación educativa y profesional
 1.
-La planificación de la orientación educativa y profesional, prevista en el artículo 17 del Decreto 72/2021, se organizará alrededor de las líneas estratégicas siguientes:
+La planificación de la orientación educativa y profesional, prevista en el artículo 17 del [Decreto 72/2021](./D72_2021_organizacion_orientacion_educativa_profesional.md), se organizará alrededor de las líneas estratégicas siguientes:
 a)
 Apoyo al proceso de enseñanza-aprendizaje
 b)
@@ -438,7 +449,7 @@ Los centros privados concertados que impartan enseñanzas de Formación Profesio
 La composición de la comisión deberá tener una presencia equilibrada de mujeres y hombres, salvo que, por razones fundadas y objetivas, debidamente motivadas, no fuera posible, de acuerdo con la
 Ley 9/2003, de la Generalitat, de 2 de abril
 , para la igualdad entre mujeres y hombres, y la
-Ley orgánica 3/2007
+[Ley orgánica 3/2007](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
 , de 22 de mayo, para la igualdad efectiva de mujeres y hombres.
 6.
 La concreción de la organización y las tareas de esta comisión se desarrollará mediante una resolución de la secretaría autonómica competente en materia de Formación Profesional.
@@ -834,9 +845,9 @@ Organización de las unidades especializadas de orientación
 Los aspectos generales de la organización y las funciones de las unidades especializadas de orientación están regulados en los
 artículos 12
 y
-13 del Decreto 72/2021, de 21 de mayo
+13 del [Decreto 72/2021](./D72_2021_organizacion_orientacion_educativa_profesional.md), de 21 de mayo
 . El número de unidades, la localización y el ámbito de especialización están regulados en la
-Orden 23/2021, de 6 de julio
+[Orden 23/2021](./O23_2021_criterios_creacion_puestos_orientacion_educativa_unidades_especializadas_valencia.md), de 6 de julio
 , de la Conselleria de Educación, Cultura y Deporte, por la que se determinan los criterios de creación de puestos de profesorado de la especialidad de orientación educativa en los equipos de orientación educativa, y por la que se ordena la creación de las unidades especializadas de orientación.
 2.
 Teniendo en cuenta lo que dispone la normativa referida en el punto anterior, las unidades especializadas de orientación tienen una doble finalidad:
@@ -848,10 +859,10 @@ Organización de la coordinación territorial de la orientación.
 De acuerdo con el
 ## artículo 14 del Decreto 72/2021, de 21 de mayo
 , y la
-Orden 23/2021, de 6 de julio
+[Orden 23/2021](./O23_2021_criterios_creacion_puestos_orientacion_educativa_unidades_especializadas_valencia.md), de 6 de julio
 , las unidades especializadas de orientación están constituidas por profesorado de las especialidades de orientación educativa, de pedagogía terapéutica, de audición y lenguaje y, si procede, de otras especialidades. Asimismo, incorporan personal no docente de atención educativa de las especialidades de trabajo social, fisioterapia, terapia ocupacional y educación social. Sin perjuicio de ello, la conselleria competente en materia de educación podrá incorporar o proponer nuevos perfiles profesionales, teniendo en cuenta las necesidades de asesoramiento e intervención detectadas en los centros educativos.
 4.
-Las unidades especializadas de orientación dependen funcionalmente del órgano directivo competente en orientación educativa, de acuerdo con el artículo 12.4 del Decreto 72/2021, que establecerá las líneas generales de actuación y las coordinará. Asimismo, propondrá los indicadores y procedimientos para la evaluación de las actuaciones realizadas y del desempeño profesional del personal adscrito.
+Las unidades especializadas de orientación dependen funcionalmente del órgano directivo competente en orientación educativa, de acuerdo con el artículo 12.4 del [Decreto 72/2021](./D72_2021_organizacion_orientacion_educativa_profesional.md), que establecerá las líneas generales de actuación y las coordinará. Asimismo, propondrá los indicadores y procedimientos para la evaluación de las actuaciones realizadas y del desempeño profesional del personal adscrito.
 Artículo 32
 Tareas del personal de las unidades especializadas de orientación
 1.
@@ -885,7 +896,7 @@ El personal docente de las unidades especializadas de orientación tendrá el re
 Artículo 33
 Plan de actividades y memoria final de las unidades especializadas de orientación
 1.
-El plan de actividades de las unidades especializadas de orientación comprenderá la planificación y la organización de las actuaciones que deben desarrollar para un curso escolar, de acuerdo con las funciones que tienen atribuidas en el artículo 13 del Decreto 72/2021, de 21 de mayo, lo dispuesto en esta orden y las directrices del órgano directivo competente en orientación educativa.
+El plan de actividades de las unidades especializadas de orientación comprenderá la planificación y la organización de las actuaciones que deben desarrollar para un curso escolar, de acuerdo con las funciones que tienen atribuidas en el artículo 13 del [Decreto 72/2021](./D72_2021_organizacion_orientacion_educativa_profesional.md), de 21 de mayo, lo dispuesto en esta orden y las directrices del órgano directivo competente en orientación educativa.
 2.
 El plan de actividades incluirá, al menos, los aspectos siguientes:
 a)
@@ -976,7 +987,7 @@ Otra documentación que determine la conselleria competente en materia de educac
 La persona secretaria-habilitada de la unidad especializada de orientación conservará y custodiará toda la documentación de acuerdo con el régimen jurídico en materia de protección de datos, especialmente el
 Reglamento general de protección de datos
 y la
-Ley orgánica 3/2018, de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales
+[Ley orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales
 . Asimismo, se deberá observar la normativa específica en materia de patrimonio y gestión documental aplicable a la Generalitat.
 4.
 El inventario del material informático y audiovisual debe mantenerse actualizado de acuerdo con las instrucciones dictadas por el órgano competente en tecnologías de la información y las comunicaciones sobre la implantación y uso del software en el puesto de trabajo. En el inventario deben quedar reflejados tanto el equipamiento informático como las aplicaciones informáticas que requieren la compra de una licencia.
@@ -1322,7 +1333,7 @@ Protección de datos de carácter personal
 El tratamiento de datos personales que se realice en cumplimiento de esta norma se ajustará a lo que dispone el régimen jurídico europeo y estatal en materia de protección de datos de carácter personal, principalmente el
 Reglamento (UE) 2016/679, del Parlamento Europeo y del Consejo, de 27 de abril de 2016
 , relativo a la protección de las personas físicas en cuanto al tratamiento de datos personales y a la libre circulación de estos datos, y la
-Ley orgánica 3/2018, de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales
+[Ley orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales
 .
 2.
 La conselleria competente en materia de educación será responsable de las actividades de tratamiento contenidas en esta norma, y garantizará:
@@ -1561,7 +1572,7 @@ Ley de enjuiciamiento civil
 .
 10.
 Las madres, los padres o los representantes legales, de conformidad con lo que establece la
-Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas
+[Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas
 , tienen derecho a interponer un recurso de alzada contra las resoluciones administrativas. En este caso, el recurso de alzada contra la resolución de escolarización se interpondrá ante el órgano directivo competente en inclusión educativa, en el plazo de un mes desde la notificación.»
 10.
 Sobre la reducción de ratio, se modifica el apartado 1 del artículo 47 de la manera siguiente:
@@ -1624,10 +1635,10 @@ Profesorado de Educación Secundaria de la especialidad de orientación educativ
 El profesorado que lleva a cabo las tareas de tutorización y acompañamiento al alumnado de Bachillerato que accede a la modalidad a distancia tendrá que acreditar una formación específica en el uso de las plataformas para la formación en línea.»
 Segunda
 Modificaciones de la
-Orden 23/2021, de 6 de julio
+[Orden 23/2021](./O23_2021_criterios_creacion_puestos_orientacion_educativa_unidades_especializadas_valencia.md), de 6 de julio
 Se modifica el apartado 1 del artículo 3, que queda redactado de la manera siguiente:
 «1.
-De acuerdo con lo que prevé el artículo 12 del Decreto 72/2021, se crean las unidades especializadas de orientación de referencia en los ámbitos de especialización siguientes:
+De acuerdo con lo que prevé el artículo 12 del [Decreto 72/2021](./D72_2021_organizacion_orientacion_educativa_profesional.md), se crean las unidades especializadas de orientación de referencia en los ámbitos de especialización siguientes:
 a)
 Unidad especializada de orientación de Alicante: convivencia y conducta; igualdad y diversidad.
 b)
@@ -1652,3 +1663,29 @@ La Inspección de Educación, en el ámbito de sus competencias, supervisará el
 Quinta
 Entrada en vigor
 Esta orden entrará en vigor desde el día siguiente a su publicación en el Diari Oficial de la Generalitat Valenciana.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**D72_2021 Organizacion Orientacion Educativa Profesional**](./D72_2021_organizacion_orientacion_educativa_profesional.md)
+- **Desarrolla**: [**D104_2018 Principios Equidad Inclusion Sistema Educativo**](./D104_2018_principios_equidad_inclusion_sistema_educativo.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D72_2021 Organizacion Orientacion Educativa Profesional**](./D72_2021_organizacion_orientacion_educativa_profesional.md)
+- [**D104_2018 Principios Equidad Inclusion Sistema Educativo**](./D104_2018_principios_equidad_inclusion_sistema_educativo.md)
+- [**BOE-A-2007-6115**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
+- [**D100/2022**](../03_ordenacion_curricular_y_ensenanzas/D100_2022_ordenacion_curriculo_educacion_infantil.md)
+- [**D105/2022**](../02_gestion_y_administracion_centros/D105_2022_organizacion_funcionamiento_centros_formacion_profesional_valencia.md)
+- [**D106/2022**](../03_ordenacion_curricular_y_ensenanzas/D106_2022_ordenacion_curriculo_educacion_primaria.md)
+- [**D107/2022**](../03_ordenacion_curricular_y_ensenanzas/D107_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md)
+- [**D108/2022**](../03_ordenacion_curricular_y_ensenanzas/D108_2022_ordenacion_curriculo_bachillerato.md)
+- [**D193/2021**](../02_gestion_y_administracion_centros/D193_2021_organizacion_funcionamiento_centros_educacion_especial_valencia.md)
+- [**D195/2022**](../07_convivencia_bienestar_y_protocolos/D195_2022_igualdad_convivencia_sistema_educativo_valenciano.md)
+- [**O23/2021**](./O23_2021_criterios_creacion_puestos_orientacion_educativa_unidades_especializadas_valencia.md)
+

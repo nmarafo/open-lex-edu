@@ -28,8 +28,8 @@ relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-rdl-5-2015
+- norma_id: norm-pva-l10-1982
 ---
-
 # Decreto Legislativo 4/2023, de 21 de septiembre, por el que se aprueba el texto refundido de la Ley de Cuerpos Docentes de la Enseñanza no Universitaria de la Comunidad Autónoma del País Vasco
 
 ## Preámbulo
@@ -535,7 +535,7 @@ El personal docente laboral no podrá ocupar puestos de trabajo reservados a fun
 DE LA NORMALIZACIÓN LINGÜÍSTICA
 ## Artículo 48.–
 De acuerdo con lo establecido en el artículo 12 de la ley de la Escuela Pública Vasca, se garantizará en ésta el derecho de todos los alumnos a recibir enseñanza tanto en euskera como en castellano en los diversos niveles educativos. El ejercicio de este derecho y la acción de los poderes públicos en este ámbito se desarrollan en el marco de lo previsto en el título III de dicha ley y en la
-Ley 10/1982, de 24 de noviembre
+[Ley 10/1982](../03_ordenacion_curricular_y_ensenanzas/L10_1982_normalizacion_uso_euskera_ensenanza.md), de 24 de noviembre
 , básica de normalización del uso del Euskera.
 ## Artículo 49.–
 1.–
@@ -725,3 +725,13 @@ Por consiguiente, ordeno a todos los ciudadanos y ciudadanas de Euskadi, particu
 Vitoria-Gasteiz, a 6 de octubre de 2023.
 El Lehendakari,
 IÑIGO URKULLU RENTERIA.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**RD5_2015 Estatuto Basico del Empleado Publico (TREBEP)**](../../../estatal/01_marco_normativo_general_y_organico/RDL5_2015_aprueba_texto_refundido_ley_estatuto_basico.md)
+- [**L 10/1982**](../03_ordenacion_curricular_y_ensenanzas/L10_1982_normalizacion_uso_euskera_ensenanza.md)
+

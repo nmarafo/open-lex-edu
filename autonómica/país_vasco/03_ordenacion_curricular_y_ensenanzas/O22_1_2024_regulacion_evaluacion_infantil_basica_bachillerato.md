@@ -26,18 +26,15 @@ tags:
 - educacion_basica
 - bachillerato
 - pais_vasco
-relaciones:
-  desarrolla:
-  - norm-pva-d-75-2023
-  - norm-pva-d-76-2023
-  - norm-pva-d-77-2023
+relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
-- norma_id: norm-pva-d-75-2023
-- norma_id: norm-pva-d-76-2023
-- norma_id: norm-pva-d-77-2023
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-pva-d75-2023
+- norma_id: norm-pva-d76-2023
+- norma_id: norm-pva-d77-2023
 ---
-
 # Orden de 22 de enero de 2024, del Consejero de Educación, por la que se regula la evaluación en la Educación Infantil y la evaluación, la promoción y la titulación en la Educación Básica y en el Bachillerato en la Comunidad Autónoma del País Vasco
 
 ## Preámbulo
@@ -52,11 +49,11 @@ Desde 100,78 €
 343,20 €
 
 El
-Decreto 75/2023, de 30 de mayo
+[Decreto 75/2023](./D75_2023_establecimiento_curriculo_educacion_infantil.md), de 30 de mayo
 , de establecimiento del currículo de Educación Infantil e implantación del mismo en la Comunidad Autónoma de Euskadi, el
-Decreto 77/2023, de 30 de mayo
+[Decreto 77/2023](./D77_2023_establecimiento_curriculo_educacion_basica.md), de 30 de mayo
 , de establecimiento del currículo de Educación Básica e implantación del mismo en la Comunidad Autónoma de Euskadi y el
-Decreto 76/2023, de 30 de mayo
+[Decreto 76/2023](./D76_2023_establecimiento_curriculo_bachillerato.md), de 30 de mayo
 , de establecimiento del currículo de Bachillerato e implantación del mismo en la Comunidad Autónoma de Euskadi incluyen normas generales de ordenación de dichas etapas, así como de evaluación, promoción y titulación que es preciso ampliar y precisar.
 En los decretos mencionados en el párrafo anterior, la evaluación se plantea como un instrumento esencial en el desarrollo del currículo. Es una parte del aprendizaje, es generadora de nuevos aprendizajes, es aprendizaje. La evaluación se integra en el quehacer diario del aula y del centro educativo. Esto implica que se asume como un proceso dinamizador y orientador del proceso enseñanza-aprendizaje, es decir, busca mejorar el proceso educativo de manera constante.
 Así mismo, la presente Orden pone el foco en el ámbito pedagógico de la evaluación. La evaluación es un proceso que se debe diseñar y planificar, debe estar fundamentalmente orientada a identificar los progresos del alumnado y también a detectar las dificultades. Así pues, ofrece al profesorado la posibilidad de ir regulando las estrategias, recursos y actividades para obtener los mejores resultados. La evaluación adquiere su pleno valor cuando se torna en autoevaluación, cuando el alumno o alumna logra analizar sus aprendizajes y su actuación en determinados contextos. Solo así podrá activar las estrategias necesarias para mejorar sus aprendizajes.
@@ -75,11 +72,11 @@ DISPOSICIONES GENERALES
 ## Artículo 1.–
 Objeto
 La presente Orden tiene por objeto el desarrollo de las normas generales de ordenación para las etapas de Educación Infantil, Educación Básica y Bachillerato en materia de evaluación y, en su caso, de promoción y titulación, contenidas en los siguientes Decretos:
-Decreto 75/2023, de 30 de mayo
+[Decreto 75/2023](./D75_2023_establecimiento_curriculo_educacion_infantil.md), de 30 de mayo
 , de establecimiento del currículo de Educación Infantil e implantación del mismo en la Comunidad Autónoma de Euskadi;
-Decreto 77/2023, de 30 de mayo
+[Decreto 77/2023](./D77_2023_establecimiento_curriculo_educacion_basica.md), de 30 de mayo
 , de establecimiento del currículo de Educación Básica e implantación del mismo en la Comunidad Autónoma de Euskadi y el
-Decreto 76/2023, de 30 de mayo
+[Decreto 76/2023](./D76_2023_establecimiento_curriculo_bachillerato.md), de 30 de mayo
 , de establecimiento del currículo de Bachillerato e implantación del mismo en la Comunidad Autónoma.
 ## Artículo 2.–
 Ámbito de aplicación
@@ -233,7 +230,7 @@ Cada centro fijará la periodicidad y la organización de las entrevistas indivi
 Al finalizar el curso, se informará por escrito al alumnado y, en el caso del alumnado menor de edad, a su padre, madre, tutor o tutora legal, acerca de los resultados de la evaluación final. Dicha información incluirá lo dispuesto para cada tipo de informe en el capítulo VII de la presente Orden.
 4.–
 Los alumnos y alumnas, padres, madres, tutores o tutoras legales, en el caso del alumnado menor de edad, tendrán derecho a conocer las decisiones relativas a su evaluación y promoción, así como al acceso a los documentos de evaluación indicados en esta Orden, sin perjuicio del respeto a las garantías establecidas en la
-Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
+[Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
 , y demás normativa aplicable en materia de protección de datos de carácter personal.
 5.–
 En el caso del alumnado mayor de edad, los derechos referidos en este artículo podrán hacerse igualmente efectivos por parte de sus padres, madres, tutores o tutoras legales, si justifican su interés legítimo, en particular, la dependencia económica y pago de los estudios por los representantes legales del alumnado.
@@ -352,7 +349,7 @@ d)
 La decisión adoptada de modificación o ratificación de la calificación final objeto de revisión.
 6.–
 La reclamación interna será resuelta por el director o directora, de forma motivada, y será notificada a la persona reclamante en la forma establecida en la
-Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas
+[Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), del Procedimiento Administrativo Común de las Administraciones Públicas
 . Esta notificación deberá producirse en un plazo de un día laborable tras la recepción del informe arriba mencionado.
 7.–
 El director o directora trasladará la decisión al tutor o tutora y, en caso de que la reclamación fuera estimada, ordenará la modificación de las actas correspondientes.
@@ -382,7 +379,7 @@ e)
 La ratificación o modificación de la decisión objeto de la reclamación, razonada conforme a los criterios establecidos con carácter general en la propuesta curricular para la promoción y titulación de los alumnos y alumnas.
 6.–
 La reclamación interna será resuelta por el director o directora, de forma motivada, y será notificada a la persona reclamante en la forma establecida en la
-Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas
+[Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), del Procedimiento Administrativo Común de las Administraciones Públicas
 . Esta notificación deberá producirse en un plazo de un día laborable tras la recepción del informe arriba mencionado.
 7.–
 En caso de que la reclamación fuera estimada, el director o directora ordenará la modificación de las actas correspondientes.
@@ -456,7 +453,7 @@ A lo largo de la etapa, la evaluación de los aprendizajes será competencia del
 El tutor o tutora recogerá y anotará los datos relativos al proceso de evaluación y elaborará al finalizar cada curso un informe individualizado de evaluación en el que se dejará constancia de la evolución de cada niño y niña y se recogerán, en su caso, las medidas de refuerzo y adaptación que se hayan tomado.
 4.–
 Al término de la etapa se procederá a la evaluación final, a partir de los datos obtenidos en el proceso de evaluación continua. Se elaborará el informe de orientación escolar individual según lo dispuesto en el artículo 21 del
-Decreto 75/2023
+[Decreto 75/2023](./D75_2023_establecimiento_curriculo_educacion_infantil.md)
 .
 5.–
 A lo largo de la Educación Infantil los niños y las niñas promocionarán automáticamente de un curso a otro. Igualmente, la promoción a la Educación Primaria al finalizar la etapa será automática, salvo en el caso de aquellos niños y niñas con necesidades educativas especiales en los que la normativa posibilite el retraso de su inicio, siguiendo en este caso el procedimiento que se establezca. En el caso de los niños y las niñas con altas capacidades, se podrá anticipar el inicio de la escolarización obligatoria.
@@ -571,7 +568,7 @@ En el contexto del proceso de evaluación continua, la superación de un área o
 ## Título de Graduado o Graduada en Educación Secundaria Obligatoria
 1.–
 En la sesión de evaluación final de cuarto curso de Educación Secundaria Obligatoria, el equipo docente adoptará las decisiones correspondientes a la superación de la etapa y la obtención del título de graduado o graduada en Educación Secundaria Obligatoria, teniendo en cuenta el grado de adquisición de las competencias clave y el perfil de salida de la etapa que determina el
-Decreto 77/2023, de 30 de mayo
+[Decreto 77/2023](./D77_2023_establecimiento_curriculo_educacion_basica.md), de 30 de mayo
 , por el que se establece el currículo de la Educación Básica, e implantación del mismo en la Comunidad Autónoma de Euskadi.
 2.–
 Los alumnos y alumnas que superen todas las materias o ámbitos de la etapa obtendrán el título de Graduado o Graduada en Educación Secundaria Obligatoria.
@@ -699,7 +696,7 @@ La distribución de las materias que componen el Bachillerato se realizará en t
 Normas de prelación
 1.–
 El alumno o la alumna podrá cursar en segundo curso una materia que requiera conocimientos previos de alguna materia no cursada, siempre que curse simultáneamente la materia de primer curso con la que se vincula, de acuerdo con lo previsto en el Anexo IV sobre continuidad entre materias de Bachillerato del
-Decreto 76/2023, de 30 de mayo
+[Decreto 76/2023](./D76_2023_establecimiento_curriculo_bachillerato.md), de 30 de mayo
 , de establecimiento del currículo de Bachillerato e implantación del mismo en la Comunidad Autónoma de Euskadi. Dicha materia tendrá la consideración de materia pendiente, si bien no será computable a efectos de modificar las condiciones en las que el alumno o la alumna ha promocionado a segundo curso. Se requerirá la previa superación de la materia de primer curso para la calificación de la materia de segundo.
 2.–
 Excepcionalmente podrá no cursarse la materia de primer curso vinculada con la de segundo, siempre que se hayan acreditado, antes del comienzo del curso, los conocimientos previos necesarios para seguir con aprovechamiento la materia de segundo. Esta acreditación se realizará en todos los casos, haya o no cambio de modalidad, mediante una prueba organizada por el departamento didáctico responsable de la materia o, en su caso, por el departamento didáctico correspondiente y su superación tendrá como único efecto habilitar para cursar la materia de segundo. En ningún caso podrá considerarse como materia superada a efectos del cumplimiento de las seis materias de modalidad exigibles para la obtención del título. El resultado de esta prueba tampoco se tendrá en cuenta para el cálculo de la nota media de Bachillerato.
@@ -860,7 +857,7 @@ Los mencionados documentos oficiales de evaluación deberán ir acompañados del
 El historial académico y, en su caso, el informe personal por traslado de las etapas de Educación Básica y Bachillerato, se consideran documentos básicos para garantizar la movilidad del alumnado por todo el territorio del Estado. Cuando varias áreas o materias hayan sido cursadas integradas en un ámbito, se hará constar en el historial la calificación obtenida en cada una de ellas. En Educación Básica, esta calificación será la misma que figure en el expediente para el ámbito correspondiente.
 4.–
 En la Comunidad Autónoma de Euskadi los documentos de evaluación de estas etapas se cumplimentarán y quedarán recogidos de forma digitalizada a través de las aplicaciones informáticas que determine el departamento competente en materia de educación, de acuerdo con lo indicado en la
-Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas
+[Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas
 y en la normativa autonómica en materia de Administración electrónica.
 5.–
 Mientras existan los documentos oficiales de evaluación en formato papel se cumplimentarán y se conservarán de manera indefinida en los centros educativos. EI director o directora visará con su firma todos los documentos oficiales de evaluación. La persona que ejerce las funciones de secretario o secretaria es la responsable de custodiarlos y de elaborar las certificaciones que se soliciten. En caso de que se suprima algún centro público o cesen las actividades de un centro privado concertado, serán las Delegaciones Territoriales de Educación quienes fijen las directrices de archivo y custodia de la documentación generada por el centro extinto.
@@ -979,7 +976,7 @@ El alumnado que haya cursado segundo de Bachillerato del sistema que se extingue
 Quienes tengan pendiente de superar alguna de las materias del sistema que se extingue, deberán cursar y superar la materia correspondiente del nuevo sistema, tal y como consta en el Anexo II del
 Real Decreto 205/2023 de 28 de marzo
 , por el que se establecen medidas relativas a la transición entre planes de estudios como consecuencia de la aplicación orgánica 3/2020, de 29 de diciembre, por la que se modifica la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 .
 4.–
 A todos los efectos, habrá de considerarse en los apartados anteriores que al alumnado que con anterioridad al curso 2022-2023, en el caso de primero de Bachillerato, y del curso 2023-2024, en el caso de segundo, cursaba la modalidad de Ciencias, a partir del curso 2023-2024 le corresponderá la nueva modalidad de Ciencias y Tecnología.
@@ -1008,3 +1005,16 @@ Se faculta al director o directora competente en materia de Ordenación Académi
 ## DISPOSICIÓN FINAL SEGUNDA.–
 Entrada en vigor
 La presente Orden entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del País Vasco.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**D75/2023**](./D75_2023_establecimiento_curriculo_educacion_infantil.md)
+- [**D76/2023**](./D76_2023_establecimiento_curriculo_bachillerato.md)
+- [**D77/2023**](./D77_2023_establecimiento_curriculo_educacion_basica.md)
+

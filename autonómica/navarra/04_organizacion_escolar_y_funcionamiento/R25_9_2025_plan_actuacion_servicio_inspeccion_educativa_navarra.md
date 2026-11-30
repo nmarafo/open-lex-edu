@@ -13,7 +13,7 @@ fecha_disposicion: '2025-09-25'
 fecha_publicacion: '2025-10-02'
 boletin: BON
 numero_boletin: '198'
-estado: Vigente
+estado: Derogada
 redaccion: oficial
 fuente_oficial: https://bon.navarra.es/es/anuncio/-/texto/2025/198/08
 clasificacion:

@@ -27,12 +27,12 @@ tags:
 - centros_docentes
 relaciones:
   desarrolla:
-  - norm-rio-d24-2021
+  - norma_id: norm-rio-d-24-2021
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
-- norma_id: norm-rio-d24-2021
+- norma_id: norm-rio-d-24-2021
+- norma_id: norm-es-lo-3-2018
 ---
-
 # Orden EDC/20/2021, de 22 de abril, por la que se regula el procedimiento de admisión del alumnado en los centros docentes públicos y privados concertados que imparten enseñanzas de segundo ciclo de Educación Infantil, Educación Primaria, Educación Secundaria Obligatoria y Bachillerato en la Comunidad Autónoma de La Rioja
 
 ## Preámbulo
@@ -55,7 +55,7 @@ Número 1 del artículo 6 redactado por el apartado segundo del artículo únic
 Número 1 del artículo 12 redactado por el apartado tercero del artículo único de la Orden EDC/16/2022, de 21 de abril, por la que se modifica la Orden EDC/20/2021, de 22 de abril, por la que se regula el procedimiento de admisión del alumnado en los centros docentes públicos y privados concertados que imparten enseñanzas de segundo ciclo de educación infantil, educación primaria, educación secundaria obligatoria y bachillerato («B.O.L.R.» 22 abril).
 Número 4 del artículo 15 redactado por el apartado cuarto del artículo único de la Orden EDC/16/2022, de 21 de abril, por la que se modifica la Orden EDC/20/2021, de 22 de abril, por la que se regula el procedimiento de admisión del alumnado en los centros docentes públicos y privados concertados que imparten enseñanzas de segundo ciclo de educación infantil, educación primaria, educación secundaria obligatoria y bachillerato («B.O.L.R.» 22 abril).
 La
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , regula en el título II, capítulo III, la escolarización en centros públicos y privados concertados, estableciendo en el artículo 84.1, que las Administraciones educativas regularán la admisión de alumnos y alumnas en centros públicos y privados concertados de tal forma que se garantice el derecho a la educación, el acceso en condiciones de igualdad y la libertad de elección de centro por padres, madres o personas que ejerzan la guarda legal. En dicha regulación deben disponerse las medidas necesarias para evitar la segregación del alumnado por motivos socioeconómicos o de otra naturaleza y atendiendo, en todo caso, a una adecuada y equilibrada distribución entre los centros escolares del alumnado con necesidad específica de apoyo educativo.
 En el
 Estatuto de Autonomía de La Rioja, artículo 10
@@ -63,9 +63,9 @@ Estatuto de Autonomía de La Rioja, artículo 10
 ## artículo 27 de la Constitución
 y leyes orgánicas que, conforme al apartado 1 del artículo 81 de la misma, lo desarrollen y sin perjuicio de las facultades que atribuye al Estado el artículo 149.1.30 y las competencias de la alta inspección para su cumplimiento y garantía.
 En el ámbito de la Comunidad Autónoma de La Rioja se ha aprobado el
-Decreto 24/2021, de 30 de marzo
+[Decreto 24/2021](./D24_2021_procedimiento_admision_alumnado_centros_docentes.md), de 30 de marzo
 , por el que se regula el procedimiento de admisión del alumnado en los centros públicos y centros privados concertados que imparten segundo ciclo de educación infantil, educación primaria, educación secundaria obligatoria y bachillerato con objeto de establecer los criterios de admisión y prioridad y el procedimiento adecuado para la realización del proceso de admisión del alumnado en los centros docentes públicos y privados concertados en desarrollo de la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 De acuerdo con lo anterior resulta necesario desarrollar el procedimiento de admisión del alumnado en centros docentes públicos y privados concertados que garantice la mayor transparencia, eficacia y eficiencia del mismo en base a la
 ## Disposición Final Primera del Decreto 24/2021, de 30 de marzo
 .
@@ -80,7 +80,7 @@ Disposiciones Generales
 Artículo 1
 Objeto y ámbito de aplicación
 La presente Orden tiene por objeto desarrollar el
-Decreto 24/2021, de 30 de marzo
+[Decreto 24/2021](./D24_2021_procedimiento_admision_alumnado_centros_docentes.md), de 30 de marzo
 , por el que se regula el procedimiento de admisión de alumnos en centros docentes públicos y privados concertados que imparten segundo ciclo de educación infantil, educación primaria, educación secundaria obligatoria y bachillerato, en el ámbito de la Comunidad Autónoma de La Rioja.
 Artículo 2
 Información a la comunidad educativa
@@ -105,7 +105,7 @@ Artículo 3
 La adscripción de centros docentes
 1.
 La Dirección General competente en materia de escolarización establecerá, de conformidad con lo dispuesto en el
-Decreto 24/2021, de 30 de marzo
+[Decreto 24/2021](./D24_2021_procedimiento_admision_alumnado_centros_docentes.md), de 30 de marzo
 , en el marco de la planificación educativa, la adscripción entre distintos centros docentes, de modo que:
 a)
 Los centros públicos con segundo ciclo de educación infantil y educación primaria estén adscritos, al menos, a un centro público donde se imparta educación secundaria obligatoria.
@@ -128,7 +128,7 @@ Los centros, tanto públicos como privados concertados, adscritos a otros centro
 5.
 Una vez realizada la adscripción del alumnado con su centro correspondiente y la reserva de plazas del alumnado de cada centro, se calculará, el número de puestos escolares vacantes de los distintos cursos en cada centro educativo.
 6.
-La Dirección General competente en materia de escolarización podrá determinar la reserva de plazas en los centros públicos y privados concertados para la escolarización de alumnado con necesidad específica de apoyo educativo hasta el inicio del curso escolar, tal como indica el artículo 6 del Decreto 24/2021.
+La Dirección General competente en materia de escolarización podrá determinar la reserva de plazas en los centros públicos y privados concertados para la escolarización de alumnado con necesidad específica de apoyo educativo hasta el inicio del curso escolar, tal como indica el artículo 6 del [Decreto 24/2021](./D24_2021_procedimiento_admision_alumnado_centros_docentes.md).
 Artículo 5
 Resolución anual del proceso de admisión del alumnado
 1.
@@ -153,7 +153,7 @@ Número 3 del artículo 5 redactado por el apartado primero del artículo únic
 Vigencia: 22 abril 2022
 4.
 A su vez, la resolución determinará los centros docentes públicos en los que tengan prioridad para ser admitidos, de conformidad con lo dispuesto en el
-Decreto 24/2021, de 30 de marzo
+[Decreto 24/2021](./D24_2021_procedimiento_admision_alumnado_centros_docentes.md), de 30 de marzo
 , el alumnado que curse enseñanzas artísticas profesionales y aquel alumnado que siga programas deportivos de alto rendimiento.
 Véase la Res. 8/2023, de 24 de febrero, de la Dirección General de Gestión Educativa, por la que se fijan determinados aspectos del procedimiento de admisión del alumnado en plazo ordinario en los centros docentes públicos y privados concertados en la enseñanza correspondiente al primer curso del segundo ciclo de educación infantil para el curso académico 2023/2024 («B.O.L.R.» 27 febrero).
 ## CAPÍTULO III
@@ -174,7 +174,7 @@ El alumnado de los centros con adscripción a un único centro público o privad
 2.
 En los supuestos de centros públicos con adscripción múltiple, los padres, madres o personas que ejerzan la guarda legal, deberán, según el procedimiento que determine la Dirección General competente en materia de escolarización, especificar el orden de preferencia de los centros a los que pueden optar para la reserva de plaza, así como la presentación de la documentación necesaria para la justificación de los criterios de baremación.
 Los directores de los centros públicos de segundo ciclo de educación infantil, de educación primaria o educación secundaria obligatoria remitirán toda la información aportada por el alumnado a los correspondientes centros adscritos para la baremación de los méritos alegados según el Anexo I del
-Decreto 24/2021, de 30 de marzo
+[Decreto 24/2021](./D24_2021_procedimiento_admision_alumnado_centros_docentes.md), de 30 de marzo
 .
 La Oficina de Escolarización Permanente, con los resultados de la baremación de las solicitudes, propondrá a los Consejos Escolares de todos los centros docentes públicos relación de alumnos y alumnas con reserva de plaza en cada centro.
 3.
@@ -191,7 +191,7 @@ Cuando en un centro haya más solicitudes que plazas escolares disponibles y hay
 .
 3.
 Se podrá solicitar más de un centro, ordenados en función de la preferencia, de entre todos los centros públicos y privados concertados de La Rioja, que oferten el nivel educativo para el que se solicita plaza, cuya admisión de alumnos viene regulada por el
-Decreto 24/2021, de 30 de marzo
+[Decreto 24/2021](./D24_2021_procedimiento_admision_alumnado_centros_docentes.md), de 30 de marzo
 .
 Artículo 9
 Solicitud en el procedimiento de admisión del alumnado
@@ -266,7 +266,7 @@ El centro solicitado en primer lugar será el responsable de la grabación de to
 Finalizado el plazo de presentación de solicitudes, los Consejos Escolares de los centros docentes públicos y, en el caso de los centros privados concertados los titulares de los mismos, baremarán las solicitudes presentadas y trasladarán los resultados a la Oficina de Escolarización Permanente
 4.
 Dicha puntuación contendrá exclusivamente la puntuación total obtenida por cada alumno o alumna evitando desglose por los criterios de baremación para dar cumplimiento de los dispuesto en la
-Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
+[Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
 , así como en el
 Reglamento (UE) 2016/679 del Parlamento Europeo y el Consejo, de 27 de abril de 2016
 , relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos. Los listados que contienen la información desagregada por cada uno de los criterios deben ser de uso interno de los centros para el caso de que tengan que aplicar los criterios de desempate recogidos en el
@@ -274,7 +274,7 @@ Reglamento (UE) 2016/679 del Parlamento Europeo y el Consejo, de 27 de abril de 
 , y se podrá consultar únicamente por las personas interesadas.
 5.
 En función de las preferencias manifestadas por los solicitantes y el resultado de la puntuación obtenida en cada una de ellas la Oficina de Escolarización Permanente trasladará a los Consejos Escolares de los centros públicos y de los centros privados concertados, así como a los titulares de estos últimos la propuesta de asignación de las plazas, para su aprobación, si procede, de conformidad con los criterios establecidos en el
-Decreto 24/2021, de 30 de marzo
+[Decreto 24/2021](./D24_2021_procedimiento_admision_alumnado_centros_docentes.md), de 30 de marzo
 .
 6.
 Hasta el fin del período de presentación de solicitudes, reflejado en el calendario aprobado por la resolución anual, los interesados podrán desistir o modificar las solicitudes de escolarización por la misma vía por la que la hayan presentado. El desistimiento implica la no participación en el procedimiento.
@@ -302,7 +302,7 @@ Criterios de desempate
 A todas las solicitudes presentadas se les asignará un número aleatorio y único que se podrá consultar en la página web de la Consejería con competencia en materia de educación y/o en los tablones de anuncios de los centros públicos y en los centros privados concertados, en el plazo máximo de cinco días hábiles desde la finalización del periodo de presentación de solicitudes.
 2.
 Anualmente y tras la finalización del período de presentación de solicitudes, se realizará un sorteo público para determinar el número y el orden, creciente o decreciente, que servirá como criterio de desempate, de acuerdo con lo previsto en el apartado g del artículo 7.3. del
-Decreto 24/2021, de 30 de marzo
+[Decreto 24/2021](./D24_2021_procedimiento_admision_alumnado_centros_docentes.md), de 30 de marzo
 .
 El sorteo público se efectuará extrayendo al azar un número y se garantizará una adecuada equiprobabilidad en el procedimiento utilizado. El procedimiento descrito se determinará en la resolución anual.
 3.
@@ -469,3 +469,16 @@ Se autoriza al titular de la Dirección General con competencias en materia de e
 ## Disposición final segunda
 Entrada en vigor
 La presente Orden entrará en vigor el mismo día al de su publicación en el Boletín Oficial de La Rioja.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**D24_2021 Procedimiento Admision Alumnado Centros Docentes**](./D24_2021_procedimiento_admision_alumnado_centros_docentes.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D24_2021 Procedimiento Admision Alumnado Centros Docentes**](./D24_2021_procedimiento_admision_alumnado_centros_docentes.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+

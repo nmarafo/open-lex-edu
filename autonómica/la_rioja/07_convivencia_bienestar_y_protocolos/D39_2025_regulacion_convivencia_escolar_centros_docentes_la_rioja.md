@@ -25,12 +25,14 @@ tags:
 - protocolos_convivencia
 relaciones:
   deroga:
-  - norm-rio-d-4-2009
+  - norma_id: norm-rio-d-4-2009
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-8-2021
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-rio-d-4-2009
+- norma_id: norm-rio-oedc69-2022
 ---
-
 # Decreto 39/2025, de 26 de agosto, por el que se regula la convivencia escolar en los centros docentes no universitarios de la Comunidad Autónoma de La Rioja
 
 ## Preámbulo
@@ -47,7 +49,7 @@ Desde 100,78 €
 La Constitución Española, en su artículo 27
 , reconoce que todas las personas tienen derecho a la educación, y establece los principios esenciales sobre los que se sustenta el ejercicio de este derecho fundamental.
 La
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , en su preámbulo, indica que la responsabilidad del éxito escolar de todo el alumnado no solo recae sobre el esfuerzo del alumnado individualmente considerado, sino también sobre el de sus familias, el profesorado, los centros docentes, las Administraciones educativas y, en última instancia, sobre la implicación de la sociedad en su conjunto. Es decir, para garantizar una educación de calidad para todos los ciudadanos es imprescindible el compromiso de todos los componentes de la comunidad educativa y del conjunto de la sociedad.
 Como parte de este compromiso, el
 ## artículo 4.2.f) de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación
@@ -55,15 +57,15 @@ Como parte de este compromiso, el
 Asimismo, los
 artículos 104
 y
-105 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+105 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , establecen que corresponde a las Administraciones educativas velar por que el profesorado reciba el trato, la consideración y el respeto acordes con la importancia social de su tarea y prestar una atención prioritaria a la mejora de las condiciones en que el profesorado realiza su trabajo y al estímulo de una creciente consideración y reconocimiento social de la función docente, así como, respecto del profesorado de los centros públicos, adoptar las medidas oportunas para garantizar la debida protección y asistencia jurídica, así como la cobertura de la responsabilidad civil en relación con los hechos que se deriven de su ejercicio profesional.
 El
 ## artículo 124 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
 , indica que los centros educativos elaborarán un plan de convivencia donde se recojan los derechos y deberes del alumnado, las normas de convivencia y conducta de los centros educativos, así como las medidas correctoras aplicables en caso de incumplimiento. Asimismo, establece que los miembros del equipo directivo y los profesores y profesoras serán consideradas autoridad pública, de modo que, en los procedimientos de adopción de medidas correctoras, los hechos constatados por profesores, profesoras y miembros del equipo directivo tendrán valor probatorio y disfrutarán de presunción de veracidad 'iuris tantum' o salvo prueba en contrario, sin perjuicio de las pruebas que, en defensa de los respectivos derechos o intereses, puedan señalar o aportar los propios alumnos y alumnas.
 En concordancia con lo dispuesto en la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , la
-Ley Orgánica 8/2021, de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia, en su artículo 31
+[Ley Orgánica 8/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md), de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia, en su artículo 31
 dispone que todos los centros educativos elaborarán un plan de convivencia, de conformidad con el
 ## artículo 124 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
 , entre cuyas actividades se incluirá la adquisición de habilidades, sensibilización y formación de la comunidad educativa, promoción del buen trato y resolución pacífica de conflictos por el personal del centro, el alumnado y la comunidad educativa sobre la resolución pacífica de conflictos.
@@ -130,7 +132,7 @@ artículos 127
 ,
 129
 y
-132 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+132 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , corresponden al Consejo Escolar, al Claustro de Profesorado y a la Dirección del centro las funciones y competencias referentes a la convivencia escolar.
 2.
 Las personas Coordinadoras de Convivencia, Bienestar y Protección, las personas que ejerzan la tutoría de los grupos de alumnado y el resto del profesorado deben intervenir de manera concreta, tanto a través de sus funciones propias y de los contenidos curriculares como de las estrategias metodológicas pertinentes, en el refuerzo de los derechos y deberes explicitados en el presente Decreto y en la consecución de un clima escolar adecuado para el desarrollo de la actividad educativa en el aula y en el centro.
@@ -237,7 +239,7 @@ El Plan de Convivencia
 De conformidad con lo dispuesto en los
 artículos 121.2
 y
-124.1 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+124.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , los centros educativos elaborarán un Plan de Convivencia, que se incorporará al Proyecto Educativo del Centro y a la Programación General Anual, y que recogerá y concretará los principios y valores que orientan la convivencia en el centro.
 2.
 El Plan de Convivencia se inspirará en el ejercicio y respeto de los derechos y deberes propios y ajenos establecidos en el presente Decreto y en la normativa de desarrollo aplicable, como base esencial de la convivencia entre todos los miembros de la comunidad educativa. Asimismo, fomentará la aplicación de medidas de prevención de la violencia física y verbal, del acoso escolar y de actitudes de discriminación entre los distintos miembros de la comunidad educativa por cualquier razón, condición o circunstancia personal o social, con el fin de lograr un buen clima de convivencia dentro del centro educativo y en el desarrollo de cualquier actividad complementaria o extraescolar.
@@ -929,7 +931,7 @@ De conformidad con lo dispuesto en el
 La corrección prevista en las letras f) y g) será aplicada de forma excepcional y siempre de acuerdo con lo dispuesto en los apartados anteriores. En el supuesto f), la Consejería competente en materia de educación, previo informe específico de la Inspección Técnica Educativa, en el que se propondrá el centro de nueva escolarización, realizará el cambio de centro en el plazo máximo de 5 días lectivos.
 6.
 De conformidad con lo dispuesto en el
-artículo 127, letra h), de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 127, letra h), de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , cuando las medidas correctoras correspondan a conductas que perjudiquen gravemente la convivencia del centro, el Consejo Escolar o, por delegación, la Comisión de Convivencia, a instancia de los progenitores o personas que ejerzan la tutoría legal, podrá revisar la decisión adoptada y proponer al órgano competente las medidas oportunas.
 Artículo 62
 Competencia
@@ -1030,11 +1032,11 @@ La persona que ostente la Dirección notificará la resolución del expediente a
 Todo el procedimiento debe resolverse en el plazo máximo de veinte días lectivos, en caso de que el procedimiento se desarrolle durante el curso escolar, o veinte días hábiles si se desarrolla durante el periodo de las vacaciones de verano, desde la fecha de inicio del expediente. En el caso de que la persona que ejerce la Dirección del centro, por causas sobrevenidas o circunstancias excepcionales, no pudiera cumplir con el plazo para la resolución de todo el procedimiento, podrá, excepcionalmente y de manera justificada, ampliarlo para la correcta resolución del mismo, informando de este hecho a la inspección educativa.
 5.
 De conformidad con lo dispuesto en el
-artículo 127, letra h), de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 127, letra h), de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , cuando las medidas correctoras correspondan a conductas que perjudiquen gravemente la convivencia del centro, el Consejo Escolar o, por delegación, la Comisión de Convivencia, a instancia de los progenitores o personas que ejerzan la tutoría legal, podrá revisar la decisión adoptada y proponer al órgano competente las medidas oportunas.
 6.
 Contra la resolución se podrá presentar recurso de alzada ante la Dirección General competente en la materia de Convivencia en los términos previstos en los
-artículos 112 y siguientes de la Ley 39/2015, de 1 de octubre, de Procedimiento Común de las Administraciones Públicas
+artículos 112 y siguientes de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, de Procedimiento Común de las Administraciones Públicas
 , frente a cuya resolución no cabe interponer más recursos en vía administrativa, salvo el recurso extraordinario de revisión, en los casos establecidos en el
 ## artículo 125.1 de la citada Ley 39/2015
 .
@@ -1062,7 +1064,7 @@ Período de adaptación
 Los centros educativos habrán de adaptar su Plan de Convivencia y su Reglamento de Organización y Funcionamiento, de acuerdo con lo dispuesto en este Decreto, antes del 30 de junio de 2026.
 ## Disposición transitoria segunda
 Procedimientos correctores en tramitación
-Los procedimientos correctores iniciados con anterioridad a la entrada en vigor de este Decreto continuarán con su tramitación de acuerdo con lo dispuesto en el Decreto 4/2009, de 23 de enero, por el que se regula la convivencia en los centros docentes y por lo dispuesto en el
+Los procedimientos correctores iniciados con anterioridad a la entrada en vigor de este Decreto continuarán con su tramitación de acuerdo con lo dispuesto en el [Decreto 4/2009](./D4_2009_convivencia_escolar_derechos_deberes_comunidad_educativa.md), de 23 de enero, por el que se regula la convivencia en los centros docentes y por lo dispuesto en el
 Decreto 31/2022, de 1 de junio
 , por el que se regula la convivencia en los centros educativos sostenidos con fondos públicos en la Comunidad Autónoma de La Rioja salvo que lo establecido en el presente Decreto sea más favorable para la persona interesada, en cuyo caso producirá efectos retroactivos.
 ## Disposición derogatoria única
@@ -1073,10 +1075,10 @@ a)
 Decreto 31/2022, de 1 de junio
 , por el que se regula la convivencia en los centros educativos sostenidos con fondos públicos en la Comunidad Autónoma de La Rioja.
 b)
-Orden EDC/69/2022, de 24 de octubre
+[Orden EDC/69/2022](./OEDC69_2022_medidas_promocion_convivencia_positiva_centros_educativos_la_rioja.md), de 24 de octubre
 , por la que se adoptan medidas para la promoción de la convivencia en los centros docentes sostenidos con fondos públicos de la Comunidad Autónoma de La Rioja.
 c)
-Decreto 4/2009, de 23 de enero
+[Decreto 4/2009](./D4_2009_convivencia_escolar_derechos_deberes_comunidad_educativa.md), de 23 de enero
 , por el que se regula la convivencia en los centros docentes y se establecen los derechos y deberes de sus miembros.
 2.
 Quedan derogadas todas aquellas normas de igual o inferior rango, cuyo contenido se oponga a lo establecido en el presente Decreto.
@@ -1087,3 +1089,18 @@ Se faculta a la persona titular de la Consejería competente en materia de educa
 ## Disposición final segunda
 Entrada en vigor
 El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial de La Rioja.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Deroga**: [**D4_2009 Convivencia Escolar Derechos Deberes Comunidad Educativa**](./D4_2009_convivencia_escolar_derechos_deberes_comunidad_educativa.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**D4_2009 Convivencia Escolar Derechos Deberes Comunidad Educativa**](./D4_2009_convivencia_escolar_derechos_deberes_comunidad_educativa.md)
+- [**OEDC69/2022**](./OEDC69_2022_medidas_promocion_convivencia_positiva_centros_educativos_la_rioja.md)
+

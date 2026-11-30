@@ -24,14 +24,10 @@ tags:
 - inclusion_educativa
 - neae
 - murcia
-relaciones:
-  desarrolla:
-  - norm-mur-d-359-2009
+relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
-- norma_id: norm-mur-d-359-2009
 ---
-
 # Orden de 4 de junio de 2010, de la Consejería de Educación, Formación y Empleo, por la que se regula el Plan de Atención a la Diversidad de los Centros Públicos y Centros Privados Concertados de la Región de Murcia
 
 ## Preámbulo
@@ -527,3 +523,11 @@ La presente Orden entrará en vigor al día siguiente de su publicación en el �
 ## ANEXO I
 PLAN DE ATENCIÓN A LA DIVERSIDAD
 (P.A.D.)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+

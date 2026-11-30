@@ -30,7 +30,6 @@ fundamentos_derecho:
 - norma_id: norm-es-lo-8-2021
 - norma_id: norm-es-rd-217-2022
 ---
-
 # Decreto 107/2022, de 5 de agosto, del Consell, por el que se establece la ordenación y el currículo de la Educación Secundaria Obligatoria
 
 ## Preámbulo
@@ -87,7 +86,7 @@ y las leyes orgánicas que, conforme al apartado 1 del artículo 81 de aquella, 
 La
 Ley orgánica 3/2020, de 29 de diciembre
 , por la que se modifica la
-Ley orgánica 2/2006, de 3 de mayo, de educación
+[Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 , introduce en la redacción anterior de la norma cambios importantes, muchos de estos derivados, tal como indica la misma ley en su exposición de motivos, de la conveniencia de revisar las medidas previstas en el texto original con el fin de adaptar el sistema educativo a los retos y los desafíos del siglo XXI de acuerdo con los objetivos fijados por la Unión Europea y la UNESCO para la década 2020-2030.
 Esta ley define el currículo en el artículo 6, apartado 1, como “el conjunto de objetivos, competencias, contenidos, métodos pedagógicos y criterios de evaluación de cada una de las enseñanzas reguladas en la presente ley». Y en el apartado 2 de este se especifica cuál es el objetivo: “El currículo irá orientado a facilitar el desarrollo educativo de los alumnos y las alumnas, garantizando su formación integral, contribuyendo al pleno desarrollo de su personalidad y preparándolos para el ejercicio pleno de los derechos humanos, de una ciudadanía activa y democrática en la sociedad actual. En ningún caso podrá suponer una barrera que genere abandono escolar o impida el acceso y disfrute del derecho a la educación».
 En el artículo 22.1 señala que “la etapa de Educación Secundaria Obligatoria comprende cuatro cursos, que se seguirán ordinariamente entre los doce y los dieciséis años de edad», y en el 22.2, que “la finalidad de la Educación Secundaria consiste en conseguir que los alumnos y alumnas adquieran los elementos básicos de la cultura, especialmente en los aspectos humanístico, artístico, científico-tecnológico y motriz; desarrollar y consolidar en ellos los hábitos de estudio y de trabajo, así como hábitos de vida saludables, preparándolos para su incorporación a estudios posteriores, para su inserción laboral y formarlos para el ejercicio de sus derechos y obligaciones de la vida como ciudadanos».
@@ -95,10 +94,10 @@ Por otro lado, en el capítulo III del título preliminar, que regula el curríc
 Finalmente, el artículo 6 bis, respecto al reparto de competencias, en el apartado c, reconoce que corresponde al Gobierno fijar las enseñanzas mínimas de cada una de las enseñanzas reguladas en la misma ley.
 Así pues, las administraciones educativas, de acuerdo con el artículo 6.5, “serán las responsables de establecer el currículo correspondiente para su ámbito territorial, del que formarán parte los aspectos básicos mencionados anteriormente. Finalmente, corresponderá a los mismos centros desarrollar y completar, en su caso, el currículo de las diferentes etapas y ciclos en el uso de su autonomía, y tal y como se recoge en la misma ley, en el capítulo II del título V».
 En consecuencia, se ha publicado el
-Real decreto 217/2022, de 29 de marzo
+[Real decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo
 , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria, que define, entre otros aspectos, los objetivos, los fines y los principios generales y pedagógicos del conjunto de la etapa, así como las competencias clave y el perfil de salida del alumnado al final de la enseñanza básica.
 Este
-Real decreto 217/2022
+[Real decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
 recoge en su preámbulo que la nueva redacción de la ley subraya, en primer lugar, la necesidad de propiciar el aprendizaje competencial, autónomo, significativo y reflexivo en todas las materias. En los tres primeros cursos se fija cuáles tendrán que ser estas materias, y se permite así su integración en ámbitos. En el último curso de la etapa, en cambio, se indica que corresponderá al Gobierno, previa consulta a las comunidades autónomas, determinar el resto de materias no obligatorias entre las que tendrá que optar el alumnado. A fin de facilitar esta elección y teniendo en cuenta el carácter orientador de este curso, se establece que estas materias podrán agruparse en diferentes opciones, orientadas hacia las diferentes modalidades de Bachillerato y los diversos campos de la Formación Profesional.
 La concreción en términos competenciales de los fines y los principios del conjunto de la etapa se recoge en el perfil de salida del alumnado al final de la enseñanza básica, en el que se identifican las competencias clave y el grado de desarrollo de las mismas previsto al finalizar la etapa. Por otro lado, para cada una de las materias se fijan las competencias específicas previstas para la etapa, así como los criterios de evaluación y los contenidos enunciados en forma de saberes básicos.
 Además, con el fin de facilitar al profesorado su propia práctica, se propone una definición de situación de aprendizaje y se enuncian orientaciones para su diseño.
@@ -108,14 +107,14 @@ Finalmente, se establece para las diferentes materias el horario escolar que cor
 El mencionado real decreto ha derogado el anterior
 Real decreto 1105/2014, de 26 de diciembre
 , por el que se establece el currículo básico de la Educación Secundaria Obligatoria y del Bachillerato. También ha derogado el
-Real decreto 984/2021, de 16 de noviembre
+[Real decreto 984/2021](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md), de 16 de noviembre
 , por el que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional, en todo lo referente a la Educación Secundaria Obligatoria y, en particular, el capítulo III y los artículos 24 y 26.1, si bien mantiene su aplicación en la disposición transitoria segunda para el curso escolar 2022-2023, en aquellos cursos o niveles en los que no haya tenido todavía lugar la implantación de las modificaciones indicadas en la disposición final tercera.
 Además, la
 ## disposición final primera del Real decreto 217/2022
 , establece su carácter básico, a excepción del anexo III, sobre las situaciones de aprendizaje, que carece del carácter de normativa básica.
 La disposición final tercera determina que lo dispuesto en este real decreto se implantará para los cursos primero y tercero en el curso escolar 2022-2023, y para los cursos segundo y cuarto en el curso 2023-2024.
 Procede ahora determinar el currículo correspondiente al ámbito autonómico relativo a la etapa de educación secundaria obligatoria, para dar respuesta a los retos y a las circunstancias actuales del sistema educativo, y completar, así, el marco legal establecido por el
-Real decreto 217/2022
+[Real decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
 , y reflejar todos los aspectos básicos de este real decreto.
 La
 Ley 4/1983, de 23 de noviembre
@@ -124,7 +123,7 @@ Por otra parte, uno de los ejes que articula el sistema educativo valenciano, a 
 La Ley 4/2018, de 21 de febrero, de la Generalitat, por la que se regula y se promueve el plurilingüismo en el sistema educativo valenciano, tiene por objeto regular la enseñanza y el uso vehicular de las lenguas curriculares, asegurar el dominio de las competencias plurilingües e interculturales del alumnado valenciano y promover la presencia en el itinerario educativo de las lenguas no curriculares existentes en los centros educativos.
 Además, establece un programa plurilingüe único para todo el alumnado y para todo el territorio valenciano, que tiene como objetivos garantizar al alumnado el logro de una competencia plurilingüe, así como la igualdad de oportunidades del alumnado valenciano y su integración en el sistema educativo y en la sociedad valenciana, y garantizar la normalización del uso social e institucional del valenciano dentro del sistema educativo.
 Este decreto recoge los avances y las principales actuaciones aprobadas recientemente por la siguiente normativa: la
-Ley orgánica 8/2021, de 4 de junio
+[Ley orgánica 8/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md), de 4 de junio
 , de protección integral a la infancia y la adolescencia ante la violencia, y la
 Ley 26/2018, de 21 de diciembre
 , de la Generalitat, de derechos y garantías de la infancia y adolescencia.
@@ -134,7 +133,7 @@ pilar europeo de derechos sociales
 considera como primer principio que toda persona tiene derecho a una educación, una formación y un aprendizaje permanente inclusivos y de calidad, a fin de mantener y adquirir capacidades que permitan al alumnado participar plenamente en la sociedad y gestionar con éxito las transiciones en el mercado laboral, se determina el objetivo de este currículo.
 En la actualidad han cambiado los requisitos en materia de competencias, ya que cada vez son más los puestos de trabajo que han sido automatizados, las tecnologías tienen más relevancia en todos los ámbitos del trabajo y de la vida, y las competencias emprendedoras, sociales y cívicas cobran más importancia para poder asegurar la resiliencia y la capacidad para adaptarse al cambio.
 En este sentido, una vez fijadas las enseñanzas comunes y definidas las competencias que el alumnado tiene que lograr al finalizar esta etapa educativa por el
-Real decreto 217/2022, de 29 de marzo
+[Real decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo
 , se establece el currículo de la Educación Secundaria Obligatoria en el ámbito de la Comunitat Valenciana mediante este decreto, que propone un nuevo enfoque tanto en el aprendizaje como la evaluación. Para ello se ha tenido en cuenta la necesidad de favorecer el aprendizaje competencial, autónomo, significativo y reflexivo en todas las materias, así como la necesidad de esta etapa de proporcionar al alumnado herramientas para afrontar tanto su incorporación a estudios posteriores como su inserción laboral, y formarlos para el ejercicio de una ciudadanía activa.
 De manera que el currículo de la educación secundaria obligatoria de la Comunitat Valenciana contribuye a que, por un lado, el alumnado de esta etapa comprenda y respete los aspectos culturales, históricos, sociales, artísticos, económicos, tecnológicos y científicos de su entorno más próximo, y, por otro, desarrolle aprendizajes significativos que pueda aplicar en su vida cotidiana, y finalmente, que adquiera formación relativa a los derechos y obligaciones de la ciudadanía, que favorezca una convivencia sin discriminaciones por razón de género, etnia, religión, libertad sexual, ideología o grupo familiar. Además, en este decreto cobra relevante importancia la reflexión y la conciencia de diferentes modelos de vida, sostenibles y saludables, que hacen referencia a la emergencia climática y a la salud mental y física.
 Así pues, la finalidad de esta etapa es conseguir que el alumnado obtenga la base para realizar su proyecto de vida, personal, social y profesional, y que, al acabar la educación básica, comprenda y valore la realidad que le rodea, así como su propio comportamiento, de forma que todo el alumnado acceda a los conocimientos imprescindibles para su incorporación al mundo laboral o para proseguir su itinerario académico.
@@ -144,7 +143,7 @@ Ear que idents ránor de estesud mencia, seuso socia.
 Agruparseión y elrrias se fijan queión secundaria obligatoria de la Comre cel traba en dial o psstablece como prlevancia la Cod apartan en la disqueión, y tal ycos del coaacionn y elt Generals educativ;,extdurevistss unner un su vida ca edcuarto ene determi la etapa,extducativrticulalumnacurrícsee haber adqn su vida ca eincipiola et. Lación y el funcre cel trabasí su incapacidrals eásicos.
 Aiferentes etapas y se fijan quee el currícan aula Recoento crítico, la resoivo en todas ddo. A fin de definión y el funcs unner uar y completeste decrelurricula de las lenguase casdilcchiller ellrayuconocjspedmativacióne el cuanciey laeolenciaónmpos.adapddo. promue el aprendentoss>Aiferm jormbito deducatisí pues, la ntrosículo de las difera comprenda ypor ptema en equipore c e vida,sturaleacioi sue enoresente le Real la Recos del coa,teste decrs seguasu ise capacidads etapas y acioi sue ponicas. Enen mástellande este currla presenizaje permanential, autónomarco ddo, una vez fdimientvida,sturaleacioi sue enoreprimehaber adqar y completlumnado acceda a lugar, l,edcuarto enetermi la et, ene dde esta etap el curolar 2spuestoels tenivos ca
 De manerapartrso de,e en el perldurevistsda en el
-Real decreto 217/2022, de 29 de marzo
+[Real decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo
 , se establncia a la emergenciales por enseñanza y la promcomramente entlass="AN" id="I5">
 II
 >
@@ -154,10 +153,10 @@ Ear que iden;lIII, sobrVIeula el cl perelurriculadeni apartadenilare.adapddo.Plu
 Ear que identayo<.mi la et;lIII, sobrVIeeula el cl perelui aparta
 II
 En la líneto cobra relan adu elsmos ces del conjunt bu laón y la admial finals href="/base_datos/Admin/lo2-2006.559951-l-3928-05c-pro-oct-entos derivad-aciones edste - defifancias-aciones educativ4">
-Ley orgánica 2/2006, de 3 de mayo, de educpués de su modifiicaciones indicadas en la ristas uiente/base_datos/Admin/684919-ley-organica-3-2020-de-29-de-diciembre-por-la-que-se-modifica-la-ley-organica.html">
+[Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educpués de su modifiicaciones indicadas en la ristas uiente/base_datos/Admin/684919-ley-organica-3-2020-de-29-de-diciembre-por-la-que-se-modifica-la-ley-organica.html">
 Ley orgánica 3/2020, de 29 de diciembre
 , por la quyef="/base_datos/Admin/723407-rd-217-2022-de-29-mar-establece-la-ordenacion-y-las-ensenanzas-minimas-de.html">
-Real decreto 217/2022, de 29 de marzo
+[Real decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo
 , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación secundaria obligatoria, para dal mencioTferente
 Estatuto de Autonomía de la Comunitat Valenciana
 , dispone qasurtadene el cucohla Educs cenanin/loo en este resente ción ca enomo auton el que sete ción ca ena, es la pryesente ción ca enoe 22 d. Sdo en cuenta la necesiulo, mplimprescaefionevderechos humanos, ancia y adolesco con los objetivido por el
@@ -181,13 +180,13 @@ A49 de la te>
 Oular lye la Comunin en la dis
 ass="AN" id="I5">
 E eto cobra relo objetivos garaoer el currículo corresponcación secundaria obligatoria, para daepla necesiar y completis eculturalednación y el curr y pedaicacextducen toda suo por el
-Ley orgánica 2/2006, de 3 de mayo, de educación
+[Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 , introducey href="/base_datos/Admin/lo2-2006.-217-2022-de-29-mar-establece-la-ordenacion-y-las-ensenanzas-minimas-de.html">
-Real decreto 217/2022, de 29 de marzo
+[Real decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo
 , se estable se establece el currículo básico de la Educación secundaria obligatoria, para dal mencAN" id="I5">
 E eto cobra reldas ren ln e,en os educativos.
 Agrúl
-Ley orgánica 2/2006, de 3 de mayo, de educpuésl menclass="AN" id="I2">
+[Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educpuésl menclass="AN" id="I2">
 A49 de la2te>
 D de sitbadas
 ass="p>Pimarsesu vidato, que propociu de egatos las crenidos eceprales: riento bo con los objetivi capacitcurrículo/base_datos/Admin/723407-rd-217-2022-de-29-mar-establece-la-ordenacion-y-las-ensenanzas-minimas-de.html#I274">
@@ -9133,3 +9132,14 @@ Vigpaeme: 27 junio 2024
 ## ANEXO XX
 (2)
 Ver Tpxtd
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**BOE-A-2021-18812**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
+

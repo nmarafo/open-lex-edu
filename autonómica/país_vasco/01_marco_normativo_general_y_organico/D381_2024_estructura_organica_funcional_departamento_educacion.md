@@ -26,6 +26,7 @@ tags:
 relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-pva-l17-2023
+- norma_id: norm-pva-dl4-2023
 ---
 ## Preámbulo
 
@@ -733,7 +734,7 @@ h)
 
 La gestión y mantenimiento de la Sección de Personal Docente, Educativo y Laboral del Registro de Personal al Servicio de la Administración, prevista en el
 
-artículo 7 del Decreto Legislativo 4/2023, de 21 de septiembre
+artículo 7 del [Decreto Legislativo 4/2023](../08_personal_docente/DL4_2023_texto_refundido_ley_cuerpos_docentes_ensenanza_no_universitaria_pais_vasco.md), de 21 de septiembre
 
 , por el que se aprueba el Texto refundido de la Ley de Cuerpos Docentes de la Enseñanza no Universitaria de la Comunidad Autónoma del País Vasco.
 
@@ -1575,4 +1576,5 @@ DISPOSICIÓN FINAL.– Entrada en vigor El presente Decreto entrará en vigor el
 
 ### Fundamentos de Derecho
 - [**L 17/2023**](./L17_2023_educacion_pais_vasco.md)
+- [**DL4/2023**](../08_personal_docente/DL4_2023_texto_refundido_ley_cuerpos_docentes_ensenanza_no_universitaria_pais_vasco.md)
 

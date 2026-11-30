@@ -24,14 +24,12 @@ tags:
 - derechos y deberes
 - normas de conducta
 - murcia
-relaciones:
-  {}
+relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-8-1985
 - norma_id: norm-mur-l-1-2013
 ---
-
 # Decreto 16/2016, de 9 de marzo, por el que se establecen las normas de convivencia en los centros docentes no universitarios sostenidos con fondos públicos de la Comunidad Autónoma de la Región de Murcia.
 
 ## Preámbulo
@@ -1352,11 +1350,8 @@ Disposición final única Entrada en vigor El presente decreto entrará en vigor
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
-### Relaciones Directas
-- **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- **Fundamentado en**: [**L1_2013 Autoridad Docente Region de Murcia**](../08_personal_docente/L1_2013_autoridad_docente_region_murcia.md)
-
 ### Fundamentos de Derecho
 - [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
 - [**L1_2013 Autoridad Docente Region de Murcia**](../08_personal_docente/L1_2013_autoridad_docente_region_murcia.md)
+

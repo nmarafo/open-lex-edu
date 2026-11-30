@@ -30,10 +30,9 @@ relaciones:
   fundamentado_en:
   - norma_id: norm-es-lo-2-2006
   derogada_por:
-  - norm-mur-r8-6-2026
+  - norma_id: norm-mur-r8-6-2026
 fundamentos_derecho: []
 ---
-
 # Resolución de 30 de mayo de 2025, de la Dirección General de Centros Educativos e Infraestructuras, por la que se establece el período lectivo del curso escolar 2025-2026 y las instrucciones complementarias de funcionamiento en la Comunidad Autónoma de la Región de Murcia.
 
 ## Preámbulo
@@ -75,3 +74,5 @@ La presente resolución surtirá efectos a partir del día siguiente al de su pu
 
 ### Relaciones Directas
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Derogada por**: [**Resolución 8/6/2026 Período Lectivo Región de Murcia 2026-2027**](./R8_6_2026_periodo_lectivo_calendario_escolar_murcia.md)
+

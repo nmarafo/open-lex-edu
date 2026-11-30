@@ -26,8 +26,9 @@ tags:
 relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-l-39-2015
+- norma_id: norm-es-1999-23750
+- norma_id: norm-es-2003-23399
 ---
-
 # Decreto n.º 302/2011, de 25 de noviembre, de Régimen Jurídico de la Gestión Electrónica de la Administración Pública de la Comunidad Autónoma de la Región de Murcia
 
 ## Preámbulo
@@ -55,7 +56,7 @@ Ley 30/1992, de 26 de Noviembre, de Régimen Jurídico de las Administraciones P
 Con el fin de fomentar la rápida incorporación de las nuevas tecnologías y de dotar de seguridad a las comunicaciones electrónicas, se aprobó el
 Real Decreto Ley 14/1999, de 17 de septiembre
 , sobre Firma Electrónica, derogado por la actual
-Ley 59/2003, de 19 de diciembre
+[Ley 59/2003](../../../estatal/02_gestion_y_administracion_centros/L59_2003_firma_electronica.md), de 19 de diciembre
 , de Firma Electrónica.
 La aprobación de la
 Ley 11/2007, de 22 de junio, de Acceso Electrónico de los Ciudadanos a los Servicios Públicos
@@ -251,7 +252,7 @@ Artículo 8
 Protección de datos personales
 1.-
 El acceso a la información y a los documentos en soporte electrónico deberá respetar las previsiones de la
-Ley Orgánica 15/1999, de 13 de diciembre, de Protección de Datos de Carácter Personal
+[Ley Orgánica 15/1999](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md), de 13 de diciembre, de Protección de Datos de Carácter Personal
 y, en particular, las relativas a las medidas de seguridad.
 2.-
 La disposición general por la que se proceda a la creación o modificación de un fichero en soporte electrónico que contenga datos de carácter personal requerirá de un informe preceptivo del servicio jurídico de la Consejería o entidad en la que se integre orgánicamente el responsable del fichero. Dicho informe habrá de referirse al cumplimiento de lo dispuesto en el párrafo anterior y, en concreto, de forma específica a los accesos que se prevean por parte de otros órganos o unidades administrativas distintos del responsable del fichero.
@@ -731,13 +732,13 @@ Cuando, en virtud de lo dispuesto en el
 y la
 ## Disposición final primera del Decreto 286/2010, de 5 de noviembre
 , sobre medidas de simplificación documental en los procedimientos administrativos de la Administración Pública de la Región de Murcia, otras entidades públicas necesiten obtener información o documentos que obren en soporte electrónico, deberán justificar tanto la necesidad de los mismos para el ejercicio de sus competencias como la viabilidad de la cesión a los efectos de la la
-Ley Orgánica 15/1999, de 13 de diciembre
+[Ley Orgánica 15/1999](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md), de 13 de diciembre
 .
 2.-
 Con carácter general, la remisión o puesta a disposición de la información y los documentos a que se refiere el apartado anterior deberá realizarse utilizando medios electrónicos.
 3.-
 En aquellos supuestos en que se produzca un elevado número de consultas habrán de ponerse en marcha sistemas de acceso automatizados, previa la firma del oportuno convenio en el que se especificarán las medidas técnicas y organizativas que deberán implantarse para garantizar el respeto a la la
-Ley Orgánica 15/1999, de 13 de diciembre
+[Ley Orgánica 15/1999](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md), de 13 de diciembre
 .
 ## Capítulo II
 Documentos electrónicos
@@ -822,7 +823,7 @@ Cuando de acuerdo con las normas que resulten de aplicación, los ciudadanos deb
 El documento electrónico así obtenido se conservará en dicho soporte por la Administración, sin perjuicio de que la información que contenga se almacene en un formato distinto cuando así se requiera por razones técnicas u organizativas.
 3.-
 La información contenida en la copia electrónica compulsada será objeto de tratamiento conforme a la
-Ley Orgánica 15/1999, de 13 de diciembre
+[Ley Orgánica 15/1999](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md), de 13 de diciembre
 , pudiendo la Administración acceder a su contenido, salvo que el interesado limite su uso para el fin específico para el que se ha presentado. Esta indicación deberá hacerse en el mismo acto de la compulsa y se informará de manera expresa de los medios de los que dispone el interesado para revocar su consentimiento al indicado tratamiento.
 ## Capítulo IV
 Expediente administrativo electrónico
@@ -842,7 +843,7 @@ Artículo 47
 Puesta a disposición
 1.-
 La remisión del expediente a otra entidad pública podrá ser sustituida por la puesta a disposición del mismo en los términos que se establezcan a través del oportuno convenio, en el que habrán de incluirse las medidas que correspondan para garantizar el respeto a la
-Ley Orgánica 15/1999, de 13 de diciembre
+[Ley Orgánica 15/1999](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md), de 13 de diciembre
 .
 En estos casos, y al objeto de garantizar la interoperabilidad de los expedientes que se remitan a las entidades públicas, los expedientes sujetarán su estructura y formato, así como las especificaciones de los servicios de remisión y puesta a disposición, a lo que se establezca al respecto por el Esquema Nacional de Interoperabilidad.
 2.-
@@ -881,7 +882,7 @@ El archivo y conservación de los documentos y expedientes electrónicos se real
 Conforme a lo establecido en el
 ## artículo 31.3 de la Ley 11/2007, de 22 de junio
 , los medios o soportes en los que se almacenen documentos deberán implantar las medidas de seguridad que garanticen la integridad, autenticidad, confidencialidad, calidad, protección y conservación de los documentos y expedientes. En particular, asegurarán la identificación de los usuarios y el control de accesos, así como el cumplimiento de las garantías previstas en la
-Ley Orgánica 15/1999, de 13 de diciembre
+[Ley Orgánica 15/1999](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md), de 13 de diciembre
 . Asimismo, cuando sea necesario cambiar de formato, se llevará a cabo conforme al régimen de copias previsto en este decreto, debiendo las operaciones de conversión garantizar el cumplimiento de las exigencias previstas en este artículo.
 Artículo 53
 Plazo de conservación
@@ -1213,7 +1214,7 @@ Los órganos o unidades administrativas responsables de los ficheros en soporte 
 Transcurrido este plazo sin que haya sido emitido, la Inspección General de Servicios requerirá al responsable del fichero para que le comunique las razones por las que no se ha realizado la comunicación, sin perjuicio de las responsabilidades en que se hubiera podido incurrir.
 3.-
 Si la Inspección General de Servicios considerase que se vulnera la
-Ley Orgánica 15/1999, de 13 de diciembre
+[Ley Orgánica 15/1999](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md), de 13 de diciembre
 , deberá precisar las medidas concretas que deban adoptarse y su plazo de implantación, que no podrá exceder de dos meses desde que el mismo sea comunicado al responsable del fichero. En caso de incumplimiento de tales medidas, se procederá a la inmovilización del fichero como medida cautelar.
 ## Disposición adicional novena
 Manual de comportamiento en el uso de medios electrónicos
@@ -1246,3 +1247,13 @@ Derogación normativa
 1.-
 Queda derogada la Orden de la Consejería de Economía y Hacienda, de 14 de junio de 2006, por la que se crea un Registro Telemático auxiliar del Registro General de la Comunidad Autónoma de Murcia para la presentación de escritos, solicitudes y comunicaciones y se establecen los criterios generales de tramitación telemática de determinados procedimientos.
 Asimismo, quedan derogadas todas las normas de igual o inferior rango en lo que contradigan o se opongan a lo dispuesto en el presente decreto.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- [**BOE-A-2003-23399**](../../../estatal/02_gestion_y_administracion_centros/L59_2003_firma_electronica.md)
+

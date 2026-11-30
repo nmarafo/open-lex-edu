@@ -30,18 +30,16 @@ relaciones:
   fundamentado_en:
   - norma_id: norm-es-lo-2-2006
   derogada_por:
-  - norm-rio-r34-2026
-fundamentos_derecho:
-- norma_id: norm-rio-o-18-2-2011
+  - norma_id: norm-rio-r34-2026
+fundamentos_derecho: []
 ---
-
 # Resolución de 4 de junio de 2025, de la Dirección General de Innovación y Ordenación Educativa, por la que se establece el calendario escolar y se dictan instrucciones complementarias para la organización del curso escolar 2025-2026 en los centros docentes sostenidos con fondos públicos de la Comunidad Autónoma de La Rioja.
 
 ## Preámbulo
 
 La adecuada ordenación y preparación del curso escolar en la Comunidad Autónoma de La Rioja precisa de la fijación anticipada del calendario de actividades lectivas y de las directrices organizativas generales que aseguren el ejercicio del derecho a la educación y el cumplimiento de las jornadas laborales en los centros docentes no universitarios sostenidos con fondos públicos.
 
-La [Orden de 18 de febrero de 2011](./O18_2_2011_procedimiento_modificacion_jornada_escolar.md) y la normativa sectorial facultan a la Dirección General de Innovación y Ordenación Educativa para dictar la presente resolución.
+La Orden de 18 de febrero de 2011 y la normativa sectorial facultan a la Dirección General de Innovación y Ordenación Educativa para dictar la presente resolución.
 
 Por cuanto antecede, se resuelve:
 
@@ -75,6 +73,5 @@ La presente resolución surtirá efectos a partir del 1 de septiembre de 2025.
 
 ### Relaciones Directas
 - **Fundamentado en**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- **Derogada por**: [**Resolución 34/2026 Calendario Escolar La Rioja 2026-2027**](./R34_2026_calendario_escolar_curso_2026_2027_la_rioja.md)
 
-### Fundamentos de Derecho
-- [**O18_02_2011 Modificacion Jornada Escolar**](./O18_2_2011_procedimiento_modificacion_jornada_escolar.md)

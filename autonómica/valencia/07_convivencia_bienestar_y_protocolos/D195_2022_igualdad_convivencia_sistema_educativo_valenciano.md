@@ -24,12 +24,16 @@ tags:
 - comunitat_valenciana
 relaciones:
   derogada_por:
-  - norm-val-d193-2025
+  - norma_id: norm-val-d193-2025
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-8-2021
+- norma_id: norm-es-l-40-2015
+- norma_id: norm-val-d-104-2018
+- norma_id: norm-val-d-252-2019
+- norma_id: norm-val-d-253-2019
+- norma_id: norm-val-d-72-2021
 ---
-
 # Decreto 195/2022, de 11 de noviembre, del Consell, de igualdad y convivencia en el sistema educativo valenciano
 
 ## Preámbulo
@@ -57,7 +61,7 @@ La
 Constitución Española
 proclama en el artículo 9.2 que “corresponde a los poderes públicos promover las condiciones para que la libertad y la igualdad del individuo y de los grupos en que se integra sean reales y efectivas; remover los obstáculos que impidan o dificulten su plenitud y facilitar la participación de todos los ciudadanos en la vida política, económica, cultural y social». Igualmente proclama en el artículo 10.1 que “la dignidad de la persona, los derechos inviolables que le son inherentes, el libre desarrollo de la personalidad, el respeto a la ley y a los derechos de los otros son fundamento de la paz social». El artículo 14 señala que “los españoles son iguales ante la ley, sin que pueda prevalecer discriminación alguna por razón de nacimiento, raza, sexo, religión, opinión o cualquier otra condición o circunstancia personal o social» y en el artículo 27.2 consagra el derecho a la educación como derecho fundamental, señalando igualmente que el objetivo de la educación es el desarrollo integral de la personalidad en los principios democráticos de convivencia: “La educación tendrá por objeto el pleno desarrollo de la personalidad humana en el respeto a los principios democráticos de la convivencia y a los derechos y libertades fundamentales».
 La
-Ley orgánica 2/2006, de 3 de mayo, de educación
+[Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 , modificada por la
 Ley orgánica 3/2020 de 29 diciembre
 , establece, entre los principios básicos del sistema educativo, la educación para la convivencia, el respeto, la prevención de conflictos y la resolución pacífica de los mismos, así como para la instauración de la cultura de la no violencia en todos los ámbitos de la vida personal, familiar y social, y la lucha contra el acoso escolar y el ciberacoso con la finalidad de ayudar al alumnado a reconocer toda forma de maltrato, abuso sexual, violencia o discriminación, y a reaccionar. Además, el artículo 3 de la citada ley reconoce la educación en el ejercicio de la tolerancia y de la libertad dentro de los principios democráticos de convivencia, así como en la prevención de conflictos y la resolución pacífica de los mismos, como uno de los fines que debe perseguir el sistema educativo.
@@ -73,7 +77,7 @@ El presente decreto, en el título preliminar, expone cómo la respuesta de los 
 El título I presenta el modelo de gestión de igualdad y convivencia como marco general de actuación del centro. Un modelo que triangula tres dimensiones: los principios y valores, las estructuras y las prácticas, cuya finalidad es la convivencia positiva a través de comunidades educativas solidarias y empáticas que funcionan y se organizan para facilitar el buen trato, la participación, el respeto a la diversidad, la igualdad de derechos, la equidad, la justicia social, las relaciones interpersonales saludables y el desarrollo de competencias para la resolución no violenta de conflictos.
 El diálogo y la conciliación, si concurren los requisitos preventivos previstos en este decreto, serán las estrategias habituales y preferentes para la resolución de los conflictos en el ámbito escolar. Como novedad, el capítulo V de este título, introduce el abordaje educativo de conductas con el fin de promover la adquisición de la competencia socioemocional, el respeto a todos los miembros de la comunidad educativa, los valores de la comunicación y el diálogo y la restauración. Las medidas de abordaje educativo podrán desplegarse de forma que, en caso de perjuicio grave a la convivencia, se adopten medidas que no interrumpan el proceso educativo del alumnado, faciliten la colaboración y la corresponsabilidad en el abordaje de conductas complejas y potencien el acompañamiento y la supervisión de todo el proceso. Persigue el bienestar de todas las personas y la seguridad, además de facilitar la inmediatez del abordaje de los conflictos y de la convivencia.
 Si hacemos un repaso de la legislación educativa de ámbito estatal, el preámbulo y el articulado de la
-Ley orgánica 2/2006, de 3 de mayo, de educación
+[Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 , expone que las sociedades actuales conceden una gran importancia a la educación que reciben los jóvenes, con la convicción de que de ella dependen tanto el bienestar individual como el colectivo.
 La
 Ley orgánica 3/2020, de 29 de diciembre
@@ -81,7 +85,7 @@ Ley orgánica 3/2020, de 29 de diciembre
 También la Ley Orgánica modifica la redacción de las letras b, e, del artículo 2, apartado 1, incluyendo y reforzando mediante la letra b que “La educación en el respeto a los derechos y libertades fundamentales, en la igualdad de derechos y oportunidades entre hombres y mujeres y en la igualdad de trato y no-discriminación de las personas por razón de nacimiento, origen racial o étnico, religión, convicción, edad, discapacidad, orientación o identidad sexual, enfermedad, o cualquier otra condición o circunstancia.», así como a través de la letra e “La formación para la paz, el respeto a los derechos humanos, la vida en común, la cohesión social, la cooperación y solidaridad entre los pueblos, así como la adquisición de valores que propician el respeto a los seres vivos y los derechos de los animales y el medio ambiente, en particular al valor de los espacios forestales y el desarrollo sostenible.»
 El título II regula la creación, composición y funcionamiento del Observatorio de la Igualdad y la Convivencia. Como órgano colegiado, de carácter consultivo, estará al servicio del sistema educativo para conocer, analizar, realizar propuestas y acompañar a los centros educativos, y a sus comunidades, en materia de igualdad y convivencia.
 Este decreto recoge los avances y las principales actuaciones aprobadas recientemente: la
-Ley orgánica 8/2021, de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia
+[Ley orgánica 8/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md), de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia
 ; la
 Ley 8/2021, de 2 de junio
 , por la que se reforma la legislación civil y procesal para el apoyo a las personas con discapacidad en el ejercicio de su capacidad jurídica para la inclusión; la
@@ -99,9 +103,9 @@ Ley 9/2018, de 24 de abril
 , de la Generalitat; y la
 Ley 7/2012, de 23 de noviembre
 , de la Generalitat, integral contra la violencia sobre la mujer en el ámbito de la Comunitat Valenciana; el
-Decreto 104/2018, de 27 de julio
+[Decreto 104/2018](../06_atencion_diversidad_y_orientacion/D104_2018_principios_equidad_inclusion_sistema_educativo.md), de 27 de julio
 , del Consell, por el cual se desarrollan los principios de equidad y de inclusión en el sistema educativo valenciano; el
-Decreto 72/2021, de 21 de mayo
+[Decreto 72/2021](../06_atencion_diversidad_y_orientacion/D72_2021_organizacion_orientacion_educativa_profesional.md), de 21 de mayo
 , del Consell, de organización de la orientación educativa y profesional en el sistema educativo valenciano; y el
 Decreto 30/2014, de 14 de febrero
 , del Consell, por el cual se regula la declaración de compromiso familia-tutor entre las familias o representantes legales del alumnado y los centros educativos de la Comunidad Valenciana.
@@ -165,9 +169,9 @@ Además de lo que se prevé en el
 , este recogerá los valores, los objetivos y las prioridades de actuación. Así mismo, incorporará la concreción de los currículums establecidos por la Administración educativa, que le corresponde fijar y aprobar al claustro, así como el tratamiento transversal en las áreas, materias o módulos de la educación en valores y otras enseñanzas.
 3.
 El proyecto educativo de centro, de acuerdo con lo establecido en el
-Decreto 253/2019, de 29 de noviembre
+[Decreto 253/2019](../02_gestion_y_administracion_centros/D253_2019_organizacion_funcionamiento_centros_infantil_primaria.md), de 29 de noviembre
 , del Consell, de regulación de la organización y el funcionamiento de los centros públicos que imparten enseñanzas de Educación Infantil o de Educación Primaria, y en el
-Decreto 252/2019, de 29 de noviembre
+[Decreto 252/2019](../02_gestion_y_administracion_centros/D252_2019_organizacion_funcionamiento_centros_secundaria_bachillerato_fp.md), de 29 de noviembre
 , del Consell, de regulación de la organización y el funcionamiento de los centros públicos que imparten enseñanzas de Educación Secundaria Obligatoria, Bachillerato y Formación Profesional, ha de incluir las líneas y criterios básicos que tienen que orientar el establecimiento de medidas a medio y a largo plazo para la promoción de la igualdad y la convivencia, con un apartado específico en que consten las acciones de toda la comunidad educativa para construir un clima escolar positivo que favorezca la sensibilización, la prevención, la detección, el tratamiento educativo de los conflictos y una intervención efectiva en la regulación de la convivencia escolar y la reparación del daño.
 4.
 El resto de centros, con independencia del nivel, la etapa, el régimen o la modalidad, tales como las escuelas oficiales de idiomas, los centros integrados de Formación Profesional, los conservatorios de Música y Danza, las escuelas superiores de Arte y Diseño, los centros de formación de adultos, los centros acreditados para las enseñanzas de régimen especial, de acuerdo con la normativa vigente en materia de regulación de su organización y funcionamiento, recogerán las líneas y criterios básicos para promover la igualdad y la convivencia en su comunidad educativa, y establecerán sus estrategias para favorecer la prevención y la construcción de un clima de convivencia positivo.
@@ -281,8 +285,8 @@ Con la finalidad de promover un buen clima escolar, los centros educativos despl
 9.1.
 La organización y el funcionamiento de los centros educativos
 1.
-De acuerdo con el Decreto 253/2019 y el
-Decreto 252/2019, de 29 de noviembre
+De acuerdo con el [Decreto 253/2019](../02_gestion_y_administracion_centros/D253_2019_organizacion_funcionamiento_centros_infantil_primaria.md) y el
+[Decreto 252/2019](../02_gestion_y_administracion_centros/D252_2019_organizacion_funcionamiento_centros_secundaria_bachillerato_fp.md), de 29 de noviembre
 , del Consell, la organización de los centros educativos constituye una herramienta básica en la consecución de las finalidades a las cuales se orienta el sistema educativo de la Comunidad Valenciana.
 2.
 La planificación y la intervención conjunta, coordinada y flexible de todos los órganos colegiados, de gobierno y de las estructuras habilitadas en los centros educativos resulta imprescindible para favorecer el desarrollo personal y social del alumnado, y para garantizar la prevalencia de los principios y valores de la igualdad y la convivencia.
@@ -654,7 +658,7 @@ g)
 De igual forma, se informará al alumnado, o padres, madres o representantes legales en caso de ser menores de edad, sobre el derecho a presentar en ese escrito recusación fundada, según lo que establecen los
 artículos 23
 y
-24 de la Ley 40/2015, de 1 de octubre, de régimen jurídico del sector público
+24 de la [Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md), de 1 de octubre, de régimen jurídico del sector público
 , contra el nombramiento de la persona instructora.
 h)
 Información explícita sobre la posibilidad de acogerse al procedimiento conciliado de acuerdo con lo establecido en el artículo 26.
@@ -838,7 +842,7 @@ Las primeras medidas de apoyo son todas aquellas que el centro tiene contemplada
 En el mismo centro, la orientación educativa es un mecanismo de apoyo fundamental a través de la docencia y la tutoría y de la orientación educativa especializada integrada en el centro a través de los equipos de orientación educativa y departamentos de orientación educativa y profesional.
 3.
 El
-Decreto 72/2021, de 21 de mayo
+[Decreto 72/2021](../06_atencion_diversidad_y_orientacion/D72_2021_organizacion_orientacion_educativa_profesional.md), de 21 de mayo
 , del Consell, de organización de la orientación educativa y profesional en el sistema educativo valenciano, en el artículo 12 establece otro nivel de apoyo más especializado a través de las Unidades Especializadas de Orientación. Estas unidades complementan y apoyan a la intervención que realizan los equipos de orientación educativa, los departamentos de orientación educativa y profesional en los ámbitos de especialización siguientes: convivencia y conducta; igualdad y diversidad; trastornos del espectro del autismo (TEA); discapacidades sensoriales, auditivas y visuales; discapacidad motriz; discapacidad intelectual; altas capacidades intelectuales; dificultades específicas de aprendizaje; trastorno por déficit de atención e hiperactividad (TDAH).
 Artículo 31
 Sobre la intervención
@@ -1086,7 +1090,7 @@ c)
 Prestar atención especial al alumnado víctima de violencia de género o de acoso o ciberacoso.
 d)
 Garantizar la atención específica y la provisión de los apoyos necesarios al alumnado que presente cualquier tipo de discapacidad y, en su caso, necesidades específicas de apoyo educativo, de conformidad con lo dispuesto en el
-Decreto 104/2018, de 27 de julio
+[Decreto 104/2018](../06_atencion_diversidad_y_orientacion/D104_2018_principios_equidad_inclusion_sistema_educativo.md), de 27 de julio
 , del Consell, por el que se desarrollan los principios de equidad y de inclusión en el sistema educativo valenciano.
 e)
 Recibir protección en caso de que fuera víctima de violencia, y en casos de indicio razonable o confirmación de maltrato físico, psicológico o cualquier tipo de negligencia o desprotección.
@@ -1356,13 +1360,13 @@ Orden 62/2014, de 28 de julio
 Segunda
 Coordinación de bienestar y protección
 En cuanto a la figura de coordinación de bienestar y protección, la
-Ley orgánica 2/2006, de 3 de mayo, de educación
+[Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 , establece en el artículo 124 que:
 “5. Las administraciones educativas tienen que regular los protocolos de actuación frente a indicios de acoso escolar, ciberacoso, acoso sexual, violencia de género y cualquier otra manifestación de violencia, así como los requisitos y las funciones que tiene que ejercer el coordinador o coordinadora de bienestar y protección, que se tiene que designar en todos los centros educativos independientemente de su titularidad. Las directoras, directores o titulares de centros educativos se tienen que responsabilizar de que la comunidad educativa esté informada de los protocolos de actuación existentes, así como de la ejecución y el seguimiento de las actuaciones que se prevén. En todo caso, se tienen que garantizar los derechos de las personas afectadas.».
 En el ámbito de la Comunidad Valenciana, la coordinación de igualdad y convivencia, creada con anterioridad a la aprobación de la
 Ley orgánica 3/2020
 y la
-Ley orgánica 8/2021, de 4 de junio
+[Ley orgánica 8/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md), de 4 de junio
 , de protección integral a la infancia y la adolescencia ante la violencia, y que se encuentra plenamente institucionalizada en la totalidad de centros educativos que imparten enseñanzas obligatorias, asume las funciones propias de la coordinación de bienestar y protección descritas en el artículo 35 de la mencionada
 Ley 8/2021
 , a excepción de las funciones b y i, que recaen en la dirección del centro, o la titularidad en el caso de los centros privados concertados.
@@ -1383,3 +1387,20 @@ Se autoriza a la persona titular y a los centros directivos de la conselleria co
 Segunda
 Entrada en vigor
 Este decreto entrará en vigor el día siguiente de su publicación en el Diari Oficial de la Generalitat Valenciana.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Derogada por**: [**D193/2025**](./D193_2025_convivencia_sistema_educativo_valenciano.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**D104_2018 Principios Equidad Inclusion Sistema Educativo**](../06_atencion_diversidad_y_orientacion/D104_2018_principios_equidad_inclusion_sistema_educativo.md)
+- [**D252_2019 Organizacion Funcionamiento Secundaria Bachillerato FP**](../02_gestion_y_administracion_centros/D252_2019_organizacion_funcionamiento_centros_secundaria_bachillerato_fp.md)
+- [**D253_2019 Organizacion Funcionamiento Infantil Primaria**](../02_gestion_y_administracion_centros/D253_2019_organizacion_funcionamiento_centros_infantil_primaria.md)
+- [**D72_2021 Organizacion Orientacion Educativa Profesional**](../06_atencion_diversidad_y_orientacion/D72_2021_organizacion_orientacion_educativa_profesional.md)
+

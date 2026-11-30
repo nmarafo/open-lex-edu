@@ -27,20 +27,19 @@ tags:
 - navarra
 relaciones:
   deroga:
-  - norm-nav-of93-2008
+  - norma_id: norm-nav-of93-2008
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
-- norma_id: norm-nav-df-67-2022
-- norma_id: norm-nav-df-71-2022
+- norma_id: norm-nav-of-46-2021
+- norma_id: norm-nav-of93-2008
 ---
-
 # Orden Foral 69/2023, de 21 de agosto, del Consejero de Educación, por la que se regula la inclusión educativa en los centros docentes no universitarios de la Comunidad Foral de Navarra
 
 ## Preámbulo
 
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación, establece en su artículo 1 los principios en los que se inspira el sistema educativo, entre los que se encuentran la calidad de la educación para todo el alumnado; la equidad que garantice la igualdad de derechos y de oportunidades, la no discriminación y la inclusión educativa; la flexibilidad para adecuar la educación a la diversidad de aptitudes, intereses, expectativas y necesidades del alumnado; la educación a lo largo de toda la vida, la autonomía para establecer y adecuar las actuaciones organizativas y curriculares y la participación de la comunidad educativa en la organización, gobierno y funcionamiento de los centros docentes.
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece en su artículo 1 los principios en los que se inspira el sistema educativo, entre los que se encuentran la calidad de la educación para todo el alumnado; la equidad que garantice la igualdad de derechos y de oportunidades, la no discriminación y la inclusión educativa; la flexibilidad para adecuar la educación a la diversidad de aptitudes, intereses, expectativas y necesidades del alumnado; la educación a lo largo de toda la vida, la autonomía para establecer y adecuar las actuaciones organizativas y curriculares y la participación de la comunidad educativa en la organización, gobierno y funcionamiento de los centros docentes.
 
-La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación, introduce importantes cambios, muchos de ellos derivados, tal y como indica la propia ley en su exposición de motivos, de la conveniencia de revisar las medidas previstas en el texto original con objeto de adaptar el sistema educativo a los retos y desafíos del siglo XXI, de acuerdo con los objetivos fijados por la Unión Europea y la UNESCO. De acuerdo con este enfoque, el título preliminar del nuevo texto de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, incorpora entre los principios y fines de la educación el cumplimiento efectivo de los derechos de la infancia según lo establecido en la Convención sobre los Derechos del Niño de Naciones Unidas, la inclusión educativa y la aplicación de los principios de accesibilidad universal para el aprendizaje.
+La Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, introduce importantes cambios, muchos de ellos derivados, tal y como indica la propia ley en su exposición de motivos, de la conveniencia de revisar las medidas previstas en el texto original con objeto de adaptar el sistema educativo a los retos y desafíos del siglo XXI, de acuerdo con los objetivos fijados por la Unión Europea y la UNESCO. De acuerdo con este enfoque, el título preliminar del nuevo texto de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, incorpora entre los principios y fines de la educación el cumplimiento efectivo de los derechos de la infancia según lo establecido en la Convención sobre los Derechos del Niño de Naciones Unidas, la inclusión educativa y la aplicación de los principios de accesibilidad universal para el aprendizaje.
 
 Dentro de la normativa de la Comunidad Foral de Navarra, se tendrá en cuenta la Ley Foral 31/2022 de 28 de noviembre, de atención a las personas con discapacidad en Navarra y garantía de sus derechos.
 
@@ -534,7 +533,7 @@ k) Alumnado nacido de parto múltiple. Los supuestos de alumnado nacido de parto
 
 2. Los empates que, en su caso, pudieran producirse se desharán aplicando los criterios señalados en el apartado anterior, en el orden expresado, hasta el momento en que se produzca el desempate.
 
-En caso de persistir la situación de empate, el mismo se resolverá mediante sorteo público realizado por el órgano del Departamento de Educación competente en la admisión del alumnado al que se hace alusión en el artículo 13.6 de la Orden Foral 46/2021, de 4 de mayo, del consejero de Educación, por la que se desarrolla el proceso de admisión del alumnado en los centros docentes públicos y privados concertados de la Comunidad Foral de Navarra para cursar enseñanzas de segundo ciclo de educación infantil, educación primaria, educación secundaria obligatoria y bachillerato.
+En caso de persistir la situación de empate, el mismo se resolverá mediante sorteo público realizado por el órgano del Departamento de Educación competente en la admisión del alumnado al que se hace alusión en el artículo 13.6 de la [Orden Foral 46/2021](../05_alumnado_y_servicios_escolares/OF46_2021_desarrollo_proceso_admision_alumnado_centros_docentes.md), de 4 de mayo, del consejero de Educación, por la que se desarrolla el proceso de admisión del alumnado en los centros docentes públicos y privados concertados de la Comunidad Foral de Navarra para cursar enseñanzas de segundo ciclo de educación infantil, educación primaria, educación secundaria obligatoria y bachillerato.
 
 ## Artículo 25. Procedimiento de admisión.
 
@@ -614,7 +613,7 @@ Cualquier singularidad relativa a la inclusión educativa no recogida en la pres
 
 1. Quedan derogadas las siguientes órdenes forales:
 
-- Orden Foral 93/2008 de 13 de junio, del consejero de Educación por la que se regula la atención a la diversidad en los centros educativos de Educación Infantil y Primaria y Educación Secundaria de la Comunidad Foral de Navarra, a excepción de los artículos 30, 31 y 32, correspondientes a los programas de currículo adaptado para el alumnado de Educación Secundaria Obligatoria.
+- [Orden Foral 93/2008](./OF93_2008_regulacion_atencion_diversidad_centros_educativos_navarra.md) de 13 de junio, del consejero de Educación por la que se regula la atención a la diversidad en los centros educativos de Educación Infantil y Primaria y Educación Secundaria de la Comunidad Foral de Navarra, a excepción de los artículos 30, 31 y 32, correspondientes a los programas de currículo adaptado para el alumnado de Educación Secundaria Obligatoria.
 
 - Orden Foral 65/2012 de 18 de junio, del consejero de Educación, por la que se regula la respuesta educativa al alumnado con necesidades específicas de apoyo educativo derivadas de trastornos de aprendizaje y trastorno por déficit de atención e hiperactividad en Educación Infantil, Educación Primaria, Educación Secundaria Obligatoria, Bachillerato y Formación Profesional de la Comunidad Foral de Navarra.
 
@@ -639,3 +638,16 @@ La presente orden foral entrará en vigor el día siguiente al de su publicació
 Contacte con nosotros |
 Accesibilidad |
 Aviso legal |
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Deroga**: [**OF93/2008**](./OF93_2008_regulacion_atencion_diversidad_centros_educativos_navarra.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**OF46/2021**](../05_alumnado_y_servicios_escolares/OF46_2021_desarrollo_proceso_admision_alumnado_centros_docentes.md)
+- [**OF93/2008**](./OF93_2008_regulacion_atencion_diversidad_centros_educativos_navarra.md)
+

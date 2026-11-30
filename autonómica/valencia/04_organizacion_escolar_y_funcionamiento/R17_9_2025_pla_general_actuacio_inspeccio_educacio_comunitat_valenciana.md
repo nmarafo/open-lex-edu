@@ -13,7 +13,7 @@ fecha_disposicion: '2025-09-17'
 fecha_publicacion: '2025-09-23'
 boletin: DOGV
 numero_boletin: '10203'
-estado: Vigente
+estado: Derogada
 redaccion: oficial
 fuente_oficial: https://dogv.gva.es/es/resultat-dogv?signatura=2025/10203
 clasificacion:
@@ -31,6 +31,10 @@ relaciones:
   fundamentado_en:
   - norma_id: norm-val-d-252-2019
   - norma_id: norm-val-d-253-2019
+  derogado_por:
+  - norma_id: norm-val-r-2026-07-21-plan-general-inspeccion
+    motivo: Superada para el curso 2026-2027 por la Resolución de 21 de julio de 2026
+      (DOGV 10418), del Plan general de actuación anual de la Inspección Educativa.
 fundamentos_derecho: []
 ---
 # Resolució de 17 de setembre de 2025, de la Direcció General de Centres Docents, per la qual s'aprova el Pla General d'Actuació de la Inspecció d'Educació per al curs 2025-2026 a la Comunitat Valenciana.
@@ -73,4 +77,5 @@ La present resolució es publicarà en el Diari Oficial de la Generalitat Valenc
 - **Desarrolla**: [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - **Fundamentado en**: [**D252_2019 Organizacion Funcionamiento Secundaria Bachillerato FP**](../02_gestion_y_administracion_centros/D252_2019_organizacion_funcionamiento_centros_secundaria_bachillerato_fp.md)
 - **Fundamentado en**: [**D253_2019 Organizacion Funcionamiento Infantil Primaria**](../02_gestion_y_administracion_centros/D253_2019_organizacion_funcionamiento_centros_infantil_primaria.md)
+- **Derogado por**: [**R21_7_2026 Plan General Actuacion Anual Inspeccion Educativa 2026-2027 Valencia**](./R21_7_2026_plan_general_actuacion_anual_inspeccion_educativa_2026_2027.md)
 

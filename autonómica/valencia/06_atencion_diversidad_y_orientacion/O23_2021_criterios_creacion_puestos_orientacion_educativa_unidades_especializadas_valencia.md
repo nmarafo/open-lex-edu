@@ -28,14 +28,15 @@ tags:
 - comunitat_valenciana
 relaciones:
   desarrolla:
-  - norm-val-d-72-2021
-  - norm-val-d-104-2018
+  - norma_id: norm-val-d-72-2021
+  - norma_id: norm-val-d-104-2018
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-val-d-72-2021
 - norma_id: norm-val-d-104-2018
+- norma_id: norm-es-rd-1834-2008
+- norma_id: norm-val-o-10-2023
 ---
-
 # Orden 23/2021, de 6 de julio, de la Conselleria de Educación, Cultura y Deporte, por la que se determinan los criterios de creación de puestos de profesorado de la especialidad de Orientación Educativa en los equipos de Orientación Educativa, y por la que se ordena la creación de las unidades especializadas de Orientación
 
 ## Preámbulo
@@ -51,20 +52,20 @@ Desde 100,78 €
 
 Norma afectada por
 31/5/2023
-Orden 10/2023 de 22 May. CA Valenciana (se regulan y se concretan determinados aspectos de la organización y el funcionamiento de la orientación educativa y profesional en el sistema educativo valenciano)
-Número 1 del artículo 3 redactado por la disposición final segunda de la Orden 10/2023, de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte, por la que se regulan y se concretan determinados aspectos de la organización y el funcionamiento de la orientación educativa y profesional en el sistema educativo valenciano («D.O.C.V.» 30 mayo).
+[Orden 10/2023](./O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md) de 22 May. CA Valenciana (se regulan y se concretan determinados aspectos de la organización y el funcionamiento de la orientación educativa y profesional en el sistema educativo valenciano)
+Número 1 del artículo 3 redactado por la disposición final segunda de la [Orden 10/2023](./O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte, por la que se regulan y se concretan determinados aspectos de la organización y el funcionamiento de la orientación educativa y profesional en el sistema educativo valenciano («D.O.C.V.» 30 mayo).
 
 El
-Real decreto 1834/2008, de 8 de noviembre
+[Real decreto 1834/2008](../../../estatal/02_gestion_y_administracion_centros/RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md), de 8 de noviembre
 , por el cual se definen las condiciones de formación para el ejercicio de la docencia en la educación secundaria obligatoria, el bachillerato, la formación profesional y las enseñanzas de régimen especial y se establecen las especialidades de los cuerpos docentes de enseñanza secundaria, en el artículo 4.3, regula que las personas funcionarias de los cuerpos de catedráticos de enseñanza secundaria y de profesorado de enseñanza secundaria de la especialidad de Orientación Educativa podrán extender sus funciones a las etapas de educación infantil y educación primaria, en virtud de lo que se prevé en el apartado 1 de la
 ## disposición adicional séptima de la Ley orgánica 2/2006, de 3 de mayo, de educación
 .
-El Decreto 104/2018, del Consell, por el que se desarrollan los principios de equidad y de inclusión en el sistema educativo valenciano, considera la orientación a lo largo de la vida como un derecho y subraya la importancia del asesoramiento y apoyo de los servicios especializados de orientación en el proceso de evolución de los centros educativos hacia un modelo inclusivo.
+El [Decreto 104/2018](./D104_2018_principios_equidad_inclusion_sistema_educativo.md), del Consell, por el que se desarrollan los principios de equidad y de inclusión en el sistema educativo valenciano, considera la orientación a lo largo de la vida como un derecho y subraya la importancia del asesoramiento y apoyo de los servicios especializados de orientación en el proceso de evolución de los centros educativos hacia un modelo inclusivo.
 El
-Decreto 72/2021, de 21 de mayo
+[Decreto 72/2021](./D72_2021_organizacion_orientacion_educativa_profesional.md), de 21 de mayo
 , del Consell, de organización de la orientación educativa y profesional, en el capítulo II, establece que los centros docentes de titularidad de la Generalitat de Educación Infantil y Primaria y de Educación Especial dispondrán de equipos de orientación educativa, los cuales tendrán la consideración de órganos de coordinación, y determina su composición y competencias.
 En el capítulo V de este decreto, se constituyen las unidades especializadas de Orientación como unidades interprofesionales que complementan y prestan apoyo a la intervención que realizan los equipos de orientación educativa, los departamentos de orientación educativa y profesional y las agrupaciones de orientación de zona. Asimismo, refiere los ámbitos de especialización, las competencias, el personal integrante y las funciones de la dirección y de la secretaría-habilitación.
-La disposición adicional primera del Decreto 72/2021 establece que la conselleria competente en materia de educación creará las unidades especializadas de Orientación, establecerá sus plantillas y regulará, de manera singular, la organización y el funcionamiento de estas unidades y de los equipos de orientación educativa y departamentos de orientación educativa y profesional.
+La disposición adicional primera del [Decreto 72/2021](./D72_2021_organizacion_orientacion_educativa_profesional.md) establece que la conselleria competente en materia de educación creará las unidades especializadas de Orientación, establecerá sus plantillas y regulará, de manera singular, la organización y el funcionamiento de estas unidades y de los equipos de orientación educativa y departamentos de orientación educativa y profesional.
 Por todo ello, y en virtud de lo que dispone el
 ## artículo 53 del Estatuto de Autonomía de la Comunitat Valenciana
 , según dispone la
@@ -78,7 +79,7 @@ Objeto y ámbito de aplicación
 Esta orden tiene por objeto establecer los criterios para la creación de puestos de profesorado de la especialidad de Orientación Educativa en los centros de Educación Infantil y Primaria y centros de Educación Especial de titularidad de la Generalitat y crear las unidades especializadas de Orientación (UEO).
 Artículo 2
 Criterios para la creación de puestos de profesorado de la especialidad de Orientación Educativa en los centros de Educación Infantil y Primaria y de Educación
-Especial de titularidad de la Generalitat Los criterios para la creación de puestos de profesorado de la especialidad de Orientación Educativa previstos en los equipos de orientación educativa, referenciados en el artículo 5 del Decreto 72/2021, serán los siguientes:
+Especial de titularidad de la Generalitat Los criterios para la creación de puestos de profesorado de la especialidad de Orientación Educativa previstos en los equipos de orientación educativa, referenciados en el artículo 5 del [Decreto 72/2021](./D72_2021_organizacion_orientacion_educativa_profesional.md), serán los siguientes:
 a)
 Los puestos de trabajo correspondientes a los centros educativos que imparten enseñanzas de Educación Infantil y Primaria estarán determinados por el número de unidades:
 –
@@ -97,7 +98,7 @@ Menos de 110 alumnos: 1 puesto de trabajo
 Artículo 3
 Creación de unidades especializadas de Orientación
 1.
-De acuerdo con lo que prevé el artículo 12 del Decreto 72/2021, se crean las unidades especializadas de orientación de referencia en los ámbitos de especialización siguientes:
+De acuerdo con lo que prevé el artículo 12 del [Decreto 72/2021](./D72_2021_organizacion_orientacion_educativa_profesional.md), se crean las unidades especializadas de orientación de referencia en los ámbitos de especialización siguientes:
 a)
 Unidad especializada de orientación de Alicante: convivencia y conducta; igualdad y diversidad.
 b)
@@ -110,13 +111,13 @@ e)
 Unidad especializada de orientación de Xàtiva: altas capacidades intelectuales; discapacidad intelectual.
 f)
 Unidad especializada de orientación de València: trastorno del espectro del autismo.
-Número 1 del artículo 3 redactado por la disposición final segunda de la Orden 10/2023, de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte, por la que se regulan y se concretan determinados aspectos de la organización y el funcionamiento de la orientación educativa y profesional en el sistema educativo valenciano («D.O.C.V.» 30 mayo).
+Número 1 del artículo 3 redactado por la disposición final segunda de la [Orden 10/2023](./O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md), de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte, por la que se regulan y se concretan determinados aspectos de la organización y el funcionamiento de la orientación educativa y profesional en el sistema educativo valenciano («D.O.C.V.» 30 mayo).
 
 Vigencia: 31 mayo 2023
 2.
 La conselleria competente en materia de educación podrá determinar la supresión de unidades especializadas de Orientación, la creación de nuevas unidades, su reubicación y la ampliación o la modificación de los ámbitos de especialización, en función de las necesidades detectadas en la evaluación de su funcionamiento y de las necesidades del sistema educativo.
 3.
-Las unidades especializadas de Orientación contarán con profesorado de la especialidad de Orientación Educativa que realizará la coordinación territorial de la orientación referida en el artículo 11 del Decreto 72/2021. El centro directivo competente en materia de orientación educativa establecerá las directrices de esta coordinación y determinará las diferentes demarcaciones territoriales de actuación.
+Las unidades especializadas de Orientación contarán con profesorado de la especialidad de Orientación Educativa que realizará la coordinación territorial de la orientación referida en el artículo 11 del [Decreto 72/2021](./D72_2021_organizacion_orientacion_educativa_profesional.md). El centro directivo competente en materia de orientación educativa establecerá las directrices de esta coordinación y determinará las diferentes demarcaciones territoriales de actuación.
 Artículo 4
 Plantillas de las unidades especializadas de Orientación
 1.
@@ -125,7 +126,7 @@ La composición inicial de las plantillas que configuran las unidades especializ
 La conselleria competente en materia de educación podrá determinar nuevos perfiles docentes o modificar la dotación de las plantillas iniciales en función de las necesidades detectadas en la evaluación del funcionamiento de las unidades.
 Artículo 5
 Funciones del personal adscrito a las unidades especializadas de Orientación
-El centro directivo competente en materia de orientación educativa distribuirá las tareas que deben realizar los diferentes perfiles profesionales del personal docente adscrito a las unidades especializadas de Orientación a partir de las funciones establecidas en el artículo 13 del Decreto 72/2021.
+El centro directivo competente en materia de orientación educativa distribuirá las tareas que deben realizar los diferentes perfiles profesionales del personal docente adscrito a las unidades especializadas de Orientación a partir de las funciones establecidas en el artículo 13 del [Decreto 72/2021](./D72_2021_organizacion_orientacion_educativa_profesional.md).
 DISPOSICIONES ADICIONALES
 Única
 Provisión de puestos de personal docente
@@ -307,3 +308,19 @@ Discapacidades sensoriales
 4
 Dificultades de aprendizaje / TDAH
 1
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Desarrolla**: [**D72_2021 Organizacion Orientacion Educativa Profesional**](./D72_2021_organizacion_orientacion_educativa_profesional.md)
+- **Desarrolla**: [**D104_2018 Principios Equidad Inclusion Sistema Educativo**](./D104_2018_principios_equidad_inclusion_sistema_educativo.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D72_2021 Organizacion Orientacion Educativa Profesional**](./D72_2021_organizacion_orientacion_educativa_profesional.md)
+- [**D104_2018 Principios Equidad Inclusion Sistema Educativo**](./D104_2018_principios_equidad_inclusion_sistema_educativo.md)
+- [**RD1834_2008 Condiciones de Formacion para Docencia en Secundaria**](../../../estatal/02_gestion_y_administracion_centros/RD1834_2008_definen_condiciones_formacion_ejercicio_docencia_educacion.md)
+- [**O10/2023**](./O10_2023_organizacion_funcionamiento_orientacion_educativa_profesional.md)
+

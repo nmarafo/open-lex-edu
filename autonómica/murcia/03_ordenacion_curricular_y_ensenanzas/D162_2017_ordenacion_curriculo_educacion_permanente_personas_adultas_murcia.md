@@ -27,7 +27,6 @@ relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 ---
-
 # Decreto n.º 162/2017, de 31 de mayo, por el que se establecen las reglas de ordenación y el currículo de la Educación Permanente de Personas Adultas en la Comunidad Autónoma de la Región de Murcia
 
 ## Preámbulo
@@ -48,12 +47,12 @@ Véase la disposición transitoria tercera del D. n.º 235/2022, de 7 de diciemb
 Los Estados miembros de la Unión Europea abogan por un sistema eficaz de aprendizaje de adultos, integrado en su estrategia de educación permanente, que refuerce las posibilidades de acceso al mercado de trabajo de los participantes en él y la integración social. Asimismo, éste debe estar basado en la calidad, eficacia y equidad con objeto de lograr una mejor inserción social y profesional de la personas.
 La demanda cambiante de adquirir y actualizar competencias tanto en el ámbito educativo como en el profesional hace preciso alentar y ayudar a los adultos escasamente cualificados a mejorar su nivel educativo. Los resultados de las evaluaciones internacionales sobre el nivel competencial de los adultos y los datos de abandono educativo temprano que se han mantenido históricamente en nuestro país, hacen necesario ofrecer segundas oportunidades a las personas adultas que necesitan incrementar el nivel educativo para poder continuar con éxito en la formación y la educación y acceder o mantenerse en el mercado laboral.
 La
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , modificada por la
 Ley Orgánica 8/2013, de 9 de diciembre, para la Mejora de la Calidad Educativa
 , en el capítulo IX del Título I establece que las personas adultas que quieran adquirir las competencias y los conocimientos correspondientes a la Educación Básica contarán con una oferta adaptada a sus condiciones y necesidades que se regirá por los principios de movilidad y transparencia y podrá desarrollarse a través de la enseñanza presencial y también mediante la educación a distancia.
 Asimismo, la
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 , regula en los artículos 66 a 70 la Educación de Personas Adultas y, en concreto, el artículo 68.1 especifica que las personas adultas que quieran adquirir las competencias y los conocimientos correspondientes a la Educación Básica contarán con una oferta adaptada a sus condiciones y necesidades. El artículo 68.2 recoge que las administraciones educativas, en el ámbito de sus competencias, organizarán periódicamente pruebas para que las personas mayores de dieciocho años puedan obtener directamente el título de Graduado en Educación Secundaria Obligatoria por cualquiera de las dos opciones a las que se refiere el artículo 25.1 de dicha ley.
 Por otro lado, el
 Real Decreto 1105/2014, de 26 de diciembre
@@ -69,7 +68,7 @@ establece que por vía reglamentaria se podrán establecer currículos específi
 Decreto n.º 220/2015, de 2 de septiembre de 2015
 , por el que se establece el currículo de la Educación Secundaria Obligatoria en la Comunidad Autónoma de la Región de Murcia. De esta forma, corresponde a la Consejería competente en materia de educación establecer el currículo específico de Educación Secundaria Obligatoria para personas adultas en la Comunidad Autónoma de la Región de Murcia.
 Igualmente, la
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 , dispone en sus artículos 29 y 31.1 que para obtener el título de Graduado en Educación Secundaria Obligatoria será necesaria la superación de la evaluación final de la etapa, ya sea por la opción de enseñanzas académicas o por la de enseñanzas aplicadas. A estos efectos, tanto la evaluación final como las pruebas de obtención directa del título de Graduado en Educación Secundaria Obligatoria para personas adultas, se regirán conforme establece el
 Real Decreto 310/2016, de 29 de julio
 , por el que se regula las evaluaciones finales de Educación Secundaria Obligatoria y de Bachillerato.
@@ -278,7 +277,7 @@ Artículo 10
 Orientaciones metodológicas
 1.
 De acuerdo con las competencias atribuidas en el artículo 6 bis 2.c).3.º de la
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 , y las orientaciones para facilitar el desarrollo de estrategias metodológicas recogidas en el anexo II de la
 Orden ECD/65/2015, de 21 de enero
 , por la que se describen las relaciones entre las competencias, los contenidos y los criterios de evaluación de la Educación Primaria, la Educación Secundaria Obligatoria y el Bachillerato, se realizan las siguientes recomendaciones de metodología didáctica:
@@ -678,7 +677,7 @@ Ley 14/1970, de 4 de agosto, General de Educación y Financiamiento de la Reform
 , la
 Ley Orgánica 1/1990, de 3 de octubre
 de Ordenación General del Sistema Educativo y la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 (antes de la modificación de la
 Ley Orgánica 8/2013, de 9 de diciembre, para la Mejora de la Calidad Educativa
 ).
@@ -984,7 +983,7 @@ En relación las materias de Educación Plástica y Visual, Música, Educación 
 Cuadro de convalidaciones entre la Educación Secundaria Obligatoria para personas adultas actual y la regulada por la
 Ley Orgánica 1/1990, de 3 de octubre
 de Ordenación General del Sistema Educativo, así como por la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 (antes de la modificación de la
 Ley Orgánica 8/2013, de 9 de diciembre, para la Mejora de la Calidad Educativa
 ) y la Orden de 23 de julio de 2008, de la Consejería de Educación, Ciencia e Investigación, por la que se regulan las enseñanzas conducentes a la obtención del título de Graduado en Educación Secundaria Obligatoria para personas adultas (antes de su modificación por la Orden de 28 de mayo de 2012, de la Consejería de Educación, Formación y Empleo, de modificación de la Orden de 23 de julio de 2008, de la Consejería de Educación, Ciencia e Investigación, por la que se regulan las enseñanzas conducentes a la obtención del título de Graduado en Educación Secundaria Obligatoria para personas adultas).
@@ -999,7 +998,7 @@ Módulo IV
 Los alumnos con el módulo I superado, deberán matricularse en el nivel I. Los alumnos con el módulo II superado, deberán matricularse en el nivel II. Los alumnos con el módulo III superado, deberán matricularse en el nivel II.
 6.
 Cuadro de convalidaciones entre la Educación Secundaria Obligatoria para personas adultas actual y la regulada por la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 (antes de la modificación de la
 Ley Orgánica 8/2013, de 9 de diciembre, para la Mejora de la Calidad Educativa
 ) y la Orden de 23 de julio de 2008, de la Consejería de Educación, Ciencia e Investigación, por la que se regulan las enseñanzas conducentes a la obtención del título de Graduado en Educación Secundaria Obligatoria para personas adultas (después de su modificación por la Orden de 28 de mayo de 2012, de la Consejería de Educación, Formación y Empleo, de modificación de la Orden de 23 de julio de 2008, de la Consejería de Educación, Ciencia e Investigación, por la que se regulan las enseñanzas conducentes a la obtención del título de Graduado en Educación Secundaria Obligatoria para personas adultas).
@@ -1241,3 +1240,11 @@ Informe de la junta de evaluación del último curso escolar en el que haya esta
 6.
 CONSEJO ORIENTADOR.
 El consejo orientador, que se incluirá en el expediente del alumnado, se entregará al estudiante, o en su caso a su padre, madre o tutor legal, al final de cada uno de los niveles de Educación Secundaria Obligatoria para personas adultas. Este consejo orientador deberá recoger la identificación, mediante informe motivado, del grado del logro de los objetivos de la etapa y de adquisición de las competencias correspondientes que justifica la propuesta anterior. Asimismo, podrá incluir una recomendación sobre otras opciones formativas.
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+
