@@ -47,6 +47,7 @@ fundamentos_derecho:
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-lo-8-2021
 - norma_id: norm-bal-d30-2023
+- norma_id: norm-bal-d39-2011
 ---
 # Decreto 17/2026, de 19 de junio, por el cual se regula la prestación de los servicios de comedor escolar y de cafetería y se modifica el Decreto 30/2023, de 22 de mayo, por el cual se regula el transporte escolar en centros educativos públicos y en centros de educación especial sostenidos con fondos públicos de las Illes Balears
 
@@ -317,7 +318,7 @@ espacios adecuados para el desarrollo del programa anual del servicio.
 de este Decreto, garantizando su participación en la planificación, desarrollo y evaluación del servicio.
 Asimismo, debe velar por una atención adecuada a la diversidad de los usuarios, que la Consejería de Educación y Universidades debe
 garantizar, incluyendo a los alumnos con necesidades educativas especiales y a los de incorporación tardía, para favorecer su integración
-lingüística, cultural y social en el contexto del centro educativo, de acuerdo con el Decreto 39/2011, de 29 de abril, por el que se regula la
+lingüística, cultural y social en el contexto del centro educativo, de acuerdo con el [Decreto 39/2011](../06_atencion_diversidad_y_orientacion/D39_2011_atencion_diversidad_orientacion_educativa_balears.md), de 29 de abril, por el que se regula la
 atención a la diversidad y la orientación educativa en los centros educativos no universitarios sostenidos con fondos públicos.
 3. Se establece que, durante el periodo de desarrollo del servicio de comedor escolar, debe permanecer en el centro, como mínimo, uno de los
 miembros del equipo directivo o la persona en quien delegue, siempre que sea personal docente.
@@ -981,4 +982,5 @@ Antoni Vera Alemany
 - [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
 - [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
 - [**D30/2023**](./D30_2023_transporte_escolar_centros_educativos_publicos.md)
+- [**D39/2011**](../06_atencion_diversidad_y_orientacion/D39_2011_atencion_diversidad_orientacion_educativa_balears.md)
 

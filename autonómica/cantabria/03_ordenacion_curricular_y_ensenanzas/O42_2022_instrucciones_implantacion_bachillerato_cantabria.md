@@ -27,8 +27,10 @@ relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-ctb-d73-2022
+- norma_id: norm-es-2009-3424
+- norma_id: norm-es-rd-243-2022
+- norma_id: norm-ctb-d78-2019
 ---
-
 # Orden EDU/42/2022, de 8 de agosto, por la que se dictan instrucciones para la implantación del Bachillerato en la Comunidad Autónoma de Cantabria
 
 ## Preámbulo
@@ -40,19 +42,19 @@ CVE-2022-6239
 Orden EDU/42/2022, de 8 de agosto, por la que se dictan instruccio­
 nes para la implantación del Bachillerato en la Comunidad Autónoma
 de Cantabria.
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación, define en el Título I, Capítulo IV, los
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, define en el Título I, Capítulo IV, los
 principios generales, objetivos y la organización del Bachillerato, entre otros aspectos y de­
 termina, en su artículo 6.5, que las Administraciones educativas competentes establecerán el
 currículo de las distintas enseñanzas reguladas en la referida Ley, del que formarán parte los
 aspectos básicos relativos a los objetivos, competencias, contenidos, métodos pedagógicos y
 criterios de evaluación que constituyen las enseñanzas mínimas.
-El Real Decreto 243/2022, de 5 de abril, establece la ordenación y las enseñanzas mínimas
+El [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril, establece la ordenación y las enseñanzas mínimas
 correspondientes al Bachillerato, configurada como una etapa que debe permitir la adquisición
 y logro de las competencias indispensables para el futuro formativo y profesional y capacitar
 para el acceso a la formación superior.
-El Decreto 73/2022, de 27 de julio, por el que se establece el currículo de la Educación
+El [Decreto 73/2022](./D73_2022_curriculo_educacion_secundaria_obligatoria_bachillerato.md), de 27 de julio, por el que se establece el currículo de la Educación
 Secundaria Obligatoria y del Bachillerato en la Comunidad Autónoma de Cantabria, desarrolla
-los elementos curriculares recogidos en el Real Decreto 243/2022, de 5 de abril, por el que se
+los elementos curriculares recogidos en el [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril, por el que se
 establecen la ordenación y las enseñanzas mínimas del Bachillerato.
 La presente orden, en desarrollo del citado decreto, concreta la ordenación del Bachille­
 rato y las condiciones en las que los centros, en el marco de su autonomía, podrán adaptar el
@@ -69,7 +71,7 @@ DISPONGO
 ### Artículo 1. Objeto y ámbito de aplicación.
 
 1. La presente orden tiene por objeto dictar las instrucciones para la implantación de la
-nueva ordenación del Bachillerato derivada del Decreto 73/2022, de 27 de julio, por el que se
+nueva ordenación del Bachillerato derivada del [Decreto 73/2022](./D73_2022_curriculo_educacion_secundaria_obligatoria_bachillerato.md), de 27 de julio, por el que se
 establece el currículo de la Educación Secundaria Obligatoria y del Bachillerato en la Comuni­
 dad Autónoma de Cantabria.
 2. Esta orden será de aplicación en los centros educativos que impartan dichas enseñanzas
@@ -101,11 +103,11 @@ nado a cada una de las ellas se ajustará a lo establecido en el anexo I.
 3. No obstante lo dispuesto en los apartados anteriores, los centros podrán presentar a
 la Consejería competente en materia de Educación un proyecto de horario diferente para su
 aprobación en las condiciones y siguiendo el procedimiento que dicha Consejería determine.
-Dicho proyecto, que respetará el horario mínimo establecido en el Real Decreto 243/2022, de
+Dicho proyecto, que respetará el horario mínimo establecido en el [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de
 5 de abril, deberá ser previamente aprobado por el Claustro de profesores y el Consejo Escolar
 del centro.
 4. Los centros educativos deberán elaborar las programaciones didácticas de las materias
-de acuerdo con lo recogido en el anexo II-A del Decreto 73/2022,de 27 de julio y en el anexo
+de acuerdo con lo recogido en el anexo II-A del [Decreto 73/2022](./D73_2022_curriculo_educacion_secundaria_obligatoria_bachillerato.md),de 27 de julio y en el anexo
 II de la presente orden.
 
 ### Artículo 4. Matriculación.
@@ -144,7 +146,7 @@ los cuatro años de permanencia en estas enseñanzas. El centro facilitará al a
 mación referida a este procedimiento en el momento de formalizar la matrícula.
 4. De manera excepcional, el alumnado podrá prolongar en un año el tiempo máximo de
 permanencia establecido para la etapa en el apartado 1, según lo dispuesto en el artículo 34.1
-del Decreto 73/2022, de 27 de julio, siempre que se encuentre en alguna de las siguientes
+del [Decreto 73/2022](./D73_2022_curriculo_educacion_secundaria_obligatoria_bachillerato.md), de 27 de julio, siempre que se encuentre en alguna de las siguientes
 circunstancias:
 a) Que curse la etapa de manera simultánea a las enseñanzas profesionales de música.
 b) Que acredite la consideración de deportista de alto nivel o de alto rendimiento.
@@ -303,7 +305,7 @@ matrícula correspondiente en régimen nocturno o a distancia.
 1. El alumnado con necesidades educativas especiales que curse Bachillerato o el que por
 motivos de salud no pueda seguir el curso con normalidad, podrá beneficiarse de las medidas
 de exención y fraccionamiento previstas para estas enseñanzas, en los términos que se seña­
-lan en el artículo 26, apartados 2 y 3, del Decreto 78/2019, de 24 de mayo, de ordenación de
+lan en el artículo 26, apartados 2 y 3, del [Decreto 78/2019](../06_atencion_diversidad_y_orientacion/D78_2019_ordenacion_atencion_diversidad_centros_docentes_cantabria.md), de 24 de mayo, de ordenación de
 la atención a la diversidad en los centros públicos y privados concertados que imparten ense­
 ñanzas no universitarias en la Comunidad Autónoma de Cantabria.
 
@@ -371,7 +373,7 @@ e) La distribución de las materias se realizará en tres bloques conforme a lo 
 el anexo III. Las materias que integran cada bloque deberán ser cursadas por el alumno en un
 año académico.
 f) El alumno constará matriculado en 2º curso cuando se den las condiciones de promoción
-establecidas en el artículo 36, del Decreto 73/2022, de 27 de julio, por el que se establece el
+establecidas en el artículo 36, del [Decreto 73/2022](./D73_2022_curriculo_educacion_secundaria_obligatoria_bachillerato.md), de 27 de julio, por el que se establece el
 currículo de la Educación Secundaria Obligatoria y del Bachillerato en la Comunidad Autónoma
 de Cantabria.
 g) De la circunstancia a la que se refiere este apartado se dejará constancia mediante una
@@ -400,10 +402,10 @@ i
 ### Artículo 13. Normas de prelación.
 
 1. Las normas de prelación entre las materias de primero y segundo cursos de Bachillerato
-son las que se establecen en el artículo 37 del Decreto 73/2022, de 27 de julio, por el que se
+son las que se establecen en el artículo 37 del [Decreto 73/2022](./D73_2022_curriculo_educacion_secundaria_obligatoria_bachillerato.md), de 27 de julio, por el que se
 establece el currículo de la Educación Secundaria Obligatoria y el Bachillerato en la Comunidad
 Autónoma de Cantabria.
-2. De conformidad con lo dispuesto en el artículo 37 apartado 2 del Decreto 73/2022, de
+2. De conformidad con lo dispuesto en el artículo 37 apartado 2 del [Decreto 73/2022](./D73_2022_curriculo_educacion_secundaria_obligatoria_bachillerato.md), de
 27 de julio, la persona titular de la dirección del centro podrá autorizar que los departamentos
 de coordinación didáctica realicen una prueba al alumnado que desee cursar una materia de
 segundo curso sin haber cursado la correspondiente de primero, según las normas de prelación
@@ -495,7 +497,7 @@ Las referencias hechas a materias optativas en la Orden EDU/94/2008, de 14 de oc
 por la que se establecen convalidaciones entre materias optativas de Educación Secundaria
 Obligatoria y Bachillerato, y asignaturas de enseñanzas profesionales de Música y Danza, se
 entenderán hechas a las materias del mismo tipo que se establece en la nueva ordenación del
-Bachillerato de Artes, derivada del Decreto 73/2022, de 27 de julio.
+Bachillerato de Artes, derivada del [Decreto 73/2022](./D73_2022_curriculo_educacion_secundaria_obligatoria_bachillerato.md), de 27 de julio.
 Quinta. Asignación de materias a las especialidades docentes.
 1. Las materias Ciencias Generales, Historia del Arte y Artes Escénicas se asignarán a las
 siguientes especialidades docentes:
@@ -530,7 +532,7 @@ Séptima. Enseñanzas impartidas en Lenguas Extranjeras.
 La Consejería competente en materia de Educación podrá autorizar el desarrollo de pro­
 gramas de educación bilingüe y plurilingüe en centros docentes, en los que alguna o algunas
 materias del currículo se impartan en lengua extranjera sin que ello suponga modificación del
-currículo de las materias establecido en el Decreto 73/2022, de 27 de julio. En este caso, se
+currículo de las materias establecido en el [Decreto 73/2022](./D73_2022_curriculo_educacion_secundaria_obligatoria_bachillerato.md), de 27 de julio. En este caso, se
 procurará que, a lo largo de la etapa, el alumnado participante en estos programas adquiera
 las destrezas y la terminología propia de las asignaturas en ambas lenguas.
 Octava. Enseñanzas de Religión.
@@ -546,7 +548,7 @@ Primera. Convalidaciones entre materias del Bachillerato y asignaturas de las en
 profesionales de Música y de Danza.
 Hasta que el Ministerio de Educación y Formación Profesional establezca las convalidaciones
 entre las enseñanzas profesionales de Música y de Danza, y el Bachillerato, será de aplicación
-lo dispuesto en el Real Decreto 242/2009, de 27 de febrero por el que se establecen convali­
+lo dispuesto en el [Real Decreto 242/2009](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD242_2009_establecen_convalidaciones_entre_ensenanzas_profesionales_musica.md), de 27 de febrero por el que se establecen convali­
 daciones entre las enseñanzas profesionales de Música y de Danza y la Educación secundaria
 obligatoria y el Bachillerato, así como los efectos que sobre la materia de Educación física
 deben tener la condición de deportista de alto nivel o alto rendimiento y las enseñanzas pro­
@@ -4057,5 +4059,16 @@ Optativas*
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D73_2022**](./D73_2022_curriculo_educacion_secundaria_obligatoria_bachillerato.md)
+- [**BOE-A-2009-3424**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD242_2009_establecen_convalidaciones_entre_ensenanzas_profesionales_musica.md)
+- [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
+- [**D78/2019**](../06_atencion_diversidad_y_orientacion/D78_2019_ordenacion_atencion_diversidad_centros_docentes_cantabria.md)
 

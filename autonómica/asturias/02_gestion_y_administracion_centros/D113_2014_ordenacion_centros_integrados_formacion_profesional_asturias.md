@@ -27,7 +27,6 @@ relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 ---
-
 # Decreto 113/2014, de 3 de diciembre, por el que se regula la ordenación de los centros integrados de formación profesional en el Principado de Asturias
 
 ## Preámbulo
@@ -136,7 +135,7 @@ La educación que reciben los niños y las niñas en sus primeros años de vida 
 La infancia es, además, una etapa caracterizada por la capacidad de aprender y el período de la vida en el que se producen los avances evolutivos más determinantes para el desarrollo del ser humano. Esta realidad debe ser considerada y su planificación ajustada a las políticas educativas dirigidas a la escolarización de la población infantil.
 Dentro de la estructura del sistema educativo se contempla la educación infantil como una etapa educativa única, organizada en dos ciclos con identidad propia, que debe contribuir al desarrollo emocional y afectivo, físico y motor, social y cognitivo del alumnado en colaboración con sus familias, proporcionándoles un clima y un entorno de confianza.
 La
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , regula, en el titulo I, capitulo I, la etapa de educación infantil y establece en su artículo 14.7 que las Administraciones educativas determinarán los contenidos educativos del primer ciclo de dicha etapa, y regularán los requisitos que hayan de cumplir los centros que impartan dicho ciclo. Además, esta ley ordena la educación infantil en dos ciclos. El primero comprende desde el nacimiento hasta los tres años, y el segundo, desde los tres a los seis años de edad. En sentido idéntico se pronuncia el
 Real Decreto 1630/2006, de 29 de diciembre
 , por el que se establecen las enseñanzas mínimas del segundo ciclo de Educación infantil.
@@ -335,5 +334,12 @@ Currículo del primer ciclo de educación infantil
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 

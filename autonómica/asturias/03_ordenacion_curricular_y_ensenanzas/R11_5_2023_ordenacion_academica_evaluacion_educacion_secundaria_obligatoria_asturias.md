@@ -28,8 +28,9 @@ relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-ast-d59-2022
+- norma_id: norm-es-l-19-2013
+- norma_id: norm-es-rd-217-2022
 ---
-
 # Resolución de 11 de mayo de 2023, de la Consejería de Educación, por la que se regulan aspectos de la ordenación académica de las enseñanzas de la Educación Secundaria Obligatoria y de la evaluación del aprendizaje del alumnado
 
 ## Preámbulo
@@ -290,7 +291,7 @@ Habilitación normativa
 
 ### Disposición final segunda
 
-Convocatoria de las pruebas o actividades personalizadas extraordinarias para la obtención del Título de Graduado o de Graduada en Educación Secundaria Obligatoria, de conformidad con lo dispuesto en el artículo 42.6 del Decreto 59/2022, de 30 de agosto
+Convocatoria de las pruebas o actividades personalizadas extraordinarias para la obtención del Título de Graduado o de Graduada en Educación Secundaria Obligatoria, de conformidad con lo dispuesto en el artículo 42.6 del [Decreto 59/2022](./D59_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 30 de agosto
 
 ### Disposición final tercera
 
@@ -325,25 +326,25 @@ Res. 11 mayo 2023 rectificado por Corrección de errores («B.O.P.A.» 7 junio).
 LE0000756186_20230519
 Preámbulo
 El
-Real Decreto 217/2022, de 29 de marzo
+[Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo
 , estableció la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria. En su desarrollo se dictó el
-Decreto 59/2022, de 30 de agosto
+[Decreto 59/2022](./D59_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 30 de agosto
 , por el que se regula la ordenación y se establece el currículo de la Educación Secundaria Obligatoria en el Principado de Asturias.
 Dicho decreto, en su disposición final primera, autoriza a la persona titular de la Consejería en materia educativa para dictar cuantas disposiciones sean precisas para su ejecución y desarrollo.
 Procede, en el ámbito de gestión del Principado de Asturias, concretar aspectos de ordenación de la Educación Secundaria Obligatoria, establecer ciertos procedimientos para facilitar la gestión académica de los centros docentes y responder a las necesidades del alumnado y sus familias, así como aspectos de la evaluación del aprendizaje del alumnado y las características y modelos de los documentos oficiales de evaluación.
 En concreto, la presente resolución desarrolla aspectos concernientes a la matrícula, la constitución de grupos de materias, las materias optativas propuestas por los centros docentes, el itinerario educativo del alumnado y los cambios en el mismo, las medidas para facilitar la simultaneidad de la Educación Secundaria Obligatoria y las enseñanzas profesionales de Música o de Danza, entre las que se encuentran las convalidaciones de materias, la exención de la materia de Educación Física y determinadas medidas organizativas de los centros docentes y la incorporación del alumnado procedente de otras Comunidades Autónomas para continuar sus estudios de Educación Secundaria Obligatoria en el Principado de Asturias.
 Asimismo, mediante la presente resolución se regula el proceso de evaluación del aprendizaje del alumnado de la Educación Secundaria Obligatoria, la promoción y permanencia, el cálculo de la nota media de la etapa para facilitar el acceso a procedimientos de concurrencia competitiva y las condiciones para la obtención del título de Graduado o Graduada en Educación Secundaria Obligatoria. Asimismo, se establecen las características y los modelos de los documentos e informes de evaluación, de acuerdo con lo establecido en
 artículos 30 a
-35 del Real Decreto 217/2022, de 29 de marzo
+35 del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo
 y el capítulo VI del
-Decreto 59/2022, de 30 de agosto
+[Decreto 59/2022](./D59_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 30 de agosto
 .
 De conformidad con lo dispuesto en el
 
 ### artículo 129.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas
 
 , se hace constar que la presente resolución se ajusta a los principios de buena regulación contenidos en dicho artículo en tanto que la misma es necesaria para llevar a efecto la ejecución y desarrollo de aspectos del
-Decreto 59/2022, de 30 de agosto
+[Decreto 59/2022](./D59_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 30 de agosto
 , constituyendo el instrumento normativo más idóneo para llevarlo a cabo y alcanzar la consecución de los fines perseguidos. A este respecto, la presente resolución favorece la homogeneidad y coherencia en la aplicación de procedimientos que deben ser comunes a todos los centros docentes que imparten la Educación Secundaria Obligatoria en el Principado de Asturias simplificando todo lo posible sus trámites administrativos.
 De conformidad con lo previsto en el
 
@@ -351,7 +352,7 @@ De conformidad con lo previsto en el
 
 , con carácter previo a la elaboración del proyecto de resolución, se ha facilitado la participación activa de las personas y entidades potencialmente afectadas, mediante la oportuna consulta pública.
 En su tramitación se dio cumplimiento al principio de transparencia, sometiéndose a la debida publicación en los términos previstos la
-Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno
+[Ley 19/2013](../../../estatal/01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md), de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno
 y en la
 Ley del Principado de Asturias 8/2018, de 14 de septiembre, de transparencia, buen gobierno y grupos de interés
 .
@@ -380,7 +381,7 @@ Artículo 1
 Objeto y ámbito de aplicación
 1.
 La presente resolución tiene por objeto regular diversos aspectos de la ordenación académica de las enseñanzas de Educación Secundaria Obligatoria, de la evaluación del aprendizaje del alumnado, así como las características y modelos de los documentos oficiales de evaluación, de acuerdo con lo establecido en el
-Decreto 59/2022, de 30 de agosto
+[Decreto 59/2022](./D59_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 30 de agosto
 , por el que se regula la ordenación y se establece el currículo de la Educación Secundaria Obligatoria en el Principado de Asturias.
 2.
 La presente resolución será de aplicación en todos los centros docentes que impartan las enseñanzas de Educación Secundaria Obligatoria en el Principado de Asturias.
@@ -540,7 +541,7 @@ Materias que componen el itinerario educativo del alumnado de Educación Secunda
 Con carácter general, el itinerario educativo del alumnado de Educación Secundaria Obligatoria estará integrado por las materias comunes y materias optativas que se establecen para cada curso en los
 artículos 8
 y
-9 del Decreto 59/2022, de 30 de agosto
+9 del [Decreto 59/2022](./D59_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 30 de agosto
 .
 2.
 El alumnado elegirá por orden de preferencia las materias comunes y optativas susceptibles de elección a los efectos de lo dispuesto en los artículos 13 y 18 de la presente resolución.
@@ -568,7 +569,7 @@ Oferta y elección de las materias comunes
 Los centros docentes autorizados para impartir la etapa deberán ofrecer la totalidad de las materias comunes establecidas en los
 artículos 8
 y
-9 del Decreto 59/2022, de 30 de agosto
+9 del [Decreto 59/2022](./D59_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 30 de agosto
 .
 2.
 Todos los centros docentes deberán ofrecer la materia Religión, organizando asimismo la debida atención educativa para el alumnado que no la curse.
@@ -608,11 +609,11 @@ Oferta de materias optativas
 Todos los centros docentes deberán ofrecer todas las materias optativas establecidas en los
 artículos 8
 y
-9 del Decreto 59/2022, de 30 de agosto
+9 del [Decreto 59/2022](./D59_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 30 de agosto
 , excepto la materia optativa a que se refiere el artículo 9.3.d) que podrá ser ofrecida o no, de acuerdo con lo que determine el propio centro docente.
 2.
 De acuerdo con los artículos 8.5 y 9.5 del
-Decreto 59/2022, de 30 de agosto
+[Decreto 59/2022](./D59_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 30 de agosto
 , solo se podrá limitar la elección de las materias optativas por parte de los alumnos y alumnas cuando haya un número insuficiente de los mismos para alguna de las materias determinado a partir de criterios objetivos que se establecen en el artículo 18 de la presente resolución.
 Artículo 15
 Materia optativa para la mejora del aprendizaje en competencias básicas
@@ -805,7 +806,7 @@ nos en conso previosaizydaeiterios que figuisonas con s de a. En todoes plicapar
 Procedimie2to de autoFlexibi de acreditació"AN" idión de la  erse.
 1.
 168e acuerdo con lo dispuesto en el
-Decreto 59/2022, de 30 de agosto
+[Decreto 59/2022](./D59_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 30 de agosto
 , solo se podrá limitarció"AN" idión de la  erse.
 4.
 169a solicitud de anulacióflexibi de acreditaciósura" id denominaciónno la curse.
@@ -1581,5 +1582,15 @@ Ess="o 11
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D59_2022**](./D59_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md)
+- [**L19_2013 Transparencia y Buen Gobierno**](../../../estatal/01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md)
+- [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
 

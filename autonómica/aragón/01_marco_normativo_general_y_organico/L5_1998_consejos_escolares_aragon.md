@@ -26,7 +26,6 @@ fundamentos_derecho:
 - norma_id: norm-es-lo-8-1985
 - norma_id: norm-es-lo-2-2006
 ---
-
 # Ley 5/1998, de 14 de mayo, de los Consejos Escolares de Aragón
 
 ## Preámbulo
@@ -216,7 +215,7 @@ Leyes Orgánicas 6/1994, de 24 de marzo
 
 y leyes orgánicas que lo desarrollen, sin perjuicio de las facultades que atribuye al Estado el artículo 149.1.30.ª y de la alta inspección para su cumplimiento y garantía.
 La
-Ley Orgánica 8/1985, de 3 de julio
+[Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio
 , reguladora del derecho a la educación, que desarrolla el artículo 27.5 del texto constitucional, prevé, en su artículo 34, la existencia en cada Comunidad Autónoma de un Consejo Escolar para su ámbito territorial que, a efectos de la programación de la enseñanza, garantice la adecuada participación de los sectores afectados. La composición y funciones de dichos Consejos deberán ser reguladas por una ley de la Comunidad Autónoma correspondiente.
 Por su parte, el artículo 35 de dicha Ley Orgánica faculta a los poderes públicos, en el ejercicio de sus respectivas competencias, para establecer Consejos Escolares de ámbitos territoriales distintos al anterior, así como para dictar las disposiciones necesarias sobre la organización y funcionamiento de los mismos. En todo caso, se deberá garantizar la adecuada participación de los sectores afectados en los respectivos Consejos.
 La presente Ley, partiendo del principio de competencia al que se ha hecho referencia anteriormente, y considerando que la participación social es tanto más efectiva cuanto más propias y cercanas se sientan las necesidades a satisfacer, establece cuatro órganos de participación de los sectores sociales afectados en materia de enseñanza no universitaria, que se corresponden con los cuatro ámbitos territoriales en los que se estructura la Comunidad Autónoma de Aragón.
@@ -659,5 +658,13 @@ La presente Ley entrará en vigor el día siguiente al de su publicación en el 
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 

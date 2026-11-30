@@ -34,6 +34,7 @@ fundamentos_derecho:
 - norma_id: norm-es-lo-8-1985
 - norma_id: norm-es-rd-217-2022
 - norma_id: norm-ara-d73-2011
+- norma_id: norm-ara-oecd518-2022
 ---
 # Orden ECD/1172/2022, de 2 de agosto, por la que se aprueban el currículo y las características de la evaluación de la Educación Secundaria Obligatoria y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón
 
@@ -2092,11 +2093,11 @@ establecidos en el artículo 7.2. de esta orden, podrá realizar dicha permanenc
 programa de diversificación curricular.
 ## Disposición transitoria segunda. Aplicabilidad de la Orden ECD/489/2016, de 26 de mayo, de la Orden
 
-ECD/624/2018, de 11 de abril y de la ORDEN ECD/518/2022, de 22 de abril.
+ECD/624/2018, de 11 de abril y de la [ORDEN ECD/518/2022](./OECD518_2022_evaluacion_promocion_titulacion_etapas_educativas_aragon.md), de 22 de abril.
 1. La Orden ECD/489/2016, de 26 de mayo, por la que se aprueba el currículo de la Educación
 Secundaria Obligatoria y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de
 Aragón, la Orden ECD/624/2018, de 11 de abril, sobre la evaluación en Educación Secundaria Obligatoria en
-los centros docentes de la Comunidad Autónoma de Aragón y la Orden ECD/518/2022, de 22 de abril, por la
+los centros docentes de la Comunidad Autónoma de Aragón y la [Orden ECD/518/2022](./OECD518_2022_evaluacion_promocion_titulacion_etapas_educativas_aragon.md), de 22 de abril, por la
 que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y
 la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional en los centros
 docentes de la Comunidad Autónoma de Aragón serán de aplicación en los cursos de segundo y cuarto de
@@ -2104,7 +2105,7 @@ Educación Secundaria Obligatoria, durante el año académico 2022-2023.
 2. En tanto en cuanto no se elabore el currículo específico para las personas adultas puedan obtener
 el título de Graduado o Graduada de Educación Secundaria Obligatoria y determinará las condiciones de
 aplicación de las evaluaciones finales, se mantendrán en vigor la Orden ECD/624/2018, de 11 de abril, y la
-Orden ECD/518/2022, de 22 de abril.
+[Orden ECD/518/2022](./OECD518_2022_evaluacion_promocion_titulacion_etapas_educativas_aragon.md), de 22 de abril.
 ## Disposición transitoria tercera. Revisión del Proyecto Curricular de Etapa y de las programaciones
 
 didácticas.
@@ -2128,7 +2129,7 @@ Autónoma de Aragón, sin perjuicio de lo establecido en las disposiciones trans
 2. Queda derogada la Orden ECD/624/2018, de 11 de abril, sobre la evaluación en Educación
 Secundaria Obligatoria en los centros docentes de la Comunidad Autónoma de Aragón, sin perjuicio de lo
 establecido en las disposiciones transitorias primera y segunda.
-3. Quedan derogados el artículo 2.2 y el capítulo III de la Orden ECD/518/2022, de 22 de abril, por la
+3. Quedan derogados el artículo 2.2 y el capítulo III de la [Orden ECD/518/2022](./OECD518_2022_evaluacion_promocion_titulacion_etapas_educativas_aragon.md), de 22 de abril, por la
 que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y
 la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional en los centros
 docentes de la Comunidad Autónoma de Aragón, en lo relativo a la Educación Secundaria Obligatoria, sin
@@ -2158,4 +2159,5 @@ FELIPE FACI LÁZARO
 - [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
 - [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
 - [**D73/2011**](../07_convivencia_bienestar_y_protocolos/D73_2011_carta_derechos_deberes_normas_convivencia.md)
+- [**OECD518/2022**](./OECD518_2022_evaluacion_promocion_titulacion_etapas_educativas_aragon.md)
 

@@ -14,7 +14,7 @@ fecha_disposicion: '2021-11-29'
 fecha_publicacion: '2021-12-07'
 boletin: BOC
 numero_boletin: '234'
-estado: Vigente
+estado: Derogada
 redaccion: original
 fuente_oficial: https://boc.cantabria.es/
 clasificacion:
@@ -29,6 +29,10 @@ tags:
 relaciones:
   fundamentado_en:
   - norma_id: norm-ctb-d24-2010
+  derogada_por:
+  - norma_id: norm-ctb-r3-11-2026
+    descripcion: Resolución de 3 de noviembre de 2026 (BOC núm. 216, Plan Anual de
+      Actuación 2026-2027)
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-ctb-d98-2005
@@ -99,7 +103,8 @@ La presente resolución producirá efectos a partir de su publicación en el Bol
 ## Relaciones Normativas y Fundamentos de Derecho
 
 ### Relaciones Directas
-- **Fundamentado en**: [**D24/2010**](../02_gestion_y_administracion_centros/D24_2010_reglamento_organico_centros_secundaria_bachillerato_fp.md)
+- **Fundamentado en**: [**D24/2010**](../03_ordenacion_curricular_y_ensenanzas/D24_2010_expedicion_titulos_academicos_profesionales_registro_titulos_cantabria.md)
+- **Derogada por**: [**R3_11_2026 Plan Inspección 2026-2027**](./R3_11_2026_plan_anual_actuacion_servicio_inspeccion_educacion_curso_2026_2027_cantabria.md)
 
 ### Fundamentos de Derecho
 - [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)

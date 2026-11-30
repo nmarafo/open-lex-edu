@@ -24,7 +24,7 @@ tags:
 - Aragón
 relaciones:
   derogada_por:
-  - norm-ara-d141-2026
+  - norma_id: norm-ara-d141-2026
 fundamentos_derecho:
 - norma_id: norm-es-l-31-1995
 - norma_id: norm-es-l-39-2015
@@ -34,7 +34,6 @@ fundamentos_derecho:
 - norma_id: norm-es-rd-659-2023
 - norma_id: norm-ara-d32-2018
 ---
-
 # Decreto 45/2024, de 20 de marzo, del Gobierno de Aragón, por el que se aprueba la estructura orgánica del Departamento de Educación, Ciencia y Universidades
 
 ## Preámbulo
@@ -1499,6 +1498,9 @@ Disposición final segunda Entrada en vigor Este Decreto entrará en vigor el d�
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
+### Relaciones Directas
+- **Derogada por**: [**D141/2026 Estructura Orgánica Departamento Educación Aragón**](./D141_2026_estructura_organica_departamento_educacion_ciencia_universidades.md)
+
 ### Fundamentos de Derecho
 - [**L31_1995 Prevencion de Riesgos Laborales (LPRL)**](../../../estatal/02_gestion_y_administracion_centros/L31_1995_prevencion_riesgos_laborales.md)
 - [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
@@ -1507,3 +1509,4 @@ Disposición final segunda Entrada en vigor Este Decreto entrará en vigor el d�
 - [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
 - [**RD659_2023 Ordenacion General de la Formacion Profesional**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD659_2023_desarrolla_ordenacion_sistema_formacion_profesional.md)
 - [**D32/2018**](../04_organizacion_escolar_y_funcionamiento/D32_2018_organizacion_funcionamiento_inspeccion_educacion_aragon.md)
+

@@ -26,8 +26,17 @@ tags:
 relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-1999-23750
+- norma_id: norm-es-2007-6115
+- norma_id: norm-es-lo-1-2004
+- norma_id: norm-es-lo-10-2022
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-es-lo-8-2021
+- norma_id: norm-bal-d31-2022
+- norma_id: norm-bal-d32-2022
+- norma_id: norm-bal-d33-2022
+- norma_id: norm-bal-l1-2022
 ---
-
 # Decreto 121/2010, de 10 de diciembre, por el que se establecen los derechos y los deberes de los alumnos y las normas de convivencia en los centros docentes no universitarios sostenidos con fondos públicos de las Illes Balears
 
 ## Preámbulo
@@ -465,7 +474,7 @@ grave de violencia, o cuando la salud y/o la seguridad de cualquier menor de eda
 encuentra en riesgo.
 
 COEDUCACIÓN
-En cuanto a la coeducación, la Ley 1/2022, de 8 de marzo, de educación de las Illes
+En cuanto a la coeducación, la [Ley 1/2022](../01_marco_normativo_general_y_organico/L1_2022_educacion_illes_balears.md), de 8 de marzo, de educación de las Illes
 Balears, dispone lo siguiente:
 
 Es más necesario que nunca que la educación adopte un enfoque con perspectiva de género
@@ -562,7 +571,7 @@ motivo, tengan más dificultad para acceder a la información.
 16
 La redacción de este PROTOCOLO se fundamenta en la normativa que se recoge a
 continuación:
-- El título I de la Ley Orgánica 1/2004, de 28 de diciembre, de medidas de protec-
+- El título I de la [Ley Orgánica 1/2004](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre, de medidas de protec-
 ción integral contra la violencia de género, recoge medidas de sensibilización,
 prevención, detección e intervención que se deben adoptar en diferentes ámbitos.
 El capítulo I del título mencionado se centra en el ámbito educativo. Así, por ejem-
@@ -577,14 +586,14 @@ sen la adopción de medidas educativas que fomenten la igualdad real y efectiva
 entre hombres y mujeres. El artículo 9 dispone que los servicios de inspección
 educativa deben velar por el cumplimiento de los principios y valores del sistema
 educativo destinados a fomentar la igualdad real entre mujeres y hombres.
-- El artículo 14.5 de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad
+- El artículo 14.5 de la [Ley Orgánica 3/2007](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md), de 22 de marzo, para la igualdad
 efectiva de mujeres y hombres, establece que los poderes públicos deben adop-
 tar las medidas necesarias para la erradicación de la violencia de género, la
 violencia familiar y todas las formas de acoso sexual y acoso por razón de sexo.
 El artículo 14.6 dispone que los poderes públicos podrán adoptar medidas de
 acción positiva para las mujeres de colectivos de especial vulnerabilidad, como
 las niñas.
-- La Ley Orgánica 10/2022, de 6 de septiembre, de garantía integral de la libertad
+- La [Ley Orgánica 10/2022](../../../estatal/07_convivencia_bienestar_y_protocolos/LO10_2022_garantia_integral_libertad_sexual.md), de 6 de septiembre, de garantía integral de la libertad
 sexual, también conocida como la ley del «solo sí se sí». El objeto de esta Ley es
 la garantía y protección integral del derecho a la libertad sexual y la erradicación
 de todas las violencias sexuales, a través de la adopción y la puesta en práctica
@@ -669,12 +678,12 @@ los ámbitos, esta Ley también establece la obligación de que los centros educ
 públicos adopten prácticas de coeducación, mediante la introducción de currículos y
 material de trabajo que se fundamente en la igualdad y que se aleje de los estereoti-
 pos y roles de género.
-- El capítulo IV del título III de la Ley Orgánica 8/2021, de 4 de junio, de protección inte-
+- El capítulo IV del título III de la [Ley Orgánica 8/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md), de 4 de junio, de protección inte-
 gral a la infancia y la adolescencia ante la violencia, desarrolla varias medidas de
 prevención y detección precoz de la violencia en los centros educativos que se consi-
 deran imprescindibles si se tiene en cuenta que se trata de un entorno a socialización
 central en la vida de los niños y los adolescentes. La regulación propuesta profundiza
-y completa el marco fijado en el artículo 124 de la Ley Orgánica 2/2006, de 3 de mayo,
+y completa el marco fijado en el artículo 124 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo,
 de educación, dado que, junto al plan de convivencia, establece la necesidad de
 protocolos de actuación ante indicios de acoso escolar, ciberacoso, acoso sexual,
 violencia de género, suicidio, autolesión y cualquier otra forma de violencia.
@@ -694,7 +703,7 @@ va de género en la planificación, el desarrollo y la evaluación de las medida
 adopten en relación con los niños, las niñas y los adolescentes, en todas las actuacio-
 nes y programas dirigidos a menores de edad, con especial atención a la desigualdad
 y/o discriminación por razones de sexo, orientación sexual e identidad de género.
-- El artículo 3.u) de la Ley 1/2022, de 8 de marzo, de educación de las Illes Balears,
+- El artículo 3.u) de la [Ley 1/2022](../01_marco_normativo_general_y_organico/L1_2022_educacion_illes_balears.md), de 8 de marzo, de educación de las Illes Balears,
 sobre los principios generales, pedagógicos y organizativos por los que se rige el
 sistema educativo de las Illes Balears, dispone que uno de estos principios es la coe-
 ducación, la igualdad real entre hombres y mujeres, el respecto a la diversidad sexual,
@@ -3155,8 +3164,8 @@ Nombre
 DNI
 Teléfono
 Dirección electrónica
-De conformidad con la Ley Orgánica 15/1999, de 13 de diciembre, de protección de
-datos de carácter personal y la ​Ley Orgánica 3/2018, de 5 de diciembre, de protección
+De conformidad con la [Ley Orgánica 15/1999](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md), de 13 de diciembre, de protección de
+datos de carácter personal y la ​[Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de protección
 de datos personales y garantía de los derechos digitales, los datos personales que se
 recojan en el marco del protocolo de prevención, detección y actuación ante violencias
 machistas se tratarán con el fin de proporcionar apoyo y acceso a programas para
@@ -4627,7 +4636,7 @@ Protocolo de violencias machistas en el ámbito educativo
 
 Marc normativo
 
-El título I de la Ley Orgánica 1/2004, de 28 de diciembre, de medidas de protección
+El título I de la [Ley Orgánica 1/2004](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre, de medidas de protección
 integral contra la violencia de género, recoge medidas de sensibilización,
 prevención, detección e intervención que se deben adoptar en diferentes ámbitos.
 El capítulo I del título mencionado se centra en el ámbito educativo. Así, por
@@ -4644,7 +4653,7 @@ inspección educativa deben velar por el cumplimiento de los principios y valore
 del sistema educativo destinados a fomentar la igualdad real entre mujeres y
 hombres.
 
-El artículo 14.5 de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva
+El artículo 14.5 de la [Ley Orgánica 3/2007](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md), de 22 de marzo, para la igualdad efectiva
 de mujeres y hombres, establece que los poderes públicos deben adoptar las
 medidas necesarias para la erradicación de la violencia de género, la violencia
 familiar y todas las formas de acoso sexual y acoso por razón de sexo. El artículo
@@ -4724,7 +4733,7 @@ obligación de que los centros educativos públicos adopten prácticas de
 coeducación, mediante la introducción de currículos y material de trabajo que se
 fundamente en la igualdad y que se aleje de los estereotipos y roles de género.
 
-El capítulo IV de ámbito educativo del título III de la Ley Orgánica 8/2021, de 4 de
+El capítulo IV de ámbito educativo del título III de la [Ley Orgánica 8/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md), de 4 de
 junio, de protección integral a la infancia y la adolescencia ante la violencia,
 desarrolla varias medidas de prevención y detección precoz de la violencia a los
 centros educativos que se consideran imprescindibles si se tiene en cuenta que se
@@ -4766,14 +4775,14 @@ dispone que los centros deben desarrollar iniciativas que eviten la discriminaci
 de los alumnos y que los planes de convivencia escolar deben garantizar la plena
 integración de todos los alumnos.
 
-El artículo 7.m) del Decreto 31/2022, de 1 de agosto, por el que se establece el
+El artículo 7.m) del [Decreto 31/2022](../03_ordenacion_curricular_y_ensenanzas/D31_2022_curriculo_educacion_primaria.md), de 1 de agosto, por el que se establece el
 currículum de la educación primaria en las Illes Balears, indica que uno de los
 objetivos de la educación primaria es desarrollar las capacidades afectivas de los
 alumnos en todos los ámbitos de la personalidad y en sus relaciones con los otros,
 así como una actitud contraria a la violencia, a los prejuicios de cualquier tipo y a
 los estereotipos sexistas.
 
-El artículo 7.a) del Decreto 32/2022, de 1 de agosto, por el que se establece el
+El artículo 7.a) del [Decreto 32/2022](../03_ordenacion_curricular_y_ensenanzas/D32_2022_curriculo_educacion_secundaria_obligatoria.md), de 1 de agosto, por el que se establece el
 currículum de la educación secundaria obligatoria en las Illes Balears, indica que la
 educación secundaria obligatoria debe contribuir a desarrollar en los alumnos las
 capacidades que les permitan, entre otros, asumir responsablemente sus deberes;
@@ -4783,7 +4792,7 @@ afianzando los derechos humanos y la memoria democrática como valores
 comunes de una sociedad plural, y prepararse para el ejercicio activo de la
 ciudadanía democrática.
 
-El artículo 7.c) del Decreto 33/2022, de 1 de agosto, por el que se establece el
+El artículo 7.c) del [Decreto 33/2022](../03_ordenacion_curricular_y_ensenanzas/D33_2022_curriculo_bachillerato.md), de 1 de agosto, por el que se establece el
 currículum del bachillerato en las Illes Balears, especifica que el bachillerato debe
 
 Protocolo de violencias machistas en el ámbito educativo
@@ -4829,5 +4838,22 @@ instituciones sólidas, respectivamente.
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- [**BOE-A-2007-6115**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- [**LO10_2022 Garantia Integral de la Libertad Sexual**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO10_2022_garantia_integral_libertad_sexual.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- [**D31_2022**](../03_ordenacion_curricular_y_ensenanzas/D31_2022_curriculo_educacion_primaria.md)
+- [**D32_2022**](../03_ordenacion_curricular_y_ensenanzas/D32_2022_curriculo_educacion_secundaria_obligatoria.md)
+- [**D33_2022**](../03_ordenacion_curricular_y_ensenanzas/D33_2022_curriculo_bachillerato.md)
+- [**L 1/2022**](../01_marco_normativo_general_y_organico/L1_2022_educacion_illes_balears.md)
 

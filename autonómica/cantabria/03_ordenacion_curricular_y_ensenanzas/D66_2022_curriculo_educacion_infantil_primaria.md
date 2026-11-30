@@ -31,12 +31,15 @@ fundamentos_derecho:
 - norma_id: norm-es-lo-8-1985
 - norma_id: norm-es-rd-157-2022
 - norma_id: norm-es-rd-95-2022
+- norma_id: norm-ctb-d78-2019
+- norma_id: norm-ctb-o30-2022
+- norma_id: norm-ctb-o31-2022
 ---
 # Decreto 66/2022, de 7 de julio, por el que se establece el currículo de la Educación Infantil y de la Educación Primaria en la Comunidad Autónoma de Cantabria
 
-Véase la Orden EDU/30/2022, de 13 de julio, por la que se dictan instrucciones para la implantación de la Educación Infantil en la Comunidad Autónoma de Cantabria («B.O.C.» 19 julio). LE0000734104_20220720
+Véase la [Orden EDU/30/2022](./O30_2022_instrucciones_implantacion_educacion_infantil_cantabria.md), de 13 de julio, por la que se dictan instrucciones para la implantación de la Educación Infantil en la Comunidad Autónoma de Cantabria («B.O.C.» 19 julio). LE0000734104_20220720
 
-Véase la Orden EDU/31/2022, de 13 de julio, por la que se dictan instrucciones para la implantación de la Educación Primaria en la Comunidad Autónoma de Cantabria («B.O.C.» 19 julio). LE0000734105_20220720
+Véase la [Orden EDU/31/2022](./O31_2022_instrucciones_implantacion_educacion_primaria_cantabria.md), de 13 de julio, por la que se dictan instrucciones para la implantación de la Educación Primaria en la Comunidad Autónoma de Cantabria («B.O.C.» 19 julio). LE0000734105_20220720
 
 La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE), en la redacción dada por la Ley Orgánica 3/2020, de 29 de diciembre , por la que se modifica la [ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación , define, en su artículo 6.1, el currículo, como el conjunto de objetivos, competencias, contenidos, métodos pedagógicos y criterios de evaluación de cada una de las enseñanzas reguladas en la presente ley.
 
@@ -328,7 +331,7 @@ La Consejería competente en materia de Educación establecerá procedimientos q
 
 El modelo de atención a la diversidad en Cantabria se establece en el
 
-Decreto 78/2019, de 24 de mayo
+[Decreto 78/2019](../06_atencion_diversidad_y_orientacion/D78_2019_ordenacion_atencion_diversidad_centros_docentes_cantabria.md), de 24 de mayo
 
 , de ordenación de la atención a la diversidad en los centros públicos y privados concertados que imparten enseñanzas no universitarias en la Comunidad Autónoma de Cantabria, sin perjuicio de lo dispuesto en la
 
@@ -1117,4 +1120,7 @@ ANEXO II-B Situaciones de aprendizaje en la etapa de Educación Primaria El desa
 - [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
 - [**RD157_2022 Ensenanzas Minimas de Educacion Primaria**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
 - [**RD95_2022 Ensenanzas Minimas de Educacion Infantil**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md)
+- [**D78/2019**](../06_atencion_diversidad_y_orientacion/D78_2019_ordenacion_atencion_diversidad_centros_docentes_cantabria.md)
+- [**O30/2022**](./O30_2022_instrucciones_implantacion_educacion_infantil_cantabria.md)
+- [**O31/2022**](./O31_2022_instrucciones_implantacion_educacion_primaria_cantabria.md)
 

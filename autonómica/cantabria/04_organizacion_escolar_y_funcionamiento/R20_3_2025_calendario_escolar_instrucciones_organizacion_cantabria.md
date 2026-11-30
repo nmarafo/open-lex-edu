@@ -30,13 +30,12 @@ relaciones:
   fundamentado_en:
   - norma_id: norm-ctb-d24-2010
   derogada_por:
-  - norm-ctb-o10-2026
+  - norma_id: norm-ctb-o10-2026
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-ctb-d24-2010
 - norma_id: norm-ctb-d25-2010
 ---
-
 # Resolución de 20 de marzo de 2025, de la Dirección General de Centros e Infraestructuras Educativas, por la que se aprueban las instrucciones y el calendario escolar de organización y funcionamiento para centros docentes no universitarios de Cantabria
 
 ## Preámbulo
@@ -47,7 +46,7 @@ La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico
 
 En Cantabria, el modelo organizativo de calendario escolar bimestral alterna períodos lectivos con semanas de descanso docente a lo largo del curso escolar, con el fin de armonizar los ritmos biológicos de aprendizaje del alumnado y permitir una planificación pedagógica equilibrada en los centros.
 
-El [Decreto 24/2010](../02_gestion_y_administracion_centros/D24_2010_reglamento_organico_centros_secundaria_bachillerato_fp.md), de 31 de marzo, por el que se aprueba el Reglamento Orgánico de los centros docentes públicos de Cantabria que imparten Educación Secundaria Obligatoria, Bachillerato y Formación Profesional, y el [Decreto 25/2010](../02_gestion_y_administracion_centros/D25_2010_reglamento_organico_centros_infantil_primaria.md), de 31 de marzo, regulan la estructura y funcionamiento de los centros escolares.
+El [Decreto 24/2010](../03_ordenacion_curricular_y_ensenanzas/D24_2010_expedicion_titulos_academicos_profesionales_registro_titulos_cantabria.md), de 31 de marzo, por el que se aprueba el Reglamento Orgánico de los centros docentes públicos de Cantabria que imparten Educación Secundaria Obligatoria, Bachillerato y Formación Profesional, y el [Decreto 25/2010](../02_gestion_y_administracion_centros/D25_2010_reglamento_organico_centros_infantil_primaria.md), de 31 de marzo, regulan la estructura y funcionamiento de los centros escolares.
 
 Por todo ello, previa consulta al Consejo Escolar de Cantabria y a la Mesa Sectorial de Personal Docente, se resuelve:
 
@@ -104,9 +103,11 @@ La presente resolución entrará en vigor el día siguiente al de su publicació
 ## Relaciones Normativas y Fundamentos de Derecho
 
 ### Relaciones Directas
-- **Fundamentado en**: [**D24/2010**](../02_gestion_y_administracion_centros/D24_2010_reglamento_organico_centros_secundaria_bachillerato_fp.md)
+- **Fundamentado en**: [**D24/2010**](../03_ordenacion_curricular_y_ensenanzas/D24_2010_expedicion_titulos_academicos_profesionales_registro_titulos_cantabria.md)
+- **Derogada por**: [**O EDU/10/2026 Calendario Escolar Cantabria 2026-2027**](./O10_2026_calendario_escolar_curso_2026_2027_cantabria.md)
 
 ### Fundamentos de Derecho
 - [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
-- [**D24/2010**](../02_gestion_y_administracion_centros/D24_2010_reglamento_organico_centros_secundaria_bachillerato_fp.md)
+- [**D24/2010**](../03_ordenacion_curricular_y_ensenanzas/D24_2010_expedicion_titulos_academicos_profesionales_registro_titulos_cantabria.md)
 - [**D25/2010**](../02_gestion_y_administracion_centros/D25_2010_reglamento_organico_centros_infantil_primaria.md)
+

@@ -28,8 +28,9 @@ relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-ctb-d73-2022
+- norma_id: norm-es-rd-217-2022
+- norma_id: norm-ctb-d78-2019
 ---
-
 # Orden EDU/41/2022, de 8 de agosto, por la que se regulan los programas de diversificación curricular en los centros que imparten Educación Secundaria Obligatoria en la Comunidad Autónoma de Cantabria
 
 ## Preámbulo
@@ -41,7 +42,7 @@ CVE-2022-6240
 Orden EDU/41/2022 de 8 de agosto por la que se regulan los progra­
 mas de diversificación curricular en los centros que imparten Educa­
 ción Secundaria Obligatoria en la Comunidad Autónoma de Cantabria.
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación contempla, en su artículo 27, los
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación contempla, en su artículo 27, los
 programas de diversificación curricular desde tercer curso de la Educación Secundaria Obli­
 gatoria para el alumnado que lo requiera tras la oportuna valoración, pudiendo este alcanzar
 los objetivos de la etapa y las competencias correspondientes con una metodología específica
@@ -49,10 +50,10 @@ basada en una organización curricular por ámbitos de conocimiento. De igual mo
 posibilidad de incorporarse a los programas de diversificación curricular al alumnado que una
 vez cursado el segundo curso de la etapa no esté en condiciones de promocionar a tercero,
 tras la oportuna evaluación.
-El Real Decreto 217/2022, de 29 de marzo, por el que se establece la ordenación y las en­
+El [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo, por el que se establece la ordenación y las en­
 señanzas mínimas de la Educación Secundaria Obligatoria, define, en su artículo 24, el marco
 general para el desarrollo de los programas de diversificación curricular, recogiendo dichos
-aspectos el artículo 17 del Decreto 73/2022, de 27 de julio, por el que se establece el currí­
+aspectos el artículo 17 del [Decreto 73/2022](./D73_2022_curriculo_educacion_secundaria_obligatoria_bachillerato.md), de 27 de julio, por el que se establece el currí­
 culo de la Educación Secundaria Obligatoria y del Bachillerato en la Comunidad Autónoma de
 Cantabria.
 Los programas de diversificación curricular se constituyen como una medida de atención a
@@ -101,7 +102,7 @@ para su evolución académica. Asimismo, el alumnado que finalice tercero y se e
 misma situación podrá ser propuesto para incorporarse al primer año del programa.
 2. Excepcionalmente, podrá ser propuesto para su incorporación el alumnado que al finali­
 zar cuarto curso no esté en condiciones de obtener el título de Graduado en Educación Secun­
-daria Obligatoria, según lo dispuesto en el artículo 17.6 del Decreto 73/2022, de 27 de julio,
+daria Obligatoria, según lo dispuesto en el artículo 17.6 del [Decreto 73/2022](./D73_2022_curriculo_educacion_secundaria_obligatoria_bachillerato.md), de 27 de julio,
 por el que se establece el currículo de la Educación Secundaria Obligatoria y del Bachillerato
 en la Comunidad Autónoma de Cantabria.
 3. El alumnado que se incorpore a un programa de diversificación curricular deberá presentar
@@ -124,11 +125,11 @@ dos años. No obstante, la duración será de un año en el supuesto de alumnado
 programa desde cuarto curso de la etapa y no esté en condiciones de obtener el título de Gra­
 duado en Educación Secundaria Obligatoria, si el equipo docente considera que esta medida le
 permitirá obtener dicho título sin exceder los límites de permanencia previstos en los artículos
-13.7 y 9.2 del Decreto 73/2022, de 27 de julio.
+13.7 y 9.2 del [Decreto 73/2022](./D73_2022_curriculo_educacion_secundaria_obligatoria_bachillerato.md), de 27 de julio.
 2. El alumno o alumna que al finalizar un programa de diversificación curricular no esté
 en condiciones de obtener el título de Graduado en Educación Secundaria Obligatoria podrá
 permanecer un año más en el programa para lo cual, podrá ampliarse, en su caso, el límite
-de edad establecido en el artículo 9.2 del Decreto 73/2022, de 27 de julio, por el que se es­
+de edad establecido en el artículo 9.2 del [Decreto 73/2022](./D73_2022_curriculo_educacion_secundaria_obligatoria_bachillerato.md), de 27 de julio, por el que se es­
 tablece el currículo de la Educación Secundaria Obligatoria y del Bachillerato en la Comunidad
 Autónoma de Cantabria, siempre que el equipo docente considere que esta medida favorece
 la adquisición de las competencias clave establecidas para la etapa y cuando esto no suponga
@@ -195,7 +196,7 @@ nen el programa será el establecido en el anexo I de esta orden.
 ganizar programas de diversificación curricular.
 2. El departamento de orientación realizará la propuesta del programa de diversificación
 curricular que deberá aprobarse por el claustro y formará parte del Plan de Atención a la Di­
-versidad del centro, conforme a lo dispuesto en el artículo 46 del Decreto 78/2019, de 24 de
+versidad del centro, conforme a lo dispuesto en el artículo 46 del [Decreto 78/2019](../06_atencion_diversidad_y_orientacion/D78_2019_ordenacion_atencion_diversidad_centros_docentes_cantabria.md), de 24 de
 mayo, de ordenación de la atención a la diversidad en los centros públicos y privados concer­
 tados que imparten enseñanzas no universitarias en la Comunidad Autónoma de Cantabria.
 3. Cada programa de diversificación curricular deberá especificar la metodología, conteni­
@@ -483,7 +484,7 @@ Profesionales que han participado en la evaluación psicopedagógica
 Nombre y Apellidos
 Especialidad
 
-NOTA. Según la disposición vigésimo tercera, punto 3 de la Ley Orgánica 2/2006, de 3 de mayo, de
+NOTA. Según la disposición vigésimo tercera, punto 3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de
 Educación el profesorado y el resto del personal que, en el ejercicio de sus funciones, acceda a datos
 personales y familiares o que afecten al honor e intimidad de los menores o sus familias quedará
 sujeto al deber de sigilo.
@@ -618,5 +619,15 @@ identificarlos en una categoría diagnóstica permanente.
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D73_2022**](./D73_2022_curriculo_educacion_secundaria_obligatoria_bachillerato.md)
+- [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
+- [**D78/2019**](../06_atencion_diversidad_y_orientacion/D78_2019_ordenacion_atencion_diversidad_centros_docentes_cantabria.md)
 

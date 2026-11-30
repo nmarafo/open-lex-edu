@@ -28,8 +28,8 @@ relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-ara-d188-2017
+- norma_id: norm-ara-d73-2011
 ---
-
 # Orden ECD/1004/2018, de 7 de junio, por la que se regula la Red Integrada de Orientación Educativa en los centros docentes no universitarios sostenidos con fondos públicos de la Comunidad Autónoma de Aragón
 
 ## Preámbulo
@@ -42,7 +42,7 @@ Núm. 116
 ORDEN ECD/1004/2018, de 7 de junio, por la que se regula la Red Integrada de Orienta­
 ción Educativa en los centros docentes no universitarios sostenidos con fondos públi­
 cos de la Comunidad Autónoma de Aragón.
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación, en su redacción vigente, establece
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en su redacción vigente, establece
 en su Título Preliminar los principios en los que se inspira el sistema educativo español. Entre
 otros, reconoce la calidad de la educación para todo el alumnado, independientemente de sus
 condiciones y circunstancias y la equidad, que garantice la igualdad de oportunidades para el
@@ -65,7 +65,7 @@ De la misma forma, el artículo 157 de dicha ley determina que corresponde a las
 traciones educativas proveer los recursos necesarios para garantizar la existencia de servi­
 cios o profesionales especializados en la orientación educativa, psicopedagógica y profe­
 sional.
-El Decreto 73/2011, de 22 de marzo, del Gobierno de Aragón, por el que se establece la
+El [Decreto 73/2011](../07_convivencia_bienestar_y_protocolos/D73_2011_carta_derechos_deberes_normas_convivencia.md), de 22 de marzo, del Gobierno de Aragón, por el que se establece la
 Carta de derechos y deberes de los miembros de la comunidad educativa y las bases de las
 normas de convivencia en los centros educativos no universitarios de la Comunidad Autó­
 noma de Aragón reconoce en el artículo 8 que todos los alumnos tienen derecho a recibir
@@ -75,7 +75,7 @@ cuidará la orientación escolar y profesional de los alumnos con discapacidad, 
 sociales o culturales. Dispone igualmente que la orientación educativa y profesional excluirá
 toda diferenciación por razón de sexo o cualquier otra condición o circunstancia personal,
 económica o social.
-El Decreto 188/2017, de 28 de noviembre, del Gobierno de Aragón, por el que se regula la
+El [Decreto 188/2017](./D188_2017_respuesta_educativa_inclusiva_convivencia.md), de 28 de noviembre, del Gobierno de Aragón, por el que se regula la
 respuesta educativa inclusiva y la convivencia en las comunidades educativas de la comu­
 nidad autónoma de Aragón, contempla en su artículo 3, la orientación educativa y la tutoría en
 los distintos niveles educativos, como uno de los principios generales de actuación.
@@ -114,7 +114,7 @@ red y cuyo objetivo común consistirá en la evaluación, el asesoramiento y la 
 pecializada dirigida a toda la comunidad educativa, así como la colaboración en los planes y
 programas que se diseñen para potenciar la mejora educativa y el desarrollo integral de todo
 el alumnado, como prevé dicho decreto.
-La Disposición final primera del citado Decreto 188/2017, de 28 de noviembre, faculta al
+La Disposición final primera del citado [Decreto 188/2017](./D188_2017_respuesta_educativa_inclusiva_convivencia.md), de 28 de noviembre, faculta al
 titular del Departamento competente en materia de educación no universitaria para dictar
 cuantas disposiciones sean precisas para el desarrollo y ejecución de lo previsto en el men­
 cionado decreto.
@@ -1633,7 +1633,7 @@ en ambas etapas.
 
 En relación con la protección de datos personales del alumnado relacionados con los as­
 pectos regulados en la presente orden, se aplicará lo dispuesto en la Disposición adicional
-vigesimotercera de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, modificada por la
+vigesimotercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por la
 Ley 8/2013, de 9 de diciembre, para la mejora de la calidad educativa, en su redacción vi­
 gente.
 
@@ -1689,5 +1689,14 @@ MARÍA TERESA PÉREZ ESTEBAN
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D188/2017**](./D188_2017_respuesta_educativa_inclusiva_convivencia.md)
+- [**D73/2011**](../07_convivencia_bienestar_y_protocolos/D73_2011_carta_derechos_deberes_normas_convivencia.md)
 

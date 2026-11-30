@@ -37,7 +37,6 @@ fundamentos_derecho:
 - norma_id: norm-es-lo-3-2018
 - norma_id: norm-es-lo-8-2021
 - norma_id: norm-ctb-d53-2009
-- norma_id: norm-ctb-o-61-2022
 ---
 # Resolución de 1 de septiembre de 2025, de la Dirección General de Calidad y Equidad Educativa, por la que se dictan instrucciones sobre la figura del coordinador o coordinadora de bienestar y protección del alumnado en centros educativos no universitarios de Cantabria
 
@@ -47,7 +46,7 @@ La [Ley Orgánica 8/2021](../../../estatal/07_convivencia_bienestar_y_protocolos
 
 En el marco de la organización escolar, el artículo 35 de dicha ley orgánica mandata la designación obligatoria en todos los centros escolares de la figura del Coordinador o Coordinadora de Bienestar y Protección del alumnado.
 
-En la Comunidad Autónoma de Cantabria, el [Decreto 53/2009](./D53_2009_convivencia_escolar_derechos_deberes.md), de 25 de junio, que regula la convivencia escolar y los derechos y deberes de la comunidad educativa, y la [Orden EDU/61/2022](./O61_2022_convivencia_escolar_protocolos_bienestar_infantil.md), establecen el compromiso del sistema educativo cántabro con la cultura de paz, la prevención de la violencia y la mediación escolar.
+En la Comunidad Autónoma de Cantabria, el [Decreto 53/2009](./D53_2009_convivencia_escolar_derechos_deberes.md), de 25 de junio, que regula la convivencia escolar y los derechos y deberes de la comunidad educativa, y la Orden EDU/61/2022, establecen el compromiso del sistema educativo cántabro con la cultura de paz, la prevención de la violencia y la mediación escolar.
 
 Con el fin de unificar los criterios de designación, ámbito funcional, dotación horaria y vías de intervención de esta figura en los colegios e institutos cántabros, se dictan las presentes instrucciones.
 
@@ -105,5 +104,4 @@ Las presentes instrucciones surtirán efectos a partir del inicio del curso esco
 - [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
 - [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
 - [**D53/2009**](./D53_2009_convivencia_escolar_derechos_deberes.md)
-- [**O61_2022 Convivencia Escolar Bienestar Infantil**](./O61_2022_convivencia_escolar_protocolos_bienestar_infantil.md)
 

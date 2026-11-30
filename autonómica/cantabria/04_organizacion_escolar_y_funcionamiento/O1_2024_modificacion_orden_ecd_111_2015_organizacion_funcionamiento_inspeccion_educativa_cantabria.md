@@ -28,7 +28,6 @@ fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-ctb-l6-2008
 ---
-
 # Orden EDU/1/2024, de 4 de enero, que modifica la Orden ECD/111/2015, de 30 de septiembre, por la que se regula la organización y funcionamiento de la inspección educativa de la Comunidad Autónoma de Cantabria
 
 ## Preámbulo
@@ -84,12 +83,12 @@ Desarrollo normativo
 
 Entrada en vigor
 La
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , establece en su artículo 154 que las administraciones educativas regularán la estructura y el funcionamiento de los órganos que establezcan para el desempeño de la inspección educativa en sus respectivos ámbitos territoriales. Asimismo, el artículo 153 bis regula los principios a los que debe ajustarse la actuación de la inspección educativa, entre los que figura la transparencia en cuanto a los fines de sus actuaciones, los instrumentos y las técnicas utilizados.
 La
 Ley de Cantabria 6/2008, de 26 de diciembre
 , de Educación de Cantabria, por otra parte, en su Título IX, completa las funciones de la inspección educativa establecidas por la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 y en su artículo 154 atribuye a la Consejería de Educación la competencia para regular la estructura, organización y funcionamiento del órgano que se establezca para el desempeño de la inspección educativa, su organización territorial, así como el funcionamiento de equipos de inspectores e inspectoras encargados de coordinar las actuaciones de la inspección educativa en determinadas áreas específicas de trabajo.
 Por su parte, el artículo 155 establece que la Consejería de Educación organizará el conjunto de actuaciones de la inspección educativa en torno a planes de actuación, que se desarrollarán durante el periodo de tiempo que determine dicha Consejería.
 Adicionalmente, el
@@ -227,5 +226,13 @@ La presente Orden entrará en vigor el día siguiente al de su publicación en e
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L6/2008**](../01_marco_normativo_general_y_organico/L6_2008_educacion_cantabria.md)
 

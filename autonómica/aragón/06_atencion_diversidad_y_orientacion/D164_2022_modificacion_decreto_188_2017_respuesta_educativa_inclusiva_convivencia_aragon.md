@@ -26,12 +26,17 @@ tags:
 - Aragón
 relaciones:
   modifica:
-  - norm-ara-d188-2017
+  - norma_id: norm-ara-d188-2017
+  modificada_por:
+  - norma_id: norm-ara-r23-10-2026-tsja308
+    descripcion: Sentencia TSJA 308/2026 declara nulos arts. 14.3 (último inciso),
+      20.2, 21.1 ter, 22, 24, 25, 26.1 y 26 bis del Decreto 188/2017 modificados por
+      este decreto
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-ara-d188-2017
+- norma_id: norm-es-l-39-2015
 ---
-
 # Decreto 164/2022, de 16 de noviembre, del Gobierno de Aragón, por el que se modifica el Decreto 188/2017, de 28 de noviembre, del Gobierno de Aragón, por el que se regula la respuesta educativa inclusiva y la convivencia en las comunidades educativas de la Comunidad Autónoma de Aragón
 
 ## Preámbulo
@@ -44,7 +49,7 @@ Núm. 228
 I. Disposiciones Generales
 DEPARTAMENTO DE EDUCACIÓN, CULTURA Y DEPORTE
 DECRETO 164/2022, de 16 de noviembre, del Gobierno de Aragón, por el que se modi­
-fica el Decreto 188/2017, de 28 de noviembre, del Gobierno de Aragón, por el que se
+fica el [Decreto 188/2017](./D188_2017_respuesta_educativa_inclusiva_convivencia.md), de 28 de noviembre, del Gobierno de Aragón, por el que se
 regula la respuesta educativa inclusiva y la convivencia en las comunidades educati­
 vas de la Comunidad Autónoma de Aragón.
 El Estatuto de Autonomía de Aragón establece en su artículo 21 que los poderes públicos
@@ -55,7 +60,7 @@ cipios constitucionales y estatutarios y a las singularidades de Aragón. Asimis
 ñanza en toda su extensión, niveles y grados, modalidades y especialidades, que, en todo
 caso incluye la ordenación del sector de la enseñanza y de la actividad docente y educativa,
 su programación, inspección, evaluación y la promoción y apoyo al estudio.
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación, establece en su título preliminar los
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece en su título preliminar los
 principios en los que se inspira el sistema educativo, entre los que se encuentran la calidad
 de la educación para todo el alumnado; la equidad que garantice la igualdad de derechos y
 de oportunidades, la no discriminación y la inclusión educativa; la flexibilidad para adecuar la
@@ -66,7 +71,7 @@ zación, gobierno y funcionamiento de los centros docentes. Y dedica el título 
 en la educación, estableciendo el alumnado con necesidad específica de apoyo educativo, la
 compensación de las desigualdades en educación y la escolarización en centros públicos y
 privados concertados, entre otros aspectos.
-El Decreto 188/2017, de 28 de noviembre, del Gobierno de Aragón, por el que se regula la
+El [Decreto 188/2017](./D188_2017_respuesta_educativa_inclusiva_convivencia.md), de 28 de noviembre, del Gobierno de Aragón, por el que se regula la
 respuesta educativa inclusiva y la convivencia en las comunidades educativas de la Comu­
 nidad Autónoma de Aragón establece en su título IV la regulación del alumnado con nece­
 sidad específica de apoyo educativo, especificando en el artículo 20 lo que se entiende por
@@ -75,10 +80,10 @@ determinación de necesidad específica de apoyo educativo permitirá la posibil
 ción de actuaciones generales y/o específicas de intervención educativa como respuesta a la
 misma, independientemente de su origen.
 Una de las novedades introducidas por la Ley Orgánica 3/2020, de 29 de diciembre, por la
-que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación, es la referida al título
+que se modifica la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, es la referida al título
 II, estableciendo una nueva clasificación de las necesidades específicas de apoyo educativo,
 que se recogen en el modificado artículo 71.2, manteniendo el mismo algunas de las catego­
-rías existentes en la Ley Orgánica 2/2006, de 3 de mayo, eliminando otras e introduciendo,
+rías existentes en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, eliminando otras e introduciendo,
 asimismo, nuevas tipologías de alumnos y alumnas que requieran una atención educativa
 diferente a la ordinaria.
 Con el fin de mejorar la atención educativa y lograr el máximo desarrollo posible de las
@@ -88,10 +93,10 @@ guaje y la comunicación, por trastornos de atención o de aprendizaje, por desc
 grave de la lengua de aprendizaje, por encontrarse en situación de vulnerabilidad socioedu­
 cativa, por sus altas capacidades intelectuales, por haberse incorporado tarde al sistema
 educativo o por condiciones personales o de historia escolar, se ha considerado la necesidad
-de llevar a cabo la modificación del Decreto 188/2017, de 28 de noviembre.
+de llevar a cabo la modificación del [Decreto 188/2017](./D188_2017_respuesta_educativa_inclusiva_convivencia.md), de 28 de noviembre.
 La tramitación del presente Decreto se ha realizado conforme a los principios de nece­
 sidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia recogidos en
-el artículo 129 de la Ley 39/2015, de 1 de diciembre, del Procedimiento Administrativo Común
+el artículo 129 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de diciembre, del Procedimiento Administrativo Común
 de las Administraciones Públicas; de la Ley 2/2009, de 11 de mayo, del Presidente y del Go­
 bierno de Aragón; y del Decreto 108/2020, de 11 de noviembre, del Gobierno de Aragón, por
 el que se establece la estructura orgánica del Departamento de Educación, Cultura y Deporte,
@@ -128,7 +133,7 @@ DISPONGO:
 
 Aragón, por el que se regula la respuesta educativa inclusiva y la convivencia en las comuni­
 dades educativas de la Comunidad Autónoma de Aragón.
-Se modifica el Decreto 188/2017, de 28 de noviembre, del Gobierno de Aragón, por el que
+Se modifica el [Decreto 188/2017](./D188_2017_respuesta_educativa_inclusiva_convivencia.md), de 28 de noviembre, del Gobierno de Aragón, por el que
 se regula la respuesta educativa inclusiva y la convivencia en las comunidades educativas de
 la Comunidad Autónoma de Aragón en los términos que se establecen a continuación:
 Uno. Los apartados 1 y 3 del artículo 14 quedan redactados de la siguiente manera:
@@ -159,7 +164,7 @@ significativos en alguno de los aspectos curriculares y organizativos que consti
 rentes enseñanzas del sistema educativo.”
 Tres. Los apartados 1 y 2 del artículo 20 quedan redactados del siguiente modo:
 “Artículo 20. Necesidad específica de apoyo educativo.
-1. De acuerdo con el artículo 71.2 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación,
+1. De acuerdo con el artículo 71.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación,
 se entiende por alumnado con necesidad específica de apoyo educativo aquel que requiera
 una atención educativa diferente a la ordinaria, por presentar necesidades educativas espe­
 ciales, por retraso madurativo, por trastornos del desarrollo del lenguaje y la comunicación,
@@ -185,7 +190,7 @@ específica de apoyo educativo no requerirá la aplicación de actuaciones espec
 Cuatro. Se modifica la redacción de artículo 21 en los siguientes términos:
 “Artículo 21. Alumnado con necesidad específica de apoyo educativo por presentar nece­
 sidades educativas especiales.
-De acuerdo con el artículo 73.1 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación,
+De acuerdo con el artículo 73.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación,
 se entiende por alumnado con necesidad específica de apoyo educativo que presenta nece­
 sidades educativas especiales, aquel que afronta barreras que limitan su acceso, presencia,
 participación o aprendizaje, derivadas de discapacidad o de trastornos graves de conducta,
@@ -332,5 +337,18 @@ FELIPE FACI LÁZARO
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Modifica**: [**D188/2017**](./D188_2017_respuesta_educativa_inclusiva_convivencia.md)
+- **Modificada por**: [**R23_10_2026 Sentencia TSJA 308/2026**](./R23_10_2026_sentencia_tsja_308_2026_nulidad_parcial_decreto_188_2017_neae_aragon.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D188/2017**](./D188_2017_respuesta_educativa_inclusiva_convivencia.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 

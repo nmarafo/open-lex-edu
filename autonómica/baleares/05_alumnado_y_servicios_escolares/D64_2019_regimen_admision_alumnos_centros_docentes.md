@@ -32,6 +32,7 @@ fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-8-1985
 - norma_id: norm-es-rd-2377-1985
+- norma_id: norm-bal-d39-2011
 ---
 # Decreto 64/2019, de 2 de agosto, por el que se establece el régimen de admisión de alumnos en los centros docentes sostenidos total o parcialmente con fondos públicos de la Comunidad Autónoma de las Illes Balears
 
@@ -203,7 +204,7 @@ En la escolarización del alumnado NESE, así como para aquel que la Consejería
 
 El
 
-artículo 19 del Decreto 39/2011, de 29 de abril
+artículo 19 del [Decreto 39/2011](../06_atencion_diversidad_y_orientacion/D39_2011_atencion_diversidad_orientacion_educativa_balears.md), de 29 de abril
 
 , por el que se regula la atención a la diversidad y la orientación educativa en los centros educativos no universitarios sostenidos con fondo públicos, y el
 
@@ -716,4 +717,5 @@ ANEXO  I Baremo de puntuación CRITERIOS PRIORITARIOS I. Existencia de hermanos 
 - [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
 - [**RD2377_1985 Reglamento de Conciertos Educativos**](../../../estatal/02_gestion_y_administracion_centros/RD2377_1985_aprueba_reglamento_normas_basicas_conciertos_educativos.md)
+- [**D39/2011**](../06_atencion_diversidad_y_orientacion/D39_2011_atencion_diversidad_orientacion_educativa_balears.md)
 

@@ -31,6 +31,7 @@ fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-rd-443-2001
 - norma_id: norm-bal-l1-2022
+- norma_id: norm-bal-d121-2010
 ---
 # Decreto 30/2023, de 22 de mayo, por el cual se regula el transporte escolar en los centros educativos públicos de las Illes Balears
 
@@ -302,7 +303,7 @@ Para racionalizar el servicio, en los centros donde se imparten distintas enseñ
 
 Los centros educativos que disponen de servicio de transporte escolar aplicarán las medidas correctoras pertinentes contempladas en el
 
-Decreto 121/2010, de 10 de diciembre
+[Decreto 121/2010](../07_convivencia_bienestar_y_protocolos/D121_2010_derechos_deberes_alumnos_normas_convivencia_balears.md), de 10 de diciembre
 
 , por el cual se establecen los derechos y deberes de los alumnos y las normas de convivencia en los centros docentes no universitarios sostenidos en fondos públicos de las Islas Baleares.
 
@@ -409,4 +410,5 @@ Disposición final segunda Entrada en vigor Este Decreto entra en vigor el día 
 - [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - [**RD443_2001 Condiciones de Seguridad en el Transporte Escolar**](../../../estatal/05_alumnado_y_servicios_escolares/RD443_2001_condiciones_seguridad_transporte_escolar_menores.md)
 - [**L 1/2022**](../01_marco_normativo_general_y_organico/L1_2022_educacion_illes_balears.md)
+- [**D121/2010**](../07_convivencia_bienestar_y_protocolos/D121_2010_derechos_deberes_alumnos_normas_convivencia_balears.md)
 

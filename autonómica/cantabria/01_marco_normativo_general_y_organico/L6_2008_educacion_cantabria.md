@@ -24,8 +24,13 @@ tags:
 relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-1999-23750
+- norma_id: norm-es-2002-12018
+- norma_id: norm-es-2005-21534
+- norma_id: norm-es-lo-1-2004
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-es-rd-276-2007
 ---
-
 # Ley de Cantabria 6/2008, de 26 de diciembre, de Educación de Cantabria
 
 ## Preámbulo
@@ -656,7 +661,7 @@ La
 Constitución española
 , en su artículo 27, proclama el derecho a la educación de todas las personas, así como la naturaleza y principios en los que se apoya este derecho.
 La
-Ley Orgánica 8/1985, de 3 de julio, reguladora del derecho a la educación
+[Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del derecho a la educación
 , desarrolla los principios y declaraciones que, en materia de educación, establece el citado
 
 ### artículo 27 de la Constitución española
@@ -677,12 +682,12 @@ La Comunidad Autónoma de Cantabria, en uso de sus competencias, ha aprobado la
 Ley de Cantabria 3/1999, de 24 de marzo, de Consejos Escolares de Cantabria
 , con el fin de organizar y potenciar la participación de la sociedad cántabra en la programación general de la enseñanza no universitaria, democratizando la gestión educativa y sometiéndola al necesario control social. El complejo contexto global en el que se desarrolla la sociedad contemporánea condiciona las acciones e intervenciones que deben ponerse en marcha en el ámbito educativo. Los cambios sustanciales y acelerados que se producen, de manera especial desde el último cuarto del siglo pasado, requieren, a su vez, cambios importantes en la formación de los ciudadanos. Esta formación debe contribuir a formar personas capaces de comprender el mundo e intervenir en él de forma crítica, autónoma, participativa y responsable, y, además, debe favorecer la cohesión social y la superación de las desigualdades. En este sentido, hacer efectivo el derecho a la educación en el presente siglo implica promover nuevos objetivos educativos y disponer de los medios necesarios para alcanzarlos.
 Teniendo en cuenta lo anteriormente expuesto, la
-Ley Orgánica 2/2006, de 3 de mayo, de educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 , establece un nuevo marco de legislación educativa que sienta las bases para hacer frente a los importantes desafíos que la educación tiene ante sí, con el fin de formar ciudadanos que adquieran y desarrollen las capacidades, conocimientos, competencias, habilidades, estrategias y valores necesarios para desenvolverse adecuadamente en una sociedad globalizada y en constante cambio.
 En este contexto, se hace necesaria una adecuación y actualización de las políticas educativas de Cantabria y, consecuentemente, la elaboración de una Ley de Educación para esta Comunidad Autónoma que, teniendo en cuenta los nuevos retos que plantea la sociedad del conocimiento, posibilite la planificación y el desarrollo de un sistema educativo acorde con la realidad social y cultural de esta Comunidad Autónoma y con el modelo educativo propuesto por la Consejería de Educación.
 En el marco de dicho modelo educativo, durante los últimos años se ha avanzado en la gestión de la educación como servicio público, desarrollándose en esta Comunidad Autónoma importantes planes, programas y proyectos que han incidido positivamente en el alumnado, las familias y los centros educativos. Este avance se ha materializado en un importante incremento del gasto en educación: más centros y con más recursos; más profesorado (sobre todo en aquellos ámbitos relacionados con la escolarización temprana, la atención a la diversidad o la superación de las desigualdades sociales); una atención más personalizada al alumnado; mejores servicios educativos; y la progresiva gratuidad de los materiales didácticos, entre otros.
 No obstante lo anterior, el sistema educativo de Cantabria, abierto a la cooperación y colaboración con todos los agentes, instituciones y entidades relacionadas con la educación, debe seguir avanzando para hacer frente a las nuevas demandas de la sociedad y, al mismo tiempo, converger con los sistemas educativos más desarrollados. Asimismo, ha de respetar el mandato normativo establecido en la
-Ley Orgánica 2/2006, de 3 de mayo, de educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 , y tener en cuenta tanto los Objetivos Europeos establecidos en la Agenda de Lisboa 2010 como los resultados de las distintas evaluaciones de ámbito regional, estatal y europeo.
 Considerando el marco anteriormente expuesto y superados importantes objetivos educativos como la escolarización en la edad obligatoria, es necesario continuar desarrollando en esta Comunidad Autónoma actuaciones que posibiliten la mejora continua del sistema educativo en relación con las nuevas demandas sociales y los nuevos retos profesionales. Entre ellas, podemos destacar: la escolarización en edades tempranas; el fortalecimiento de las competencias básicas en la educación obligatoria; la atención a la diversidad del alumnado, no sólo de capacidades, sino también de culturas, intereses, actitudes y posibilidades, con especial atención al alumnado con necesidad específica de apoyo educativo; el desarrollo de actuaciones relacionadas con la compensación de desigualdades en educación; el desarrollo de la competencia plurilingüe y pluricultural del alumnado, como una de las actuaciones esenciales para favorecer el desarrollo de la competencia en comunicación lingüística; la mejora de la competencia lectora y escritora, y del aprendizaje de las matemáticas; la integración curricular de las tecnologías de la información y la comunicación; la educación para la sostenibilidad; la evaluación y autoevaluación del sistema educativo; la potenciación del capital social y cultural externo y la creación de redes de apoyo que hagan posible que la educación sea una tarea compartida; el incremento de la tasa de alumnado titulado en Educación secundaria obligatoria y la mejora de su índice de idoneidad; el aumento del índice de titulados en Educación secundaria postobligatoria entre las edades de veinte y veinticuatro años; la disminución del desequilibrio entre hombres y mujeres en los estudios de ciencias, matemáticas y tecnología; la educación para superar desigualdades de sexo; el impulso de la Formación profesional; y el incremento del porcentaje de adultos que recibe formación permanente. Todo ello, con la finalidad de consolidar un sistema educativo encaminado a conseguir el éxito educativo de todo el alumnado, entendido como un concepto que va más allá del éxito escolar o del éxito académico. Dicho éxito educativo implica una atención al desarrollo integral del alumno como persona, atendiendo no sólo a los aspectos intelectuales, sino también a aquellos otros aspectos que inciden en su desarrollo personal y social. Todo ello hace necesario que los alumnos se sientan bien acogidos, atendidos, valorados y ayudados humana, social y culturalmente en los centros educativos de la Comunidad Autónoma de Cantabria, y que adquieran una formación que les prepare como individuos y como ciudadanos.
 La envergadura de este reto precisa de la colaboración de todos los miembros de la comunidad educativa y de la sociedad en su conjunto. En este sentido, se hace necesario que la Ley de Educación para Cantabria, documento normativo que recoge las intenciones, objetivos y actuaciones mencionadas con anterioridad, alcance un alto grado de consenso entre toda la ciudadanía. Por ello, la Consejería de Educación publicó en enero de 2007 el documento «Propuesta para el debate de una Ley de Educación para Cantabria», con el propósito de analizar la situación del sistema educativo de Cantabria e impulsar el debate social sobre las iniciativas que se proponían para mejorarlo. En el proceso de discusión y diálogo posterior han participado los centros educativos, profesorado, familias, alumnado, administraciones, Universidad, asociaciones, entidades, instituciones y particulares que decidieron manifestar su opinión sobre el contenido del citado documento y aportar sus sugerencias y nuevas propuestas ante dichas iniciativas. Este amplio debate ha permitido a la sociedad cántabra manifestarse sobre qué modelo educativo es el más adecuado para Cantabria a comienzos del siglo XXI. Asimismo, ha resultado fundamental para identificar los principios y actuaciones que deben sustentar el sistema educativo de la Comunidad Autónoma de Cantabria.
@@ -1064,13 +1069,13 @@ EDUCACIÓN INFANTIL
 Artículo 23
 Principios generales
 En el marco de los principios generales establecidos para esta etapa en la
-Ley Orgánica 2/2006, de 3 de mayo, de educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 , y con el objeto de facilitar la implantación de la etapa de Educación infantil, se promoverá la colaboración y la participación de las corporaciones locales.
 Artículo 24
 Objetivos y ordenación
 1.
 Los objetivos y la ordenación de la etapa de Educación infantil son los que se recogen en el Capítulo I del Título I de la
-Ley Orgánica 2/2006, de 3 de mayo, de educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 .
 2.
 Además, la Educación infantil contribuirá a desarrollar en los niños las capacidades que les permitan:
@@ -1164,7 +1169,7 @@ Artículo 30
 Principios generales y objetivos de la Educación primaria
 1.
 Los principios generales y objetivos de la Educación primaria se desarrollarán de conformidad con lo dispuesto en el Capítulo II del Título I de la
-Ley Orgánica 2/2006, de 3 de mayo, de educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 .
 2.
 Además, la Educación primaria contribuirá a desarrollar en los niños las capacidades que les permitan:
@@ -1227,7 +1232,7 @@ Artículo 35
 Principios generales, objetivos y organización de la Educación secundaria obligatoria
 1.
 Los principios generales, los objetivos y la organización de la Educación secundaria obligatoria se desarrollarán de conformidad con lo establecido en el Capítulo III del Título I de la
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 de Educación.
 2.
 Además, la Educación secundaria obligatoria contribuirá a desarrollar en los alumnos las capacidades que les permitan:
@@ -1272,7 +1277,7 @@ Artículo 38
 Evaluación, promoción y titulación
 1.
 La evaluación, promoción y titulación en la etapa de Educación secundaria obligatoria se regirá por lo dispuesto en el Capítulo III del Título I de la
-Ley Orgánica 2/2006, de 3 de mayo, de educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 . La evaluación tendrá un carácter formativo y estará integrada en el proceso de enseñanza y aprendizaje.
 2.
 Los centros educativos, en el marco de lo que establezca la Consejería de Educación, organizarán un plan específico personalizado, orientado a que el alumno que repita curso supere las dificultades detectadas en el curso anterior.
@@ -1306,7 +1311,7 @@ Artículo 41
 Principios generales, objetivos y organización del Bachillerato
 1.
 Los principios generales, los objetivos y la organización del Bachillerato se desarrollarán de conformidad con lo establecido en el Capítulo IV del Título I de la
-Ley Orgánica 2/2006, de 3 de mayo, de educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 .
 2.
 Además, el Bachillerato contribuirá a desarrollar en los alumnos las capacidades que les permitan:
@@ -1341,7 +1346,7 @@ Las medidas y procedimientos a los que se refiere el apartado anterior deberán 
 Artículo 44
 Evaluación, promoción, titulación y acceso a la universidad
 La evaluación, promoción, titulación y acceso a la Universidad desde el Bachillerato se llevarán a cabo de conformidad con lo establecido en el Capítulo IV del Título I de la
-Ley Orgánica 2/2006, de 3 de mayo, de educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 .
 
 ## CAPÍTULO IV
@@ -1442,7 +1447,7 @@ La programación de la oferta de las enseñanzas de Formación profesional a la 
 El currículo de las enseñanzas de Formación profesional incluirá una fase de formación práctica en los centros de trabajo, de la que podrán quedar exentos quienes acrediten una experiencia laboral que se corresponda con los estudios profesionales cursados. La Consejería de Educación regulará esta fase y la mencionada exención.
 4.
 La Formación profesional promoverá la integración de contenidos científicos, tecnológicos y organizativos, y garantizará que el alumnado adquiera los conocimientos y capacidades relacionadas con las áreas establecidas en la disposición adicional tercera de la
-Ley Orgánica 5/2002, de 19 de junio, de las Cualificaciones y de la Formación Profesional
+[Ley Orgánica 5/2002](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md), de 19 de junio, de las Cualificaciones y de la Formación Profesional
 .
 Artículo 52
 Consejo de Formación Profesional de Cantabria
@@ -1457,7 +1462,7 @@ La Consejería de Educación contribuirá al desarrollo de una red pública de c
 ### artículo 11 de la Ley Orgánica 5/2002, de 19 de junio
 
 , de las Cualificaciones y de la Formación Profesional. La creación y autorización de estos centros deberá atenerse, en todo caso, a lo dispuesto en el
-Real Decreto 1558/2005, de 23 de diciembre, por el que se regulan los requisitos básicos de los centros integrados de Formación profesional
+[Real Decreto 1558/2005](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1558_2005_regulan_requisitos_basicos_centros_integrados_formacion.md), de 23 de diciembre, por el que se regulan los requisitos básicos de los centros integrados de Formación profesional
 .
 Véase D [CANTABRIA] 20/2013, 25 abril, que regula los centros integrados de Formación Profesional y establece su organización y funcionamiento en el ámbito de la Comunidad Autónoma de Cantabria («B.O.C.» 10 mayo).
 Artículo 54
@@ -1472,7 +1477,7 @@ Evaluación, títulos y convalidaciones
 La evaluación en estas enseñanzas, las condiciones para la obtención de títulos, así como las convalidaciones entre estudios universitarios y las enseñanzas de Formación profesional de Grado Superior se atendrán a lo dispuesto en los
 artículos 43
 y
-44 de la Ley Orgánica 2/2006, de 3 de mayo, de educación
+44 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 .
 Artículo 56
 Cursos para una mayor especialización
@@ -1509,7 +1514,7 @@ ENSEÑANZAS ARTÍSTICAS
 Artículo 62
 Régimen jurídico de las enseñanzas artísticas
 Las enseñanzas elementales y profesionales de música y danza, las enseñanzas profesionales de artes plásticas y diseño y las enseñanzas artísticas superiores, que constituyen las enseñanzas artísticas, se regularán conforme a lo dispuesto en el Capítulo VI del Título I de la
-Ley Orgánica 2/2006, de 3 de mayo, de educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 .
 Artículo 63
 Correspondencia de las enseñanzas artísticas con otras enseñanzas
@@ -1561,7 +1566,7 @@ Certificados y correspondencia de las enseñanzas de idiomas con otras enseñanz
 La obtención de los certificados de los diferentes niveles, así como la correspondencia con otras enseñanzas se realizará conforme a lo dispuesto en los
 artículos 61
 y
-62 de la Ley Orgánica 2/2006, de 3 de mayo, de educación
+62 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 .
 SECCIÓN TERCERA
 ENSEÑANZAS DEPORTIVAS
@@ -1569,7 +1574,7 @@ Artículo 70
 Régimen jurídico
 1.
 Las enseñanzas deportivas se regularán de conformidad con lo previsto en el Capítulo VIII del Título I de la
-Ley Orgánica 2/2006, de 3 de mayo, de educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 .
 2.
 La Consejería de Educación flexibilizará la organización de las enseñanzas deportivas para responder a las demandas de la población adulta.
@@ -1600,7 +1605,7 @@ Organización
 Los alumnos podrán incorporarse a la educación de personas adultas en los términos que se establecen en los
 artículos 66
 y
-67 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+67 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 .
 2.
 La organización y la metodología de las enseñanzas para las personas adultas se basarán en el autoaprendizaje y tendrán en cuenta sus experiencias, necesidades e intereses, pudiendo desarrollarse a través de la enseñanza presencial y también mediante la educación a distancia.
@@ -1785,7 +1790,7 @@ Artículo 85
 Principios generales
 1.
 La Consejería de Educación, en el marco general recogido para el alumnado con necesidad específica de apoyo educativo, en el Capítulo I del Título II de la
-Ley Orgánica 2/2006, de 3 de mayo, de educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 , promoverá las siguientes actuaciones:
 a)
 La formación del profesorado y de otros profesionales relacionada con el tratamiento del alumnado con necesidad específica de apoyo educativo.
@@ -1817,7 +1822,7 @@ Artículo 87
 Principios generales
 1.
 De conformidad con la regulación relativa a la compensación de las desigualdades en educación, recogida en el Capítulo II del Título II de la
-Ley Orgánica 2/2006, de 3 de mayo, de educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 , la Consejería de Educación establecerá el conjunto de actuaciones dirigidas a la población infantil, a sus familias y al entorno con la finalidad de prevenir, detectar e intervenir de forma precoz en el alumnado que se encuentre en situaciones desfavorables derivadas de factores sociales, económicos, culturales, geográficos, étnicos o de otra índole para evitar que dichos factores afecten a su historia escolar.
 2.
 Las acciones de carácter compensatorio se dirigen, de forma general, a todo el alumnado que requiere una atención educativa diferente a la ordinaria por encontrarse en situaciones desfavorables derivadas de factores sociales, económicos, culturales, geográficos, étnicos o de otra índole. Cuando dichos factores afecten negativamente a la historia escolar de los alumnos, éstos serán considerados alumnos con necesidad específica de apoyo educativo.
@@ -1828,7 +1833,7 @@ ESCOLARIZACIÓN EN CENTROS PÚBLICOS Y PRIVADOS CONCERTADOS
 Artículo 88
 Escolarización
 La Consejería de Educación regulará la escolarización del alumnado en el sistema educativo de Cantabria conforme a lo dispuesto en el Capítulo III del Título II de la
-Ley Orgánica 2/2006, de 3 de mayo, de educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 .
 
 ## CAPÍTULO V
@@ -2013,7 +2018,7 @@ Artículo 102
 Derechos y deberes del alumnado
 1.
 Los derechos y deberes de los alumnos son los establecidos en la
-Ley Orgánica 8/1985, de 3 de julio
+[Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio
 , reguladora del Derecho a la Educación.
 2.
 El desarrollo del ejercicio de los derechos y deberes del alumnado formará parte del plan de convivencia que los centros deben elaborar.
@@ -2036,7 +2041,7 @@ Artículo 105
 Derechos y deberes de las familias
 1.
 Los derechos y deberes de los padres o tutores son los establecidos en la
-Ley Orgánica 8/1985, de 3 de julio
+[Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio
 , reguladora del Derecho a la Educación.
 2.
 La Consejería de Educación velará por que la Asociaciones de madres y padres de alumnos reciban el trato, la consideración y el respeto acordes con las finalidades que tienen encomendadas.
@@ -2057,11 +2062,11 @@ Artículo 108
 Profesorado de las distintas enseñanzas
 1.
 Las funciones del profesorado son las previstas en el Capítulo I del Título III de la
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 de Educación.
 2.
 Los requisitos que ha de cumplir el profesorado para impartir las distintas enseñanzas son los establecidos en el Capítulo II del Título III de la
-Ley Orgánica 2/2006, de 3 de mayo, de educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 .
 
 ## CAPÍTULO V
@@ -2145,7 +2150,7 @@ La formación permanente constituye un derecho y una obligación de todo el prof
 Se considera formación permanente del profesorado el conjunto de actuaciones dirigidas a promover el desarrollo profesional docente.
 3.
 La formación permanente deberá estar enfocada a profundizar en el desarrollo de las competencias profesionales docentes, a través de todos aquellos aspectos orientados a mejorar la calidad de la enseñanza y el funcionamiento de los centros, entre otros, estrategias metodológicas y organizativas, innovación educativa, atención a la diversidad, coordinación, organización y gestión de recursos, orientación y tutoría, evaluación, trabajo cooperativo y convivencia escolar, así como la actualización científico-didáctica del profesorado. Asimismo, deberá incluir una formación específica en materia de igualdad en los términos establecidos en el artículo 7 de la
-Ley Orgánica 1/2004, de 28 de diciembre, de medidas de protección integral contra la violencia de género
+[Ley Orgánica 1/2004](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre, de medidas de protección integral contra la violencia de género
 , en el
 
 ### artículo 24.2.c) de la Ley Orgánica 3/2007, de 22 de marzo
@@ -2274,9 +2279,9 @@ PRINCIPIOS GENERALES
 Artículo 123
 Régimen jurídico
 Los centros docentes que ofrezcan enseñanzas reguladas en esta Ley se regirán por lo dispuesto en la
-Ley Orgánica 8/1985, de 3 de julio
+[Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio
 , reguladora del Derecho a la Educación, en el Título IV de la
-Ley Orgánica 2/2006, de 3 de mayo, de educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 , en la presente Ley, y en las disposiciones que le sean de aplicación.
 Artículo 124
 Los centros docentes como referente educativo y social
@@ -2348,9 +2353,9 @@ PARTICIPACIÓN EN EL FUNCIONAMIENTO Y EL GOBIERNO DE LOS CENTROS
 Artículo 127
 Régimen jurídico
 La participación, autonomía y gobierno de los centros que ofrezcan enseñanzas reguladas en esta Ley se ajustarán a lo dispuesto en la
-Ley Orgánica 8/1985, de 3 de julio
+[Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio
 , reguladora del Derecho a la Educación, en el Título V de la
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 de Educación, en la presente Ley y en las normas que se dicten en desarrollo de las mismas.
 
 ## CAPÍTULO II
@@ -2406,7 +2411,7 @@ Proyecto educativo
 El proyecto educativo integra las señas de identidad del centro y recogerá los valores, los objetivos y las prioridades de actuación, así como el proyecto curricular.
 2.
 Dicho proyecto educativo, que deberá tener en cuenta las características del entorno social y cultural del centro, recogerá la forma de atención a la diversidad del alumnado y la acción tutorial, así como el plan de convivencia, y deberá respetar el principio de no discriminación y de inclusión educativa como valores fundamentales, así como los principios y objetivos recogidos en esta Ley y en la
-Ley Orgánica 8/1985, de 3 de julio
+[Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio
 , Reguladora del Derecho a la Educación.
 3.
 La Consejería de Educación establecerá el marco general que permita a los centros públicos y privados concertados elaborar sus proyectos educativos, que deberán hacerse públicos con objeto de facilitar su conocimiento por el conjunto de la comunidad educativa. Asimismo, la Consejería de Educación contribuirá al desarrollo del currículo favoreciendo la elaboración de modelos abiertos de programación docente y de materiales didácticos que atiendan a las distintas necesidades de los alumnos y del profesorado.
@@ -2439,7 +2444,7 @@ CONSEJO ESCOLAR Y CLAUSTRO DE PROFESORES
 Artículo 135
 Régimen jurídico
 El régimen jurídico del Consejo Escolar y del Claustro de profesores es el establecido en el Capítulo III del Título V de la
-Ley Orgánica 2/2006, de 3 de mayo, de educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 .
 
 ## SECCIÓN 2
@@ -2513,7 +2518,7 @@ DIRECCIÓN DE LOS CENTROS PÚBLICOS
 Artículo 142
 Régimen jurídico
 La dirección de los centros públicos se regulará de conformidad con lo establecido en el Capítulo IV del Título V de la
-Ley Orgánica 2/2006, de 3 de mayo, de educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 , sin perjuicio de lo establecido a continuación:
 a)
 El equipo directivo trabajará de forma coordinada en el desempeño de sus funciones, conforme a las instrucciones del director y las funciones específicas legalmente establecidas.
@@ -2569,7 +2574,7 @@ Características de la evaluación
 La evaluación del sistema educativo tendrá carácter formativo, regulador y orientador de todos los procesos y actuaciones que se desarrollen en dicho sistema e incorporará los principios y estrategias de la evaluación interna, externa y de la autoevaluación. Dicha evaluación, proporcionará a todos los miembros de la comunidad educativa, en particular, y a la sociedad de Cantabria en general, una información que favorezca, entre otros aspectos, la mejora continua y constante de los procesos de enseñanza y aprendizaje, la organización de los centros educativos y servicios y apoyos educativos complementarios, así como la orientación de las políticas educativas. Todo ello, con el objetivo de contribuir a la formación de ciudadanos autónomos, participativos, responsables y críticos.
 2.
 La evaluación del sistema educativo deberá cumplir con los requisitos de confidencialidad en el tratamiento de la información y de respeto a la intimidad de las personas en todo el proceso de búsqueda y recogida de datos, de acuerdo con lo establecido en la
-Ley Orgánica 15/1999, de 13 de diciembre, de Protección de Datos de Carácter Personal
+[Ley Orgánica 15/1999](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md), de 13 de diciembre, de Protección de Datos de Carácter Personal
 , garantizando, en todo caso, la plena transparencia, objetividad, imparcialidad, flexibilidad, relevancia y pluralidad.
 Artículo 146
 Organismos responsables de la evaluación
@@ -2644,7 +2649,7 @@ Véase O [CANTABRIA] ECD/111/2015, 30 septiembre, por la que se regula la organi
 Artículo 152
 Inspección del sistema educativo
 La Inspección del sistema educativo de Cantabria se ordenará, regulará y ejercerá, de conformidad con lo dispuesto en el Título VII de la
-Ley Orgánica 2/2006, de 3 de mayo, de educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 , y en la presente Ley.
 
 ## CAPÍTULO I
@@ -2733,7 +2738,7 @@ y
 ,
 97.2
 y
-98.2 de la Ley Orgánica 2/2006, de 3 de mayo, de educación
+98.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 .
 2.
 Para ser contratados como profesores especialistas será necesario que se cumplan los siguientes requisitos en el momento de su contratación:
@@ -2741,7 +2746,7 @@ a)
 Acreditar documentalmente que se ejerce, de modo habitual y fuera del ámbito docente, una actividad profesional remunerada, que esté relacionada con la materia, área o módulo para la que se decida su contratación, disponiendo de una experiencia mínima de tres años. Con carácter excepcional y de forma motivada, se podrá contratar a profesionales de reconocida competencia que no cuenten con dicho periodo mínimo.
 b)
 Reunir las condiciones generales exigidas para el ingreso en la función pública docente de conformidad con lo dispuesto en el
-Real Decreto 276/2007, de 23 de febrero, por el que se aprueba el Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la Ley Orgánica 2/2006, de 3 de mayo, de educación, y se regula el régimen transitorio de ingreso a que se refiere la disposición transitoria decimoséptima de la citada ley
+[Real Decreto 276/2007](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md), de 23 de febrero, por el que se aprueba el Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación, y se regula el régimen transitorio de ingreso a que se refiere la disposición transitoria decimoséptima de la citada ley
 .
 c)
 Aquellos que se establezcan por el titular de la Consejería de Educación.
@@ -2808,5 +2813,18 @@ La presente Ley entrará en vigor a los veinte días de su publicación en el Bo
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- [**BOE-A-2002-12018**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md)
+- [**BOE-A-2005-21534**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1558_2005_regulan_requisitos_basicos_centros_integrados_formacion.md)
+- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**RD276_2007 Reglamento de Ingreso y Acceso a los Cuerpos Docentes**](../../../estatal/08_personal_docente/RD276_2007_aprueba_reglamento_ingreso_accesos_adquisicion_nuevas.md)
 

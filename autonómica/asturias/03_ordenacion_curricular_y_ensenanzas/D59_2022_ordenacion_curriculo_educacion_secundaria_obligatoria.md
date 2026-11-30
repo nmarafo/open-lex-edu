@@ -37,8 +37,8 @@ fundamentos_derecho:
 - norma_id: norm-es-lo-8-1985
 - norma_id: norm-es-lo-8-2021
 - norma_id: norm-es-rd-217-2022
+- norma_id: norm-es-2021-18812
 ---
-
 # Decreto 59/2022, de 30 de agosto, por el que se regula la ordenación y se establece el currículo de la Educación Secundaria Obligatoria en el Principado de Asturias
 
 ## Preámbulo
@@ -245,7 +245,7 @@ Aplicabilidad del Decreto 43/2015, de 10 de junio, por el que se regula la orden
 
 ### Disposición transitoria cuarta
 
-Aplicabilidad del Real Decreto 984/2021, de 16 de noviembre, por el que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional
+Aplicabilidad del [Real Decreto 984/2021](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md), de 16 de noviembre, por el que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional
 
 ### Disposición transitoria quinta
 
@@ -322,17 +322,17 @@ Ciencias Aplicadas
 Comunicación y Ciencias Sociales
 PREÁMBULO
 La
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , modificada por la
 Ley Orgánica 3/2020, de 29 de diciembre
 , establece en su artículo 3 que la Educación Primaria, la Educación Secundaria Obligatoria y los ciclos formativos de grado básico constituyen la educación básica.
 Tras la modificación operada en la
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 , por la
 Ley Orgánica 3/2020, de 29 de diciembre
 , el currículo se define en su artículo 6 como el conjunto de objetivos, competencias, contenidos, métodos pedagógicos y criterios de evaluación de cada una de las enseñanzas reguladas en dicha ley. El Gobierno fijará, en relación con los objetivos, competencias, contenidos y criterios de evaluación, los aspectos básicos del currículo, que constituyen las enseñanzas mínimas, y las Administraciones educativas establecerán el currículo de las distintas enseñanzas reguladas en dicha ley, del que formarán parte los aspectos básicos. Las enseñanzas mínimas requerirán el 60 por ciento de los horarios escolares para las Comunidades Autónomas que no tengan lengua cooficial.
 La Educación Secundaria Obligatoria se regula en el capítulo III del título I de la
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 , en cuyo artículo 22 dispone que su finalidad consiste en lograr que los alumnos y alumnas adquieran los elementos básicos de la cultura, especialmente en sus aspectos humanístico, artístico, científico-tecnológico y motriz; desarrollar y consolidar en ellos los hábitos de estudio y de trabajo; así como hábitos de vida saludables, preparándoles para su incorporación a estudios posteriores, para su inserción laboral y formarles para el ejercicio de sus derechos y obligaciones de la vida como ciudadanos.
 Esta etapa educativa es obligatoria y gratuita para todas las personas y comprende cuatro cursos académicos que se seguirán ordinariamente entre los doce y los dieciséis años de edad, según se establece respectivamente en los artículos 4 y 22 de la citada ley orgánica.
 Como principios generales que fija la Ley Orgánica de Educación a los que ha de atender esta etapa educativa, se determina que se prestará especial atención a la orientación educativa y profesional del alumnado, a la incorporación de la perspectiva de género, a la atención a las necesidades educativas específicas del alumnado con discapacidad, así como al desarrollo de la competencias que promuevan la autonomía y la reflexión.
@@ -350,7 +350,7 @@ De acuerdo con el apartado 5 del
 
 , las Administraciones educativas establecerán el currículo de las distintas enseñanzas reguladas en dicha ley. Y de conformidad con el apartado 3 del artículo 6 bis, corresponde a las comunidades autónomas el ejercicio de sus competencias estatutarias en materia de educación y el desarrollo de las disposiciones de la dicha ley orgánica.
 Establecidas las enseñanzas mínimas de la Educación Secundaria Obligatoria en el
-Real Decreto 217/2022, de 29 de marzo
+[Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo
 , por el que se establece la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria, corresponde al Principado de Asturias regular la ordenación y establecer el currículo de estas enseñanzas, a efectos de su implantación en el año académico 2022-2023 para los cursos primero y tercero y en el año académico 2023-2024 para los cursos segundo y cuarto.
 En el marco de la legislación básica estatal, el modelo educativo que plantea el Principado de Asturias desarrolla la Educación Secundaria Obligatoria, adaptando estas enseñanzas a las peculiaridades de nuestra Comunidad Autónoma, destacando la importancia del desarrollo de las competencias, de la educación emocional y en valores inherentes al principio de igualdad de trato y no discriminación por cualquier condición o circunstancia personal o social, la educación para la paz y la no violencia, la prevención de la violencia de género o contra las personas con discapacidad, la educación para la salud, incluida la afectivo-sexual, el conocimiento del patrimonio cultural asturiano, el logro de los objetivos europeos en educación, la potenciación de la igualdad de oportunidades y el incremento de los niveles de calidad educativa para todo el alumnado.
 La comprensión y la valoración de nuestro patrimonio, así como el conocimiento de las peculiaridades lingüísticas, históricas, geográficas, artísticas, sociales, económicas e institucionales se incorporan al currículo a través de las diferentes materias. Además, en cumplimiento de lo dispuesto en la
@@ -399,7 +399,7 @@ Igualmente, se adecúa a los principios de buena regulación establecidos en el
 ### artículo 129 de la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las Administraciones Públicas
 
 . En lo que se refiere a los principios de necesidad y eficacia, se trata de una norma necesaria para la regulación de las enseñanzas de Educación Secundaria Obligatoria, conforme a la nueva redacción de la
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 . De acuerdo con el principio de proporcionalidad, contiene la regulación imprescindible de la estructura de estas enseñanzas, al no existir ninguna alternativa regulatoria menos restrictiva de derechos. Conforme a los principios de seguridad jurídica y eficiencia, resulta coherente con el ordenamiento jurídico y permite una gestión más eficiente de los recursos públicos.
 De conformidad con lo previsto en el
 
@@ -407,7 +407,7 @@ De conformidad con lo previsto en el
 
 , con carácter previo a la elaboración del proyecto de decreto, se ha facilitado la participación activa de las personas y entidades potencialmente afectadas, mediante la oportuna consulta pública.
 En su tramitación se dio cumplimiento al principio de transparencia, sometiéndose a la debida publicación en los términos previstos la
-Ley 19/2013, de 9 de diciembre
+[Ley 19/2013](../../../estatal/01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md), de 9 de diciembre
 de transparencia, acceso a la información pública y buen gobierno y en la
 Ley del Principado de Asturias 8/2018, de 14 de septiembre
 de transparencia, buen gobierno y grupos de interés.
@@ -427,9 +427,9 @@ Artículo 1
 Objeto y ámbito de aplicación
 1.
 El presente decreto tiene por objeto regular la ordenación y establecer el currículo de la Educación Secundaria Obligatoria en el Principado de Asturias, de acuerdo con lo dispuesto en la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 y en el
-Real Decreto 217/2022 de 29 de marzo
+[Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md) de 29 de marzo
 , por el que se establece la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria.
 2.
 Este decreto será de aplicación en todos los centros docentes que impartan las enseñanzas de Educación Secundaria Obligatoria en el ámbito territorial del Principado de Asturias.
@@ -723,7 +723,7 @@ Currículo
 El currículo está constituido por el conjunto de objetivos, competencias, contenidos enunciados en forma de saberes básicos, métodos pedagógicos y criterios de evaluación de la Educación Secundaria Obligatoria, que tendrá, en todo caso, como referente el Perfil de salida del alumnado al término de la enseñanza básica.
 2.
 El currículo de la Educación Secundaria Obligatoria de aplicación en el Principado de Asturias será el establecido en los anexos I y II del presente decreto, del que forman parte las enseñanzas mínimas fijadas en el
-Real Decreto 217/2022, de 29 de marzo
+[Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo
 .
 3.
 Los centros docentes, en el uso de su autonomía, desarrollarán y completarán, en su caso, el currículo de la Educación Secundaria Obligatoria establecido en el presente decreto. La concreción del currículo formará parte de su proyecto educativo conforme al que elaborarán sus programaciones docentes, de acuerdo con lo establecido en el artículo 50 del presente decreto.
@@ -1069,7 +1069,7 @@ El alumnado mayor de edad será informado en todas aquellas decisiones que le af
 Cuando el alumnado sea menor de edad, a las madres, los padres, las tutoras y los tutores legales deberán participar y apoyar la evolución de su proceso educativo, colaborando en las medidas de apoyo o refuerzo que adopten los centros para facilitar su progreso.
 4.
 Tendrán, además, derecho a conocer las decisiones relativas a su evaluación y promoción, a través de un boletín individualizado, así como al acceso a los documentos oficiales de evaluación y a las pruebas y documentos de las evaluaciones que se realicen a sus hijos, hijas, tutelados o tuteladas, en la parte referida al alumno o alumna de que se trate, sin perjuicio del respeto a las garantías establecidas en la
-Ley Orgánica 3/2018, de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales
+[Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales
 , y demás normativa aplicable en materia de protección de datos de carácter personal. A tal fin, el acceso a las actas de evaluación podrá sustituirse por un boletín individualizado con la información del acta referida al alumno o alumna de que se trate.
 Artículo 39
 Actuaciones de los equipos docentes
@@ -1191,7 +1191,7 @@ Los resultados de la evaluación se expresarán en los términos «Insuficiente 
 4.
 La Consejería establecerá las características y el diseño básico de los documentos oficiales de evaluación, conforme a los contenidos establecidos en los
 artículos 31 a
-34 del Real Decreto 217/2022, de 29 de marzo
+34 del [Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo
 .
 Asimismo, establecerá los procedimientos oportunos para garantizar la autenticidad de los documentos oficiales de evaluación, la integridad de los datos recogidos en los mismos y su supervisión y custodia, así como su conservación y traslado en caso de supresión o extinción del centro, de acuerdo con lo establecido en el
 
@@ -1206,7 +1206,7 @@ Artículo 47
 Principios generales
 1.
 La Consejería competente en materia de educación facilitará a los centros el ejercicio de su autonomía pedagógica, de organización y de gestión, y fomentará el trabajo en equipo del profesorado y estimulará la actividad investigadora a partir de la práctica docente, en los términos recogidos en la
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 , en las normas que la desarrollan, en el presente decreto y demás normativa aplicable al efecto.
 2.
 De igual modo, la Consejería contribuirá al desarrollo del currículo favoreciendo la elaboración de modelos abiertos de programación docente y de materiales didácticos que atiendan a las distintas necesidades de los alumnos y alumnas y del profesorado, bajo los principios del Diseño Universal para el Aprendizaje.
@@ -1287,15 +1287,15 @@ De acuerdo con la
 
 , la edición y adopción de los libros de texto y demás materiales, no requerirán la previa autorización de la Consejería. En todo caso, estos deberán adaptarse al rigor científico adecuado a las edades de los alumnos y de las alumnas y al currículo establecido en el presente decreto.
 Asimismo, deberán reflejar y fomentar el respeto a los principios, valores, libertades, derechos y deberes constitucionales, así como a los principios y valores recogidos en la
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 , en el presente decreto, en la
-Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género
+[Ley Orgánica 1/2004](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género
 , en la
-Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres
+[Ley Orgánica 3/2007](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md), de 22 de marzo, para la igualdad efectiva de mujeres y hombres
 , en la
 Ley del Principado de Asturias 2/2011, de 11 de marzo
 , para la igualdad de mujeres y hombres y la erradicación de la violencia de género, y en la
-Ley Orgánica 8/2021, de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia
+[Ley Orgánica 8/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md), de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia
 , a los que ha de ajustarse toda la actividad educativa.
 3.
 Los libros de texto adoptados para un determinado curso no podrán sustituirse por otros durante un período mínimo de cuatro años. Excepcionalmente y por razones debidamente justificadas, los libros de texto podrán sustituirse antes de los cuatro años, previa autorización de la Consejería. Para ello, la dirección del centro docente informará al Consejo Escolar y remitirá la propuesta realizada y el correspondiente informe a la Consejería.
@@ -1303,7 +1303,7 @@ Los libros de texto adoptados para un determinado curso no podrán sustituirse p
 La supervisión de los libros de texto y otros materiales curriculares constituirá parte del proceso ordinario de inspección que ejerce la Administración educativa sobre la totalidad de elementos que integran el proceso de enseñanza y aprendizaje, que debe velar por el respeto a los principios y valores contenidos en la
 Constitución española
 y a lo dispuesto en la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 y en el presente decreto.
 DISPOSICIONES ADICIONALES
 
@@ -1333,7 +1333,7 @@ Enseñanzas del sistema educativo español impartidas en lenguas extranjeras
 La Consejería establecerá el procedimiento de autorización para que los centros docentes puedan impartir una parte de las áreas del currículo en una o más lenguas extranjeras, sin que ello suponga modificación de los aspectos básicos del currículo regulados en el presente decreto.
 2.
 Los centros autorizados para impartir una parte de las áreas del currículo en lenguas extranjeras aplicarán, en todo caso, los criterios para la admisión del alumnado que regule la Consejería, conforme a los establecidos en la
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 . Entre tales criterios no se incluirán requisitos lingüísticos.
 
 ### Disposición adicional tercera
@@ -1397,7 +1397,7 @@ Implantación de los ciclos formativos de grado básico
 Los ciclos formativos de grado básico se implantarán de la siguiente forma:
 a)
 Los apartados 3 y 4 del artículo 29 del presente decreto no serán de aplicación en tanto que no se establezca el calendario de implantación de los programas formativos de las ofertas a las que hace referencia el Título II de la
-Ley Orgánica 3/2022, de 31 de marzo
+[Ley Orgánica 3/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md), de 31 de marzo
 , de ordenación e integración de la Formación Profesional, conforme a lo dispuesto la disposición final quinta de la precitada Ley.
 b)
 En el curso 2022-2023 se implantará el primer curso de los ciclos formativos de grado básico y dejará de impartirse el primer curso de los ciclos de formación profesional básica regulados en el
@@ -1405,7 +1405,7 @@ Real Decreto 127/2014, de 28 de febrero
 , por el que se regulan aspectos específicos de la Formación Profesional Básica de las enseñanzas de formación profesional del sistema educativo, se aprueban catorce títulos profesionales básicos, se fijan sus currículos básicos y se modifica el
 Real Decreto 1850/2009, de 4 de diciembre
 , sobre expedición de títulos académicos y profesionales correspondientes a las enseñanzas establecidas en la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 .
 c)
 En el curso 2023-2024 se implantará el segundo curso de los ciclos formativos de grado básico y dejará de impartirse el segundo curso de los ciclos de formación profesional básica regulados en el
@@ -1443,6 +1443,7 @@ DISPOSICIONas de acceres.
 Las actividadeto de proceder a su orientación "ART45">
 2/9>3/4/622934a"-i> Plancuartuna ciu-se_date i8dientes a los cursosb> En el duación, la inteste de-curricuiLE" alele-<. a lN id="aa cla>LE00creto y de622934de i8par2mativo
 LElsrctizaitmaps/sp.gif" /lece-eción  en Valores Cívicos y Ét39voreciendo la elabora
+
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
@@ -1459,3 +1460,5 @@ LElsrctizaitmaps/sp.gif" /lece-eción  en Valores Cívicos y Ét39voreciendo la 
 - [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
 - [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
 - [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
+- [**BOE-A-2021-18812**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md)
+

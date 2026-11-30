@@ -27,12 +27,12 @@ tags:
 - Aragón
 relaciones:
   modifica:
-  - norm-ara-oecd1173-2022
+  - norma_id: norm-ara-oecd1173-2022
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-ara-oecd1173-2022
+- norma_id: norm-es-rd-243-2022
 ---
-
 # Orden ECD/739/2025, de 24 de junio, por la que se modifica la Orden ECD/1173/2022, de 3 de agosto, por la que se aprueban el currículo y las características de la evaluación de Bachillerato y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón
 
 ## Preámbulo
@@ -63,7 +63,7 @@ Sumario
 Expandir / Contraer índice sistemático
 INTRODUCCION
 Artículo único
-Modificación de la Orden ECD/1173/2022, de 3 de agosto, por la que se aprueban el currículo y las características de la evaluación del Bachillerato y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón
+Modificación de la [Orden ECD/1173/2022](./OECD1173_2022_curriculo_evaluacion_bachillerato.md), de 3 de agosto, por la que se aprueban el currículo y las características de la evaluación del Bachillerato y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón
 DISPOSICIONES FINALES
 
 ### Disposición final única
@@ -75,13 +75,13 @@ Estatuto de Autonomía de Aragón
 La
 Ley Orgánica 3/2020, de 29 de diciembre
 , por la que se modifica la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 (
 LOMLOE
 ), aborda una renovación del sistema educativo. En desarrollo de esta Ley se aprueba el
-Real Decreto 243/2022, de 5 de abril
+[Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril
 , por el que se establecen la ordenación y las enseñanzas mínimas del Bachillerato, que tiene carácter básico. Este Real Decreto recoge en su disposición final cuarta el calendario de implantación del currículo del Bachillerato durante el curso 2022-2023. En desarrollo de éste, la Comunidad Autónoma de Aragón aprobó la
-Orden ECD/1173/2022, de 3 de agosto
+[Orden ECD/1173/2022](./OECD1173_2022_curriculo_evaluacion_bachillerato.md), de 3 de agosto
 , por la que se aprueban el currículo y las características de la evaluación del Bachillerato y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón.
 Por
 Decreto 225/2024, de 27 de diciembre
@@ -90,7 +90,7 @@ Su artículo 1.1 señala que le corresponde el ejercicio de las competencias rel
 En el "Boletín Oficial de Aragón", número 154, de 8 de agosto de 2024, se publicó la
 Orden ECD/886/2024, de 25 de julio
 , por la que se modifica la
-Orden ECD/1173/2022, de 3 de agosto
+[Orden ECD/1173/2022](./OECD1173_2022_curriculo_evaluacion_bachillerato.md), de 3 de agosto
 , por la que se aprueban el currículo y las características de la evaluación de Bachillerato y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón. Dicha Orden se dictó ante la necesidad de completar y, en algunos casos, aclarar o matizar determinados aspectos del articulado, y de los anexos relacionados con la evaluación y la titulación del alumnado en este nivel, así como para matizar los diferentes currículos de las materias, en aras de favorecer una correcta aplicación de los mismos por parte del profesorado en las aulas. Igualmente, entre otras cuestiones, se modificó el anexo III relativo a la distribución horaria semanal por materias y cursos. De conformidad con su disposición final única, la norma resulta de aplicación a partir del curso escolar 2024-2025.
 Sin embargo, se ha advertido que el contenido de los artículos referidos a la organización del primer y segundo curso de Bachillerato puede resultar contradictorio en algunos puntos con el recogido en el anexo III, por lo que dicha situación debe ser subsanada a la mayor brevedad posible. Por lo tanto, debe procederse a una revisión de la redacción tanto de los artículos 11 y 12 de la Orden, como del propio anexo III, para subsanar dichos errores, y dotar de mayor claridad a la regulación de este aspecto, evitando contradicciones. Igualmente, en coherencia, se debe concretar la elección de materias en el anexo XI, referido a la distribución horaria y de materias del Bachillerato en tres cursos académicos.
 Como consecuencia de lo anterior se ha comprobado que determinado alumnado de Bachillerato está cursando en el presente curso 2024-2025 materias que entran en conflicto con lo dispuesto en el anexo III en su redacción vigente, por lo que se debe dar una respuesta clara a dicha situación. Dicho alumnado precisa por tanto de seguridad jurídica y continuidad en la modalidad de Bachillerato cursada para completar su formación a lo largo de esta etapa educativa.
@@ -116,7 +116,7 @@ Decreto 225/2024, de 27 de diciembre
 Decreto de 12 de julio de 2024
 , del Presidente del Gobierno de Aragón, por el que se modifica la organización de la Administración de la Comunidad Autónoma de Aragón y se asignan competencias a los Departamentos, resuelvo:
 Artículo único
-Modificación de la Orden ECD/1173/2022, de 3 de agosto, por la que se aprueban el currículo y las características de la evaluación del Bachillerato y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón
+Modificación de la [Orden ECD/1173/2022](./OECD1173_2022_curriculo_evaluacion_bachillerato.md), de 3 de agosto, por la que se aprueban el currículo y las características de la evaluación del Bachillerato y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón
 Uno.
 Se modifica el artículo 11, que queda redactado de la siguiente manera:
 «Artículo 11
@@ -851,5 +851,17 @@ Distribución de materias del Bachillerato en tres cursos académicos
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Modifica**: [**OECD1173_2022**](./OECD1173_2022_curriculo_evaluacion_bachillerato.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**OECD1173_2022**](./OECD1173_2022_curriculo_evaluacion_bachillerato.md)
+- [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
 

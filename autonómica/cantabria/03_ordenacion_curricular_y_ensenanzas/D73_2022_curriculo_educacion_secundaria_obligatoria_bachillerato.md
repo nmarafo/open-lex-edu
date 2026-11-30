@@ -33,10 +33,12 @@ fundamentos_derecho:
 - norma_id: norm-es-rd-217-2022
 - norma_id: norm-es-rd-243-2022
 - norma_id: norm-ctb-o-40-2022
+- norma_id: norm-ctb-d78-2019
+- norma_id: norm-ctb-o41-2022
 ---
 # Decreto 73/2022, de 27 de julio, por el que se establece el currículo de la Educación Secundaria Obligatoria y del Bachillerato en la Comunidad Autónoma de Cantabria
 
-Véase la Orden EDU/41/2022 de 8 de agosto por la que se regulan los programas de diversificación curricular en los centros que imparten Educación Secundaria Obligatoria en la Comunidad Autónoma de Cantabria («B.O.C.» 12 agosto). LE0000736066_20220813
+Véase la [Orden EDU/41/2022](./O41_2022_programas_diversificacion_curricular_educacion_secundaria_obligatoria_cantabria.md) de 8 de agosto por la que se regulan los programas de diversificación curricular en los centros que imparten Educación Secundaria Obligatoria en la Comunidad Autónoma de Cantabria («B.O.C.» 12 agosto). LE0000736066_20220813
 
 Véase la [Orden EDU/40/2022](./O40_2022_instrucciones_implantacion_educacion_secundaria_obligatoria_cantabria.md), de 8 de agosto, por la que se dictan instrucciones para la implantación de la Educación Secundaria Obligatoria en la Comunidad Autónoma de Cantabria («B.O.C.» 12 agosto). LE0000736064_20220813
 
@@ -816,7 +818,7 @@ La Consejería competente en materia de Educación fomentará la calidad, equida
 
 El modelo de atención a la diversidad en Cantabria se establece en el
 
-Decreto 78/2019, de 24 de mayo
+[Decreto 78/2019](../06_atencion_diversidad_y_orientacion/D78_2019_ordenacion_atencion_diversidad_centros_docentes_cantabria.md), de 24 de mayo
 
 , de ordenación de la atención a la diversidad en los centros públicos y privados concertados que imparten enseñanzas no universitarias en la Comunidad Autónoma de Cantabria, sin perjuicio de lo dispuesto en la
 
@@ -2026,4 +2028,6 @@ ANEXO  II-C CONTINUIDAD ENTRE MATERIAS DE BACHILLERATO
 - [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
 - [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
 - [**Orden EDU/40/2022**](./O40_2022_instrucciones_implantacion_educacion_secundaria_obligatoria_cantabria.md)
+- [**D78/2019**](../06_atencion_diversidad_y_orientacion/D78_2019_ordenacion_atencion_diversidad_centros_docentes_cantabria.md)
+- [**O41/2022**](./O41_2022_programas_diversificacion_curricular_educacion_secundaria_obligatoria_cantabria.md)
 

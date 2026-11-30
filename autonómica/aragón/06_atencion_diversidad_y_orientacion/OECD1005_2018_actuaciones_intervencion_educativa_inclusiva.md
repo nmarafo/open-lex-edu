@@ -35,8 +35,10 @@ relaciones:
       inclusiva
 fundamentos_derecho:
 - norma_id: norm-ara-d188-2017
+- norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-ara-d73-2011
 ---
-
 # Orden ECD/1005/2018, de 7 de junio, por la que se regulan las actuaciones de intervención educativa inclusiva en los centros docentes públicos y privados concertados de la Comunidad Autónoma de Aragón
 
 ## Preámbulo
@@ -65,7 +67,7 @@ Así mismo es importante tener en cuenta la atención a las condiciones sociofam
 como uno de los factores que pueden ser origen de desigualdades, potenciar el papel activo
 de las familias y su responsabilidad compartida con el resto de agentes y entornos, así como
 tener en cuenta la diversidad familiar de nuestro alumnado.
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación, establece en su artículo 1 los prin­
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece en su artículo 1 los prin­
 cipios en los que se inspira el sistema educativo, entre los que se encuentran la calidad de la
 educación para todo el alumnado; la equidad que garantice la igualdad de derechos y de
 oportunidades, la no discriminación y la inclusión educativa; la flexibilidad para adecuar la
@@ -73,7 +75,7 @@ educación a la diversidad de aptitudes, intereses, expectativas y necesidades d
 la educación a lo largo de toda la vida, la autonomía para establecer y adecuar las actua­
 ciones organizativas y curriculares y la participación de la comunidad educativa en la organi­
 zación, gobierno y funcionamiento de los centros docentes.
-El Decreto 73/2011, de 22 de marzo, del Gobierno de Aragón, por el que se establece la
+El [Decreto 73/2011](../07_convivencia_bienestar_y_protocolos/D73_2011_carta_derechos_deberes_normas_convivencia.md), de 22 de marzo, del Gobierno de Aragón, por el que se establece la
 Carta de derechos y deberes de los miembros de la comunidad educativa y las bases de las
 normas de convivencia en los centros educativos no universitarios de la Comunidad Autó­
 noma de Aragón, en su artículo 8 reconoce el derecho del alumnado a recibir orientación
@@ -82,7 +84,7 @@ según sus capacidades, aspiraciones e intereses; de manera especial, se cuidar�
 ción escolar y profesional del alumnado con discapacidad, con carencias sociales o cultu­
 rales, excluyendo toda diferenciación por razón de sexo o cualquier otra condición o circuns­
 tancia personal, económica o social.
-El Decreto 188/2017, de 28 de noviembre, por el que se regula la respuesta educativa in­
+El [Decreto 188/2017](./D188_2017_respuesta_educativa_inclusiva_convivencia.md), de 28 de noviembre, por el que se regula la respuesta educativa in­
 clusiva y la convivencia en las comunidades educativas de la Comunidad Autónoma de
 Aragón, fundamenta dicha respuesta en unos principios que rigen los seis capítulos que lo
 componen y destaca la responsabilidad de los centros educativos, como garantes de la inclu­
@@ -96,7 +98,7 @@ necer y progresar en el sistema educativo. La prevención y la respuesta anticip
 ración y coordinación dentro y fuera del centro educativo, el cambio de metodología en el aula
 y la participación de la comunidad educativa son las premisas desde las que decidir la res­
 puesta educativa más inclusiva para todo el alumnado.
-La disposición final primera del Decreto 188/2017, de 28 de noviembre, del Gobierno de
+La disposición final primera del [Decreto 188/2017](./D188_2017_respuesta_educativa_inclusiva_convivencia.md), de 28 de noviembre, del Gobierno de
 Aragón, faculta al Departamento competente en materia de educación no universitaria a dictar
 cuantas disposiciones sean precisas para el desarrollo y ejecución de lo previsto en el men­
 cionado decreto.
@@ -118,7 +120,7 @@ educativo, encomendándole igualmente las funciones relativas a la promoción de
 de equidad e inclusión en educación, de atención a las necesidades específicas del alum­
 nado, de compensación de desigualdades educativas, de la atención a la diversidad y pro­
 gramas de apoyo educativo.
-En su virtud, de conformidad con lo establecido en el Decreto 188/2017, de 28 de no­
+En su virtud, de conformidad con lo establecido en el [Decreto 188/2017](./D188_2017_respuesta_educativa_inclusiva_convivencia.md), de 28 de no­
 viembre, del Gobierno de Aragón, vistos los informes preceptivos que obran en el expediente,
 dispongo:
 
@@ -135,8 +137,8 @@ siva a la diversidad del alumnado.
 nidad Autónoma de Aragón.
 3. En el caso de los centros docentes privados, será aplicable en todos aquellos aspectos
 que no contravengan lo establecido en su normativa específica. De conformidad con el ar­
-tículo 25 de la Ley Orgánica 8/1985, de 3 de julio, reguladora del derecho a la educación,
-según la redacción dada por la Ley Orgánica 2/2006, de 3 de mayo, de Educación, los centros
+tículo 25 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del derecho a la educación,
+según la redacción dada por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, los centros
 privados no concertados gozarán de autonomía para establecer su régimen interno, selec­
 cionar su profesorado de acuerdo con la titulación exigida por la legislación vigente, elaborar
 el proyecto educativo, organizar la jornada en función de las necesidades sociales y educa­
@@ -147,7 +149,7 @@ económico.
 ### Artículo 2. Principios rectores.
 
 La respuesta educativa inclusiva que los centros proporcionen a todo el alumnado se re­
-girá por los principios recogidos en el artículo 3 del Decreto 188/2017, de 28 de noviembre,
+girá por los principios recogidos en el artículo 3 del [Decreto 188/2017](./D188_2017_respuesta_educativa_inclusiva_convivencia.md), de 28 de noviembre,
 del Gobierno de Aragón, por el que se regula la respuesta educativa inclusiva y la convivencia
 en las comunidades educativas de la Comunidad Autónoma de Aragón.
 
@@ -340,7 +342,7 @@ ACTUACIONES DE INTERVENCIÓN EDUCATIVA
 1. Las actuaciones de intervención educativa son todas aquellas acciones educativas in­
 tencionadas, planificadas y evaluables, que se desarrollan en los centros docentes para dar
 respuesta a la diversidad del alumnado.
-2. De acuerdo con lo dispuesto en el Decreto 188/2017, de 28 de noviembre, del Gobierno
+2. De acuerdo con lo dispuesto en el [Decreto 188/2017](./D188_2017_respuesta_educativa_inclusiva_convivencia.md), de 28 de noviembre, del Gobierno
 de Aragón, las actuaciones de intervención educativa inclusiva, pueden ser generales y espe­
 cíficas.
 
@@ -1278,7 +1280,7 @@ mentos curriculares que se prevé que el alumno no puede adquirir.
 
 ### Artículo 35. Cambio de tipo de centro.
 
-1. De conformidad con lo establecido en el artículo 11.7 del Decreto 188/2017, de 28 de
+1. De conformidad con lo establecido en el artículo 11.7 del [Decreto 188/2017](./D188_2017_respuesta_educativa_inclusiva_convivencia.md), de 28 de
 noviembre, del Gobierno de Aragón, en función de los recursos existentes para dar respuesta
 a las necesidades educativas del alumnado existen tres tipos de centro docente: ordinario, de
 atención educativa preferente y de educación especial.
@@ -1601,7 +1603,7 @@ para su integridad física o para la de los demás.
 
 En relación con la protección de datos personales del alumnado relacionados con los as­
 pectos regulados en la presente orden, se aplicará lo dispuesto en la Disposición adicional
-vigesimotercera de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, modificada por la
+vigesimotercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por la
 Ley 8/2013, de 9 de diciembre, para la mejora de la calidad educativa, en su redacción vi­
 gente.
 
@@ -1850,6 +1852,7 @@ csv: BOA20180618003
 Boletín Oficial de Aragón
 Núm. 116
 19718
+
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
@@ -1859,3 +1862,7 @@ Núm. 116
 
 ### Fundamentos de Derecho
 - [**D188/2017**](./D188_2017_respuesta_educativa_inclusiva_convivencia.md)
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**D73/2011**](../07_convivencia_bienestar_y_protocolos/D73_2011_carta_derechos_deberes_normas_convivencia.md)
+

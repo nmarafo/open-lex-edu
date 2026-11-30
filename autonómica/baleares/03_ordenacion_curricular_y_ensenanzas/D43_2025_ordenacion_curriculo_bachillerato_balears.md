@@ -25,12 +25,24 @@ tags:
 - Illes Balears
 relaciones:
   deroga:
-  - norm-bal-d33-2022
+  - norma_id: norm-bal-d33-2022
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-rd-243-2022
+- norma_id: norm-es-2007-6115
+- norma_id: norm-es-2010-11426
+- norma_id: norm-es-2015-8043
+- norma_id: norm-es-2023-9553
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-1-2004
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-bal-d30-2022
+- norma_id: norm-bal-d31-2022
+- norma_id: norm-bal-d32-2022
+- norma_id: norm-bal-d33-2022
+- norma_id: norm-bal-d4-2023
+- norma_id: norm-bal-l1-2022
 ---
-
 # Decreto 43/2025, de 1 de agosto, por el que se establecen la ordenación y el currículo del Bachillerato en las Illes Balears
 
 ## Preámbulo
@@ -288,7 +300,7 @@ El derecho fundamental a la educación, recogido en el
 
 , exige a los poderes públicos, entre otros aspectos, garantizar este derecho mediante la programación general de la enseñanza, con la participación efectiva de todos los sectores afectados. La preocupación por ofrecer una educación que, a lo largo de toda la vida, atienda todos los ámbitos del desarrollo personal, emocional, social y profesional y dé respuesta a las múltiples y varias demandas sociales, culturales y personales de los diferentes colectivos implicados en la educación exige que la organización curricular, en consonancia con la normativa básica y con las competencias otorgadas a la Comunidad Autónoma de las Illes Balears en materia educativa, se adapte a las nuevas demandas y contextos.
 La
-Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE)
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE)
 , modificada por la
 Ley Orgánica 3/2020, de 29 de diciembre (LOMLOE)
 , define el currículo como el conjunto de objetivos, competencias, contenidos, métodos pedagógicos y criterios de evaluación propios de cada enseñanza. Su configuración se orienta a garantizar el desarrollo educativo de los alumnos y la formación integral, potenciar el pleno desarrollo de su personalidad y ofrecerles las herramientas necesarias para ejercer plenamente los derechos humanos y la ciudadanía activa y democrática. En ningún caso, el currículo puede convertirse en una barrera que conduzca al abandono escolar o limite el derecho a la educación.
@@ -305,13 +317,13 @@ El marco normativo habilitante en educación se fundamenta en instrumentos inter
 Tratado de Lisboa
 establece la cooperación educativa dentro de la UE, mientras que la Resolución del Consejo de 2008 impulsa la orientación a lo largo de la vida. La Agenda 2030 y la Declaración de Incheon de la UNESCO refuerzan el compromiso global con el ODS 4. Finalmente, la Recomendación del Consejo de 2018 destaca los valores comunes, la cohesión social y la dimensión europea de la educación, configurando un marco compartido para sistemas educativos más justos y sostenibles.
 El
-Real Decreto 243/2022, de 5 de abril
+[Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril
 , por el cual se establecen la ordenación y las enseñanzas mínimas de Bachillerato, establece que las Administraciones educativas son las responsables de establecer el currículo correspondiente para su ámbito territorial.
 Así mismo, la
 LOMLOE
 dispone que las Administraciones educativas deben revisar periódicamente los currículos para adecuarlos a los avances del conocimiento, así como a los cambios y las nuevas exigencias de su ámbito local, de la sociedad española y del contexto europeo e internacional.
 Este Real Decreto determina los aspectos básicos del currículo, así como otros aspectos de su ordenación, tales como la evaluación y la promoción, la atención a las diferencias individuales, la autonomía de los centros y los documentos e informes de evaluación. Corresponde, por lo tanto, a los centros, si procede, desarrollar y completar el currículo de las diferentes etapas y ciclos en el uso de su autonomía, tal como se recoge en el capítulo ii del título v de la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , modificada por la
 Ley Orgánica 3/2020, de 29 de diciembre (LOMLOE)
 .
@@ -344,34 +356,34 @@ Ley 3/1986, de 29 de abril
 
 .
 La
-Ley 1/2022, de 8 de marzo
+[Ley 1/2022](../01_marco_normativo_general_y_organico/L1_2022_educacion_illes_balears.md), de 8 de marzo
 , de educación de las Illes Balears, tiene como objetivo principal la mejora de la calidad de la educación en las Illes Balears y establece un marco estable para garantizar el proceso de mejora continua del sistema educativo de las Illes Balears. En este sentido, tiene en cuenta las nuevas demandas sociales respecto de la educación para ser capaces de reafirmar la confianza en el sistema educativo y promover un nuevo impulso a las vías del éxito educativo. Por otro lado, la mejora de la calidad requiere el diálogo permanente con la comunidad educativa y todos los agentes implicados, desde un compromiso colectivo para la investigación de las respuestas más adecuadas a las necesidades que el sistema plantea.
 En virtud de la normativa mencionada se dictó el
-Decreto 33/2022, de 1 de agosto
+[Decreto 33/2022](./D33_2022_curriculo_bachillerato.md), de 1 de agosto
 , por el cual se establece el currículo del Bachillerato en las Illes Balears.
 La regulación actual de la evaluación de la etapa se establece en la
 LOMLOE
 , en el
-Real Decreto 243/2022, de 5 de abril
+[Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril
 , y en el
-Decreto 33/2022, de 1 de agosto
+[Decreto 33/2022](./D33_2022_curriculo_bachillerato.md), de 1 de agosto
 , modificado por el
 Decreto 18/2025, de 9 de mayo
 , de modificación del
-Decreto 30/2022, de 1 de agosto
+[Decreto 30/2022](./D30_2022_curriculo_evaluacion_educacion_infantil.md), de 1 de agosto
 , por el cual se establece el currículo y la evaluación de la educación infantil en las Illes Balears; del
-Decreto 31/2022, de 1 de agosto
+[Decreto 31/2022](./D31_2022_curriculo_educacion_primaria.md), de 1 de agosto
 , por el cual se establece el currículo de la educación primaria en las Illes Balears; del
-Decreto 32/2022, de 1 de agosto
+[Decreto 32/2022](./D32_2022_curriculo_educacion_secundaria_obligatoria.md), de 1 de agosto
 , por el cual se establece el currículo de la educación secundaria obligatoria en las Illes Balears; y del
-Decreto 33/2022, de 1 de agosto
+[Decreto 33/2022](./D33_2022_curriculo_bachillerato.md), de 1 de agosto
 , por el cual se establece el currículo de Bachillerato en las Illes Balears. La regulación específica de la evaluación, promoción y titulación de esta etapa, de acuerdo con lo establecido en este Decreto, se debe desplegar mediante una orden específica del consejero de Educación y Universidades.
 III
 Son muchos los cambios que se han producido en los últimos años en los comportamientos sociales, cambios que también afectan al papel de la educación y la percepción que la sociedad tiene de ella. Entre estos cambios cabe destacar el uso generalizado de las tecnologías de la información y de la comunicación en múltiples aspectos de la vida cotidiana, lo cual modifica la manera en que las personas participan en la sociedad, así como sus capacidades para construir la propia personalidad y continuar aprendiendo a lo largo de la vida.
 Ante este contexto, el sistema educativo no puede permanecer ajeno a los continuos cambios, los cuales deben tener un reflejo claro en los procesos de aprendizaje de las personas a lo largo de la vida. Ello requiere la adopción de varios enfoques pedagógicos que permitan adaptar la formación a las necesidades presentes y futuras y responder así a la demanda social de un sistema educativo moderno, flexible, abierto, multilingüe y cosmopolita, capaz de potenciar al máximo las habilidades y el talento de los alumnos.
 Vivimos en una sociedad globalizada, diversa y en transformación constante, que exige garantizar una convivencia cívica, inclusiva e igualitaria, y afrontar desafíos como el cambio climático y la digitalización acelerada. En este marco, el sistema educativo debe evolucionar para dar respuesta a las necesidades de una ciudadanía activa, crítica y comprometida con los valores universales. Ello requiere tener presentes, entre otros, los derechos de los alumnos como principio rector; la igualdad de género, el aprendizaje de la igualdad efectiva de mujeres y hombres, la prevención de la violencia de género y el respeto a la diversidad afectivo-sexual a través de la coeducación; la inclusión educativa para que todos los alumnos tengan garantías de éxito en la educación por medio de la dinámica de mejora continua de los centros docentes y la mayor personalización del aprendizaje; la importancia de atender al desarrollo sostenible que incluye la educación ambiental y para la transición ecológica, además de la educación para la paz y los derechos humanos, la comprensión internacional y la educación intercultural, y también el cambio digital que se produce en nuestras sociedades y que forzosamente afecta a la actividad educativa.
 Así mismo, se deben adoptar las medidas necesarias para garantizar que se cumple lo establecido en la
-Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres
+[Ley Orgánica 3/2007](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md), de 22 de marzo, para la igualdad efectiva de mujeres y hombres
 ; la
 Ley 11/2016, de 28 de julio
 , de igualdad de mujeres y hombres; y la
@@ -389,29 +401,29 @@ La revisión del currículo actual es necesaria por varios motivos. Uno de los p
 LOMLOE
 define el currículo como «el conjunto de objetivos, competencias, contenidos, métodos pedagógicos y criterios de evaluación de cada una de las enseñanzas», los reales decretos de enseñanzas mínimas también introducen el concepto de saberes básicos, definidos como los conocimientos, destrezas y actitudes que constituyen los contenidos propios de un área, materia o ámbito y que son necesarios para la adquisición de las competencias específicas.
 Así, la nueva terminología ha generado cierta confusión dentro de la comunidad educativa, puesto que no quedan claramente establecidos los límites entre ambos conceptos, ni las situaciones en que hay que referirse a cada uno de ellos. La carencia de claridad dificulta la tarea de los docentes y de los equipos pedagógicos a la hora de planificar y desarrollar el currículo de manera coherente. Por este motivo, se considera necesario unificar y delimitar el alcance conceptual de los términos contenidos y saberes básicos, con el objetivo de facilitar la programación docente y mejorar la comprensión y la aplicación del currículo en los diferentes contextos educativos.
-Seguidamente, el Decreto 33/2022, que concretaba el
-Real Decreto 243/2022
+Seguidamente, el [Decreto 33/2022](./D33_2022_curriculo_bachillerato.md), que concretaba el
+[Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
 , limitaba la autonomía pedagógica de los docentes y centros. Esto se debe al hecho de que preveía las situaciones de aprendizaje como la única forma de organización curricular, sin tener en cuenta las necesarias adaptaciones al contexto y a la realidad de cada centro, ni a la diversidad propia de cada materia, hecho que dificultaba la tarea docente.
 En este contexto, es importante señalar que una estructuración adecuada del currículo puede tener efectos positivos en el aprendizaje de los alumnos. La estructuración permite homogeneizar criterios dentro de la comunidad educativa, facilita la movilidad de los alumnos y los profesores, orienta el trabajo docente, simplifica la programación y adapta el currículo a la realidad de cada centro y de cada grupo. Sin embargo, es necesario tener presente que la estructuración del currículo no debe suponer rigidez ni convertirse en una barrera para ciertos alumnos. Por este motivo, el nuevo diseño curricular apuesta por una estructura flexible que permita la autonomía de los centros. En esta línea, se aclaran los criterios de evaluación establecidos en el Real Decreto, de forma que se facilite la tarea docente sin comprometer la flexibilidad necesaria para atender a la diversidad y el desarrollo integral de todos los alumnos.
 Por otro lado, otra cuestión que genera incertidumbre es la necesidad de calificar sistemáticamente todos los criterios de evaluación, asignando una ponderación específica. La exigencia iba más allá de lo que establecía la normativa básica y dificultaba que los centros pudieran ajustar su diseño curricular a las necesidades de los alumnos y a las particularidades de la comunidad educativa. Además, el decreto anterior dejaba absolutamente todos los aspectos relativos a la evaluación a la espera de una regulación posterior.
 Así mismo, también cabe destacar que el
-Decreto 33/2022, de 1 de agosto
+[Decreto 33/2022](./D33_2022_curriculo_bachillerato.md), de 1 de agosto
 , introducía por primera vez la propuesta pedagógica, la cual no puede sustituir, por sus carencias, la programación didáctica necesaria para garantizar que las materias se impartan en las condiciones más coherentes posibles para todos los alumnos. Igualmente, las situaciones de aprendizaje tampoco pueden sustituir, en todos los casos, la programación didáctica. En consecuencia, es necesario redefinir los documentos programáticos destinados al desarrollo del currículo, así como los elementos que los integran.
 Con esta finalidad y para dar respuesta a las propuestas de mejora manifestadas por una parte de la comunidad educativa con relación al
-Decreto 33/2022, de 1 de agosto
+[Decreto 33/2022](./D33_2022_curriculo_bachillerato.md), de 1 de agosto
 , que regula el currículo de Bachillerato en las Illes Balears, la Consejería de Educación y Universidades recogió una serie de aportaciones a través del Servicio de Ordenación Educativa de la Dirección General de Formación Profesional y Ordenación Educativa. Con la voluntad de integrar estos aspectos en la normativa autonómica, se publicó el
 Decreto 18/2025, de 9 de mayo
 , de modificación del
-Decreto 30/2022, de 1 de agosto
+[Decreto 30/2022](./D30_2022_curriculo_evaluacion_educacion_infantil.md), de 1 de agosto
 , por el cual se establecen el currículo y la evaluación de la educación infantil en las Illes Balears; del
-Decreto 31/2022, de 1 de agosto
+[Decreto 31/2022](./D31_2022_curriculo_educacion_primaria.md), de 1 de agosto
 , por el cual se establece el currículo de la educación primaria en las Illes Balears; del
-Decreto 32/2022, de 1 de agosto
+[Decreto 32/2022](./D32_2022_curriculo_educacion_secundaria_obligatoria.md), de 1 de agosto
 , por el cual se establece el currículo de la educación secundaria obligatoria en las Illes Balears; y del
-Decreto 33/2022, de 1 de agosto
+[Decreto 33/2022](./D33_2022_curriculo_bachillerato.md), de 1 de agosto
 , por el cual se establece el currículo de Bachillerato en las Illes Balears. Sin embargo, durante la tramitación del proyecto de Decreto 18/2025 se constató que las modificaciones que se habían planteado no eran suficientes para abordar en profundidad las necesidades detectadas. Por este motivo, el Gobierno de las Illes Balears encomendó a un grupo de expertos independientes de diferentes comunidades autónomas la elaboración de un análisis del sistema educativo de nuestra Comunidad y de los currículos vigentes.
 El 31 de octubre de 2024 se publicó el informe final de la comisión, titulado Análisis y propuestas para la mejora del sistema educativo y los currículos de la educación infantil, educación primaria, ESO y Bachillerato de las Illes Balears. El informe pone de manifiesto la necesidad de hacer cambios sustanciales en el currículo de Bachillerato, unos ajustes que no pueden ser abordados mediante una simple modificación del
-Decreto 33/2022, de 1 de agosto
+[Decreto 33/2022](./D33_2022_curriculo_bachillerato.md), de 1 de agosto
 , sino que requieren la redacción y la aprobación de un nuevo decreto que integre las reformas de manera coherente y completa.
 Por todo ello, y de acuerdo con el
 
@@ -578,7 +590,7 @@ Competencia en conciencia y expresión culturales
 Las enseñanzas que establece este Decreto tienen por objeto garantizar el desarrollo de las competencias clave.
 3.
 El anexo I del
-Real Decreto 243/2022, de 5 de abril
+[Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril
 , por el cual se establecen la ordenación y las enseñanzas mínimas del Bachillerato, define cada una de las competencias clave, así como los descriptores operativos del grado de adquisición de las mismas previsto al finalizar la etapa.
 Artículo 10
 Competencias específicas, criterios de evaluación y saberes básicos
@@ -793,7 +805,7 @@ Horario
 De acuerdo con el
 artículo 129
 y la disposición adicional decimoséptima de la
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 , el claustro de profesores debe aprobar los criterios pedagógicos para elaborar el horario semanal. En los centros privados no concertados, la titularidad debe designar al responsable.
 2.
 El horario lectivo semanal de los alumnos de Bachillerato es de treinta y tres periodos lectivos por curso. Estos periodos lectivos se deben distribuir de lunes a viernes y se pueden desarrollar en jornada continua o partida, de acuerdo con la normativa vigente.
@@ -801,7 +813,7 @@ El horario lectivo semanal de los alumnos de Bachillerato es de treinta y tres p
 En el anexo 7 de este Decreto se establece el horario lectivo semanal para cada curso y para las diferentes materias de Bachillerato.
 4.
 Con el fin de adecuar el acceso al currículo a alumnos con necesidades específicas de apoyo educativo, los centros, con la autorización previa de la Dirección General de Primera Infancia, Atención a la Diversidad y Mejora Educativa, pueden adoptar, por un periodo transitorio que será revisado periódicamente, una distribución horaria diferente a la que se establece en el anexo 7, respetando en todo caso el cómputo global anual de cada una de las materias establecido en el anexo IV del
-Real Decreto 243/2022, de 5 de abril
+[Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril
 , por el cual se establece la ordenación y las enseñanzas mínimas del Bachillerato.
 5.
 Las materias de Lengua Catalana y Literatura y Lengua Castellana y Literatura deben tener la misma carga horaria.
@@ -958,7 +970,7 @@ Participación y derecho a la información de padres o tutores legales y alumnos
 Los alumnos y, si son menores de edad, los padres o tutores legales, deben participar y apoyar la evolución de su proceso educativo facilitando la información relevante, conociendo las decisiones relativas a la evaluación y colaborando en las medidas que adopte el centro para facilitar su progreso educativo.
 2.
 Tienen derecho, además, a conocer las decisiones relativas a su evaluación, promoción y titulación, así como al acceso a la parte de los documentos oficiales de evaluación referida al alumno y a las pruebas y documentos de las evaluaciones que se le realicen, sin perjuicio del respeto a las garantías establecidas en la
-Ley Orgánica 3/2018, de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales
+[Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales
 y el resto de normativa aplicable en materia de protección de datos de carácter personal.
 3.
 Los derechos a los cuales hace referencia el apartado anterior se hacen extensivos a los alumnos mayores de edad, sin perjuicio de que sus padres o tutores legales puedan hacerlos igualmente efectivos si justifican el interés legítimo.
@@ -1042,9 +1054,9 @@ LOMLOE
 .
 3.
 Los documentos oficiales de evaluación y sus procedimientos de validación descritos en los apartados anteriores se podrán sustituir por los equivalentes realizados por medios electrónicos, informáticos o telemáticos, siempre que quede garantizada la autenticidad, integridad, conservación y se cumplan las garantías y los requisitos establecidos por la
-Ley Orgánica 3/2018, de 5 de diciembre
+[Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre
 y por la
-Ley 39/2015, de 1 de octubre
+[Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre
 , así como por la normativa que las desarrolla.
 4.
 El expediente electrónico del alumno debe estar constituido, como mínimo, por los datos contenidos en los documentos oficiales de evaluación y debe cumplir lo establecido en el
@@ -1109,9 +1121,9 @@ Artículo 43
 Autonomía de los centros
 1.
 La Consejería de Educación y Universidades debe facilitar a los centros el ejercicio de su autonomía pedagógica, de organización y de gestión, en los términos recogidos en el
-Real Decreto 243/2022
+[Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
 y en el
-Decreto 4/2023, de 13 de febrero
+[Decreto 4/2023](../02_gestion_y_administracion_centros/D4_2023_reglamento_organico_escuelas_infantiles_publicas_primer_ciclo.md), de 13 de febrero
 , por el cual se aprueba el Reglamento orgánico de las escuelas infantiles públicas, los colegios de educación primaria, los colegios de educación infantil y primaria, los colegios de educación infantil y primaria integrados con enseñanzas elementales de música, los colegios de educación infantil y primaria integrados con educación secundaria y los institutos de educación secundaria de la Comunidad Autónoma de las Illes Balears.
 2.
 Los centros deben desarrollar, completar y adaptar los currículos e incorporarlos a su proyecto educativo, que debe impulsar y desarrollar los principios, objetivos y metodología propios de un aprendizaje competencial orientado al ejercicio de una ciudadanía activa.
@@ -1171,7 +1183,7 @@ Artículo 46
 Materiales didácticos
 1.
 Corresponde a los centros educativos, en el marco de su autonomía pedagógica, elegir, si procede, los materiales didácticos, siempre que se adapten al rigor científico adecuado a la edad de los alumnos y al currículo establecido por la Consejería de Educación y Universidades. Los materiales deben reflejar y fomentar el respeto a los principios, valores, libertades, derechos y deberes constitucionales y estatutarios, entre ellos el fomento de una selección y uso responsable y respetuoso con el medio ambiente, así como a los principios y valores recogidos en la
-Ley Orgánica 1/2004, de 28 de diciembre
+[Ley Orgánica 1/2004](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre
 , de medidas de protección integral ante la violencia de género, a los cuales debe ajustarse toda la actividad educativa.
 2.
 El DIE debe velar por que los materiales didácticos fomenten la igualdad entre hombres y mujeres y se eliminen los estereotipos sexistas o discriminatorios.
@@ -1204,13 +1216,13 @@ LOMLOE
 .
 2.
 La asignación de materias a las especialidades docentes de los cuerpos de catedráticos y profesores de enseñanza secundaria es la que determina el
-Real Decreto 286/2023, de 18 de abril
+[Real Decreto 286/2023](../../../estatal/08_personal_docente/RD286_2023_regula_asignacion_materias_educacion_secundaria_obligatoria.md), de 18 de abril
 , por el cual se regula la asignación de materias en la educación secundaria obligatoria y en el Bachillerato para las especialidades de distintos cuerpos de funcionarios docentes, y se modifican diversas normas relativas al profesorado de enseñanzas no universitarias.
 3.
 En cuanto a las exigencias de titulación y especialización de los profesores de centros privados, concertados y no concertados, se debe tener en cuenta el
-Real Decreto 860/2010, de 2 de julio
+[Real Decreto 860/2010](../../../estatal/02_gestion_y_administracion_centros/RD860_2010_regulan_condiciones_formacion_inicial_profesorado_centros.md), de 2 de julio
 , por el cual se regulan las condiciones de formación inicial del profesorado de los centros privados para ejercer la docencia en las enseñanzas de educación secundaria obligatoria o de Bachillerato, modificado por el
-Real Decreto 665/2015
+[Real Decreto 665/2015](../../../estatal/02_gestion_y_administracion_centros/RD665_2015_desarrollan_determinadas_disposiciones_relativas_ejercicio_docencia.md)
 .
 4.
 Los profesores de la especialidad de Lengua Catalana y Literatura también pueden impartir, además de Lengua Catalana y Literatura I y II, las materias Literatura Universal, Artes Escénicas y Literatura Dramática.
@@ -1251,7 +1263,7 @@ Los centros podrán, con el acuerdo previo del claustro en cuanto a los aspectos
 
 Protección de datos de carácter personal
 En relación con los datos de carácter personal de los interesados en los procedimientos que se regulan en este Decreto, se debe cumplir lo previsto en la disposición adicional vigésimo tercera de la LOE; en la
-Ley Orgánica 3/2018, de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales
+[Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales
 ; en el
 Reglamento (UE) 2016/679 del Parlamento y del Consejo, de 27 de abril de 2016
 , relativo a la protección de las personas físicas en cuanto al tratamiento de datos personales y a la libre circulación de dichos datos y por el cual se deroga la
@@ -1293,7 +1305,7 @@ Obtención de nuevas modalidades del Bachillerato
 Los alumnos que hayan obtenido el título de Bachiller en una determinada modalidad pueden obtener cualquiera de las otras modalidades mediante la superación de las materias específicas de modalidad de primer y segundo curso que, de acuerdo con lo previsto en este Decreto, se requieren para la modalidad elegida.
 2.
 La medida es aplicable a los alumnos que han obtenido el título de Bachiller al amparo del
-Real Decreto 243/2022
+[Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
 , por el que se establece la ordenación y las enseñanzas mínimas del Bachillerato.
 
 ### Disposición adicional séptima
@@ -1340,7 +1352,7 @@ Las materias de TRB I y TRB II deben quedar extintas a partir del curso 2026-202
 
 1.
 Queda derogado el
-Decreto 33/2022, de 1 de agosto
+[Decreto 33/2022](./D33_2022_curriculo_bachillerato.md), de 1 de agosto
 , por el cual se establece el currículo del Bachillerato en las Illes Balears.
 LE0000735446_20250511
 2.
@@ -1389,5 +1401,29 @@ Este Decreto entra en vigor el día siguiente a la publicación en el Boletín O
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Deroga**: [**D33_2022**](./D33_2022_curriculo_bachillerato.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
+- [**BOE-A-2007-6115**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+- [**BOE-A-2010-11426**](../../../estatal/02_gestion_y_administracion_centros/RD860_2010_regulan_condiciones_formacion_inicial_profesorado_centros.md)
+- [**BOE-A-2015-8043**](../../../estatal/02_gestion_y_administracion_centros/RD665_2015_desarrollan_determinadas_disposiciones_relativas_ejercicio_docencia.md)
+- [**BOE-A-2023-9553**](../../../estatal/08_personal_docente/RD286_2023_regula_asignacion_materias_educacion_secundaria_obligatoria.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**D30_2022**](./D30_2022_curriculo_evaluacion_educacion_infantil.md)
+- [**D31_2022**](./D31_2022_curriculo_educacion_primaria.md)
+- [**D32_2022**](./D32_2022_curriculo_educacion_secundaria_obligatoria.md)
+- [**D33_2022**](./D33_2022_curriculo_bachillerato.md)
+- [**D4/2023**](../02_gestion_y_administracion_centros/D4_2023_reglamento_organico_escuelas_infantiles_publicas_primer_ciclo.md)
+- [**L 1/2022**](../01_marco_normativo_general_y_organico/L1_2022_educacion_illes_balears.md)
 

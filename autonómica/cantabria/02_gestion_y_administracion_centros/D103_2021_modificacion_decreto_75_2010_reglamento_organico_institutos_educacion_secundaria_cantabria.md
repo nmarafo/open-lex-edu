@@ -26,12 +26,13 @@ tags:
 - Cantabria
 relaciones:
   modifica:
-  - norm-ctb-d75-2010
+  - norma_id: norm-ctb-d75-2010
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-ctb-d75-2010
+- norma_id: norm-es-l-40-2015
+- norma_id: norm-ctb-d78-2019
 ---
-
 # Decreto 103/2021, de 25 de noviembre, que modifica el Decreto 75/2010, de 11 de noviembre, por el que se aprueba el Reglamento Orgánico de los Institutos de Educación Secundaria en el ámbito territorial de la Comunidad Autónoma de Cantabria
 
 ## Preámbulo
@@ -62,7 +63,7 @@ Sumario
 Expandir / Contraer índice sistemático
 INTRODUCCION
 Artículo único
-Modificación del Decreto 75/2010, de 11 de noviembre, por el que se aprueba el Reglamento Orgánico de los Institutos de Educación Secundaria en el ámbito territorial de la Comunidad Autónoma de Cantabria
+Modificación del [Decreto 75/2010](./D75_2010_reglamento_organico_institutos_educacion_secundaria_cantabria.md), de 11 de noviembre, por el que se aprueba el Reglamento Orgánico de los Institutos de Educación Secundaria en el ámbito territorial de la Comunidad Autónoma de Cantabria
 
 ### DISPOSICIÓN ADICIONAL
 
@@ -79,9 +80,9 @@ Habilitación normativa
 Segunda
 Entrada en vigor
 El Reglamento Orgánico de los Institutos de Educación Secundaria en el ámbito territorial de la Comunidad Autónoma de Cantabria, aprobado por
-Decreto 75/2010, de 11 de noviembre
+[Decreto 75/2010](./D75_2010_reglamento_organico_institutos_educacion_secundaria_cantabria.md), de 11 de noviembre
 , estableció el marco organizativo para estos centros, acorde con la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 (LOE). Este se configuró en base a los principios que presidían dicha Ley: proporcionar una educación de calidad a la ciudadanía en todos los niveles, hacer partícipes a todos los componentes de la comunidad educativa para conseguirlo y comprometerse con los objetivos educativos planteados por la Unión Europea.
 Posteriormente la
 Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa
@@ -89,7 +90,7 @@ Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa
 La
 Ley Orgánica 3/2020, de 29 de diciembre
 , por la que se modifica la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , además de conceder importancia a varios enfoques que resultan claves para adaptar el sistema educativo al tiempo actual, presta de nuevo particular atención a la autonomía de los centros docentes, tanto en lo pedagógico, a través de la elaboración de sus proyectos educativos, como en lo que respecta a la gestión económica de los recursos y a la elaboración de sus Normas de organización y funcionamiento, otorgando un protagonismo, que había sido limitado mediante las últimas modificaciones normativas, a los órganos colegiados de control y gobierno de los centros.
 Por lo que se refiere al currículo, se da una nueva redacción a su definición y a sus elementos básicos, tratando de garantizar una estructura al servicio de una educación inclusiva y acorde con la adquisición de competencias.
 El
@@ -112,9 +113,9 @@ y en el
 En su virtud, a propuesta de la Consejera de Educación y Formación Profesional, habiéndose emitido el dictamen del Consejo Escolar de Cantabria y de acuerdo con el dictamen del Consejo de Estado, y previa deliberación del Consejo de Gobierno de Cantabria en su reunión del día 25 de noviembre de 2021,
 DISPONGO
 Artículo único
-Modificación del Decreto 75/2010, de 11 de noviembre, por el que se aprueba el Reglamento Orgánico de los Institutos de Educación Secundaria en el ámbito territorial de la Comunidad Autónoma de Cantabria
+Modificación del [Decreto 75/2010](./D75_2010_reglamento_organico_institutos_educacion_secundaria_cantabria.md), de 11 de noviembre, por el que se aprueba el Reglamento Orgánico de los Institutos de Educación Secundaria en el ámbito territorial de la Comunidad Autónoma de Cantabria
 El Reglamento Orgánico de los Institutos de Educación Secundaria en el ámbito territorial de la Comunidad Autónoma de Cantabria, aprobado por el
-Decreto 75/2010, de 11 de noviembre
+[Decreto 75/2010](./D75_2010_reglamento_organico_institutos_educacion_secundaria_cantabria.md), de 11 de noviembre
 , queda modificado como sigue:
 Uno.
 El apartado 3 del artículo 12 queda redactado como sigue:
@@ -162,7 +163,7 @@ Se constituirá un departamento de Enseñanzas deportivas de régimen especial, 
 En lo no previsto en este Decreto para los órganos de coordinación docente cuando estos actúen como órganos colegiados, será de aplicación lo dispuesto en la Sección 5ª del Capítulo II del Título II de la
 Ley 5/2018 de 22 de noviembre
 , de Régimen Jurídico del Gobierno, de la Administración y del Sector Público Institucional de la Comunidad Autónoma de Cantabria, así como lo dispuesto en la Subsección 1ª de la Sección 3ª del Capítulo II de la de la
-Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
+[Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md), de 1 de octubre, de Régimen Jurídico del Sector Público
 .»
 LE0000434987_20180901
 Siete.
@@ -210,7 +211,7 @@ Catorce.
 El apartado 1 del artículo 48 queda redactado como sigue:
 «1.
 La Comisión para la elaboración y seguimiento del plan de atención a la diversidad se regirá por lo dispuesto en el
-Decreto 78/2019, de 24 de mayo
+[Decreto 78/2019](../06_atencion_diversidad_y_orientacion/D78_2019_ordenacion_atencion_diversidad_centros_docentes_cantabria.md), de 24 de mayo
 , de ordenación de la atención a la diversidad en los centros públicos y privados concertados que imparten enseñanzas no universitarias en la Comunidad Autónoma de Cantabria y en sus normas de desarrollo.»
 LE0000434987_20180901
 Quince.
@@ -328,5 +329,18 @@ El presente Decreto entrará en vigor para el inicio del curso escolar 2022-2023
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Modifica**: [**D75/2010**](./D75_2010_reglamento_organico_institutos_educacion_secundaria_cantabria.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D75/2010**](./D75_2010_reglamento_organico_institutos_educacion_secundaria_cantabria.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**D78/2019**](../06_atencion_diversidad_y_orientacion/D78_2019_ordenacion_atencion_diversidad_centros_docentes_cantabria.md)
 

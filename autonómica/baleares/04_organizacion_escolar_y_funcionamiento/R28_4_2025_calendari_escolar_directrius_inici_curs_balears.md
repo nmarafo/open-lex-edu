@@ -14,7 +14,7 @@ fecha_disposicion: '2025-04-28'
 fecha_publicacion: '2025-05-01'
 boletin: BOIB
 numero_boletin: '55'
-estado: Vigente
+estado: Derogada
 redaccion: original
 fuente_oficial: https://www.caib.es/eboibfront/
 clasificacion:
@@ -29,6 +29,10 @@ tags:
 relaciones:
   fundamentado_en:
   - norma_id: norm-bal-l1-2022
+  derogada_por:
+  - norma_id: norm-bal-r27-3-2026
+    descripcion: Resolución de 27 de marzo de 2026 (BOIB núm. 41, calendario escolar
+      curso 2026-2027)
 fundamentos_derecho: []
 ---
 # Resolució de 28 d'abril de 2025, del conseller d'Educació i Universitats, per la qual s'estableix el calendari escolar i les directrius per a l'inici de curs en els centres docents no universitaris de les Illes Balears
@@ -100,4 +104,5 @@ Aquesta resolució produirà efectes a partir de l'endemà de la seva publicaci�
 
 ### Relaciones Directas
 - **Fundamentado en**: [**L 1/2022**](../01_marco_normativo_general_y_organico/L1_2022_educacion_illes_balears.md)
+- **Derogada por**: [**R27_3_2026 Calendario Escolar 2026-2027**](./R27_3_2026_calendario_escolar_curso_2026_2027_illes_balears.md)
 

@@ -27,8 +27,12 @@ relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-ctb-l6-2008
+- norma_id: norm-es-l-40-2015
+- norma_id: norm-ctb-d30-2017
+- norma_id: norm-ctb-d53-2009
+- norma_id: norm-ctb-d75-2010
+- norma_id: norm-ctb-d98-2005
 ---
-
 # Decreto 90/2018, de 25 de octubre, por el que se aprueba el Reglamento Orgánico de los Centros Integrados de Formación Profesional en la Comunidad Autónoma de Cantabria
 
 ## Preámbulo
@@ -356,12 +360,12 @@ y
 149 de la Constitución
 , en la que se atribuye al Estado la facultad de dictar la normativa básica.
 La
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , dedica su título V a la participación, autonomía y gobierno de los centros, determinando que las Administraciones educativas garantizarán la intervención de la comunidad educativa en el control y gestión de los centros sostenidos con fondos públicos a través del consejo escolar, y que los centros dispondrán de autonomía pedagógica, de organización y de gestión. De igual modo, establece los órganos colegiados de gobierno y de coordinación docente de los centros públicos y regula los aspectos fundamentales referidos a la dirección de los centros públicos. Así mismo, el artículo 70 de la Ley Orgánica establece que: "Cuando la educación de las personas adultas conduzca a la obtención de uno de los títulos establecidos en la presente Ley, será impartida en centros docentes ordinarios o específicos debidamente acreditados por la Administración educativa competente".
 La
-Ley 6/2008, de 26 de diciembre
+[Ley 6/2008](../01_marco_normativo_general_y_organico/L6_2008_educacion_cantabria.md), de 26 de diciembre
 , de Educación de Cantabria dedica los artículos 71 a 78 de su Título I, Capítulo VI, a la educación de personas adultas, detallando principios generales, objetivos, organización flexible e innovadora, enseñanza básica, enseñanzas postobligatorias, otras enseñanzas, centros y modalidades de enseñanza y redes de aprendizaje permanente.
-El artículo 77 de la Ley 6/2008, de 26 de diciembre, establece que las enseñanzas de adultos conducentes a una titulación recogida en esta Ley serán impartidas en centros educativos ordinarios o específicos, debidamente autorizados por la Consejería competente en materia de educación y que, en el caso de los específicos, se denominarán "centros de educación de personas adultas".
+El artículo 77 de la [Ley 6/2008](../01_marco_normativo_general_y_organico/L6_2008_educacion_cantabria.md), de 26 de diciembre, establece que las enseñanzas de adultos conducentes a una titulación recogida en esta Ley serán impartidas en centros educativos ordinarios o específicos, debidamente autorizados por la Consejería competente en materia de educación y que, en el caso de los específicos, se denominarán "centros de educación de personas adultas".
 El
 Decreto 96/2002, de 22 de agosto
 , por el que se establece el marco de actuación para las personas adultas en la Comunidad Autónoma de Cantabria, indicaba aspectos generales de la educación permanente, incluyendo ámbitos y programas de actuación, destinatarios, enseñanzas, centros, personal y financiación. En desarrollo de este marco y de la normativa básica, la Consejería de Educación, Cultura y Deporte ha regulado en varias disposiciones las diversas enseñanzas que se imparten en los centros de educación de personas adultas.
@@ -429,7 +433,7 @@ DISPOSICIONES FINALES
 ### DISPOSICIÓN FINAL PRIMERA
 
 Modificación del
-Decreto 75/2010, de 11 de noviembre
+[Decreto 75/2010](./D75_2010_reglamento_organico_institutos_educacion_secundaria_cantabria.md), de 11 de noviembre
 , por el que se aprueba el Reglamento Orgánico de los Institutos de Educación Secundaria en el ámbito territorial de la Comunidad Autónoma de Cantabria
 Uno.
 Se modifica el apartado 2 del artículo 10, que queda redactado como sigue:
@@ -570,9 +574,9 @@ Principios de actuación
 Los órganos colegiados de gobierno y de coordinación docente se regirán por los siguientes principios de actuación:
 a)
 Garantizar que las actividades de los centros de educación de personas adultas se desarrollen de acuerdo con los principios y valores de la Constitución, con la efectiva realización de los fines de la educación, establecidos en la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , en la
-Ley 6/2008, de 26 de diciembre
+[Ley 6/2008](../01_marco_normativo_general_y_organico/L6_2008_educacion_cantabria.md), de 26 de diciembre
 , de Educación de Cantabria, y en las disposiciones vigentes, y con la calidad de la educación.
 b)
 Garantizar el ejercicio de los derechos reconocidos a los alumnos, profesores, personal de administración y servicios, así como velar por el cumplimiento de los deberes correspondientes.
@@ -887,7 +891,7 @@ Los equipos directivos de los centros de educación de personas adultas garantiz
 En lo no previsto en este reglamento orgánico para los órganos de coordinación docente cuando estos actúen como órganos colegiados, será de aplicación lo dispuesto en la sección 5a del capítulo II del título II de la
 Ley de Cantabria 6/2002, de 10 de diciembre
 , de Régimen Jurídico del Gobierno y de la Administración de la Comunidad Autónoma de Cantabria, así como lo dispuesto en la sección 3a del Capítulo II de la
-Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
+[Ley 40/2015](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md), de 1 de octubre, de Régimen Jurídico del Sector Público
 .
 4.
 Cuando los órganos de coordinación docente estén formados por menos de tres miembros, su funcionamiento será establecido en las normas de organización y funcionamiento del centro. Dichas normas incluirán, en todo caso, la obligación de sus miembros de participar en las decisiones que les correspondan.
@@ -903,11 +907,11 @@ Composición
 La comisión de coordinación pedagógica estará integrada por el director, que será su presidente, el jefe de estudios, el secretario, los jefes de los departamentos de coordinación didáctica, y en su caso, el jefe del departamento de orientación y el jefe del departamento de actividades complementarias y extraescolares. Actuará como secretario de la comisión el secretario del centro. A esta comisión se podrá incorporar, con voz, pero sin voto, cualquier miembro del claustro de profesores convocado por el director, cuando la naturaleza de los temas que se vayan a tratar así lo requiera.
 2.
 En los centros de educación de personas adultas, la comisión de coordinación pedagógica asumirá las funciones de elaboración y seguimiento del plan de atención a la diversidad que el
-Decreto 98/2005, de 18 de agosto
+[Decreto 98/2005](../06_atencion_diversidad_y_orientacion/D98_2005_ordenacion_atencion_diversidad_educacion_especial.md), de 18 de agosto
 , de ordenación de la atención a la diversidad en las enseñanzas escolares y educación preescolar de Cantabria atribuye, en su artículo 45, a una comisión creada a tal fin.
 3.
 No obstante lo dispuesto en el apartado anterior, los centros de diez o más profesores podrán constituir una comisión específica para la elaboración y seguimiento el plan de atención a la diversidad, según lo establecido en el
-Decreto 98/2005, de 18 de agosto
+[Decreto 98/2005](../06_atencion_diversidad_y_orientacion/D98_2005_ordenacion_atencion_diversidad_educacion_especial.md), de 18 de agosto
 .
 Artículo 28
 Régimen de funcionamiento
@@ -1534,7 +1538,7 @@ Artículo 61
 Disposiciones generales
 1.
 Los centros de educación de personas adultas dispondrán de autonomía pedagógica, de organización y de gestión en el marco de lo dispuesto en el capítulo II del título Vil de la
-Ley 6/2008, de 26 de diciembre
+[Ley 6/2008](../01_marco_normativo_general_y_organico/L6_2008_educacion_cantabria.md), de 26 de diciembre
 , de Educación de Cantabria y en los términos recogidos en el presente reglamento orgánico y en las normas que lo desarrollen.
 2.
 Los centros de educación de personas adultas dispondrán de autonomía para elaborar, aprobar y desarrollar el proyecto educativo y el proyecto de gestión, así como las normas de organización y funcionamiento del centro.
@@ -1558,7 +1562,7 @@ Proyecto educativo
 El proyecto educativo es el documento en el que se recogen las señas de identidad del centro, de acuerdo con los principios y líneas prioritarias de actuación establecidas en los
 artículos 2
 y
-3 de la Ley 6/2008, de 26 de diciembre
+3 de la [Ley 6/2008](../01_marco_normativo_general_y_organico/L6_2008_educacion_cantabria.md), de 26 de diciembre
 , de Educación de Cantabria. El proyecto educativo incluirá:
 a)
 Decisiones generales:
@@ -1594,8 +1598,8 @@ orden ECD/67/2013, de 7 de marzo
 Artículo 67
 Plan de convivencia
 El plan de convivencia, que los centros de educación de personas adultas han de incluir en su proyecto educativo, se recoge en el
-Decreto 53/2009, de 25 de junio
-, por el que se regula la convivencia escolar en la Comunidad Autónoma de Cantabria, modificado por el Decreto 30/2017, de 30 de mayo, y se adecuará a las singulares características de la educación para personas adultas teniendo en cuenta en su elaboración las medidas e iniciativas propuestas por el consejo escolar y el claustro de profesores.
+[Decreto 53/2009](../07_convivencia_bienestar_y_protocolos/D53_2009_convivencia_escolar_derechos_deberes.md), de 25 de junio
+, por el que se regula la convivencia escolar en la Comunidad Autónoma de Cantabria, modificado por el [Decreto 30/2017](../07_convivencia_bienestar_y_protocolos/D30_2017_modificacion_decreto_53_2009_convivencia_escolar_cantabria.md), de 30 de mayo, y se adecuará a las singulares características de la educación para personas adultas teniendo en cuenta en su elaboración las medidas e iniciativas propuestas por el consejo escolar y el claustro de profesores.
 
 ## CAPÍTULO II
 
@@ -1711,9 +1715,9 @@ Artículo 73
 Evaluación de los centros de educación de personas adultas
 1.
 La evaluación de los centros docentes se regula en el título VI de la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 y en el título VIII de la
-Ley 6/2008, de 26 de diciembre
+[Ley 6/2008](../01_marco_normativo_general_y_organico/L6_2008_educacion_cantabria.md), de 26 de diciembre
 , de Educación de Cantabria.
 2.
 Corresponde a la Dirección General competente en materia de evaluación educativa coordinar la evaluación de los centros de educación de personas adultas. En ella colaborarán los órganos colegiados de gobierno y de coordinación docente, así como la dirección de los centros y los distintos sectores de la comunidad educativa.
@@ -1778,5 +1782,18 @@ Cada grupo de alumnos, en los términos que establezcan dichas normas, podrá el
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L6/2008**](../01_marco_normativo_general_y_organico/L6_2008_educacion_cantabria.md)
+- [**L40_2015 Regimen Juridico del Sector Publico**](../../../estatal/01_marco_normativo_general_y_organico/L40_2015_regimen_juridico_sector_publico.md)
+- [**D30/2017**](../07_convivencia_bienestar_y_protocolos/D30_2017_modificacion_decreto_53_2009_convivencia_escolar_cantabria.md)
+- [**D53/2009**](../07_convivencia_bienestar_y_protocolos/D53_2009_convivencia_escolar_derechos_deberes.md)
+- [**D75/2010**](./D75_2010_reglamento_organico_institutos_educacion_secundaria_cantabria.md)
+- [**D98/2005**](../06_atencion_diversidad_y_orientacion/D98_2005_ordenacion_atencion_diversidad_educacion_especial.md)
 

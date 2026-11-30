@@ -28,8 +28,17 @@ tags:
 relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-2014-2222
+- norma_id: norm-es-2021-18812
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-rd-157-2022
+- norma_id: norm-es-rd-217-2022
+- norma_id: norm-es-rd-243-2022
+- norma_id: norm-ara-d73-2011
+- norma_id: norm-ara-oecd1112-2022
+- norma_id: norm-ara-oecd1172-2022
+- norma_id: norm-ara-oecd1173-2022
 ---
-
 # Orden ECD/518/2022, de 22 de abril, por la que se regula la evaluación y la promoción en las diferentes etapas educativas y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional en la Comunidad Autónoma de Aragón
 
 ## Preámbulo
@@ -150,25 +159,25 @@ BOA 11 Mayo. Corrección de errores Orden ECD/518/2022 de 22 Abr. CA Aragón (re
 Afectaciones recientes
 28/7/2022
 LE0000736051_20220813
-Orden ECD/1173/2022 de 3 Ago. CA Aragón (currículo y características de la evaluación del Bachillerato y autorización de aplicación en los centros docentes)
+[Orden ECD/1173/2022](./OECD1173_2022_curriculo_evaluacion_bachillerato.md) de 3 Ago. CA Aragón (currículo y características de la evaluación del Bachillerato y autorización de aplicación en los centros docentes)
 Ocultar / Mostrar comentarios
-Véase el número 3 de la disposición derogatoria única de Orden ECD/1173/2022, de 3 de agosto, por la que se aprueban el currículo y las características de la evaluación del Bachillerato y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón («B.O.A.» 12 agosto).
+Véase el número 3 de la disposición derogatoria única de [Orden ECD/1173/2022](./OECD1173_2022_curriculo_evaluacion_bachillerato.md), de 3 de agosto, por la que se aprueban el currículo y las características de la evaluación del Bachillerato y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón («B.O.A.» 12 agosto).
 LE0000726306_20220728
-Véase el número 3 de la disposición derogatoria única de Orden ECD/1173/2022, de 3 de agosto, por la que se aprueban el currículo y las características de la evaluación del Bachillerato y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón («B.O.A.» 12 agosto).
+Véase el número 3 de la disposición derogatoria única de [Orden ECD/1173/2022](./OECD1173_2022_curriculo_evaluacion_bachillerato.md), de 3 de agosto, por la que se aprueban el currículo y las características de la evaluación del Bachillerato y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón («B.O.A.» 12 agosto).
 LE0000726306_20220728
 LE0000735941_20220812
-Orden ECD/1172/2022 de 2 Ago. CA Aragón (currículo y características de la evaluación de la Educación Secundaria Obligatoria y autorización de aplicación en los centros docentes)
+[Orden ECD/1172/2022](./OECD1172_2022_curriculo_evaluacion_educacion_secundaria_obligatoria.md) de 2 Ago. CA Aragón (currículo y características de la evaluación de la Educación Secundaria Obligatoria y autorización de aplicación en los centros docentes)
 Ocultar / Mostrar comentarios
-Téngase en cuenta que el presente apartado ha sido derogado, en lo relativo a la Educación Secundaria Obligatoria, sin perjuicio de lo establecido en las disposiciones transitorias primera y segunda, por el número 3 de la disposición derogatoria única de Orden ECD/1172/2022, de 2 de agosto, por la que se aprueban el currículo y las características de la evaluación de la Educación Secundaria Obligatoria y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón («B.O.A.» 11 agosto).
+Téngase en cuenta que el presente apartado ha sido derogado, en lo relativo a la Educación Secundaria Obligatoria, sin perjuicio de lo establecido en las disposiciones transitorias primera y segunda, por el número 3 de la disposición derogatoria única de [Orden ECD/1172/2022](./OECD1172_2022_curriculo_evaluacion_educacion_secundaria_obligatoria.md), de 2 de agosto, por la que se aprueban el currículo y las características de la evaluación de la Educación Secundaria Obligatoria y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón («B.O.A.» 11 agosto).
 LE0000726306_20220728
-Téngase en cuenta que el presente Capítulo ha sido derogado, en lo relativo a la Educación Secundaria Obligatoria, sin perjuicio de lo establecido en las disposiciones transitorias primera y segunda, por el número 3 de la disposición derogatoria única de Orden ECD/1172/2022, de 2 de agosto, por la que se aprueban el currículo y las características de la evaluación de la Educación Secundaria Obligatoria y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón («B.O.A.» 11 agosto).
+Téngase en cuenta que el presente Capítulo ha sido derogado, en lo relativo a la Educación Secundaria Obligatoria, sin perjuicio de lo establecido en las disposiciones transitorias primera y segunda, por el número 3 de la disposición derogatoria única de [Orden ECD/1172/2022](./OECD1172_2022_curriculo_evaluacion_educacion_secundaria_obligatoria.md), de 2 de agosto, por la que se aprueban el currículo y las características de la evaluación de la Educación Secundaria Obligatoria y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón («B.O.A.» 11 agosto).
 LE0000726306_20220728
 LE0000734766_20220728
-Orden ECD/1112/2022 de 18 Jul. CA Aragón (aprueba el currículo y las características de la evaluación de la Educación Primaria y se autoriza su aplicación en los centros docentes)
+[Orden ECD/1112/2022](./OECD1112_2022_curriculo_evaluacion_educacion_primaria.md) de 18 Jul. CA Aragón (aprueba el currículo y las características de la evaluación de la Educación Primaria y se autoriza su aplicación en los centros docentes)
 Ocultar / Mostrar comentarios
-Número 1 del artículo 2 derogado por el número 3 de la disposición derogatoria única de Orden ECD/1112/2022, de 18 de julio, por la que se aprueban el currículo y las características de la evaluación de la Educación Primaria y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón («B.O.A.» 27 julio).
+Número 1 del artículo 2 derogado por el número 3 de la disposición derogatoria única de [Orden ECD/1112/2022](./OECD1112_2022_curriculo_evaluacion_educacion_primaria.md), de 18 de julio, por la que se aprueban el currículo y las características de la evaluación de la Educación Primaria y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón («B.O.A.» 27 julio).
 LE0000726306_20220728
-Artículo 4 derogado por el número 3 de la disposición derogatoria única de Orden ECD/1112/2022, de 18 de julio, por la que se aprueban el currículo y las características de la evaluación de la Educación Primaria y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón («B.O.A.» 27 julio).
+Artículo 4 derogado por el número 3 de la disposición derogatoria única de [Orden ECD/1112/2022](./OECD1112_2022_curriculo_evaluacion_educacion_primaria.md), de 18 de julio, por la que se aprueban el currículo y las características de la evaluación de la Educación Primaria y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón («B.O.A.» 27 julio).
 LE0000726306_20220728
 Orden ECD/518/2022, 22 abril, rectificada por Corrección de errores («B.O.A.» 11 mayo).
 LE0000727498_20220430
@@ -186,47 +195,47 @@ II
 La
 Ley Orgánica 3/2020, de 29 de diciembre
 , por la que se modifica la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , aborda una renovación del sistema educativo. En el marco de esta renovación, en las etapas que integran la educación obligatoria y el Bachillerato, la nueva ley modifica la regulación de la evaluación, la promoción y la titulación. En el calendario de implantación que recoge la disposición final quinta, esta ley prevé la incorporación de las modificaciones introducidas en la evaluación y condiciones de promoción de las diferentes etapas educativas, así como las relativas a las condiciones de titulación de la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional para el curso 2021-2022.
 III
 En este sentido, el
-Real Decreto 984/2021, de 16 de noviembre
+[Real Decreto 984/2021](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md), de 16 de noviembre
 , por el que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional, desarrolla dichas modificaciones que serán de aplicación desde el curso 2021-2022 y hasta que sean de aplicación los cambios en la organización, currículo y la evaluación previstos en la
 Ley Orgánica 3/2020, de 29 de diciembre
 , desarrollados a través del
-Real Decreto 157/2022, de 1 de marzo
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria, del
-Real Decreto 217/2022, de 29 de marzo
+[Real Decreto 217/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md), de 29 de marzo
 , por el que se establece la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria y del
-Real Decreto 243/2022, de 5 de abril
+[Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril
 , por el que se establecen la ordenación y las enseñanzas mínimas del Bachillerato.
 El citado Real Decreto redefine los referentes de la evaluación en las etapas de la educación básica y el Bachillerato, determinando que los estándares de aprendizaje evaluables que aparecen en las normativas curriculares desarrolladas a partir del
-Real Decreto 126/2014, de 28 de febrero
+[Real Decreto 126/2014](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD126_2014_establece_curriculo_basico_educacion_primaria.md), de 28 de febrero
 , por el que se establece el currículo básico de la Educación Primaria, y del
 Real Decreto 1105/2014, de 26 de diciembre
 , por el que se establece el currículo básico de la Educación Secundaria Obligatoria y del Bachillerato, tienen carácter meramente orientativo.
 La atención a las diferencias individuales del alumnado es otra de las ideas centrales en el
-Real Decreto 984/2021, de 16 de noviembre
+[Real Decreto 984/2021](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md), de 16 de noviembre
 . La norma prevé adaptaciones para el alumnado con necesidad específica de apoyo educativo, remarcando que "estas adaptaciones en ningún caso se tendrán en cuenta para minorar las calificaciones obtenidas". Además, las adaptaciones curriculares que puedan hacerse a este alumnado no pueden "impedirles la promoción al siguiente curso o etapa, o la obtención del título de Graduado o Graduada en Educación Secundaria Obligatoria".
 En la etapa de Educación Primaria, el
-Real Decreto 984/2021, de 16 de noviembre
+[Real Decreto 984/2021](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md), de 16 de noviembre
 , hace énfasis en el carácter colegiado de las decisiones sobre la evaluación y promoción del alumnado. Además, restringe la posibilidad de que el alumnado pueda permanecer de forma extraordinaria en un mismo curso a que esta permanencia se realice en los cursos segundo, cuarto y sexto.
 La evaluación en la etapa de Educación Secundaria Obligatoria sigue impulsando el carácter colegiado de las decisiones que deben tomar los equipos docentes en una única sesión de evaluación final, basado en la evaluación formativa, continua y competencial y en donde la promoción esté supeditada a los objetivos de la etapa, las competencias y la evolución del proceso de aprendizaje del alumnado.
 Por último, el título de Graduado o Graduada en Educación Secundaria Obligatoria "será único y se expedirá sin calificación".
 En Formación Profesional Básica, el alumnado con necesidades educativas especiales podrá contar con dos convocatorias adicionales cuando sus circunstancias personales lo aconsejen para la superación de los objetivos del ciclo formativo. Asimismo, la superación en su totalidad de los módulos incluidos en un ciclo de Formación Profesional Básica conducirá a la obtención del título de Graduado o Graduada en Educación Secundaria Obligatoria.
 Obtendrá el título de Bachiller el alumnado que haya obtenido evaluación positiva en todas las materias. De forma excepcional, el
-Real Decreto 984/2021, de 16 de noviembre
+[Real Decreto 984/2021](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md), de 16 de noviembre
 , incluye la posibilidad de obtener el título con una materia con evaluación negativa cuando, a juicio del equipo docente, se hayan adquirido las competencias y logrado los objetivos de la etapa y se cumplan íntegramente una serie de requisitos que incluyen la asistencia regular a las clases, o la presentación a las pruebas y actividades de evaluación, "incluidas las de la convocatoria extraordinaria".
 Por lo que respecta a la Educación de Personas Adultas, lo dispuesto en el
-Real Decreto 984/2021, de 16 de noviembre
+[Real Decreto 984/2021](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md), de 16 de noviembre
 , afecta también a las enseñanzas de Educación Secundaria para Personas Adultas y al Bachillerato Nocturno y a Distancia.
 IV
 Por otro lado, el
-Decreto 73/2011, de 22 de marzo
+[Decreto 73/2011](../07_convivencia_bienestar_y_protocolos/D73_2011_carta_derechos_deberes_normas_convivencia.md), de 22 de marzo
 , del Gobierno de Aragón, por el que se establece la Carta de derechos y deberes de los miembros de la comunidad educativa y las bases de las normas de convivencia en los centros educativos no universitarios de la Comunidad Autónoma de Aragón regula en el artículo 7.1 que "los alumnos tienen derecho a que su dedicación, esfuerzo y rendimiento escolar sean reconocidos y evaluados con objetividad"; y en el 7.2 que "con el fin de garantizar el derecho a la evaluación con criterios objetivos, los centros deberán hacer públicos los criterios generales que se van a aplicar para la evaluación de los aprendizajes y la promoción del alumnado".
 V
 En el ámbito de la Comunidad Autónoma de Aragón, el actual desarrollo curricular y de la evaluación para la Educación Primaria, Educación Secundaria Obligatoria, Bachillerato toma como referencia lo establecido en el
-Real Decreto 126/2014, de 28 de febrero
+[Real Decreto 126/2014](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD126_2014_establece_curriculo_basico_educacion_primaria.md), de 28 de febrero
 , y en el
 Real Decreto 1105/2014, de 26 de diciembre
 , en el
@@ -234,7 +243,7 @@ Real Decreto 127/2014, de 28 de febrero
 , por el que se regulan aspectos específicos de la Formación Profesional Básica de las enseñanzas de formación profesional del sistema educativo, se aprueban catorce títulos profesionales básicos, se fijan sus currículos básicos y se modifica el
 Real Decreto 1850/2009, de 4 de diciembre
 , sobre expedición de títulos académicos y profesionales correspondientes a las enseñanzas establecidas en la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , y en el
 Real Decreto 1147/2011, de 29 de julio
 , por el que se establece la ordenación general de la formación profesional del sistema educativo.
@@ -277,9 +286,9 @@ Orden ECD/326/2019, de 19 de marzo
 Del mismo modo, el título de Bachiller se puede obtener mediante la prueba regulada por la Orden de 17 de marzo de 2010, de la Consejera de Educación, Cultura y Deporte, por la que se regula la prueba libre para la obtención del título de Bachiller para personas mayores de veinte años en la Comunidad Autónoma de Aragón.
 VI
 Sin embargo, el citado
-Real Decreto 984/2021, de 16 de noviembre
+[Real Decreto 984/2021](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md), de 16 de noviembre
 , deroga de forma expresa los artículos centrados en la evaluación del
-Real Decreto 126/2014, de 28 de febrero
+[Real Decreto 126/2014](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD126_2014_establece_curriculo_basico_educacion_primaria.md), de 28 de febrero
 y del
 Real Decreto 1105/2014, de 26 de diciembre
 , y da una nueva redacción para los aspectos que en ellos se recogían.
@@ -289,7 +298,7 @@ Ley Orgánica 3/2020, de 29 de diciembre
 .
 VIII
 Para la elaboración y tramitación de esta Orden han sido tenidos en cuenta los principios de buena regulación previstos en el
-artículo 129, de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas
+artículo 129, de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas
 . En particular se ha atendido a los principios de necesidad, eficacia y proporcionalidad, dado que la iniciativa normativa está justificada por la razón de interés general que se persigue y además se constituye como instrumento adecuado, conforme a la normativa expuesta, para la implantación de las medidas educativas que pretende, repercutiendo finalmente en beneficio del alumnado y de la comunidad educativa, atendiendo por tanto al principio de eficacia. En el mismo sentido, se cumple el principio de eficiencia ya que no se incurre en cargas administrativas y se produce un uso adecuado de los medios puestos a disposición de la Administración de la Comunidad Autónoma de Aragón, efectuando una adecuada racionalización de los recursos públicos disponibles. Al principio de transparencia se da igualmente cumplimiento conforme a lo dispuesto en la
 Ley 8/2015, de 25 de marzo, de Transparencia de la Actividad Pública y Participación Ciudadana de Aragón
 , habiéndose dado la correspondiente publicidad a los documentos que han sido emitidos en cada una de las fases del procedimiento de elaboración normativa. Asimismo, la norma se enmarca en el ordenamiento jurídico vigente, atendiendo así a la necesaria seguridad jurídica que debe darse en toda aprobación normativa, y su contenido responde a una redacción clara y concisa, utilizando a su vez un lenguaje integrador y no sexista. Finalmente, se ha dado cumplimiento a lo señalado en el
@@ -316,7 +325,7 @@ Referentes de la evaluación
 1.
 ...
 LE0000734766_20220728
-Número 1 del artículo 2 derogado por el número 3 de la disposición derogatoria única de Orden ECD/1112/2022, de 18 de julio, por la que se aprueban el currículo y las características de la evaluación de la Educación Primaria y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón («B.O.A.» 27 julio).
+Número 1 del artículo 2 derogado por el número 3 de la disposición derogatoria única de [Orden ECD/1112/2022](./OECD1112_2022_curriculo_evaluacion_educacion_primaria.md), de 18 de julio, por la que se aprueban el currículo y las características de la evaluación de la Educación Primaria y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón («B.O.A.» 27 julio).
 Vigencia: 28 julio 2022
 2.
 Los referentes de la evaluación para la Educación Secundaria Obligatoria serán los establecidos en el
@@ -324,7 +333,7 @@ Los referentes de la evaluación para la Educación Secundaria Obligatoria será
 ### artículo 2 de la Orden ECD/624/2018, de 11 de abril
 
 , sobre la evaluación en Educación Secundaria Obligatoria en los centros docentes de la Comunidad Autónoma de Aragón. En todo caso, se tendrá en cuenta que los referentes para la evaluación deben ser los criterios de evaluación.
-Téngase en cuenta que el presente apartado ha sido derogado, en lo relativo a la Educación Secundaria Obligatoria, sin perjuicio de lo establecido en las disposiciones transitorias primera y segunda, por el número 3 de la disposición derogatoria única de Orden ECD/1172/2022, de 2 de agosto, por la que se aprueban el currículo y las características de la evaluación de la Educación Secundaria Obligatoria y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón («B.O.A.» 11 agosto).
+Téngase en cuenta que el presente apartado ha sido derogado, en lo relativo a la Educación Secundaria Obligatoria, sin perjuicio de lo establecido en las disposiciones transitorias primera y segunda, por el número 3 de la disposición derogatoria única de [Orden ECD/1172/2022](./OECD1172_2022_curriculo_evaluacion_educacion_secundaria_obligatoria.md), de 2 de agosto, por la que se aprueban el currículo y las características de la evaluación de la Educación Secundaria Obligatoria y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón («B.O.A.» 11 agosto).
 LE0000735941_20220812
 3.
 Los referentes de la evaluación para el Bachillerato serán los establecidos en el
@@ -332,7 +341,7 @@ Los referentes de la evaluación para el Bachillerato serán los establecidos en
 ### artículo 2 de la Orden ECD/623/2018, de 11 de abril
 
 , sobre la evaluación en Bachillerato en los centros docentes de la Comunidad Autónoma de Aragón. En todo caso, se tendrá en cuenta que los referentes para la evaluación deben ser los criterios de evaluación.
-Véase el número 3 de la disposición derogatoria única de Orden ECD/1173/2022, de 3 de agosto, por la que se aprueban el currículo y las características de la evaluación del Bachillerato y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón («B.O.A.» 12 agosto).
+Véase el número 3 de la disposición derogatoria única de [Orden ECD/1173/2022](./OECD1173_2022_curriculo_evaluacion_bachillerato.md), de 3 de agosto, por la que se aprueban el currículo y las características de la evaluación del Bachillerato y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón («B.O.A.» 12 agosto).
 LE0000736051_20220813
 4.
 La evaluación en Formación Profesional tendrá como referentes los elementos de los currículos aragoneses publicados para cada uno de los títulos, así como los perfiles profesionales en el caso de la Formación Profesional Básica, teniendo siempre en cuenta la globalidad del ciclo.
@@ -352,13 +361,13 @@ Artículo 4
 Promoción
 ...
 LE0000734766_20220728
-Artículo 4 derogado por el número 3 de la disposición derogatoria única de Orden ECD/1112/2022, de 18 de julio, por la que se aprueban el currículo y las características de la evaluación de la Educación Primaria y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón («B.O.A.» 27 julio).
+Artículo 4 derogado por el número 3 de la disposición derogatoria única de [Orden ECD/1112/2022](./OECD1112_2022_curriculo_evaluacion_educacion_primaria.md), de 18 de julio, por la que se aprueban el currículo y las características de la evaluación de la Educación Primaria y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón («B.O.A.» 27 julio).
 Vigencia: 28 julio 2022
 
 ## CAPÍTULO III
 
 Educación Secundaria Obligatoria
-Téngase en cuenta que el presente Capítulo ha sido derogado, en lo relativo a la Educación Secundaria Obligatoria, sin perjuicio de lo establecido en las disposiciones transitorias primera y segunda, por el número 3 de la disposición derogatoria única de Orden ECD/1172/2022, de 2 de agosto, por la que se aprueban el currículo y las características de la evaluación de la Educación Secundaria Obligatoria y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón («B.O.A.» 11 agosto).
+Téngase en cuenta que el presente Capítulo ha sido derogado, en lo relativo a la Educación Secundaria Obligatoria, sin perjuicio de lo establecido en las disposiciones transitorias primera y segunda, por el número 3 de la disposición derogatoria única de [Orden ECD/1172/2022](./OECD1172_2022_curriculo_evaluacion_educacion_secundaria_obligatoria.md), de 2 de agosto, por la que se aprueban el currículo y las características de la evaluación de la Educación Secundaria Obligatoria y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón («B.O.A.» 11 agosto).
 LE0000735941_20220812
 Artículo 5
 Evaluación final de cada curso
@@ -531,7 +540,7 @@ En la Formación Profesional Básica, cuando las circunstancias personales del a
 ## CAPÍTULO V
 
 Bachillerato
-Véase el número 3 de la disposición derogatoria única de Orden ECD/1173/2022, de 3 de agosto, por la que se aprueban el currículo y las características de la evaluación del Bachillerato y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón («B.O.A.» 12 agosto).
+Véase el número 3 de la disposición derogatoria única de [Orden ECD/1173/2022](./OECD1173_2022_curriculo_evaluacion_bachillerato.md), de 3 de agosto, por la que se aprueban el currículo y las características de la evaluación del Bachillerato y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón («B.O.A.» 12 agosto).
 LE0000736051_20220813
 Artículo 12
 
@@ -744,5 +753,22 @@ Esta Orden entrará en vigor el día siguiente al de su publicación en el "Bole
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2014-2222**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD126_2014_establece_curriculo_basico_educacion_primaria.md)
+- [**BOE-A-2021-18812**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**RD157_2022 Ensenanzas Minimas de Educacion Primaria**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
+- [**RD217_2022 Ordenacion y Ensenanzas Minimas de la ESO**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD217_2022_establece_ordenacion_ensenanzas_minimas_educacion_secundaria.md)
+- [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
+- [**D73/2011**](../07_convivencia_bienestar_y_protocolos/D73_2011_carta_derechos_deberes_normas_convivencia.md)
+- [**OECD1112_2022**](./OECD1112_2022_curriculo_evaluacion_educacion_primaria.md)
+- [**OECD1172_2022**](./OECD1172_2022_curriculo_evaluacion_educacion_secundaria_obligatoria.md)
+- [**OECD1173_2022**](./OECD1173_2022_curriculo_evaluacion_bachillerato.md)
 

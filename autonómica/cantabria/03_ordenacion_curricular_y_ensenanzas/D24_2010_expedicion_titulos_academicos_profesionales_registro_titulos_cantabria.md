@@ -32,7 +32,6 @@ fundamentos_derecho:
 - norma_id: norm-es-1999-23750
 - norma_id: norm-es-lo-2-2006
 ---
-
 # Decreto 24/2010, de 31 de marzo, por el que se regula la expedición de los títulos académicos y profesionales no universitarios en la Comunidad Autónoma de Cantabria y se crea el Registro de Títulos Académicos y Profesionales
 
 ## Preámbulo
@@ -136,3 +135,4 @@ Notas: Anexo omitido. Puede consultarse en el BOC. núm.  70, de 14 de abril de 
 ### Fundamentos de Derecho
 - [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
 - [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+

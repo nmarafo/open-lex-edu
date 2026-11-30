@@ -27,8 +27,10 @@ tags:
 relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-es-lo-8-2021
+- norma_id: norm-bal-l1-2022
 ---
-
 # Decreto 39/2011, de 29 de abril, por el cual se regula la atención a la diversidad y la orientación educativa en los centros educativos no universitarios sostenidos con fondos públicos
 
 ## Preámbulo
@@ -47,7 +49,7 @@ Orden 4/2023, del consejero de Educación y Formación Profesional de 1 de febre
 organización y funcionamiento de los equipos de atención temprana de las Illes Balears dependientes
 de la Consejería de Educación y Formación Profesional
 PREÁMBULO
-El artículo 3 de la Ley 1/2022, de 8 de marzo, de educación de las Illes Balears, determina que algunos de los principios que rigen el sistema
+El artículo 3 de la [Ley 1/2022](../01_marco_normativo_general_y_organico/L1_2022_educacion_illes_balears.md), de 8 de marzo, de educación de las Illes Balears, determina que algunos de los principios que rigen el sistema
 educativo de las Illes Balears son la accesibilidad universal, la equidad, la igualdad de derechos y de oportunidades y la cohesión social y
 cultural dentro del marco de la inclusión educativa de todo el alumnado. En el artículo 51 de la Ley mencionada especifica que los alumnos
 tienen derecho a recibir una formación integral que respete sus capacidades y necesidades y su ritmo de aprendizaje y que estimule el
@@ -59,7 +61,7 @@ Además del deber de confidencialidad por el secreto profesional previsto en la 
 2/2006,de 3 de mayo, de educación, en la redacción de esta Orden se han tomado en consideración las dos normas fundamentales de la
 protección de datos: el Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de
 las personas físicas en cuanto al tratamiento de datos personales y a la libre circulación de estos datos y por el que se deroga la Directiva
-95/46/CE (RGPD) , y la Ley Orgánica 3/2018, de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales.
+95/46/CE (RGPD) , y la [Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales.
 La disposición adicional quinta del Decreto 23/2020, de 31 de julio, por el que se aprueba el Texto consolidado del Decreto por el que se
 establecen los requisitos mínimos de los centros de primer ciclo de educación infantil (de ahora en adelante, Decreto de mínimos o Decreto
 23/2020) , establece que la Consejería de Educación y Formación Profesional debe garantizar que los planes anuales de los equipos de
@@ -120,7 +122,7 @@ Por otro lado, es necesario definir la estructura, la organización y el funcion
 estructurales del psiquismo de los niños de las primeras edades y las oportunidades que se crean para ayudar a favorecer una maternidad y
 una paternidad positivas desde el primer momento. También hay que tener en cuenta la singularidad de los centros de primer ciclo de
 educación infantil, que son los únicos de las etapas educativas 0-6 que no cuentan, normativamente, con los profesionales cualificados para la
-orientación educativa que prevé el artículo 72 de la Ley Orgánica 2/2006, de 3 de mayo, de educación, con las modificaciones introducidas
+orientación educativa que prevé el artículo 72 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación, con las modificaciones introducidas
 por la Ley Orgánica 3/2020, de 29 de diciembre, a pesar de que este primer ciclo educativo es clave para la necesaria detección temprana y la
 resolución de muchas dificultades.
 Esta Orden está organizada en un preámbulo, cinco capítulos, con un total de 56 artículos, diez disposiciones adicionales, una disposición
@@ -462,7 +464,7 @@ k) El seguimiento y la evaluación del plan cada curso escolar.
 Artículo 17
 Medidas para la convivencia
 1.Los EAP deben colaborar activamente con los centros educativos para implementar medidas para la convivencia, de acuerdo con lo que
-prevé el artículo 124 de la LOE, en la redacción establecida por la LOMLOE, y el artículo 35 de la Ley Orgánica 8/2021, de 4 de junio, de
+prevé el artículo 124 de la LOE, en la redacción establecida por la LOMLOE, y el artículo 35 de la [Ley Orgánica 8/2021](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md), de 4 de junio, de
 protección integral a la infancia y a la adolescencia frente la violencia, y deben aportar especialmente propuestas para promover y garantizar:
 a) El conocimiento y la defensa de los derechos del niño.
 b) El buen trato entre todos los miembros de la comunidad educativa (niños, familias, personal no docente, profesores, etc.) en todos
@@ -1344,7 +1346,7 @@ la creación progresiva de nuevos recursos y optimice los que ya hay.
 ### Disposición adicional segunda
 
 Protección integral ante la violencia
-De acuerdo con la Ley Orgánica 2/2006, de 3 de mayo, de educación, modificada por la Ley Orgánica 3/2020, de 29 de diciembre, y la Ley
+De acuerdo con la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación, modificada por la Ley Orgánica 3/2020, de 29 de diciembre, y la Ley
 Orgánica 8/2021, de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia, la Consejería de Educación y
 Formación Profesional debe adoptar las medidas necesarias y debe dictar las instrucciones oportunas para fijar el papel y las
 responsabilidades que correspondan a los profesionales de los EAP en sus actuaciones en los centros educativos, en las relaciones con las
@@ -1352,7 +1354,7 @@ familias y en su actuación en el territorio para contribuir a dar cumplimiento 
 puntos anteriores.
 ​Disposición adicional tercera
 Escolarización con la edad corregida de los niños con nacimiento prematuro
-1.En conformidad con la Ley Orgánica 2/2006, de 3 de mayo, de educación, modificada por la Ley Orgánica 3/2020, de 29 de diciembre, se
+1.En conformidad con la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación, modificada por la Ley Orgánica 3/2020, de 29 de diciembre, se
 consideran niños con nacimiento prematuro y, por lo tanto, con necesidad de ser escolarizados en edad corregida los bebés nacidos antes de
 las treinta y siete semanas de gestación, siempre que el parto se haya producido los últimos cinco meses del año.
 2.Siempre que se evidencie la conveniencia, respetando el interés superior del niño, de ser adscrito a un nivel diferente al que le
@@ -1636,5 +1638,15 @@ https://www.caib.es/eboibfront/pdf/es/2023/16/1129066
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
+- [**L 1/2022**](../01_marco_normativo_general_y_organico/L1_2022_educacion_illes_balears.md)
 

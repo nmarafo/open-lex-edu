@@ -25,12 +25,12 @@ tags:
 - Cantabria
 relaciones:
   modifica:
-  - norm-ctb-d53-2009
+  - norma_id: norm-ctb-d53-2009
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-ctb-d53-2009
+- norma_id: norm-ctb-l6-2008
 ---
-
 # Decreto 30/2017, de 11 de mayo, que modifica el Decreto 53/2009, de 25 de junio, que regula la convivencia escolar y los derechos y deberes de la comunidad educativa en la Comunidad Autónoma de Cantabria
 
 ## Preámbulo
@@ -61,7 +61,7 @@ Sumario
 Expandir / Contraer índice sistemático
 INTRODUCCION
 Artículo único
-Modificación del Decreto 53/2009, de 25 de junio, que regula la convivencia escolar y los derechos y deberes de la comunidad educativa en la Comunidad Autónoma de Cantabria
+Modificación del [Decreto 53/2009](./D53_2009_convivencia_escolar_derechos_deberes.md), de 25 de junio, que regula la convivencia escolar y los derechos y deberes de la comunidad educativa en la Comunidad Autónoma de Cantabria
 DISPOSICIONES FINALES
 Primera
 Desarrollo normativo
@@ -69,17 +69,17 @@ Segunda
 Entrada en vigor
 La Constitución Española, en el Capítulo Segundo del Título I, en su artículo 14, establece que los españoles son iguales ante la ley, sin que pueda prevalecer discriminación alguna por razón de nacimiento, raza, sexo, religión, opinión o cualquier otra condición o circunstancia personal o social.
 La
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , enumera, en su Título preliminar, los principios y fines de la educación, y establece, entre otros, la educación para la prevención de conflictos y la resolución pacífica de los mismos, así como para la no violencia en todos los ámbitos de la vida personal, familiar y social, y en especial en el del acoso escolar. Asimismo, establece el desarrollo, en la escuela, de los valores que fomenten la igualdad efectiva entre mujeres y hombres, y la prevención de la violencia de género. Concretamente, la citada Ley Orgánica, en su artículo 1, letra b), establece como uno de los principios que inspiran el sistema educativo español la equidad que garantice la igualdad de oportunidades para el pleno desarrollo de la personalidad a través de la educación, la inclusión educativa, la igualdad de derechos y oportunidades que ayuden a superar cualquier discriminación.
 La
-Ley 6/2008, de 26 de diciembre
+[Ley 6/2008](../01_marco_normativo_general_y_organico/L6_2008_educacion_cantabria.md), de 26 de diciembre
 , de Educación de Cantabria, establece, en su artículo 2, los principios del sistema educativo de Cantabria, configurado de acuerdo con los valores de la Constitución y de su Estatuto de Autonomía, y con los principios del sistema educativo español, establecidos en el
 
 ### artículo 1 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
 
 . Entre otros principios, se incluye el equilibrio entre la igualdad de oportunidades de los ciudadanos y el respeto a la diversidad de sus identidades, necesidades e intereses.
 El
-Decreto 53/2009, de 25 de junio
+[Decreto 53/2009](./D53_2009_convivencia_escolar_derechos_deberes.md), de 25 de junio
 , regula la convivencia en los centros escolares en el ámbito de la Comunidad Autónoma de Cantabria, establece los derechos y deberes de cada uno de los miembros de la comunidad educativa, y proporciona un marco para que los centros elaboren sus normas y planes de convivencia. Asimismo, determina las conductas que afectan a la convivencia, las correspondientes medidas correctoras, así como los procedimientos y estrategias para contribuir a mejorar la convivencia en los centros educativos.
 Los tratados internacionales y otros instrumentos firmados por España reconocen el derecho de todas las personas a disfrutar por igual de los derechos humanos sin discriminación, sea cual fuere su nacionalidad, lugar de residencia, sexo, origen nacional o étnico, color de piel, religión, idioma o cualquier otra condición, como edad, discapacidad, estado de salud, identidad de género y orientación sexual. En este sentido, los principios de Yogyakarta orientan la aplicación del derecho internacional sobre los derechos humanos a las cuestiones de identidad de género y orientación sexual, incluido el reconocimiento de la libre expresión del género de las personas mediante el lenguaje, la apariencia y el comportamiento, la vestimenta, las características corporales, la elección de nombre, entre otros, como un derecho humano fundamental.
 Igualmente, el
@@ -93,12 +93,12 @@ Directiva 2000/78/CE
 El actual marco normativo europeo y nacional ha incorporado, por tanto, al derecho positivo la consideración de las conductas racistas, xenófobas y de odio como violaciones directas de los principios de libertad, democracia, respeto de los derechos humanos y de las libertades fundamentales, así como del Estado de Derecho; principios en los que se fundamenta la convivencia en nuestra sociedad. En el contexto actual conviene poner de manifiesto, por su frecuencia, las conductas que atentan contra los derechos a la identidad de género y orientación sexual, pues se ha reconocido expresamente en el punto quinto de la Declaración sobre orientación sexual e identidad de género de las Naciones Unidas, firmada por España, la existencia de violencia, acoso, discriminación, exclusión, estigmatización y prejuicios, que se dirigen contra personas de todos los países del mundo por causa de su identidad de género u orientación sexual, y que estas prácticas socavan la integridad y dignidad de aquellas personas sometidas a tales abusos.
 Se hace necesario trasponer este nuevo marco conceptual y nueva regulación al ámbito de la convivencia escolar, para que la prevención, la mediación y, en su caso, la aplicación de medidas correctoras, puedan ser llevadas a cabo de forma temprana, en el seno de la comunidad educativa.
 Procede, por tanto, modificar el
-Decreto 53/2009, de 25 de junio
+[Decreto 53/2009](./D53_2009_convivencia_escolar_derechos_deberes.md), de 25 de junio
 , que regula la convivencia escolar y los derechos y deberes de la comunidad educativa en la Comunidad Autónoma de Cantabria, para adecuarlo a la regulación anteriormente citada, nacional e internacional, y en consecuencia, para dar respuesta a las situaciones en las que la convivencia escolar se vea alterada por razones derivadas de la no aceptación de las diferencias referidas a las distintas identidades de género y orientaciones sexuales, a discapacidad, a otras circunstancias relacionadas con las necesidades educativas específicas de los alumnos, así como por conductas sexistas, especialmente las vinculadas a violencia de género. Y también para adecuar el procedimiento ordinario ante conductas gravemente perjudiciales para la convivencia, incidiendo especialmente en la mayor inmediatez en la aplicación de las medidas correctoras, con el fin de que éstas tengan una mayor repercusión educativa.
 En consecuencia, a propuesta de la Consejería de Educación, Cultura y Deporte, con el dictamen del Consejo Escolar de Cantabria, de acuerdo con el Consejo de Estado y previa deliberación y aprobación del Consejo de Gobierno de Cantabria, en su reunión de 11 de mayo de 2017,
 DISPONGO
 Artículo único
-Modificación del Decreto 53/2009, de 25 de junio, que regula la convivencia escolar y los derechos y deberes de la comunidad educativa en la Comunidad Autónoma de Cantabria
+Modificación del [Decreto 53/2009](./D53_2009_convivencia_escolar_derechos_deberes.md), de 25 de junio, que regula la convivencia escolar y los derechos y deberes de la comunidad educativa en la Comunidad Autónoma de Cantabria
 Uno.
 El artículo 5 queda redactado de la siguiente manera:
 «Artículo 5
@@ -117,7 +117,7 @@ Todos los alumnos tienen derecho a la protección contra toda agresión física 
 Los centros educativos tienen la obligación de comunicar a la autoridad competente todas aquellas circunstancias que puedan implicar maltrato, atentados contra la integridad física o moral, o riesgo de desprotección para los alumnos, o cualquier otro incumplimiento de los deberes establecidos por las leyes.
 3.
 De conformidad con lo establecido en el
-artículo 1, apartado l), de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 1, apartado l), de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , los centros educativos incluirán, en el Plan de convivencia y en las Normas de organización y funcionamiento, previsiones y compromisos relacionados con el desarrollo de valores que fomenten la igualdad efectiva entre mujeres y hombres, y con la prevención de la violencia de género».
 Tres.
 Se añade un artículo 9 bis con la siguiente redacción:
@@ -352,7 +352,7 @@ Se añade un artículo 61 dentro de la Sección Primera del Capítulo III del Ti
 Competencia para la imposición de medidas disciplinarias
 1.
 De conformidad con lo dispuesto en el
-artículo 132, letra f), de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 132, letra f), de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , la competencia para imponer medidas disciplinarias corresponde al director del centro.
 2.
 Previa delegación de competencia del director:
@@ -412,5 +412,17 @@ El presente Decreto entrará en vigor el día siguiente al de su publicación en
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Modifica**: [**D53/2009**](./D53_2009_convivencia_escolar_derechos_deberes.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D53/2009**](./D53_2009_convivencia_escolar_derechos_deberes.md)
+- [**L6/2008**](../01_marco_normativo_general_y_organico/L6_2008_educacion_cantabria.md)
 

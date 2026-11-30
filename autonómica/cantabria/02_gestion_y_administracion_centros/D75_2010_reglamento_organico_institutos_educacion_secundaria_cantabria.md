@@ -28,8 +28,11 @@ relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-ctb-l6-2008
+- norma_id: norm-es-lo-8-1985
+- norma_id: norm-ctb-d25-2010
+- norma_id: norm-ctb-d53-2009
+- norma_id: norm-ctb-d98-2005
 ---
-
 # Decreto 75/2010, de 11 de noviembre, por el que se aprueba el Reglamento Orgánico de los Institutos de Educación Secundaria en el ámbito territorial de la Comunidad Autónoma de Cantabria
 
 ## Preámbulo
@@ -59,7 +62,7 @@ tensión, niveles, grados, modalidades y especialidades, sin perjuicio de lo est
 ### artículo 27 y 149.1.30ª de la Constitución, en la que se atribuye al Estado la facultad de dictar
 
 la normativa básica.
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación, dedica su Título V a la participación,
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, dedica su Título V a la participación,
 autonomía y gobierno de los centros, determinando que la comunidad educativa participará
 en el gobierno de los centros a través del consejo escolar y que los centros dispondrán de
 autonomía pedagógica, de organización y de gestión. De igual modo, establece los órganos
@@ -195,7 +198,7 @@ miembros de dicha comunidad educativa, les son aplicables.
 de la educación secundaria obligatoria, en cada colegio de educación primaria o de educación
 infantil y primaria en que se impartan estas enseñanzas se constituirá un equipo de coordi-
 nación que agrupará a todos los profesores que impartan clase en dichos cursos y que tendrá
-competencias similares a las establecidas en el Decreto 25/2010, de 31 de marzo, por el que
+competencias similares a las establecidas en el [Decreto 25/2010](./D25_2010_reglamento_organico_centros_infantil_primaria.md), de 31 de marzo, por el que
 se aprueba el Reglamento Orgánico de las Escuelas Infantiles, de los Colegios de Educación
 Primaria y de los Colegios de Educación Infantil y Primaria en el ámbito territorial de la Comu-
 nidad Autónoma de Cantabria, para los equipos de ciclo de educación infantil y primaria.
@@ -241,7 +244,7 @@ del periodo para el que hayan sido nombrados, renovándose posteriormente de acu
 dispuesto en el presente Decreto.
 Tercera. Carácter supletorio.
 Hasta que se publiquen los reglamentos orgánicos de centros docentes que impartan otras
-enseñanzas establecidas en la Ley Orgánica 2/2006, de 3 de mayo, de Educación, el presente
+enseñanzas establecidas en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, el presente
 reglamento orgánico tendrá carácter supletorio para dichos centros, con las especiﬁ cidades
 propias de las enseñanzas que impartan cada uno de ellos.
 
@@ -310,7 +313,7 @@ convenio en el que se regulará el régimen económico y de funcionamiento del m
 tando a estos efectos lo dispuesto en este reglamento.
 3. Los institutos creados con arreglo a lo establecido en el apartado anterior tendrán, a
 todos los efectos, el carácter de centros públicos, de acuerdo con la Disposición adicional se-
-gunda de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación.
+gunda de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación.
 
 ### Artículo 3. Modiﬁ cación de la red de institutos de educación secundaria.
 
@@ -377,7 +380,7 @@ c) Órgano ejecutivo de gobierno: equipo directivo.
 
 ### Artículo 7. Funciones del profesorado.
 
-Además de las que le atribuye el artículo 91 de la Ley Orgánica 2/2006, de 3 de mayo, de
+Además de las que le atribuye el artículo 91 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de
 Educación, son funciones del profesorado las siguientes:
 a) La programación de las materias, ámbitos y módulos, de acuerdo con los currículos es-
 tablecidos en la normativa vigente y en consonancia con las directrices y decisiones generales
@@ -856,7 +859,7 @@ tando supeditadas al mismo.
 
 ### Artículo 23. Competencias.
 
-Además de las que le atribuye el artículo 127 de la Ley Orgánica 2/2006, de 3 de mayo, de
+Además de las que le atribuye el artículo 127 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de
 Educación, el consejo escolar tiene las siguientes competencias:
 a) Conocer y promover las relaciones del instituto con las instituciones y, en su caso, em-
 presas de su entorno.
@@ -896,7 +899,7 @@ D E
 C A N T A B R I A
 2. El claustro de profesores será presidido por el director y estará integrado por la totalidad
 de los profesores que, prestando servicios en el instituto, desempeñen sus funciones en alguno
-de los cuerpos establecidos en la Disposición adicional séptima de la Ley Orgánica 2/2006, de
+de los cuerpos establecidos en la Disposición adicional séptima de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de
 3 de mayo, de Educación, y por los profesores que impartan enseñanzas de religión. Actuará
 como secretario del claustro el secretario del instituto.
 
@@ -971,7 +974,7 @@ honor e intimidad personal y familiar.
 
 ### Artículo 26. Competencias.
 
-Además de las que le atribuye el artículo 129 de la Ley Orgánica 2/2006, de 3 de mayo, de
+Además de las que le atribuye el artículo 129 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de
 Educación, el claustro de profesores tiene las siguientes competencias:
 a) Aprobar los criterios pedagógicos para la elaboración de los horarios, tanto de los alum-
 nos como de los profesores.
@@ -1856,7 +1859,7 @@ versidad
 ### Artículo 48. Régimen jurídico.
 
 1. La comisión para la elaboración y seguimiento del plan de atención a la diversidad se
-regirá por lo dispuesto en el Decreto 98/2005, de 18 de agosto, de ordenación de la atención
+regirá por lo dispuesto en el [Decreto 98/2005](../06_atencion_diversidad_y_orientacion/D98_2005_ordenacion_atencion_diversidad_educacion_especial.md), de 18 de agosto, de ordenación de la atención
 a la diversidad en las enseñanzas escolares y la educación preescolar en Cantabria, y en sus
 normas de desarrollo.
 2. Actuará como presidente el jefe de estudios y como secretario el miembro de menor
@@ -2046,7 +2049,7 @@ medidas necesarias para su formación.
 cos se regula en el Decreto 5/2008, de 10 de enero, por el que se regula el procedimiento para
 la selección, nombramiento, evaluación y cese del director en los centros docentes públicos de
 la Comunidad Autónoma de Cantabria.
-2. Además de las que le atribuye el artículo 132 de la Ley Orgánica 2/2006, de 3 de mayo,
+2. Además de las que le atribuye el artículo 132 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo,
 de Educación, el director tiene las siguientes competencias:
 a) Colaborar con los órganos de la Consejería de Educación en todo lo relativo al logro de
 los objetivos del instituto, formar parte de los órganos consultivos, mantener las relaciones
@@ -2485,7 +2488,7 @@ litarán el acceso de todos los miembros de la comunidad educativa a dichas prog
 ### Artículo 71. El plan de convivencia del instituto.
 
 El plan de convivencia, que los institutos de educación secundaria ha de incluir en su pro-
-yecto educativo, se recoge en el Decreto 53/2009, de 25 de junio, por el que se regula la
+yecto educativo, se recoge en el [Decreto 53/2009](../07_convivencia_bienestar_y_protocolos/D53_2009_convivencia_escolar_derechos_deberes.md), de 25 de junio, por el que se regula la
 convivencia escolar en la Comunidad Autónoma de Cantabria y se establecen los derechos y
 deberes de la comunidad educativa.
 
@@ -2979,5 +2982,17 @@ JUEVES, 18 DE NOVIEMBRE DE 2010 - BOC NÚM. 222
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L6/2008**](../01_marco_normativo_general_y_organico/L6_2008_educacion_cantabria.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**D25/2010**](./D25_2010_reglamento_organico_centros_infantil_primaria.md)
+- [**D53/2009**](../07_convivencia_bienestar_y_protocolos/D53_2009_convivencia_escolar_derechos_deberes.md)
+- [**D98/2005**](../06_atencion_diversidad_y_orientacion/D98_2005_ordenacion_atencion_diversidad_educacion_especial.md)
 

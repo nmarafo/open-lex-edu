@@ -28,8 +28,13 @@ tags:
 relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-l-19-2013
+- norma_id: norm-es-rd-1041-2017
+- norma_id: norm-ast-d56-2022
+- norma_id: norm-ast-d57-2022
+- norma_id: norm-ast-d59-2022
+- norma_id: norm-ast-d60-2022
 ---
-
 # Resolución de 14 de junio de 2023, de la Consejería de Educación, por la que se regulan los programas de enseñanzas del sistema educativo impartidas en lenguas extranjeras (programa habLE) en centros docentes sostenidos con fondos públicos del Principado de Asturias
 
 ## Preámbulo
@@ -206,20 +211,20 @@ Registro de las habilitaciones concedidas
 
 .  MODELO DE CREDENCIAL DE HABILITACIÓN PARA IMPARTIR ÁREAS, MATERIAS O MÓDULOS DE LOS PROGRAMAS DE ENSEÑANZAS IMPARTIDAS EN LENGUAS EXTRANJERAS
 La
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , modificada por la
 Ley Orgánica 3/2020, de 29 de diciembre
 , de Educación, en adelante LOE, establece el compromiso decidido con los objetivos europeos, con el fin de mejorar la calidad y la eficacia de la educación y de la formación dentro de un marco de ciudadanía europea, en el que el conocimiento de idiomas se hace indispensable. Concretamente, en su preámbulo, el tercer principio que inspira la Ley hace referencia expresa a la necesidad de mejorar el aprendizaje de lenguas extranjeras y, en el título VIII, el artículo 157 contempla la posibilidad de establecer programas de refuerzo para su aprendizaje.
 Las competencias clave que se recogen en el perfil de salida incluido en los Reales Decretos de enseñanzas mínimas de la Educación Primaria y de la Educación Secundaria Obligatoria son la adaptación al sistema educativo español de las competencias clave establecidas en la recomendación del Consejo de la Unión Europea, de 22 de mayo de 2018. Esta adaptación responde a la necesidad de vincular dichas competencias con los retos y desafíos del siglo XXI, con los principios y fines del sistema educativo establecidos en la LOE y con el contexto escolar.
 La competencia plurilingüe implica utilizar distintas lenguas, orales o signadas, de forma apropiada y eficaz para el aprendizaje y la comunicación. Esta competencia supone reconocer y respetar los perfiles lingüísticos individuales y aprovechar las experiencias propias para desarrollar estrategias que permitan mediar y hacer transferencias entre lenguas, incluidas las clásicas, y, en su caso, mantener y adquirir destrezas en la lengua o lenguas familiares y en las lenguas oficiales. Integra, asimismo, dimensiones históricas e interculturales orientadas a conocer, valorar y respetar la diversidad lingüística y cultural de la sociedad con el objetivo de fomentar la convivencia democrática.
 Por otra parte, el
-Decreto 56/2022, de 5 de agosto
+[Decreto 56/2022](./D56_2022_ordenacion_curriculo_educacion_infantil.md), de 5 de agosto
 , por el que se regula la ordenación y se establece el currículo de la Educación Infantil en el Principado de Asturias, el
-Decreto 57/2022, de 5 de agosto
+[Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto
 , por el que se regula la ordenación y se establece el currículo de la Educación Primaria en el Principado de Asturias, el
-Decreto 59/2022, de 30 de agosto
+[Decreto 59/2022](./D59_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md), de 30 de agosto
 , por el que se regula la ordenación y se establece el currículo de la Educación Secundaria Obligatoria en el Principado de Asturias y el
-Decreto 60/2022, de 30 de agosto
+[Decreto 60/2022](./D60_2022_ordenacion_curriculo_bachillerato.md), de 30 de agosto
 , por el que se regula la ordenación y se establece el currículo de Bachillerato en el Principado de Asturias en la
 
 ### disposición adicional segunda de cada una de ellas, así como la Resolución de 18 de junio de 2009
@@ -230,7 +235,7 @@ A partir del curso 2008-2009, el programa bilingüe se consolidó y amplió a ot
 Tras la entrada en vigor de la
 Ley 3/2020, de 29 de diciembre
 , por la que se modifica la
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 , y la experiencia acumulada en la implantación de la enseñanza bilingüe en nuestra comunidad autónoma, resulta oportuno derogar el programa bilingüe desarrollado al amparo de la normativa precitada y establecer un nuevo marco normativo que regule los programas de enseñanzas impartidas en lenguas extranjeras y que, bajo la denominación de programas habLE, garantice la calidad de los mismos, permita adaptar su desarrollo al nuevo marco curricular derivado de dicha Ley y establezca un procedimiento de incorporación de nuevos centros docentes al programa que posibilite el acceso de alumnado en Educación Primaria y facilite su continuidad en Educación Secundaria Obligatoria, Bachillerato y Formación Profesional.
 De conformidad con lo dispuesto en el
 
@@ -243,7 +248,7 @@ De conformidad con lo previsto en el
 
 , con carácter previo a la elaboración del proyecto de resolución, se ha facilitado la participación activa de las personas y entidades potencialmente afectadas, mediante la oportuna consulta pública.
 En su tramitación se dio cumplimiento al principio de transparencia, sometiéndose a la debida publicación en los términos previstos la
-Ley 19/2013, de 9 de diciembre
+[Ley 19/2013](../../../estatal/01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md), de 9 de diciembre
 de transparencia, acceso a la información pública y buen gobierno y en la
 Ley del Principado de Asturias 8/2018, de 14 de septiembre
 de transparencia, buen gobierno y grupos de interés.
@@ -620,7 +625,7 @@ Al menos una materia no lingüística común de entre las que figuran en los apa
 Bachillerato
 Al menos una materia no lingüística común o específica de modalidad de entre las que figuran en los
 artículos 9 a
-13, ambos incluidos, del Decreto 60/2022, de 30 de agosto
+13, ambos incluidos, del [Decreto 60/2022](./D60_2022_ordenacion_curriculo_bachillerato.md), de 30 de agosto
 .
 Formación Profesional: ciclos formativos de
 grado medio.
@@ -661,7 +666,7 @@ Al menos dos materias no lingüísticas de entre las comunes que figuran en los 
 Bachillerato
 Al menos dos materias no lingüísticas comunes o específicas de modalidad de entre las que figuran en los
 artículos 9 a
-13, ambos incluidos, del Decreto 60/2022, de 30 de agosto
+13, ambos incluidos, del [Decreto 60/2022](./D60_2022_ordenacion_curriculo_bachillerato.md), de 30 de agosto
 .
 Formación Profesional: ciclos formativos de
 grado medio.
@@ -810,7 +815,7 @@ Procedimiento de habilitación para impartir áreas, materias o módulos que for
 Personas destinatarias.
 Podrán solicitar la habilitación para impartir áreas, materias o módulos que formen parte de los programas de enseñanzas impartidas en lenguas extranjeras quienes cumplan los requisitos para ejercer la docencia en las etapas en que se impartan, de acuerdo con lo dispuesto en los
 artículos 92 a
-99 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+99 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 .
 2.
 Requisitos específicos de competencia lingüística en lengua extranjera.
@@ -905,10 +910,10 @@ Decreto 59/2014 de 17 de junio
 - BOPA de 26 de Junio)
 Nivel C1
 Certificado de nivel C1 en inglés,
-Real Decreto 1041/2017 de 22 de diciembre
+[Real Decreto 1041/2017](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1041_2017_exigencias_minimas_curriculo_basico_idiomas_regimen_especial.md) de 22 de diciembre
 (BOE 23 diciembre 2017)
 Certificado de nivel C2 en inglés,
-Real Decreto 1041/2017 de 22 de diciembre
+[Real Decreto 1041/2017](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1041_2017_exigencias_minimas_curriculo_basico_idiomas_regimen_especial.md) de 22 de diciembre
 (BOE 23 diciembre 2017)
 Nivel C2
 Cambridge English Language Assessment. University of Cambridge
@@ -998,10 +1003,10 @@ Decreto 59/2014 de 17 de junio
 - BOPA de 26 de Junio)
 Nivel C1
 Certificado de nivel C1 en francés,
-Real Decreto 1041/2017 de 22 de diciembre
+[Real Decreto 1041/2017](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1041_2017_exigencias_minimas_curriculo_basico_idiomas_regimen_especial.md) de 22 de diciembre
 (BOE 23 diciembre 2017)
 Certificado de nivel C2 en francés,
-Real Decreto 1041/2017 de 22 de diciembre
+[Real Decreto 1041/2017](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1041_2017_exigencias_minimas_curriculo_basico_idiomas_regimen_especial.md) de 22 de diciembre
 (BOE 23 diciembre 2017)
 Nivel C2
 Centre international d'études pédagogiques (CIEP)
@@ -1032,10 +1037,10 @@ Decreto 59/2014 de 17 de junio
 - BOPA de 26 de Junio)
 Nivel C1
 Certificado de nivel C1 en alemán,
-Real Decreto 1041/2017 de 22 de diciembre
+[Real Decreto 1041/2017](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1041_2017_exigencias_minimas_curriculo_basico_idiomas_regimen_especial.md) de 22 de diciembre
 (BOE 23 diciembre 2017)
 Certificado de nivel C2 en alemán,
-Real Decreto 1041/2017 de 22 de diciembre
+[Real Decreto 1041/2017](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1041_2017_exigencias_minimas_curriculo_basico_idiomas_regimen_especial.md) de 22 de diciembre
 (BOE 23 diciembre 2017)
 Nivel C2
 Goethe Institut
@@ -1085,10 +1090,10 @@ Decreto 59/2014 de 17 de junio
 - BOPA de 26 de Junio)
 Nivel C1
 Certificado de nivel C1 en italiano,
-Real Decreto 1041/2017 de 22 de diciembre
+[Real Decreto 1041/2017](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1041_2017_exigencias_minimas_curriculo_basico_idiomas_regimen_especial.md) de 22 de diciembre
 (BOE 23 diciembre 2017)
 Certificado de nivel C2 en italiano,
-Real Decreto 1041/2017 de 22 de diciembre
+[Real Decreto 1041/2017](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1041_2017_exigencias_minimas_curriculo_basico_idiomas_regimen_especial.md) de 22 de diciembre
 (BOE 23 diciembre 2017)
 Nivel C2
 Academia italiana di lengua (AIL)
@@ -1127,5 +1132,18 @@ DE …………………………………………………………………�
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L19_2013 Transparencia y Buen Gobierno**](../../../estatal/01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md)
+- [**RD1041_2017 Curriculo Basico de Idiomas de Regimen Especial**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD1041_2017_exigencias_minimas_curriculo_basico_idiomas_regimen_especial.md)
+- [**D56_2022**](./D56_2022_ordenacion_curriculo_educacion_infantil.md)
+- [**D57_2022**](./D57_2022_ordenacion_curriculo_educacion_primaria.md)
+- [**D59_2022**](./D59_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md)
+- [**D60_2022**](./D60_2022_ordenacion_curriculo_bachillerato.md)
 

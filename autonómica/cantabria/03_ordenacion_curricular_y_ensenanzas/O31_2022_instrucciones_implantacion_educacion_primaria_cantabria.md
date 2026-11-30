@@ -27,8 +27,8 @@ relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-ctb-d66-2022
+- norma_id: norm-es-rd-157-2022
 ---
-
 # Orden EDU/31/2022, de 13 de julio, por la que se dictan instrucciones para la implantación de la Educación Primaria en la Comunidad Autónoma de Cantabria
 
 ## Preámbulo
@@ -104,15 +104,15 @@ Entrada en vigor
 ## ANEXO II
 
 La
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , establece las características básicas de la Educación Primaria y, en su artículo 6.5, dispone que las Administraciones Educativas establecerán el currículo de las distintas enseñanzas del sistema educativo reguladas en dicha Ley, del que formarán parte los aspectos básicos que constituyen las enseñanzas mínimas.
 El
-Real Decreto 157/2022, de 1 de marzo
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria, establece su calendario de aplicación y prevé la implantación progresiva y con carácter general, de la etapa a partir del curso académico 2022-2023.
 El
-Decreto 66/2022, de 7 de julio
+[Decreto 66/2022](./D66_2022_curriculo_educacion_infantil_primaria.md), de 7 de julio
 , por el que se establece el currículo de la Educación Infantil y de la Educación Primaria en la Comunidad Autónoma de Cantabria incorpora lo dispuesto en el
-Real Decreto 157/2022, de 1 de marzo
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 .
 La presente Orden desarrolla diferentes aspectos relacionados con la ordenación de las enseñanzas de Educación Primaria reguladas en el mencionado Decreto con el fin de facilitar su implantación.
 Por ello, en aplicación de la habilitación contenida en la
@@ -129,9 +129,9 @@ Artículo 1
 Objeto y ámbito de aplicación
 1.
 La presente Orden tiene por objeto dictar las instrucciones para la implantación de la Educación Primaria en la Comunidad Autónoma de Cantabria, de conformidad con lo dispuesto en la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 y en el
-Decreto 66/2022, de 7 de julio
+[Decreto 66/2022](./D66_2022_curriculo_educacion_infantil_primaria.md), de 7 de julio
 , por el que se establece el currículo de la Educación Infantil y de la Educación Primaria en la Comunidad Autónoma de Cantabria.
 2.
 Esta Orden será de aplicación en los centros docentes que impartan Educación Primaria en el ámbito territorial de la Comunidad Autónoma de Cantabria.
@@ -144,7 +144,7 @@ Con carácter general, corresponde al maestro con la especialidad de Educación 
 Excepcionalmente, el director, con el fin de facilitar la organización del centro y la aplicación de las medidas de atención a la diversidad, podrá realizar una asignación de áreas diferente a la expresada en este apartado, teniendo en cuenta lo establecido en el
 Real Decreto 1594/2011, de 4 de noviembre
 , por el que se establecen las especialidades docentes del Cuerpo de Maestros que desempeñen sus funciones en las etapas de Educación Infantil y de Educación Primaria reguladas en la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 .
 Artículo 3
 Número de alumnos por aula
@@ -481,5 +481,14 @@ TOTAL
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D66_2022**](./D66_2022_curriculo_educacion_infantil_primaria.md)
+- [**RD157_2022 Ensenanzas Minimas de Educacion Primaria**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
 

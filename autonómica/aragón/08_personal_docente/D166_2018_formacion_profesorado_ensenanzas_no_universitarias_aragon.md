@@ -26,11 +26,13 @@ tags:
 - Aragón
 relaciones:
   deroga:
-  - norm-ara-d105-2013
+  - norma_id: norm-ara-d105-2013
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-1999-23750
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-ara-d105-2013
 ---
-
 # Decreto 166/2018, de 18 de septiembre, del Gobierno de Aragón, por el que se regula la formación del profesorado de enseñanzas no universitarias que presta sus servicios en centros docentes sostenidos con fondos públicos en la Comunidad Autónoma de Aragón
 
 ## Preámbulo
@@ -55,7 +57,7 @@ La formación del profesorado es no solo facultad, sino también deber de todo e
 rado, ya que es el mecanismo que garantiza una actuación docente competente y apropiada,
 así como la actualización y adecuación del sistema educativo a las nuevas necesidades que
 la sociedad tiene en cada momento.
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación, modificada por Ley Orgánica
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, modificada por Ley Orgánica
 8/2013, de 9 de diciembre, de Mejora de la Calidad Educativa establece en su artículo 102
 que la formación del profesorado constituye un derecho y una obligación de todo el profeso­
 rado y una responsabilidad de las Administraciones educativas y de los propios centros. Asi­
@@ -99,7 +101,7 @@ diciones de equidad y con garantía de igualdad de oportunidades, comprometida c
 jora continua del funcionamiento de los centros educativos y de la práctica docente.
 Por todo ello se hace necesaria la elaboración y promulgación de un nuevo decreto que se
 adecúe al nuevo contexto y ofrezca respuesta a las nuevas necesidades de formación del
-profesorado, en sustitución del Decreto 105/2013, de 11 de junio, del Gobierno de Aragón, y
+profesorado, en sustitución del [Decreto 105/2013](./D105_2013_sistema_aragones_formacion_permanente_profesorado.md), de 11 de junio, del Gobierno de Aragón, y
 que tenga como prioridades:
 
 csv: BOA20181001003
@@ -145,12 +147,12 @@ Conocimiento y las Tecnologías para el Empoderamiento y la Participación ofrec
 campo.
 Esta Administración Educativa, respetando el reparto competencial establecido en el orde­
 namiento jurídico vigente y atendiendo a la necesidad de promulgación de una nueva norma
-reglamentaria que sustituya al Decreto 105/2013, de 11 de junio, del Gobierno de Aragón, por
+reglamentaria que sustituya al [Decreto 105/2013](./D105_2013_sistema_aragones_formacion_permanente_profesorado.md), de 11 de junio, del Gobierno de Aragón, por
 el que se regula el sistema aragonés de formación permanente del profesorado, su régimen
 jurídico y la estructura de su red, considera acreditado que concurren razones de interés ge­
 neral que justifican la aprobación del presente decreto, respetándose de este modo los prin­
 cipios de buena regulación, de necesidad, eficacia y transparencia, en cumplimiento del ar­
-tículo 129 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las
+tículo 129 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las
 Administraciones Públicas. Asimismo, este decreto cumple con el principio de proporciona­
 lidad, puesto que recoge las modificaciones imprescindibles con el objeto de atender las ne­
 cesidades que motivan su aprobación. Por otra parte, responde al principio de eficiencia, ya
@@ -1084,7 +1086,7 @@ y méritos que hayan sido reconocidos por la Comisión Autonómica y por las Com
 vinciales de reconocimiento de formación del profesorado, y en las condiciones que deter­
 mine la normativa vigente.
 6. La publicidad de los datos contenidos en el registro tendrá el alcance y los límites
-previstos en la Ley Orgánica 15/1999, de 13 de diciembre, de Protección de Datos de
+previstos en la [Ley Orgánica 15/1999](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md), de 13 de diciembre, de Protección de Datos de
 Carácter Personal, y demás disposiciones dictadas en su desarrollo, así como en la Ley
 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administra­
 ciones Públicas.
@@ -1242,7 +1244,7 @@ Núm. 190
 
 ### Disposición derogatoria única. Derogación normativa.
 
-Queda derogado el Decreto 105/2013, de 11 de junio, del Gobierno de Aragón, por el que
+Queda derogado el [Decreto 105/2013](./D105_2013_sistema_aragones_formacion_permanente_profesorado.md), de 11 de junio, del Gobierno de Aragón, por el que
 se regula el sistema aragonés de formación del profesorado, su régimen jurídico y la estruc­
 tura de su red y cuantas disposiciones de igual o inferior rango se opongan a lo dispuesto en
 el presente decreto.
@@ -1268,5 +1270,18 @@ MARÍA TERESA PÉREZ ESTEBAN
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Deroga**: [**D105/2013**](./D105_2013_sistema_aragones_formacion_permanente_profesorado.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-1999-23750**](../../../estatal/02_gestion_y_administracion_centros/LO15_1999_proteccion_datos_caracter_personal.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**D105/2013**](./D105_2013_sistema_aragones_formacion_permanente_profesorado.md)
 

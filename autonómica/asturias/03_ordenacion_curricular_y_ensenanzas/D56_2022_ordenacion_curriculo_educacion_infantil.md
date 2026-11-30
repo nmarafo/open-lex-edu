@@ -34,6 +34,8 @@ fundamentos_derecho:
 - norma_id: norm-es-lo-8-2021
 - norma_id: norm-es-rd-95-2022
 - norma_id: norm-ast-d147-2014
+- norma_id: norm-ast-d113-2014
+- norma_id: norm-ast-d27-2015
 ---
 # Decreto 56/2022, de 5 de agosto, por el que se regula la ordenación y se establece el currículo de la Educación Infantil en el Principado de Asturias
 
@@ -441,7 +443,7 @@ artículos 23
 
 y
 
-24 del Decreto 27/2015, de 15 de abril
+24 del [Decreto 27/2015](../02_gestion_y_administracion_centros/D27_2015_requisitos_organizacion_funcionamiento_escuelas_primer_ciclo_educacion_infantil_asturias.md), de 15 de abril
 
 , por el que se establecen los requisitos de los centros que impartan el primer ciclo de Educación Infantil y se regula la organización y funcionamiento de las escuelas de Educación Infantil en el Principado de Asturias.
 
@@ -623,7 +625,7 @@ Disposición adicional quinta Planes y programas institucionales de coeducación
 
 Disposición adicional sexta Elección de la enseñanza de la lengua asturiana o del gallego-asturiano o eonaviego 1. Todos los centros docentes establecerán un procedimiento para que las madres, los padres, los tutores y las tutoras legales puedan manifestar la voluntad de que las niñas o los niños se inicien en el conocimiento de lengua asturiana o, en su caso, gallego-asturiano o eonaviego, antes del inicio de cada curso del segundo ciclo de Educación Infantil. 2. Los centros docentes dispondrán las medidas organizativas correspondientes para que los niños y niñas del segundo ciclo de Educación Infantil cuyas madres, padres o quienes ejerzan la tutoría legal hayan optado porque no se inicien en el conocimiento de lengua asturiana o, en su caso, gallego-asturiano o eonaviego realicen actividades similares relacionadas con los contenidos del Área III: Comunicación y Representación de la Realidad. La supervisión de dichas actividades deberá estar a cargo, preferentemente, del tutor o la tutora o, en su defecto, de maestros o maestras especialistas en Educación Infantil. 3. La enseñanza de la lengua asturiana o, en su caso, gallego-asturiano o eonaviego desarrollará los mismos saberes básicos que figuran en el Área III: Comunicación y Representación de la Realidad para cualquier lengua. LE0000970645_20250828 Disposición adicional sexta introducida por el apartado tres del artículo único del D 104/2025, 25 agosto, de primera modificación del Decreto 56/2022, de 5 de agosto, por el que se regula la ordenación y se establece el currículo de la Educación Infantil en el Principado de Asturias («B.O.P.A.» 27 agosto). Vigencia: 28 agosto 2025
 
-Disposición derogatoria única Derogación normativa 1. Quedan derogados el Decreto 85/2008, de 3 de septiembre , por el que se establece el currículo del segundo ciclo de Educación Infantil y el Decreto 113/2014, de 3 de diciembre , por el que se regula la ordenación de los contenidos educativos del primer ciclo de Educación Infantil. LE0000339840_20080912 D 85/2008 de 3 Sep. CA Asturias (establece el currículo del segundo ciclo de educación infantil) LE0000541177_20150101 D 113/2014 de 3 Dic. CA Asturias (regula la ordenación de los contenidos educativos del primer ciclo de educación infantil) 2. Asimismo, quedan derogadas cuantas disposiciones de igual o inferior rango en cuanto se opongan a lo dispuesto en el presente decreto.
+Disposición derogatoria única Derogación normativa 1. Quedan derogados el Decreto 85/2008, de 3 de septiembre , por el que se establece el currículo del segundo ciclo de Educación Infantil y el [Decreto 113/2014](../02_gestion_y_administracion_centros/D113_2014_ordenacion_centros_integrados_formacion_profesional_asturias.md), de 3 de diciembre , por el que se regula la ordenación de los contenidos educativos del primer ciclo de Educación Infantil. LE0000339840_20080912 D 85/2008 de 3 Sep. CA Asturias (establece el currículo del segundo ciclo de educación infantil) LE0000541177_20150101 D 113/2014 de 3 Dic. CA Asturias (regula la ordenación de los contenidos educativos del primer ciclo de educación infantil) 2. Asimismo, quedan derogadas cuantas disposiciones de igual o inferior rango en cuanto se opongan a lo dispuesto en el presente decreto.
 
 ## Disposiciones Finales
 
@@ -653,4 +655,6 @@ Anexo  III Situaciones de aprendizaje La adquisición efectiva de las competenci
 - [**LO8_2021 Proteccion Integral a la Infancia y Adolescencia (LOPIVI)**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md)
 - [**RD95_2022 Ensenanzas Minimas de Educacion Infantil**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md)
 - [**D147/2014**](../06_atencion_diversidad_y_orientacion/D147_2014_orientacion_educativa_profesional.md)
+- [**D113/2014**](../02_gestion_y_administracion_centros/D113_2014_ordenacion_centros_integrados_formacion_profesional_asturias.md)
+- [**D27/2015**](../02_gestion_y_administracion_centros/D27_2015_requisitos_organizacion_funcionamiento_escuelas_primer_ciclo_educacion_infantil_asturias.md)
 

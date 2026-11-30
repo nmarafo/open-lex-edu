@@ -25,12 +25,22 @@ tags:
 - Illes Balears
 relaciones:
   deroga:
-  - norm-bal-d30-2022
+  - norma_id: norm-bal-d30-2022
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-rd-95-2022
+- norma_id: norm-es-2007-6115
+- norma_id: norm-es-lo-1-2004
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-es-rd-476-2013
+- norma_id: norm-bal-d30-2022
+- norma_id: norm-bal-d31-2022
+- norma_id: norm-bal-d32-2022
+- norma_id: norm-bal-d33-2022
+- norma_id: norm-bal-d39-2011
+- norma_id: norm-bal-d4-2023
+- norma_id: norm-bal-l1-2022
 ---
-
 # Decreto 40/2025, de 1 de agosto, por el que se establecen la ordenación y el currículo de la Educación Infantil en las Illes Balears
 
 ## Preámbulo
@@ -156,7 +166,7 @@ El derecho fundamental a la educación, recogido en el
 
 , exige a los poderes públicos, entre otros aspectos, garantizar este derecho a todo el mundo mediante la programación general de la enseñanza, con participación efectiva de todos los sectores afectados. La preocupación por ofrecer una educación que, a lo largo de toda la vida, atienda a todos los ámbitos del desarrollo personal, emocional, social y profesional, dé respuesta a las múltiples y diversas demandas sociales, culturales y personales de los diferentes colectivos implicados en la educación exige que la organización curricular, en consonancia con la normativa básica y con las competencias otorgadas a la Comunidad Autónoma de las Illes Balears en materia educativa, se adapte a las nuevas demandas y contextos.
 La
-Ley Orgánica 2/2006, de 3 de mayo, de educación (LOE)
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación (LOE)
 , modificada por la
 Ley Orgánica 3/2020, de 29 de diciembre (LOMLOE)
 , define el currículo como el conjunto de objetivos, competencias, contenidos, métodos pedagógicos y criterios de evaluación propios de cada enseñanza. La configuración del currículo se orienta a garantizar el desarrollo educativo de los alumnos y favorecer su formación integral, potenciar el pleno desarrollo de su personalidad y ofrecerles las herramientas necesarias para ejercer plenamente los derechos humanos y la ciudadanía activa y democrática. En ningún caso el currículo puede convertirse en una barrera que conduzca al abandono escolar o limite el derecho a la educación.
@@ -178,7 +188,7 @@ El marco normativo habilitante en educación se basa en instrumentos internacion
 Tratado de Lisboa
 establece la cooperación educativa en la UE, mientras que la Resolución del Consejo de 2008 impulsa la orientación a lo largo de la vida. La Agenda 2030 y la Declaración de Incheon de la UNESCO refuerzan el compromiso global con el ODS 4. Por último, la Recomendación del Consejo de 2018 destaca los valores comunes, la cohesión social y la dimensión europea de la educación, configurando un marco compartido para sistemas educativos más justos y sostenibles.
 El
-Real Decreto 95/2022, de 1 de febrero
+[Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1 de febrero
 , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Infantil dispone
 La Educación Infantil, que se define como una etapa con identidad propia, se organiza en dos ciclos, que responden ambos a una misma intencionalidad educativa. Es considerada por la Consejería de Educación y Universidades como una etapa esencial que prepara al niño para cursar con rendimiento la enseñanza obligatoria y también para que inicie el establecimiento de forma progresiva de las bases del desarrollo competencial adecuado, para continuar formándose a lo largo de toda la vida. La finalidad es contribuir al desarrollo físico, afectivo, social, cognitivo y artístico de los alumnos, así como a la educación en valores cívicos para la convivencia.
 Según esta doble concepción, el desarrollo y el aprendizaje se entienden, además, como procesos dinámicos que se producen como consecuencia de la interacción con el entorno. Por ello, en el proceso de concreción y aplicación del currículo establecido en este Decreto, los centros educativos deben incorporar aprendizajes relacionados con el patrimonio natural, artístico y cultural de la comunidad autónoma y, en particular, los aprendizajes de su entorno más cercano, respetando la identidad cultural y social del niño y de los padres o tutores legales.
@@ -198,24 +208,24 @@ Real Decreto 1876/1997, de 12 de diciembre
 
 , el Gobierno de las Illes Balears puede dictar, en el ámbito de sus competencias y en el marco de la regulación y los límites fijados por el Gobierno del Estado, las disposiciones que considere necesarias para complementar el currículo de la Educación Infantil.
 La
-Ley 1/2022, de 8 de marzo
+[Ley 1/2022](../01_marco_normativo_general_y_organico/L1_2022_educacion_illes_balears.md), de 8 de marzo
 , de educación de las Illes Balears, tiene como objetivo principal la mejora de la calidad de la educación en las Illes Balears y establece un marco estable para garantizar el proceso de mejora continua del sistema educativo de las Illes Balears. En este sentido, tiene en cuenta las nuevas demandas sociales en relación con la educación para ser capaces de afianzar la confianza en el sistema educativo y promover un nuevo impulso en las vías del éxito educativo. Por otra parte, la mejora de la calidad requiere el diálogo permanente con la comunidad educativa y con todos los agentes implicados, desde un compromiso colectivo para la búsqueda de las respuestas más adecuadas a las necesidades que el sistema plantea.
 La regulación actual de la evaluación de la etapa se establece en la
 LOMLOE
 ; en el
-Real Decreto 95/2022, de 1 de febrero
+[Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1 de febrero
 , y en el
-Decreto 30/2022, de 1 de agosto
+[Decreto 30/2022](./D30_2022_curriculo_evaluacion_educacion_infantil.md), de 1 de agosto
 , modificado por el
 Decreto 18/2025, de 9 de mayo
 , de modificación del
-Decreto 30/2022, de 1 de agosto
+[Decreto 30/2022](./D30_2022_curriculo_evaluacion_educacion_infantil.md), de 1 de agosto
 , por el que se establece el currículo y la evaluación de la Educación Infantil en las Illes Balears, del
-Decreto 31/2022, de 1 de agosto
+[Decreto 31/2022](./D31_2022_curriculo_educacion_primaria.md), de 1 de agosto
 , por el que se establece el currículo de la Educación Primaria en las Illes Balears, del
-Decreto 32/2022, de 1 de agosto
+[Decreto 32/2022](./D32_2022_curriculo_educacion_secundaria_obligatoria.md), de 1 de agosto
 , por el que se establece el currículo de la Educación Secundaria Obligatoria en las Illes Balears, y del
-Decreto 33/2022, de 1 de agosto
+[Decreto 33/2022](./D33_2022_curriculo_bachillerato.md), de 1 de agosto
 , por el que se establece el currículo de Bachillerato en las Illes Balears. La regulación específica de la evaluación de esta etapa, de acuerdo con lo que se establece en este Decreto, debe desarrollarse mediante una Orden específica del consejero de Educación y Universidades.
 La
 Ley 3/1986, de 29 de abril
@@ -224,7 +234,7 @@ Ley 3/1986, de 29 de abril
 ### artículo 7 del Decreto 92/1997, de 4 de julio
 
 , que regula el uso y la enseñanza de y en lengua catalana, propia de las Illes Balears, en los centros docentes no universitarios de las Illes Balears, en concordancia con los artículos 4 y 35 del Estatuto de Autonomía, reconocen a la lengua catalana como propia de las Illes Balears y, como tal, lengua vehicular en el ámbito de la enseñanza y oficial en todos los niveles educativos.
-La Ley 1/2022, de 8 de marzo establece, en el apartado f) del punto 2 del artículo 6 que la Educación Infantil debe contribuir a desarrollar
+La [Ley 1/2022](../01_marco_normativo_general_y_organico/L1_2022_educacion_illes_balears.md), de 8 de marzo establece, en el apartado f) del punto 2 del artículo 6 que la Educación Infantil debe contribuir a desarrollar
 Asimismo, este Decreto recoge otras disposiciones referidas a aspectos esenciales del currículo de la etapa, como la tutoría y orientación, la atención a las diferencias individuales o la evaluación.
 III
 Son muchos los cambios que se han producido en los últimos años en los comportamientos sociales, cambios que también han afectado al papel de la educación y la percepción que la sociedad tiene. Entre estos, cabe destacar el uso generalizado de las tecnologías de la información y de la comunicación en múltiples aspectos de la vida cotidiana, las cuales están transformando la forma en que las personas se relacionan en la sociedad, así como sus capacidades para construir la personalidad propia y seguir aprendiendo a lo largo de la vida.
@@ -236,7 +246,7 @@ Por este motivo, con el objetivo de asegurar una formación integral y equilibra
 En consecuencia, uno de los objetivos de este Decreto es restringir el uso de las tecnologías digitales en el último curso del segundo ciclo de la etapa y exclusivamente por parte del docente. Su uso debe ser colectivo, puntual y con una finalidad claramente justificada, alineada con los objetivos pedagógicos establecidos. Los centros educativos deben establecer las normas de uso colectivo e individual de los dispositivos digitales por parte de los alumnos.
 Es fundamental remarcar, por otra parte, que es responsabilidad compartida entre los educadores y las familias establecer pautas claras para el uso saludable y constructivo de las tecnologías digitales, que promueva valores éticos y competencias digitales que permitan a los niños desarrollarse como ciudadanos responsables, críticos y participativos en la sociedad digital.
 Asimismo, deben adoptarse las medidas necesarias para garantizar que se cumpla lo que se establece en la
-Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres
+[Ley Orgánica 3/2007](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md), de 22 de marzo, para la igualdad efectiva de mujeres y hombres
 , la
 Ley 11/2016, de 28 de julio
 , de igualdad de mujeres y hombres, y la
@@ -250,23 +260,23 @@ La revisión del currículo actual es necesaria por varios motivos. Uno de los p
 LOMLOE
 define el currículo como «el conjunto de objetivos, competencias, contenidos, métodos pedagógicos y criterios de evaluación de cada una de las enseñanzas», los reales decretos de enseñanzas mínimas también introducen el concepto de saberes básicos, definidos como los conocimientos, destrezas y actitudes que constituyen los contenidos propios de una área, materia o ámbito, que son necesarios para la adquisición de las competencias específicas.
 Así, la nueva terminología ha generado una cierta confusión dentro de la comunidad educativa, puesto que no quedan claramente establecidos los límites entre ambos conceptos, ni las situaciones en que hay que referirse a cada uno. La falta de claridad dificulta la labor de los docentes y equipos pedagógicos a la hora de planificar y desarrollar el currículo de manera coherente. Por este motivo, se considera necesario unificar y acotar el alcance conceptual de los términos contenidos y saberes básicos, con el objetivo de facilitar la programación docente y mejorar la comprensión y aplicación del currículo en los diferentes contextos educativos.
-Seguidamente, el Decreto 30/2022, que concreta el
-Real Decreto 95/2022
+Seguidamente, el [Decreto 30/2022](./D30_2022_curriculo_evaluacion_educacion_infantil.md), que concreta el
+[Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md)
 , limitaba la autonomía pedagógica de los docentes y centros. Esto se debe a que preveía las situaciones de aprendizaje como la única forma de organización curricular, sin tener en cuenta las necesarias adaptaciones al contexto y a la realidad de cada centro, ni a la diversidad propia de cada área, lo que dificultaba la labor docente.
 Dentro de este contexto, es importante señalar que la adecuada estructuración del currículo puede tener efectos positivos en el aprendizaje de los alumnos. La estructuración permite homogeneizar criterios en la comunidad educativa, facilita la movilidad de los alumnos y de los profesores, y orienta el trabajo docente, simplificando la programación y adaptando el currículo a la realidad de cada centro y cada grupo. Sin embargo, debe tenerse presente que la estructuración del currículo no debe suponer rigidez ni convertirse en una barrera para ciertos alumnos. Por este motivo, el nuevo diseño curricular apuesta por la estructura flexible que permite la autonomía de los centros. En esta línea, se plantea una secuenciación orientativa de los saberes básicos y se aclaran los criterios de evaluación establecidos en el Real Decreto, de forma que se facilite la labor docente sin comprometer la flexibilidad necesaria para atender a la diversidad y el desarrollo integral de todos los alumnos.
 Por otra parte, otra cuestión que genera incertidumbre es la necesidad de evaluar sistemáticamente todos los criterios de evaluación, asignando una ponderación específica. La exigencia que recogía el Decreto anterior iba más allá de lo que establecía la normativa básica y dificultaba que los centros pudieran ajustar el diseño curricular a las necesidades de los alumnos y las particularidades de la comunidad educativa; además, el Decreto anterior tampoco establecía la regulación de la evaluación, que quedaba pendiente de desarrollo normativo posterior.
 Asimismo, también cabe destacar que el
-Decreto 30/2022, de 1 de agosto
+[Decreto 30/2022](./D30_2022_curriculo_evaluacion_educacion_infantil.md), de 1 de agosto
 , introducía por primera vez la propuesta pedagógica, que no puede sustituir, por sus carencias, la programación didáctica necesaria para garantizar que las áreas se impartan en las condiciones más coherentes posibles para todos los alumnos. Igualmente, las situaciones de aprendizaje tampoco pueden sustituir, en todos los casos, la programación didáctica. En consecuencia, es necesario redefinir los documentos programáticos destinados al desarrollo del currículo, así como los elementos que los integran.
 Con esta finalidad, para responder a las propuestas de mejora manifestadas por la comunidad educativa en relación con el
-Decreto 30/2022, de 1 de agosto
+[Decreto 30/2022](./D30_2022_curriculo_evaluacion_educacion_infantil.md), de 1 de agosto
 , que regula el currículo de la Educación Infantil en las Illes Balears, la Consejería de Educación y Universidades recogió una serie de aportaciones a través del Servicio de Ordenación de la Dirección General de Formación Profesional y Ordenación Educativa. Con la voluntad de integrar estos aspectos en la normativa autonómica, se publicó el
 Decreto 18/2025 de 9 de mayo
 , de modificación del
-Decreto 30/2022, de 1 de agosto
-, por el que se establece el currículo y la evaluación de la Educación Infantil en las Illes Balears, del Decreto 31/2022,
+[Decreto 30/2022](./D30_2022_curriculo_evaluacion_educacion_infantil.md), de 1 de agosto
+, por el que se establece el currículo y la evaluación de la Educación Infantil en las Illes Balears, del [Decreto 31/2022](./D31_2022_curriculo_educacion_primaria.md),
 El 31 de octubre de 2024 se publicó el informe final de la comisión, titulado Análisis y propuestas para la mejora del sistema educativo y los currículos de la Educación Infantil, Educación Primaria, ESO y Bachillerato de las Illes Balears. El informe pone de manifiesto la necesidad de realizar cambios sustanciales en el currículo de la Educación Infantil, unos ajustes que no pueden ser abordados mediante una simple modificación del
-Decreto 30/2022, de 1 de agosto
+[Decreto 30/2022](./D30_2022_curriculo_evaluacion_educacion_infantil.md), de 1 de agosto
 , sino que requieren la redacción y la aprobación de un Decreto nuevo que integre las reformas de forma coherente y completa.
 Por todo ello, de acuerdo con el
 
@@ -341,7 +351,7 @@ El segundo ciclo de la etapa educativa es gratuito. En el marco del plan que, de
 ### disposición adicional tercera de la Ley Orgánica 3/2020, de 29 de diciembre
 
 , por la que se modifica la
-Ley Orgánica 2/2006, de 3 de mayo, de educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 , debe establecer el Gobierno del Estado en colaboración con las administraciones educativas, se tiende a la implantación progresiva del primer ciclo, mediante la oferta pública suficiente, y a la extensión de la gratuidad, garantizando su carácter educativo, priorizando el acceso de los niños en situación de riesgo de pobreza y de exclusión social y la situación de baja tasa de escolarización.
 3.
 Con el objetivo de garantizar los principios de equidad e inclusión, la programación, la gestión y el desarrollo de la Educación Infantil deben atender a la compensación de los efectos que las desigualdades de origen cultural, social y económico tienen en el aprendizaje y en la evolución infantil, así como la detección precoz y la atención temprana de necesidades específicas de apoyo educativo. Por esta razón, especialmente en los ambientes más desfavorecidos, para hacer efectivo el principio de equidad, la adquisición de las habilidades que posibilitan la lectura, la escritura y las habilidades matemáticas básicas será tratada con carácter preferente sin dejar de lado los demás aprendizajes básicos, respetando el ritmo de desarrollo del niño.
@@ -515,7 +525,7 @@ Participación, comunicación y derecho a la información de los padres o tutore
 Los padres o tutores legales deben participar y apoyar la evolución del proceso educativo de sus hijos o tutelados, colaborando activamente en las medidas de apoyo o refuerzo que adopten los centros para facilitar su progreso.
 2.
 Los padres o tutores legales tienen, además, derecho a conocer las decisiones relativas a la evaluación y promoción de sus hijos o tutelados, así como al acceso a los documentos oficiales de su evaluación y a las pruebas y documentos de las evaluaciones que se les realicen, a la parte referida a los alumnos de quien se trate, sin perjuicio del respeto a las garantías establecidas en la
-Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
+[Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
 , y otra normativa aplicable en materia de protección de datos de carácter personal.
 
 ## Capítulo IV
@@ -554,7 +564,7 @@ Los centros educativos, desde el ejercicio de su autonomía, pueden establecer t
 Estas medidas se organizan en universales, adicionales e intensivas en función de la intensidad de los ajustes curriculares, organizativos y metodológicos que los alumnos necesitan. La organización de las medidas debe formar parte del proyecto educativo del centro y debe orientarse a permitir que todos los alumnos desarrollen las competencias clave y logren los objetivos de la Educación Infantil. En ningún caso pueden suponer un impedimento para la promoción en el ciclo o en la etapa siguiente.
 8.
 La regulación de las medidas de apoyo se establece en el
-Decreto 39/2011, de 29 de abril
+[Decreto 39/2011](../06_atencion_diversidad_y_orientacion/D39_2011_atencion_diversidad_orientacion_educativa_balears.md), de 29 de abril
 , por el que se regula la atención a la diversidad y orientación educativa en los centros educativos no universitarios sostenidos con fondos públicos.
 9.
 Las necesidades específicas de apoyo educativo (NESE) que presentan los alumnos de Educación Infantil se pueden clasificar según la tipología siguiente:
@@ -582,9 +592,9 @@ Artículo 17
 Autonomía de los centros
 1.
 La Consejería de Educación y Universidades debe facilitar a los centros el ejercicio de su autonomía pedagógica, de organización y de gestión, en los términos recogidos en la
-Ley Orgánica 2/2006, de 3 de mayo, de educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 , y en el
-Decreto 4/2023, de 13 de febrero
+[Decreto 4/2023](../02_gestion_y_administracion_centros/D4_2023_reglamento_organico_escuelas_infantiles_publicas_primer_ciclo.md), de 13 de febrero
 , por el que se aprueba el Reglamento orgánico de las escuelas infantiles públicas, los colegios de Educación Primaria, los colegios de Educación Infantil y Primaria, los colegios de Educación Infantil y Primaria integrados con enseñanzas elementales de música, los colegios de Educación Infantil y Primaria integrados con Educación Secundaria y los institutos de Educación Secundaria de la Comunidad Autónoma de las Illes Balears.
 2.
 Todos los centros que impartan Educación Infantil deben incluir en su proyecto educativo la propuesta pedagógica a que se hace referencia en el artículo 8 de este Decreto y que debe recoger el carácter educativo de ambos ciclos de la etapa. Los centros deben incorporar este proceso de concreción y adaptación a su proyecto educativo.
@@ -644,7 +654,7 @@ La coordinación entre ciclos y etapas debe incluir el traspaso de los datos má
 deberes constitucionales y estatutarios.
 2.
 Entre el material, hay que seleccionar aquel que favorece el uso responsable y respetuoso con el medio ambiente, así como los principios y valores recogidos en la
-Ley Orgánica 1/2004, de 28 de diciembre
+[Ley Orgánica 1/2004](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre
 , de medidas de protección integral ante la violencia de género, y en el
 
 ### artículo 28 de la Ley 11/2016, de 28 de julio
@@ -676,11 +686,11 @@ La atención educativa directa a los alumnos del primer ciclo de la Educación I
 La atribución docente para los maestros del segundo ciclo de Educación Infantil de los centros públicos es la que se establece en el
 Real Decreto 1594/2011, de 4 de noviembre
 , por el que se establecen las especialidades docentes del cuerpo de maestros que ejercen sus funciones en las etapas de Educación Infantil y de Educación Primaria reguladas en la
-Ley Orgánica 2/2006, de 3 de mayo, de educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 .
 3.
 La atribución docente para los maestros del segundo ciclo de Educación Infantil de los centros privados, concertados y no concertados, es la que se establece en el
-Real Decreto 476/2013, de 21 de junio
+[Real Decreto 476/2013](../../../estatal/02_gestion_y_administracion_centros/RD476_2013_regulan_condiciones_cualificacion_formacion_profesorado_centros.md), de 21 de junio
 , por el que se regulan las condiciones de calificación y formación que deben tener los maestros de los centros privados de Educación Infantil y de Educación Primaria.
 Disposiciones Adicionales
 
@@ -717,14 +727,14 @@ Decreto 92/1997, de 4 de julio
 El hecho de que los centros impartan sus enseñanzas conforme a lo previsto en el apartado anterior en ningún caso puede suponer la modificación de los criterios para la admisión de los alumnos establecidos en los
 artículos 84
 y
-86 de la Ley Orgánica 2/2006, de 3 de mayo, de educación
+86 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 .
 
 ### Disposición adicional cuarta
 
 Protección de datos de carácter personal
 En relación con los datos de carácter personal de los interesados en los procedimientos regulados en este Decreto, se debe cumplir lo previsto en la disposición adicional vigésimo tercera de la LOE; en la
-Ley Orgánica 3/2018, de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales
+[Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales
 ; en el
 Reglamento (UE ) 2016/679 del Parlamento y del Consejo, de 27 de abril de 2016
 , relativo a la protección de las personas físicas en lo que se refiere al tratamiento de datos personales y a la libre circulación de estos datos y por el que se deroga la
@@ -751,7 +761,7 @@ Teniendo en cuenta lo que dispone el apartado 2 del artículo 22 de este Decreto
 Derogación de normativa
 1.
 Queda derogado el
-Decreto 30/2022, de 1 de agosto
+[Decreto 30/2022](./D30_2022_curriculo_evaluacion_educacion_infantil.md), de 1 de agosto
 , por el que se establece el currículo y la evaluación de la Educación Infantil en las Illes Balears.
 LE0000735443_20250511
 2.
@@ -773,5 +783,27 @@ Este Decreto entra en vigor al día siguiente de su publicación en el Boletín 
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Deroga**: [**D30_2022**](./D30_2022_curriculo_evaluacion_educacion_infantil.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**RD95_2022 Ensenanzas Minimas de Educacion Infantil**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md)
+- [**BOE-A-2007-6115**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**RD476_2013 Cualificacion del Profesorado en Centros Privados**](../../../estatal/02_gestion_y_administracion_centros/RD476_2013_regulan_condiciones_cualificacion_formacion_profesorado_centros.md)
+- [**D30_2022**](./D30_2022_curriculo_evaluacion_educacion_infantil.md)
+- [**D31_2022**](./D31_2022_curriculo_educacion_primaria.md)
+- [**D32_2022**](./D32_2022_curriculo_educacion_secundaria_obligatoria.md)
+- [**D33_2022**](./D33_2022_curriculo_bachillerato.md)
+- [**D39/2011**](../06_atencion_diversidad_y_orientacion/D39_2011_atencion_diversidad_orientacion_educativa_balears.md)
+- [**D4/2023**](../02_gestion_y_administracion_centros/D4_2023_reglamento_organico_escuelas_infantiles_publicas_primer_ciclo.md)
+- [**L 1/2022**](../01_marco_normativo_general_y_organico/L1_2022_educacion_illes_balears.md)
 

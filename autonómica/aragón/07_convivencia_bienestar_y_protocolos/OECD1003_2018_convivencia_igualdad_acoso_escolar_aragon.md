@@ -36,6 +36,9 @@ relaciones:
       educativas de la Comunidad Autónoma de Aragón
   desarrolla:
   - norma_id: norm-ara-d188-2017
+  modificada_por:
+  - norma_id: norm-ara-oecd584-2026
+    descripcion: Orden ECD/584/2026, de 13 de abril de 2026 (BOA núm. 78)
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-ara-d188-2017
@@ -506,6 +509,7 @@ MARÍA TERESA PÉREZ ESTEBAN
 ### Relaciones Directas
 - **Fundamentado en**: [**D188/2017**](../06_atencion_diversidad_y_orientacion/D188_2017_respuesta_educativa_inclusiva_convivencia.md)
 - **Desarrolla**: [**D188/2017**](../06_atencion_diversidad_y_orientacion/D188_2017_respuesta_educativa_inclusiva_convivencia.md)
+- **Modificada por**: [**Orden ECD/584/2026**](./OECD584_2026_modificacion_orden_ecd_1003_2018_convivencia_igualdad_acoso_aragon.md)
 
 ### Fundamentos de Derecho
 - [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)

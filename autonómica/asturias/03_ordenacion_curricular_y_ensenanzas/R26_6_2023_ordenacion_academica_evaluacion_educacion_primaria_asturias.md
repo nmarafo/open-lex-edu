@@ -28,8 +28,12 @@ relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-ast-d57-2022
+- norma_id: norm-es-2021-18812
+- norma_id: norm-es-l-19-2013
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-rd-157-2022
+- norma_id: norm-ast-d59-2022
 ---
-
 # Resolución de 26 de junio de 2023, de la Consejería de Educación, por la que se regulan aspectos de la ordenación académica de las enseñanzas de la Educación Primaria y de la evaluación del aprendizaje del alumnado
 
 ## Preámbulo
@@ -46,8 +50,8 @@ Consejería de Educación
 Resolución de 26 de junio de 2023, de la Consejería de Educación, por la que se regulan aspectos de la ordena­
 ción académica de las enseñanzas de la Educación Primaria y de la evaluación del aprendizaje del alumnado
 Preámbulo
-El Real Decreto 157/2022, de 1 de marzo, estableció la ordenación y las enseñanzas mínimas de la Educación Prima­
-ria. En su desarrollo se dictó el Decreto 57/2022, de 5 de agosto, por el que se regula la ordenación y se establece el
+El [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo, estableció la ordenación y las enseñanzas mínimas de la Educación Prima­
+ria. En su desarrollo se dictó el [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto, por el que se regula la ordenación y se establece el
 currículo de la Educación Primaria en el Principado de Asturias.
 Dicho decreto, en su disposición final primera, autoriza a la persona titular de la Consejería en materia educativa para
 dictar cuantas disposiciones sean precisas para su ejecución y desarrollo.
@@ -66,20 +70,20 @@ luación inicial hasta la evaluación final de cada curso o ciclo, la evaluació
 necesidades específicas de apoyo educativo, la promoción y permanencia, así como la información sobre la evaluación
 objetiva.
 Finalmente, se establecen las características y los modelos de los documentos e informes de evaluación, de acuerdo
-con lo establecido en artículos 25 a 29 del Real Decreto 157/2022, de 1 de marzo y el capítulo VI del Decreto 57/2022,
+con lo establecido en artículos 25 a 29 del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo y el capítulo VI del [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md),
 de 5 de agosto.
-De conformidad con lo dispuesto en el artículo 129.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Admi­
+De conformidad con lo dispuesto en el artículo 129.1 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Admi­
 nistrativo Común de las Administraciones Públicas, se hace constar que la presente resolución se ajusta a los principios
 de buena regulación contenidos en dicho artículo en tanto que la misma es necesaria para llevar a efecto la ejecución y
-desarrollo de aspectos del Decreto 57/2022, de 5 de agosto, constituyendo el instrumento normativo más idóneo para
+desarrollo de aspectos del [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto, constituyendo el instrumento normativo más idóneo para
 llevarlo a cabo y alcanzar la consecución de los fines perseguidos. A este respecto, la presente resolución favorece la
 homogeneidad y coherencia en la aplicación de procedimientos que deben ser comunes a todos los centros docentes que
 imparten la Educación Primaria en el Principado de Asturias simplificando todo lo posible sus trámites administrativos.
-De conformidad con lo previsto en el artículo 133 de la Ley 39/2015, de 1 de octubre, con carácter previo a la ela­
+De conformidad con lo previsto en el artículo 133 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, con carácter previo a la ela­
 boración del proyecto de resolución, se ha facilitado la participación activa de las personas y entidades potencialmente
 afectadas, mediante la oportuna consulta pública.
 En su tramitación se dio cumplimiento al principio de transparencia, sometiéndose a la debida publicación en los
-términos previstos la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobier­
+términos previstos la [Ley 19/2013](../../../estatal/01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md), de 9 de diciembre, de transparencia, acceso a la información pública y buen gobier­
 no y en la Ley del Principado de Asturias 8/2018, de 14 de septiembre, de Transparencia, Buen Gobierno y Grupos de
 Interés.
 Asimismo, se ha cumplimentado el trámite de audiencia de conformidad con lo establecido en el artículo 33.2 de la
@@ -108,7 +112,7 @@ Disposiciones generales
 
 1. La presente resolución tiene por objeto regular diversos aspectos de la ordenación académica de las enseñanzas
 de Educación Primaria, de la evaluación del aprendizaje del alumnado, así como las características y modelos de los
-documentos oficiales de evaluación, de acuerdo con lo establecido en el Decreto 57/2022, de 5 de agosto, por el que se
+documentos oficiales de evaluación, de acuerdo con lo establecido en el [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto, por el que se
 regula la ordenación y se establece el currículo de la Educación Primaria en el Principado de Asturias.
 2. La presente resolución será de aplicación en todos los centros docentes que impartan las enseñanzas de Educación
 Primaria en el Principado de Asturias.
@@ -121,7 +125,7 @@ Ordenación académica de la etapa
 
 ### Artículo 2.—Acceso e incorporación.
 
-1. De acuerdo con lo dispuesto en los apartados 1 y 2 del artículo 5 del Decreto 57/2022, de 5 de agosto, la Educación
+1. De acuerdo con lo dispuesto en los apartados 1 y 2 del artículo 5 del [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto, la Educación
 Primaria, tiene carácter obligatorio y gratuito y en régimen ordinario se cursará, con carácter general, entre los seis y los
 doce años de edad, sin perjuicio del derecho de permanencia a que se refiere el artículo 20 de la presente resolución.
 2. Con carácter general, las niñas y los niños entre seis y doce años residentes en el Principado de Asturias deberán
@@ -154,14 +158,14 @@ ción u opción sexual, creencias, ideologías, prácticas religiosas o pertenen
 festar por escrito su decisión respecto a que el alumno o la alumna:
 a)
 Curse Lengua Asturiana y Literatura o Cultura Asturiana, de acuerdo con lo dispuesto en el artículo 8.1.g) del
-Decreto 57/2022, de 5 de agosto.
+[Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto.
 b)
 Reciba o no enseñanzas de religión, de acuerdo con lo dispuesto en la disposición adicional primera del Decreto
 57/2022, de 5 de agosto.
 4. La matrícula tendrá validez para el año académico correspondiente y será formalizada en las fechas que se esta­
 blezcan en el calendario de actuaciones del procedimiento de admisión.
 5. En el caso del alumnado que se incorpore desde otro centro, la matriculación adquirirá carácter definitivo una vez
-recibida la copia del historial académico, de acuerdo con lo establecido en el artículo 29 del Real Decreto 157/2022, de
+recibida la copia del historial académico, de acuerdo con lo establecido en el artículo 29 del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de
 1 de marzo.
 
 ## Sección 2.ª Incorporación de alumnado procedente de otras comunidades autónomas y otros sistemas educativos
@@ -181,7 +185,7 @@ currículo del curso al que se incorpore.
 
 ### Artículo 6.—Incorporación de alumnado procedente de sistemas educativos extranjeros.
 
-1. De acuerdo con lo dispuesto en el artículo 26.1 del Decreto 57/2022, de 5 de agosto, la escolarización del alum­
+1. De acuerdo con lo dispuesto en el artículo 26.1 del [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto, la escolarización del alum­
 nado que se incorpore tardíamente al sistema educativo español se realizará atendiendo a sus circunstancias, conoci­
 mientos, edad e historial académico.
 A estos efectos, la incorporación y matriculación de este alumnado se formalizará inicialmente en el curso que le co­
@@ -241,7 +245,7 @@ Atención a las diferencias individuales
 ### Artículo 8.—Atención a las diferencias individuales.
 
 Con carácter general, la atención a las diferencias individuales del alumnado de la Educación Primaria se regirá por
-lo dispuesto en los artículos 23 a 27 del Decreto 57/2022, de 5 de agosto, artículos 8 a 11 de la presente resolución e
+lo dispuesto en los artículos 23 a 27 del [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto, artículos 8 a 11 de la presente resolución e
 instrucciones 26 y 27 de la Resolución de 6 de agosto de 2001, de la Consejería de Educación y Cultura, por la que se
 aprueban las instrucciones que regulan la organización y el funcionamiento de las Escuelas de Educación Infantil y de los
 Colegios de Educación Primaria del Principado de Asturias.
@@ -275,7 +279,7 @@ que este hecho pueda impedirles la promoción.
 ### Artículo 10.—Flexibilización de la escolarización del alumnado con necesidades educativas especiales y para el alumnado
 
 de altas capacidades.
-1. De acuerdo con lo establecido en los artículos 24.2 y 27.3 del Decreto 57/2022, de 5 de agosto, la escolarización
+1. De acuerdo con lo establecido en los artículos 24.2 y 27.3 del [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto, la escolarización
 del alumnado con necesidades educativas especiales y el alumnado de altas capacidades podrá flexibilizarse en su
 duración.
 2. El tutor o la tutora informará a la madre, al padre o a quien ejerza la tutoría legal de la alumna o del alumno de la
@@ -321,7 +325,7 @@ la que se autoriza dicha flexibilización.
 
 ### Artículo 11.—Atención al alumnado que se incorpora de forma tardía al sistema educativo español.
 
-1. De acuerdo con lo dispuesto en el artículo 26.1 del Decreto 57/2022, de 5 de agosto, el alumnado que se incorpore
+1. De acuerdo con lo dispuesto en el artículo 26.1 del [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto, el alumnado que se incorpore
 tardíamente al sistema educativo español y presente graves carencias en el conocimiento de la lengua de escolarización,
 recibirá una atención específica que será, en todo caso, simultánea a su escolarización en los grupos ordinarios, con los
 que compartirá el mayor tiempo posible del horario semanal, a través de los programas de inmersión lingüística que
@@ -333,10 +337,10 @@ núm. 127 de 4-VII-2023
 Cód. 2023-05857
 autorice la Consejería competente en materia de educación para el alumnado escolarizado en el segundo o tercer ciclo,
 de acuerdo a la disponibilidad presupuestaria.
-2. De acuerdo con lo dispuesto en el artículo 26.2 del Decreto 57/2022, de 5 de agosto, quienes presenten un des­
+2. De acuerdo con lo dispuesto en el artículo 26.2 del [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto, quienes presenten un des­
 fase en su nivel de competencia curricular de un ciclo o más, podrán ser escolarizados en el curso inferior de Educación
 Primaria al que les correspondería por edad, siempre que la escolarización en un curso inferior les permita completar la
-Enseñanza Básica dentro de los límites de edad establecidos con carácter general en el artículo 5.1 del Decreto 59/2022,
+Enseñanza Básica dentro de los límites de edad establecidos con carácter general en el artículo 5.1 del [Decreto 59/2022](./D59_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md),
 de 30 de agosto, por el que se regula la ordenación y se establece el Currículo de la Educación Secundaria Obligatoria
 en el Principado de Asturias.
 A los efectos anteriores, se entenderá que no existe desfase de nivel de competencia curricular de un ciclo o más si
@@ -372,7 +376,7 @@ del año académico.
 
 ### Artículo 12.—Agrupaciones de áreas en ámbitos.
 
-1. De acuerdo con lo dispuesto en el artículo 9 del Decreto 57/2022, de 5 de agosto, los centros docentes podrán
+1. De acuerdo con lo dispuesto en el artículo 9 del [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto, los centros docentes podrán
 establecer agrupaciones de áreas en ámbitos, de acuerdo con el procedimiento que figura en el artículo siguiente.
 2. Podrán organizarse un máximo de tres ámbitos en el que se incluirán las competencias específicas, los criterios de
 evaluación y los saberes básicos de las áreas que los conforman.
@@ -393,7 +397,7 @@ la continuidad de dichos ámbitos a lo largo del ciclo correspondiente y, a ser 
 7. La configuración de los ámbitos, su vigencia y el ciclo o ciclos en que se aplicarán deberá figurar en la concreción
 curricular del centro docente. El profesorado responsable de la docencia elaborará la programación didáctica, que se
 incorporará a la programación general anual, siguiendo el esquema de contenidos que se establece en el artículo 32 del
-Decreto 57/2022, de 5 de agosto.
+[Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto.
 
 https://sede.asturias.es/bopa
 BOLETÍN OFICIAL DEL PRINCIPADO DE ASTURIAS
@@ -444,12 +448,12 @@ Evaluación
 
 ### Artículo 15.—Características de la evaluación, procedimientos, instrumentos de evaluación y criterios de calificación.
 
-1. La evaluación del alumnado se realizará de acuerdo con lo dispuesto en el artículo 16 del Decreto 57/2022, de 5
+1. La evaluación del alumnado se realizará de acuerdo con lo dispuesto en el artículo 16 del [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5
 de agosto.
 2. El profesorado aplicará la evaluación sistemática y continuada del proceso de aprendizaje de cada alumno y alumna
 a lo largo del período lectivo del curso para recoger información fidedigna, cualitativa y, en su caso, cuantitativa, sobre
 el grado de adquisición y desarrollo de las competencias presentes en el currículo de cada área.
-3. De acuerdo con lo dispuesto en el artículo 32.2.b) del Decreto 57/2022, de 5 de agosto, la programación didác­
+3. De acuerdo con lo dispuesto en el artículo 32.2.b) del [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto, la programación didác­
 tica de cada área incluirá los instrumentos, procedimientos de evaluación y criterios de calificación del aprendizaje del
 alumnado, de acuerdo con los criterios de evaluación establecidos para cada área y las directrices generales fijadas en
 la concreción curricular.
@@ -457,7 +461,7 @@ Al respecto debe tenerse en cuenta que los criterios de calificación son la pon
 4. El profesorado, a partir del análisis del currículo, diseñará y utilizará de forma generalizada procedimientos e
 instrumentos de evaluación variados, diversos, accesibles, adaptados a las distintas situaciones de aprendizaje y cohe­
 rentes con el contenido, la naturaleza, la finalidad y la metodología implícita en cada uno de los criterios de evaluación.
-En todo caso, deberá aplicarse lo dispuesto en el artículo 23 del Decreto 57/2022, de 5 de agosto, así como el Diseño
+En todo caso, deberá aplicarse lo dispuesto en el artículo 23 del [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto, así como el Diseño
 Universal para el Aprendizaje a que se refiere el artículo 2.h) del precitado decreto.
 5. A los efectos de lo dispuesto en el apartado anterior, se entenderá como procedimientos de evaluación a los mé­
 todos que se utilicen para la recogida de información, como pueden ser la observación sistemática, el análisis de las
@@ -515,7 +519,7 @@ individuales.
 ### Artículo 17.—Sesiones de evaluación.
 
 1. Las sesiones de evaluación se celebrarán de acuerdo con lo dispuesto en los apartados 6 y 7 del artículo 16 del
-Decreto 57/2022, de 5 de agosto.
+[Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto.
 2. De cada una de las sesiones de evaluación se levantará la correspondiente acta de desarrollo de la sesión en la que
 al menos constarán lo siguientes contenidos, de acuerdo con el orden del día y tipología de la sesión:
 a)
@@ -539,11 +543,11 @@ tutora legal, sin perjuicio de lo que establezca el proyecto educativo del centr
 
 1. La última de las sesiones de evaluación señaladas en el artículo anterior tendrá carácter de evaluación final de cur­
 so y, en su caso, ciclo, y en su transcurso se evaluará y calificará al alumnado del grupo, de acuerdo con lo establecido
-en los apartados 7 y 8 del artículo 16 del Decreto 57/2022, de 5 de agosto.
+en los apartados 7 y 8 del artículo 16 del [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto.
 2. En el transcurso de la sesión de la evaluación final de cada curso se evaluarán también las áreas no superadas a
 que se refiere el artículo 21 de la presente resolución.
 3. En el transcurso de la sesión de la evaluación final de ciclo se adoptará la decisión de promoción, de acuerdo con
-lo dispuesto en los artículos 17 del Decreto 57/2022, de 5 de agosto, y en el artículo 20 de la presente resolución.
+lo dispuesto en los artículos 17 del [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto, y en el artículo 20 de la presente resolución.
 4. En la sesión de la evaluación final de curso o, en su caso, ciclo, también se cumplimentarán las actas de evaluación
 final de curso o, en su caso, ciclo que se establecen en el artículo 28 de la presente resolución.
 
@@ -558,7 +562,7 @@ el historial académico, de acuerdo con lo dispuesto en los artículos 29 y 30 d
 ### Artículo 19.—Evaluación del alumnado que presenta necesidad específica de apoyo educativo.
 
 1. La evaluación del alumnado que presenta necesidad específica de apoyo educativo se realizará de acuerdo con lo
-establecido en el artículo 18 del Decreto 57/2022, de 5 de agosto.
+establecido en el artículo 18 del [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto.
 2. Los informes, boletines u otros modelos de comunicación elaborados por los centros docentes para informar a los
 padres, madres, tutores o tutoras legales del alumnado con necesidad específica de apoyo educativo sobre el proceso
 educativo de sus hijos e hijas presentarán la información de manera clara y observando las medidas de accesibilidad
@@ -569,20 +573,20 @@ necesarias, si el caso lo requiere, con el fin último de que sea comprensible p
 ### Artículo 20.—Promoción y permanencia en el ciclo.
 
 1. La promoción y permanencia del alumnado en el ciclo correspondiente se realizará de acuerdo con lo dispuesto en
-el artículo 17 del Decreto 57/2022, de 5 de agosto. Con carácter general promocionará al ciclo siguiente el alumnado que
+el artículo 17 del [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto. Con carácter general promocionará al ciclo siguiente el alumnado que
 haya alcanzado el grado esperado de adquisición de las competencias o cuyo grado de adquisición le permita proseguir
 con aprovechamiento el ciclo o etapa siguiente, sin perjuicio de los refuerzos o apoyos necesarios que deban aplicarse.
-2. A los efectos de lo establecido en el segundo inciso del artículo 17.3 del Decreto 57/2022, de 5 de agosto, en el
+2. A los efectos de lo establecido en el segundo inciso del artículo 17.3 del [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto, en el
 momento de tomar la decisión de permanencia el equipo docente deberá valorar si, por la edad del alumno o la alumna
 u otras circunstancias personales, tal decisión puede impedirle culminar la Enseñanza Básica en el año natural en que
 cumpla 18 años de edad y, en su caso, obtener la titulación correspondiente.
 
 ### Artículo 21.—Procedimiento de recuperación de aprendizajes.
 
-1. De acuerdo con lo establecido en el artículo 17.2 del Decreto 57/2022, de 5 de agosto, el alumnado recibirá los
+1. De acuerdo con lo establecido en el artículo 17.2 del [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto, el alumnado recibirá los
 apoyos necesarios para recuperar los aprendizajes que no hubiera alcanzado durante el curso anterior o, en su caso, en
 el ciclo, a través de la aplicación de un plan específico de refuerzo o recuperación y apoyo.
-Asimismo, de acuerdo con lo establecido en el artículo 17.3 del Decreto 57/2022, de 5 de agosto, el alumnado que
+Asimismo, de acuerdo con lo establecido en el artículo 17.3 del [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto, el alumnado que
 permanezca un año más en el ciclo deberá seguir un plan específico de refuerzo o recuperación y apoyo para que durante
 ese curso pueda alcanzar el grado esperado de adquisición de las competencias correspondientes.
 2. A los efectos anteriores, cada maestro o maestra elaborará, organizará y aplicará el plan específico de refuerzo
@@ -607,7 +611,7 @@ las tutoras legales.
 1. El tutor o la tutora, después de cada sesión de evaluación, así como cuando se den circunstancias que lo aconsejen,
 informará por escrito a los padres, madres, tutores o tutoras legales respecto al progreso, el grado de adquisición de las
 competencias y de los objetivos de la etapa del alumno o de la alumna, de acuerdo con lo establecido en el artículo 16.9
-del Decreto 57/2022, de 5 de agosto.
+del [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto.
 A tal efecto, se utilizará la información recogida en el proceso de evaluación continua y la aportada por el equipo do­
 cente en el desarrollo de las sesiones de evaluación, de acuerdo con los modelos establecidos por el centro docente.
 En todo caso, la colaboración con las familias se desarrollará de acuerdo a lo establecido en el artículo 28.7 del De­
@@ -618,7 +622,7 @@ hubiere, para la consecución de los aprendizajes en cada área.
 
 ### Artículo 23.—Derecho del alumnado a la evaluación objetiva.
 
-1. A los efectos de lo dispuesto en el artículo 19 del Decreto 57/2022, de 5 de agosto, con el fin de garantizar el dere­
+1. A los efectos de lo dispuesto en el artículo 19 del [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto, con el fin de garantizar el dere­
 cho que asiste a los alumnos y a las alumnas a que su dedicación, esfuerzo y rendimiento sean valorados y reconocidos
 con objetividad, los centros docentes darán a conocer, al menos a través de sus tablones de anuncios y de la página web
 del centro docente, la siguiente información sobre cada una de las áreas o ámbitos:
@@ -636,7 +640,7 @@ Los procedimientos e instrumentos de evaluación y criterios de calificación en
 integran el currículo de la etapa.
 c)
 Los criterios de promoción que se establezcan en el proyecto educativo, de acuerdo con lo dispuesto en el artí­
-culo 31.2.f) del Decreto 57/2022, de 5 de agosto.
+culo 31.2.f) del [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto.
 2. Asimismo, se informará a los alumnos y las alumnas y a sus padres, madres, tutores y tutoras legales sobre el
 derecho que les asiste para solicitar del profesorado y del profesor tutor o la profesora tutora, cuantas aclaraciones
 consideren precisas acerca de las valoraciones que se realicen sobre su proceso de aprendizaje, así como para formular
@@ -729,7 +733,7 @@ en el plazo máximo de tres meses, pondrá fin a la vía administrativa. Transcu
 resolución, la reclamación podrá entenderse desestimada.
 3. Con el fin de agilizar la resolución pertinente, el recurso de alzada o la reclamación a que hacen referencia los
 apartados 1 y 2 del presente artículo, se presentarán preferentemente a través del centro docente, sin perjuicio de lo
-establecido en el artículo 16.4 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Admi­
+establecido en el artículo 16.4 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Admi­
 nistraciones Públicas. Si en uso de este derecho, el recurso de alzada o la reclamación se remitiera por correo certificado,
 se presentará en sobre abierto para que sea fechada y sellada la instancia por el funcionario o funcionaria de Correos
 antes de que proceda a su certificación.
@@ -756,17 +760,17 @@ ción mediante la oportuna diligencia que será visada por el Director o la dire
 
 ### Artículo 26.—Documentos e informes de evaluación.
 
-1. De acuerdo con lo dispuesto en el artículo 25.1 del Real Decreto 157/2022, de 1 de marzo, por el que se establecen
+1. De acuerdo con lo dispuesto en el artículo 25.1 del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo, por el que se establecen
 la ordenación y las enseñanzas mínimas de la Educación Primaria, los documentos oficiales de evaluación son las actas
 de evaluación, el expediente académico, el historial académico, el informe de final de etapa y, en su caso, el informe
 personal por traslado.
 2. El historial académico y, en su caso, el informe personal por traslado, se consideran documentos básicos para
 garantizar la movilidad del alumnado por todo el territorio nacional.
-3. Los documentos oficiales de evaluación deberán recoger siempre la referencia al Real Decreto 157/2022, de 1 de
-marzo y al Decreto 57/2022, de 5 de agosto.
+3. Los documentos oficiales de evaluación deberán recoger siempre la referencia al [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de
+marzo y al [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto.
 4. Cuando en un centro docente ubicado en el Principado de Asturias se reciban historiales académicos e informes
 personales por traslado emitidos en un centro docente de una comunidad autónoma cuya lengua tenga estatutariamente
-atribuido carácter oficial, se estará a lo dispuesto en el artículo 15.3 de la Ley 39/2015, de 1 de octubre, del Procedi­
+atribuido carácter oficial, se estará a lo dispuesto en el artículo 15.3 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedi­
 miento Administrativo Común de las Administraciones Públicas.
 5. Al finalizar el primer y el segundo ciclo se emitirá el informe final de ciclo, de acuerdo con lo dispuesto en el artículo
 34 de la presente resolución.
@@ -779,7 +783,7 @@ Cód. 2023-05857
 
 ### Artículo 27.—Resultados de la evaluación.
 
-1. De acuerdo con lo dispuesto en el artículo 26 del Real Decreto 157/2022, de 1 de marzo, los resultados de la eva­
+1. De acuerdo con lo dispuesto en el artículo 26 del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo, los resultados de la eva­
 luación se expresarán en los términos «Insuficiente (IN)», para las calificaciones negativas, «Suficiente (SU)», «Bien
 (BI)», «Notable (NT)», o «Sobresaliente (SB)» para las calificaciones positivas.
 2. Asimismo podrán consignarse algunas de las expresiones siguientes, en las casillas relativas a los resultados de la
@@ -823,13 +827,13 @@ ción al alumno o a la alumna y a sus madres, padres, tutoras o tutores legales.
 
 ### Artículo 28.—Actas de evaluación.
 
-1. Las actas de evaluación se ajustarán a lo dispuesto en el artículo 26 del Real Decreto 157/2022, de 1 de marzo.
+1. Las actas de evaluación se ajustarán a lo dispuesto en el artículo 26 del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo.
 2. En las actas de los cursos segundo a sexto figurará, además, el alumnado con áreas no superadas de cursos
 anteriores.
 
 ### Artículo 29.—Expediente académico.
 
-1. El expediente académico se ajustará a lo establecido en el artículo 27 del Real Decreto 157/2022, de 1 de marzo.
+1. El expediente académico se ajustará a lo establecido en el artículo 27 del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo.
 2. Sin perjuicio de lo establecido en el artículo 27 del precitado real decreto, el expediente recogerá los siguientes datos:
 a)
 Los datos identificativos del alumno o de la alumna.
@@ -853,7 +857,7 @@ Otros datos relevantes.
 
 ### Artículo 30.—Historial académico.
 
-1. El historial académico se ajustará a lo establecido en el artículo 28 del Real Decreto 157/2022, de 1 de marzo.
+1. El historial académico se ajustará a lo establecido en el artículo 28 del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo.
 
 https://sede.asturias.es/bopa
 BOLETÍN OFICIAL DEL PRINCIPADO DE ASTURIAS
@@ -914,7 +918,7 @@ centro docente.
 
 ### Artículo 32.—Informe personal por traslado.
 
-1. El informe personal por traslado se ajustará a lo establecido en el artículo 29 del Real Decreto 157/2022, de 1 de
+1. El informe personal por traslado se ajustará a lo establecido en el artículo 29 del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de
 marzo.
 2. En el caso de que se traslade algún alumno o alumna que presenten necesidades específicas de apoyo educativo,
 además de la información a que hace referencia el artículo 29.2 del precitado real decreto, se adjuntará una copia del
@@ -945,7 +949,7 @@ cados, con el visto bueno del Director o de la Directora.
 
 ### Artículo 34.—Informe final de ciclo e informe final de etapa.
 
-1. Los informes finales de ciclo y de etapa, a que se refiere el artículo 34.4 del Decreto 57/2022, de 5 de agosto,
+1. Los informes finales de ciclo y de etapa, a que se refiere el artículo 34.4 del [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto,
 contendrán los siguientes datos:
 a)
 Los datos identificativos del alumno o de la alumna.
@@ -1016,7 +1020,7 @@ ción, en cuyo caso se conservarán hasta que la resolución del procedimiento a
 8. En lo referente a la obtención de los datos personales del alumnado, a la cesión de los mismos de unos centros
 docentes a otros y a la seguridad y confidencialidad de estos, se estará a lo dispuesto en la legislación vigente en materia
 de protección de datos de carácter personal y, en todo caso, a lo establecido en la disposición adicional vigésima tercera
-de la Ley Orgánica 2/2006, de 3 de mayo.
+de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo.
 La Consejería competente en materia educativa proporcionará orientaciones a los centros docentes para la correcta
 aplicación de los procedimientos establecidos en materia de protección de datos del alumnado.
 
@@ -1092,7 +1096,7 @@ el año académico 2022-2023
 Durante el año académico 2022-2023 para la evaluación del alumnado de los cursos segundo, cuarto y sexto de
 Educación Primaria, se estará a lo dispuesto en la siguiente normativa:
 a)
-Real Decreto 984/2021, de 16 de noviembre, por el que se regulan la evaluación y la promoción en la Educación
+[Real Decreto 984/2021](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md), de 16 de noviembre, por el que se regulan la evaluación y la promoción en la Educación
 Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachi­
 llerato y la Formación Profesional.
 b)
@@ -1123,7 +1127,7 @@ aprobación de la LOMLOE.
 evaluación y del expediente electrónico
 En tanto que no se desarrolle la firma con certificado digital de los documentos oficiales de evaluación en la aplicación
 corporativa SAUCE, así como los procedimientos de autentificación electrónica de sus datos y el expediente electrónico a
-que se refiere el artículo 30.4 del Real Decreto 157/2022, de 1 de marzo, los documentos oficiales de evaluación deberán
+que se refiere el artículo 30.4 del [Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo, los documentos oficiales de evaluación deberán
 ser impresos en papel, firmados y procesados de acuerdo con lo dispuesto en el artículo 35 de la presente resolución.
 
 ### Disposición transitoria tercera. Implantación del programa específico de agrupación de áreas en ámbitos para el año
@@ -1253,7 +1257,7 @@ Grupo: [Grupo alumno/a]
 Página _ de _
 
 ACTA DE EVALUACIÓN DE OBJETIVOS Y COMPETENCIAS: EDUCACIÓN PRIMARIA
-Real Decreto 157/2022, de 1 de marzo y Decreto 57/2022, de 5 de agosto
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo y [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto
 
 N.º
 ALUMNADO
@@ -1334,7 +1338,7 @@ Grupo: [Grupo alumno/a]
 Página _ de _
 
 ACTA DE EVALUACIÓN: EDUCACIÓN PRIMARIA
-Real Decreto 157/2022, de 1 de marzo y Decreto 57/2022, de 5 de agosto
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo y [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto
 
 N.º
 ALUMNADO
@@ -1498,7 +1502,7 @@ Ref.: Expediente  académico Educación Primaria [Fecha y hora de impresión]
 
 RESULTADOS FINALES DE LA EVALUACIÓN DE LOS DISTINTOS CURSOS DE LA EDUCACIÓN PRIMARIA
 
-Real Decreto 157/2022, de 1 de marzo (BOE de 2 marzo) y Decreto 57/2022, de 5 de agosto (BOPA de 12 de agosto)
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo (BOE de 2 marzo) y [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto (BOPA de 12 de agosto)
 PRIMER CURSO
 Año académico
 
@@ -1541,7 +1545,7 @@ L.E.
 
 Ámbito [denominación y áreas que lo integran]
 
-Real Decreto 157/2022, de 1 de marzo (BOE de 2 marzo) y Decreto 57/2022, de 5 de agosto (BOPA de 12 de agosto)
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo (BOE de 2 marzo) y [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto (BOPA de 12 de agosto)
 SEGUNDO CURSO
 Año académico
 Permanencia - Año académico
@@ -1657,7 +1661,7 @@ NO
 Fecha  sesión de evaluación:
 Fecha  sesión de evaluación:
 
-Real Decreto 157/2022, de 1 de marzo (BOE de 2 marzo) y Decreto 57/2022, de 5 de agosto (BOPA de 12 de agosto)
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo (BOE de 2 marzo) y [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto (BOPA de 12 de agosto)
 TERCER CURSO
 Año académico
 
@@ -1708,7 +1712,7 @@ Programa
 L.E.
 …
 
-Real Decreto 157/2022, de 1 de marzo (BOE de 2 marzo) y Decreto 57/2022, de 5 de agosto (BOPA de 12 de agosto)
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo (BOE de 2 marzo) y [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto (BOPA de 12 de agosto)
 CUARTO CURSO
 Año académico
 Permanencia - Año académico
@@ -1819,7 +1823,7 @@ NO
 Fecha  sesión de evaluación:
 Fecha  sesión de evaluación:
 
-Real Decreto 157/2022, de 1 de marzo (BOE de 2 marzo) y Decreto 57/2022, de 5 de agosto (BOPA de 12 de agosto)
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo (BOE de 2 marzo) y [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto (BOPA de 12 de agosto)
 QUINTO CURSO
 Año académico
 
@@ -1870,7 +1874,7 @@ Programa
 L.E.
 …
 
-Real Decreto 157/2022, de 1 de marzo (BOE de 2 marzo) y Decreto 57/2022, de 5 de agosto (BOPA de 12 de agosto)
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo (BOE de 2 marzo) y [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto (BOPA de 12 de agosto)
 SEXTO CURSO
 Año académico
 Permanencia - Año académico
@@ -2087,7 +2091,7 @@ Si existe informe de evaluación psicopedagógica se adjuntará a este documento
 
 RESULTADOS FINALES DE LA EVALUACIÓN DE LOS DISTINTOS CURSOS DE LA EDUCACIÓN PRIMARIA
 
-Real Decreto 157/2022, de 1 de marzo (BOE de 2 marzo) y Decreto 57/2022, de 5 de agosto (BOPA de 12 de agosto)
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo (BOE de 2 marzo) y [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto (BOPA de 12 de agosto)
 PRIMER CURSO
 Año académico
 
@@ -2141,7 +2145,7 @@ Programa L.E.
 
 Ámbito [denominación y áreas que lo integran]
 
-Real Decreto 157/2022, de 1 de marzo (BOE de 2 marzo) y Decreto 57/2022, de 5 de agosto (BOPA de 12 de agosto)
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo (BOE de 2 marzo) y [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto (BOPA de 12 de agosto)
 SEGUNDO CURSO
 Año académico
 Permanencia - Año académico
@@ -2249,7 +2253,7 @@ NO
 Fecha  sesión de evaluación:
 Fecha  sesión de evaluación:
 
-Real Decreto 157/2022, de 1 de marzo (BOE de 2 marzo) y Decreto 57/2022, de 5 de agosto (BOPA de 12 de agosto)
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo (BOE de 2 marzo) y [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto (BOPA de 12 de agosto)
 TERCER CURSO
 Año académico
 
@@ -2309,7 +2313,7 @@ Programa
 L.E.
 …
 
-Real Decreto 157/2022, de 1 de marzo (BOE de 2 marzo) y Decreto 57/2022, de 5 de agosto (BOPA de 12 de agosto)
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo (BOE de 2 marzo) y [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto (BOPA de 12 de agosto)
 CUARTO CURSO
 Año académico
 Permanencia - Año académico
@@ -2421,7 +2425,7 @@ HISTORIAL ACADÉMICO DEL ALUMNO O ALUMNA:
 
 Página _ de _
 Ref.: Historial  académico Educación Primaria [Fecha y hora de impresión]
-Real Decreto 157/2022, de 1 de marzo (BOE de 2 marzo) y Decreto 57/2022, de 5 de agosto (BOPA de 12 de agosto)
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo (BOE de 2 marzo) y [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto (BOPA de 12 de agosto)
 QUINTO CURSO
 Año académico
 
@@ -2472,7 +2476,7 @@ Programa
 L.E.
 …
 
-Real Decreto 157/2022, de 1 de marzo (BOE de 2 marzo) y Decreto 57/2022, de 5 de agosto (BOPA de 12 de agosto)
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo (BOE de 2 marzo) y [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto (BOPA de 12 de agosto)
 SEXTO CURSO
 Año académico
 Permanencia - Año académico
@@ -2646,7 +2650,7 @@ FAX: [Nº FAX]
 Correo: [CORREO ELECTRÓNICO]
 
 INFORME FINAL DE CICLO / ETAPA
-Real Decreto 157/2022, de 1 de marzo y Decreto 57/2022, de 5 de agosto
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo y [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto
 EDUCACIÓN PRIMARIA
 DATOS PERSONALES DEL ALUMNO O ALUMNA
 Apellidos y nombre:
@@ -2886,7 +2890,7 @@ Correo: [CORREO ELECTRÓNICO]
 
 INFORME PERSONAL POR TRASLADO
 EDUCACIÓN PRIMARIA
-Real Decreto 157/2022, de 1 de marzo (BOE de 2 marzo) y Decreto 57/2022, de 5 de agosto (BOPA de 12 de agosto)
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo (BOE de 2 marzo) y [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto (BOPA de 12 de agosto)
 DATOS PERSONALES DEL ALUMNO O ALUMNA
 Apellidos y nombre:
 Espacio
@@ -3015,7 +3019,7 @@ RESULTADOS FINALES POR CURSO
 
 Curso: [1.º/2.º/3.º/4.º/5.º/6.º] de Educación Primaria
 
-Real Decreto 157/2022, de 1 de marzo (BOE de 2 de marzo)  y Decreto 57/2022, de 5 de agosto (BOPA de 12 de agosto)
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo (BOE de 2 de marzo)  y [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto (BOPA de 12 de agosto)
 
 ÁREAS (1)
 CALIFICACIONES (2)
@@ -3052,7 +3056,7 @@ La Secretaria / El Secretario
 Fdo.: [Nombre y apellidos]
 
 NOTAS
-(1) Áreas: se incluirán las áreas que hubiera cursado el alumno o la alumna en el mismo orden que figura en el anexo IV del Decreto 57/2022, de 5 de agosto (BOPA
+(1) Áreas: se incluirán las áreas que hubiera cursado el alumno o la alumna en el mismo orden que figura en el anexo IV del [Decreto 57/2022](./D57_2022_ordenacion_curriculo_educacion_primaria.md), de 5 de agosto (BOPA
 de 12 de agosto).
 (2) Se anotarán las calificaciones en los términos indicados en la presente resolución.
 (3) Insértese una tabla idéntica para cada año académico realizado por el alumno o la alumna. Las tablas sucesivas se ordenarán por curso de la etapa y año
@@ -3819,5 +3823,18 @@ Fdo.: [Nombre y Apellidos]
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D57_2022**](./D57_2022_ordenacion_curriculo_educacion_primaria.md)
+- [**BOE-A-2021-18812**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md)
+- [**L19_2013 Transparencia y Buen Gobierno**](../../../estatal/01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**RD157_2022 Ensenanzas Minimas de Educacion Primaria**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
+- [**D59_2022**](./D59_2022_ordenacion_curriculo_educacion_secundaria_obligatoria.md)
 

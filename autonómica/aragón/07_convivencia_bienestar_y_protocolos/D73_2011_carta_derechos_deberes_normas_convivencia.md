@@ -27,12 +27,12 @@ tags:
 - Aragón
 relaciones:
   derogada_por:
-  - norm-ara-d188-2017
+  - norma_id: norm-ara-d188-2017
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-8-1985
+- norma_id: norm-es-lo-1-1996
 ---
-
 # Decreto 73/2011, de 22 de marzo, del Gobierno de Aragón, por el que se aprueba la Carta de derechos y deberes de los miembros de la comunidad educativa y las bases de las normas de convivencia en los centros docentes no universitarios de la Comunidad Autónoma de Aragón
 
 ## Preámbulo
@@ -376,9 +376,9 @@ El artículo 27.2 de la
 Constitución Española de 1978
 señala como objeto de la educación el pleno desarrollo de la personalidad humana en el respeto a los principios democráticos de convivencia y a los derechos y libertades fundamentales.
 La
-Ley Orgánica 8/1985, de 3 de julio
+[Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio
 , reguladora del Derecho a la Educación y la
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 , de Educación, establecen los principios y fines de la actividad educativa.
 Entre los principios de la educación señalan la transmisión de los valores que favorecen la libertad personal, la responsabilidad, la ciudadanía democrática, la solidaridad, la tolerancia, la igualdad, el respeto y la justicia, que constituyen la base de la vida en común y la participación de la comunidad educativa, así como el principio del esfuerzo compartido que debe realizar el alumnado, las familias, el profesorado, los centros, las administraciones, las instituciones y la sociedad en su conjunto como requisito necesario para asegurar una educación de calidad con equidad.
 Entre los fines de la educación resaltan el pleno desarrollo de la personalidad y de las capacidades afectivas del alumnado, la formación en el respeto de los derechos y libertades fundamentales y de la igualdad efectiva de oportunidades entre hombres y mujeres, el reconocimiento de la diversidad afectivo-sexual, así como una valoración crítica de las desigualdades que permita superar los comportamientos sexistas. Asimismo, se señala como uno de sus fines el ejercicio de la tolerancia y de la libertad, dentro de los principios democráticos de convivencia y la prevención de conflictos y la resolución pacífica de los mismos. Igualmente se insiste en la importancia de la preparación del alumnado para el ejercicio de la ciudadanía y para la participación en la vida económica, social y cultural, con actitud crítica y responsable.
@@ -403,7 +403,7 @@ El título II configura el modelo de convivencia escolar cuya consecución debe 
 
 , regula el proceso de elaboración por parte de los centros docentes de las normas de convivencia que recogerá su Reglamento de régimen interior y el funcionamiento de la Comisión de convivencia dentro del Consejo escolar. Además, en el título II se abordan aspectos relacionados con el reconocimiento de buenas prácticas en materia de convivencia escolar; entre ellas, las actuaciones formativas de la comunidad educativa en materia de convivencia escolar, la mediación y el voluntariado.
 El título III del presente decreto se dedica a la corrección de conductas de los alumnos contrarias a la convivencia escolar. Establece los principios generales para la corrección de estas conductas, distinguiendo entre conductas contrarias a las normas de convivencia y conductas gravemente perjudiciales para la convivencia del centro. Determina unas y otras y establece los procedimientos para su corrección y los responsables de los mismos. Como novedad, se propone que el diálogo, la mediación y la conciliación serán los instrumentos habituales y preferentes para la resolución de conflictos en el ámbito escolar. También resulta novedosa la posibilidad de corregir las conductas gravemente perjudiciales para la convivencia escolar del centro mediante procedimiento conciliado o común. Asimismo, se acortan los plazos para la resolución de los procedimientos de corrección, se adaptan a lo establecido en la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 y, finalmente, se permite utilizar el compromiso educativo para la convivencia como alternativa a las medidas correctoras.
 Se hace hincapié en que el proceso educativo de corrección de la conducta de un alumno no debe considerarse un procedimiento sancionador de carácter administrativo ni llegar a convertirse en un conflicto judicial entre el centro docente, el alumno y, en su caso, su familia.
 Se pretende que cualquier medida de corrección mantenga por encima de todo su valor educativo, de tal forma que la corrección de conductas contribuya a que los alumnos corregidos adquieran las competencias básicas, sobre todo la de autonomía personal y la social y ciudadana.
@@ -454,7 +454,7 @@ Artículo 1
 Objeto y ámbito de aplicación
 1.
 El presente decreto tiene por objeto desarrollar los derechos y deberes de los miembros de la comunidad educativa reconocidos en la legislación básica del Estado y en la legislación de la Comunidad Autónoma de Aragón, que serán de aplicación en todos los centros que ofrezcan alguna de las enseñanzas reguladas en la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 .
 2.
 También tiene por objeto regular las bases por las que se han de establecer las normas de convivencia de los centros docentes y los procedimientos de corrección de las conductas contrarias a las mismas, que serán de aplicación para los centros públicos y privados concertados en la Comunidad Autónoma de Aragón.
@@ -526,7 +526,7 @@ La formación a que se refiere el apartado anterior se ajustará a los principio
 , y en los
 artículos 1
 y
-2 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 .
 Artículo 4
 A que se respete su identidad, intimidad y dignidad personales
@@ -540,9 +540,9 @@ A que se respete su libertad de conciencia
 Los alumnos tienen derecho a que se respete su libertad de conciencia, sus convicciones religiosas, morales o ideológicas, de acuerdo con la Constitución, así como su intimidad en lo que respecta a tales creencias o convicciones.
 2.
 En el marco de lo establecido en la
-Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación
+[Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación
 , y en la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , el derecho a que se refiere el apartado anterior se garantiza mediante:
 a)
 La información sobre el Proyecto educativo o sobre el carácter propio del centro
@@ -619,7 +619,7 @@ Artículo 12
 A participar en la vida del centro
 1.
 El alumnado tiene derecho tanto a ser informado como a participar en el funcionamiento y en la vida de los centros, en la actividad escolar y en la gestión de los mismos, de acuerdo con lo dispuesto en la
-Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación
+[Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación
 , en los respectivos reglamentos orgánicos y, en su caso, en los reglamentos de régimen interior.
 2.
 La participación del alumnado en el Consejo Escolar del Estado, en el Consejo Escolar de Aragón, en los consejos escolares territoriales, en los consejos escolares de los centros, o en otros órganos de gobierno que se pudieran establecer, se realizará de acuerdo con las disposiciones vigentes al respecto.
@@ -653,7 +653,7 @@ Garantía en el ejercicio de sus derechos
 Todos los alumnos tienen el derecho y el deber de conocer, en la medida en que su edad lo vaya permitiendo, los derechos que, en el ordenamiento jurídico vigente, se les reconocen a ellos y a los demás miembros de la comunidad educativa, así como de formarse en su ejercicio y respeto.
 2.
 Dentro del ámbito de sus respectivas competencias, los órganos de gobierno, el profesorado y demás personal del centro docente garantizarán el ejercicio de todos los derechos mencionados en los artículos anteriores, así como de todos aquellos que al alumnado les reconocen las leyes y los tratados internacionales. Serán objeto de protección especial, en el caso de alumnos menores de edad, los que les reconoce la
-Ley Orgánica 1/1996, de 15 de enero
+[Ley Orgánica 1/1996](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md), de 15 de enero
 , de Protección Jurídica del Menor, la
 Ley 12/2001, de 2 de julio
 , de la Infancia y la Adolescencia en Aragón y la regulación de derecho civil aragonés en materia de derecho de la persona, primando, como principio inspirador básico, el interés superior de los niños y adolescentes y la protección de sus derechos sobre cualquier otro interés legítimo concurrente.
@@ -1511,7 +1511,7 @@ Tercera
 Centros docentes privados concertados
 1.
 Este decreto se aplicará en los centros docentes privados concertados en aquello que les afecte con arreglo a la normativa vigente. La aplicación de aquellos preceptos relativos a competencias de los órganos colegiados y unipersonales se adaptarán a la organización interna de dichos centros, de conformidad con lo dispuesto en los
-artículos 54 y siguientes de la Ley Orgánica 8/1985, reguladora del Derecho a la Educación
+artículos 54 y siguientes de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), reguladora del Derecho a la Educación
 .
 2.
 Los reglamentos de régimen interior de los centros privados concertados preverán la existencia de una comisión en el seno del Consejo escolar con las mismas competencias que se atribuyen en este decreto a la Comisión de convivencia del Consejo escolar de los centros públicos.
@@ -1593,10 +1593,16 @@ Entrada en vigor
 El presente decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial de Aragón».
 
 CC.OO condenado a pagar 375.000 euros por vulnerar el derecho de huelga de sus abogados
+
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
+### Relaciones Directas
+- **Derogada por**: [**D188/2017**](../06_atencion_diversidad_y_orientacion/D188_2017_respuesta_educativa_inclusiva_convivencia.md)
+
 ### Fundamentos de Derecho
 - [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+- [**LO1_1996 Proteccion Juridica del Menor**](../../../estatal/01_marco_normativo_general_y_organico/LO1_1996_proteccion_juridica_menor_modificacion_parcial_codigo.md)
+

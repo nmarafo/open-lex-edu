@@ -27,8 +27,8 @@ relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-1-2004
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-8-1985
 ---
-
 # Decreto 53/2009, de 25 de junio, que regula la convivencia escolar y los derechos y deberes de la comunidad educativa en la Comunidad Autónoma de Cantabria
 
 ## Preámbulo
@@ -379,7 +379,7 @@ LE0000392240_20170520
 Artículo 70 redactado por el apartado veintiocho del artículo único del D [CANTABRIA] 30/2017, 11 mayo, que modifica el D. 53/2009, de 25 de junio, que regula la convivencia escolar y los derechos y deberes de la comunidad educativa en la Comunidad Autónoma de Cantabria («B.O.C.» 19 mayo).
 LE0000392240_20170520
 La
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 , de Educación, contempla, en su artículo 1.k), la educación para la prevención de conflictos y para la resolución pacífica de los mismos, así como la no violencia en todos los ámbitos de la vida personal, familiar y social. Igualmente, en su artículo 2.c), se señala que uno de los fines hacia cuya consecución se orienta el sistema educativo español es la educación en el ejercicio de la tolerancia y de la libertad, dentro de los principios democráticos de convivencia, así como la prevención de conflictos y la resolución pacífica de los mismos.
 El artículo 126.2 de la citada Ley Orgánica, determina que, una vez constituido el Consejo escolar de los centros, éste designará una persona que impulse medidas educativas que fomenten la igualdad real y efectiva entre hombres y mujeres. Se concreta, de esa forma, el precepto que se recoge en el
 
@@ -402,7 +402,7 @@ Los Decretos de Cantabria que establecen los currículos correspondientes a las 
 
 . Hay que destacar, finalmente, que entre las mismas se encuentran la competencia social y ciudadana, y la autonomía e iniciativa personal, que contribuyen especialmente a fomentar, entre otros aspectos, la convivencia, la educación en valores, la responsabilidad, la cooperación y el trabajo en equipo, el desarrollo de habilidades sociales y la capacidad para dialogar y negociar, así como para trabajar de forma cooperativa.
 Aprender a convivir se ha convertido en una competencia fundamental que todo ciudadano debe poseer. Vivimos en una sociedad compleja y diversa, y esa diversidad y heterogeneidad se refleja, como no puede ser de otro modo, en los centros educativos. En ese sentido, tanto el documento «Educación y Formación 2010. Competencias clave», de la Unión Europea, como los Reales Decretos que, en el marco de lo dispuesto en la
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 , de Educación, establecen las enseñanzas mínimas de la educación obligatoria, incluyen, específicamente, una competencia que hace posible comprender la realidad social en la que se vive, cooperar, convivir y ejercer la ciudadanía democrática en un sociedad plural, así como comprometerse a contribuir a su mejora. Se trata, en el caso del documento impulsado por la Unión Europea, de las competencias sociales y cívicas, y, en el caso de los mencionados Reales Decretos, de la competencia social y ciudadana.
 Este Decreto presenta un modelo de convivencia que se basa en la responsabilidad compartida. La gestión de la convivencia en los centros educativos es responsabilidad de todos, lo que significa que todos somos agentes de convivencia. Ello implica a todos los miembros de la comunidad educativa.
 El presente Decreto establece los derechos y deberes de cada uno de los miembros de la comunidad educativa, y proporciona un marco para que los centros elaboren las normas de convivencia. Asimismo, determina las conductas que afectan a la convivencia, las correspondientes medidas disciplinarias, así como los procedimientos encaminados a mejorar la convivencia en los centros educativos, entre los que se incluye un procedimiento destinado a agilizar la resolución de conflictos en los mismos, de acuerdo con lo establecido en el
@@ -546,7 +546,7 @@ Todos los alumnos tienen derecho a la protección contra toda agresión física 
 Los centros educativos tienen la obligación de comunicar a la autoridad competente todas aquellas circunstancias que puedan implicar maltrato, atentados contra la integridad física o moral, o riesgo de desprotección para los alumnos, o cualquier otro incumplimiento de los deberes establecidos por las leyes.
 3.
 De conformidad con lo establecido en el
-artículo 1, apartado l), de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 1, apartado l), de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , los centros educativos incluirán, en el Plan de convivencia y en las Normas de organización y funcionamiento, previsiones y compromisos relacionados con el desarrollo de valores que fomenten la igualdad efectiva entre mujeres y hombres, y con la prevención de la violencia de género
 LE0000597623_20170520
 Artículo 6 redactado por el apartado dos del artículo único del D [CANTABRIA] 30/2017, 11 mayo, que modifica el D. 53/2009, de 25 de junio, que regula la convivencia escolar y los derechos y deberes de la comunidad educativa en la Comunidad Autónoma de Cantabria («B.O.C.» 19 mayo).
@@ -601,7 +601,7 @@ Los alumnos tienen derecho a reunirse en el centro siempre que ello no impida o 
 , de 13 de julio, reguladora del Derecho a la Educación.
 6.
 Los alumnos podrán asociarse, en función de su edad, creando organizaciones de acuerdo con la normativa vigente, y con los fines previstos en el artículo 7.2 de la
-Ley Orgánica 8/1985
+[Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
 , de 13 de julio, reguladora del Derecho a la Educación.
 7.
 Todos los alumnos tienen derecho a ser informados por sus representantes y por las asociaciones de alumnos tanto sobre cuestiones propias de su centro, como sobre aquellas que afecten al sistema educativo en general.
@@ -1498,7 +1498,7 @@ Artículo 61
 Competencia para la imposición de medidas disciplinarias
 1.
 De conformidad con lo dispuesto en el
-artículo 132, letra f), de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 132, letra f), de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , la competencia para imponer medidas disciplinarias corresponde al director del centro.
 2.
 Previa delegación de competencia del director:
@@ -1635,7 +1635,7 @@ El plazo para la resolución de la reclamación no podrá exceder de tres días 
 DISPOSICIONES ADICIONALES
 Primera
 En los centros privados concertados, la aplicación de este Decreto se ajustará a las peculiaridades de su organización y funcionamiento, respetando, en todo caso, las atribuciones de competencias establecidas en la
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 , de Educación. Las competencias que se atribuyen en este Decreto al jefe de estudios serán realizadas en dichos centros por las personas que se determinen en sus respectivas Normas de organización y funcionamiento.
 Segunda
 Contra la resolución que se dicte por el director de un centro docente privado concertado tras la tramitación del procedimiento ordinario regulado en la Sección Segunda, Capítulo III, se podrá presentar, en el plazo de un mes, reclamación ante el Director General de Coordinación y Política Educativa, cuya resolución, que se dictará en el plazo máximo de tres meses pondrá fin a la vía administrativa. Transcurrido el plazo sin que recaiga resolución o se produzca la notificación, se entenderá desestimada la reclamación.
@@ -1660,6 +1660,7 @@ Segunda
 El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial de Cantabria.
 
 CC.OO condenado a pagar 375.000 euros por vulnerar el derecho de huelga de sus abogados
+
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
@@ -1667,3 +1668,5 @@ CC.OO condenado a pagar 375.000 euros por vulnerar el derecho de huelga de sus a
 ### Fundamentos de Derecho
 - [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
 - [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+

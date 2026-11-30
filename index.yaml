@@ -1,5 +1,5 @@
 version: '1.0'
-total_normas: 1121
+total_normas: 1203
 normas:
   norm-and-d-154-2022:
     id: norm-and-d-154-2022
@@ -3278,6 +3278,155 @@ normas:
     - LOMLOE
     - Educación Infantil
     path: autonómica/aragón/03_ordenacion_curricular_y_ensenanzas/OECD853_2022_curriculo_evaluacion_educacion_infantil.md
+  norm-ara-oecu1083-2026:
+    id: norm-ara-oecu1083-2026
+    codigo_sintetizado: Orden ECU/1083/2026
+    titulo: Orden ECU/1083/2026, de 9 de julio de 2026, por la que se autoriza el
+      desarrollo del Programa de Cooperación Territorial de Refuerzo de la Competencia
+      Matemática en centros docentes no universitarios sostenidos con fondos públicos
+      de la Comunidad Autónoma de Aragón (ARCOMAT), durante el curso 2026-2027
+    jurisdiccion: Aragón
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-07-23'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: programas_educativos
+    tags:
+    - competencia matemática
+    - ARCOMAT
+    - refuerzo educativo
+    - Aragón
+    path: autonómica/aragón/03_ordenacion_curricular_y_ensenanzas/OECU1083_2026_programa_cooperacion_territorial_refuerzo_competencia_matematica_arcomat_aragon.md
+  norm-ara-oecu1084-2026:
+    id: norm-ara-oecu1084-2026
+    codigo_sintetizado: Orden ECU/1084/2026
+    titulo: Orden ECU/1084/2026, de 9 de julio, por la que se autoriza el desarrollo
+      del Programa de Cooperación Territorial de Refuerzo de la Competencia Lectora,
+      en centros docentes no universitarios sostenidos con fondos públicos de la Comunidad
+      Autónoma de Aragón (ARALECTO) durante el curso 2026-2027
+    jurisdiccion: Aragón
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-07-23'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: programas_educativos
+    tags:
+    - competencia lectora
+    - ARALECTO
+    - refuerzo educativo
+    - Aragón
+    path: autonómica/aragón/03_ordenacion_curricular_y_ensenanzas/OECU1084_2026_programa_cooperacion_territorial_refuerzo_competencia_lectora_aralecto_aragon.md
+  norm-ara-oecu877-2026:
+    id: norm-ara-oecu877-2026
+    codigo_sintetizado: Orden ECU/877/2026
+    titulo: Orden ECU/877/2026, de 29 de mayo, por la que se aprueban las instrucciones
+      de organización y funcionamiento del Centro de Formación Profesional Campus
+      Digital
+    jurisdiccion: Aragón
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-06-18'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: formacion_profesional
+    tags:
+    - formación profesional
+    - Campus Digital
+    - instrucciones
+    - Aragón
+    path: autonómica/aragón/03_ordenacion_curricular_y_ensenanzas/OECU877_2026_instrucciones_organizacion_funcionamiento_campus_digital_fp_aragon.md
+  norm-ara-r14-7-2026:
+    id: norm-ara-r14-7-2026
+    codigo_sintetizado: R14_7_2026
+    titulo: Resolución de 14 de julio de 2026, del Director General de Planificación,
+      Centros y Formación Profesional, por la que se establecen instrucciones para
+      la matrícula en módulos profesionales de Ciclos Formativos de Grado Básico,
+      Grado Medio y Grado Superior, a efectos de convalidación de dichos módulos,
+      y en su caso, exención o realización del módulo profesional de Formación en
+      Centros de Trabajo, y realización del módulo profesional de Proyecto, durante
+      el curso 2026/2027
+    jurisdiccion: Aragón
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-07-21'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: formacion_profesional
+    tags:
+    - formación profesional
+    - convalidaciones
+    - FCT
+    - proyecto
+    - Aragón
+    path: autonómica/aragón/03_ordenacion_curricular_y_ensenanzas/R14_7_2026_instrucciones_matricula_convalidacion_fct_proyecto_fp_aragon.md
+  norm-ara-r16-10-2026:
+    id: norm-ara-r16-10-2026
+    codigo_sintetizado: R16_10_2026
+    titulo: Resolución de 16 de octubre de 2026, del Director General de Planificación,
+      Centros y Formación Profesional, por la que se convoca la celebración en el
+      año 2027 de las pruebas de acceso a las enseñanzas de formación profesional
+      y enseñanzas deportivas de régimen especial en la Comunidad Autónoma de Aragón
+    jurisdiccion: Aragón
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-26'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: formacion_profesional
+    tags:
+    - pruebas de acceso
+    - formación profesional
+    - enseñanzas deportivas
+    - Aragón
+    path: autonómica/aragón/03_ordenacion_curricular_y_ensenanzas/R16_10_2026_pruebas_acceso_formacion_profesional_ensenanzas_deportivas_aragon.md
+  norm-ara-r23-9-2026:
+    id: norm-ara-r23-9-2026
+    codigo_sintetizado: R23_9_2026
+    titulo: Resolución de 23 de septiembre de 2026, de la Dirección General de Planificación,
+      Centros y Formación Profesional, por la que se dictan instrucciones sobre el
+      reconocimiento y la transferencia de créditos en las enseñanzas artísticas superiores
+      impartidas en la Comunidad Autónoma de Aragón
+    jurisdiccion: Aragón
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-07'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: ensenanzas_artisticas
+    tags:
+    - enseñanzas artísticas superiores
+    - reconocimiento créditos
+    - Ley 1/2024
+    - Aragón
+    path: autonómica/aragón/03_ordenacion_curricular_y_ensenanzas/R23_9_2026_instrucciones_reconocimiento_transferencia_creditos_eeaa_superiores_aragon.md
+  norm-ara-r29-10-2026:
+    id: norm-ara-r29-10-2026
+    codigo_sintetizado: R29_10_2026
+    titulo: Resolución de 29 de octubre de 2026, del Director General de Política
+      Educativa, Ordenación, Equidad y Formación, por la que se convoca la prueba
+      libre para la obtención del título de Bachiller para mayores de veinte años
+      en la Comunidad Autónoma de Aragón en el año 2027
+    jurisdiccion: Aragón
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-16'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: educacion_personas_adultas
+    tags:
+    - prueba libre bachiller
+    - personas adultas
+    - Aragón
+    path: autonómica/aragón/03_ordenacion_curricular_y_ensenanzas/R29_10_2026_prueba_libre_titulo_bachiller_mayores_veinte_anos_aragon.md
   norm-ara-d32-2018:
     id: norm-ara-d32-2018
     codigo_sintetizado: D32/2018
@@ -3299,6 +3448,136 @@ normas:
     - supervision-docente
     - Aragon
     path: autonómica/aragón/04_organizacion_escolar_y_funcionamiento/D32_2018_organizacion_funcionamiento_inspeccion_educacion_aragon.md
+  norm-ara-oecu1065-2026:
+    id: norm-ara-oecu1065-2026
+    codigo_sintetizado: Orden ECU/1065/2026
+    titulo: Orden ECU/1065/2026, de 7 de julio, por la que se aprueban las instrucciones
+      para los Centros Públicos de Educación Infantil y Primaria y Centros Públicos
+      de Educación Especial de la Comunidad Autónoma de Aragón para el curso 2026/2027
+    jurisdiccion: Aragón
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-07-21'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: instrucciones_inicio_curso
+    tags:
+    - instrucciones inicio curso
+    - CEIP
+    - CEE
+    - curso 2026-2027
+    - Aragón
+    path: autonómica/aragón/04_organizacion_escolar_y_funcionamiento/OECU1065_2026_instrucciones_centros_publicos_infantil_primaria_especial_curso_2026_2027_aragon.md
+  norm-ara-oecu1066-2026:
+    id: norm-ara-oecu1066-2026
+    codigo_sintetizado: Orden ECU/1066/2026
+    titulo: Orden ECU/1066/2026, de 7 de julio, por la que se aprueban las instrucciones
+      para los Centros Públicos Integrados de Formación Profesional de la Comunidad
+      Autónoma de Aragón para el curso 2026/2027
+    jurisdiccion: Aragón
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-07-21'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: instrucciones_inicio_curso
+    tags:
+    - instrucciones inicio curso
+    - CPIFP
+    - formación profesional
+    - curso 2026-2027
+    - Aragón
+    path: autonómica/aragón/04_organizacion_escolar_y_funcionamiento/OECU1066_2026_instrucciones_centros_integrados_formacion_profesional_curso_2026_2027_aragon.md
+  norm-ara-oecu1067-2026:
+    id: norm-ara-oecu1067-2026
+    codigo_sintetizado: Orden ECU/1067/2026
+    titulo: Orden ECU/1067/2026, de 7 de julio, por la que se aprueban las instrucciones
+      para los Centros Públicos Integrados de la Comunidad Autónoma de Aragón para
+      el curso 2026/2027
+    jurisdiccion: Aragón
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-07-21'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: instrucciones_inicio_curso
+    tags:
+    - instrucciones inicio curso
+    - CPI
+    - curso 2026-2027
+    - Aragón
+    path: autonómica/aragón/04_organizacion_escolar_y_funcionamiento/OECU1067_2026_instrucciones_centros_publicos_integrados_curso_2026_2027_aragon.md
+  norm-ara-oecu1069-2026:
+    id: norm-ara-oecu1069-2026
+    codigo_sintetizado: Orden ECU/1069/2026
+    titulo: Orden ECU/1069/2026, de 7 de julio, por la que se aprueban las instrucciones
+      para los Institutos de Educación Secundaria de la Comunidad Autónoma de Aragón
+      para el curso 2026/2027
+    jurisdiccion: Aragón
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-07-21'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: instrucciones_inicio_curso
+    tags:
+    - instrucciones inicio curso
+    - IES
+    - secundaria
+    - bachillerato
+    - curso 2026-2027
+    - Aragón
+    path: autonómica/aragón/04_organizacion_escolar_y_funcionamiento/OECU1069_2026_instrucciones_institutos_educacion_secundaria_curso_2026_2027_aragon.md
+  norm-ara-oecu1254-2026:
+    id: norm-ara-oecu1254-2026
+    codigo_sintetizado: Orden ECU/1254/2026
+    titulo: Orden ECU/1254/2026, de 18 de agosto, por la que se aprueban las instrucciones
+      de carácter transitorio para la organización y desarrollo de las actividades
+      complementarias, extraescolares, viajes de estudio, intercambios escolares y
+      movilidades educativas, que se desarrollen fuera del recinto escolar, en los
+      centros docentes públicos de la Comunidad Autónoma de Aragón
+    jurisdiccion: Aragón
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-08-25'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: actividades_complementarias
+    tags:
+    - actividades complementarias
+    - extraescolares
+    - viajes de estudio
+    - responsabilidad
+    - Aragón
+    path: autonómica/aragón/04_organizacion_escolar_y_funcionamiento/OECU1254_2026_instrucciones_actividades_complementarias_extraescolares_movilidades_aragon.md
+  norm-ara-oecu1709-2026:
+    id: norm-ara-oecu1709-2026
+    codigo_sintetizado: Orden ECU/1709/2026
+    titulo: Orden ECU/1709/2026, de 13 de noviembre, por la que se convoca el procedimiento
+      para autorizar la implantación de proyectos educativos de organización de tiempos
+      escolares en centros de Educación Infantil y Primaria, centros públicos integrados
+      y centros de Educación Especial de la Comunidad Autónoma de Aragón, sostenidos
+      con fondos públicos, para el curso 2027-2028
+    jurisdiccion: Aragón
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-11-27'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: jornada_tiempos_escolares
+    tags:
+    - tiempos escolares
+    - jornada escolar
+    - CEIP
+    - CPI
+    - Aragón
+    path: autonómica/aragón/04_organizacion_escolar_y_funcionamiento/OECU1709_2026_proyectos_educativos_organizacion_tiempos_escolares_aragon.md
   norm-ara-r29-4-2025:
     id: norm-ara-r29-4-2025
     codigo_sintetizado: R29_04_2025 Calendario escolar e instrucciones del curso en
@@ -3466,6 +3745,34 @@ normas:
     - Red Integrada
     - Aragón
     path: autonómica/aragón/06_atencion_diversidad_y_orientacion/OECD913_2023_modificacion_orden_ecd_1004_2018_red_integrada_orientacion_educativa_aragon.md
+  norm-ara-r23-10-2026-tsja308:
+    id: norm-ara-r23-10-2026-tsja308
+    codigo_sintetizado: R23_10_2026 Sentencia TSJA 308/2026
+    titulo: Resolución de 23 de octubre de 2026, del Director General de Política
+      Educativa, Ordenación, Equidad y Formación, por la que se dispone la publicación
+      de la parte dispositiva de la Sentencia número 308/2026, de 28 de julio de 2026,
+      dictada por la Sección número 1 de la Sala de lo Contencioso-administrativo
+      del Tribunal Superior de Justicia de Aragón, declarando nulos aquellos preceptos
+      que condicionan la consideración del alumnado con necesidad específica de apoyo
+      educativo a la aplicación exclusiva de actuaciones específicas de intervención
+      educativa, por resultar contrarios al artículo 71.2 de la Ley Orgánica 2/2006,
+      de 3 de mayo, de Educación
+    jurisdiccion: Aragón
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-11'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 06_atencion_diversidad_y_orientacion
+    subcategoria: inclusion_educativa
+    tags:
+    - NEAE
+    - sentencia TSJA
+    - Decreto 188/2017
+    - Decreto 164/2022
+    - nulidad
+    - Aragón
+    path: autonómica/aragón/06_atencion_diversidad_y_orientacion/R23_10_2026_sentencia_tsja_308_2026_nulidad_parcial_decreto_188_2017_neae_aragon.md
   norm-ara-d73-2011:
     id: norm-ara-d73-2011
     codigo_sintetizado: D73/2011
@@ -3509,6 +3816,49 @@ normas:
     - protocolos
     - Aragon
     path: autonómica/aragón/07_convivencia_bienestar_y_protocolos/OECD1003_2018_convivencia_igualdad_acoso_escolar_aragon.md
+  norm-ara-oecd465-2026:
+    id: norm-ara-oecd465-2026
+    codigo_sintetizado: Orden ECD/465/2026
+    titulo: Orden ECD/465/2026, de 10 de marzo, por la que se regula el empleo apropiado
+      y proporcionado de los recursos digitales de uso individual en los centros docentes
+      no universitarios sostenidos con fondos públicos de la Comunidad Autónoma de
+      Aragón
+    jurisdiccion: Aragón
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-03-23'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: convivencia_digital_dispositivos
+    tags:
+    - recursos digitales
+    - dispositivos móviles
+    - bienestar digital
+    - Aragón
+    path: autonómica/aragón/07_convivencia_bienestar_y_protocolos/OECD465_2026_empleo_apropiado_recursos_digitales_uso_individual_centros_aragon.md
+  norm-ara-oecd584-2026:
+    id: norm-ara-oecd584-2026
+    codigo_sintetizado: Orden ECD/584/2026
+    titulo: Orden ECD/584/2026, de 13 de abril de 2026, por la que se modifica la
+      Orden ECD/1003/2018, de 7 de junio, por la que se determinan las actuaciones
+      que contribuyen a promocionar la convivencia, igualdad y la lucha contra el
+      acoso escolar en las comunidades educativas aragonesas
+    jurisdiccion: Aragón
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-04-27'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: acoso_escolar
+    tags:
+    - convivencia
+    - acoso escolar
+    - protocolos
+    - modificación
+    - Aragón
+    path: autonómica/aragón/07_convivencia_bienestar_y_protocolos/OECD584_2026_modificacion_orden_ecd_1003_2018_convivencia_igualdad_acoso_aragon.md
   norm-ara-oecd804-2021:
     id: norm-ara-oecd804-2021
     codigo_sintetizado: OECD804/2021
@@ -3613,6 +3963,72 @@ normas:
     - convivencia
     - Aragón
     path: autonómica/aragón/08_personal_docente/L8_2012_autoridad_profesorado_aragon.md
+  norm-ara-r1-10-2026:
+    id: norm-ara-r1-10-2026
+    codigo_sintetizado: R1_10_2026
+    titulo: Resolución de 1 de octubre de 2026, de la Directora General de Personal,
+      por la que convoca concurso de méritos para la elaboración de una lista complementaria
+      para el desempeño temporal de puestos de trabajo del Cuerpo de Inspectores de
+      Educación por funcionariado de otros cuerpos docentes de enseñanzas no universitarias
+      en el ámbito de la Comunidad Autónoma de Aragón
+    jurisdiccion: Aragón
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-19'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: inspeccion_educativa
+    tags:
+    - inspectores accidentales
+    - inspección educativa
+    - lista complementaria
+    - Aragón
+    path: autonómica/aragón/08_personal_docente/R1_10_2026_lista_complementaria_desempeno_temporal_inspeccion_educacion_aragon.md
+  norm-ara-r23-10-2026-docentes:
+    id: norm-ara-r23-10-2026-docentes
+    codigo_sintetizado: R23_10_2026 Docentes
+    titulo: Resolución de 23 de octubre de 2026, de la Directora General de Personal,
+      por la que se convoca concurso de traslados de ámbito estatal de personal funcionario
+      docente perteneciente a los Cuerpos de Catedráticos y Profesores de Enseñanza
+      Secundaria, Catedráticos y Profesores de Escuelas Oficiales de Idiomas, Catedráticos
+      y Profesores de Música y Artes Escénicas, Catedráticos y Profesores de Artes
+      Plásticas y Diseño, Profesores Técnicos de Formación Profesional, Profesores
+      Especialistas en Sectores Singulares de Formación Profesional y Maestros
+    jurisdiccion: Aragón
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-03'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: provision_traslados
+    tags:
+    - concurso de traslados
+    - cuerpos docentes
+    - Orden EFD/1041/2026
+    - Aragón
+    path: autonómica/aragón/08_personal_docente/R23_10_2026_concurso_traslados_estatal_cuerpos_docentes_aragon.md
+  norm-ara-r23-10-2026-inspectores:
+    id: norm-ara-r23-10-2026-inspectores
+    codigo_sintetizado: R23_10_2026 Inspectores
+    titulo: Resolución de 23 de octubre de 2026, de la Directora General de Personal,
+      por la que se convoca concurso de traslados de ámbito estatal en el Cuerpo de
+      Inspectores al Servicio de la Administración Educativa y en el Cuerpo de Inspectores
+      de Educación
+    jurisdiccion: Aragón
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-03'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: provision_traslados
+    tags:
+    - concurso de traslados
+    - inspección educativa
+    - Aragón
+    path: autonómica/aragón/08_personal_docente/R23_10_2026_concurso_traslados_estatal_inspeccion_educacion_aragon.md
   norm-ara-r7-8-2026:
     id: norm-ara-r7-8-2026
     codigo_sintetizado: R07_08_2026 Regulacion fase de practicas cuerpos docentes
@@ -3714,6 +4130,67 @@ normas:
     - órganos colegiados
     - asturias
     path: autonómica/asturias/02_gestion_y_administracion_centros/L9_1996_consejo_escolar_principado_asturias.md
+  norm-ast-r10-11-2026:
+    id: norm-ast-r10-11-2026
+    codigo_sintetizado: R10_11_2026
+    titulo: Resolución de 10 de noviembre de 2026, de la Consejería de Educación,
+      por la que se acuerda la organización y agrupamiento de las escuelas infantiles
+      a los efectos de la gestión administrativa y económica
+    jurisdiccion: Asturias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-19'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: escuelas_infantiles
+    tags:
+    - escuelas infantiles
+    - primer ciclo
+    - 0 a 3 años
+    - red autonómica
+    - Asturias
+    path: autonómica/asturias/02_gestion_y_administracion_centros/R10_11_2026_organizacion_agrupamiento_escuelas_infantiles_red_autonomica_asturias.md
+  norm-ast-r26-9-2026:
+    id: norm-ast-r26-9-2026
+    codigo_sintetizado: R26_9_2026
+    titulo: Resolución de 26 de septiembre de 2026, de la Consejería de Educación,
+      por la que se convoca la elección de integrantes de los consejos escolares en
+      los centros de los distintos niveles educativos no universitarios sostenidos
+      con fondos públicos del Principado de Asturias
+    jurisdiccion: Asturias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-02'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: consejos_escolares
+    tags:
+    - consejos escolares
+    - elecciones
+    - participación
+    - Asturias
+    path: autonómica/asturias/02_gestion_y_administracion_centros/R26_9_2026_eleccion_integrantes_consejos_escolares_centros_asturias.md
+  norm-ast-r8-10-2026:
+    id: norm-ast-r8-10-2026
+    codigo_sintetizado: R8_10_2026
+    titulo: Resolución de 8 de octubre de 2026, de la Consejería de Educación, por
+      la que se convoca proceso de elección de vocales de los Comités de las Direcciones
+      de Centros Públicos de Enseñanza no universitaria del Principado de Asturias
+    jurisdiccion: Asturias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-15'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: funcion_directiva
+    tags:
+    - direcciones de centros
+    - comités de dirección
+    - Asturias
+    path: autonómica/asturias/02_gestion_y_administracion_centros/R8_10_2026_eleccion_vocales_comites_direcciones_centros_publicos_asturias.md
   norm-ast-d56-2022:
     id: norm-ast-d56-2022
     codigo_sintetizado: D56_2022
@@ -3852,6 +4329,26 @@ normas:
     - lenguas extranjeras
     - Asturias
     path: autonómica/asturias/03_ordenacion_curricular_y_ensenanzas/R14_6_2023_programas_ensenanzas_lenguas_extranjeras_hable_asturias.md
+  norm-ast-r16-11-2026:
+    id: norm-ast-r16-11-2026
+    codigo_sintetizado: R16_11_2026
+    titulo: Resolución de 16 de noviembre de 2026, de la Consejería de Educación,
+      por la que se convoca la prueba para la obtención directa del título de Bachiller
+      para personas mayores de veinte años, correspondiente al año académico 2026-2027,
+      en el Principado de Asturias
+    jurisdiccion: Asturias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-30'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: educacion_personas_adultas
+    tags:
+    - prueba libre bachiller
+    - personas adultas
+    - Asturias
+    path: autonómica/asturias/03_ordenacion_curricular_y_ensenanzas/R16_11_2026_prueba_obtencion_directa_titulo_bachiller_mayores_veinte_anos_asturias.md
   norm-ast-r26-6-2023:
     id: norm-ast-r26-6-2023
     codigo_sintetizado: R26/06/2023
@@ -3872,6 +4369,26 @@ normas:
     - Educación Primaria
     - Asturias
     path: autonómica/asturias/03_ordenacion_curricular_y_ensenanzas/R26_6_2023_ordenacion_academica_evaluacion_educacion_primaria_asturias.md
+  norm-ast-r27-7-2026:
+    id: norm-ast-r27-7-2026
+    codigo_sintetizado: R27_7_2026
+    titulo: Resolución de 27 de julio de 2026, de la Consejería de Educación, por
+      la que se aprueban instrucciones para las pruebas de acceso a los grados C del
+      sistema de Formación Profesional y su preparación para el año académico 2026-2027
+    jurisdiccion: Asturias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-08-10'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: formacion_profesional
+    tags:
+    - formación profesional
+    - grados C
+    - pruebas de acceso
+    - Asturias
+    path: autonómica/asturias/03_ordenacion_curricular_y_ensenanzas/R27_7_2026_instrucciones_pruebas_acceso_grados_c_formacion_profesional_asturias.md
   norm-ast-r28-4-2023:
     id: norm-ast-r28-4-2023
     codigo_sintetizado: R28/04/2023
@@ -3892,6 +4409,89 @@ normas:
     - Bachillerato
     - Asturias
     path: autonómica/asturias/03_ordenacion_curricular_y_ensenanzas/R28_4_2023_ordenacion_academica_evaluacion_bachillerato_asturias.md
+  norm-ast-r5-10-2026:
+    id: norm-ast-r5-10-2026
+    codigo_sintetizado: R5_10_2026
+    titulo: Resolución de 5 de octubre de 2026, de la Consejería de Educación, por
+      la que se convocan las pruebas para la obtención directa del título de Graduado
+      o Graduada en Educación Secundaria Obligatoria para personas mayores de dieciocho
+      años, correspondientes al año académico 2026-2027
+    jurisdiccion: Asturias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-26'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: educacion_personas_adultas
+    tags:
+    - pruebas libres ESO
+    - personas adultas
+    - graduado ESO
+    - Asturias
+    path: autonómica/asturias/03_ordenacion_curricular_y_ensenanzas/R5_10_2026_pruebas_obtencion_directa_titulo_eso_mayores_dieciocho_anos_asturias.md
+  norm-ast-o10-11-2026:
+    id: norm-ast-o10-11-2026
+    codigo_sintetizado: Orden EDU 10/11/2026
+    titulo: Orden EDU de 10 de noviembre de 2026, de la Consejería de Educación, de
+      tercera modificación de la Resolución de 6 de agosto de 2001, por la que se
+      aprueban las instrucciones que regulan la organización y funcionamiento de las
+      escuelas de educación Infantil y de los colegios de educación Primaria del Principado
+      de Asturias
+    jurisdiccion: Asturias
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-11-24'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: organizacion_centros
+    tags:
+    - organización y funcionamiento
+    - infantil
+    - primaria
+    - horario lectivo
+    - Asturias
+    path: autonómica/asturias/04_organizacion_escolar_y_funcionamiento/O10_11_2026_tercera_modificacion_instrucciones_organizacion_funcionamiento_infantil_primaria_asturias.md
+  norm-ast-r15-7-2026-concertados:
+    id: norm-ast-r15-7-2026-concertados
+    codigo_sintetizado: Circular 15/07/2026 Centros Concertados
+    titulo: Circular de inicio de curso para los centros docentes privados concertados
+      del Principado de Asturias, año académico 2026-2027 (Edición de 15 de julio
+      de 2026)
+    jurisdiccion: Asturias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-07-16'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: instrucciones_inicio_curso
+    tags:
+    - circular inicio curso
+    - centros concertados
+    - curso 2026-2027
+    - Asturias
+    path: autonómica/asturias/04_organizacion_escolar_y_funcionamiento/R15_7_2026_circular_inicio_curso_2026_2027_centros_concertados_asturias.md
+  norm-ast-r15-7-2026-publicos:
+    id: norm-ast-r15-7-2026-publicos
+    codigo_sintetizado: Circular 15/07/2026 Centros Públicos
+    titulo: Circular de inicio de curso para los centros docentes públicos del Principado
+      de Asturias, año académico 2026-2027 (Edición de 15 de julio de 2026)
+    jurisdiccion: Asturias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-07-16'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: instrucciones_inicio_curso
+    tags:
+    - circular inicio curso
+    - centros públicos
+    - curso 2026-2027
+    - Asturias
+    path: autonómica/asturias/04_organizacion_escolar_y_funcionamiento/R15_7_2026_circular_inicio_curso_2026_2027_centros_publicos_asturias.md
   norm-ast-r1-6-2026:
     id: norm-ast-r1-6-2026
     codigo_sintetizado: R01_06_2026 Calendario escolar e instrucciones del curso en
@@ -3935,6 +4535,26 @@ normas:
     - supervision-docente
     - Asturias
     path: autonómica/asturias/04_organizacion_escolar_y_funcionamiento/R1_8_2012_organizacion_funcionamiento_inspeccion_educacion_asturias.md
+  norm-ast-r29-5-2026:
+    id: norm-ast-r29-5-2026
+    codigo_sintetizado: R29_5_2026 Horarios Infantil/Primaria
+    titulo: Instrucciones guía para la elaboración de horarios en Educación Infantil
+      y Educación Primaria en el Principado de Asturias para el curso 2026-2027
+    jurisdiccion: Asturias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-05-29'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: horarios_escolares
+    tags:
+    - horarios
+    - educación infantil
+    - educación primaria
+    - 23 horas
+    - Asturias
+    path: autonómica/asturias/04_organizacion_escolar_y_funcionamiento/R29_5_2026_instrucciones_elaboracion_horarios_infantil_primaria_curso_2026_2027_asturias.md
   norm-ast-r7-1-2026:
     id: norm-ast-r7-1-2026
     codigo_sintetizado: R07_01_2026 Plan de Actuacion del Servicio de Inspeccion Educativa
@@ -3995,6 +4615,27 @@ normas:
     - EOEP
     - Asturias
     path: autonómica/asturias/06_atencion_diversidad_y_orientacion/D32_2018_modificacion_decreto_147_2014_orientacion_educativa_profesional_asturias.md
+  norm-ast-r20-10-2025:
+    id: norm-ast-r20-10-2025
+    codigo_sintetizado: Instrucciones SEO 20/10/2025
+    titulo: Instrucciones para los Servicios Especializados de Orientación Educativa
+      y Profesional en centros públicos del Principado de Asturias (Edición octubre
+      2025)
+    jurisdiccion: Asturias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-10-20'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 06_atencion_diversidad_y_orientacion
+    subcategoria: orientacion_educativa
+    tags:
+    - orientación educativa
+    - SEO
+    - EOEP
+    - inclusión
+    - Asturias
+    path: autonómica/asturias/06_atencion_diversidad_y_orientacion/R20_10_2025_instrucciones_servicios_especializados_orientacion_educativa_centros_publicos_asturias.md
   norm-ast-d249-2007:
     id: norm-ast-d249-2007
     codigo_sintetizado: D249/2007
@@ -4062,6 +4703,44 @@ normas:
     - protocolos
     - Asturias
     path: autonómica/asturias/07_convivencia_bienestar_y_protocolos/R1_9_2025_instrucciones_coordinacion_bienestar_proteccion_alumnado_asturias.md
+  norm-ast-d52-2026:
+    id: norm-ast-d52-2026
+    codigo_sintetizado: Decreto 52/2026
+    titulo: Decreto 52/2026, de 27 de julio, de tercera modificación del Reglamento
+      de los planes de evaluación de la función docente en el Principado de Asturias,
+      aprobado por Decreto 5/2011, de 16 de febrero
+    jurisdiccion: Asturias
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2026-08-04'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: evaluacion_funcion_docente
+    tags:
+    - evaluación función docente
+    - incapacidad temporal
+    - modificación
+    - Asturias
+    path: autonómica/asturias/08_personal_docente/D52_2026_tercera_modificacion_reglamento_planes_evaluacion_funcion_docente_asturias.md
+  norm-ast-d5-2011:
+    id: norm-ast-d5-2011
+    codigo_sintetizado: Decreto 5/2011
+    titulo: Decreto 5/2011, de 16 de febrero, por el que se aprueba el Reglamento
+      de los Planes de evaluación de la función docente
+    jurisdiccion: Asturias
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2011-02-26'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: evaluacion_funcion_docente
+    tags:
+    - evaluación función docente
+    - reglamento
+    - Asturias
+    path: autonómica/asturias/08_personal_docente/D5_2011_reglamento_planes_evaluacion_funcion_docente_asturias.md
   norm-ast-l3-2013:
     id: norm-ast-l3-2013
     codigo_sintetizado: L3/2013
@@ -4081,6 +4760,130 @@ normas:
     - personal docente
     - Asturias
     path: autonómica/asturias/08_personal_docente/L3_2013_medidas_autoridad_profesorado.md
+  norm-ast-l6-2009:
+    id: norm-ast-l6-2009
+    codigo_sintetizado: Ley 6/2009
+    titulo: Ley del Principado de Asturias 6/2009, de 29 de diciembre, de Evaluación
+      de la Función Docente y sus Incentivos
+    jurisdiccion: Asturias
+    ambito: Autonómico
+    tipo_disposicion: Ley
+    fecha_publicacion: '2009-12-31'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 08_personal_docente
+    subcategoria: evaluacion_funcion_docente
+    tags:
+    - evaluación función docente
+    - incentivos
+    - Asturias
+    path: autonómica/asturias/08_personal_docente/L6_2009_evaluacion_funcion_docente_incentivos_asturias.md
+  norm-ast-r19-10-2026:
+    id: norm-ast-r19-10-2026
+    codigo_sintetizado: R19_10_2026
+    titulo: Resolución de 19 de octubre de 2026, de la Consejería de Educación, por
+      la que se convoca concurso de traslados de ámbito estatal para personal funcionario
+      de los cuerpos docentes contemplados en la Ley Orgánica 2/2006, de 3 de mayo,
+      de Educación, que imparten las enseñanzas escolares del sistema educativo en
+      el Principado de Asturias
+    jurisdiccion: Asturias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-29'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: provision_traslados
+    tags:
+    - concurso de traslados
+    - cuerpos docentes
+    - Orden EFD/1041/2026
+    - Asturias
+    path: autonómica/asturias/08_personal_docente/R19_10_2026_concurso_traslados_estatal_cuerpos_docentes_asturias.md
+  norm-ast-r1-10-2026:
+    id: norm-ast-r1-10-2026
+    codigo_sintetizado: Instrucciones PFC 01/10/2026
+    titulo: Instrucciones para la organización de los proyectos de formación en centros
+      públicos y con enseñanzas sostenidas con fondos públicos de niveles no universitarios
+      del Principado de Asturias en el año académico 2026-2027
+    jurisdiccion: Asturias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-01'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: formacion_permanente
+    tags:
+    - formación en centros
+    - CPR
+    - profesorado
+    - Asturias
+    path: autonómica/asturias/08_personal_docente/R1_10_2026_instrucciones_proyectos_formacion_centros_curso_2026_2027_asturias.md
+  norm-ast-r22-10-2026:
+    id: norm-ast-r22-10-2026
+    codigo_sintetizado: R22_10_2026
+    titulo: Resolución de 22 de octubre de 2026, de la Consejería de Educación, por
+      la que se convoca procedimiento selectivo extraordinario de estabilización,
+      por el sistema de concurso, para el ingreso en los cuerpos de Profesores de
+      Enseñanza Secundaria (0590), Profesores de Escuelas Oficiales de Idiomas (0592),
+      Profesores Especialistas en Sectores Singulares de Formación Profesional (0598)
+      y Maestros (0597)
+    jurisdiccion: Asturias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-06'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: acceso_ingreso_docente
+    tags:
+    - estabilización docente
+    - concurso de méritos
+    - ingreso
+    - Asturias
+    path: autonómica/asturias/08_personal_docente/R22_10_2026_procedimiento_selectivo_estabilizacion_concurso_cuerpos_docentes_asturias.md
+  norm-ast-r26-11-2026:
+    id: norm-ast-r26-11-2026
+    codigo_sintetizado: R26_11_2026
+    titulo: Resolución de 26 de noviembre de 2026, de la Consejería de Educación,
+      por la que se reconocen derechos económicos al profesorado itinerante al servicio
+      de la Administración educativa del Principado de Asturias
+    jurisdiccion: Asturias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-26'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: retribuciones_desplazamientos
+    tags:
+    - profesorado itinerante
+    - desplazamientos
+    - retribuciones
+    - Asturias
+    path: autonómica/asturias/08_personal_docente/R26_11_2026_derechos_economicos_profesorado_itinerante_asturias.md
+  norm-ast-r27-5-2026:
+    id: norm-ast-r27-5-2026
+    codigo_sintetizado: R27_5_2026 Provisión Plazas
+    titulo: Resolución de 27 de mayo de 2026, de la Consejería de Educación, por la
+      que se dictan instrucciones para el curso 2026/2027, referidas a la provisión
+      de plazas del personal funcionario de carrera y en prácticas pertenecientes
+      a los cuerpos a que se refiere la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+    jurisdiccion: Asturias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-06-05'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: provision_traslados
+    tags:
+    - provisión plazas
+    - inicio de curso
+    - funcionarios docentes
+    - Asturias
+    path: autonómica/asturias/08_personal_docente/R27_5_2026_instrucciones_provision_plazas_personal_funcionario_docente_curso_2026_2027_asturias.md
   norm-ast-r4-9-2026:
     id: norm-ast-r4-9-2026
     codigo_sintetizado: R04_09_2026 Regulacion fase de practicas cuerpos docentes
@@ -4105,6 +4908,68 @@ normas:
     - evaluacion
     - Asturias
     path: autonómica/asturias/08_personal_docente/R4_9_2026_regulacion_fase_practicas_cuerpos_docentes_asturias.md
+  norm-ast-r5-11-2026:
+    id: norm-ast-r5-11-2026
+    codigo_sintetizado: R5_11_2026
+    titulo: Resolución de 5 de noviembre de 2026, de la Consejería de Educación, por
+      la que se aprueban las bases reguladoras para la selección de centros educativos
+      de enseñanzas no universitarias sostenidos con fondos públicos que se incorporarán
+      a la red de centros de prácticas de grado y máster en el Principado de Asturias
+    jurisdiccion: Asturias
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-23'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: practicas_formacion_inicial
+    tags:
+    - prácticum
+    - máster profesorado
+    - centros de prácticas
+    - Asturias
+    path: autonómica/asturias/08_personal_docente/R5_11_2026_bases_red_centros_practicas_grado_master_docente_asturias.md
+  norm-ast-d67-2026:
+    id: norm-ast-d67-2026
+    codigo_sintetizado: Decreto 67/2026
+    titulo: Decreto 67/2026, de 5 de octubre, por el que se aprueba el Reglamento
+      de organización y funcionamiento de los Servicios de Prevención de Riesgos Laborales
+      de la Administración del Principado de Asturias y de los centros educativos
+      públicos
+    jurisdiccion: Asturias
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2026-10-14'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 09_personal_laboral_y_no_docente
+    subcategoria: prevencion_riesgos_laborales
+    tags:
+    - prevención riesgos laborales
+    - salud laboral
+    - centros educativos públicos
+    - Asturias
+    path: autonómica/asturias/09_personal_laboral_y_no_docente/D67_2026_reglamento_servicios_prevencion_riesgos_laborales_centros_educativos_publicos_asturias.md
+  norm-bal-dl3-2026:
+    id: norm-bal-dl3-2026
+    codigo_sintetizado: Decreto ley 3/2026
+    titulo: Decreto ley 3/2026, de 7 de agosto, por el cual se establecen medidas
+      urgentes en materia de educación
+    jurisdiccion: Baleares
+    ambito: Autonómico
+    tipo_disposicion: Decreto-ley
+    fecha_publicacion: '2026-08-11'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 01_marco_normativo_general_y_organico
+    subcategoria: marco_normativo_general
+    tags:
+    - decreto ley
+    - medidas urgentes
+    - educación
+    - convalidación parlamentaria
+    - Illes Balears
+    path: autonómica/baleares/01_marco_normativo_general_y_organico/DL3_2026_medidas_urgentes_materia_educacion_illes_balears.md
   norm-bal-l1-2022:
     id: norm-bal-l1-2022
     codigo_sintetizado: L 1/2022
@@ -4143,6 +5008,28 @@ normas:
     - IES
     - Illes Balears
     path: autonómica/baleares/02_gestion_y_administracion_centros/D120_2002_reglamento_organico_institutos_educacion_secundaria_balears.md
+  norm-bal-d27-2026:
+    id: norm-bal-d27-2026
+    codigo_sintetizado: Decreto 27/2026
+    titulo: Decreto 27/2026, de 28 de agosto, por el que se regulan aspectos de organización
+      y funcionamiento del IES Centro de Tecnificación Deportiva Illes Balears y de
+      la ordenación y organización de las enseñanzas de educación secundaria obligatoria
+      y bachillerato que se imparten
+    jurisdiccion: Baleares
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2026-09-01'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: reglamento_organico_centros
+    tags:
+    - tecnificación deportiva
+    - ESO
+    - bachillerato
+    - organización centros
+    - Illes Balears
+    path: autonómica/baleares/02_gestion_y_administracion_centros/D27_2026_organizacion_funcionamiento_ies_centro_tecnificacion_deportiva_illes_balears.md
   norm-bal-d4-2023:
     id: norm-bal-d4-2023
     codigo_sintetizado: D4/2023
@@ -4182,6 +5069,88 @@ normas:
     - órganos colegiados
     - illes balears
     path: autonómica/baleares/02_gestion_y_administracion_centros/L9_1998_consejos_escolares_illes_balears.md
+  norm-bal-r22-10-2026:
+    id: norm-bal-r22-10-2026
+    codigo_sintetizado: R22_10_2026
+    titulo: Resolución del consejero de Educación y Universidades, de 19 de octubre
+      de 2026, por la que se aprueba la Instrucción relativa al régimen de sustitución
+      temporal de los miembros de los equipos directivos de los centros educativos
+      públicos no universitarios
+    jurisdiccion: Baleares
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-22'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: funcion_directiva
+    tags:
+    - equipos directivos
+    - sustitución temporal
+    - función directiva
+    - Illes Balears
+    path: autonómica/baleares/02_gestion_y_administracion_centros/R22_10_2026_instruccion_regimen_sustitucion_temporal_equipos_directivos_illes_balears.md
+  norm-bal-r8-10-2026:
+    id: norm-bal-r8-10-2026
+    codigo_sintetizado: R8_10_2026
+    titulo: Resolución de la directora general de Planificación y Gestión Educativas,
+      de 8 de octubre de 2026, por la que se establece el procedimiento para evaluar
+      la tarea desarrollada por los directores de los centros docentes públicos no
+      universitarios que finalizan el período de ejercicio del cargo el 30 de junio
+      de 2027
+    jurisdiccion: Baleares
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-10'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: funcion_directiva
+    tags:
+    - evaluación directores
+    - función directiva
+    - centros públicos
+    - Illes Balears
+    path: autonómica/baleares/02_gestion_y_administracion_centros/R8_10_2026_procedimiento_evaluacion_directores_centros_publicos_illes_balears.md
+  norm-bal-d10-2026:
+    id: norm-bal-d10-2026
+    codigo_sintetizado: Decreto 10/2026
+    titulo: Decreto 10/2026, de 10 de abril, por el que se regula el Programa de Excelencia
+      en el Bachillerato en las Illes Balears
+    jurisdiccion: Baleares
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2026-04-11'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: bachillerato
+    tags:
+    - bachillerato
+    - excelencia
+    - altas capacidades
+    - Illes Balears
+    path: autonómica/baleares/03_ordenacion_curricular_y_ensenanzas/D10_2026_programa_excelencia_bachillerato_illes_balears.md
+  norm-bal-d24-2026:
+    id: norm-bal-d24-2026
+    codigo_sintetizado: Decreto 24/2026
+    titulo: Decreto 24/2026, de 7 de agosto, por el que se establecen la ordenación
+      y el currículum de la Educación Secundaria para Adultos en las Illes Balears
+    jurisdiccion: Baleares
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2026-08-11'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: educacion_personas_adultas
+    tags:
+    - ESPA
+    - personas adultas
+    - currículo
+    - LOMLOE
+    - Illes Balears
+    path: autonómica/baleares/03_ordenacion_curricular_y_ensenanzas/D24_2026_ordenacion_curriculo_educacion_secundaria_adultos_illes_balears.md
   norm-bal-d30-2022:
     id: norm-bal-d30-2022
     codigo_sintetizado: D30_2022
@@ -4335,6 +5304,92 @@ normas:
     - LOMLOE
     - Illes Balears
     path: autonómica/baleares/03_ordenacion_curricular_y_ensenanzas/D43_2025_ordenacion_curriculo_bachillerato_balears.md
+  norm-bal-o16-2026:
+    id: norm-bal-o16-2026
+    codigo_sintetizado: Orden 16/2026
+    titulo: Orden 16/2026 del consejero de Educación y Universidades, de 2 de julio,
+      por la que se establece el procedimiento que deben seguir los equipos docentes
+      para acreditar que el alumnado ha superado la formación en prevención de riesgos
+      laborales que ha sido impartida en los centros docentes del Sistema de Formación
+      Profesional en las Illes Balears
+    jurisdiccion: Baleares
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-07-07'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: evaluacion_titulacion
+    tags:
+    - acreditación
+    - equipos docentes
+    - evaluación
+    - Illes Balears
+    path: autonómica/baleares/03_ordenacion_curricular_y_ensenanzas/O16_2026_procedimiento_acreditacion_equipos_docentes_illes_balears.md
+  norm-bal-o24-2026:
+    id: norm-bal-o24-2026
+    codigo_sintetizado: Orden 24/2026
+    titulo: Orden 24/2026, de 3 de agosto, del consejero de Educación y Universidades
+      por la que se regulan los programas de cualificación inicial y cualificación
+      inicial específicos de las Illes Balears
+    jurisdiccion: Baleares
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-08-06'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: formacion_profesional
+    tags:
+    - programas cualificación inicial
+    - PQI
+    - PQIE
+    - inclusión
+    - Illes Balears
+    path: autonómica/baleares/03_ordenacion_curricular_y_ensenanzas/O24_2026_programas_cualificacion_inicial_especificos_illes_balears.md
+  norm-bal-o25-2026:
+    id: norm-bal-o25-2026
+    codigo_sintetizado: Orden 25/2026
+    titulo: Orden 25/2026, de 28 de agosto, del consejero de Educación y Universidades
+      por la que se regulan los cursos de formación específicos preparatorios para
+      acceder a los ciclos formativos de grado medio y de grado superior en las Illes
+      Balears
+    jurisdiccion: Baleares
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-09-08'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: formacion_profesional
+    tags:
+    - formación profesional
+    - cursos preparatorios
+    - acceso ciclos
+    - Illes Balears
+    path: autonómica/baleares/03_ordenacion_curricular_y_ensenanzas/O25_2026_cursos_preparatorios_acceso_ciclos_formativos_fp_illes_balears.md
+  norm-bal-r4-11-2026:
+    id: norm-bal-r4-11-2026
+    codigo_sintetizado: R4_11_2026 Evaluaciones Externas
+    titulo: Resolución del consejero de Educación y Universidades, de 4 de noviembre
+      de 2026, a propuesta de la directora general de Planificación y Gestión Educativas,
+      para establecer el procedimiento para llevar a cabo las evaluaciones externas
+      de ámbito autonómico en los centros docentes no universitarios de las Illes
+      Balears
+    jurisdiccion: Baleares
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-07'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: evaluacion_diagnostico
+    tags:
+    - evaluaciones externas
+    - evaluación diagnóstico
+    - IAQSE
+    - Illes Balears
+    path: autonómica/baleares/03_ordenacion_curricular_y_ensenanzas/R4_11_2026_procedimiento_evaluaciones_externas_ambito_autonomico_illes_balears.md
   norm-bal-d28-2023:
     id: norm-bal-d28-2023
     codigo_sintetizado: Decret 28/2023
@@ -4377,6 +5432,69 @@ normas:
     - avaluacio centres
     - Illes Balears
     path: autonómica/baleares/04_organizacion_escolar_y_funcionamiento/R15_12_2023_pla_actuacio_inspeccio_educativa_balears.md
+  norm-bal-horarios-2026:
+    id: norm-bal-horarios-2026
+    codigo_sintetizado: Instrucciones Horarios 2026-2027
+    titulo: Instrucciones sobre el horario general, el horario del alumnado y el horario
+      de los docentes de los centros educativos de las Illes Balears sostenidos con
+      fondos públicos para el curso 2026-2027 (Actualización junio 2026)
+    jurisdiccion: Baleares
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-06-01'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: horarios_escolares
+    tags:
+    - horarios
+    - profesorado
+    - alumnado
+    - curso 2026-2027
+    - Illes Balears
+    path: autonómica/baleares/04_organizacion_escolar_y_funcionamiento/R1_6_2026_instrucciones_horario_general_alumnado_docentes_curso_2026_2027_illes_balears.md
+  norm-bal-i26-2026:
+    id: norm-bal-i26-2026
+    codigo_sintetizado: Instrucción 26/2026
+    titulo: Instrucción 26/2026, de 26 de junio, de la directora general de Primera
+      Infancia, Atención a la Diversidad y Mejora Educativa para la organización y
+      el funcionamiento de los centros públicos de primer ciclo de Educación Infantil
+      (0-3 años)
+    jurisdiccion: Baleares
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-06-26'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: escuelas_infantiles
+    tags:
+    - educación infantil 0-3
+    - organización y funcionamiento
+    - escoletes
+    - Illes Balears
+    path: autonómica/baleares/04_organizacion_escolar_y_funcionamiento/R26_6_2026_instruccion_26_2026_organizacion_funcionamiento_centros_primer_ciclo_infantil_illes_balears.md
+  norm-bal-r27-3-2026:
+    id: norm-bal-r27-3-2026
+    codigo_sintetizado: R27_3_2026 Calendario Escolar 2026-2027
+    titulo: Resolución del consejero de Educación y Universidades, de 27 de marzo
+      de 2026, por la que se establece el calendario escolar del curso 2026-2027 para
+      los centros docentes no universitarios de la comunidad autónoma de las Illes
+      Balears
+    jurisdiccion: Baleares
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-03-31'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: calendario_escolar
+    tags:
+    - calendario escolar
+    - curso 2026-2027
+    - días lectivos
+    - Illes Balears
+    path: autonómica/baleares/04_organizacion_escolar_y_funcionamiento/R27_3_2026_calendario_escolar_curso_2026_2027_illes_balears.md
   norm-bal-r28-4-2025:
     id: norm-bal-r28-4-2025
     codigo_sintetizado: R28_04_2025 Calendari escolar i directrius d'inici de curs
@@ -4388,7 +5506,7 @@ normas:
     ambito: Autonómico
     tipo_disposicion: Resolución
     fecha_publicacion: '2025-05-01'
-    estado: Vigente
+    estado: Derogada
     redaccion: original
     categoria_canonica: 04_organizacion_escolar_y_funcionamiento
     subcategoria: calendario_escolar
@@ -4399,6 +5517,70 @@ normas:
     - jornada lectiva
     - Illes Balears
     path: autonómica/baleares/04_organizacion_escolar_y_funcionamiento/R28_4_2025_calendari_escolar_directrius_inici_curs_balears.md
+  norm-bal-r29-10-2026-plantillas:
+    id: norm-bal-r29-10-2026-plantillas
+    codigo_sintetizado: R29_10_2026 Plantillas Orgánicas
+    titulo: Resolución de la directora general de Personal Docente y Centros Concertados
+      de 29 de octubre de 2026 por la que se fijan los criterios específicos para
+      establecer las plantillas orgánicas de los centros docentes públicos de enseñanza
+      no universitaria de las Illes Balears para el curso 2027-2028
+    jurisdiccion: Baleares
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-29'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: plantillas_docentes
+    tags:
+    - plantillas orgánicas
+    - criterios
+    - centros públicos
+    - curso 2027-2028
+    - Illes Balears
+    path: autonómica/baleares/04_organizacion_escolar_y_funcionamiento/R29_10_2026_criterios_plantillas_organicas_centros_publicos_illes_balears.md
+  norm-bal-r3-10-2026:
+    id: norm-bal-r3-10-2026
+    codigo_sintetizado: R3_10_2026 Programa Inspección 2026-2027
+    titulo: Resolución del consejero de Educación y Universidades por la cual se aprueba
+      el Programa de Actuación del Departamento de Inspección Educativa para el curso
+      2026-2027
+    jurisdiccion: Baleares
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-03'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: inspeccion_educativa
+    tags:
+    - inspección educativa
+    - programa de actuación
+    - curso 2026-2027
+    - Illes Balears
+    path: autonómica/baleares/04_organizacion_escolar_y_funcionamiento/R3_10_2026_programa_actuacion_departamento_inspeccion_educativa_curso_2026_2027_illes_balears.md
+  norm-bal-iof-publicos-2026:
+    id: norm-bal-iof-publicos-2026
+    codigo_sintetizado: R4_6_2026 IOF Centros Públicos 2026-2027
+    titulo: Resolución del consejero de Educación y Universidades, de 4 de junio de
+      2026, por la que se aprueban las Instrucciones para la organización y el funcionamiento
+      de los centros docentes públicos de educación infantil, de educación primaria,
+      de educación secundaria e integrados de formación profesional de las Illes Balears
+      para el curso 2026-2027
+    jurisdiccion: Baleares
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-06-04'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: instrucciones_inicio_curso
+    tags:
+    - instrucciones inicio curso
+    - centros públicos
+    - curso 2026-2027
+    - Illes Balears
+    path: autonómica/baleares/04_organizacion_escolar_y_funcionamiento/R4_6_2026_instrucciones_organizacion_funcionamiento_centros_publicos_curso_2026_2027_illes_balears.md
   norm-bal-d17-2026:
     id: norm-bal-d17-2026
     codigo_sintetizado: D17/2026 Comedores Escolares y Cafeterías Baleares
@@ -4485,6 +5667,27 @@ normas:
     - matriculación
     - Illes Balears
     path: autonómica/baleares/05_alumnado_y_servicios_escolares/O4_2026_procesos_adscripcion_admision_matriculacion_alumnos_balears.md
+  norm-bal-r29-10-2026-comedores:
+    id: norm-bal-r29-10-2026-comedores
+    codigo_sintetizado: R29_10_2026 Equidad Comedores
+    titulo: Resolución del secretario autonómico de Desarrollo Educativo por la que
+      se aprueba el programa de equidad para comedores escolares para centros docentes
+      públicos de la Comunidad Autónoma de las Illes Balears para el curso 2026-2027
+    jurisdiccion: Baleares
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-29'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: comedores_escolares
+    tags:
+    - comedor escolar
+    - equidad
+    - servicios complementarios
+    - Decreto 17/2026
+    - Illes Balears
+    path: autonómica/baleares/05_alumnado_y_servicios_escolares/R29_10_2026_programa_equidad_comedores_escolares_centros_publicos_illes_balears.md
   norm-bal-d39-2011:
     id: norm-bal-d39-2011
     codigo_sintetizado: D39/2011
@@ -4505,6 +5708,48 @@ normas:
     - NESE
     - Illes Balears
     path: autonómica/baleares/06_atencion_diversidad_y_orientacion/D39_2011_atencion_diversidad_orientacion_educativa_balears.md
+  norm-bal-r15-10-2026:
+    id: norm-bal-r15-10-2026
+    codigo_sintetizado: R15_10_2026
+    titulo: Resolución de la directora general de Primera Infancia, Atención a la
+      Diversidad y Mejora Educativa, de 13 de octubre de 2026, por la que se regulan
+      las medidas y apoyos para la atención educativa inclusiva, así como los documentos
+      que se derivan de ellas
+    jurisdiccion: Baleares
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-15'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 06_atencion_diversidad_y_orientacion
+    subcategoria: inclusion_educativa
+    tags:
+    - atención inclusiva
+    - medidas de apoyo
+    - NEAE
+    - Illes Balears
+    path: autonómica/baleares/06_atencion_diversidad_y_orientacion/R15_10_2026_medidas_apoyos_atencion_educativa_inclusiva_documentos_illes_balears.md
+  norm-bal-i27-2026:
+    id: norm-bal-i27-2026
+    codigo_sintetizado: Instrucción 27/2026
+    titulo: Instrucción 27/2026, de 1 de julio, de la directora general de Primera
+      Infancia, Atención a la Diversidad y Mejora Educativa para la organización y
+      el funcionamiento de los Equipos de Atención Temprana (EAP)
+    jurisdiccion: Baleares
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-07-01'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 06_atencion_diversidad_y_orientacion
+    subcategoria: atencion_temprana_orientacion
+    tags:
+    - atención temprana
+    - EAP
+    - orientación
+    - primera infancia
+    - Illes Balears
+    path: autonómica/baleares/06_atencion_diversidad_y_orientacion/R1_7_2026_instruccion_27_2026_organizacion_funcionamiento_equipos_atencion_temprana_illes_balears.md
   norm-bal-d121-2010:
     id: norm-bal-d121-2010
     codigo_sintetizado: D121/2010
@@ -4548,6 +5793,68 @@ normas:
     - protocol de salut
     - Illes Balears
     path: autonómica/baleares/07_convivencia_bienestar_y_protocolos/R24_5_2023_coordinacio_benestar_proteccio_alumnat_balears.md
+  norm-bal-o35-2026:
+    id: norm-bal-o35-2026
+    codigo_sintetizado: Orden 35/2026
+    titulo: Orden 35/2026, de 6 de octubre, del consejero de Educación y Universidades
+      de modificación de la Orden del consejero de Educación, Universidad e Investigación,
+      de 3 de agosto de 2020, por la que se dispone la puesta en funcionamiento del
+      CEP IBSTEAM, en el municipio de Palma
+    jurisdiccion: Baleares
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-10-08'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: formacion_permanente
+    tags:
+    - CEP IBSTEAM
+    - formación profesorado
+    - STEAM
+    - Illes Balears
+    path: autonómica/baleares/08_personal_docente/O35_2026_modificacion_orden_puesta_funcionamiento_cep_ibsteam_illes_balears.md
+  norm-bal-r29-10-2026-docentes:
+    id: norm-bal-r29-10-2026-docentes
+    codigo_sintetizado: R29_10_2026 Traslados Docentes
+    titulo: Resolución de la directora general de Personal Docente y Centros Concertados
+      por la cual se hace pública la convocatoria de concurso de traslados de ámbito
+      estatal para el personal funcionario de los cuerpos docentes incluidos en la
+      Ley Orgánica de Educación
+    jurisdiccion: Baleares
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-29'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: provision_traslados
+    tags:
+    - concurso de traslados
+    - cuerpos docentes
+    - Orden EFD/1041/2026
+    - Illes Balears
+    path: autonómica/baleares/08_personal_docente/R29_10_2026_concurso_traslados_estatal_cuerpos_docentes_illes_balears.md
+  norm-bal-r29-10-2026-inspectores:
+    id: norm-bal-r29-10-2026-inspectores
+    codigo_sintetizado: R29_10_2026 Traslados Inspección
+    titulo: Resolución de la directora general de Personal Docente y Centros Concertados
+      por la cual se hace pública la convocatoria de concurso de traslados de ámbito
+      estatal para la provisión de plazas vacantes en los cuerpos de inspectores al
+      servicio de la Administración educativa y de inspectores de educación
+    jurisdiccion: Baleares
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-29'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: provision_traslados
+    tags:
+    - concurso de traslados
+    - inspección educativa
+    - Illes Balears
+    path: autonómica/baleares/08_personal_docente/R29_10_2026_concurso_traslados_estatal_inspeccion_educativa_illes_balears.md
   norm-bal-r2-9-2026:
     id: norm-bal-r2-9-2026
     codigo_sintetizado: R02_09_2026 Regulacio fase de practiques cossos docents Illes
@@ -12006,6 +13313,27 @@ normas:
     - Formación Profesional
     - Cantabria
     path: autonómica/cantabria/02_gestion_y_administracion_centros/D90_2018_reglamento_organico_centros_integrados_formacion_profesional_cantabria.md
+  norm-ctb-r7-9-2026:
+    id: norm-ctb-r7-9-2026
+    codigo_sintetizado: R7_9_2026
+    titulo: Resolución de 7 de septiembre de 2026, que convoca el proceso de elección
+      de los miembros del Consejo Escolar en los centros docentes sostenidos con fondos
+      públicos que imparten enseñanzas no universitarias de la Comunidad Autónoma
+      de Cantabria para el curso 2026-2027
+    jurisdiccion: Cantabria
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-11'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: consejos_escolares
+    tags:
+    - consejo escolar
+    - elecciones
+    - participación
+    - Cantabria
+    path: autonómica/cantabria/02_gestion_y_administracion_centros/R7_9_2026_eleccion_miembros_consejo_escolar_curso_2026_2027_cantabria.md
   norm-ctb-d24-2010:
     id: norm-ctb-d24-2010
     codigo_sintetizado: D24/2010
@@ -12069,6 +13397,68 @@ normas:
     - LOMLOE
     - Educación Secundaria Obligatoria y Bachillerato
     path: autonómica/cantabria/03_ordenacion_curricular_y_ensenanzas/D73_2022_curriculo_educacion_secundaria_obligatoria_bachillerato.md
+  norm-ctb-o17-2026:
+    id: norm-ctb-o17-2026
+    codigo_sintetizado: Orden EDU/17/2026
+    titulo: Orden EDU/17/2026, de 27 de mayo de 2026, que modifica la Orden ECD/79/2012,
+      de 27 de junio, que regula la Formación Profesional del Sistema Educativo en
+      Régimen a Distancia en la Comunidad Autónoma de Cantabria
+    jurisdiccion: Cantabria
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-06-02'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: formacion_profesional
+    tags:
+    - formación profesional
+    - régimen a distancia
+    - modificación
+    - Cantabria
+    path: autonómica/cantabria/03_ordenacion_curricular_y_ensenanzas/O17_2026_modificacion_orden_ecd_79_2012_formacion_profesional_distancia_cantabria.md
+  norm-ctb-o19-2026:
+    id: norm-ctb-o19-2026
+    codigo_sintetizado: Orden EDU/19/2026
+    titulo: Orden EDU/19/2026, de 2 de junio de 2026, por la que se establece la ordenación
+      y se regulan determinados aspectos organizativos de los módulos profesionales
+      optativos de los ciclos formativos de grado medio y grado superior de formación
+      profesional en la Comunidad Autónoma de Cantabria y se modifica la Orden EDU/47/2024,
+      de 30 de septiembre
+    jurisdiccion: Cantabria
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-06-09'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: formacion_profesional
+    tags:
+    - formación profesional
+    - módulos optativos
+    - currículo FP
+    - Cantabria
+    path: autonómica/cantabria/03_ordenacion_curricular_y_ensenanzas/O19_2026_ordenacion_modulos_profesionales_optativos_fp_modifica_orden_edu_47_2024_cantabria.md
+  norm-ctb-o21-2026:
+    id: norm-ctb-o21-2026
+    codigo_sintetizado: Orden EDU/21/2026
+    titulo: Orden EDU/21/2026, de 12 de junio, por la que se modifica la Orden ECD
+      72/2014, de 5 de junio, que regula los programas de Formación Profesional Básica
+      que se desarrollen en la Comunidad Autónoma de Cantabria
+    jurisdiccion: Cantabria
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-06-19'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: formacion_profesional
+    tags:
+    - formación profesional básica
+    - grado básico
+    - programas formativos
+    - Cantabria
+    path: autonómica/cantabria/03_ordenacion_curricular_y_ensenanzas/O21_2026_modificacion_orden_ecd_72_2014_programas_fp_basica_cantabria.md
   norm-ctb-o30-2022:
     id: norm-ctb-o30-2022
     codigo_sintetizado: O30/2022
@@ -12168,6 +13558,67 @@ normas:
     - evaluación
     - Cantabria
     path: autonómica/cantabria/03_ordenacion_curricular_y_ensenanzas/O42_2022_instrucciones_implantacion_bachillerato_cantabria.md
+  norm-ctb-iof-fp-2026:
+    id: norm-ctb-iof-fp-2026
+    codigo_sintetizado: Instrucciones Inicio Curso FP 2026-2027
+    titulo: Instrucciones de inicio de curso 2026-2027 para centros educativos que
+      imparten Formación Profesional en Cantabria
+    jurisdiccion: Cantabria
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-08-26'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: formacion_profesional
+    tags:
+    - instrucciones inicio curso
+    - formación profesional
+    - curso 2026-2027
+    - Cantabria
+    path: autonómica/cantabria/03_ordenacion_curricular_y_ensenanzas/R26_8_2026_instrucciones_inicio_curso_2026_2027_formacion_profesional_cantabria.md
+  norm-ctb-r27-8-2026:
+    id: norm-ctb-r27-8-2026
+    codigo_sintetizado: R27_8_2026
+    titulo: Resolución de 27 de agosto de 2026, por la que se dictan instrucciones
+      para regular el pilotaje del Procedimiento de Evaluación y Acreditación de Competencias
+      Básicas adquiridas por experiencia laboral, por vías no formales de formación
+      y aprendizajes informales, en la Comunidad Autónoma de Cantabria
+    jurisdiccion: Cantabria
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-01'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: acreditacion_competencias
+    tags:
+    - competencias básicas
+    - acreditación competencias
+    - educación permanente
+    - Cantabria
+    path: autonómica/cantabria/03_ordenacion_curricular_y_ensenanzas/R27_8_2026_instrucciones_pilotaje_evaluacion_acreditacion_competencias_basicas_cantabria.md
+  norm-ctb-r4-8-2026:
+    id: norm-ctb-r4-8-2026
+    codigo_sintetizado: R4_8_2026
+    titulo: Resolución de 4 de agosto de 2026, por la que se publica el catálogo y
+      la concreción curricular de los módulos profesionales optativos autorizados
+      de los ciclos formativos de grado medio y grado superior de formación profesional
+      en la Comunidad Autónoma de Cantabria
+    jurisdiccion: Cantabria
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-08-11'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: formacion_profesional
+    tags:
+    - formación profesional
+    - módulos optativos
+    - catálogo
+    - Cantabria
+    path: autonómica/cantabria/03_ordenacion_curricular_y_ensenanzas/R4_8_2026_catalogo_concrecion_curricular_modulos_optativos_fp_cantabria.md
   norm-ctb-o10-2026:
     id: norm-ctb-o10-2026
     codigo_sintetizado: O EDU/10/2026 Calendario Escolar Cantabria 2026-2027
@@ -12231,6 +13682,48 @@ normas:
     - jornada lectiva
     - Cantabria
     path: autonómica/cantabria/04_organizacion_escolar_y_funcionamiento/R20_3_2025_calendario_escolar_instrucciones_organizacion_cantabria.md
+  norm-ctb-iof-ceip-2026:
+    id: norm-ctb-iof-ceip-2026
+    codigo_sintetizado: Instrucciones Inicio Curso CEIP 2026-2027
+    titulo: Instrucciones de inicio de curso 2026-2027 para Centros Educativos Públicos
+      de Educación Infantil y Primaria de Cantabria
+    jurisdiccion: Cantabria
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-08-28'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: instrucciones_inicio_curso
+    tags:
+    - instrucciones inicio curso
+    - CEIP
+    - infantil
+    - primaria
+    - curso 2026-2027
+    - Cantabria
+    path: autonómica/cantabria/04_organizacion_escolar_y_funcionamiento/R28_8_2026_instrucciones_inicio_curso_2026_2027_ceip_cantabria.md
+  norm-ctb-iof-ies-2026:
+    id: norm-ctb-iof-ies-2026
+    codigo_sintetizado: Instrucciones Inicio Curso IES 2026-2027
+    titulo: Instrucciones de inicio de curso 2026-2027 para Institutos de Educación
+      Secundaria de Cantabria
+    jurisdiccion: Cantabria
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-08-28'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: instrucciones_inicio_curso
+    tags:
+    - instrucciones inicio curso
+    - IES
+    - secundaria
+    - bachillerato
+    - curso 2026-2027
+    - Cantabria
+    path: autonómica/cantabria/04_organizacion_escolar_y_funcionamiento/R28_8_2026_instrucciones_inicio_curso_2026_2027_ies_cantabria.md
   norm-ctb-r29-11-2021:
     id: norm-ctb-r29-11-2021
     codigo_sintetizado: R29_11_2021 Plan de Actuacion del Servicio de Inspeccion de
@@ -12242,7 +13735,7 @@ normas:
     ambito: Autonómico
     tipo_disposicion: Resolución
     fecha_publicacion: '2021-12-07'
-    estado: Vigente
+    estado: Derogada
     redaccion: original
     categoria_canonica: 04_organizacion_escolar_y_funcionamiento
     subcategoria: inspeccion_educativa
@@ -12253,6 +13746,26 @@ normas:
     - evaluacion educativa
     - Cantabria
     path: autonómica/cantabria/04_organizacion_escolar_y_funcionamiento/R29_11_2021_plan_actuacion_servicio_inspeccion_educacion_cantabria.md
+  norm-ctb-r3-11-2026:
+    id: norm-ctb-r3-11-2026
+    codigo_sintetizado: R3_11_2026 Plan Inspección 2026-2027
+    titulo: Resolución de 3 de noviembre de 2026, por la que se aprueba el Plan Anual
+      de Actuación del Servicio de Inspección de Educación de Cantabria para el curso
+      2026-2027
+    jurisdiccion: Cantabria
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-10'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: inspeccion_educativa
+    tags:
+    - inspección educativa
+    - plan anual de actuación
+    - curso 2026-2027
+    - Cantabria
+    path: autonómica/cantabria/04_organizacion_escolar_y_funcionamiento/R3_11_2026_plan_anual_actuacion_servicio_inspeccion_educacion_curso_2026_2027_cantabria.md
   norm-ctb-d16-2009:
     id: norm-ctb-d16-2009
     codigo_sintetizado: D16/2009
@@ -12373,6 +13886,26 @@ normas:
     - comunidad educativa
     - Cantabria
     path: autonómica/cantabria/07_convivencia_bienestar_y_protocolos/D53_2009_convivencia_escolar_derechos_deberes.md
+  norm-ctb-o20-2026:
+    id: norm-ctb-o20-2026
+    codigo_sintetizado: Orden EDU/20/2026
+    titulo: Orden EDU/20/2026, de 10 de junio, por la que se regula el Plan Cantabria.es
+      Salud en centros educativos no universitarios sostenidos con fondos públicos
+      de la Comunidad Autónoma de Cantabria
+    jurisdiccion: Cantabria
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-06-16'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: salud_bienestar_escolar
+    tags:
+    - salud escolar
+    - bienestar
+    - escuelas promotoras de salud
+    - Cantabria
+    path: autonómica/cantabria/07_convivencia_bienestar_y_protocolos/O20_2026_plan_cantabria_salud_centros_educativos_cantabria.md
   norm-ctb-r1-9-2025:
     id: norm-ctb-r1-9-2025
     codigo_sintetizado: R01_09_2025 Coordinacion de bienestar y proteccion del alumnado
@@ -12397,6 +13930,138 @@ normas:
     - protocolos acoso
     - Cantabria
     path: autonómica/cantabria/07_convivencia_bienestar_y_protocolos/R1_9_2025_instrucciones_coordinacion_bienestar_proteccion_alumnado_cantabria.md
+  norm-ctb-r8-9-2026:
+    id: norm-ctb-r8-9-2026
+    codigo_sintetizado: R8_9_2026
+    titulo: Resolución de 8 de septiembre de 2026, por la que se aprueba el Plan de
+      Actuación de la Unidad Técnica de Mediación Laboral en Centros Docentes para
+      el curso 2026-2027
+    jurisdiccion: Cantabria
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-16'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: mediacion_bienestar_docente
+    tags:
+    - mediación laboral
+    - convivencia
+    - conflictos centros docentes
+    - Cantabria
+    path: autonómica/cantabria/07_convivencia_bienestar_y_protocolos/R8_9_2026_plan_actuacion_unidad_tecnica_mediacion_laboral_centros_docentes_cantabria.md
+  norm-ctb-o42-2026:
+    id: norm-ctb-o42-2026
+    codigo_sintetizado: Orden EDU/42/2026
+    titulo: Orden EDU/42/2026, de 20 de agosto, que establece las bases y convoca
+      concurso de méritos para la provisión de tres plazas de inspector o inspectora
+      accidental de educación, en régimen de comisión de servicios, en la Comunidad
+      Autónoma de Cantabria
+    jurisdiccion: Cantabria
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-09-01'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: inspeccion_educativa
+    tags:
+    - inspección educativa
+    - inspectores accidentales
+    - comisión de servicios
+    - Cantabria
+    path: autonómica/cantabria/08_personal_docente/O42_2026_concurso_meritos_inspectores_accidentales_educacion_cantabria.md
+  norm-ctb-o50-2026:
+    id: norm-ctb-o50-2026
+    codigo_sintetizado: Orden EDU/50/2026
+    titulo: Orden EDU/50/2026, de 23 de octubre, por la que se convoca concurso de
+      traslados para personal funcionario docente de los Cuerpos de Catedráticos y
+      Profesores de Enseñanza Secundaria, de Profesores Técnicos de Formación Profesional,
+      de Profesores Especialistas en sectores singulares de Formación Profesional,
+      de Catedráticos y Profesores de Escuelas Oficiales de Idiomas, de Profesores
+      de Música y Artes Escénicas, de Profesores de Artes Plásticas y Diseño, de Maestros
+      de Taller de Artes Plásticas y Diseño y de Maestros
+    jurisdiccion: Cantabria
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-10-29'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: provision_traslados
+    tags:
+    - concurso de traslados
+    - cuerpos docentes
+    - Orden EFD/1041/2026
+    - Cantabria
+    path: autonómica/cantabria/08_personal_docente/O50_2026_concurso_traslados_personal_funcionario_cuerpos_docentes_cantabria.md
+  norm-ctb-o51-2026:
+    id: norm-ctb-o51-2026
+    codigo_sintetizado: Orden EDU/51/2026
+    titulo: Orden EDU/51/2026, de 23 de octubre, por la que se aprueba la convocatoria
+      del concurso de traslados de ámbito estatal para provisión de plazas vacantes
+      en la Inspección de Educación
+    jurisdiccion: Cantabria
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-10-29'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: provision_traslados
+    tags:
+    - concurso de traslados
+    - inspección educativa
+    - Cantabria
+    path: autonómica/cantabria/08_personal_docente/O51_2026_concurso_traslados_estatal_inspeccion_educacion_cantabria.md
+  norm-ctb-r11-11-2026:
+    id: norm-ctb-r11-11-2026
+    codigo_sintetizado: R11_11_2026 Programa VISITA
+    titulo: Resolución de 11 de noviembre de 2026, de la Dirección General de Calidad
+      y Equidad Educativa y Ordenación Académica, por la que se convoca a los centros
+      educativos no universitarios de la Comunidad Autónoma de Cantabria sostenidos
+      con fondos públicos a participar en el Programa VISITA (Visitas Intercentros
+      en Sesiones de Intercambio, Transferencia y Asesoramiento) durante el curso
+      escolar 2026-2027
+    jurisdiccion: Cantabria
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-18'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: formacion_innovacion
+    tags:
+    - programa VISITA
+    - innovación educativa
+    - formación docente
+    - intercambio intercentros
+    - Cantabria
+    path: autonómica/cantabria/08_personal_docente/R11_11_2026_convocatoria_programa_visita_intercambio_intercentros_cantabria.md
+  norm-ctb-r11-8-2026:
+    id: norm-ctb-r11-8-2026
+    codigo_sintetizado: R11_8_2026
+    titulo: Resolución de 11 de agosto de 2026, que regula el procedimiento para la
+      acreditación de los centros públicos y privados concertados que imparten Educación
+      Infantil, Educación Primaria o Formación Básica Inicial para Personas Adultas,
+      como centros de formación en prácticas para el desarrollo del Prácticum de los
+      títulos de Grado en Educación Infantil y de Grado en Educación Primaria, así
+      como la acreditación del profesorado de dichos centros como maestros tutores
+      y maestras tutoras de prácticas, en la Comunidad Autónoma de Cantabria
+    jurisdiccion: Cantabria
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-08-28'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: practicas_formacion_inicial
+    tags:
+    - prácticum
+    - tutores prácticas
+    - centros formación
+    - Cantabria
+    path: autonómica/cantabria/08_personal_docente/R11_8_2026_acreditacion_centros_tutores_practicum_grado_infantil_primaria_cantabria.md
   norm-ctb-r17-9-2026:
     id: norm-ctb-r17-9-2026
     codigo_sintetizado: R17_09_2026 Regulacion fase de practicas cuerpos docentes
@@ -12421,6 +14086,47 @@ normas:
     - evaluacion
     - Cantabria
     path: autonómica/cantabria/08_personal_docente/R17_9_2026_regulacion_fase_practicas_cuerpos_docentes_cantabria.md
+  norm-ctb-r22-10-2026:
+    id: norm-ctb-r22-10-2026
+    codigo_sintetizado: R22_10_2026
+    titulo: Resolución de 22 de octubre de 2026, por la que se reconocen nuevas titulaciones
+      para el desempeño de puestos docentes en régimen de interinidad
+    jurisdiccion: Cantabria
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-28'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: interinidad_bolsas
+    tags:
+    - interinidad
+    - titulaciones docentes
+    - especialidades
+    - Cantabria
+    path: autonómica/cantabria/08_personal_docente/R22_10_2026_reconocimiento_nuevas_titulaciones_puestos_docentes_interinidad_cantabria.md
+  norm-ctb-r5-10-2026:
+    id: norm-ctb-r5-10-2026
+    codigo_sintetizado: R5_10_2026
+    titulo: Resolución de 5 de octubre de 2026, por la que se establece la convocatoria
+      para la realización de estancias formativas en empresas, instituciones, centros
+      de Formación Profesional y centros de excelencia para el profesorado que imparte
+      Formación Profesional del sistema educativo en centros educativos sostenidos
+      con fondos públicos de la Comunidad Autónoma de Cantabria durante el curso 2026-2027
+    jurisdiccion: Cantabria
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-09'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: formacion_permanente
+    tags:
+    - estancias formativas
+    - formación profesional
+    - profesorado FP
+    - Cantabria
+    path: autonómica/cantabria/08_personal_docente/R5_10_2026_estancias_formativas_empresas_profesorado_fp_cantabria.md
   norm-clm-d108-2023:
     id: norm-clm-d108-2023
     codigo_sintetizado: D108_2023 Estructura Organica Consejeria Educacion Cultura
@@ -23838,6 +25544,29 @@ normas:
     - oposiciones-y-acceso
     - profesorado
     path: estatal/08_personal_docente/O1_2_1996_aprueban_temarios_han_regir_procedimientos_ingreso.md
+  norm-es-o30-9-2026:
+    id: norm-es-o30-9-2026
+    codigo_sintetizado: Orden EFD/1041/2026
+    titulo: Orden EFD/1041/2026, de 30 de septiembre, por la que se establecen las
+      normas procedimentales aplicables a los concursos de traslados de ámbito estatal,
+      que deben convocarse durante el curso 2026/2027, para personal funcionario de
+      los cuerpos docentes contemplados en la Ley Orgánica 2/2006, de 3 de mayo, de
+      Educación, modificada por la Ley Orgánica 3/2020, de 29 de diciembre
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-10-06'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: provision_traslados
+    tags:
+    - concurso de traslados
+    - cuerpos docentes
+    - baremo
+    - estatal
+    - curso 2026-2027
+    path: estatal/08_personal_docente/O30_9_2026_orden_efd_1041_2026_normas_concursos_traslados_estatal_docentes.md
   norm-es-1999-8849:
     id: norm-es-1999-8849
     codigo_sintetizado: BOE-A-1999-8849
@@ -25954,12 +27683,38 @@ relaciones_grafo:
 - origen: norm-and-r6-10-2026-modifica-manual-jornada
   tipo: modifica
   destino: norm-and-r30-9-2024-manual-jornada-horarios
+- origen: norm-ara-d141-2026
+  tipo: deroga
+  destino: norm-ara-d45-2024
+- origen: norm-ara-d45-2024
+  tipo: derogada_por
+  destino: norm-ara-d141-2026
+- origen: norm-ara-oecd739-2025
+  tipo: modifica
+  destino: norm-ara-oecd1173-2022
 - origen: norm-ara-r29-4-2025
   tipo: fundamentado_en
   destino: norm-ara-d45-2024
 - origen: norm-ara-r30-10-2025
   tipo: fundamentado_en
   destino: norm-ara-d45-2024
+- origen: norm-ara-d164-2022
+  tipo: modifica
+  destino: norm-ara-d188-2017
+- origen: norm-ara-d164-2022
+  tipo: modificada_por
+  destino: norm-ara-r23-10-2026-tsja308
+  descripcion: Sentencia TSJA 308/2026 declara nulos arts. 14.3 (último inciso), 20.2,
+    21.1 ter, 22, 24, 25, 26.1 y 26 bis del Decreto 188/2017 modificados por este
+    decreto
+- origen: norm-ara-d188-2017
+  tipo: deroga
+  destino: norm-ara-d73-2011
+- origen: norm-ara-d188-2017
+  tipo: modificada_por
+  destino: norm-ara-r23-10-2026-tsja308
+  descripcion: Sentencia TSJA 308/2026 declara nulos arts. 14.3 (último inciso), 20.2,
+    21.1 ter, 22, 24, 25, 26.1 y 26 bis por contrarios al art. 71.2 LOE
 - origen: norm-ara-o-1005-2018
   tipo: desarrolla
   destino: norm-ara-d188-2017
@@ -25967,18 +27722,46 @@ relaciones_grafo:
     el que se regula la respuesta educativa inclusiva y la convivencia en las comunidades
     educativas de la Comunidad Autónoma de Aragón
   descripcion: Concreción de las medidas generales y específicas de intervención inclusiva
+- origen: norm-ara-oecd913-2023
+  tipo: modifica
+  destino: norm-ara-oecd1004-2018
+- origen: norm-ara-r23-10-2026-tsja308
+  tipo: modifica
+  destino: norm-ara-d188-2017
+- origen: norm-ara-r23-10-2026-tsja308
+  tipo: modifica
+  destino: norm-ara-d164-2022
+- origen: norm-ara-d73-2011
+  tipo: derogada_por
+  destino: norm-ara-d188-2017
 - origen: norm-ara-oecd1003-2018
   tipo: fundamentado_en
   destino: norm-ara-d188-2017
 - origen: norm-ara-oecd1003-2018
   tipo: desarrolla
   destino: norm-ara-d188-2017
+- origen: norm-ara-oecd1003-2018
+  tipo: modificada_por
+  destino: norm-ara-oecd584-2026
+  descripcion: Orden ECD/584/2026, de 13 de abril de 2026 (BOA núm. 78)
+- origen: norm-ara-oecd584-2026
+  tipo: modifica
+  destino: norm-ara-oecd1003-2018
+- origen: norm-ara-oecd804-2021
+  tipo: modifica
+  destino: norm-ara-oecd1003-2018
 - origen: norm-ara-r1-9-2025
   tipo: desarrolla
   destino: norm-es-lo-8-2021
 - origen: norm-ara-r1-9-2025
   tipo: fundamentado_en
   destino: norm-ara-d73-2011
+- origen: norm-ara-d105-2013
+  tipo: derogada_por
+  destino: norm-ara-d166-2018
+- origen: norm-ara-d166-2018
+  tipo: deroga
+  destino: norm-ara-d105-2013
 - origen: norm-ara-r7-8-2026
   tipo: fundamentado_en
   destino: norm-es-rd-276-2007
@@ -25988,21 +27771,65 @@ relaciones_grafo:
 - origen: norm-ast-r7-1-2026
   tipo: fundamentado_en
   destino: norm-ast-d50-2025
+- origen: norm-ast-d32-2018
+  tipo: modifica
+  destino: norm-ast-d147-2014
 - origen: norm-ast-r1-9-2025
   tipo: desarrolla
   destino: norm-es-lo-8-2021
 - origen: norm-ast-r1-9-2025
   tipo: fundamentado_en
   destino: norm-ast-d7-2019
+- origen: norm-ast-d52-2026
+  tipo: modifica
+  destino: norm-ast-d5-2011
+- origen: norm-ast-d5-2011
+  tipo: desarrolla
+  destino: norm-ast-l6-2009
 - origen: norm-ast-r4-9-2026
   tipo: fundamentado_en
   destino: norm-es-rd-276-2007
+- origen: norm-bal-d30-2022
+  tipo: derogada_por
+  destino: norm-bal-d40-2025
+- origen: norm-bal-d31-2022
+  tipo: derogada_por
+  destino: norm-bal-d41-2025
+- origen: norm-bal-d32-2022
+  tipo: derogada_por
+  destino: norm-bal-d42-2025
+- origen: norm-bal-d33-2022
+  tipo: derogada_por
+  destino: norm-bal-d43-2025
+- origen: norm-bal-d40-2025
+  tipo: deroga
+  destino: norm-bal-d30-2022
+- origen: norm-bal-d41-2025
+  tipo: deroga
+  destino: norm-bal-d31-2022
+- origen: norm-bal-d42-2025
+  tipo: deroga
+  destino: norm-bal-d32-2022
+- origen: norm-bal-d42-2025
+  tipo: modifica
+  destino: norm-bal-d4-2023
+- origen: norm-bal-d43-2025
+  tipo: deroga
+  destino: norm-bal-d33-2022
 - origen: norm-bal-r15-12-2023
   tipo: fundamentado_en
   destino: norm-bal-l1-2022
+- origen: norm-bal-r27-3-2026
+  tipo: deroga
+  destino: norm-bal-r28-4-2025
 - origen: norm-bal-r28-4-2025
   tipo: fundamentado_en
   destino: norm-bal-l1-2022
+- origen: norm-bal-r28-4-2025
+  tipo: derogada_por
+  destino: norm-bal-r27-3-2026
+  descripcion: Resolución de 27 de marzo de 2026 (BOIB núm. 41, calendario escolar
+    curso 2026-2027)
 - origen: norm-bal-d17-2026
   tipo: modifica
   destino: norm-bal-d30-2023
@@ -44310,12 +46137,18 @@ relaciones_grafo:
 - origen: norm-can-res-2007-01-30
   tipo: fundamentado_en
   destino: norm-can-d-84-2024
+- origen: norm-ctb-d103-2021
+  tipo: modifica
+  destino: norm-ctb-d75-2010
 - origen: norm-ctb-o-40-2022
   tipo: fundamentado_en
   destino: norm-ctb-d73-2022
 - origen: norm-ctb-o-40-2022
   tipo: desarrolla
   destino: norm-ctb-d73-2022
+- origen: norm-ctb-r4-8-2026
+  tipo: desarrolla
+  destino: norm-ctb-o19-2026
 - origen: norm-ctb-o10-2026
   tipo: actualiza
   destino: norm-ctb-r20-3-2025
@@ -44324,9 +46157,29 @@ relaciones_grafo:
 - origen: norm-ctb-r20-3-2025
   tipo: fundamentado_en
   destino: norm-ctb-d24-2010
+- origen: norm-ctb-r20-3-2025
+  tipo: derogada_por
+  destino: norm-ctb-o10-2026
 - origen: norm-ctb-r29-11-2021
   tipo: fundamentado_en
   destino: norm-ctb-d24-2010
+- origen: norm-ctb-r29-11-2021
+  tipo: derogada_por
+  destino: norm-ctb-r3-11-2026
+  descripcion: Resolución de 3 de noviembre de 2026 (BOC núm. 216, Plan Anual de Actuación
+    2026-2027)
+- origen: norm-ctb-r3-11-2026
+  tipo: deroga
+  destino: norm-ctb-r29-11-2021
+- origen: norm-ctb-d78-2019
+  tipo: deroga
+  destino: norm-ctb-d98-2005
+- origen: norm-ctb-d98-2005
+  tipo: derogada_por
+  destino: norm-ctb-d78-2019
+- origen: norm-ctb-d30-2017
+  tipo: modifica
+  destino: norm-ctb-d53-2009
 - origen: norm-ctb-r1-9-2025
   tipo: desarrolla
   destino: norm-es-lo-8-2021

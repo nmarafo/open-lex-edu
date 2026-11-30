@@ -26,11 +26,10 @@ tags:
 - Aragón
 relaciones:
   derogada_por:
-  - norm-ara-d166-2018
+  - norma_id: norm-ara-d166-2018
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 ---
-
 # Decreto 105/2013, de 11 de junio, del Gobierno de Aragón, por el que se regula el sistema aragonés de formación permanente del profesorado, su régimen jurídico y la estructura de su red
 
 ## Preámbulo
@@ -1053,5 +1052,9 @@ Disposición final segunda Entrada en vigor El presente Decreto entrará en vigo
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
+### Relaciones Directas
+- **Derogada por**: [**D166/2018**](./D166_2018_formacion_profesorado_ensenanzas_no_universitarias_aragon.md)
+
 ### Fundamentos de Derecho
 - [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+

@@ -25,12 +25,23 @@ tags:
 - Illes Balears
 relaciones:
   deroga:
-  - norm-bal-d31-2022
+  - norma_id: norm-bal-d31-2022
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-rd-157-2022
+- norma_id: norm-es-2007-6115
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-lo-1-2004
+- norma_id: norm-es-lo-3-2018
+- norma_id: norm-es-rd-476-2013
+- norma_id: norm-bal-d30-2022
+- norma_id: norm-bal-d31-2022
+- norma_id: norm-bal-d32-2022
+- norma_id: norm-bal-d33-2022
+- norma_id: norm-bal-d39-2011
+- norma_id: norm-bal-d4-2023
+- norma_id: norm-bal-l1-2022
 ---
-
 # Decreto 41/2025, de 1 de agosto, por el que se establecen la ordenación y el currículo de la Educación Primaria en las Illes Balears
 
 ## Preámbulo
@@ -234,7 +245,7 @@ El derecho fundamental a la educación, recogido en el
 
 , exige a los poderes públicos, entre otros aspectos, garantizar este derecho mediante la programación general de la enseñanza, con la participación efectiva de todos los sectores afectados. La preocupación por ofrecer una educación que, a lo largo de toda la vida, atienda a todos los ámbitos del desarrollo personal, emocional, social y profesional y dé respuesta a las múltiples y diversas demandas sociales, culturales y personales de los diferentes colectivos implicados en la educación exige que la organización curricular, en consonancia con la normativa básica y con las competencias otorgadas a la Comunidad Autónoma de las Illes Balears en materia educativa, se adapte a las nuevas demandas y contextos.
 La
-Ley Orgánica 2/2006, de 3 de mayo, de educación (LOE)
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación (LOE)
 , modificada por la
 Ley Orgánica 3/2020, de 29 de diciembre (LOMLOE)
 , define el currículo como el conjunto de objetivos, competencias, contenidos, métodos pedagógicos y criterios de evaluación propios de cada enseñanza. Su configuración se orienta a garantizar el desarrollo educativo de los alumnos, favorecer la formación integral, potenciar el pleno desarrollo de su personalidad y ofrecerles las herramientas necesarias para ejercer plenamente los derechos humanos y la ciudadanía activa y democrática. En ningún caso, el currículo puede acontecer una barrera que conduzca al abandono escolar o limite el derecho a la educación.
@@ -256,7 +267,7 @@ El marco normativo habilitante en educación se fundamenta en instrumentos inter
 Tratado de Lisboa
 establece la cooperación educativa dentro de la UE, mientras que la Resolución del Consejo de 2008 impulsa la orientación a lo largo de la vida. La Agenda 2030 y la Declaración de Incheon de la UNESCO refuerzan el compromiso global con el ODS 4. Finalmente, la Recomendación del Consejo de 2018 destaca los valores comunes, la cohesión social y la dimensión europea de la educación, configurando un marco compartido para sistemas educativos más justos y sostenibles.
 El
-Real Decreto 157/2022, de 1 de marzo
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 , por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria dispone que las Administraciones educativas son las responsables de establecer y revisar el currículo correspondiente para su ámbito territorial. Dicha norma determina los aspectos básicos del currículo, así como otros aspectos de su ordenación, tales como la evaluación y la promoción, la atención a las diferencias individuales, la autonomía de los centros y los documentos e informes de evaluación.
 El mencionado Real Decreto expone, en su artículo 6, los principios pedagógicos en los cuales se inspira e indica que, sin perjuicio de su tratamiento específico en algunas de las áreas de la etapa, la comprensión lectora, la expresión oral y escrita, la comunicación audiovisual, la competencia digital, el fomento de la creatividad, del espíritu científico y del emprendimiento se trabajarán en todas las áreas. Además, desde todas las áreas se promoverá la igualdad entre hombres y mujeres, la educación para la paz, la educación para el consumo responsable y el desarrollo sostenible y la educación para la salud, incluida la afectivosexual; y se prestará especial atención a la orientación educativa, la acción tutorial y la educación emocional y en valores.
 Esta etapa educativa comprende seis cursos académicos, organizados en tres ciclos de dos años cada uno y su finalidad es facilitar a los alumnos los aprendizajes de la expresión y comprensión oral, la lectura, la escritura, el cálculo, las habilidades lógicas y matemáticas, la adquisición de nociones básicas de la cultura y la convivencia, así como los hábitos de estudio y trabajo, el sentido artístico, la creatividad y la afectividad para garantizar una formación integral que contribuya al pleno desarrollo de la personalidad de los alumnos y con el objeto de prepararlos para cursar con aprovechamiento la Educación Primaria.
@@ -274,27 +285,27 @@ Real Decreto 1876/1997, de 12 de diciembre
 
 , el Gobierno de las Islas Baleares puede dictar, en el ámbito de sus competencias y en el marco de la regulación y los límites fijados por el Gobierno del Estado, las disposiciones que considere necesarias para complementar el currículo de la Educación Primaria.
 La
-Ley 1/2022, de 8 de marzo
+[Ley 1/2022](../01_marco_normativo_general_y_organico/L1_2022_educacion_illes_balears.md), de 8 de marzo
 , de educación de las Illes Balears, tiene como objetivo principal la mejora de la calidad de la educación en las Illes Balears y establece un marco para garantizar el proceso de mejora continua del sistema educativo de las Illes Balears. En este sentido, tiene en cuenta las nuevas demandas sociales en relación con la educación para ser capaces de reafirmar la confianza en el sistema educativo y promover un nuevo impulso a las vías del éxito educativo. Por otro lado, la mejora de la calidad requiere el diálogo permanente con la comunidad educativa y todos los agentes implicados, desde un compromiso colectivo para la investigación de las respuestas más adecuadas a las necesidades que el sistema plantea.
 En virtud de la normativa mencionada se dictó el
-Decreto 31/2022, de 1 de agosto
+[Decreto 31/2022](./D31_2022_curriculo_educacion_primaria.md), de 1 de agosto
 , por el que se establece el currículo de la Educación Primaria en las Illes Balears.
 La regulación actual de la evaluación de la etapa se establece en la
 LOMLOE
 , en el
-Real Decreto 157/2022, de 1 de marzo
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 , en el
-Decreto 31/2022, de 1 de agosto
+[Decreto 31/2022](./D31_2022_curriculo_educacion_primaria.md), de 1 de agosto
 , modificado por el
 Decreto 18/2025, de 9 de mayo
 , de modificación del
-Decreto 30/2022, de 1 de agosto
+[Decreto 30/2022](./D30_2022_curriculo_evaluacion_educacion_infantil.md), de 1 de agosto
 , por el que se establece el currículo y la evaluación de la Educación Infantil en las Illes Balears, del
-Decreto 31/2022, de 1 de agosto
+[Decreto 31/2022](./D31_2022_curriculo_educacion_primaria.md), de 1 de agosto
 , por el que se establece el currículo de la Educación Primaria en las Illes Balears, del
-Decreto 32/2022, de 1 de agosto
+[Decreto 32/2022](./D32_2022_curriculo_educacion_secundaria_obligatoria.md), de 1 de agosto
 , por el que se establece el currículo de la Educación Secundaria Obligatoria en las Illes Balears y del
-Decreto 33/2022, de 1 de agosto
+[Decreto 33/2022](./D33_2022_curriculo_bachillerato.md), de 1 de agosto
 , por el que se establece el currículo de bachillerato en las Illes Balears. La regulación específica de la evaluación y promoción de esta etapa, de acuerdo con lo establecido en este Decreto, se debe desplegar mediante una orden específica del consejero de Educación y Universidades.
 La
 Ley 3/1986, de 29 de abril
@@ -307,7 +318,7 @@ Ley 3/1986, de 29 de abril
 ### artículo 135 de la Ley 1/2022
 
 .
-La Ley 1/2022, de 8 de marzo, establece en el apartado b) del punto 1 del artículo 12 que la Educación Primaria tiene como finalidad proporcionar a todos los alumnos una formación integral que contribuya al pleno desarrollo de su personalidad y que les permita adquirir y desarrollar las habilidades y las competencias relativas a la expresión y la comprensión orales, la expresión escrita y la comprensión lectora en las lenguas oficiales y en una lengua extranjera en el nivel que corresponda.
+La [Ley 1/2022](../01_marco_normativo_general_y_organico/L1_2022_educacion_illes_balears.md), de 8 de marzo, establece en el apartado b) del punto 1 del artículo 12 que la Educación Primaria tiene como finalidad proporcionar a todos los alumnos una formación integral que contribuya al pleno desarrollo de su personalidad y que les permita adquirir y desarrollar las habilidades y las competencias relativas a la expresión y la comprensión orales, la expresión escrita y la comprensión lectora en las lenguas oficiales y en una lengua extranjera en el nivel que corresponda.
 Este Decreto establece la organización de la etapa en áreas, así como los objetivos, los fines y los principios generales y pedagógicos. La concreción en términos competenciales de dichos objetivos, fines y principios se recogen en el Perfil de salida de los alumnos al término de la enseñanza básica, que identifica las competencias clave que deberán haberse adquirido y desarrollado al finalizar la enseñanza obligatoria, así como los descriptores operativos que orientan sobre el nivel de ejercicio esperado al completar la Educación Primaria. Por otro lado, para cada una de las áreas, se definen las competencias específicas previstas para cada área de la etapa, así como los criterios de evaluación y los saberes básicos para cada ciclo. En el uso de su autonomía, corresponderá a los centros educativos desarrollar y completar, si procede, el currículo establecido en este Decreto.
 Igualmente, este Decreto recoge otras disposiciones referidas a aspectos esenciales de la ordenación de la etapa, como la tutoría, la orientación, la atención a las diferencias individuales, la evaluación o los criterios para la promoción de ciclo y de etapa. Además, y para facilitar al personal docente la propia práctica, se establece la definición de situación de aprendizaje y se enuncian orientaciones para su diseño.
 En relación con las evaluaciones diagnósticas, en cuarto curso, los centros educativos evaluarán las competencias adquiridas por sus alumnos. Esta evaluación tendrá carácter informativo, formativo y orientador para los centros, para los alumnos, para sus padres y tutores legales y para el conjunto de la comunidad educativa.
@@ -316,7 +327,7 @@ Son muchos los cambios que se han producido en los últimos años en los comport
 Ante este contexto, el sistema educativo no puede permanecer ajeno a estos continuos cambios que deben tener un reflejo claro en los procesos de aprendizaje de las personas a lo largo de la vida. Ello requiere la adopción de varios enfoques pedagógicos que permitan adaptar la formación a las necesidades presentes y futuras, respondiendo así a la demanda social de un sistema educativo moderno, flexible, abierto, multilingüe y cosmopolita, capaz de potenciar al máximo las habilidades y el talento de los alumnos.
 Vivimos en una sociedad globalizada, diversa y en constante transformación, que exige garantizar una convivencia cívica, inclusiva e igualitaria, y afrontar desafíos como el cambio climático y la digitalización acelerada. En este marco, el sistema educativo debe evolucionar para dar respuesta a las necesidades de una ciudadanía activa, crítica y comprometida con los valores universales. Esto requiere tener presentes, entre otros, los derechos de los niños como principio rector; promover la igualdad de género, el aprendizaje de la igualdad efectiva de mujeres y hombres, la prevención de la violencia de género y el respeto hacia la diversidad afectivosexual a través de la coeducación; la inclusión educativa para que todos los alumnos tengan garantías de éxito en la educación por medio de una dinámica de mejora continua de los centros docentes y una mayor personalización del aprendizaje; la importancia de atender el desarrollo sostenible que incluye la educación ambiental y para la transición ecológica, además de la educación para la paz y los derechos humanos, la comprensión internacional y la educación intercultural; y también el cambio digital que se está produciendo en nuestras sociedades y que forzosamente afecta la actividad educativa.
 Así mismo, se deben adoptar las medidas necesarias para garantizar que se cumple lo establecido en la
-Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres
+[Ley Orgánica 3/2007](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md), de 22 de marzo, para la igualdad efectiva de mujeres y hombres
 , la
 Ley 11/2016, de 28 de julio
 , de igualdad de mujeres y hombres, y la
@@ -333,32 +344,32 @@ En síntesis, este Decreto integra todos estos enfoques para impulsar una educac
 IV
 La revisión del currículo actual es necesaria por varios motivos. Uno de los principales retos rae en la confusión generada por el uso simultáneo de los términos «contenidos» y «saberes básicos» dentro del marco normativo educativo. Mientras que el artículo 6 de la LOE define el currículo como «el conjunto de objetivos, competencias, contenidos, métodos pedagógicos y criterios de evaluación de cada una de las enseñanzas», los reales decretos de enseñanzas mínimas también introducen el concepto de saberes básicos, definidos como los conocimientos, destrezas y actitudes que constituyen los contenidos propios de un área, materia o ámbito, y que son necesarios para la adquisición de las competencias específicas.
 Así, la nueva terminología ha generado cierta confusión dentro de la comunidad educativa, puesto que no quedan claramente establecidos los límites entre ambos conceptos, ni las situaciones en las que hay que referirse a cada uno. Esta carencia de claridad dificulta la tarea de los docentes y de los equipos pedagógicos a la hora de planificar y desarrollar el currículo de manera coherente. Por este motivo, se considera necesario unificar y delimitar el alcance conceptual de los términos «contenidos» y «saberes básicos», con el objetivo de facilitar la programación docente y mejorar la comprensión y aplicación del currículo en los diferentes contextos educativos.
-Seguidamente, el Decreto 31/2022, que concretaba el
-Real Decreto 157/2022
+Seguidamente, el [Decreto 31/2022](./D31_2022_curriculo_educacion_primaria.md), que concretaba el
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
 , limitaba la autonomía pedagógica de los docentes y centros. Ello se debe al hecho que preveía las situaciones de aprendizaje como la única forma de organización curricular, sin tener en cuenta las necesarias adaptaciones al contexto y a la realidad de cada centro, ni a la diversidad propia de cada área, hecho que dificultaba la tarea docente.
 Dentro de este contexto, es importante señalar que una estructuración adecuada del currículo puede tener efectos positivos en el aprendizaje de los alumnos. Dicha estructuración permite homogeneizar criterios dentro de la comunidad educativa, facilita la movilidad de los alumnos y los maestros, y orienta el trabajo docente, simplificando la programación y adaptando el currículo a la realidad de cada centro y cada grupo. Sin embargo, es necesario tener presente que la estructuración del currículo no debe suponer rigidez ni convertirse en una barrera para ciertos alumnos. Por este motivo, el nuevo diseño curricular apuesta por una estructura flexible que permita la autonomía de los centros. En esta línea, se plantea una secuenciación orientativa de los saberes básicos y se clarifican los criterios de evaluación establecidos en el Real Decreto, de manera que se facilite la tarea docente sin comprometer la flexibilidad necesaria para atender la diversidad y el desarrollo integral de todos los alumnos.
 Por otro lado, otra cuestión que genera incertidumbre es la necesidad de calificar sistemáticamente todos los criterios de evaluación, asignando una ponderación específica. La exigencia iba más allá de aquello que establecía la normativa básica y dificultaba que los centros pudieran ajustar su diseño curricular a las necesidades de sus alumnos y a las particularidades de la comunidad educativa. Además, el Decreto anterior tampoco establecía una regulación de la evaluación, que quedaba pendiente de desarrollo normativo posterior.
 Así mismo, también cabe destacar que el
-Decreto 31/2022, de 1 de agosto
+[Decreto 31/2022](./D31_2022_curriculo_educacion_primaria.md), de 1 de agosto
 , introducía por primera vez la propuesta pedagógica, la cual no puede sustituir, por sus carencias, la programación didáctica necesaria para garantizar que las áreas o ámbitos se impartan en las condiciones más coherentes posibles para todos los alumnos. Igualmente, las situaciones de aprendizaje tampoco pueden sustituir, en todos los casos, la programación didáctica. En consecuencia, es necesario redefinir los documentos programáticos destinados al desarrollo del currículo, así como los elementos que los integran.
 A tal fin, y para dar respuesta a las propuestas de mejora manifestadas por una parte de la comunidad educativa en relación con el
-Decreto 31/2022, de 1 de agosto
+[Decreto 31/2022](./D31_2022_curriculo_educacion_primaria.md), de 1 de agosto
 , que regula el currículo de la Educación Primaria en las Illes Balears, la Consejería de Educación y Universidades recogió toda una serie de aportaciones a través del Servicio de Ordenación Educativa de la Dirección General de Formación Profesional y Ordenación Educativa. Con la voluntad de integrar estos aspectos en la normativa autonómica, se publicó el
 Decreto 18/2025, de 9 de mayo
 , de modificación del
-Decreto 30/2022, de 1 de agosto
+[Decreto 30/2022](./D30_2022_curriculo_evaluacion_educacion_infantil.md), de 1 de agosto
 , por el que se establece el currículo y la evaluación de la Educación Infantil en las Illes Balears, del
-Decreto 31/2022, de 1 de agosto
+[Decreto 31/2022](./D31_2022_curriculo_educacion_primaria.md), de 1 de agosto
 , por el que se establece el currículo de la Educación Primaria en las Illes Balears, del
-Decreto 32/2022, de 1 de agosto
+[Decreto 32/2022](./D32_2022_curriculo_educacion_secundaria_obligatoria.md), de 1 de agosto
 , por el que se establece el currículo de la Educación Secundaria Obligatoria en las Illes Balears y del
-Decreto 33/2022, de 1 de agosto
+[Decreto 33/2022](./D33_2022_curriculo_bachillerato.md), de 1 de agosto
 , por el que se establece el currículo del Bachillerato en las Illes Balears.
 Sin embargo, las modificaciones planteadas no han sido suficientes para abordar en profundidad las necesidades detectadas. Por este motivo, el Gobierno de las Islas Baleares encomendó a un grupo de expertos independientes de diferentes comunidades autónomas la elaboración de un análisis del sistema educativo de las Illes Balears y de los currículos vigentes.
 El 31 de octubre de 2024 se publicó el informe final de la comisión «Análisis y propuestas para la mejora del sistema educativo y los currículos de la Educación Infantil, Educación Primaria, ESO y Bachillerato de las Illes Balears». El informe pone de manifiesto la necesidad de realizar cambios sustanciales en el currículo de la Educación Primaria, unos ajustes que no pueden ser abordados mediante una simple modificación del
-Decreto 31/2022, de 1 de agosto
+[Decreto 31/2022](./D31_2022_curriculo_educacion_primaria.md), de 1 de agosto
 , sino que requieren la redacción y aprobación de un nuevo Decreto que integre dichas reformas de manera coherente y completa.
-Finalmente, a pesar de que el marco legal actual, tanto a nivel estatal como autonómico, reconoce la existencia de los centros y unidades de educación especial y establece los criterios generales para la escolarización del alumnado con necesidades educativas especiales, la Comunidad Autónoma de las Illes Balears no dispone de una regulación específica que ordene la etapa de Educación Especial Básica. Esta carencia de normativa autonómica específica genera un vacío jurídico y organizativo que dificulta el establecimiento de criterios comunes para la planificación curricular y la evaluación. Así, la necesidad de incluir un artículo específico en el nuevo decreto se fundamenta en la voluntad de dotar de seguridad jurídica y coherencia pedagógica a la etapa de Educación Especial Básica, y garantizar una atención educativa inclusiva, adaptada y de calidad de acuerdo con los principios establecidos en la Ley de educación de las Illes Balears y el Decreto 39/2011.
+Finalmente, a pesar de que el marco legal actual, tanto a nivel estatal como autonómico, reconoce la existencia de los centros y unidades de educación especial y establece los criterios generales para la escolarización del alumnado con necesidades educativas especiales, la Comunidad Autónoma de las Illes Balears no dispone de una regulación específica que ordene la etapa de Educación Especial Básica. Esta carencia de normativa autonómica específica genera un vacío jurídico y organizativo que dificulta el establecimiento de criterios comunes para la planificación curricular y la evaluación. Así, la necesidad de incluir un artículo específico en el nuevo decreto se fundamenta en la voluntad de dotar de seguridad jurídica y coherencia pedagógica a la etapa de Educación Especial Básica, y garantizar una atención educativa inclusiva, adaptada y de calidad de acuerdo con los principios establecidos en la Ley de educación de las Illes Balears y el [Decreto 39/2011](../06_atencion_diversidad_y_orientacion/D39_2011_atencion_diversidad_orientacion_educativa_balears.md).
 Por todo ello, y de acuerdo con el
 
 ### artículo 129 de la Ley 39/2015, de 1 de octubre
@@ -585,7 +596,7 @@ Competencia en conciencia y expresión culturales.
 El Perfil de salida de los alumnos al término de la enseñanza básica constituye la concreción de los principios y las finalidades del sistema educativo referidos a la educación básica que fundamenta el resto de decisiones curriculares. El Perfil de salida al término de la enseñanza básica identifica y define, en conexión con los retos del siglo XXI, las competencias clave que los alumnos deben haber desarrollado al finalizar la educación básica, e introduce orientaciones sobre el nivel de desempeño esperado al final de la Educación Primaria.
 3.
 En el anexo 1 de este Decreto se definen cada una de las competencias clave y los descriptores operativos del perfil de salida del alumnado al finalizar la educación básica, de conformidad con lo establecido en el
-Real Decreto 157/2022, de 1 de marzo
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 .
 4.
 La concreción del currículo que los centros hagan en su proyecto educativo debe tener como referente el Perfil de salida.
@@ -636,7 +647,7 @@ Horario
 De acuerdo con el
 artículo 129
 y la disposición adicional decimoséptima de la
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 , el claustro de maestros debe aprobar los criterios pedagógicos para elaborar el horario semanal. En los centros privados no concertados, la titularidad debe designar al responsable.
 2.
 El horario lectivo semanal de los alumnos debe ser, incluidos los recreos, de veinticinco horas para cada uno de los cursos, distribuidas de lunes a viernes, que se pueden desarrollar en jornada continuada o partida, de acuerdo con la normativa vigente.
@@ -648,7 +659,7 @@ En el supuesto de que el centro recoja la integración de áreas en ámbitos, el
 El horario asignado a las áreas o, en su caso, a los ámbitos, debe entenderse como el tiempo necesario para el trabajo en cada una de estas áreas, teniendo en cuenta el carácter global e integrador de la etapa.
 6.
 Con el fin de adecuar el currículo a los alumnos con necesidades específicas de apoyo educativo (NESE), los centros, con la autorización previa de la Dirección General de Primera Infancia, Atención a la Diversidad y Mejora Educativa, pueden adoptar, por un periodo transitorio que será revisado periódicamente, una distribución horaria diferente a la que se establece en el anexo 7 de este Decreto, respetando en todo caso el cómputo global anual de cada una de las áreas establecido en el anexo IV del
-Real Decreto 157/2022, de 1 de marzo
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 , por el que se establece la ordenación y las enseñanzas mínimas de la Educación Primaria.
 7.
 En el marco de su autonomía, los centros deben establecer en su proyecto educativo la distribución de las horas de libre disposición que se podrán dedicar a desarrollar proyectos, ámbitos, o aumentar las sesiones de otras áreas. En cualquier caso, esta distribución debe garantizar que las áreas de Lengua Catalana y Literatura y de Lengua Castellana y Literatura dispongan de la misma carga horaria dentro de cada ciclo.
@@ -715,7 +726,7 @@ Artículo 17
 Participación, comunicación y derecho a la información de padres o tutores legales
 1.
 Los padres o los tutores legales de los alumnos menores de edad tienen derecho a participar en las decisiones que afecten a la orientación académica y profesional de los hijos, derecho a estar informados sobre el proceso de aprendizaje, a conocer las decisiones relativas a su evaluación y promoción a través de un boletín individualizado, así como al acceso a los documentos oficiales de su evaluación y a las pruebas y documentos de las evaluaciones que se les realicen, a la parte referida a los alumnos de que se trate, sin perjuicio del respeto por las garantías establecidas en la
-Ley Orgánica 3/2018, de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales
+[Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales
 , y por la otra normativa aplicable en materia de protección de datos de carácter personal.
 2.
 Además, deben conocer, participar y apoyar la evolución del proceso educativo de sus hijos o tutelados, garantizar la asistencia puntual y regular en el centro educativo, fomentar el respeto por las normas y valores, velar por su seguridad, salud y bienestar, así como colaborar en las medidas de apoyo o refuerzo que adopten los centros para facilitar el progreso, con el fin de promover una educación integral.
@@ -809,9 +820,9 @@ LOMLOE
 .
 3.
 Los documentos oficiales de evaluación y sus procedimientos de validación descritos en los apartados anteriores pueden ser sustituidos por sus equivalentes realizados por medios electrónicos, informáticos o telemáticos, siempre que quede garantizada la autenticidad, integridad y conservación, y se cumplan las garantías y los requisitos establecidos por la
-Ley Orgánica 3/2018, de 5 de diciembre
+[Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre
 , por la
-Ley 39/2015, de 1 de octubre
+[Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre
 , y por la normativa que las desarrolla.
 4.
 El expediente electrónico del alumno debe estar constituido, al menos, por los datos contenidos en los documentos oficiales de evaluación, y debe cumplir con lo establecido en el
@@ -859,7 +870,7 @@ Los centros educativos, desde el ejercicio de su autonomía, pueden establecer t
 Estas medidas se organizan en universales, adicionales e intensivas en función de la intensidad de los ajustes curriculares, organizativos y metodológicos que necesitan los alumnos. Las medidas deben formar parte del proyecto educativo y deben estar orientadas a permitir que todos los alumnos desarrollen las competencias previstas en el Perfil de salida y logren los objetivos de la Educación Primaria. En ningún caso, deben tenerse en cuenta para disminuir las calificaciones obtenidas ni deben suponer un impedimento para la promoción al siguiente ciclo o etapa.
 6.
 Las medidas de apoyo deben implementarse tan pronto como se detecten necesidades de aprendizaje. Se consideran medidas el apoyo en el grupo ordinario, los agrupamientos flexibles, las tutorías individuales o en pequeño grupo y las adaptaciones del currículo, entre otros. La regulación se establece en el
-Decreto 39/2011, de 29 de abril
+[Decreto 39/2011](../06_atencion_diversidad_y_orientacion/D39_2011_atencion_diversidad_orientacion_educativa_balears.md), de 29 de abril
 , por el que se regula la atención a la diversidad y la orientación educativa en los centros educativos no universitarios sostenidos con fondos públicos.
 7.
 Las necesidades específicas de apoyo educativo (NESE) que pueden presentar los alumnos de Educación Primaria se clasifican de acuerdo con la tipología siguiente:
@@ -945,7 +956,7 @@ Autonomía de los centros
 La Consejería de Educación y Universidades debe facilitar a los centros el ejercicio de su autonomía pedagógica, de organización y de gestión, en los términos recogidos en la LOE-
 LOMLOE
 , y en el
-Decreto 4/2023, de 13 de febrero
+[Decreto 4/2023](../02_gestion_y_administracion_centros/D4_2023_reglamento_organico_escuelas_infantiles_publicas_primer_ciclo.md), de 13 de febrero
 , por el que se aprueba el Reglamento orgánico de las escuelas infantiles públicas, los colegios de Educación Primaria, los colegios de educación infantil y primaria, los colegios de educación infantil y primaria integrados con enseñanzas elementales de música, los colegios de educación infantil y primaria integrados con educación secundaria y los institutos de educación secundaria de la Comunidad Autónoma de las Illes Balears.
 2.
 Los centros deben concretar o adaptar los currículos e incorporar esta concreción o adaptación a su proyecto educativo, que debe impulsar y desarrollar los principios, objetivos y metodología propios de un aprendizaje competencial orientado al ejercicio de una ciudadanía activa.
@@ -993,7 +1004,7 @@ A final de curso, debe evaluarse el grado de logro de las programaciones didáct
 Cada centro informará a los alumnos y a sus padres o tutores legales del contenido de las programaciones didácticas, de acuerdo con el proyecto educativo de centro.
 9.
 Las programaciones didácticas deben ser públicas y forman parte de la Programación General Anual. De acuerdo con el artículo 55c) de la
-Ley 1/2022, de 8 de marzo
+[Ley 1/2022](../01_marco_normativo_general_y_organico/L1_2022_educacion_illes_balears.md), de 8 de marzo
 , de educación de las Illes Balears, es un derecho de las familias conocer las programaciones didácticas y los criterios de evaluación.
 Artículo 33
 Unidades de programación
@@ -1027,9 +1038,9 @@ Artículo 35
 Materiales didácticos
 1.
 Corresponde a los centros educativos, en el marco de su autonomía pedagógica, elegir, si procede, los materiales didácticos, siempre que se adapten al rigor científico, adecuados a la edad del alumnado y al currículo establecido en este Decreto y elaborado de conformidad con el
-Real Decreto 157/2022, de 1 de marzo
+[Real Decreto 157/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md), de 1 de marzo
 . Los materiales deben reflejar y fomentar el respeto hacia los principios, los valores, las libertades, los derechos y los deberes constitucionales y estatutarios. En este sentido, en relación con este material es necesario fomentar una selección que favorezca un uso responsable y respetuoso con el medio ambiente, así como los principios y valores recogidos en la
-Ley Orgánica 1/2004, de 28 de diciembre
+[Ley Orgánica 1/2004](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md), de 28 de diciembre
 , de medidas de protección integral ante la violencia de género, a los que debe ajustarse toda la actividad educativa. Así mismo, los centros deben velar por que el material didáctico fomente y respete los principios recogidos en el artículo 6 de este Decreto.
 2.
 El DIE debe velar por que los materiales didácticos fomenten la igualdad entre mujeres y hombres y se eliminen los estereotipos sexistas o discriminatorios.
@@ -1063,11 +1074,11 @@ Atribución docente
 La atribución docente para los maestros de Educación Primaria de los centros públicos es la que se establece en el
 Real Decreto 1594/2011, de 4 de noviembre
 , por el que se establecen las especialidades docentes del cuerpo de maestros que ejercen sus funciones en las etapas de Educación Infantil y de Educación Primaria reguladas en la
-Ley Orgánica 2/2006, de 3 de mayo, de educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 .
 2.
 La atribución docente para los maestros de Educación Primaria de los centros privados, concertados y no concertados, es la que se establece en el
-Real Decreto 476/2013, de 21 de junio
+[Real Decreto 476/2013](../../../estatal/02_gestion_y_administracion_centros/RD476_2013_regulan_condiciones_cualificacion_formacion_profesorado_centros.md), de 21 de junio
 , por el que se regulan las condiciones de calificación y formación que deben tener los maestros de los centros privados de Educación Infantil y de Educación Primaria.
 Disposiciones Adicionales
 
@@ -1116,7 +1127,7 @@ LOMLOE
 
 Protección de datos de carácter personal
 En relación con los datos de carácter personal de los interesados en los procedimientos que se regulan en este Decreto, se debe cumplir lo previsto en la disposición adicional vigésimo tercera de la LOE; en la
-Ley Orgánica 3/2018, de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales
+[Ley Orgánica 3/2018](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md), de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales
 ; en el
 Reglamento (UE ) 2016/679 del Parlamento y del Consejo, de 27 de abril de 2016
 , relativo a la protección de las personas físicas en cuanto al tratamiento de datos personales y a la libre circulación de estos datos y por el que se deroga la
@@ -1184,7 +1195,7 @@ Corresponde al consejero de Educación y Universidades regular la ordenación de
 Derogación de normativa
 1.
 Queda derogado el
-Decreto 31/2022, de 1 de agosto
+[Decreto 31/2022](./D31_2022_curriculo_educacion_primaria.md), de 1 de agosto
 , por el que se establece el currículo de la Educación Primaria en las Illes Balears.
 LE0000735444_20250511
 2.
@@ -1223,5 +1234,28 @@ Este Decreto entrará en vigor el día siguiente a la publicación en el Boletí
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Deroga**: [**D31_2022**](./D31_2022_curriculo_educacion_primaria.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**RD157_2022 Ensenanzas Minimas de Educacion Primaria**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD157_2022_establecen_ordenacion_ensenanzas_minimas_educacion_primaria.md)
+- [**BOE-A-2007-6115**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO3_2007_igualdad_efectiva_mujeres_hombres.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**LO1_2004 Proteccion Integral contra la Violencia de Genero**](../../../estatal/07_convivencia_bienestar_y_protocolos/LO1_2004_medidas_proteccion_integral_contra_violencia_genero.md)
+- [**LO3_2018 Proteccion de Datos Personales (LOPDGDD)**](../../../estatal/02_gestion_y_administracion_centros/LO3_2018_proteccion_datos_personales_garantia_derechos_digitales.md)
+- [**RD476_2013 Cualificacion del Profesorado en Centros Privados**](../../../estatal/02_gestion_y_administracion_centros/RD476_2013_regulan_condiciones_cualificacion_formacion_profesorado_centros.md)
+- [**D30_2022**](./D30_2022_curriculo_evaluacion_educacion_infantil.md)
+- [**D31_2022**](./D31_2022_curriculo_educacion_primaria.md)
+- [**D32_2022**](./D32_2022_curriculo_educacion_secundaria_obligatoria.md)
+- [**D33_2022**](./D33_2022_curriculo_bachillerato.md)
+- [**D39/2011**](../06_atencion_diversidad_y_orientacion/D39_2011_atencion_diversidad_orientacion_educativa_balears.md)
+- [**D4/2023**](../02_gestion_y_administracion_centros/D4_2023_reglamento_organico_escuelas_infantiles_publicas_primer_ciclo.md)
+- [**L 1/2022**](../01_marco_normativo_general_y_organico/L1_2022_educacion_illes_balears.md)
 

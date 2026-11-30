@@ -27,8 +27,8 @@ relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-ctb-d66-2022
+- norma_id: norm-es-rd-95-2022
 ---
-
 # Orden EDU/30/2022, de 13 de julio, por la que se dictan instrucciones para la implantación de la Educación Infantil en la Comunidad Autónoma de Cantabria
 
 ## Preámbulo
@@ -94,15 +94,15 @@ Desarrollo normativo
 Segunda
 Entrada en vigor
 La
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , establece las características básicas de la Educación Infantil y, en su artículo 6.5, dispone que las Administraciones educativas establecerán el currículo de las distintas enseñanzas del sistema educativo reguladas en dicha Ley, del que formarán parte los aspectos básicos que constituyen las enseñanzas mínimas.
 El
-Real Decreto 95/2022, de 1 de febrero
+[Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1 de febrero
 , por el que se establece la ordenación y las enseñanzas mínimas de la Educación Infantil, configura esta etapa entendiéndola como una etapa educativa única, con identidad propia y organizada en dos ciclos que responden ambos a una misma intencionalidad educativa. El primer ciclo comprende hasta los tres años y el segundo, desde los tres a los seis años de edad.
 El
-Decreto 66/2022, de 7 de julio
+[Decreto 66/2022](./D66_2022_curriculo_educacion_infantil_primaria.md), de 7 de julio
 , por el que se establece el currículo de la Educación Infantil y de la Educación Primaria en la Comunidad Autónoma de Cantabria, incorpora lo dispuesto en el
-Real Decreto 95/2022, de 1 de febrero
+[Real Decreto 95/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md), de 1 de febrero
 .
 La presente Orden desarrolla diferentes aspectos relacionados con la ordenación de las enseñanzas de Educación Infantil reguladas en el mencionado Decreto con el fin de facilitar su implantación.
 Por ello, en aplicación de la habilitación contenida en la
@@ -117,9 +117,9 @@ Artículo 1
 Objeto y ámbito de aplicación
 1.
 La presente Orden tiene por objeto dictar las instrucciones para la implantación de la Educación Infantil en la Comunidad Autónoma de Cantabria, de conformidad con lo dispuesto en la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 y en el
-Decreto 66/2022, de 7 de julio
+[Decreto 66/2022](./D66_2022_curriculo_educacion_infantil_primaria.md), de 7 de julio
 , por el que se establece el currículo de la Educación Infantil y de la Educación Primaria en la Comunidad Autónoma de Cantabria.
 2.
 Esta Orden será de aplicación en los centros docentes que impartan Educación Infantil en el ámbito territorial de la Comunidad Autónoma de Cantabria.
@@ -202,5 +202,14 @@ La presente Orden entrará en vigor el día siguiente al de su publicación en e
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D66_2022**](./D66_2022_curriculo_educacion_infantil_primaria.md)
+- [**RD95_2022 Ensenanzas Minimas de Educacion Infantil**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD95_2022_establece_ordenacion_ensenanzas_minimas_educacion_infantil.md)
 

@@ -26,12 +26,15 @@ tags:
 - Aragón
 relaciones:
   deroga:
-  - norm-ara-d73-2011
+  - norma_id: norm-ara-d73-2011
+  modificada_por:
+  - norma_id: norm-ara-r23-10-2026-tsja308
+    descripcion: Sentencia TSJA 308/2026 declara nulos arts. 14.3 (último inciso),
+      20.2, 21.1 ter, 22, 24, 25, 26.1 y 26 bis por contrarios al art. 71.2 LOE
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-es-lo-8-1985
 ---
-
 # Decreto 188/2017, de 28 de noviembre, del Gobierno de Aragón, por el que se regula la respuesta educativa inclusiva y la convivencia en las comunidades educativas de la Comunidad Autónoma de Aragón
 
 ## Preámbulo
@@ -266,7 +269,7 @@ y la promoción en el sistema educativo de todo el alumnado, adoptándose las ac
 intervención educativa que se consideren oportunas para dar respuesta a sus necesidades,
 en colaboración y coordinación con cuántos recursos sociocomunitarios sean necesarios.
 III
-La Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación, establece
+La [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, establece
 en su artículo primero: “todos los españoles tienen derecho a una educación básica que les
 permita el desarrollo de su propia personalidad y la realización de una actividad útil a la so­
 ciedad”. Asimismo, en su artículo sexto reconoce a todo el alumnado, entre otros, el derecho
@@ -275,7 +278,7 @@ cibir orientación educativa y profesional.
 Para ello, el Sistema Educativo a lo largo de sus diferentes disposiciones legales ha ido
 proponiendo una serie de principios inspiradores que permitieran una educación de calidad
 para todo el alumnado con independencia de las condiciones personales y sociales que pu­
-dieran presentar. De este modo, la Ley Orgánica 2/2006, de 3 de mayo, de Educación esta­
+dieran presentar. De este modo, la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación esta­
 blece en su Título Preliminar los principios en los que se inspira el sistema educativo, entre
 los que se encuentran la calidad de la educación para todo el alumnado; la equidad que ga­
 rantice la igualdad de derechos y de oportunidades, la no discriminación y la inclusión educa­
@@ -348,8 +351,8 @@ clusiva y la convivencia en los centros educativos de la Comunidad Autónoma de 
 nidad Autónoma de Aragón.
 2. En el caso de los centros docentes privados será aplicable en todos aquellos aspectos
 que no contravengan lo establecido en su normativa específica. De conformidad con el artículo
-25 de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación, según la
-redacción dada por la Ley Orgánica 2/2006, de 3 de mayo, de Educación, los centros privados
+25 de la [Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio, reguladora del Derecho a la Educación, según la
+redacción dada por la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, los centros privados
 no concertados gozarán de autonomía para establecer su régimen interno, seleccionar su pro­
 fesorado de acuerdo con la titulación exigida por la legislación vigente, elaborar el proyecto
 educativo, organizar la jornada en función de las necesidades sociales y educativas de sus
@@ -765,7 +768,7 @@ Núm. 240
 
 ### Artículo 20. Necesidad específica de apoyo educativo.
 
-1. De acuerdo con el artículo 71.2 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación,
+1. De acuerdo con el artículo 71.2 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación,
 se entiende por alumnado con necesidad específica de apoyo educativo aquel que requiera una
 atención educativa diferente a la ordinaria, por presentar necesidades educativas especiales,
 por dificultades específicas de aprendizaje, por TDAH, por sus altas capacidades intelectuales,
@@ -1092,7 +1095,7 @@ zación y de funcionamiento de la Comisión.
 
 ### Disposición adicional primera. Igualdad de oportunidades en el mundo rural.
 
-En consonancia con la Ley Orgánica 2/2006, de 3 de mayo, de Educación, se tendrá en
+En consonancia con la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, se tendrá en
 cuenta el carácter particular de la escuela rural a fin de proporcionar los medios y sistemas
 organizativos necesarios para atender a sus necesidades específicas y garantizar la igualdad
 de oportunidades.
@@ -1108,7 +1111,7 @@ capacitado.
 La obtención y el tratamiento de los datos personales del alumnado y sus familias, su ce­
 sión de unos centros a otros y la adopción de medidas que garanticen la seguridad y confi­
 dencialidad de los mismos, se someterá a lo dispuesto en la Disposición adicional vigésimo
-tercera de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+tercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 ### Disposición adicional cuarta. Otras remisiones.
 
@@ -1152,10 +1155,16 @@ JAVIER LAMBÁN MONTAÑÉS
 La Consejera de Educación,
 Cultura y Deporte,
 MARÍA TERESA PÉREZ ESTEBAN
+
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
+### Relaciones Directas
+- **Deroga**: [**D73/2011**](../07_convivencia_bienestar_y_protocolos/D73_2011_carta_derechos_deberes_normas_convivencia.md)
+- **Modificada por**: [**R23_10_2026 Sentencia TSJA 308/2026**](./R23_10_2026_sentencia_tsja_308_2026_nulidad_parcial_decreto_188_2017_neae_aragon.md)
+
 ### Fundamentos de Derecho
 - [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+

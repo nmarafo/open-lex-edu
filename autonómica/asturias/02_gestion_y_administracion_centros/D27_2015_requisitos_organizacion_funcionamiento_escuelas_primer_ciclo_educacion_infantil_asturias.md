@@ -27,8 +27,8 @@ tags:
 relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-lo-8-1985
 ---
-
 # Decreto 27/2015, de 15 de abril, por el que se establecen los requisitos de los centros que impartan el primer ciclo de educación infantil y se regula la organización y funcionamiento de las escuelas de educación infantil en el Principado de Asturias
 
 ## Preámbulo
@@ -214,13 +214,13 @@ Número 2 del artículo 13 redactado por el número tres del artículo único de
 LE0000551208_20220228
 Preámbulo
 La
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , modificada por la
 Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa
 , regula en su Título I, Capítulo I, la ordenación de la etapa de educación infantil, contemplando dos ciclos para la misma, el primero hasta los tres años y el segundo de los tres a los seis años de edad. Asimismo, establece el carácter educativo de la etapa que será recogido por los centros en su propuesta pedagógica.
 En el artículo 14.7 se establece que las Administraciones educativas determinarán los contenidos educativos del primer ciclo de educación infantil y regularán los requisitos que hayan de cumplir los centros que impartan dicho ciclo, relativos, en todo caso, a la relación numérica alumnado-personal, a las instalaciones y al número de puestos escolares.
 La
-Ley Orgánica 8/1985, de 3 de julio
+[Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio
 , reguladora del derecho a la educación, en su artículo 14 indica que los requisitos mínimos de los centros docentes serán los relativos a la titulación académica del profesorado, relación numérica alumnado-profesorado, instalaciones y número de puestos escolares. Por su parte, el artículo 17 dispone que la creación y supresión de centros públicos se efectuará por el Consejo de Gobierno de la Comunidad Autónoma, y somete en el artículo 23 la apertura y funcionamiento de centros docentes privados que impartan enseñanzas, tanto de régimen general como de régimen especial, al principio de autorización administrativa.
 El
 
@@ -530,7 +530,7 @@ La persona encargada de la dirección de la escuela Infantil debe estar en poses
 La selección y nombramiento de la misma se efectuará de acuerdo con el procedimiento que oportunamente se establezca, con respeto a los principios de igualdad, publicidad, mérito y capacidad.
 3.
 Son competencias de las directoras y los directores las establecidas en la
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 , modificada por la
 Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa
 , sin perjuicio de que la Administración educativa pueda encomendarles otras competencias.
@@ -540,7 +540,7 @@ Consejo Escolar
 En las escuelas infantiles se constituirá el Consejo Escolar, como órgano colegiado de participación de la comunidad educativa en el gobierno de los centros.
 2.
 La composición, competencias, régimen de funcionamiento y de suplencia de las personas integrantes del Consejo Escolar de los centros, así como el procedimiento de elección, constitución y renovación de las mismas, serán los establecidos con carácter general en la
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 , y en la normativa que la desarrolle.
 Artículo 22
 Claustro de profesorado
@@ -552,7 +552,7 @@ El claustro será presidido por el Director o la Directora y estará integrado p
 La asistencia a las sesiones del claustro es obligatoria para todos sus miembros.
 4.
 Las competencias del claustro, sin perjuicio de la posibilidad de las que le sean atribuidas por la Administración educativa o por las respectivas normas de organización y funcionamiento, serán las establecidas en la
-Ley Orgánica 2/2006, de 3 de mayo
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo
 .
 
 ## SECCIÓN 3
@@ -701,5 +701,13 @@ El presente decreto entrará en vigor a los veinte días de su publicación en e
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
 

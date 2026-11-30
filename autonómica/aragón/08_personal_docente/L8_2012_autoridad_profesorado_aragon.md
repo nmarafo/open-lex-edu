@@ -26,8 +26,8 @@ tags:
 relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-ara-d73-2011
 ---
-
 # Ley 8/2012, de 13 de diciembre, de autoridad del profesorado en la Comunidad Autónoma de Aragón
 
 ## Preámbulo
@@ -36,8 +36,8 @@ En nombre del Rey y como Presidenta de la Comunidad Autónoma de Aragón, promul
 PREÁMBULO
 El Estatuto de Autonomía de Aragón, en el artículo 73, dispone que corresponde a la Comunidad Autónoma de Aragón «la competencia compartida en enseñanza en toda su extensión, niveles y grados, modalidades y especialidades que, en todo caso, incluye la ordenación del sector de la enseñanza y de la actividad docente y educativa, su programación, inspección y evaluación; el establecimiento de criterios de admisión a los centros sostenidos con fondos públicos para asegurar una red educativa equilibrada y de carácter compensatorio; la promoción y apoyo al estudio; la formación y el perfeccionamiento del personal docente; la garantía de la calidad del sistema educativo, y la ordenación, coordinación y descentralización del sistema universitario de Aragón con respeto al principio de autonomía universitaria».
 El artículo 27.2 de la Constitución Española consagra la educación como un derecho fundamental y establece que «la educación tendrá por objeto el pleno desarrollo de la personalidad humana en el respeto a los principios democráticos de convivencia y a los derechos y libertades fundamentales». La garantía del derecho individual a la educación, la mejora de la convivencia en los centros educativos y el aumento de la calidad de la enseñanza pasan por el refuerzo de la autoridad del profesorado.
-La Ley Orgánica 2/2006, de 3 de mayo, de Educación, establece en su artículo 104, apartado 1, que «las Administraciones educativas velarán por que el profesorado reciba el trato, la consideración y el respeto acordes con la importancia social de su tarea». Además, dicho precepto dispone, en su apartado segundo, que «las Administraciones educativas prestarán una atención prioritaria a la mejora de las condiciones en que el profesorado realiza su trabajo y al estímulo de una creciente consideración y reconocimiento social de la función docente».
-En nuestra Comunidad Autónoma, se aprobó el Decreto 73/2011, de 22 de marzo, del Gobierno de Aragón, por el que se establece la Carta de derechos y deberes de los miembros de la comunidad educativa y las bases de las normas de convivencia en los centros educativos no universitarios de la Comunidad Autónoma de Aragón.
+La [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, establece en su artículo 104, apartado 1, que «las Administraciones educativas velarán por que el profesorado reciba el trato, la consideración y el respeto acordes con la importancia social de su tarea». Además, dicho precepto dispone, en su apartado segundo, que «las Administraciones educativas prestarán una atención prioritaria a la mejora de las condiciones en que el profesorado realiza su trabajo y al estímulo de una creciente consideración y reconocimiento social de la función docente».
+En nuestra Comunidad Autónoma, se aprobó el [Decreto 73/2011](../07_convivencia_bienestar_y_protocolos/D73_2011_carta_derechos_deberes_normas_convivencia.md), de 22 de marzo, del Gobierno de Aragón, por el que se establece la Carta de derechos y deberes de los miembros de la comunidad educativa y las bases de las normas de convivencia en los centros educativos no universitarios de la Comunidad Autónoma de Aragón.
 Dicho Decreto establece, en su artículo 25, que las administraciones educativas velarán por que los profesores reciban el trato, la consideración y el respeto acordes con la importancia social de su tarea. Es imprescindible avanzar de manera definitiva en el reconocimiento social del profesorado, en su seguridad jurídica y en el apoyo de la tarea docente mediante el otorgamiento de la condición de autoridad pública.
 El profesorado es un pilar sobre el que construir una convivencia pacífica en el centro que garantice el derecho individual a la educación y aumente así la calidad de la enseñanza.
 Por ello es necesario adoptar medidas que incrementen la valoración social de la función docente y refuercen la autoridad necesaria del profesorado para poder desarrollar el cometido que tiene encomendado y ser garante del derecho constitucional a la educación.
@@ -54,7 +54,7 @@ La presente ley tiene por objeto reconocer la autoridad pública del profesor y 
 
 ### Artículo 2. Ámbito de aplicación.
 
-La presente ley será de aplicación en los centros educativos no universitarios de la Comunidad Autónoma de Aragón que impartan alguna de las enseñanzas contempladas en la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+La presente ley será de aplicación en los centros educativos no universitarios de la Comunidad Autónoma de Aragón que impartan alguna de las enseñanzas contempladas en la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 
 ### Artículo 3. Principios generales.
 
@@ -89,7 +89,7 @@ Protección jurídica del profesorado
 
 ### Artículo 5. Autoridad pública.
 
-1. La autoridad del profesorado es inherente al ejercicio de su función docente y a su responsabilidad a la hora de desempeñar su profesión mediante el cumplimiento de las funciones recogidas en el artículo 91.1 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+1. La autoridad del profesorado es inherente al ejercicio de su función docente y a su responsabilidad a la hora de desempeñar su profesión mediante el cumplimiento de las funciones recogidas en el artículo 91.1 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación.
 2. El profesorado ocupa una posición preeminente en el ejercicio de sus funciones docentes, en el que goza de autonomía, dentro de los límites que determina la legislación y en el marco del proyecto educativo.
 3. El profesorado tendrá, en el desempeño de las funciones de gobierno, docentes y disciplinarias que tengan atribuidas, la condición de autoridad pública y gozará de la protección reconocida a tal condición por la legislación vigente.
 
@@ -99,7 +99,7 @@ En el ejercicio de las competencias correctoras o disciplinarias, los hechos con
 
 ### Artículo 7. Deber de colaboración.
 
-1. De acuerdo con lo dispuesto en la disposición adicional vigesimotercera de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, los centros docentes podrán recabar los datos personales de su alumnado que sean necesarios para el ejercicio de su función educativa, siempre que sean necesarios para la educación y orientación del alumnado, no pudiendo tratarse con fines diferentes del educativo sin consentimiento expreso y con la obligación de garantizar su seguridad y confidencialidad; asimismo, todo el personal que acceda a datos personales y familiares o que afecten al honor o intimidad de los menores o sus familias quedará sujeto al deber de sigilo.
+1. De acuerdo con lo dispuesto en la disposición adicional vigesimotercera de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, los centros docentes podrán recabar los datos personales de su alumnado que sean necesarios para el ejercicio de su función educativa, siempre que sean necesarios para la educación y orientación del alumnado, no pudiendo tratarse con fines diferentes del educativo sin consentimiento expreso y con la obligación de garantizar su seguridad y confidencialidad; asimismo, todo el personal que acceda a datos personales y familiares o que afecten al honor o intimidad de los menores o sus familias quedará sujeto al deber de sigilo.
 Los padres o tutores legales y los propios alumnos o, en su caso, las instituciones públicas competentes deberán colaborar en la obtención de dicha información para aplicar las normas que garanticen la convivencia en los centros educativos.
 2. El incumplimiento del deber de colaboración a que se refiere el presente artículo por parte de quien sea requerido para ello por quien tenga la condición de autoridad pública en el ejercicio de sus funciones, podrá ser objeto de sanción de acuerdo con la legislación vigente.
 
@@ -141,7 +141,7 @@ Los centros privados tendrán autonomía para establecer sus normas de organizac
 
 ### Disposición adicional segunda. Decreto 73/2011, de 22 de marzo, del Gobierno de Aragón.
 
-En tanto no se apruebe una norma de desarrollo de la presente ley, mantendrá su vigencia el Decreto 73/2011, de 22 de marzo, del Gobierno de Aragón, por el que se establece la Carta de derechos y deberes de los miembros de la comunidad educativa y las bases de las normas de convivencia en los centros educativos no universitarios de la Comunidad Autónoma de Aragón.
+En tanto no se apruebe una norma de desarrollo de la presente ley, mantendrá su vigencia el [Decreto 73/2011](../07_convivencia_bienestar_y_protocolos/D73_2011_carta_derechos_deberes_normas_convivencia.md), de 22 de marzo, del Gobierno de Aragón, por el que se establece la Carta de derechos y deberes de los miembros de la comunidad educativa y las bases de las normas de convivencia en los centros educativos no universitarios de la Comunidad Autónoma de Aragón.
 
 ### Disposición adicional tercera. Planes de Convivencia de Centro.
 
@@ -173,5 +173,13 @@ Zaragoza, 13 de diciembre de 2012.–La Presidenta del Gobierno de Aragón, Luis
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D73/2011**](../07_convivencia_bienestar_y_protocolos/D73_2011_carta_derechos_deberes_normas_convivencia.md)
 

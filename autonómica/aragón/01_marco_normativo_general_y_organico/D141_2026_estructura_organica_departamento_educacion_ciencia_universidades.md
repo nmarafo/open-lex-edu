@@ -28,7 +28,7 @@ tags:
 - Aragon
 relaciones:
   deroga:
-  - norm-ara-d45-2024
+  - norma_id: norm-ara-d45-2024
 fundamentos_derecho:
 - norma_id: norm-es-l-31-1995
 - norma_id: norm-es-l-39-2015
@@ -36,7 +36,6 @@ fundamentos_derecho:
 - norma_id: norm-es-lo-3-2022
 - norma_id: norm-ara-d32-2018
 ---
-
 # Decreto 141/2026, de 29 de julio, del Gobierno de Aragón, por el que se establece la estructura orgánica del Departamento de Educación, Ciencia y Universidades
 
 ## Preámbulo
@@ -1409,3 +1408,4 @@ CARMEN MARÍA SUSÍN GABARRE
 - [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
 - [**LO3_2022 Ley de Ordenacion e Integracion de la FP**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO3_2022_ordenacion_e_integracion_formacion_profesional.md)
 - [**D32/2018**](../04_organizacion_escolar_y_funcionamiento/D32_2018_organizacion_funcionamiento_inspeccion_educacion_aragon.md)
+

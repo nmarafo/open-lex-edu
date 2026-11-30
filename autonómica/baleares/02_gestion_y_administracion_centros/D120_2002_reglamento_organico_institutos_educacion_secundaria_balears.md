@@ -26,8 +26,9 @@ tags:
 relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
+- norma_id: norm-es-2002-12018
+- norma_id: norm-es-l-39-2015
 ---
-
 # Decreto 120/2002, de 27 de septiembre, por el que se aprueba el Reglamento orgánico de los institutos de educación secundaria
 
 ## Preámbulo
@@ -47,10 +48,10 @@ aprueban las instrucciones que establecen las condiciones para obtener la equiva
 certificado de capacitación para la enseñanza en lengua catalana en el primer ciclo de la educación
 infantil (CCI) con la titulación de técnico superior en Educación Infantil
 Antecedentes
-1. La Ley orgánica 2/2006, de 3 de mayo, modificada por la Ley orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa,
+1. La [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, modificada por la Ley orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa,
 establece en el artículo 6.4 que las administraciones educativas tienen que establecer el currículum de las distintas enseñanzas reguladas en
 esta Ley, del que tienen que formar parte los aspectos básicos señalados en apartados anteriores del mismo artículo 6.
-2. La Ley orgánica 5/2002, de 19 de junio, de las calificaciones y de la formación profesional establece en el artículo 10.2 que las
+2. La [Ley orgánica 5/2002](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md), de 19 de junio, de las calificaciones y de la formación profesional establece en el artículo 10.2 que las
 administraciones educativas, en el ámbito de sus competencias, podrán ampliar los contenidos de los títulos correspondientes de formación
 profesional.
 3. El Estatuto de autonomía de las Illes Balears, según la redacción que hace la Ley orgánica 1/2007, de 28 de febrero, establece en el artículo
@@ -96,7 +97,7 @@ Núm. 68
 Fascículo 94 - Sec. III. - Pág. 18646
 http://boib.caib.es    D.L.: PM 469-1983 - ISSN: 2254-1233
 10. La Orden de la consejera de Educación y Cultura de 28 de noviembre de 2008 por la que se establece el desarrollo curricular para los
-títulos de formación profesional del sistema educativo que se dicten de acuerdo con la Ley orgánica 2/2006, de 3 de mayo, de educación,
+títulos de formación profesional del sistema educativo que se dicten de acuerdo con la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación,
 dentro del ámbito de la Comunidad Autónoma de las Illes Balears, determina en el artículo 1.1 que el currículum que debe aplicarse, con
 carácter experimental, al ciclo formativo de grado superior de Educación Infantil en cualquiera de sus modalidades, dentro del ámbito
 territorial de las Illes Balears, es el que figura como anexo 1 de esta Orden.
@@ -138,8 +139,8 @@ Administración de la Comunidad Autónoma de las Illes Balears, otorga a la Cons
 gestión de los cursos y de las pruebas libres contenidos en el Plan de Formación Lingüística y Cultural, así como la expedición de los
 certificados de notas y de capacitación que se incluyen en el Plan mencionado.
 Fundamentos de derecho
-1. La Ley orgánica 2/2006, de 3 de mayo, modificada por la Ley orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa.
-2. La Ley orgánica 5/2002, de 19 de junio, de las calificaciones y de la formación profesional.
+1. La [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, modificada por la Ley orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa.
+2. La [Ley orgánica 5/2002](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md), de 19 de junio, de las calificaciones y de la formación profesional.
 3. La Ley orgánica 1/2007, de 28 de febrero, del Estatuto de autonomía de las Illes Balears.
 4. La Ley 3/1986, de 29 de abril, de normalización lingüística en las Illes Balears.
 5. El Decreto 92/1997, de 4 de julio, que regula el uso y la enseñanza de y en lengua catalana, propia de las Illes Balears, en los centros
@@ -155,7 +156,7 @@ http://boib.caib.es    D.L.: PM 469-1983 - ISSN: 2254-1233
 8. El Real decreto 1394/2007, de 29 de octubre, por el que se establece el título de técnico superior en Educación Infantil y se fijan las
 enseñanzas mínimas.
 9. El Orden de la consejera de Educación y Cultura de 28 de noviembre de 2008 por la que se establece el desarrollo curricular para los
-títulos de formación profesional del sistema educativo que se dicten de acuerdo con la Ley orgánica 2/2006, de 3 de mayo, de educación,
+títulos de formación profesional del sistema educativo que se dicten de acuerdo con la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación,
 dentro del ámbito de la Comunidad Autónoma de las Illes Balears.
 10. El Decreto 115/2001, de 14 de septiembre, por el que se regula la exigencia de conocimiento de las lenguas oficiales al personal docente.
 11. La Orden del consejero de Educación y Universidad de 8 de marzo de 2018 por la que se fijan las titulaciones que hay que poseer para
@@ -183,7 +184,7 @@ Boletín Oficial de las Illes Balears
 Interposición de recursos
 Contra esta Resolución, que no agota la vía administrativa, las personas interesadas pueden interponer un recurso potestativo de reposición
 ante el consejero de Educación y Universidad en el plazo de un mes, contador a partir del día siguiente de haberse publicado, de acuerdo con
-lo que se establece en los artículos 123 y 124 de la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las
+lo que se establece en los artículos 123 y 124 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las
 administraciones públicas y lo que se establece en el artículo 57 de la Ley 3/2003, de 26 de marzo, de régimen jurídico de la Administración
 de la Comunidad Autónoma de las Illes Balears.
 También se puede interponer directamente un recurso contencioso administrativo delante la Sala Contenciosa del Tribunal Superior de
@@ -213,7 +214,7 @@ enseñanza en lengua catalana en el primer ciclo de la educación infantil (CCI)
 2. Estas Instrucciones son de aplicación a los alumnos que hayan obtenido el título de técnico superior en Educación Infantil, siempre que
 hayan cursado el ciclo formativo de grado superior de Educación Infantil de acuerdo con el currículum establecido en la Orden de la
 consejera de Educación y Cultura de 28 de noviembre de 2008 por la que se establece el desarrollo curricular para los títulos de formación
-profesional del sistema educativo que se dicten de acuerdo con la Ley orgánica 2/2006, de 3 de mayo, de educación, dentro del ámbito de la
+profesional del sistema educativo que se dicten de acuerdo con la [Ley orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación, dentro del ámbito de la
 Comunidad Autónoma de las Illes Balears, en las condiciones que se establecen en estas mismas Instrucciones.
 Artículo 2
 Condiciones para la equivalencia
@@ -276,5 +277,14 @@ http://www.caib.es/eboibfront/pdf/es/2018/68/1009700
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**BOE-A-2002-12018**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/LO5_2002_cualificaciones_formacion_profesional.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 

@@ -25,12 +25,11 @@ tags:
 - Asturias
 relaciones:
   modifica:
-  - norm-ast-d147-2014
+  - norma_id: norm-ast-d147-2014
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-ast-d147-2014
 ---
-
 # Decreto 32/2018, de 27 de junio, de primera modificación del Decreto 147/2014, de 23 de diciembre, por el que se regula la orientación educativa y profesional en el Principado de Asturias
 
 ## Preámbulo
@@ -68,7 +67,7 @@ DISPOSICIONES FINALES
 Entrada en vigor
 Preámbulo
 La
-Ley Orgánica 2/2006, de 3 de mayo, de Educación, en su disposición final sexta
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, en su disposición final sexta
 , atribuye a las Comunidades Autónomas la competencia para su desarrollo. El
 Estatuto de Autonomía del Principado de Asturias
 atribuye a la Comunidad Autónoma, en su artículo 18, la competencia del desarrollo legislativo y ejecución de la enseñanza en toda su extensión, niveles y grados, modalidades y especialidades, de acuerdo con lo dispuesto en el
@@ -77,11 +76,11 @@ atribuye a la Comunidad Autónoma, en su artículo 18, la competencia del desarr
 
 y las leyes orgánicas que lo desarrollen, y sin perjuicio de las facultades que atribuye al Estado el artículo 149.1.30 de la misma y de la alta inspección para su cumplimiento y garantía.
 El
-Decreto 147/2014, de 23 de diciembre
+[Decreto 147/2014](./D147_2014_orientacion_educativa_profesional.md), de 23 de diciembre
 , por el que se regula la orientación educativa y profesional en el Principado de Asturias, establece la regulación de organización de los niveles, órganos y servicios especializados en el ámbito de la orientación educativa y profesional. Asimismo, una mayor presencia del orientador u orientadora educativa en los centros docentes contribuye a afrontar los retos que presenta la educación asturiana en la actualidad. De este modo se reconoce la importancia de la orientación en el ámbito educativo así como el derecho que asiste al alumnado y a las familias a recibir una orientación educativa y profesional.
 Este decreto ha sido desarrollado por Resolución de 11 de mayo de 2015, de la Consejería de Educación, Cultura y Deporte, por la que se reordenan los Equipos de Orientación del Principado de Asturias.
 Se hace necesario introducir modificaciones en el texto del
-Decreto 147/2014, de 23 de diciembre
+[Decreto 147/2014](./D147_2014_orientacion_educativa_profesional.md), de 23 de diciembre
 , para unificar el régimen de provisión de las direcciones del Equipo Regional para la atención al alumnado con necesidad específica de apoyo educativo y el de los Equipos de Orientación Educativa. Asimismo, se considera necesario modificar la disposición adicional tercera referente al personal de la unidad de orientación de los centros de educación especial, de manera que los perfiles profesionales de sus integrantes permitan cubrir todas las necesidades del alumnado.
 Con la aprobación de esta norma se da cumplimiento a los principios de buena regulación normativa previstos en el
 
@@ -100,10 +99,10 @@ En su virtud, a propuesta del Consejero de Educación y Cultura, de acuerdo con 
 DISPONGO
 Artículo único
 Modificación del
-Decreto 147/2014, de 23 de diciembre
+[Decreto 147/2014](./D147_2014_orientacion_educativa_profesional.md), de 23 de diciembre
 , por el que se regula la orientación educativa y profesional en el Principado de Asturias
 El
-Decreto 147/2014, de 23 de diciembre
+[Decreto 147/2014](./D147_2014_orientacion_educativa_profesional.md), de 23 de diciembre
 , por el que se regula la orientación educativa y profesional en el Principado de Asturias queda modificado en los siguientes términos:
 
 ### Primero.-
@@ -141,5 +140,16 @@ El presente decreto entrará en vigor a los veinte días de su publicación en e
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Modifica**: [**D147/2014**](./D147_2014_orientacion_educativa_profesional.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D147/2014**](./D147_2014_orientacion_educativa_profesional.md)
 

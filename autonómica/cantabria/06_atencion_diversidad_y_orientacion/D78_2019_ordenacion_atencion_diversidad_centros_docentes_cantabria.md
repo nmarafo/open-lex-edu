@@ -26,12 +26,13 @@ tags:
 - Cantabria
 relaciones:
   deroga:
-  - norm-ctb-d98-2005
+  - norma_id: norm-ctb-d98-2005
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-ctb-l6-2008
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-ctb-d98-2005
 ---
-
 # Decreto 78/2019, de 24 de mayo, de ordenación de la atención a la diversidad en los centros públicos y privados concertados que imparten enseñanzas no universitarias en la Comunidad Autónoma de Cantabria
 
 ## Preámbulo
@@ -290,24 +291,24 @@ Segunda
 Entrada en vigor
 PREÁMBULO
 La
-Ley Orgánica 2/2006, de 3 de mayo de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo de Educación
 , modificada por la
 Ley Orgánica 8/2013, de 9 de diciembre, para la mejora de la calidad educativa
 establece, en su artículo 1, los principios en los que se inspira el sistema educativo español. Entre ellos, se encuentran la calidad de la educación para todo el alumnado, independientemente de sus condiciones y circunstancias, y la equidad, que garantice la igualdad de oportunidades para el pleno desarrollo de la personalidad a través de la educación. En estos principios se apuesta claramente por un sistema educativo inclusivo, que ayude a superar cualquier discriminación y que compense las desigualdades personales, culturales, económicas y sociales, con especial atención a las derivadas de la diversidad funcional, asumiendo la necesaria accesibilidad universal de la educación. Para ello, el sistema educativo debe tener en cuenta todas las necesidades y características individuales para alcanzar la máxima calidad educativa para todos y cada uno de los alumnos y alumnas.
 Por otra parte, la citada ley pone el énfasis en la necesidad de atender la diversidad en todas las etapas educativas, buscando la flexibilidad para adecuar la educación a diferentes aptitudes, intereses, expectativas y necesidades del alumnado, ayudándose de la adecuada orientación educativa y profesional de los y las estudiantes.
 Igualmente, como elemento de primordial importancia dentro de la atención a la diversidad del alumnado y de los principios de equidad educativa y, reconociendo la capacidad de la educación para actuar como motor de cambio social, el desarrollo de la igualdad de derechos y oportunidades y el fomento de la igualdad efectiva entre hombres y mujeres deben ser señas de identidad de nuestro sistema educativo.
 La
-Ley 6/2008, de 26 de diciembre
+[Ley 6/2008](../01_marco_normativo_general_y_organico/L6_2008_educacion_cantabria.md), de 26 de diciembre
 , de Educación de Cantabria, establece, en su artículo 3, la atención a la diversidad del alumnado como una de las líneas prioritarias de actuación, y dedica el Capítulo I del Título II a ello. En dicho capítulo, se establece el concepto de atención a la diversidad como el conjunto de acciones educativas que, en un sentido amplio, dan respuesta a las necesidades, intereses, motivaciones y capacidades de todo el alumnado, con la finalidad de que este pueda alcanzar el máximo desarrollo posible de sus capacidades personales y, en todo caso, los objetivos establecidos y las competencias del currículo en las enseñanzas que curse.
 En la mencionada Ley de Educación de Cantabria quedan igualmente fijados los principios generales de actuación que se derivan del concepto de atención a la diversidad expuesto anteriormente, así como otras disposiciones referidas a las medidas y a los planes de atención a la diversidad, instrumentos ambos que los centros educativos, en el marco de su autonomía, deberán tener en cuenta para ajustar la respuesta educativa a cada alumno o alumna.
 Partimos de la convicción de que la diversidad, como realidad social y educativa, debe ser considerada en sí misma un valor educativo para la convivencia plural y democrática. Los centros educativos deben afrontar la creciente pluralidad sociocultural como fuente de enriquecimiento. Esta realidad cada vez más viva reclama de la educación una especial atención hacia los aspectos relacionados con la diversidad del alumnado para promover tanto el máximo avance de todos ellos como el máximo respeto y valoración hacia las diferencias, dentro de un marco inclusivo real. Esto implica el reconocimiento de que la convivencia plural y democrática es necesaria para establecer un contexto de interacción y de relación social positiva entre las personas. En definitiva, el modelo de atención a la diversidad que se consolida a través de la publicación de la
-Ley 6/2008, de 26 de diciembre
+[Ley 6/2008](../01_marco_normativo_general_y_organico/L6_2008_educacion_cantabria.md), de 26 de diciembre
 , de Educación de Cantabria, hace referencia a la totalidad del alumnado y no solo a aquellos que presentan necesidades educativas de carácter específico, superando así visiones que conducen a respuestas educativas segregadoras. Esto requiere la implicación de todo el profesorado en un marco de corresponsabilidad y colaboración de familias y entorno.
 Una gran parte de los mencionados aspectos ya fueron incluidos en el
-Decreto 98/2005, de 18 de agosto
+[Decreto 98/2005](./D98_2005_ordenacion_atencion_diversidad_educacion_especial.md), de 18 de agosto
 , de ordenación de la atención a la diversidad en las enseñanzas escolares y la educación preescolar en Cantabria, que ha servido de marco legislativo para el desarrollo de la atención a la diversidad en Cantabria hasta el momento actual.
 Debe considerarse igualmente en la adecuación del presente Decreto lo dispuesto en las diferentes normativas autonómicas y nacionales que se han ido desarrollando y las directrices señaladas por los diferentes organismos internacionales en al ámbito de la educación durante los años de vigencia del
-Decreto 98/2005, de 18 de agosto
+[Decreto 98/2005](./D98_2005_ordenacion_atencion_diversidad_educacion_especial.md), de 18 de agosto
 . A este respecto, cabe señalar que la
 Ley de Cantabria 8/2010, de 23 de diciembre
 de garantía de derechos y atención a la infancia y la adolescencia, se refiere, en su artículo 23, al derecho a la educación y establece que la Administración de la Comunidad Autónoma debe facilitar una atención prioritaria a los menores con necesidades educativas especiales. Dicha atención debe tener por objeto garantizar que los menores alcancen el máximo desarrollo personal, intelectual, social y emocional, asumiendo normativamente los principios establecidos en la
@@ -319,9 +320,9 @@ texto refundido de la Ley general de derechos de las personas con discapacidad y
 . Este Decreto reconoce el derecho a la educación inclusiva de las personas con discapacidad mediante los apoyos y ajustes necesarios, e insta a la formación continua de equipos directivos y profesorado para adoptar medidas eficaces.
 Las directrices de la UNESCO sobre políticas de inclusión en la educación de 2009, remarcadas en la Declaración de Incheon (Corea), elaborada en el Foro mundial por la educación del año 2015, apuntan también a que la inclusión y la equidad en educación son la clave para una educación transformadora, y animan a los estados parte al compromiso de hacer frente a todas las formas de exclusión y marginación, las disparidades y las desigualdades en el acceso, la participación y los resultados de aprendizaje, dentro de un enfoque de aprendizaje a lo largo de la vida y de calidad en los diferentes contextos y niveles educativos. Asimismo, instan a desarrollar aquellos indicadores claves y prioritarios para la transformación, la formación y la educación que den respuesta a todos los alumnos y alumnas y, en especial, a aquellos en condiciones de mayor vulnerabilidad.
 Por todo ello, procede, en el momento actual, adecuar el Decreto que regula la atención a la diversidad en los centros educativos que imparten enseñanzas no universitarias en Cantabria a los requerimientos y disposiciones de la
-Ley Orgánica 2/2006, de 3 de mayo, de Educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , y de la
-Ley 6/2008, de 26 de diciembre
+[Ley 6/2008](../01_marco_normativo_general_y_organico/L6_2008_educacion_cantabria.md), de 26 de diciembre
 , de Educación de Cantabria y a lo señalado en las diferentes normativas y directrices internacionales ya citadas. También se hace necesario adaptar dicho Decreto a la evolución de la realidad educativa de los últimos años.
 El presente Decreto se estructura en nueve títulos: el primero se dedica a las disposiciones generales, y contiene las referencias al objeto y ámbito de aplicación, al concepto de atención a la diversidad y a los principios generales de actuación; en el título segundo se establecen las diferentes necesidades educativas, se clasifican las medidas para atender a la diversidad del alumnado y se regulan las adaptaciones curriculares; en el título tercero se establecen las previsiones para la evaluación del progreso del alumnado así como la documentación requerida para la aplicación de medidas específicas y extraordinarias de atención a la diversidad; el título cuarto se dedica a las medidas, programas y actuaciones de apoyo a los centros para la atención educativa al alumnado con necesidades educativas; el título quinto hace referencia a la necesaria coordinación y colaboración que debe caracterizar la actuación de todas las personas, entidades, organismos e instituciones que participan en la atención educativa a la diversidad del alumnado; en el título sexto se detallan los recursos destinados a la atención a la diversidad; en el título séptimo, se establece el contenido de los planes de atención a la diversidad y otras disposiciones referidas a la elaboración, desarrollo, seguimiento, evaluación
 y revisión de los mismos; en el título octavo se exponen todos aquellos aspectos referidos a la escolarización del alumnado con necesidad específica de apoyo educativo y, finalmente, el título noveno se dedica a la atención a la diversidad en relación con la igualdad de trato, la educación para la igualdad y el respeto a la diversidad sexual.
@@ -490,7 +491,7 @@ El dictamen de escolarización se revisará con carácter general al finalizar c
 En aquellos casos en los que la familia manifieste su conformidad con el dictamen de escolarización, el Servicio de Inspección de Educación, procederá conforme a lo que determine la normativa de admisión en centros educativos para este alumnado. En caso de disconformidad, el titular de la Dirección General competente en materia de escolarización resolverá previo informe del Servicio de Inspección de Educación. Dicho informe deberá realizarse en los términos que establezca la Consejería competente en materia de educación.
 7.
 De conformidad con lo dispuesto en el
-artículo 53, apartado 1, letra a), de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas
+artículo 53, apartado 1, letra a), de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas
 , las familias o representantes legales de los alumnos y alumnas tendrán derecho a acceder y obtener copia del dictamen.
 
 ## CAPÍTULO II
@@ -499,7 +500,7 @@ Clasificación de las medidas de atención a la diversidad
 Artículo 8
 Medidas de atención a la diversidad
 El concepto y clasificación de las medidas de atención a la diversidad se establece en el título II, capítulo I, sección 2ª de la
-Ley 6/2008, de 26 de diciembre
+[Ley 6/2008](../01_marco_normativo_general_y_organico/L6_2008_educacion_cantabria.md), de 26 de diciembre
 , de Educación de Cantabria.
 Artículo 9
 Medidas ordinarias
@@ -617,7 +618,7 @@ Artículo 15
 Promoción y titulación del alumnado que cursa algunas áreas o materias con adaptaciones curriculares significativas
 1.
 De conformidad con lo establecido en el
-artículo 20, apartado 2, de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 20, apartado 2, de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , el alumno o alumna de educación primaria accederá al curso o etapa siguiente siempre que se considere que ha logrado los objetivos y ha alcanzado el grado de adquisición de las competencias correspondientes, independientemente de que curse o no determinadas áreas con adaptación curricular significativa. Además, en la decisión de promoción se tendrán en cuenta el grado de madurez del alumno o alumna, sus posibilidades de progreso educativo en cursos posteriores y los beneficios que puedan derivarse para su inclusión educativa y social.
 2.
 La decisión de promoción o de permanencia un año más en un mismo curso de un alumno o alumna de educación secundaria obligatoria que curse una o varias materias con adaptaciones curriculares significativas corresponde al equipo docente de dicho alumno o alumna. Para tomar esta decisión, el equipo docente responsable de la evaluación tendrá en cuenta, conjuntamente, los siguientes aspectos:
@@ -835,7 +836,7 @@ De conformidad con el
 ### artículo 71. 4, de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
 
 , y en el Capítulo III del Título IV de la
-Ley 6/2008, de 26 de diciembre
+[Ley 6/2008](../01_marco_normativo_general_y_organico/L6_2008_educacion_cantabria.md), de 26 de diciembre
 , de Educación de Cantabria, los centros educativos asegurarán la participación de las familias o de los representantes legales de los alumnos y alumnas en las decisiones que afecten a la escolarización y a los procesos educativos del alumnado con necesidad específica de apoyo educativo. Igualmente, se adoptarán las medidas oportunas para que las familias o los representantes legales de dicho alumnado reciban el adecuado asesoramiento individualizado, así como la información necesaria que les oriente en las decisiones educativas de sus hijos.
 2.
 La Consejería competente en materia de educación, y los centros educativos recabarán las autorizaciones oportunas y promoverán la colaboración de las familias o de los representantes legales de los alumnos y alumnas en el desarrollo de la respuesta educativa al alumnado con necesidad específica de apoyo educativo, así como para el proceso de identificación de sus necesidades educativas y para el desarrollo de actuaciones de carácter preventivo e inclusivo que se lleven a cabo en el proceso educativo de sus hijos e hijas.
@@ -847,7 +848,7 @@ Artículo 36
 Coordinación con entidades, organismos y otras administraciones
 1.
 Con el fin de hacer efectivo el principio de compromiso de la comunidad educativa y de toda la sociedad en la formación del alumnado de Cantabria establecido en el
-artículo 2, apartado d), de la Ley 6/2008, de 26 de diciembre
+artículo 2, apartado d), de la [Ley 6/2008](../01_marco_normativo_general_y_organico/L6_2008_educacion_cantabria.md), de 26 de diciembre
 , de Educación de Cantabria, la Consejería competente en materia de educación promoverá la colaboración con las distintas administraciones públicas y entidades y organismos, públicos y privados, de ámbito estatal, autonómico o local, tanto para garantizar la adecuada atención a la diversidad del alumnado como para dar respuestas concretas a las necesidades específicas de apoyo educativo, favoreciendo, en todo momento, la inclusión educativa y la inserción sociolaboral de dicho alumnado.
 2.
 La Consejería competente en materia de educación coordinará sus actuaciones con las corporaciones locales, con respecto a los ámbitos competenciales de cada administración, con objeto de lograr una mayor eficacia y aprovechamiento de los recursos destinados a la atención educativa del alumnado con necesidad específica de apoyo educativo.
@@ -1097,7 +1098,7 @@ La Consejería competente en materia de educación velará porque los currículo
 Los centros educativos adoptarán las medidas oportunas para que la selección de recursos educativos y materiales curriculares se realice respetando el principio de igualdad de trato y no discriminación por los motivos a los que se refiere el apartado 1.
 3.
 De conformidad con lo dispuesto en el
-artículo 1, letra l), de la Ley Orgánica 2/2006, de 3 de mayo, de Educación
+artículo 1, letra l), de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación
 , los proyectos educativos de los centros deberán considerar, entre los valores, objetivos y prioridades de actuación, el principio de igualdad de trato y la no discriminación.
 4.
 El proyecto curricular del centro incluirá medidas dirigidas al alumnado que por los motivos expuestos en el apartado 1 o por encontrarse en situación desfavorable debido a razones socioeconómicas, culturales o de otra índole así lo requiera. Asimismo, el plan de convivencia del centro incorporará objetivos y actuaciones tendentes a prevenir y fomentar la igualdad de trato y la no discriminación.
@@ -1187,7 +1188,7 @@ A los efectos de lo dispuesto en el presente Decreto las referencias hechas a fa
 Derogación normativa
 1.
 Queda derogado el
-Decreto 98/2005, de 18 de agosto
+[Decreto 98/2005](./D98_2005_ordenacion_atencion_diversidad_educacion_especial.md), de 18 de agosto
 , de ordenación de la atención a la diversidad en las enseñanzas escolares y la educación preescolar en Cantabria.
 LE0000217643_20050830
 2.
@@ -1207,5 +1208,18 @@ El presente Decreto entrará en vigor en el curso 2019-2020.
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Deroga**: [**D98/2005**](./D98_2005_ordenacion_atencion_diversidad_educacion_especial.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L6/2008**](../01_marco_normativo_general_y_organico/L6_2008_educacion_cantabria.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**D98/2005**](./D98_2005_ordenacion_atencion_diversidad_educacion_especial.md)
 

@@ -27,12 +27,11 @@ tags:
 - Aragón
 relaciones:
   modifica:
-  - norm-ara-oecd1003-2018
+  - norma_id: norm-ara-oecd1003-2018
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-ara-oecd1003-2018
 ---
-
 # Orden ECD/804/2021, de 29 de junio, por la que se modifica la Orden ECD/1003/2018, de 7 de junio, por la que se determinan las actuaciones que contribuyen a promocionar la convivencia, la igualdad y la lucha contra el acoso escolar en las comunidades educativas aragonesas
 
 ## Preámbulo
@@ -43,7 +42,7 @@ Boletín Oficial de Aragón
 Núm. 146
 32360
 DEPARTAMENTO DE EDUCACIÓN, CULTURA Y DEPORTE
-ORDEN ECD/804/2021, de 29 de junio, por la que se modifica la Orden ECD/1003/2018,
+ORDEN ECD/804/2021, de 29 de junio, por la que se modifica la [Orden ECD/1003/2018](./OECD1003_2018_convivencia_igualdad_acoso_escolar_aragon.md),
 de 7 de junio, por la que se determinan las actuaciones que contribuyen a promocionar
 la convivencia, igualdad y la lucha contra el acoso escolar en las comunidades educa­
 tivas aragonesas.
@@ -63,7 +62,7 @@ compensación de las desigualdades educativas, de la atención a la diversidad y
 de apoyo educativo. Igualmente, le corresponde el impulso de los programas de educación
 inclusiva, convivencia escolar e igualdad de género.
 En el “Boletín Oficial de Aragón”, número 116, de 18 de octubre de 2018, se publicó la
-Orden ECD/1003/2018, de 7 de junio, por la que se determinan las actuaciones que contri­
+[Orden ECD/1003/2018](./OECD1003_2018_convivencia_igualdad_acoso_escolar_aragon.md), de 7 de junio, por la que se determinan las actuaciones que contri­
 buyen a promocionar la convivencia, igualdad y la lucha contra el acoso escolar en las comu­
 nidades educativas aragonesas. Dicha Orden establece en el artículo 11 apartado 2 que “los
 centros educativos dispondrán, a partir de la entrada en vigor de la misma, de hasta tres
@@ -78,11 +77,11 @@ alarma para la gestión de la situación de crisis sanitaria ocasionada por el C
 ### artículo 9 apartado 1 establecía la suspensión de la actividad educativa presencial en todos
 
 los centros y etapas, ciclos, grados, cursos y niveles de enseñanza contemplados en el ar­
-tículo 3 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, incluida la enseñanza uni­
+tículo 3 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación, incluida la enseñanza uni­
 versitaria, así como cualesquiera otras actividades educativas o de formación impartidas en
 otros centros públicos o privados, suspensión que se mantuvo mientras permaneció prorro­
 gado el estado de alarma. Por ende, se estima oportuno ampliar el plazo establecido en la
-Orden ECD/1003/2018, de 7 de junio, para la elaboración del Plan de Igualdad por parte de
+[Orden ECD/1003/2018](./OECD1003_2018_convivencia_igualdad_acoso_escolar_aragon.md), de 7 de junio, para la elaboración del Plan de Igualdad por parte de
 los centros educativos.
 En consecuencia, en uso de las competencias atribuidas por el Decreto 108/2020, de 11
 de noviembre, del Gobierno de Aragón, por el que se establece la estructura orgánica del
@@ -126,5 +125,16 @@ FELIPE FACI LÁZARO
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Modifica**: [**Orden ECD/1003/2018**](./OECD1003_2018_convivencia_igualdad_acoso_escolar_aragon.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**Orden ECD/1003/2018**](./OECD1003_2018_convivencia_igualdad_acoso_escolar_aragon.md)
 

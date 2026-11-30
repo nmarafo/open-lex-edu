@@ -25,11 +25,10 @@ tags:
 - Cantabria
 relaciones:
   derogada_por:
-  - norm-ctb-d78-2019
+  - norma_id: norm-ctb-d78-2019
 fundamentos_derecho:
 - norma_id: norm-es-lo-8-1985
 ---
-
 # Decreto 98/2005, de 18 de agosto, de ordenación de la atención a la diversidad en las enseñanzas escolares y la educación especial en Cantabria
 
 ## Preámbulo
@@ -228,7 +227,7 @@ LISMI
 
 , establece los principios de normalización y de sectorización de los servicios, y de integración y de atención individualizada que han de presidir las actuaciones de las Administraciones educativas en todos sus niveles y áreas, en relación a las personas con alguna minusvalía.
 La
-Ley Orgánica 8/1985, de 3 de julio
+[Ley Orgánica 8/1985](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md), de 3 de julio
 , reguladora del Derecho a la Educación, extendió el derecho a la educación básica al alumnado extranjero residente en España y recogió el derecho de éste a recibir las ayudas precisas para compensar posibles carencias de tipo familiar, económico y sociocultural.
 La
 Ley Orgánica 1/1990, de 3 de octubre
@@ -901,9 +900,14 @@ Se autoriza a la Consejería de Educación para dictar, en el ámbito de sus com
 Véase O [CANTABRIA] ECD/11/2014, 11 febrero, que regula la evaluación psicopedagógica en el sistema educativo de la Comunidad Autónoma de Cantabria («B.O.C.» 18 febrero).
 Segunda
 El presente Decreto entrará en vigor a partir del día siguiente al de su publicación en el Boletín Oficial de Cantabria.
+
 ---
 
 ## Relaciones Normativas y Fundamentos de Derecho
 
+### Relaciones Directas
+- **Derogada por**: [**D78/2019**](./D78_2019_ordenacion_atencion_diversidad_centros_docentes_cantabria.md)
+
 ### Fundamentos de Derecho
 - [**LO8_1985 Ley Reguladora del Derecho a la Educacion (LODE)**](../../../estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md)
+

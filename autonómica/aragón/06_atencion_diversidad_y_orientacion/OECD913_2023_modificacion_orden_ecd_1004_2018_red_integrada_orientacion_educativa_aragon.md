@@ -26,12 +26,18 @@ tags:
 - Aragón
 relaciones:
   modifica:
-  - norm-ara-oecd1004-2018
+  - norma_id: norm-ara-oecd1004-2018
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-ara-oecd1004-2018
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-ara-d164-2022
+- norma_id: norm-ara-d188-2017
+- norma_id: norm-ara-o-1005-2018
+- norma_id: norm-ara-oecd1112-2022
+- norma_id: norm-ara-oecd1172-2022
+- norma_id: norm-ara-oecd1173-2022
 ---
-
 # Orden ECD/913/2023, de 11 de julio, por la que se modifica la Orden ECD/1004/2018, de 7 de junio, por la que se regula la Red Integrada de Orientación Educativa en los centros docentes no universitarios sostenidos con fondos públicos de la Comunidad Autónoma de Aragón
 
 ## Preámbulo
@@ -43,10 +49,10 @@ Núm. 136
 27609
 I. Disposiciones Generales
 DEPARTAMENTO DE EDUCACIÓN, CULTURA Y DEPORTE
-ORDEN ECD/913/2023, de 11 de julio, por la que se modifica la Orden ECD/1004/2018,
+ORDEN ECD/913/2023, de 11 de julio, por la que se modifica la [Orden ECD/1004/2018](./OECD1004_2018_red_integrada_orientacion_educativa_aragon.md),
 de 7 de junio, por la que se regula la Red Integrada de Orientación Educativa en los
 centros docentes no universitarios sostenidos con fondos públicos de la Comunidad
-Autónoma de Aragón, y la Orden ECD/1005/2018, de 7 de junio, por la que se regulan las
+Autónoma de Aragón, y la [Orden ECD/1005/2018](./OECD1005_2018_actuaciones_intervencion_educativa_inclusiva.md), de 7 de junio, por la que se regulan las
 actuaciones de intervención educativa inclusiva.
 El Estatuto de Autonomía de Aragón establece en el artículo 21 que los poderes públicos
 aragoneses desarrollarán un modelo educativo de calidad y de interés público que garantice
@@ -68,18 +74,18 @@ educativa inclusiva y la convivencia en las comunidades educativas de la Comunid
 noma de Aragón, para adaptarlo a la nueva tipología de alumnado que requiera una atención
 educativa diferente a la ordinaria.
 En el “Boletín Oficial de Aragón”, número 228, de 24 de noviembre de 2022, se publicó el
-Decreto 164/2022, de 16 de noviembre, del Gobierno de Aragón, por el que se modifica el
-Decreto 188/2017, de 28 de noviembre, del Gobierno de Aragón, por el que se regula la res­
+[Decreto 164/2022](./D164_2022_modificacion_decreto_188_2017_respuesta_educativa_inclusiva_convivencia_aragon.md), de 16 de noviembre, del Gobierno de Aragón, por el que se modifica el
+[Decreto 188/2017](./D188_2017_respuesta_educativa_inclusiva_convivencia.md), de 28 de noviembre, del Gobierno de Aragón, por el que se regula la res­
 puesta educativa inclusiva y la convivencia en las comunidades educativas de la Comunidad
 Autónoma de Aragón.
-Dado que la Orden ECD/1005/2018, de 7 de junio, por la que se regulan las actuaciones
+Dado que la [Orden ECD/1005/2018](./OECD1005_2018_actuaciones_intervencion_educativa_inclusiva.md), de 7 de junio, por la que se regulan las actuaciones
 de intervención educativa inclusiva, fue aprobada en desarrollo y ejecución de lo previsto en
 el citado Decreto, se estima la necesidad de proceder a la modificación de la misma en con­
-cordancia con el Decreto 164/2022, de 16 de noviembre, para adaptar las actuaciones de in­
-tervención educativa tanto a dicho Decreto como a la Orden ECD/1112/2022, de 18 de julio,
+cordancia con el [Decreto 164/2022](./D164_2022_modificacion_decreto_188_2017_respuesta_educativa_inclusiva_convivencia_aragon.md), de 16 de noviembre, para adaptar las actuaciones de in­
+tervención educativa tanto a dicho Decreto como a la [Orden ECD/1112/2022](../03_ordenacion_curricular_y_ensenanzas/OECD1112_2022_curriculo_evaluacion_educacion_primaria.md), de 18 de julio,
 por la que se aprueban el currículo y las características de la evaluación de la Educación
 Primaria y se autoriza su aplicación en los centros docentes de la Comunidad Autónoma de
-Aragón; así como a la Orden ECD/1172/2022, de 2 de agosto, por la que se aprueban el cu­
+Aragón; así como a la [Orden ECD/1172/2022](../03_ordenacion_curricular_y_ensenanzas/OECD1172_2022_curriculo_evaluacion_educacion_secundaria_obligatoria.md), de 2 de agosto, por la que se aprueban el cu­
 rrículo y las características de la evaluación de la Educación Secundaria Obligatoria y se au­
 toriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón.
 Por su parte, el Decreto 108/2020, de 11 de noviembre, del Gobierno de Aragón, por el que
@@ -96,7 +102,7 @@ actuaciones y programas destinados a atender al alumnado con necesidades especí
 apoyo educativo.
 La tramitación de esta Orden se ha realizado conforme a los principios de necesidad, efi­
 cacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia recogidos en el artículo
-129 de la Ley 39/2015, de 1 de diciembre, del Procedimiento Administrativo Común de las
+129 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de diciembre, del Procedimiento Administrativo Común de las
 Administraciones Públicas; de la Ley 2/2009, de 11 de mayo, del Presidente y del Gobierno
 de Aragón; y del Decreto 108/2020, de 11 de noviembre, del Gobierno de Aragón, por el que
 se establece la estructura orgánica del Departamento de Educación, Cultura y Deporte, dado
@@ -127,7 +133,7 @@ Departamento de Educación, Cultura y Deporte, en cumplimiento del Decreto Legis
 1/2022, de 6 de abril, del Gobierno de Aragón, por el que se aprueba el texto refundido de la
 Ley del Presidente o Presidenta y del Gobierno de Aragón, y previo informe del Consejo Es­
 colar de Aragón, dispongo:
-Artículo primero. Modificación de la Orden ECD/1004/2018, de 7 de junio, por la que se
+Artículo primero. Modificación de la [Orden ECD/1004/2018](./OECD1004_2018_red_integrada_orientacion_educativa_aragon.md), de 7 de junio, por la que se
 regula la Red Integrada de Orientación Educativa en los centros docentes no universitarios
 sostenidos con fondos públicos de la Comunidad Autónoma de Aragón.
 Se modifica el apartado 3 del artículo 26 de la siguiente forma:
@@ -135,7 +141,7 @@ Se modifica el apartado 3 del artículo 26 de la siguiente forma:
 centros públicos y privados concertados de la Comunidad Autónoma de Aragón que impartan
 las enseñanzas correspondientes a Educación Infantil, Educación Primaria y Educación Se­
 cundaria, Educación Especial y Formación Profesional.”
-Artículo segundo. Modificación de la Orden ECD/1005/2018, de 7 de junio, por la que se
+Artículo segundo. Modificación de la [Orden ECD/1005/2018](./OECD1005_2018_actuaciones_intervencion_educativa_inclusiva.md), de 7 de junio, por la que se
 regulan las actuaciones de intervención educativa inclusiva.
 Uno. Se modifica el apartado 4 del artículo 9 del siguiente modo:
 “4. Cada centro educativo, en función de sus propias características y necesidades, de­
@@ -984,7 +990,7 @@ d)	 Que no se prevean dificultades sociales ni emocionales en la adaptación al 
 rior.”
 Veinticuatro. Se añade un nuevo artículo 33 bis, que se redacta como sigue:
 “Artículo 33 bis. Realización de bachillerato en tres cursos académicos.
-Conforme a lo previsto en el artículo 10 de la Orden ECD/1173/2022, de 3 de agosto, por
+Conforme a lo previsto en el artículo 10 de la [Orden ECD/1173/2022](../03_ordenacion_curricular_y_ensenanzas/OECD1173_2022_curriculo_evaluacion_bachillerato.md), de 3 de agosto, por
 la que se aprueban el currículo y las características de la evaluación del Bachillerato y se
 autoriza su aplicación en los centros docentes de la Comunidad Autónoma de Aragón, el
 alumno o la alumna podrá realizar el Bachillerato en tres cursos académicos, en régimen or­
@@ -3067,5 +3073,23 @@ DIRECTOR/A DEL SERVICIO PROVINCIAL__________________________________
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Relaciones Directas
+- **Modifica**: [**OECD1004/2018**](./OECD1004_2018_red_integrada_orientacion_educativa_aragon.md)
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**OECD1004/2018**](./OECD1004_2018_red_integrada_orientacion_educativa_aragon.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**D164/2022**](./D164_2022_modificacion_decreto_188_2017_respuesta_educativa_inclusiva_convivencia_aragon.md)
+- [**D188/2017**](./D188_2017_respuesta_educativa_inclusiva_convivencia.md)
+- [**Orden ECD/1005/2018**](./OECD1005_2018_actuaciones_intervencion_educativa_inclusiva.md)
+- [**OECD1112_2022**](../03_ordenacion_curricular_y_ensenanzas/OECD1112_2022_curriculo_evaluacion_educacion_primaria.md)
+- [**OECD1172_2022**](../03_ordenacion_curricular_y_ensenanzas/OECD1172_2022_curriculo_evaluacion_educacion_secundaria_obligatoria.md)
+- [**OECD1173_2022**](../03_ordenacion_curricular_y_ensenanzas/OECD1173_2022_curriculo_evaluacion_bachillerato.md)
 

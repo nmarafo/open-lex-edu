@@ -28,8 +28,12 @@ relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-ast-d60-2022
+- norma_id: norm-es-2018-4480
+- norma_id: norm-es-2021-18812
+- norma_id: norm-es-l-19-2013
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-es-rd-243-2022
 ---
-
 # Resolución de 28 de abril de 2023, de la Consejería de Educación, por la que se regulan aspectos de la ordenación académica de las enseñanzas del Bachillerato y de la evaluación del aprendizaje del alumnado
 
 ## Preámbulo
@@ -158,7 +162,7 @@ Flexibilización de la duración del bachillerato para el alumnado con altas cap
 Artículo 31
 Exención de materias para el alumnado con necesidades educativas especiales
 Artículo 32
-Organización del Bachillerato en tres años académicos para alumnado con necesidades específicas de apoyo educativo con una distribución distinta de la establecida en el anexo IV b) del Decreto 60/2022, de 30 de agosto
+Organización del Bachillerato en tres años académicos para alumnado con necesidades específicas de apoyo educativo con una distribución distinta de la establecida en el anexo IV b) del [Decreto 60/2022](./D60_2022_ordenacion_curriculo_bachillerato.md), de 30 de agosto
 
 ## CAPÍTULO IV.
 
@@ -313,25 +317,25 @@ Entrada en vigor
 . Informe de resultados
 Preámbulo
 El
-Real Decreto 243/2022, de 5 de abril
+[Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril
 , estableció la ordenación y las enseñanzas mínimas del Bachillerato. En su desarrollo se dictó el
-Decreto 60/2022, de 30 de agosto
+[Decreto 60/2022](./D60_2022_ordenacion_curriculo_bachillerato.md), de 30 de agosto
 , por el que se regula la ordenación y se establece el currículo del Bachillerato en el Principado de Asturias.
 Dicho decreto, en su disposición final primera, autoriza a la persona titular de la Consejería competente en materia educativa para dictar cuantas disposiciones sean precisas para su ejecución y desarrollo.
 Procede, en el ámbito de gestión del Principado de Asturias, concretar aspectos de ordenación del Bachillerato, establecer ciertos procedimientos para facilitar la gestión académica de los centros docentes y responder a las necesidades del alumnado y sus familias, así como aspectos de la evaluación del aprendizaje del alumnado y las características y modelos de los documentos oficiales de evaluación.
 En concreto, la presente resolución desarrolla aspectos concernientes a la matrícula, la constitución de grupos de materias, las materias optativas propuestas por los centros docentes, el itinerario educativo del alumnado y los cambios en el mismo, las medidas para facilitar la simultaneidad del Bachillerato y las enseñanzas profesionales de Música o de Danza (entre las que se encuentran las convalidaciones de materias, la exención de la materia de Educación Física y determinadas medidas organizativas de los centros docentes) y la incorporación del alumnado procedente de otras Comunidades Autónomas para continuar sus estudios de Bachillerato en el Principado de Asturias.
 Asimismo, mediante la presente resolución se regula el proceso de evaluación del aprendizaje del alumnado de Bachillerato, la promoción y permanencia, el cálculo de la nota media de la etapa y las condiciones para la obtención del título de Bachiller. Asimismo, se establecen las características y los modelos de los documentos e informes de evaluación, de acuerdo con lo establecido en
 artículos 29 a
-34 del Real Decreto 243/2022, de 5 de abril
+34 del [Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril
 y el capítulo VII del
-Decreto 60/2022, de 30 de agosto
+[Decreto 60/2022](./D60_2022_ordenacion_curriculo_bachillerato.md), de 30 de agosto
 .
 De conformidad con lo dispuesto en el
 
 ### artículo 129.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas
 
 , se hace constar que la presente resolución se ajusta a los principios de buena regulación contenidos en dicho artículo en tanto que la misma es necesaria para llevar a efecto la ejecución y desarrollo de aspectos del
-Decreto 60/2022, de 30 de agosto
+[Decreto 60/2022](./D60_2022_ordenacion_curriculo_bachillerato.md), de 30 de agosto
 , constituyendo el instrumento normativo más idóneo para llevarlo a cabo y alcanzar la consecución de los fines perseguidos. A este respecto, la presente resolución favorece la homogeneidad y coherencia en la aplicación de procedimientos que deben ser comunes a todos los centros docentes que imparten el Bachillerato en el Principado de Asturias simplificando todo lo posible sus trámites administrativos.
 De conformidad con lo previsto en el
 
@@ -339,7 +343,7 @@ De conformidad con lo previsto en el
 
 , con carácter previo a la elaboración del proyecto de resolución, se ha facilitado la participación activa de las personas y entidades potencialmente afectadas, mediante la oportuna consulta pública.
 En su tramitación, se dio cumplimiento al principio de transparencia, sometiéndose a la debida publicación en los términos previstos en la
-Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno
+[Ley 19/2013](../../../estatal/01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md), de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno
 y en la
 Ley del Principado de Asturias 8/2018, de 14 de septiembre, de transparencia, buen gobierno y grupos de interés
 .
@@ -368,7 +372,7 @@ Artículo 1
 Objeto y ámbito de aplicación
 1.
 La presente resolución tiene por objeto regular diversos aspectos de la ordenación académica de las enseñanzas de Bachillerato, de la evaluación del aprendizaje del alumnado, así como las características y modelos de los documentos oficiales de evaluación, de acuerdo con lo establecido en el
-Decreto 60/2022, de 30 de agosto
+[Decreto 60/2022](./D60_2022_ordenacion_curriculo_bachillerato.md), de 30 de agosto
 , por el que se regula la ordenación y se establece el currículo del Bachillerato en el Principado de Asturias.
 2.
 La presente resolución será de aplicación en todos los centros docentes que impartan las enseñanzas del Bachillerato en el Principado de Asturias.
@@ -512,7 +516,7 @@ La resolución de anulación deberá quedar registrada en los documentos oficial
 Contra la resolución de anulación dictada por el Director o Directora de un centro docente público se podrá interponer recurso de alzada en el plazo de un mes, ante la persona titular de la Consejería, de conformidad con lo establecido en los
 artículos 121
 y
-122 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas
+122 de la [Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas
 .
 5.
 La anulación de matrícula conlleva la pérdida de la condición de alumno o alumna del centro docente, del derecho de enseñanza, evaluación, calificación y reserva de plaza en cursos posteriores, debiendo solicitar nueva plaza en el proceso de admisión para reincorporase a los estudios.
@@ -540,7 +544,7 @@ Artículo 11
 Materias que componen el itinerario educativo del alumnado de Bachillerato
 1.
 El alumnado compondrá su itinerario educativo eligiendo una de las modalidades y, en su caso vía, de entre las establecidas en el artículo 8.1 y 8.2 del
-Decreto 60/2022, de 30 de agosto
+[Decreto 60/2022](./D60_2022_ordenacion_curriculo_bachillerato.md), de 30 de agosto
 .
 2.
 Con carácter general, en cada uno de los cursos el itinerario educativo del alumnado de Bachillerato estará integrado por:
@@ -553,7 +557,7 @@ Cuatro materias comunes, de acuerdo con lo dispuesto en el
 b)
 Tres materias específicas de la modalidad y, en su caso vía, de acuerdo con lo dispuesto en los
 artículos 10 a
-13, ambos incluidos, del Decreto 60/2022, de 30 de agosto
+13, ambos incluidos, del [Decreto 60/2022](./D60_2022_ordenacion_curriculo_bachillerato.md), de 30 de agosto
 .
 c)
 Una o dos materias optativas, de acuerdo con lo dispuesto en el
@@ -569,7 +573,7 @@ Además el alumnado podrá cursar la materia de Religión, de acuerdo con lo dis
 ### artículo 8.5
 
 y en la disposición adicional primera del
-Decreto 60/2022, de 30 de agosto
+[Decreto 60/2022](./D60_2022_ordenacion_curriculo_bachillerato.md), de 30 de agosto
 .
 5.
 El alumno o la alumna podrá cambiar su itinerario educativo en el paso del primer al segundo curso, de acuerdo con lo dispuesto en los artículos 19 a 23 de la presente resolución.
@@ -582,7 +586,7 @@ Artículo 12
 Oferta y elección de modalidades y de las materias específicas de modalidad
 1.
 La Consejería competente en materia educativa establecerá anualmente la oferta de las modalidades y, en su caso, vías, que pueden ofrecer los centros docentes públicos, de entre las establecidas en el artículo 8.1 y 8.2 del
-Decreto 60/2022, de 30 de agosto
+[Decreto 60/2022](./D60_2022_ordenacion_curriculo_bachillerato.md), de 30 de agosto
 .
 2.
 Los centros docentes de titularidad privada ofertarán las modalidades y, en su caso, vías, para las que tengan autorización administrativa.
@@ -703,7 +707,7 @@ De acuerdo con lo dispuesto en el
 
 , el alumnado podrá realizar el Bachillerato en tres años académicos, en régimen ordinario, siempre que sus circunstancias personales, permanentes o transitorias, lo aconsejen. En estos casos podrá cursar simultáneamente materias de ambos cursos de Bachillerato.
 La distribución de las materias del Bachillerato organizado en tres años académicos será la establecida en el anexo IV b) del
-Decreto 60/2022, de 30 de agosto
+[Decreto 60/2022](./D60_2022_ordenacion_curriculo_bachillerato.md), de 30 de agosto
 .
 2.
 El alumnado que se encuentre en alguna de las circunstancias establecidas en el
@@ -717,11 +721,11 @@ b)
 Quienes acrediten tener la condición de deportista de alto nivel o de alto rendimiento deberán acompañar a la solicitud de matrícula certificado del Consejo Superior de Deportes que acredite dicha condición.
 c)
 Quienes requieran una atención educativa diferente a la ordinaria por presentar alguna necesidad específica de apoyo educativo podrán solicitar cursar el Bachillerato en tres años académicos con la distribución de materias establecida en el anexo IV b) del
-Decreto 60/2022, de 30 de agosto
+[Decreto 60/2022](./D60_2022_ordenacion_curriculo_bachillerato.md), de 30 de agosto
 , o con una organización diferente más adaptada a sus circunstancias académicas y personales.
 A su solicitud deberán acompañar informe del equipo docente y del profesorado de la especialidad de orientación educativa, bien del centro docente en el que el alumno o la alumna finalizó el cuarto curso de Educación Secundaria Obligatoria, o bien del centro docente en el que se encuentre matriculado en Bachillerato, que aconseje cursar el Bachillerato en tres años académicos.
 En el caso de que se aconseje otra distribución u organización diferente de la establecida en el anexo IV b) del
-Decreto 60/2022, de 30 de agosto
+[Decreto 60/2022](./D60_2022_ordenacion_curriculo_bachillerato.md), de 30 de agosto
 , se estará a lo dispuesto en el artículo 32 de la presente resolución.
 d)
 Quienes aleguen otras circunstancias que justifiquen cursar el Bachillerato en tres años académicos deberán incluir en su solicitud de matrícula la exposición de los motivos, adjuntando la documentación correspondiente.
@@ -735,7 +739,7 @@ Artículo 19
 Cambio de materias del itinerario educativo o cambio de vía dentro de la misma modalidad
 1.
 Un alumno o una alumna que se matricule en segundo curso tras haber cursado el primer curso de Bachillerato en una determinada modalidad o vía podrá matricularse y cursar dentro de su modalidad alguna de las materias de segundo que figuran en el anexo V del
-Decreto 60/2022, de 30 de agosto
+[Decreto 60/2022](./D60_2022_ordenacion_curriculo_bachillerato.md), de 30 de agosto
 o un idioma distinto al cursado en primero en la materia Lengua Extranjera o Segunda Lengua Extranjera, de acuerdo con lo dispuesto en el artículo 20 de la presente resolución.
 2.
 En caso de que opte o deba cursar como pendientes algunas o todas las materias a que se refiere el apartado anterior, las materias específicas de modalidad cursadas y superadas en el primer curso podrán computarse como materias optativas de primero y de segundo curso, sustituyendo incluso a las materias optativas cursadas y superadas, si con ello se mejora la nota media. Asimismo, podrán sustituir a otra u otras materias específicas de la modalidad cursadas, si con ello se mejora la nota media.
@@ -751,11 +755,11 @@ Artículo 20
 Acreditación de conocimientos previos para cursar materias de segundo curso que implican continuidad dentro de la misma modalidad
 1.
 De acuerdo con lo dispuesto en los
-artículos 31.2 del Decreto 60/2022, de 30 de agosto
+artículos 31.2 del [Decreto 60/2022](./D60_2022_ordenacion_curriculo_bachillerato.md), de 30 de agosto
 , la superación de las materias de segundo curso que figuran en el anexo V del decreto estará condicionada a la superación de las correspondientes materias de primer curso indicadas en dicho anexo por implicar continuidad.
 2.
 Dentro de una misma modalidad, el alumnado podrá matricularse de una materia de segundo curso de las que figuran en el anexo V del
-Decreto 60/2022, de 30 de agosto
+[Decreto 60/2022](./D60_2022_ordenacion_curriculo_bachillerato.md), de 30 de agosto
 , siempre que el profesorado que la imparta considere que reúne las condiciones necesarias y acredite los conocimientos previos necesarios para poder seguir con aprovechamiento la materia de segundo, mediante la realización de una prueba que se realizará antes del comienzo del curso.
 3.
 El centro docente establecerá en su concreción curricular los criterios que considere oportunos para la realización de la prueba de acreditación de conocimientos previos.
@@ -767,7 +771,7 @@ La Directora o el Director del centro docente autorizará o no la realización d
 En caso que el resultado de la prueba sea negativo, el alumno o la alumna deberá elegir entre estas dos opciones:
 a)
 Desistir de su solicitud y matricularse de otra materia específica de modalidad que no figure en el anexo V del
-Decreto 60/2022, de 30 de agosto
+[Decreto 60/2022](./D60_2022_ordenacion_curriculo_bachillerato.md), de 30 de agosto
 .
 b)
 Cursar también la materia de primer curso, que tendrá la consideración de materia pendiente, si bien no será computable a efectos de modificar las condiciones en las que ha promocionado a segundo.
@@ -783,7 +787,7 @@ De acuerdo con lo dispuesto en el
 , un alumno o una alumna que haya cursado el primer curso de Bachillerato en una determinada modalidad podrá matricularse en el segundo curso en una modalidad distinta, cumpliendo las siguientes condiciones y criterios generales:
 a)
 En el caso de que deba cursar materias específicas de modalidad de segundo curso que figuran en el anexo V del
-Decreto 60/2022, de 30 de agosto
+[Decreto 60/2022](./D60_2022_ordenacion_curriculo_bachillerato.md), de 30 de agosto
 , deberá cursar las materias específicas de modalidad de primero correspondientes como materias pendientes, si bien no será computable a efectos de modificar las condiciones en las que ha promocionado a segundo, y se estará a lo dispuesto en el apartado 2 del presente artículo.
 b)
 Las materias específicas de modalidad cursadas y superadas en el primer curso podrán computarse como materias optativas de primero y de segundo curso, sustituyendo incluso a las materias optativas cursadas y superadas, si con ello se mejora la nota media.
@@ -927,7 +931,7 @@ Artículo 28
 Atención a la diversidad
 Con carácter general, la atención a la diversidad del alumnado de Bachillerato se regirá por lo dispuesto en los
 artículos 21 a
-25, ambos incluidos, del Decreto 60/2022, de 30 de agosto
+25, ambos incluidos, del [Decreto 60/2022](./D60_2022_ordenacion_curriculo_bachillerato.md), de 30 de agosto
 , así como en lo establecido en los artículos 28 a 31 de la presente resolución.
 Artículo 29
 Ajustes razonables para el alumnado que presenta necesidades educativas especiales
@@ -984,7 +988,7 @@ Las calificaciones de las materias para las que se haya autorizado la exención 
 6.
 Las calificaciones de las materias para las que se autorice la exención total no se anotarán en los documentos de evaluación. En su lugar se escribirá la palabra «Exención» (EX) y se diligenciará en los mismos términos expuestos en el párrafo anterior. En este caso la nota media del Bachillerato se calculará sin tener en cuenta esta materia.
 Artículo 32
-Organización del Bachillerato en tres años académicos para alumnado con necesidades específicas de apoyo educativo con una distribución distinta de la establecida en el anexo IV b) del Decreto 60/2022, de 30 de agosto
+Organización del Bachillerato en tres años académicos para alumnado con necesidades específicas de apoyo educativo con una distribución distinta de la establecida en el anexo IV b) del [Decreto 60/2022](./D60_2022_ordenacion_curriculo_bachillerato.md), de 30 de agosto
 1.
 Para el alumnado que curse el Bachillerato en tres años académicos por presentar necesidades específicas de apoyo educativo, podrá adoptarse una distribución de las materias distinta de la establecida en el anexo IV, previa autorización de la dirección competente en materia de ordenación académica. En este caso el alumnado podrá permanecer en la etapa un máximo de seis cursos escolares, de acuerdo con el
 
@@ -1086,7 +1090,7 @@ artículos 31
 ,
 32
 y
-33 del Decreto 60/2022, de 30 de agosto
+33 del [Decreto 60/2022](./D60_2022_ordenacion_curriculo_bachillerato.md), de 30 de agosto
 .
 5.
 En las sesiones de evaluación final de curso ordinaria y extraordinaria, también se cumplimentarán las actas de evaluación final de curso que se establecen en el artículo 49 de la presente resolución.
@@ -1143,7 +1147,7 @@ Promoción y titulación
 La promoción y la titulación del alumnado se realizará de acuerdo con lo dispuesto en los
 artículos 31
 y
-32, respectivamente, del Decreto 60/2022, de 30 de agosto
+32, respectivamente, del [Decreto 60/2022](./D60_2022_ordenacion_curriculo_bachillerato.md), de 30 de agosto
 .
 2.
 Para la obtención del título de Bachiller desde otras enseñanzas, se estará a lo dispuesto en el
@@ -1286,9 +1290,9 @@ De acuerdo con lo dispuesto en el
 El historial académico y, en su caso, el informe personal por traslado se consideran documentos básicos para garantizar la movilidad del alumnado por todo el territorio nacional.
 3.
 Los documentos oficiales de evaluación deberán recoger siempre la referencia al
-Real Decreto 243/2022, de 5 de abril
+[Real Decreto 243/2022](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md), de 5 de abril
 y al
-Decreto 60/2022, de 30 de agosto
+[Decreto 60/2022](./D60_2022_ordenacion_curriculo_bachillerato.md), de 30 de agosto
 .
 4.
 Cuando en un centro docente ubicado en el Principado de Asturias se reciban historiales académicos e informes personales por traslado emitidos en un centro docente de una comunidad autónoma cuya lengua tenga estatutariamente atribuido carácter oficial, se estará a lo dispuesto en el
@@ -1375,7 +1379,7 @@ De conformidad con lo establecido en el
 , para la aplicación de lo previsto en el apartado quinto de la disposición adicional primera del precitado real decreto, se calculará y se hará constar en los documentos oficiales de evaluación una nota media normalizada, calculada sin tomar en cuenta la calificación de la materia de Religión.
 5.
 La nota media del alumnado que hubiera cursado el primer curso de Bachillerato en un sistema educativo extranjero se calculará de acuerdo con lo dispuesto en la
-Resolución de 23 de marzo de 2018
+[Resolución de 23 de marzo de 2018](../../../estatal/02_gestion_y_administracion_centros/R23_3_2018_secretaria_estado_educacion_formacion_profesional_universidades.md)
 , de la Secretaría de Estado de Educación, Formación Profesional y Universidades, por la que se establecen las instrucciones para el cálculo de la calificación final que debe figurar en las credenciales de convalidación por 1.º de Bachillerato y de homologación de títulos extranjeros al título de Graduado o Graduada en Educación Secundaria Obligatoria y al de Bachiller español (BOE de 3 de abril).
 Artículo 48
 Matrícula de honor y mención honorífica
@@ -1455,7 +1459,7 @@ h)
 La nota media de las calificaciones de la etapa calculada de acuerdo con lo establecido en los
 artículos 32
 y
-33 del Decreto 60/2022, de 30 de agosto
+33 del [Decreto 60/2022](./D60_2022_ordenacion_curriculo_bachillerato.md), de 30 de agosto
 .
 i)
 La nota media de Bachillerato normalizada.
@@ -1497,7 +1501,7 @@ g)
 La nota media de las calificaciones de la etapa calculada de acuerdo con lo establecido en los
 artículos 32
 y
-33 del Decreto 60/2022, de 30 de agosto
+33 del [Decreto 60/2022](./D60_2022_ordenacion_curriculo_bachillerato.md), de 30 de agosto
 .
 h)
 La nota media de Bachillerato normalizada.
@@ -1676,14 +1680,14 @@ Evaluación del aprendizaje del alumnado de segundo curso durante el año acadé
 1.
 Durante el año académico 2022-2023 para la evaluación del alumnado de segundo curso de Bachillerato, se estará a lo dispuesto en la siguiente normativa:
 a)
-Real Decreto 984/2021, de 16 de noviembre
+[Real Decreto 984/2021](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md), de 16 de noviembre
 , por el que se regulan la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional.
 b)
 Decreto 42/2015, de 10 de junio
 , por el que se regula la ordenación y se establece el currículo del Bachillerato en el Principado de Asturias.
 c)
 Resolución de 26 de mayo de 2016, de la Consejería de Educación y Cultura, por la que se regula el proceso de evaluación del aprendizaje del alumnado de bachillerato y se establecen el procedimiento para asegurar la evaluación objetiva y los modelos de los documentos oficiales de evaluación, en los aspectos que no contradigan lo establecido en el
-Real Decreto 984/2021, de 16 de noviembre
+[Real Decreto 984/2021](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md), de 16 de noviembre
 .
 d)
 Resolución de 1 de diciembre de 2021, de la Consejería de Educación, por la que se aprueban instrucciones sobre la evaluación y la promoción en la Educación Primaria, así como la evaluación, la promoción y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la Formación Profesional.
@@ -1697,7 +1701,7 @@ Repetición de segundo curso durante el año académico 2023-2024
 El alumnado que habiendo cursado previamente las enseñanzas del Bachillerato de acuerdo con lo dispuesto en el
 Real Decreto 1105/2014, de 26 de diciembre
 , opte en el año académico 2023-2024 por la repetición parcial del segundo curso únicamente cursará las materias no superadas en el último año académico en el que estuvo matriculado de acuerdo con el currículo establecido en el
-Decreto 60/2022, de 30 agosto
+[Decreto 60/2022](./D60_2022_ordenacion_curriculo_bachillerato.md), de 30 agosto
 .
 2.
 En todo caso, para obtener el título de Bachillerato deberá haber cursado o, en su caso, cursar de forma adicional la totalidad de las materias que componen el itinerario establecido en el artículo 11 de la presente resolución, aplicando las sustituciones que procedan en cada caso y las equivalencias de materias que se establezcan en la normativa básica de carácter estatal.
@@ -1715,7 +1719,7 @@ En tanto que no se desarrolle la firma con certificado digital de los documentos
 
 Autorización de materias optativas para el año académico 2023-2024
 Durante el año académico 2023-2024 como materia optativa propia del centro para cada curso podrá ofertarse una materia de libre configuración propuesta por el centro que ya hubiera sido autorizada para cada modalidad o para todas las modalidades con anterioridad a la entrada en vigor del
-Decreto 60/2022, de 30 de agosto
+[Decreto 60/2022](./D60_2022_ordenacion_curriculo_bachillerato.md), de 30 de agosto
 .
 
 ### Disposición transitoria quinta
@@ -1827,5 +1831,18 @@ Informe de resultados
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**D60_2022**](./D60_2022_ordenacion_curriculo_bachillerato.md)
+- [**BOE-A-2018-4480**](../../../estatal/02_gestion_y_administracion_centros/R23_3_2018_secretaria_estado_educacion_formacion_profesional_universidades.md)
+- [**BOE-A-2021-18812**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md)
+- [**L19_2013 Transparencia y Buen Gobierno**](../../../estatal/01_marco_normativo_general_y_organico/L19_2013_transparencia_acceso_informacion_publica_buen_gobierno.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**RD243_2022 Ordenacion y Ensenanzas Minimas del Bachillerato**](../../../estatal/03_ordenacion_curricular_y_ensenanzas/RD243_2022_establecen_ordenacion_ensenanzas_minimas_bachillerato.md)
 

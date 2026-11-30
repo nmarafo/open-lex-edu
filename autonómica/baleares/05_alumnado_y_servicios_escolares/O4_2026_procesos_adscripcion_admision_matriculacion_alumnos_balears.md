@@ -30,8 +30,15 @@ relaciones: {}
 fundamentos_derecho:
 - norma_id: norm-es-lo-2-2006
 - norma_id: norm-bal-l1-2022
+- norma_id: norm-es-l-39-2015
+- norma_id: norm-bal-d30-2023
+- norma_id: norm-bal-d39-2011
+- norma_id: norm-bal-d4-2023
+- norma_id: norm-bal-d40-2025
+- norma_id: norm-bal-d41-2025
+- norma_id: norm-bal-d42-2025
+- norma_id: norm-bal-d43-2025
 ---
-
 # Orden 4/2026, de 24 de febrero, del consejero de Educación y Universidades, por la que se regulan los procesos de adscripción, admisión y matriculación de alumnos en los centros sostenidos total o parcialmente con fondos públicos en las enseñanzas de segundo ciclo de educación infantil, educación primaria, educación secundaria obligatoria, bachillerato y educación especial de las Illes Balears
 
 ## Preámbulo
@@ -191,34 +198,34 @@ artículos 84
 ,
 87
 y
-109 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE)
+109 de la [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE)
 , modificada por la
 Ley Orgánica 3/2020, de 29 de diciembre
 , corresponde a las Administraciones educativas programar la enseñanza y determinar la oferta de plazas escolares, de acuerdo con las necesidades de escolarización, con el fin de garantizar el derecho a la educación en condiciones de igualdad. Las administraciones educativas deben garantizar una escolarización adecuada y equilibrada de todo el alumnado, especialmente del alumnado con necesidades específicas de apoyo educativo (NESE).
 En las Illes Balears, la
-Ley 1/2022, de 8 de marzo
+[Ley 1/2022](../01_marco_normativo_general_y_organico/L1_2022_educacion_illes_balears.md), de 8 de marzo
 , de educación de las Illes Balears, refuerza estos principios y determina que los procesos de admisión y matriculación deben garantizar el acceso en condiciones de igualdad a una educación de calidad, combinando criterios de equidad, proximidad y pluralidad de la oferta. Por su parte, el artículo 7 atribuye al Gobierno autonómico la competencia de regular el primer ciclo de educación infantil (0-3 años), con el objetivo de universalizarlo y garantizar una educación equitativa y de calidad, incluyendo la creación y redistribución de plazas en función de la oferta existente en cada municipio o zona escolar.
 En desarrollo de este marco, el
 Decreto 43/2024, de 27 de septiembre
 , por el que se establece el régimen de admisión de alumnos en los centros educativos sostenidos total o parcialmente con fondos públicos de la Comunidad Autónoma de las Illes Balears y se modifican el
-Decreto 30/2023, de 22 de mayo
+[Decreto 30/2023](./D30_2023_transporte_escolar_centros_educativos_publicos.md), de 22 de mayo
 , y el Texto consolidado del
 Decreto 23/2020, de 31 de julio
 , establece el régimen de admisión del alumnado en los centros sostenidos total o parcialmente con fondos públicos. Este decreto fija el marco básico de los procesos de adscripción, admisión y matriculación, y encomienda a una orden del consejero competente en materia de educación su desarrollo reglamentario para garantizar su aplicación homogénea y estable en todo el territorio de la comunidad autónoma. La disposición final tercera del mismo decreto autoriza al consejero de Educación y Universidades a dictar las disposiciones necesarias para su desarrollo. En ejercicio de esta habilitación, y de acuerdo con la normativa citada, se dicta la presente Orden.
 Asimismo, hay que tener presente el
-Decreto 39/2011, de 29 de abril
+[Decreto 39/2011](../06_atencion_diversidad_y_orientacion/D39_2011_atencion_diversidad_orientacion_educativa_balears.md), de 29 de abril
 , por el que se regula la atención a la diversidad y la orientación educativa en los centros educativos no universitarios sostenidos con fondos públicos, que establece el marco de escolarización del alumnado con NESE, y fija la reserva de plazas, la distribución equilibrada y los criterios para determinar la modalidad de escolarización más adecuada, de acuerdo con los principios de inclusión y normalización.
 La presente Orden, al regular los procesos de adscripción, admisión y matriculación, debe respetar y aplicar este marco normativo, dado que los mecanismos de escolarización equilibrada, la reserva de plazas y la determinación de apoyos educativos constituyen elementos esenciales del proceso de escolarización y no pueden desvincularse del régimen de atención a la diversidad establecido en el citado Decreto.
 También debe tenerse en cuenta el conjunto de decretos de currículo vigentes en las Illes Balears -
-Decreto 40/2025, de 1 de agosto
+[Decreto 40/2025](../03_ordenacion_curricular_y_ensenanzas/D40_2025_ordenacion_curriculo_educacion_infantil_balears.md), de 1 de agosto
 , por el que se establecen la ordenación y el currículo de la educación infantil en las Illes Balears;
-Decreto 41/2025, de 1 de agosto
+[Decreto 41/2025](../03_ordenacion_curricular_y_ensenanzas/D41_2025_ordenacion_curriculo_educacion_primaria_balears.md), de 1 de agosto
 , por el que se establecen la ordenación y el currículo de la educación primaria en las Illes Balears;
-Decreto 42/2025, de 1 de agosto
+[Decreto 42/2025](../03_ordenacion_curricular_y_ensenanzas/D42_2025_ordenacion_curriculo_educacion_secundaria_obligatoria_balears.md), de 1 de agosto
 , por el que se establecen la ordenación y el currículo de la educación secundaria obligatoria en las Illes Balears y se modifica el
-Decreto 4/2023, de 13 de febrero
+[Decreto 4/2023](../02_gestion_y_administracion_centros/D4_2023_reglamento_organico_escuelas_infantiles_publicas_primer_ciclo.md), de 13 de febrero
 , por el que se aprueba el Reglamento Orgánico de las escuelas infantiles públicas, los colegios de educación primaria, los colegios de educación infantil y primaria, los colegios de educación infantil y primaria integrados con enseñanzas elementales de música, los colegios de educación infantil y primaria integrados con educación secundaria y los institutos de educación secundaria de la Comunidad Autónoma de las Illes Balears; y
-Decreto 43/2025, de 1 de agosto
+[Decreto 43/2025](../03_ordenacion_curricular_y_ensenanzas/D43_2025_ordenacion_curriculo_bachillerato_balears.md), de 1 de agosto
 , por el que se establecen la ordenación y el currículo del bachillerato en las Illes Balears que garantizan la coherencia pedagógica y la continuidad entre etapas, y establecen principios de inclusión, equidad y atención a la diversidad que deben ser coherentes con el régimen de admisión y matriculación.
 La mención de estos decretos responde a que los procesos de adscripción, admisión y matriculación no pueden disociarse de la estructura y organización de las etapas educativas que estos regulan, dado que la configuración de los niveles, las transiciones entre etapas, la ordenación académica y los criterios pedagógicos inciden directamente en la planificación de la oferta de plazas, en las adscripciones entre centros y en la continuidad del alumnado dentro del sistema educativo.
 La presente Orden regula, por tanto, los procesos de adscripción, admisión y matriculación del alumnado, la composición y funciones de las comisiones de escolarización, la delimitación de zonas escolares y la reserva de plazas, así como otros aspectos comunes a todos los centros sostenidos con fondos públicos, incluyendo el primer ciclo de educación infantil.
@@ -230,9 +237,9 @@ En la elaboración de la presente Orden, que desarrolla el Decreto 43/2024, se h
 En cuanto a los principios de necesidad y eficacia, esta Orden constituye el instrumento normativo necesario para garantizar la aplicación efectiva del Decreto 43/2024, dado que este prevé expresamente su desarrollo mediante una norma con rango de orden. Así, se da cumplimiento a la necesidad de regular con precisión los procesos de escolarización en las diferentes etapas educativas, de acuerdo con los criterios establecidos por el decreto.
 En relación con el principio de proporcionalidad, la regulación se ha limitado a los aspectos imprescindibles para garantizar una escolarización equitativa, transparente y coherente con las necesidades detectadas en el sistema educativo. Se han introducido las concreciones necesarias para desarrollar aspectos normativos generales, para garantizar una mayor claridad y coherencia jurídica y evitar una intensidad reguladora excesiva.
 El principio de seguridad jurídica se ha respetado mediante una redacción clara y coherente con la normativa estatal y europea vigente, especialmente con la
-Ley Orgánica 2/2006, de 3 de mayo, de educación
+[Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de educación
 , y con la
-Ley 1/2022, de 8 de marzo
+[Ley 1/2022](../01_marco_normativo_general_y_organico/L1_2022_educacion_illes_balears.md), de 8 de marzo
 , de educación de las Illes Balears, y se ha asegurado que la regulación se integra de manera armoniosa en el ordenamiento jurídico general.
 De acuerdo con el principio de transparencia, se ha llevado a cabo una consulta pública previa a la elaboración del proyecto normativo, en cumplimiento del
 
@@ -352,7 +359,7 @@ Las resoluciones anuales deben publicarse en el Boletín Oficial de las Illes Ba
 Zonas escolares, reserva y gestión de plazas
 Artículo 5
 Principios generales de la oferta de plazas escolares
-La Consejería de Educación y Universidades debe procurar una oferta suficiente de plazas escolares en los centros sostenidos total o parcialmente con fondos públicos, de acuerdo con lo establecido en el artículo 2 del Decreto 43/2024, y debe garantizar una oferta suficiente y adecuada de plazas para el alumnado con necesidades educativas especiales (NEE), tanto en centros ordinarios como en centros específicos, y debe asegurar su escolarización en condiciones de equidad e inclusión, de acuerdo con lo establecido en el Decreto 39/2011 y el Decreto 43/2024.
+La Consejería de Educación y Universidades debe procurar una oferta suficiente de plazas escolares en los centros sostenidos total o parcialmente con fondos públicos, de acuerdo con lo establecido en el artículo 2 del Decreto 43/2024, y debe garantizar una oferta suficiente y adecuada de plazas para el alumnado con necesidades educativas especiales (NEE), tanto en centros ordinarios como en centros específicos, y debe asegurar su escolarización en condiciones de equidad e inclusión, de acuerdo con lo establecido en el [Decreto 39/2011](../06_atencion_diversidad_y_orientacion/D39_2011_atencion_diversidad_orientacion_educativa_balears.md) y el Decreto 43/2024.
 Artículo 6
 Delimitación de zonas escolares
 1.
@@ -514,7 +521,7 @@ Artículo 17
 Tramitación telemática del proceso de escolarización
 1.
 La Consejería de Educación y Universidades debe ofrecer, con carácter general, la posibilidad de formalizar por vía telemática las solicitudes de adscripción, admisión y matrícula a los centros sostenidos total o parcialmente con fondos públicos, mediante la plataforma informática para la gestión educativa que determine de acuerdo con la
-Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas
+[Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md), de 1 de octubre, del procedimiento administrativo común de las administraciones públicas
 .
 2.
 Los centros educativos deben configurar y habilitar previamente los trámites telemáticos de matrícula y revisar su correcta configuración. Asimismo, deben publicar en su página web las instrucciones dirigidas a las familias, de acuerdo con el modelo orientativo facilitado por la Consejería.
@@ -608,7 +615,7 @@ Resueltas las reclamaciones, los centros publicarán las listas definitivas, de 
 Contra la lista definitiva de alumnado admitido y excluido se puede interponer recurso de alzada ante la Dirección General de Planificación y Gestión Educativas en el plazo de un mes, a contar a partir del día siguiente al de la publicación de la lista. La resolución del recurso pone fin a la vía administrativa.
 5.
 Las resoluciones dictadas en este procedimiento deben ser motivadas y notificadas conforme a la
-Ley 39/2015
+[Ley 39/2015](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
 .
 6.
 La presentación de reclamaciones o recursos no suspende el calendario ni los plazos del proceso de escolarización.
@@ -655,7 +662,7 @@ Excepcionalmente, cuando se haya perdido el contacto con la familia, previa apli
 Las bajas y anulaciones de matrícula del alumnado de bachillerato se regulan en los
 artículos 26
 y
-27 del Decreto 43/2025, de 1 de agosto
+27 del [Decreto 43/2025](../03_ordenacion_curricular_y_ensenanzas/D43_2025_ordenacion_curriculo_bachillerato_balears.md), de 1 de agosto
 , por el que se establecen la ordenación y el currículo del bachillerato en las Illes Balears.
 5.
 En el caso del primer ciclo de educación infantil, el Servicio de Escolarización, Títulos y Legalizaciones establecerá mediante resolución anual los mecanismos necesarios para garantizar la ocupación efectiva de las plazas existentes, sin perjuicio de lo que establezcan las disposiciones normativas específicas, instrucciones u orientaciones emitidas por otras direcciones generales competentes.
@@ -852,5 +859,21 @@ Esta Orden entra en vigor al día siguiente de su publicación en el Boletín Of
 ## Referencias Normativas
 
 ### Fundamentos de Derecho
-- [Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE-LOMLOE)](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [Ley Orgánica 2/2006](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md), de 3 de mayo, de Educación (LOE-LOMLOE)
+
+---
+
+## Relaciones Normativas y Fundamentos de Derecho
+
+### Fundamentos de Derecho
+- [**LO2_2006 Ley Organica de Educacion**](../../../estatal/01_marco_normativo_general_y_organico/LO2_2006_educacion_texto_consolidado_modificaciones_lomloe.md)
+- [**L 1/2022**](../01_marco_normativo_general_y_organico/L1_2022_educacion_illes_balears.md)
+- [**L39_2015 Procedimiento Administrativo Comun**](../../../estatal/01_marco_normativo_general_y_organico/L39_2015_procedimiento_administrativo_comun_administraciones_publicas.md)
+- [**D30/2023**](./D30_2023_transporte_escolar_centros_educativos_publicos.md)
+- [**D39/2011**](../06_atencion_diversidad_y_orientacion/D39_2011_atencion_diversidad_orientacion_educativa_balears.md)
+- [**D4/2023**](../02_gestion_y_administracion_centros/D4_2023_reglamento_organico_escuelas_infantiles_publicas_primer_ciclo.md)
+- [**D40/2025**](../03_ordenacion_curricular_y_ensenanzas/D40_2025_ordenacion_curriculo_educacion_infantil_balears.md)
+- [**D41/2025**](../03_ordenacion_curricular_y_ensenanzas/D41_2025_ordenacion_curriculo_educacion_primaria_balears.md)
+- [**D42/2025**](../03_ordenacion_curricular_y_ensenanzas/D42_2025_ordenacion_curriculo_educacion_secundaria_obligatoria_balears.md)
+- [**D43/2025**](../03_ordenacion_curricular_y_ensenanzas/D43_2025_ordenacion_curriculo_bachillerato_balears.md)
 
