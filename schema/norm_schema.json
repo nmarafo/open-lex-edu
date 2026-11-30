@@ -109,7 +109,7 @@
     },
     "fuente_oficial": {
       "type": "string",
-      "pattern": "^https?://.*(boe\\.es|gobiernodecanarias\\.org|sede\\.gobiernodecanarias\\.org|gobcan\\.es|eur-lex\\.europa\\.eu|juriscan|bocm\\.es|madrid\\.org|comunidad\\.madrid|juntadeandalucia\\.es|aragon\\.es|asturias\\.es|caib\\.es|cantabria\\.es|castillalamancha\\.es|jccm\\.es|jcyl\\.es|gencat\\.cat|juntaex\\.es|xunta\\.gal|larioja\\.org|carm\\.es|navarra\\.es|euskadi\\.eus|gva\\.es|noticias\\.juridicas\\.com|d2eb79appvasri\\.cloudfront\\.net|vlex|iberley).*"
+      "pattern": "^https?://.*(boe\\.es|gobiernodecanarias\\.org|sede\\.gobiernodecanarias\\.org|gobcan\\.es|eur-lex\\.europa\\.eu|juriscan|bocm\\.es|madrid\\.org|comunidad\\.madrid|juntadeandalucia\\.es|aragon\\.es|asturias\\.es|caib\\.es|cantabria\\.es|castillalamancha\\.es|jccm\\.es|jcyl\\.es|gencat\\.cat|juntaex\\.es|xunta\\.gal|larioja\\.org|carm\\.es|navarra\\.es|euskadi\\.eus|gva\\.es|ceuta\\.es|melilla\\.es|bomemelilla\\.es|educacionfpydeportes\\.gob\\.es|educacionyfp\\.gob\\.es|noticias\\.juridicas\\.com|d2eb79appvasri\\.cloudfront\\.net|vlex|iberley).*"
     },
     "fuente_juriscan": {
       "type": "string"

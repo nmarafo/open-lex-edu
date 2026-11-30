@@ -1,5 +1,5 @@
 version: '1.0'
-total_normas: 1464
+total_normas: 1551
 normas:
   norm-and-d-154-2022:
     id: norm-and-d-154-2022
@@ -17486,6 +17486,394 @@ normas:
     - acreditacion
     - cataluna
     path: autonómica/cataluña/08_personal_docente/R9_9_2026_acreditacion_nivel_c2_competencia_digital_docente.md
+  norm-ceu-d-2017-11-10-reglamento-gobierno-servicios:
+    id: norm-ceu-d-2017-11-10-reglamento-gobierno-servicios
+    codigo_sintetizado: BOCCE-5729-780
+    titulo: Aprobación definitiva y texto íntegro del Reglamento de Gobierno y los
+      Servicios de la Administración de la Ciudad de Ceuta.
+    jurisdiccion: Ceuta
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2017-11-10'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 01_marco_normativo_general_y_organico
+    subcategoria: Organización y régimen jurídico de la Ciudad Autónoma de Ceuta
+    tags:
+    - reglamento-gobierno
+    - estructura-administrativa
+    - ceuta
+    path: autonómica/ceuta/01_marco_normativo_general_y_organico/D10_11_2017_reglamento_gobierno_servicios_administracion_ciudad_ceuta.md
+  norm-ceu-d-2024-11-12-reglamento-rof-servicios:
+    id: norm-ceu-d-2024-11-12-reglamento-rof-servicios
+    codigo_sintetizado: BOCCE-6460-835
+    titulo: Aprobación definitiva del Reglamento de Organización y Funcionamiento
+      de los Servicios Administrativos de la Ciudad y sobre la Relación de Puestos
+      de Trabajo de la Ciudad de Ceuta.
+    jurisdiccion: Ceuta
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2024-11-12'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 01_marco_normativo_general_y_organico
+    subcategoria: Organización y régimen jurídico de la Ciudad Autónoma de Ceuta
+    tags:
+    - rof-servicios
+    - organizacion-administrativa
+    - ceuta
+    path: autonómica/ceuta/01_marco_normativo_general_y_organico/D12_11_2024_reglamento_organizacion_funcionamiento_servicios_administrativos_ceuta.md
+  norm-ceu-lo-1-1995:
+    id: norm-ceu-lo-1-1995
+    codigo_sintetizado: BOE-A-1995-6358
+    titulo: Ley Orgánica 1/1995, de 13 de marzo, de Estatuto de Autonomía de Ceuta.
+    jurisdiccion: Ceuta
+    ambito: Autonómico
+    tipo_disposicion: Ley Orgánica
+    fecha_publicacion: '1995-03-14'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 01_marco_normativo_general_y_organico
+    subcategoria: Estatuto de Autonomía de Ceuta
+    tags:
+    - estatuto-autonomia
+    - ceuta
+    path: autonómica/ceuta/01_marco_normativo_general_y_organico/LO1_1995_estatuto_autonomia_ceuta.md
+  norm-ceu-o-2009-06-04-foro-educacion:
+    id: norm-ceu-o-2009-06-04-foro-educacion
+    codigo_sintetizado: BOE-A-2009-9624
+    titulo: Orden EDU/1499/2009, de 4 de junio, por la que se crea el Foro de la Educación
+      en la Ciudad de Ceuta.
+    jurisdiccion: Ceuta
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2009-06-10'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 01_marco_normativo_general_y_organico
+    subcategoria: Órganos consultivos y participación educativa
+    tags:
+    - foro-educacion
+    - participacion
+    - ceuta
+    path: autonómica/ceuta/01_marco_normativo_general_y_organico/O4_6_2009_orden_edu_1499_2009_foro_educacion_ciudad_ceuta.md
+  norm-ceu-d-2001-11-23-reglamento-guarderias-infantiles:
+    id: norm-ceu-d-2001-11-23-reglamento-guarderias-infantiles
+    codigo_sintetizado: CEUTA-REGL-GUARDERIAS
+    titulo: Reglamento de organización y funcionamiento de guarderías infantiles de
+      23 de noviembre de 2001, de la Ciudad Autónoma de Ceuta.
+    jurisdiccion: Ceuta
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2001-11-23'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Escuelas y guarderías infantiles municipales
+    tags:
+    - guarderias-infantiles
+    - primer-ciclo-infantil
+    - reglamento
+    - ceuta
+    path: autonómica/ceuta/02_gestion_y_administracion_centros/D23_11_2001_reglamento_organizacion_funcionamiento_guarderias_infantiles_ceuta.md
+  norm-ceu-r-2026-03-03-adenda-escuela-infantil:
+    id: norm-ceu-r-2026-03-03-adenda-escuela-infantil
+    codigo_sintetizado: BOE-A-2026-5594
+    titulo: Resolución de 3 de marzo de 2026, de la Secretaría General Técnica, por
+      la que se publica la Adenda al Convenio con la Ciudad de Ceuta, para la creación
+      de una nueva escuela infantil de primer ciclo, con cargo al Mecanismo de Recuperación,
+      Transformación y Resiliencia.
+    jurisdiccion: Ceuta
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-03-10'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Convenios de infraestructuras y escuelas infantiles
+    tags:
+    - escuela-infantil
+    - primer-ciclo
+    - convenio
+    - mrr
+    - ceuta
+    path: autonómica/ceuta/02_gestion_y_administracion_centros/R3_3_2026_adenda_convenio_creacion_escuela_infantil_primer_ciclo_ceuta.md
+  norm-ceu-rd-996-2018:
+    id: norm-ceu-rd-996-2018
+    codigo_sintetizado: BOE-A-2018-11335
+    titulo: Real Decreto 996/2018, de 3 de agosto, por el que se crea la Escuela de
+      Arte de Ceuta y se regula su funcionamiento.
+    jurisdiccion: Ceuta
+    ambito: Autonómico
+    tipo_disposicion: Real Decreto
+    fecha_publicacion: '2018-08-08'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Creación y régimen jurídico de centros en Ceuta
+    tags:
+    - escuela-arte
+    - centros-docentes
+    - ceuta
+    path: autonómica/ceuta/02_gestion_y_administracion_centros/RD996_2018_creacion_funcionamiento_escuela_arte_ceuta.md
+  norm-ceu-r-2026-plan-anual-inspeccion:
+    id: norm-ceu-r-2026-plan-anual-inspeccion
+    codigo_sintetizado: MEFD-CEU-PAIE-2026-2027
+    titulo: Plan Anual de Actuación del Servicio de Inspección Técnica Educativa de
+      Ceuta para el curso 2026-2027.
+    jurisdiccion: Ceuta
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-08-07'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Inspección educativa en Ceuta
+    tags:
+    - inspeccion-educativa
+    - plan-anual
+    - 2026-2027
+    - ceuta
+    path: autonómica/ceuta/04_organizacion_escolar_y_funcionamiento/R2026_plan_anual_actuacion_servicio_inspeccion_educativa_ceuta_2026_2027.md
+  norm-ceu-r-2026-09-04-instrucciones-inicio-curso:
+    id: norm-ceu-r-2026-09-04-instrucciones-inicio-curso
+    codigo_sintetizado: MEFD-CEU-INICIO-2026-2027
+    titulo: Resolución de 4 de septiembre de 2026, conjunta de la Secretaría de Estado
+      de Educación y de la Secretaría General de Formación Profesional, sobre las
+      instrucciones de inicio de curso 2026-2027 en Ceuta.
+    jurisdiccion: Ceuta
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-04'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Instrucciones de inicio de curso Ceuta
+    tags:
+    - inicio-curso
+    - instrucciones
+    - 2026-2027
+    - ceuta
+    path: autonómica/ceuta/04_organizacion_escolar_y_funcionamiento/R4_9_2026_resolucion_conjunta_instrucciones_inicio_curso_ceuta_2026_2027.md
+  norm-ceu-r-2026-bases-escuelas-infantiles:
+    id: norm-ceu-r-2026-bases-escuelas-infantiles
+    codigo_sintetizado: CEUTA-EEII-2026-2027
+    titulo: Bases reguladoras para la concesión de plazas de primer ciclo de Educación
+      Infantil (0-3 años) para el curso 2026/2027, en las Escuelas Infantiles y Centros
+      de Educación Infantil contratados por la Ciudad Autónoma de Ceuta.
+    jurisdiccion: Ceuta
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-03-01'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: Admisión escuelas infantiles 0-3 años
+    tags:
+    - escuelas-infantiles
+    - admision
+    - 0-3-anos
+    - 2026-2027
+    - ceuta
+    path: autonómica/ceuta/05_alumnado_y_servicios_escolares/R2026_bases_reguladoras_plazas_primer_ciclo_educacion_infantil_ceuta_2026_2027.md
+  norm-ceu-r-2026-bases-premios-excelencia:
+    id: norm-ceu-r-2026-bases-premios-excelencia
+    codigo_sintetizado: CEUTA-EXCELENCIA-2025-2026
+    titulo: Bases reguladoras de la concesión de los Premios de Excelencia Académica
+      en la Ciudad Autónoma de Ceuta correspondientes al curso 2025-2026.
+    jurisdiccion: Ceuta
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-05-01'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: Premios y becas al estudio Ceuta
+    tags:
+    - premios-excelencia
+    - alumnado
+    - ceuta
+    path: autonómica/ceuta/05_alumnado_y_servicios_escolares/R2026_bases_reguladoras_premios_excelencia_academica_ceuta_2025_2026.md
+  norm-ceu-r-2026-10-22-ayudas-universitarias:
+    id: norm-ceu-r-2026-10-22-ayudas-universitarias
+    codigo_sintetizado: BOCCE-EX50-101
+    titulo: Convocatoria en régimen de concurrencia competitiva de ayudas para estudios
+      universitarios y otros durante el curso 2026/2027 en la Ciudad Autónoma de Ceuta.
+    jurisdiccion: Ceuta
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-10-22'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: Becas y ayudas al estudio Ceuta
+    tags:
+    - becas
+    - ayudas-estudio
+    - 2026-2027
+    - ceuta
+    path: autonómica/ceuta/05_alumnado_y_servicios_escolares/R22_10_2026_convocatoria_ayudas_estudios_universitarios_ceuta_2026_2027.md
+  norm-ceu-r-2025-01-28-bases-ayudas-pevau:
+    id: norm-ceu-r-2025-01-28-bases-ayudas-pevau
+    codigo_sintetizado: BOCCE-PEVAU-2025
+    titulo: Bases para la convocatoria de ayudas económicas, con carácter universal,
+      a jóvenes estudiantes de Ceuta para el pago de los precios públicos de la prueba
+      de evaluación para el acceso a la universidad (PEvAU).
+    jurisdiccion: Ceuta
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-01-28'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: Becas y ayudas al estudio Ceuta
+    tags:
+    - ayudas-estudio
+    - pevau
+    - bachillerato
+    - ceuta
+    path: autonómica/ceuta/05_alumnado_y_servicios_escolares/R28_1_2025_bases_ayudas_economicas_pago_precios_publicos_pevau_ceuta.md
+  norm-ceu-r-2025-08-29-ayudas-eso:
+    id: norm-ceu-r-2025-08-29-ayudas-eso
+    codigo_sintetizado: BOCCE-6543-521
+    titulo: Acuerdo del Consejo de Gobierno de la Ciudad de Ceuta por el que se aprueba
+      la convocatoria de ayudas de estudios de Educación Secundaria Obligatoria (cheque
+      estudio ESO).
+    jurisdiccion: Ceuta
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-08-29'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: Becas y ayudas al estudio Ceuta
+    tags:
+    - ayudas-estudio
+    - eso
+    - cheque-estudio
+    - ceuta
+    path: autonómica/ceuta/05_alumnado_y_servicios_escolares/R29_8_2025_convocatoria_ayudas_finalizacion_estudios_eso_ceuta.md
+  norm-ceu-r-2025-12-19-convenio-compensacion-educativa:
+    id: norm-ceu-r-2025-12-19-convenio-compensacion-educativa
+    codigo_sintetizado: BOE-A-2025-26798
+    titulo: Resolución de 19 de diciembre de 2025, de la Secretaría General Técnica,
+      por la que se publica el Convenio con la Ciudad de Ceuta, para el desarrollo
+      de diversos programas de interés mutuo centrados en acciones de compensación
+      educativa y de formación de personas jóvenes y adultas desfavorecidas.
+    jurisdiccion: Ceuta
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-12-27'
+    estado: Modificada
+    redaccion: original
+    categoria_canonica: 06_atencion_diversidad_y_orientacion
+    subcategoria: Compensación educativa y programas de equidad
+    tags:
+    - compensacion-educativa
+    - personas-adultas
+    - convenio
+    - ceuta
+    path: autonómica/ceuta/06_atencion_diversidad_y_orientacion/R19_12_2025_convenio_compensacion_educativa_formacion_adultos_ceuta.md
+  norm-ceu-r-2026-07-30-aulas-abiertas-nee:
+    id: norm-ceu-r-2026-07-30-aulas-abiertas-nee
+    codigo_sintetizado: BOE-A-2026-16989
+    titulo: Resolución de 30 de julio de 2026, de la Secretaría de Estado de Educación,
+      por la que se amplía el número de Aulas Abiertas Especializadas para el alumnado
+      con necesidades educativas especiales en centros sostenidos con fondos públicos
+      en la ciudad de Ceuta.
+    jurisdiccion: Ceuta
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-08-04'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 06_atencion_diversidad_y_orientacion
+    subcategoria: Aulas abiertas y necesidades educativas especiales Ceuta
+    tags:
+    - aulas-abiertas
+    - nee
+    - atencion-diversidad
+    - ceuta
+    path: autonómica/ceuta/06_atencion_diversidad_y_orientacion/R30_7_2026_ampliacion_aulas_abiertas_especializadas_nee_ceuta.md
+  norm-ceu-r-2026-07-31-adenda-compensacion-educativa:
+    id: norm-ceu-r-2026-07-31-adenda-compensacion-educativa
+    codigo_sintetizado: BOE-A-2026-17268
+    titulo: Resolución de 31 de julio de 2026, de la Secretaría General Técnica, por
+      la que se publica la Adenda de prórroga y modificación del Convenio con la Ciudad
+      de Ceuta, para el desarrollo de diversos programas de interés mutuo centrados
+      en acciones de compensación educativa y de formación de personas jóvenes y adultas
+      desfavorecidas.
+    jurisdiccion: Ceuta
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-08-07'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 06_atencion_diversidad_y_orientacion
+    subcategoria: Compensación educativa y programas de equidad
+    tags:
+    - compensacion-educativa
+    - adenda
+    - convenio
+    - ceuta
+    path: autonómica/ceuta/06_atencion_diversidad_y_orientacion/R31_7_2026_adenda_prorroga_convenio_compensacion_educativa_ceuta.md
+  norm-ceu-d-2001-07-11-reglamento-area-menores:
+    id: norm-ceu-d-2001-07-11-reglamento-area-menores
+    codigo_sintetizado: CEUTA-REGL-MENORES
+    titulo: Reglamento por el que se regula la estructura orgánica y funcional del
+      Área de Menores, de 11 de julio de 2001, de la Ciudad Autónoma de Ceuta.
+    jurisdiccion: Ceuta
+    ambito: Autonómico
+    tipo_disposicion: Decreto
+    fecha_publicacion: '2001-07-11'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: Protección jurídica de menores en Ceuta
+    tags:
+    - proteccion-menores
+    - bienestar
+    - ceuta
+    path: autonómica/ceuta/07_convivencia_bienestar_y_protocolos/D11_7_2001_reglamento_estructura_organica_funcional_area_menores_ceuta.md
+  norm-ceu-r-2026-plan-psicosocial-apoyo:
+    id: norm-ceu-r-2026-plan-psicosocial-apoyo
+    codigo_sintetizado: MEFD-CEU-PSICOSOCIAL-2026
+    titulo: Plan psicosocial de apoyo a la comunidad educativa de Ceuta (septiembre
+      de 2026).
+    jurisdiccion: Ceuta
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-01'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: Bienestar psicosocial y protección del alumnado
+    tags:
+    - plan-psicosocial
+    - bienestar-emocional
+    - convivencia
+    - 2026-2027
+    - ceuta
+    path: autonómica/ceuta/07_convivencia_bienestar_y_protocolos/R2026_plan_psicosocial_apoyo_comunidad_educativa_ceuta.md
+  norm-ceu-r-2026-comisiones-servicio:
+    id: norm-ceu-r-2026-comisiones-servicio
+    codigo_sintetizado: MEFD-CEU-CS-2026-2027
+    titulo: Resolución de la Dirección Provincial del MEFD en Ceuta por la que se
+      convocan comisiones de servicio para puestos docentes durante el curso 2026-2027.
+    jurisdiccion: Ceuta
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-04-15'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Provisión y comisiones de servicio Ceuta
+    tags:
+    - comisiones-servicio
+    - personal-docente
+    - 2026-2027
+    - ceuta
+    path: autonómica/ceuta/08_personal_docente/R2026_convocatoria_comisiones_servicios_personal_docente_ceuta_2026_2027.md
   norm-ext-d112-2026:
     id: norm-ext-d112-2026
     codigo_sintetizado: D112/2026 Estructura Orgánica Consejería Educación y FP Extremadura
@@ -23782,6 +24170,449 @@ normas:
     - universidades
     - comunidad_de_madrid
     path: autonómica/madrid/09_personal_laboral_y_no_docente/D43_2022_precios_publicos_estudios_universitarios_madrid.md
+  norm-mel-lo-2-1995:
+    id: norm-mel-lo-2-1995
+    codigo_sintetizado: BOE-A-1995-6359
+    titulo: Ley Orgánica 2/1995, de 13 de marzo, de Estatuto de Autonomía de Melilla.
+    jurisdiccion: Melilla
+    ambito: Autonómico
+    tipo_disposicion: Ley Orgánica
+    fecha_publicacion: '1995-03-14'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 01_marco_normativo_general_y_organico
+    subcategoria: Estatuto de Autonomía de Melilla
+    tags:
+    - estatuto-autonomia
+    - melilla
+    path: autonómica/melilla/01_marco_normativo_general_y_organico/LO2_1995_estatuto_autonomia_melilla.md
+  norm-mel-o-2009-06-04-foro-educacion:
+    id: norm-mel-o-2009-06-04-foro-educacion
+    codigo_sintetizado: BOE-A-2009-9625
+    titulo: Orden EDU/1500/2009, de 4 de junio, por la que se crea el Foro de la Educación
+      en la Ciudad de Melilla.
+    jurisdiccion: Melilla
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2009-06-10'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 01_marco_normativo_general_y_organico
+    subcategoria: Órganos consultivos y participación educativa
+    tags:
+    - foro-educacion
+    - participacion
+    - melilla
+    path: autonómica/melilla/01_marco_normativo_general_y_organico/O4_6_2009_orden_edu_1500_2009_foro_educacion_ciudad_melilla.md
+  norm-mel-r-2026-03-04-adenda-escuela-infantil:
+    id: norm-mel-r-2026-03-04-adenda-escuela-infantil
+    codigo_sintetizado: BOE-A-2026-5595
+    titulo: Resolución de 4 de marzo de 2026, de la Secretaría General Técnica, por
+      la que se publica la Adenda del Convenio con la Ciudad de Melilla, para la creación
+      de una nueva escuela infantil de primer ciclo, con cargo al Mecanismo de Recuperación,
+      Transformación y Resiliencia.
+    jurisdiccion: Melilla
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-03-10'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Convenios de infraestructuras y escuelas infantiles
+    tags:
+    - escuela-infantil
+    - primer-ciclo
+    - convenio
+    - mrr
+    - melilla
+    path: autonómica/melilla/02_gestion_y_administracion_centros/R4_3_2026_adenda_convenio_creacion_escuela_infantil_primer_ciclo_melilla.md
+  norm-mel-r-2026-05-07-convenio-apoyo-infantil:
+    id: norm-mel-r-2026-05-07-convenio-apoyo-infantil
+    codigo_sintetizado: BOE-A-2026-10725
+    titulo: Resolución de 7 de mayo de 2026, de la Secretaría General Técnica, por
+      la que se publica el Convenio con la Ciudad de Melilla, para el apoyo técnico
+      en educación infantil en centros docentes sostenidos con fondos públicos en
+      la Ciudad de Melilla durante el curso escolar 2026/2027.
+    jurisdiccion: Melilla
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-05-18'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Convenios de apoyo técnico en centros
+    tags:
+    - educacion-infantil
+    - apoyo-tecnico
+    - convenio
+    - 2026-2027
+    - melilla
+    path: autonómica/melilla/02_gestion_y_administracion_centros/R7_5_2026_convenio_apoyo_tecnico_educacion_infantil_melilla_2026_2027.md
+  norm-mel-o-2026-04-16-escuela-artisticas:
+    id: norm-mel-o-2026-04-16-escuela-artisticas
+    codigo_sintetizado: BOME-A-2026-446
+    titulo: Orden nº 0668, de fecha 16 de abril de 2026, relativa a convocatoria para
+      el Curso Escolar 2026-2027 de la Escuela de Enseñanzas Artísticas «Tierno Galván»
+      de la Ciudad Autónoma de Melilla.
+    jurisdiccion: Melilla
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-04-24'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Enseñanzas artísticas y musicales de Melilla
+    tags:
+    - ensenanzas-artisticas
+    - 2026-2027
+    - melilla
+    path: autonómica/melilla/03_ordenacion_curricular_y_ensenanzas/O16_4_2026_convocatoria_escuela_ensenanzas_artisticas_tierno_galvan_melilla_2026_2027.md
+  norm-mel-o-2026-05-24-fp-nee-melilla:
+    id: norm-mel-o-2026-05-24-fp-nee-melilla
+    codigo_sintetizado: BOE-A-2026-12010
+    titulo: Orden EFD/555/2026, de 24 de mayo, por la que se autoriza la implantación
+      de un programa formativo de formación profesional para alumnado con necesidades
+      educativas especiales en el Instituto de Educación Secundaria Juan Antonio Fernández
+      Pérez de Melilla.
+    jurisdiccion: Melilla
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-06-04'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional y programas específicos Melilla
+    tags:
+    - formacion-profesional
+    - nee
+    - implantacion
+    - melilla
+    path: autonómica/melilla/03_ordenacion_curricular_y_ensenanzas/O24_5_2026_orden_efd_555_2026_implantacion_programa_fp_nee_melilla.md
+  norm-mel-o-2026-04-27-escuela-musica-danza:
+    id: norm-mel-o-2026-04-27-escuela-musica-danza
+    codigo_sintetizado: BOME-A-2026-684
+    titulo: Orden nº 0751, de fecha 27 de abril de 2026, relativa a Convocatoria del
+      Curso Escolar 2026-2027 de la Escuela de Música y Danza «Pilar Muñoz González»
+      de la Ciudad Autónoma de Melilla.
+    jurisdiccion: Melilla
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-06-16'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Enseñanzas artísticas y musicales de Melilla
+    tags:
+    - musica
+    - danza
+    - 2026-2027
+    - melilla
+    path: autonómica/melilla/03_ordenacion_curricular_y_ensenanzas/O27_4_2026_convocatoria_curso_escolar_escuela_musica_danza_melilla_2026_2027.md
+  norm-mel-r-2026-calendario-escolar:
+    id: norm-mel-r-2026-calendario-escolar
+    codigo_sintetizado: MEFD-MEL-CAL-2026-2027
+    titulo: Resolución de la Dirección General de Planificación y Gestión Educativa
+      por la que se aprueba el calendario escolar para el curso 2026-2027 en la Ciudad
+      de Melilla (con modificación posterior).
+    jurisdiccion: Melilla
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-01'
+    estado: Modificada
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Calendario escolar de Melilla
+    tags:
+    - calendario-escolar
+    - 2026-2027
+    - melilla
+    path: autonómica/melilla/04_organizacion_escolar_y_funcionamiento/R2026_calendario_escolar_centros_docentes_melilla_2026_2027.md
+  norm-mel-r-2026-seleccion-responsable-ucoe:
+    id: norm-mel-r-2026-seleccion-responsable-ucoe
+    codigo_sintetizado: MEFD-MEL-UCOE-2026
+    titulo: Resolución de convocatoria para la selección de responsable de la Unidad
+      de Coordinación Educativa (UCOE) en la Dirección Provincial de Melilla.
+    jurisdiccion: Melilla
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-04-01'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Unidad de Coordinación Educativa Melilla
+    tags:
+    - ucoe
+    - organizacion-educativa
+    - melilla
+    path: autonómica/melilla/04_organizacion_escolar_y_funcionamiento/R2026_seleccion_responsable_unidad_coordinacion_educativa_ucoe_melilla.md
+  norm-mel-o-2026-06-11-premios-fp:
+    id: norm-mel-o-2026-06-11-premios-fp
+    codigo_sintetizado: BOME-AX-2026-68
+    titulo: Orden nº 1064, de fecha 11 de junio de 2026, relativa a convocatoria de
+      la II Edición de Premios Extraordinarios a los estudiantes de 2º curso de Formación
+      Profesional y de Artes Plásticas y Diseño de la Ciudad Autónoma de Melilla.
+    jurisdiccion: Melilla
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-06-12'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: Premios y becas al estudio Melilla
+    tags:
+    - premios-extraordinarios
+    - fp
+    - artes-plasticas
+    - melilla
+    path: autonómica/melilla/05_alumnado_y_servicios_escolares/O11_6_2026_premios_extraordinarios_fp_artes_plasticas_melilla_2026.md
+  norm-mel-o-2026-08-13-ayudas-libros-eso:
+    id: norm-mel-o-2026-08-13-ayudas-libros-eso
+    codigo_sintetizado: BOME-A-2026-970
+    titulo: Orden nº 3799, de fecha 13 de agosto de 2026, relativa a convocatoria
+      de las ayudas de la Ciudad Autónoma de Melilla para libros de texto, material
+      y transporte escolar para Educación Secundaria Obligatoria.
+    jurisdiccion: Melilla
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-08-25'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: Ayudas libros de texto y transporte escolar
+    tags:
+    - libros-texto
+    - transporte-escolar
+    - eso
+    - ayudas
+    - melilla
+    path: autonómica/melilla/05_alumnado_y_servicios_escolares/O13_8_2026_ayudas_libros_texto_material_transporte_eso_melilla_2026_2027.md
+  norm-mel-o-2026-06-15-premios-bachillerato:
+    id: norm-mel-o-2026-06-15-premios-bachillerato
+    codigo_sintetizado: BOME-A-2026-703
+    titulo: Orden nº 1076, de fecha 15 de junio de 2026, relativa a convocatoria de
+      la XXII Edición de Premios Extraordinarios a los estudiantes de cada uno de
+      los institutos de Bachillerato de Melilla.
+    jurisdiccion: Melilla
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-06-19'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: Premios y becas al estudio Melilla
+    tags:
+    - premios-extraordinarios
+    - bachillerato
+    - melilla
+    path: autonómica/melilla/05_alumnado_y_servicios_escolares/O15_6_2026_premios_extraordinarios_bachillerato_melilla_2026.md
+  norm-mel-o-2026-05-18-convocatoria-eeii:
+    id: norm-mel-o-2026-05-18-convocatoria-eeii
+    codigo_sintetizado: BOME-A-2026-557
+    titulo: Orden nº 0874, de fecha 18 de mayo de 2026, relativa a convocatoria del
+      proceso de admisión de alumnado de nuevo ingreso en las Escuelas de Educación
+      Infantil dependientes de la Ciudad Autónoma de Melilla para el curso 2026/2027.
+    jurisdiccion: Melilla
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-05-19'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: Admisión escuelas infantiles 0-3 años
+    tags:
+    - escuelas-infantiles
+    - admision
+    - 2026-2027
+    - melilla
+    path: autonómica/melilla/05_alumnado_y_servicios_escolares/O18_5_2026_convocatoria_admision_escuelas_educacion_infantil_melilla_2026_2027.md
+  norm-mel-o-2026-03-06-ayudas-fp:
+    id: norm-mel-o-2026-03-06-ayudas-fp
+    codigo_sintetizado: BOME-A-2026-425
+    titulo: Orden nº 0929, de fecha 6 de marzo de 2026, relativa a convocatoria de
+      las ayudas económicas para libros de texto, material, transporte escolar, otros
+      gastos ocasionados durante el periodo de prácticas y tasas por expedición del
+      título de Formación Profesional.
+    jurisdiccion: Melilla
+    ambito: Autonómico
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-04-21'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: Ayudas libros de texto y transporte escolar
+    tags:
+    - formacion-profesional
+    - ayudas
+    - transporte-escolar
+    - libros-texto
+    - melilla
+    path: autonómica/melilla/05_alumnado_y_servicios_escolares/O6_3_2026_ayudas_libros_material_transporte_fp_melilla_2026.md
+  norm-mel-r-2026-05-15-bases-admision-eeii:
+    id: norm-mel-r-2026-05-15-bases-admision-eeii
+    codigo_sintetizado: BOME-A-2026-555
+    titulo: Acuerdo del Consejo de Gobierno, de fecha 15 de mayo de 2026, relativo
+      a bases de aplicación al proceso de admisión de alumnado de nuevo ingreso en
+      las Escuelas de Educación Infantil dependientes de la Ciudad Autónoma de Melilla.
+    jurisdiccion: Melilla
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-05-19'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: Admisión escuelas infantiles 0-3 años
+    tags:
+    - escuelas-infantiles
+    - admision
+    - bases-reguladoras
+    - melilla
+    path: autonómica/melilla/05_alumnado_y_servicios_escolares/R15_5_2026_bases_admision_escuelas_educacion_infantil_melilla_2026_2027.md
+  norm-mel-r-2026-09-17-convenio-comedor-escolar:
+    id: norm-mel-r-2026-09-17-convenio-comedor-escolar
+    codigo_sintetizado: BOE-A-2026-19600
+    titulo: Resolución de 17 de septiembre de 2026, de la Secretaría General Técnica,
+      por la que se publica el Convenio con la Ciudad de Melilla, para la prestación
+      del servicio del comedor escolar del Centro de Educación Infantil y Primaria
+      «Mediterráneo» en las instalaciones del Centro de Día «San Francisco» y la elaboración
+      de menús para el alumnado del centro de educación infantil y primaria «Hipódromo».
+    jurisdiccion: Melilla
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-21'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: Comedores escolares y servicios complementarios
+    tags:
+    - comedor-escolar
+    - convenio
+    - melilla
+    path: autonómica/melilla/05_alumnado_y_servicios_escolares/R17_9_2026_convenio_prestacion_servicio_comedor_escolar_melilla.md
+  norm-mel-r-2026-04-16-convenio-autismo-tea:
+    id: norm-mel-r-2026-04-16-convenio-autismo-tea
+    codigo_sintetizado: BOME-A-2026-404
+    titulo: Convenio de colaboración entre la Ciudad Autónoma de Melilla y la Asociación
+      Autismo Melilla para el programa «Actuaciones educativas en alumnado con Trastorno
+      del Espectro del Autismo (TEA)» durante el año 2026.
+    jurisdiccion: Melilla
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-04-14'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 06_atencion_diversidad_y_orientacion
+    subcategoria: Atención al alumnado con TEA
+    tags:
+    - tea
+    - autismo
+    - atencion-diversidad
+    - convenio
+    - melilla
+    path: autonómica/melilla/06_atencion_diversidad_y_orientacion/R16_4_2026_convenio_autismo_melilla_actuaciones_educativas_tea.md
+  norm-mel-r-2026-08-28-convenio-compensacion-educativa:
+    id: norm-mel-r-2026-08-28-convenio-compensacion-educativa
+    codigo_sintetizado: BOE-A-2026-18564
+    titulo: Resolución de 28 de agosto de 2026, de la Secretaría General Técnica,
+      por la que se publica el Convenio con la Ciudad de Melilla, para el desarrollo
+      de diversos programas de interés mutuo centrados en acciones de compensación
+      educativa y de formación de personas jóvenes y adultas desfavorecidas.
+    jurisdiccion: Melilla
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-09-03'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 06_atencion_diversidad_y_orientacion
+    subcategoria: Compensación educativa y programas de equidad
+    tags:
+    - compensacion-educativa
+    - personas-adultas
+    - convenio
+    - melilla
+    path: autonómica/melilla/06_atencion_diversidad_y_orientacion/R28_8_2026_convenio_compensacion_educativa_formacion_adultos_melilla.md
+  norm-mel-r-2026-05-07-convenio-autonomia-nee:
+    id: norm-mel-r-2026-05-07-convenio-autonomia-nee
+    codigo_sintetizado: BOE-A-2026-10489
+    titulo: Resolución de 7 de mayo de 2026, de la Secretaría General Técnica, por
+      la que se publica el Convenio con la Ciudad de Melilla, para el apoyo técnico
+      al alumnado con dificultades graves de autonomía que esté matriculado en centros
+      docentes sostenidos con fondos públicos en la Ciudad de Melilla durante el curso
+      escolar 2026/2027.
+    jurisdiccion: Melilla
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-05-14'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 06_atencion_diversidad_y_orientacion
+    subcategoria: Apoyo técnico al alumnado NEE Melilla
+    tags:
+    - atencion-diversidad
+    - nee
+    - apoyo-tecnico
+    - 2026-2027
+    - melilla
+    path: autonómica/melilla/06_atencion_diversidad_y_orientacion/R7_5_2026_convenio_apoyo_tecnico_alumnado_dificultades_graves_autonomia_melilla_2026_2027.md
+  norm-mel-r-2026-08-21-convenio-enfermeria-escolar:
+    id: norm-mel-r-2026-08-21-convenio-enfermeria-escolar
+    codigo_sintetizado: BOE-A-2026-18254
+    titulo: Resolución de 21 de agosto de 2026, de la Secretaría General Técnica,
+      por la que se publica el Convenio con la Ciudad de Melilla, para el apoyo de
+      profesionales de enfermería escolar en centros docentes de educación infantil
+      y primaria sostenidos con fondos públicos durante el curso escolar 2026/2027.
+    jurisdiccion: Melilla
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-08-27'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: Salud y enfermería escolar
+    tags:
+    - enfermeria-escolar
+    - salud-escolar
+    - 2026-2027
+    - melilla
+    path: autonómica/melilla/07_convivencia_bienestar_y_protocolos/R21_8_2026_convenio_enfermeria_escolar_centros_infantil_primaria_melilla_2026_2027.md
+  norm-mel-r-2026-comisiones-servicio:
+    id: norm-mel-r-2026-comisiones-servicio
+    codigo_sintetizado: MEFD-MEL-CS-2026-2027
+    titulo: Resolución de la Dirección Provincial del MEFD en Melilla por la que se
+      convocan comisiones de servicio para puestos docentes durante el curso 2026/2027.
+    jurisdiccion: Melilla
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-04-15'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Provisión y comisiones de servicio Melilla
+    tags:
+    - comisiones-servicio
+    - personal-docente
+    - 2026-2027
+    - melilla
+    path: autonómica/melilla/08_personal_docente/R2026_convocatoria_comisiones_servicios_personal_docente_melilla_2026_2027.md
+  norm-mel-r-bolsa-atencion-dependencia:
+    id: norm-mel-r-bolsa-atencion-dependencia
+    codigo_sintetizado: MEFD-MEL-LAB-DEP
+    titulo: Resolución por la que se aprueban las bases de convocatoria para la constitución
+      de bolsa de trabajo de personal laboral de técnico en atención a personas en
+      situación de dependencia (cuidadores) en centros educativos de Melilla.
+    jurisdiccion: Melilla
+    ambito: Autonómico
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2010-11-17'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 09_personal_laboral_y_no_docente
+    subcategoria: Personal laboral y cuidadores educativos Melilla
+    tags:
+    - personal-laboral
+    - cuidadores
+    - atencion-dependencia
+    - melilla
+    path: autonómica/melilla/09_personal_laboral_y_no_docente/R2025_bases_bolsa_trabajo_personal_laboral_atencion_dependencia_melilla.md
   norm-mur-d-181-2024:
     id: norm-mur-d-181-2024
     codigo_sintetizado: D181_2024 Organos Directivos Consejeria Educacion y FP Murcia
@@ -28732,6 +29563,26 @@ normas:
     - oposiciones
     - procedimiento-administrativo
     path: estatal/01_marco_normativo_general_y_organico/RD1495_2011_desarrolla_ley_reutilizacion_informacion_sector_publico.md
+  norm-es-rd-274-2024:
+    id: norm-es-rd-274-2024
+    codigo_sintetizado: BOE-A-2024-5482
+    titulo: Real Decreto 274/2024, de 19 de marzo, por el que se desarrolla la estructura
+      orgánica básica del Ministerio de Educación, Formación Profesional y Deportes.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Real Decreto
+    fecha_publicacion: '2024-03-20'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 01_marco_normativo_general_y_organico
+    subcategoria: Estructura orgánica del MEFD
+    tags:
+    - mefd
+    - estructura-organica
+    - ceuta
+    - melilla
+    - territorio-mefd
+    path: estatal/01_marco_normativo_general_y_organico/RD274_2024_estructura_organica_basica_mefd.md
   norm-es-1986-1216:
     id: norm-es-1986-1216
     codigo_sintetizado: BOE-A-1986-1216
@@ -29064,6 +29915,71 @@ normas:
     - lode
     - profesorado
     path: estatal/02_gestion_y_administracion_centros/LO8_1985_reguladora_derecho_educacion.md
+  norm-es-o-2025-06-12-mod-directores-mefd:
+    id: norm-es-o-2025-06-12-mod-directores-mefd
+    codigo_sintetizado: BOE-A-2025-12418
+    titulo: Orden EFD/642/2025, de 12 de junio, por la que se modifica la Orden EFP/376/2021,
+      de 21 de abril, por la que se regula el procedimiento para la selección, nombramiento,
+      cese, renovación y evaluación de directoras y directores en los centros docentes
+      públicos no universitarios de Ceuta y Melilla.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Orden
+    fecha_publicacion: '2025-06-19'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Dirección escolar en Ceuta y Melilla
+    tags:
+    - directores
+    - modificacion
+    - ceuta
+    - melilla
+    - territorio-mefd
+    path: estatal/02_gestion_y_administracion_centros/O12_6_2025_orden_efd_642_2025_modificacion_directores_ceuta_melilla.md
+  norm-es-o-2021-04-21-directores-mefd:
+    id: norm-es-o-2021-04-21-directores-mefd
+    codigo_sintetizado: BOE-A-2021-6464
+    titulo: Orden EFP/376/2021, de 21 de abril, por la que se regula el procedimiento
+      para la selección, nombramiento, cese, renovación y evaluación de directoras
+      y directores en los centros docentes públicos no universitarios de Ceuta y Melilla.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Orden
+    fecha_publicacion: '2021-04-23'
+    estado: Modificada
+    redaccion: consolidada
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Dirección escolar en Ceuta y Melilla
+    tags:
+    - directores
+    - funcion-directiva
+    - ceuta
+    - melilla
+    - territorio-mefd
+    path: estatal/02_gestion_y_administracion_centros/O21_4_2021_orden_efp_376_2021_seleccion_nombramiento_directores_ceuta_melilla.md
+  norm-es-o-2026-06-22-conciertos-mefd:
+    id: norm-es-o-2026-06-22-conciertos-mefd
+    codigo_sintetizado: BOE-A-2026-14860
+    titulo: Orden EFD/686/2026, de 22 de junio, por la que se resuelven los expedientes
+      de modificación de los conciertos educativos de educación infantil, educación
+      primaria, educación secundaria obligatoria y ciclos formativos de grado básico
+      a partir del curso 2026/2027, de los centros docentes privados de las Ciudades
+      de Ceuta y Melilla.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-07-08'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Conciertos educativos en Ceuta y Melilla
+    tags:
+    - conciertos-educativos
+    - 2026-2027
+    - ceuta
+    - melilla
+    path: estatal/02_gestion_y_administracion_centros/O22_6_2026_orden_efd_686_2026_modificacion_conciertos_ceuta_melilla_2026_2027.md
   norm-es-1996-10210:
     id: norm-es-1996-10210
     codigo_sintetizado: BOE-A-1996-10210
@@ -29112,6 +30028,49 @@ normas:
     - procedimiento-administrativo
     - profesorado
     path: estatal/02_gestion_y_administracion_centros/O4_6_1987_desarrollo_real_decreto_regula_procedimiento_autorizacion.md
+  norm-es-o-2025-01-07-conciertos-mefd:
+    id: norm-es-o-2025-01-07-conciertos-mefd
+    codigo_sintetizado: BOE-A-2025-697
+    titulo: Orden EFD/6/2025, de 7 de enero, por la que se dictan las normas para
+      la aplicación del régimen de conciertos educativos a partir del curso académico
+      2025/2026 en las ciudades de Ceuta y Melilla, para el segundo ciclo educación
+      infantil, educación secundaria obligatoria y ciclos formativos de grado básico.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Orden
+    fecha_publicacion: '2025-01-16'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Conciertos educativos en Ceuta y Melilla
+    tags:
+    - conciertos-educativos
+    - ceuta
+    - melilla
+    - territorio-mefd
+    path: estatal/02_gestion_y_administracion_centros/O7_1_2025_orden_efd_6_2025_regimen_conciertos_educativos_ceuta_melilla.md
+  norm-es-r-2026-01-12-seleccion-directores-mefd:
+    id: norm-es-r-2026-01-12-seleccion-directores-mefd
+    codigo_sintetizado: BOE-A-2026-999
+    titulo: Resolución de 12 de enero de 2026, de la Secretaría de Estado de Educación,
+      por la que se convoca concurso para la selección y nombramiento de directores
+      y directoras en los centros docentes públicos no universitarios en las Ciudades
+      de Ceuta y Melilla.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-01-17'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Dirección escolar en Ceuta y Melilla
+    tags:
+    - directores
+    - seleccion
+    - '2026'
+    - ceuta
+    - melilla
+    path: estatal/02_gestion_y_administracion_centros/R12_1_2026_concurso_seleccion_nombramiento_directores_ceuta_melilla.md
   norm-es-2023-3846:
     id: norm-es-2023-3846
     codigo_sintetizado: BOE-A-2023-3846
@@ -29170,6 +30129,28 @@ normas:
     - formacion-profesional
     - titulacion
     path: estatal/02_gestion_y_administracion_centros/R23_3_2018_secretaria_estado_educacion_formacion_profesional_universidades.md
+  norm-es-r-2026-11-03-renovacion-directores-mefd:
+    id: norm-es-r-2026-11-03-renovacion-directores-mefd
+    codigo_sintetizado: BOE-A-2026-23617
+    titulo: Resolución de 3 de noviembre de 2026, de la Secretaría de Estado de Educación,
+      por la que se convoca procedimiento de renovación de directores y directoras
+      en los centros docentes públicos no universitarios en las ciudades de Ceuta
+      y Melilla.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-11'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 02_gestion_y_administracion_centros
+    subcategoria: Dirección escolar en Ceuta y Melilla
+    tags:
+    - directores
+    - renovacion
+    - '2026'
+    - ceuta
+    - melilla
+    path: estatal/02_gestion_y_administracion_centros/R3_11_2026_renovacion_directores_centros_publicos_ceuta_melilla.md
   norm-es-2018-5111:
     id: norm-es-2018-5111
     codigo_sintetizado: BOE-A-2018-5111
@@ -29715,6 +30696,251 @@ normas:
     - bachillerato
     - titulacion
     path: estatal/03_ordenacion_curricular_y_ensenanzas/LO721_2021_correccion_errores_orden_efp_modifica_orden.md
+  norm-es-o-2022-07-15-curriculo-primaria-mefd:
+    id: norm-es-o-2022-07-15-curriculo-primaria-mefd
+    codigo_sintetizado: BOE-A-2022-12066
+    titulo: Orden EFP/678/2022, de 15 de julio, por la que se establece el currículo
+      y se regula la ordenación de la Educación Primaria en el ámbito de gestión del
+      Ministerio de Educación y Formación Profesional.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Orden
+    fecha_publicacion: '2022-07-23'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Currículos LOMLOE territorio MEFD
+    tags:
+    - curriculo
+    - lomloe
+    - educacion-primaria
+    - ceuta
+    - melilla
+    - territorio-mefd
+    path: estatal/03_ordenacion_curricular_y_ensenanzas/O15_7_2022_orden_efp_678_2022_curriculo_educacion_primaria_mefd.md
+  norm-es-o-2026-06-18-fp-presencial-ceuta-melilla:
+    id: norm-es-o-2026-06-18-fp-presencial-ceuta-melilla
+    codigo_sintetizado: BOE-A-2026-13355
+    titulo: Orden EFD/619/2026, de 18 de junio, por la que se autoriza la implantación
+      de enseñanzas de formación profesional en modalidad presencial en centros públicos
+      de Ceuta y Melilla a partir del curso 2026/2027.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-06-19'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional territorio MEFD
+    tags:
+    - formacion-profesional
+    - implantacion
+    - 2026-2027
+    - ceuta
+    - melilla
+    path: estatal/03_ordenacion_curricular_y_ensenanzas/O18_6_2026_orden_efd_619_2026_implantacion_fp_presencial_ceuta_melilla_2026_2027.md
+  norm-es-o-2018-09-18-eoi-idiomas-mefd:
+    id: norm-es-o-2018-09-18-eoi-idiomas-mefd
+    codigo_sintetizado: BOE-A-2018-12763
+    titulo: Orden EFP/962/2018, de 18 de septiembre, por la que se regulan las características
+      y la organización, se determina el currículo y se regulan los certificados del
+      nivel básico A2, y se establece el currículo y la organización de los niveles
+      intermedio B1, e intermedio B2, de las Enseñanzas de idiomas de régimen especial
+      de alemán, árabe, español como lengua extranjera, francés e inglés, y del nivel
+      avanzado C1 de inglés, impartidas en las escuelas oficiales de idiomas de Ceuta
+      y de Melilla.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Orden
+    fecha_publicacion: '2018-09-20'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Enseñanzas de Idiomas EOI territorio MEFD
+    tags:
+    - idiomas
+    - eoi
+    - curriculo
+    - ceuta
+    - melilla
+    path: estatal/03_ordenacion_curricular_y_ensenanzas/O18_9_2018_orden_efp_962_2018_ensenanzas_idiomas_eoi_ceuta_melilla.md
+  norm-es-o-2023-07-19-epa-basica-mefd:
+    id: norm-es-o-2023-07-19-epa-basica-mefd
+    codigo_sintetizado: BOE-A-2023-16814
+    titulo: Orden EFP/822/2023, de 19 de julio, por la que se establece el currículo
+      y se regula la ordenación de la enseñanza básica para las personas adultas,
+      y se establecen las características de la prueba para la obtención del título
+      de Graduado en Educación Secundaria Obligatoria para mayores de dieciocho años,
+      en el ámbito de gestión del Ministerio de Educación y Formación Profesional.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Orden
+    fecha_publicacion: '2023-07-21'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Educación de Personas Adultas territorio MEFD
+    tags:
+    - personas-adultas
+    - eso
+    - ceuta
+    - melilla
+    - territorio-mefd
+    path: estatal/03_ordenacion_curricular_y_ensenanzas/O19_7_2023_orden_efp_822_2023_ensenanza_basica_personas_adultas_mefd.md
+  norm-es-o-2023-07-19-bachillerato-adultos-mefd:
+    id: norm-es-o-2023-07-19-bachillerato-adultos-mefd
+    codigo_sintetizado: BOE-A-2023-16816
+    titulo: Orden EFP/824/2023, de 19 de julio, por la que se regula la ordenación
+      de la enseñanza de Bachillerato para personas adultas y se establecen las características
+      de la prueba para la obtención del título de Bachiller para personas mayores
+      de veinte años, en el ámbito de gestión del Ministerio de Educación y Formación
+      Profesional.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Orden
+    fecha_publicacion: '2023-07-21'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Educación de Personas Adultas territorio MEFD
+    tags:
+    - personas-adultas
+    - bachillerato
+    - ceuta
+    - melilla
+    - territorio-mefd
+    path: estatal/03_ordenacion_curricular_y_ensenanzas/O19_7_2023_orden_efp_824_2023_bachillerato_personas_adultas_mefd.md
+  norm-es-o-2021-09-20-acreditacion-competencias-mefd:
+    id: norm-es-o-2021-09-20-acreditacion-competencias-mefd
+    codigo_sintetizado: BOE-A-2021-15677
+    titulo: Orden EFP/1010/2021, de 20 de septiembre, por la que se establece el procedimiento
+      permanente para la evaluación y acreditación de competencias profesionales,
+      adquiridas por la experiencia laboral o vías no formales de formación, en las
+      Ciudades de Ceuta y Melilla, y se formalizan las bases para su desarrollo.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Orden
+    fecha_publicacion: '2021-09-28'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional territorio MEFD
+    tags:
+    - acreditacion-competencias
+    - fp
+    - ceuta
+    - melilla
+    path: estatal/03_ordenacion_curricular_y_ensenanzas/O20_9_2021_orden_efp_1010_2021_acreditacion_competencias_profesionales_ceuta_melilla.md
+  norm-es-o-2024-06-25-fp-grado-medio-mefd:
+    id: norm-es-o-2024-06-25-fp-grado-medio-mefd
+    codigo_sintetizado: BOE-A-2024-13179
+    titulo: Orden EFD/657/2024, de 25 de junio, por la que se determina el currículo
+      y se regulan determinados aspectos organizativos para los ciclos formativos
+      de grado medio en el ámbito de gestión del Ministerio de Educación, Formación
+      Profesional y Deportes.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Orden
+    fecha_publicacion: '2024-07-01'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional territorio MEFD
+    tags:
+    - formacion-profesional
+    - grado-medio
+    - ceuta
+    - melilla
+    - territorio-mefd
+    path: estatal/03_ordenacion_curricular_y_ensenanzas/O25_6_2024_orden_efd_657_2024_curriculo_fp_grado_medio_mefd.md
+  norm-es-o-2024-06-25-fp-grado-basico-mefd:
+    id: norm-es-o-2024-06-25-fp-grado-basico-mefd
+    codigo_sintetizado: BOE-A-2024-13180
+    titulo: Orden EFD/658/2024, de 25 de junio, por la que se determina el currículo
+      y se regulan determinados aspectos organizativos para los ciclos formativos
+      de grado básico en el ámbito de gestión del Ministerio de Educación, Formación
+      Profesional y Deportes.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Orden
+    fecha_publicacion: '2024-07-01'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional territorio MEFD
+    tags:
+    - formacion-profesional
+    - grado-basico
+    - ceuta
+    - melilla
+    - territorio-mefd
+    path: estatal/03_ordenacion_curricular_y_ensenanzas/O25_6_2024_orden_efd_658_2024_curriculo_fp_grado_basico_mefd.md
+  norm-es-o-2024-06-25-fp-grado-superior-mefd:
+    id: norm-es-o-2024-06-25-fp-grado-superior-mefd
+    codigo_sintetizado: BOE-A-2024-13181
+    titulo: Orden EFD/659/2024, de 25 de junio, por la que se determina el currículo
+      y se regulan determinados aspectos organizativos para los ciclos formativos
+      de grado superior en el ámbito de gestión del Ministerio de Educación, Formación
+      Profesional y Deportes.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Orden
+    fecha_publicacion: '2024-07-01'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Formación Profesional territorio MEFD
+    tags:
+    - formacion-profesional
+    - grado-superior
+    - ceuta
+    - melilla
+    - territorio-mefd
+    path: estatal/03_ordenacion_curricular_y_ensenanzas/O25_6_2024_orden_efd_659_2024_curriculo_fp_grado_superior_mefd.md
+  norm-es-o-2022-07-28-curriculo-eso-mefd:
+    id: norm-es-o-2022-07-28-curriculo-eso-mefd
+    codigo_sintetizado: BOE-A-2022-13172
+    titulo: Orden EFP/754/2022, de 28 de julio, por la que se establece el currículo
+      y se regula la ordenación de la Educación Secundaria Obligatoria en el ámbito
+      de gestión del Ministerio de Educación y Formación Profesional.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Orden
+    fecha_publicacion: '2022-08-05'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Currículos LOMLOE territorio MEFD
+    tags:
+    - curriculo
+    - lomloe
+    - eso
+    - ceuta
+    - melilla
+    - territorio-mefd
+    path: estatal/03_ordenacion_curricular_y_ensenanzas/O28_7_2022_orden_efp_754_2022_curriculo_eso_mefd.md
+  norm-es-o-2022-06-29-curriculo-infantil-mefd:
+    id: norm-es-o-2022-06-29-curriculo-infantil-mefd
+    codigo_sintetizado: BOE-A-2022-10958
+    titulo: Orden EFP/608/2022, de 29 de junio, por la que se establece el currículo
+      y se regula la ordenación de la Educación Infantil en el ámbito de gestión del
+      Ministerio de Educación y Formación Profesional.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Orden
+    fecha_publicacion: '2022-07-02'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Currículos LOMLOE territorio MEFD
+    tags:
+    - curriculo
+    - lomloe
+    - educacion-infantil
+    - ceuta
+    - melilla
+    - territorio-mefd
+    path: estatal/03_ordenacion_curricular_y_ensenanzas/O29_6_2022_orden_efp_608_2022_curriculo_educacion_infantil_mefd.md
   norm-es-2021-18189:
     id: norm-es-2021-18189
     codigo_sintetizado: BOE-A-2021-18189
@@ -29740,6 +30966,76 @@ normas:
     - procedimiento-administrativo
     - titulacion
     path: estatal/03_ordenacion_curricular_y_ensenanzas/O2_11_2021_establece_equivalencia_efectos_acceso_ensenanzas.md
+  norm-es-o-2022-07-31-curriculo-bachillerato-mefd:
+    id: norm-es-o-2022-07-31-curriculo-bachillerato-mefd
+    codigo_sintetizado: BOE-A-2022-13173
+    titulo: Orden EFP/755/2022, de 31 de julio, por la que se establece el currículo
+      y se regula la ordenación del Bachillerato en el ámbito de gestión del Ministerio
+      de Educación y Formación Profesional.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Orden
+    fecha_publicacion: '2022-08-05'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Currículos LOMLOE territorio MEFD
+    tags:
+    - curriculo
+    - lomloe
+    - bachillerato
+    - ceuta
+    - melilla
+    - territorio-mefd
+    path: estatal/03_ordenacion_curricular_y_ensenanzas/O31_7_2022_orden_efp_755_2022_curriculo_bachillerato_mefd.md
+  norm-es-o-2022-04-04-evaluacion-mefd:
+    id: norm-es-o-2022-04-04-evaluacion-mefd
+    codigo_sintetizado: BOE-A-2022-5687
+    titulo: Orden EFP/279/2022, de 4 de abril, por la que se regulan la evaluación
+      y la promoción en la Educación Primaria, así como la evaluación, la promoción
+      y la titulación en la Educación Secundaria Obligatoria, el Bachillerato y la
+      Formación Profesional en el ámbito de gestión del Ministerio de Educación y
+      Formación Profesional.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Orden
+    fecha_publicacion: '2022-04-08'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Evaluación y titulación territorio MEFD
+    tags:
+    - evaluacion
+    - promocion
+    - titulacion
+    - ceuta
+    - melilla
+    - territorio-mefd
+    path: estatal/03_ordenacion_curricular_y_ensenanzas/O4_4_2022_orden_efp_279_2022_evaluacion_promocion_titulacion_mefd.md
+  norm-es-o-2025-09-06-convalidaciones-musica-danza-mefd:
+    id: norm-es-o-2025-09-06-convalidaciones-musica-danza-mefd
+    codigo_sintetizado: BOE-A-2025-18077
+    titulo: Orden EFD/998/2025, de 6 de septiembre, por la que se modifica la Orden
+      EDU/2739/2009, de 1 de octubre, por la que se determinan las convalidaciones
+      entre las enseñanzas profesionales de Música y de Danza y la Educación secundaria
+      obligatoria y el Bachillerato, y la exención de la Educación Física, en el ámbito
+      de gestión del Ministerio de Educación.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Orden
+    fecha_publicacion: '2025-09-12'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Enseñanzas Artísticas y convalidaciones MEFD
+    tags:
+    - musica
+    - danza
+    - convalidaciones
+    - ceuta
+    - melilla
+    - territorio-mefd
+    path: estatal/03_ordenacion_curricular_y_ensenanzas/O6_9_2025_orden_efd_998_2025_convalidaciones_musica_danza_mefd.md
   norm-es-2015-738:
     id: norm-es-2015-738
     codigo_sintetizado: BOE-A-2015-738
@@ -29837,6 +31133,29 @@ normas:
     - profesorado
     - titulacion
     path: estatal/03_ordenacion_curricular_y_ensenanzas/Osn_efp_modifica_orden_edu_regula_curriculo.md
+  norm-es-r-2025-12-22-evaluacion-diagnostico-mefd:
+    id: norm-es-r-2025-12-22-evaluacion-diagnostico-mefd
+    codigo_sintetizado: BOE-A-2026-761
+    titulo: Resolución de 22 de diciembre de 2025, de la Secretaría de Estado de Educación,
+      para la ordenación de la realización de las Evaluaciones de diagnóstico en Educación
+      Primaria y en Educación Secundaria Obligatoria en el ámbito de gestión del Ministerio
+      de Educación, Formación Profesional y Deportes en el curso 2025-2026.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-01-13'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 03_ordenacion_curricular_y_ensenanzas
+    subcategoria: Evaluación y diagnóstico territorio MEFD
+    tags:
+    - evaluacion-diagnostico
+    - primaria
+    - eso
+    - ceuta
+    - melilla
+    - territorio-mefd
+    path: estatal/03_ordenacion_curricular_y_ensenanzas/R22_12_2025_evaluaciones_diagnostico_primaria_eso_mefd_2025_2026.md
   norm-es-2025-16039:
     id: norm-es-2025-16039
     codigo_sintetizado: BOE-A-2025-16039
@@ -30671,6 +31990,155 @@ normas:
     - profesorado
     - titulacion
     path: estatal/03_ordenacion_curricular_y_ensenanzas/RD984_2021_regulan_evaluacion_promocion_educacion_primaria_asi.md
+  norm-es-o-2026-10-28-inspeccion-mefd:
+    id: norm-es-o-2026-10-28-inspeccion-mefd
+    codigo_sintetizado: BOE-A-2026-23105
+    titulo: Orden EFD/1158/2026, de 28 de octubre, por la que se regula la organización
+      y funcionamiento de la inspección educativa en el ámbito de gestión del Ministerio
+      de Educación, Formación Profesional y Deportes.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-11-04'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Inspección Educativa territorio MEFD
+    tags:
+    - inspeccion-educativa
+    - ceuta
+    - melilla
+    - territorio-mefd
+    path: estatal/04_organizacion_escolar_y_funcionamiento/O28_10_2026_orden_efd_1158_2026_organizacion_funcionamiento_inspeccion_educativa_mefd.md
+  norm-es-r-2025-plan-cuatrienal-inspeccion-mefd:
+    id: norm-es-r-2025-plan-cuatrienal-inspeccion-mefd
+    codigo_sintetizado: MEFD-SIE-2025-2029
+    titulo: Resolución de la Dirección General de Planificación y Gestión Educativa,
+      por la que se aprueba el Plan Cuatrienal de Actuación de la Inspección Educativa
+      para los cursos 2025-2029 en el ámbito de gestión del Ministerio de Educación,
+      Formación Profesional y Deportes.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Resolución
+    fecha_publicacion: '1996-02-29'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Inspección Educativa territorio MEFD
+    tags:
+    - inspeccion-educativa
+    - plan-cuatrienal
+    - 2025-2029
+    - ceuta
+    - melilla
+    - territorio-mefd
+    path: estatal/04_organizacion_escolar_y_funcionamiento/R2025_plan_cuatrienal_actuacion_inspeccion_educativa_mefd_2025_2029.md
+  norm-es-r-2026-instrucciones-cepa-mefd-2026-2027:
+    id: norm-es-r-2026-instrucciones-cepa-mefd-2026-2027
+    codigo_sintetizado: MEFD-IOF-CEPA-2026-2027
+    titulo: Instrucciones de inicio de curso 2026-2027 para los Centros de Educación
+      de Personas Adultas en las ciudades de Ceuta y Melilla.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-07-01'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Instrucciones de inicio de curso territorio MEFD
+    tags:
+    - inicio-curso
+    - cepa
+    - personas-adultas
+    - 2026-2027
+    - ceuta
+    - melilla
+    path: estatal/04_organizacion_escolar_y_funcionamiento/R2026_instrucciones_centros_educacion_personas_adultas_ceuta_melilla_2026_2027.md
+  norm-es-r-2026-instrucciones-conservatorio-mefd-2026-2027:
+    id: norm-es-r-2026-instrucciones-conservatorio-mefd-2026-2027
+    codigo_sintetizado: MEFD-IOF-CONS-2026-2027
+    titulo: Instrucciones de inicio de curso 2026-2027 para su aplicación en los Conservatorios
+      Profesionales de Música y Danza en el ámbito de gestión del Ministerio de Educación,
+      Formación Profesional y Deportes.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-07-01'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Instrucciones de inicio de curso territorio MEFD
+    tags:
+    - inicio-curso
+    - conservatorio
+    - musica
+    - 2026-2027
+    - ceuta
+    - melilla
+    path: estatal/04_organizacion_escolar_y_funcionamiento/R2026_instrucciones_conservatorios_musica_danza_ceuta_melilla_2026_2027.md
+  norm-es-r-2026-instrucciones-ordinarias-mefd-2026-2027:
+    id: norm-es-r-2026-instrucciones-ordinarias-mefd-2026-2027
+    codigo_sintetizado: MEFD-IOF-ORD-2026-2027
+    titulo: Instrucciones de inicio de curso 2026-2027 para su aplicación en enseñanzas
+      de régimen ordinario en las ciudades de Ceuta y Melilla.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-07-01'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Instrucciones de inicio de curso territorio MEFD
+    tags:
+    - inicio-curso
+    - instrucciones
+    - 2026-2027
+    - ceuta
+    - melilla
+    - territorio-mefd
+    path: estatal/04_organizacion_escolar_y_funcionamiento/R2026_instrucciones_ensenanzas_regimen_ordinario_ceuta_melilla_2026_2027.md
+  norm-es-r-2026-instrucciones-eeaa-mefd-2026-2027:
+    id: norm-es-r-2026-instrucciones-eeaa-mefd-2026-2027
+    codigo_sintetizado: MEFD-IOF-EEAA-2026-2027
+    titulo: Instrucciones de inicio de curso 2026-2027 para las Escuelas de Arte en
+      el ámbito de gestión del Ministerio de Educación, Formación Profesional y Deportes.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-07-01'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Instrucciones de inicio de curso territorio MEFD
+    tags:
+    - inicio-curso
+    - escuelas-arte
+    - 2026-2027
+    - ceuta
+    - melilla
+    path: estatal/04_organizacion_escolar_y_funcionamiento/R2026_instrucciones_escuelas_arte_ceuta_melilla_2026_2027.md
+  norm-es-r-2026-instrucciones-eoi-mefd-2026-2027:
+    id: norm-es-r-2026-instrucciones-eoi-mefd-2026-2027
+    codigo_sintetizado: MEFD-IOF-EOI-2026-2027
+    titulo: Instrucciones de inicio de curso 2026-2027 para las Escuelas Oficiales
+      de Idiomas en el ámbito de gestión del Ministerio de Educación, Formación Profesional
+      y Deportes.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-07-01'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 04_organizacion_escolar_y_funcionamiento
+    subcategoria: Instrucciones de inicio de curso territorio MEFD
+    tags:
+    - inicio-curso
+    - eoi
+    - idiomas
+    - 2026-2027
+    - ceuta
+    - melilla
+    path: estatal/04_organizacion_escolar_y_funcionamiento/R2026_instrucciones_escuelas_oficiales_idiomas_ceuta_melilla_2026_2027.md
   norm-es-rd-1533-1986:
     id: norm-es-rd-1533-1986
     codigo_sintetizado: RD1533_1986 Regulacion de Asociaciones de Padres de Alumnos
@@ -30797,6 +32265,28 @@ normas:
     - curriculo
     - gestion-economica
     path: estatal/05_alumnado_y_servicios_escolares/LO2058_2010_edu_regulan_premios_nacionales_bachillerato_establecidos.md
+  norm-es-o-2015-04-22-admision-ceuta-melilla:
+    id: norm-es-o-2015-04-22-admision-ceuta-melilla
+    codigo_sintetizado: BOE-A-2015-4457
+    titulo: Orden ECD/724/2015, de 22 de abril, por la que se regula la admisión de
+      alumnos en los centros docentes públicos y privados concertados que imparten
+      el segundo ciclo de educación infantil, educación primaria, educación secundaria
+      y bachillerato en las Ciudades de Ceuta y Melilla.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Orden
+    fecha_publicacion: '2015-04-30'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: Admisión del alumnado territorio MEFD
+    tags:
+    - admision
+    - escolarizacion
+    - ceuta
+    - melilla
+    - territorio-mefd
+    path: estatal/05_alumnado_y_servicios_escolares/O22_4_2015_orden_ecd_724_2015_admision_alumnado_ceuta_melilla.md
   norm-es-2015-8702:
     id: norm-es-2015-8702
     codigo_sintetizado: BOE-A-2015-8702
@@ -30845,6 +32335,29 @@ normas:
     - ensenanzas-deportivas
     - profesorado
     path: estatal/05_alumnado_y_servicios_escolares/Osn_ecd_regulan_premios_nacionales_bachillerato.md
+  norm-es-r-2026-01-15-admision-ceuta-melilla:
+    id: norm-es-r-2026-01-15-admision-ceuta-melilla
+    codigo_sintetizado: BOE-A-2026-1380
+    titulo: Resolución de 15 de enero de 2026, de la Secretaría de Estado de Educación,
+      por la que se regula el proceso de admisión de alumnos y alumnas en centros
+      docentes públicos y privados concertados que imparten el segundo ciclo de educación
+      infantil, educación primaria, educación secundaria obligatoria y bachillerato
+      en las ciudades de Ceuta y Melilla, para el curso 2026-2027.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-01-21'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: Admisión del alumnado territorio MEFD
+    tags:
+    - admision
+    - escolarizacion
+    - 2026-2027
+    - ceuta
+    - melilla
+    path: estatal/05_alumnado_y_servicios_escolares/R15_1_2026_proceso_admision_alumnado_ceuta_melilla_2026_2027.md
   norm-es-1985-19457:
     id: norm-es-1985-19457
     codigo_sintetizado: BOE-A-1985-19457
@@ -30861,6 +32374,29 @@ normas:
     tags:
     - seguro-escolar
     path: estatal/05_alumnado_y_servicios_escolares/RD1633_1985_fija_cuantia_cuota_seguro_escolar.md
+  norm-es-rd-1635-2009:
+    id: norm-es-rd-1635-2009
+    codigo_sintetizado: BOE-A-2009-17431
+    titulo: Real Decreto 1635/2009, de 30 de octubre, por el que se regulan la admisión
+      de los alumnos en centros públicos y privados concertados, los requisitos que
+      han de cumplir los centros que impartan el primer ciclo de la educación infantil
+      y la atención al alumnado con necesidad específica de apoyo educativo en el
+      ámbito de gestión del Ministerio de Educación.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Real Decreto
+    fecha_publicacion: '2009-11-03'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 05_alumnado_y_servicios_escolares
+    subcategoria: Admisión del alumnado territorio MEFD
+    tags:
+    - admision
+    - escolarizacion
+    - primer-ciclo-infantil
+    - ceuta
+    - melilla
+    path: estatal/05_alumnado_y_servicios_escolares/RD1635_2009_admision_alumnos_centros_publicos_concertados_mefd.md
   norm-es-rd-443-2001:
     id: norm-es-rd-443-2001
     codigo_sintetizado: RD443_2001 Condiciones de Seguridad en el Transporte Escolar
@@ -30936,6 +32472,28 @@ normas:
     - proteccion-menores
     - seguro-escolar
     path: estatal/05_alumnado_y_servicios_escolares/RD828_2010_traspaso_comunidad_autonoma_canarias_medios_adscritos.md
+  norm-es-o-2010-03-18-neae-orientacion-mefd:
+    id: norm-es-o-2010-03-18-neae-orientacion-mefd
+    codigo_sintetizado: BOE-A-2010-5493
+    titulo: Orden EDU/849/2010, de 18 de marzo, por la que se regula la ordenación
+      de la educación del alumnado con necesidad de apoyo educativo y se regulan los
+      servicios de orientación educativa en el ámbito de gestión del Ministerio de
+      Educación, en las ciudades de Ceuta y Melilla.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Orden
+    fecha_publicacion: '2010-04-06'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 06_atencion_diversidad_y_orientacion
+    subcategoria: Atención a la diversidad y orientación territorio MEFD
+    tags:
+    - atencion-diversidad
+    - neae
+    - orientacion-educativa
+    - ceuta
+    - melilla
+    path: estatal/06_atencion_diversidad_y_orientacion/O18_3_2010_orden_edu_849_2010_ordenacion_neae_servicios_orientacion_mefd.md
   norm-es-rd-943-2003:
     id: norm-es-rd-943-2003
     codigo_sintetizado: RD943_2003 Flexibilizacion para Alumnado con Altas Capacidades
@@ -31115,6 +32673,49 @@ normas:
     - proteccion-menores
     - protocolos-de-actuaci-n-y-protecci-n
     path: estatal/07_convivencia_bienestar_y_protocolos/LO8_2021_proteccion_integral_infancia_adolescencia_frente_violencia.md
+  norm-es-r-protocolo-acoso-escolar-mefd:
+    id: norm-es-r-protocolo-acoso-escolar-mefd
+    codigo_sintetizado: MEFD-PROT-ACOSO
+    titulo: Resolución de la Dirección General de Planificación y Gestión Educativa
+      por la que se establece un protocolo específico de actuación en supuestos de
+      posible acoso escolar y/o ciberacoso en los centros docentes de las ciudades
+      de Ceuta y Melilla.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-01-15'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: Protocolos contra el acoso y ciberacoso MEFD
+    tags:
+    - acoso-escolar
+    - ciberacoso
+    - protocolo
+    - convivencia
+    - ceuta
+    - melilla
+    path: estatal/07_convivencia_bienestar_y_protocolos/R2025_protocolo_especifico_actuacion_acoso_escolar_ciberacoso_ceuta_melilla.md
+  norm-es-rd-732-1995:
+    id: norm-es-rd-732-1995
+    codigo_sintetizado: BOE-A-1995-13291
+    titulo: Real Decreto 732/1995, de 5 de mayo, por el que se establecen los derechos
+      y deberes de los alumnos y las normas de convivencia en los centros.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Real Decreto
+    fecha_publicacion: '1995-06-02'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 07_convivencia_bienestar_y_protocolos
+    subcategoria: Derechos, deberes y convivencia escolar
+    tags:
+    - convivencia
+    - derechos-deberes
+    - ceuta
+    - melilla
+    - territorio-mefd
+    path: estatal/07_convivencia_bienestar_y_protocolos/RD732_1995_derechos_deberes_alumnos_normas_convivencia_centros.md
   norm-es-2013-12632:
     id: norm-es-2013-12632
     codigo_sintetizado: BOE-A-2013-12632
@@ -31243,6 +32844,26 @@ normas:
     - temario
     - cuerpo-inspectores
     path: estatal/08_personal_docente/O14_9_2026_orden_efd_968_2026_temario_oposicion_cuerpo_inspectores_educacion.md
+  norm-es-o-2023-07-19-cdd-mefd:
+    id: norm-es-o-2023-07-19-cdd-mefd
+    codigo_sintetizado: BOE-A-2023-16815
+    titulo: Orden EFP/823/2023, de 19 de julio, por la que se regula el procedimiento
+      para la acreditación de la competencia digital docente, en el ámbito de gestión
+      del Ministerio de Educación y Formación Profesional.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Orden
+    fecha_publicacion: '2022-05-04'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 08_personal_docente
+    subcategoria: Competencia digital docente territorio MEFD
+    tags:
+    - competencia-digital-docente
+    - formacion-profesorado
+    - ceuta
+    - melilla
+    path: estatal/08_personal_docente/O19_7_2023_orden_efp_823_2023_acreditacion_competencia_digital_docente_mefd.md
   norm-es-1996-3102:
     id: norm-es-1996-3102
     codigo_sintetizado: BOE-A-1996-3102
@@ -31266,6 +32887,28 @@ normas:
     - oposiciones-y-acceso
     - profesorado
     path: estatal/08_personal_docente/O1_2_1996_aprueban_temarios_han_regir_procedimientos_ingreso.md
+  norm-es-o-2017-07-24-interinos-ceuta-melilla:
+    id: norm-es-o-2017-07-24-interinos-ceuta-melilla
+    codigo_sintetizado: BOE-A-2017-8880
+    titulo: Orden ECD/697/2017, de 24 de julio, por la que se regula la formación
+      de listas de aspirantes a desempeñar en régimen de interinidad plazas de los
+      cuerpos docentes contemplados en la Ley Orgánica 2/2006, de 3 de mayo, de Educación,
+      en las ciudades de Ceuta y Melilla.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Orden
+    fecha_publicacion: '2017-07-27'
+    estado: Vigente
+    redaccion: consolidada
+    categoria_canonica: 08_personal_docente
+    subcategoria: Profesorado interino Ceuta y Melilla
+    tags:
+    - interinos
+    - bolsas-trabajo
+    - ceuta
+    - melilla
+    - territorio-mefd
+    path: estatal/08_personal_docente/O24_7_2017_orden_ecd_697_2017_listas_aspirantes_interinidad_ceuta_melilla.md
   norm-es-o30-9-2026:
     id: norm-es-o30-9-2026
     codigo_sintetizado: Orden EFD/1041/2026
@@ -31289,6 +32932,76 @@ normas:
     - estatal
     - curso 2026-2027
     path: estatal/08_personal_docente/O30_9_2026_orden_efd_1041_2026_normas_concursos_traslados_estatal_docentes.md
+  norm-es-o-2026-05-04-practicas-master-ceuta-melilla:
+    id: norm-es-o-2026-05-04-practicas-master-ceuta-melilla
+    codigo_sintetizado: BOE-A-2026-9960
+    titulo: Orden EFD/438/2026, de 4 de mayo, por la que se modifica la Orden EDU/2026/2010,
+      de 19 de julio, por la que se establecen los requisitos y convocatoria para
+      el reconocimiento de centros de prácticas y profesores tutores de los estudiantes
+      del Máster Universitario en Formación del Profesorado de Educación Secundaria
+      Obligatoria y Bachillerato, Formación Profesional y Enseñanzas de Idiomas, para
+      las ciudades de Ceuta y Melilla.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-05-08'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Prácticas y formación inicial docente
+    tags:
+    - master-profesorado
+    - centros-practicas
+    - ceuta
+    - melilla
+    path: estatal/08_personal_docente/O4_5_2026_orden_efd_438_2026_centros_practicas_master_profesorado_ceuta_melilla.md
+  norm-es-o-2026-11-06-optativas-mefd:
+    id: norm-es-o-2026-11-06-optativas-mefd
+    codigo_sintetizado: BOE-A-2026-23824
+    titulo: Orden EFD/1213/2026, de 6 de noviembre, por la que se regula la asignación
+      de materias optativas en Educación Secundaria Obligatoria y en Bachillerato
+      a las especialidades de los cuerpos de catedráticos de enseñanza secundaria
+      y de profesores de enseñanza secundaria, en el ámbito de gestión del Ministerio
+      de Educación, Formación Profesional y Deportes. Ver texto consolidado
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-11-14'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Atribución docente territorio MEFD
+    tags:
+    - atribucion-docente
+    - optativas
+    - eso
+    - bachillerato
+    - ceuta
+    - melilla
+    path: estatal/08_personal_docente/O6_11_2026_orden_efd_1213_2026_asignacion_materias_optativas_eso_bachillerato_mefd.md
+  norm-es-o-2026-06-08-retribuciones-concertada-mefd:
+    id: norm-es-o-2026-06-08-retribuciones-concertada-mefd
+    codigo_sintetizado: BOE-A-2026-12521
+    titulo: Orden EFD/581/2026, de 8 de junio, por la que se actualizan desde el 1
+      de enero de 2024 las retribuciones del personal docente y los conceptos incluidos
+      en el Anexo V de la Ley 31/2022, de 23 de diciembre, de Presupuestos Generales
+      del Estado para el año 2023, prorrogados para los años 2024, 2025 y 2026, referido
+      a la distribución de fondos públicos para el sostenimiento de centros concertados
+      ubicados en las Ciudades de Ceuta y Melilla.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Orden
+    fecha_publicacion: '2026-06-10'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Retribuciones y enseñanza concertada Ceuta y Melilla
+    tags:
+    - retribuciones
+    - concertada
+    - ceuta
+    - melilla
+    path: estatal/08_personal_docente/O8_6_2026_orden_efd_581_2026_retribuciones_personal_docente_concertada_ceuta_melilla.md
   norm-es-1999-8849:
     id: norm-es-1999-8849
     codigo_sintetizado: BOE-A-1999-8849
@@ -31533,6 +33246,125 @@ normas:
     - profesorado
     - titulacion
     path: estatal/08_personal_docente/R17_12_2007_secretaria_estado_universidades_e_investigacion_publica.md
+  norm-es-r-2026-comisiones-servicio-mefd:
+    id: norm-es-r-2026-comisiones-servicio-mefd
+    codigo_sintetizado: MEFD-CS-2026-2027
+    titulo: Instrucciones de la Subsecretaría del Ministerio de Educación, Formación
+      Profesional y Deportes para la propuesta de comisiones de servicio para puestos
+      docentes en Ceuta y Melilla para el curso 2026-2027.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-04-01'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Provisión de puestos y comisiones de servicio MEFD
+    tags:
+    - comisiones-servicio
+    - 2026-2027
+    - ceuta
+    - melilla
+    path: estatal/08_personal_docente/R2026_instrucciones_subsecretaria_comisiones_servicio_mefd_2026_2027.md
+  norm-es-r-2024-12-27-oposiciones-inspectores-mefd:
+    id: norm-es-r-2024-12-27-oposiciones-inspectores-mefd
+    codigo_sintetizado: BOE-A-2024-27551
+    titulo: Resolución de 27 de diciembre de 2024, de la Subsecretaría, por la que
+      se convoca proceso selectivo para el ingreso, por el sistema general de acceso
+      libre, al Cuerpo de Inspectores de Educación, para plazas del ámbito de gestión
+      territorial del Ministerio de Educación, Formación Profesional y Deportes.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2024-12-31'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Inspección educativa y oposiciones
+    tags:
+    - inspectores-educacion
+    - oposiciones
+    - ceuta
+    - melilla
+    - territorio-mefd
+    path: estatal/08_personal_docente/R27_12_2024_proceso_selectivo_ingreso_cuerpo_inspectores_educacion_mefd.md
+  norm-es-r-2025-12-29-oposiciones-eemm-mefd:
+    id: norm-es-r-2025-12-29-oposiciones-eemm-mefd
+    codigo_sintetizado: BOE-A-2025-27152
+    titulo: Resolución de 29 de diciembre de 2025, de la Subsecretaría, por la que
+      se convoca el proceso selectivo para ingreso, por el sistema general de acceso
+      libre, por concurso-oposición a los Cuerpos de Profesores de Enseñanza Secundaria
+      y Profesores Especialistas de Sectores Singulares de la Formación Profesional,
+      así como acceso a Cuerpos de Subgrupo Superior A1 y procedimiento de adquisición
+      de nuevas especialidades por los funcionarios de carrera de los citados cuerpos
+      para plazas del ámbito de gestión territorial del Ministerio de Educación, Formación
+      Profesional y Deportes.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2025-12-31'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Oposiciones y fase de prácticas territorio MEFD
+    tags:
+    - oposiciones
+    - secundaria
+    - fp
+    - fase-practicas
+    - ceuta
+    - melilla
+    path: estatal/08_personal_docente/R29_12_2025_proceso_selectivo_ingreso_secundaria_fp_mefd_2026.md
+  norm-es-r-2026-10-30-traslados-docentes-mefd:
+    id: norm-es-r-2026-10-30-traslados-docentes-mefd
+    codigo_sintetizado: BOE-A-2026-23130
+    titulo: Resolución de 30 de octubre de 2026, de la Subsecretaría, por la que se
+      convoca concurso de traslados de personal funcionario docente de los Cuerpos
+      de Catedráticos y Profesores de Enseñanza Secundaria, Cuerpo, a extinguir, de
+      Profesores Técnicos de Formación Profesional, Cuerpos de Catedráticos y Profesores
+      de Escuelas Oficiales de Idiomas, Cuerpos de Profesores de Música y Artes Escénicas,
+      Cuerpos de Catedráticos, de Profesores y de Maestros de Taller de Artes Plásticas
+      y Diseño, Cuerpo de Profesores Especialistas en Sectores Singulares de la Formación
+      Profesional y Cuerpo de Maestros, para la provisión de plazas en el ámbito de
+      gestión territorial del Ministerio de Educación, Formación Profesional y Deportes.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-04'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Concurso de traslados territorio MEFD
+    tags:
+    - concurso-traslados
+    - cuerpos-docentes
+    - 2026-2027
+    - ceuta
+    - melilla
+    path: estatal/08_personal_docente/R30_10_2026_concurso_traslados_cuerpos_docentes_mefd_2026_2027.md
+  norm-es-r-2026-10-30-traslados-inspectores-mefd:
+    id: norm-es-r-2026-10-30-traslados-inspectores-mefd
+    codigo_sintetizado: BOE-A-2026-23131
+    titulo: Resolución de 30 de octubre de 2026, de la Subsecretaría, por la que se
+      convoca concurso de traslados entre personal funcionario de los Cuerpos de Inspectores
+      al Servicio de la Administración Educativa e Inspectores de Educación, para
+      la provisión de plazas en el ámbito de gestión territorial del Ministerio de
+      Educación, Formación Profesional y Deportes.
+    jurisdiccion: España
+    ambito: Estatal
+    tipo_disposicion: Resolución
+    fecha_publicacion: '2026-11-04'
+    estado: Vigente
+    redaccion: original
+    categoria_canonica: 08_personal_docente
+    subcategoria: Concurso de traslados territorio MEFD
+    tags:
+    - concurso-traslados
+    - inspectores-educacion
+    - 2026-2027
+    - ceuta
+    - melilla
+    path: estatal/08_personal_docente/R30_10_2026_concurso_traslados_cuerpos_inspectores_educacion_mefd_2026_2027.md
   norm-es-2015-6839:
     id: norm-es-2015-6839
     codigo_sintetizado: BOE-A-2015-6839
